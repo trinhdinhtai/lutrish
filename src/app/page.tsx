@@ -27,7 +27,7 @@ export default function Home() {
       </header>
 
       <section className="flex flex-col items-start gap-6 py-20 sm:py-28">
-        <h1 className="max-w-2xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
+        <h1 className="max-w-2xl text-4xl font-medium tracking-[-0.04em] text-balance sm:text-5xl">
           Học từ vựng tiếng Anh cho công việc, mỗi ngày vài phút.
         </h1>
         <p className="max-w-xl text-lg text-pretty text-muted-foreground">
