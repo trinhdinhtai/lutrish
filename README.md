@@ -7,13 +7,13 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 ## Chạy ở máy
 
 1. `pnpm install`
-2. Sao chép `.env.example` thành `.env` và điền:
-   - `DATABASE_URL`: connection string Postgres (Neon).
+2. `docker compose up -d`: chạy Postgres (cổng 5432) và Mailpit (hộp thư ở http://localhost:8025).
+3. Sao chép `.env.example` thành `.env` và điền:
    - `BETTER_AUTH_SECRET`: tạo bằng `openssl rand -base64 32`.
-   - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: OAuth client trên Google Cloud, redirect URI `http://localhost:3000/api/auth/callback/google`.
-   - `RESEND_API_KEY`: bỏ trống khi dev, liên kết magic link sẽ được in ra console của server.
-3. `pnpm db:migrate` để tạo bảng.
-4. `pnpm dev` rồi mở http://localhost:3000.
+   - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: OAuth client trên Google Cloud, redirect URI `http://localhost:3000/api/auth/callback/google`. Chưa có thì vẫn đăng nhập được bằng magic link.
+   - `DATABASE_URL` và `MAILPIT_URL` đã trỏ sẵn vào Docker. `RESEND_API_KEY` để trống khi dev: email magic link sẽ vào Mailpit.
+4. `pnpm db:migrate` để tạo bảng.
+5. `pnpm dev` rồi mở http://localhost:3000.
 
 ## Script
 
