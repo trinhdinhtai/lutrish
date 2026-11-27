@@ -1,0 +1,38 @@
+import { randomUUID } from "node:crypto";
+import { PGlite } from "@electric-sql/pglite";
+import { drizzle } from "drizzle-orm/pglite";
+import { migrate } from "drizzle-orm/pglite/migrator";
+import * as schema from "@/db/schema";
+import { createCore, type Clock } from ".";
+
+/** A clock tests can move forward. */
+export type TestClock = Clock & { set(date: Date): void };
+
+function createTestClock(start: Date): TestClock {
+  let current = start;
+  return {
+    now: () => new Date(current),
+    set: (date) => {
+      current = date;
+    },
+  };
+}
+
+/**
+ * The core wired to an in-memory PGlite database migrated with the real
+ * Drizzle migrations, plus an injectable clock.
+ */
+export async function createTestCore({ now }: { now: Date }) {
+  const db = drizzle({ client: new PGlite(), schema });
+  await migrate(db, { migrationsFolder: "drizzle" });
+  const clock = createTestClock(now);
+
+  /** Stands in for Better Auth creating a user on first sign-in. */
+  async function signUp(email: string) {
+    const id = randomUUID();
+    await db.insert(schema.user).values({ id, email, name: email });
+    return id;
+  }
+
+  return { core: createCore({ db, clock }), clock, signUp };
+}

@@ -1,0 +1,39 @@
+import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
+import { eq } from "drizzle-orm";
+import * as schema from "@/db/schema";
+
+export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
+
+export type Clock = { now(): Date };
+
+export type CoreDeps = { db: Db; clock: Clock };
+
+export type Learner = typeof schema.learner.$inferSelect;
+
+export const DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh";
+export const DEFAULT_NEW_WORD_LIMIT = 10;
+
+export function createCore({ db, clock }: CoreDeps) {
+  return {
+    /** Returns the user's Learner, creating it with defaults on first sign-in. */
+    async ensureLearner(userId: string): Promise<Learner> {
+      await db
+        .insert(schema.learner)
+        .values({
+          userId,
+          timezone: DEFAULT_TIMEZONE,
+          newWordLimit: DEFAULT_NEW_WORD_LIMIT,
+          createdAt: clock.now(),
+        })
+        .onConflictDoNothing({ target: schema.learner.userId });
+
+      const [learner] = await db
+        .select()
+        .from(schema.learner)
+        .where(eq(schema.learner.userId, userId));
+      return learner;
+    },
+  };
+}
+
+export type Core = ReturnType<typeof createCore>;
