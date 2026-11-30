@@ -75,4 +75,49 @@ describe("Curated Deck import", () => {
       },
     ]);
   });
+
+  it("updates edited Words and Decks in place on re-import", async () => {
+    const { core } = await createTestCore({ now });
+    await core.importCuratedDecks([file(meetings)]);
+    const before = await core.getCuratedDeck("hop-hanh");
+
+    await core.importCuratedDecks([
+      file({
+        ...meetings,
+        title: "Họp hành & thảo luận",
+        words: [
+          word("agenda", "agenda", { meaning: "chương trình họp" }),
+          meetings.words[1],
+        ],
+      }),
+    ]);
+
+    const after = await core.getCuratedDeck("hop-hanh");
+    expect(after?.title).toBe("Họp hành & thảo luận");
+    expect(after?.words[0]).toEqual({
+      ...before?.words[0],
+      meaning: "chương trình họp",
+    });
+    expect(after?.words[1]).toEqual(before?.words[1]);
+    expect(await core.listCuratedDecks()).toHaveLength(1);
+  });
+
+  it("adds Words that are new to a Deck, in file order", async () => {
+    const { core } = await createTestCore({ now });
+    await core.importCuratedDecks([file(meetings)]);
+
+    await core.importCuratedDecks([
+      file({
+        ...meetings,
+        words: [meetings.words[0], word("deadline", "deadline"), meetings.words[1]],
+      }),
+    ]);
+
+    const deck = await core.getCuratedDeck("hop-hanh");
+    expect(deck?.words.map((w) => w.key)).toEqual([
+      "agenda",
+      "deadline",
+      "minutes",
+    ]);
+  });
 });

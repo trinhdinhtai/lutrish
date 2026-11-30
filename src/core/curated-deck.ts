@@ -33,6 +33,11 @@ export type CuratedDeck = Omit<CuratedDeckSummary, "wordCount"> & {
   words: CuratedWord[];
 };
 
+/** Whether `row` already holds every value in `fields`. */
+function sameFields(row: Record<string, unknown>, fields: Record<string, unknown>) {
+  return Object.entries(fields).every(([name, value]) => row[name] === value);
+}
+
 export function curatedDecks({ db, clock }: CoreDeps) {
   return {
     /** Creates or updates Curated Decks and their Words from deck files. */
@@ -44,27 +49,64 @@ export function curatedDecks({ db, clock }: CoreDeps) {
 
       await db.transaction(async (tx) => {
         for (const input of decks) {
-          const [deck] = await tx
-            .insert(schema.deck)
-            .values({
-              kind: "curated",
-              slug: input.slug,
-              title: input.title,
-              description: input.description,
-              createdAt: now,
-              updatedAt: now,
-            })
-            .returning();
+          const deckFields = {
+            title: input.title,
+            description: input.description,
+          };
+          let [deck] = await tx
+            .select()
+            .from(schema.deck)
+            .where(
+              and(
+                eq(schema.deck.kind, "curated"),
+                eq(schema.deck.slug, input.slug),
+              ),
+            );
+          if (!deck) {
+            [deck] = await tx
+              .insert(schema.deck)
+              .values({
+                kind: "curated",
+                slug: input.slug,
+                ...deckFields,
+                createdAt: now,
+                updatedAt: now,
+              })
+              .returning();
+          } else if (!sameFields(deck, deckFields)) {
+            await tx
+              .update(schema.deck)
+              .set({ ...deckFields, updatedAt: now })
+              .where(eq(schema.deck.id, deck.id));
+          }
 
-          await tx.insert(schema.word).values(
-            input.words.map((w, position) => ({
-              ...w,
-              deckId: deck.id,
-              position,
-              createdAt: now,
-              updatedAt: now,
-            })),
+          const existing = new Map(
+            (
+              await tx
+                .select()
+                .from(schema.word)
+                .where(eq(schema.word.deckId, deck.id))
+            ).map((w) => [w.key, w]),
           );
+
+          for (const [position, { key, ...content }] of input.words.entries()) {
+            const fields = { ...content, position };
+            const current = existing.get(key);
+            if (!current) {
+              await tx.insert(schema.word).values({
+                deckId: deck.id,
+                key,
+                ...fields,
+                createdAt: now,
+                updatedAt: now,
+              });
+            } else if (!sameFields(current, fields)) {
+              await tx
+                .update(schema.word)
+                .set({ ...fields, updatedAt: now })
+                .where(eq(schema.word.id, current.id));
+            }
+          }
         }
       });
     },
