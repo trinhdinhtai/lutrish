@@ -92,6 +92,13 @@
       "when": 1796039231227,
       "tag": "0012_translation_preferences",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796039296777,
+      "tag": "0013_translation_attempt",
+      "breakpoints": true
     }
   ]
 }

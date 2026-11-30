@@ -322,3 +322,61 @@ export const acceptedTranslation = pgTable(
   },
   (t) => [index("accepted_translation_sentence_id_idx").on(t.sentenceId)],
 );
+
+/**
+ * One go of a Learner at translating a Passage in one direction: the
+ * session their tries count in. Redoing the Passage starts a new run; the
+ * latest run is the Learner's progress.
+ */
+export const passageRun = pgTable(
+  "passage_run",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    passageId: uuid("passage_id")
+      .notNull()
+      .references(() => passage.id, { onDelete: "cascade" }),
+    direction: text("direction", { enum: ["en-vi", "vi-en"] }).notNull(),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    index("passage_run_learner_id_passage_id_idx").on(
+      t.learnerId,
+      t.passageId,
+      t.direction,
+    ),
+  ],
+);
+
+/**
+ * One translation a Learner submitted for a Sentence, with how it was
+ * graded: `match` when it matched an Accepted Translation, `self` when the
+ * Learner compares it with the answers themselves.
+ */
+export const translationAttempt = pgTable(
+  "translation_attempt",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    sentenceId: uuid("sentence_id")
+      .notNull()
+      .references(() => sentence.id, { onDelete: "cascade" }),
+    direction: text("direction", { enum: ["en-vi", "vi-en"] }).notNull(),
+    /** The Passage run it was tried in. */
+    runId: uuid("run_id").references(() => passageRun.id, {
+      onDelete: "cascade",
+    }),
+    text: text("text").notNull(),
+    /** Đúng, Gần đúng or Sai; none when the Learner compares themselves. */
+    grade: text("grade", { enum: ["correct", "close", "wrong"] }),
+    method: text("method", { enum: ["match", "ai", "self"] }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [index("translation_attempt_run_id_idx").on(t.runId)],
+);

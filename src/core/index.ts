@@ -108,8 +108,13 @@ export type {
 } from "./passage";
 export type { Progress } from "./progress";
 export type { Topic } from "./topic";
-export { DIRECTIONS } from "./translation";
-export type { Direction, TranslationPreferences } from "./translation";
+export { DIRECTIONS, MAX_ATTEMPTS, SentenceDoneError } from "./translation";
+export type {
+  Direction,
+  SentenceToTranslate,
+  TranslationPreferences,
+  TranslationResult,
+} from "./translation";
 export type {
   CuratedDeck,
   CuratedDeckSummary,

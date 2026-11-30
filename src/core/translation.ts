@@ -1,8 +1,8 @@
-import { eq } from "drizzle-orm";
+import { and, asc, desc, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 import { getLearner } from "./daily-review";
-import type { Level } from "./passage";
+import { tidy, type Level } from "./passage";
 
 export const DIRECTIONS = ["en-vi", "vi-en"] as const;
 
@@ -12,12 +12,41 @@ export type Direction = (typeof DIRECTIONS)[number];
 /** The direction and level a Learner practises translating with. */
 export type TranslationPreferences = { direction: Direction; level: Level };
 
+/** How many times a Learner may try a Sentence in one run. */
+export const MAX_ATTEMPTS = 3;
+
+/** A Sentence of a published Passage, to be translated one way. */
+export type SentenceToTranslate = {
+  passageId: string;
+  position: number;
+  direction: Direction;
+};
+
+/** How a submitted translation went. */
+export type TranslationResult = {
+  /** Đúng, or null when the Learner compares it with the answers themselves. */
+  grade: "correct" | null;
+  attemptsLeft: number;
+  /** Whether the Sentence is finished: graded Đúng or out of tries. */
+  done: boolean;
+  /** The Sentence's answers, once it is done; empty before. */
+  acceptedTranslations: string[];
+};
+
+/** Thrown when a Learner submits again for a Sentence already finished. */
+export class SentenceDoneError extends Error {
+  constructor() {
+    super("This Sentence is already done in this run");
+    this.name = "SentenceDoneError";
+  }
+}
+
 const DEFAULT_PREFERENCES: TranslationPreferences = {
   direction: "en-vi",
   level: "A2",
 };
 
-export function translations({ db }: CoreDeps) {
+export function translations({ db, clock }: CoreDeps) {
   return {
     /**
      * The direction and level the Learner last chose, or Anh → Việt at A2
@@ -43,5 +72,169 @@ export function translations({ db }: CoreDeps) {
         .set({ translationDirection: direction, translationLevel: level })
         .where(eq(schema.learner.id, learnerId));
     },
+
+    /**
+     * Grades the Learner's translation of a Sentence in their current run
+     * of its Passage, starting a run when they have none. It is Đúng when
+     * it matches an accepted answer of that Sentence in that direction,
+     * ignoring case, runs of spaces and final punctuation. Every try is
+     * kept. Throws SentenceDoneError once the Sentence is done in the run.
+     */
+    async submitTranslation(
+      learnerId: string,
+      { passageId, position, direction }: SentenceToTranslate,
+      text: string,
+    ): Promise<TranslationResult> {
+      const translation = tidy(text);
+      if (!translation) throw new Error("A translation cannot be empty");
+
+      return db.transaction(async (tx) => {
+        // Locked so tries submitted at once count one after the other.
+        await tx
+          .select({ id: schema.learner.id })
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        const sentenceId = await publishedSentenceId(tx, passageId, position);
+        const now = clock.now();
+        const runId =
+          (await latestRunId(tx, learnerId, passageId, direction)) ??
+          (await startRun(tx, learnerId, passageId, direction, now));
+
+        const earlier = await tx
+          .select({ grade: schema.translationAttempt.grade })
+          .from(schema.translationAttempt)
+          .where(
+            and(
+              eq(schema.translationAttempt.runId, runId),
+              eq(schema.translationAttempt.sentenceId, sentenceId),
+            ),
+          );
+        if (isDone(earlier)) throw new SentenceDoneError();
+
+        const answers = await acceptedTexts(tx, sentenceId, direction);
+        const matched = answers.some(
+          (answer) => comparable(answer) === comparable(translation),
+        );
+        await tx.insert(schema.translationAttempt).values({
+          learnerId,
+          sentenceId,
+          direction,
+          runId,
+          text: translation,
+          grade: matched ? "correct" : null,
+          method: matched ? "match" : "self",
+          createdAt: now,
+        });
+
+        const attemptsLeft = MAX_ATTEMPTS - earlier.length - 1;
+        const done = matched || attemptsLeft === 0;
+        return {
+          grade: matched ? "correct" : null,
+          attemptsLeft,
+          done,
+          acceptedTranslations: done ? answers : [],
+        };
+      });
+    },
   };
+}
+
+/**
+ * `text` as translations are compared: lower case, runs of spaces
+ * collapsed, and without punctuation at the end.
+ */
+function comparable(text: string): string {
+  return tidy(text)
+    .toLowerCase()
+    .replace(/[\s\p{P}]+$/u, "");
+}
+
+/** Whether a Sentence tried these times in a run is done. */
+function isDone(attempts: { grade: string | null }[]): boolean {
+  return (
+    attempts.length >= MAX_ATTEMPTS ||
+    attempts.some((a) => a.grade === "correct")
+  );
+}
+
+/** The id of the Sentence at `position` of a published Passage. */
+async function publishedSentenceId(
+  db: Db,
+  passageId: string,
+  position: number,
+): Promise<string> {
+  const [row] = await db
+    .select({ id: schema.sentence.id })
+    .from(schema.sentence)
+    .innerJoin(schema.passage, eq(schema.passage.id, schema.sentence.passageId))
+    .where(
+      and(
+        eq(schema.sentence.passageId, passageId),
+        eq(schema.sentence.position, position),
+        eq(schema.passage.state, "published"),
+      ),
+    );
+  if (!row) {
+    throw new Error(
+      `No published Sentence ${position} in Passage "${passageId}"`,
+    );
+  }
+  return row.id;
+}
+
+/** The accepted answers of a Sentence in one direction, oldest first. */
+async function acceptedTexts(
+  db: Db,
+  sentenceId: string,
+  direction: Direction,
+): Promise<string[]> {
+  const rows = await db
+    .select({ text: schema.acceptedTranslation.text })
+    .from(schema.acceptedTranslation)
+    .where(
+      and(
+        eq(schema.acceptedTranslation.sentenceId, sentenceId),
+        eq(schema.acceptedTranslation.direction, direction),
+        eq(schema.acceptedTranslation.state, "accepted"),
+      ),
+    )
+    .orderBy(asc(schema.acceptedTranslation.createdAt));
+  return rows.map((r) => r.text);
+}
+
+/** The Learner's latest run of a Passage in one direction, if any. */
+async function latestRunId(
+  db: Db,
+  learnerId: string,
+  passageId: string,
+  direction: Direction,
+): Promise<string | null> {
+  const [run] = await db
+    .select({ id: schema.passageRun.id })
+    .from(schema.passageRun)
+    .where(
+      and(
+        eq(schema.passageRun.learnerId, learnerId),
+        eq(schema.passageRun.passageId, passageId),
+        eq(schema.passageRun.direction, direction),
+      ),
+    )
+    .orderBy(desc(schema.passageRun.seq))
+    .limit(1);
+  return run?.id ?? null;
+}
+
+async function startRun(
+  db: Db,
+  learnerId: string,
+  passageId: string,
+  direction: Direction,
+  startedAt: Date,
+): Promise<string> {
+  const [run] = await db
+    .insert(schema.passageRun)
+    .values({ learnerId, passageId, direction, startedAt })
+    .returning({ id: schema.passageRun.id });
+  return run.id;
 }
