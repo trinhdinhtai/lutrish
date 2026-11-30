@@ -119,3 +119,21 @@ export const word = pgTable(
   },
   (t) => [unique("word_deck_id_key_unique").on(t.deckId, t.key)],
 );
+
+/** A Learner studying a Deck. */
+export const enrollment = pgTable(
+  "enrollment",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    deckId: uuid("deck_id")
+      .notNull()
+      .references(() => deck.id, { onDelete: "cascade" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    unique("enrollment_learner_id_deck_id_unique").on(t.learnerId, t.deckId),
+  ],
+);
