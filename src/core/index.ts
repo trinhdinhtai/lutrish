@@ -53,6 +53,7 @@ export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
+export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
 export { RATINGS } from "./daily-review";
 export type {
