@@ -65,6 +65,8 @@ export type {
   ReviewWord,
 } from "./daily-review";
 export type { EnrollmentSummary } from "./enrollment";
+export { LENGTHS, LEVELS } from "./passage";
+export type { Length, Level, Passage, PassageState } from "./passage";
 export type { Progress } from "./progress";
 export type { Topic } from "./topic";
 export type {

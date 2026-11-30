@@ -2,6 +2,7 @@ import { eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { curatedDeckEditing, curatedDecks } from "./curated-deck";
+import { passageEditing } from "./passage";
 import { topicEditing, topics } from "./topic";
 
 /** Thrown when someone who is not an Operator asks for an Operator action. */
@@ -37,6 +38,7 @@ export function operators(deps: CoreDeps) {
         listTopics,
         ...curatedDeckEditing(deps),
         ...topicEditing(deps),
+        ...passageEditing(deps),
       };
     },
   };

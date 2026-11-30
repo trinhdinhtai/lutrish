@@ -250,3 +250,67 @@ export const studiedDay = pgTable(
   },
   (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
 );
+
+/**
+ * A Passage: an English text with its Vietnamese translation, as Sentence
+ * pairs. Learners only ever see published Passages.
+ */
+export const passage = pgTable(
+  "passage",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    level: text("level", {
+      enum: ["A1", "A2", "B1", "B2", "C1", "C2"],
+    }).notNull(),
+    length: text("length", { enum: ["short", "medium", "long"] }).notNull(),
+    topicId: uuid("topic_id")
+      .notNull()
+      .references(() => topic.id),
+    state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
+    source: text("source", { enum: ["ai", "operator"] }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+    publishedAt: timestamp("published_at", { withTimezone: true }),
+  },
+  (t) => [index("passage_state_idx").on(t.state)],
+);
+
+/**
+ * A Sentence: the English and Vietnamese pieces at one position of a
+ * Passage. While the Passage is a draft, either side may be missing (the
+ * sides have different counts) and rows are rewritten freely; once it is
+ * published, (Passage, position) is the Sentence's fixed identity.
+ */
+export const sentence = pgTable(
+  "sentence",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    passageId: uuid("passage_id")
+      .notNull()
+      .references(() => passage.id, { onDelete: "cascade" }),
+    position: integer("position").notNull(),
+    english: text("english"),
+    vietnamese: text("vietnamese"),
+  },
+  (t) => [
+    unique("sentence_passage_id_position_unique").on(t.passageId, t.position),
+  ],
+);
+
+/** A translation of a Sentence accepted for one direction of practice. */
+export const acceptedTranslation = pgTable(
+  "accepted_translation",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    sentenceId: uuid("sentence_id")
+      .notNull()
+      .references(() => sentence.id, { onDelete: "cascade" }),
+    direction: text("direction", { enum: ["en-vi", "vi-en"] }).notNull(),
+    text: text("text").notNull(),
+    source: text("source", { enum: ["passage", "learner"] }).notNull(),
+    state: text("state", {
+      enum: ["accepted", "pending", "hidden"],
+    }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [index("accepted_translation_sentence_id_idx").on(t.sentenceId)],
+);
