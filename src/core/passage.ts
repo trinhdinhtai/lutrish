@@ -10,6 +10,9 @@ export type Level = (typeof LEVELS)[number];
 export type Length = (typeof LENGTHS)[number];
 export type PassageState = "draft" | "published" | "hidden";
 
+/** How a Passage is filed. */
+export type PassageDetails = { level: Level; length: Length; topicId: string };
+
 /** A Passage with both sides, Sentence by Sentence. */
 export type Passage = {
   id: string;
@@ -29,7 +32,7 @@ function splitSentences(text: string): string[] {
   return text
     .normalize("NFC")
     .split(/\n+|(?<=[.!?…])\s+/)
-    .map((piece) => piece.trim().replace(/\s+/g, " "))
+    .map(tidy)
     .filter(Boolean);
 }
 
@@ -48,13 +51,9 @@ export function passageEditing({ db, clock }: CoreDeps) {
      * Creates a draft Passage from an English and a Vietnamese text, each
      * split into Sentences. Returns its id.
      */
-    async createPassage(input: {
-      level: Level;
-      length: Length;
-      topicId: string;
-      english: string;
-      vietnamese: string;
-    }): Promise<string> {
+    async createPassage(
+      input: PassageDetails & { english: string; vietnamese: string },
+    ): Promise<string> {
       await requireTopic(db, input.topicId);
       return db.transaction(async (tx) => {
         const [created] = await tx
@@ -73,6 +72,81 @@ export function passageEditing({ db, clock }: CoreDeps) {
           vietnamese: splitSentences(input.vietnamese),
         });
         return created.id;
+      });
+    },
+
+    /**
+     * Replaces the text of the Sentence at `position` on one side of a
+     * draft. An empty text is kept: it only stops the draft being published.
+     */
+    async editDraftSentence(
+      id: string,
+      side: Side,
+      position: number,
+      text: string,
+    ): Promise<void> {
+      await changeDraftSide(db, id, side, (sentences) => {
+        requirePosition(sentences, position);
+        sentences[position] = tidy(text);
+      });
+    },
+
+    /**
+     * Joins the Sentence at `position` on one side of a draft with the one
+     * after it, so that side has one Sentence fewer.
+     */
+    async mergeDraftSentences(
+      id: string,
+      side: Side,
+      position: number,
+    ): Promise<void> {
+      await changeDraftSide(db, id, side, (sentences) => {
+        requirePosition(sentences, position);
+        requirePosition(sentences, position + 1);
+        const [first, second] = sentences.slice(position, position + 2);
+        sentences.splice(position, 2, tidy(`${first} ${second}`));
+      });
+    },
+
+    /**
+     * Cuts the Sentence at `position` on one side of a draft in two, at
+     * character `at` of its text, so that side has one Sentence more.
+     * Throws when either piece would have no text.
+     */
+    async splitDraftSentence(
+      id: string,
+      side: Side,
+      position: number,
+      at: number,
+    ): Promise<void> {
+      await changeDraftSide(db, id, side, (sentences) => {
+        requirePosition(sentences, position);
+        const text = sentences[position];
+        const before = tidy(text.slice(0, at));
+        const after = tidy(text.slice(at));
+        if (!Number.isInteger(at) || at <= 0 || !before || !after) {
+          throw new Error(`Cannot split the Sentence at ${at}`);
+        }
+        sentences.splice(position, 1, before, after);
+      });
+    },
+
+    /** Files the draft `id` under another level, length or Topic. */
+    async setDraftPassageDetails(
+      id: string,
+      details: PassageDetails,
+    ): Promise<void> {
+      await requireTopic(db, details.topicId);
+      await db.transaction(async (tx) => {
+        await requireDraft(tx, id);
+        await tx
+          .update(schema.passage)
+          .set({
+            level: details.level,
+            length: details.length,
+            topicId: details.topicId,
+          })
+          .where(eq(schema.passage.id, id));
       });
     },
 
@@ -102,7 +176,56 @@ export function passageEditing({ db, clock }: CoreDeps) {
   };
 }
 
-type Sides = { english: string[]; vietnamese: string[] };
+export type Side = "english" | "vietnamese";
+
+type Sides = Record<Side, string[]>;
+
+/** Thrown when a change only a draft allows is asked of a published Passage. */
+export class PassageNotDraftError extends Error {
+  constructor() {
+    super("Only a draft Passage can be changed this way");
+    this.name = "PassageNotDraftError";
+  }
+}
+
+function tidy(text: string): string {
+  return text.normalize("NFC").trim().replace(/\s+/g, " ");
+}
+
+function requirePosition(sentences: string[], position: number) {
+  if (!Number.isInteger(position) || !(position in sentences)) {
+    throw new Error(`No Sentence at position ${position}`);
+  }
+}
+
+/**
+ * Throws unless `id` is a draft. Call it in a transaction: it locks the
+ * Passage so it cannot be published while the draft is being changed.
+ */
+async function requireDraft(db: Db, id: string): Promise<void> {
+  const [row] = await db
+    .select({ state: schema.passage.state })
+    .from(schema.passage)
+    .where(eq(schema.passage.id, id))
+    .for("update");
+  if (!row) throw new Error(`No Passage "${id}"`);
+  if (row.state !== "draft") throw new PassageNotDraftError();
+}
+
+/** Applies `change` to one side of the draft `id` and saves both sides. */
+async function changeDraftSide(
+  db: Db,
+  id: string,
+  side: Side,
+  change: (sentences: string[]) => void,
+) {
+  await db.transaction(async (tx) => {
+    await requireDraft(tx, id);
+    const sides = await readSides(tx, id);
+    change(sides[side]);
+    await writeSides(tx, id, sides);
+  });
+}
 
 async function readSides(db: Db, passageId: string): Promise<Sides> {
   const rows = await db

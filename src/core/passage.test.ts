@@ -51,6 +51,100 @@ describe("Passage", () => {
     ).rejects.toThrow(`No Topic "${missing}"`);
   });
 
+  it("lets an Operator fix the text of a draft's Sentence on one side", async () => {
+    const { operator, id } = await withDraft({
+      english: "Hello. See you.",
+      vietnamese: "Xin chao. Hẹn gặp lại.",
+    });
+
+    await operator.editDraftSentence(id, "vietnamese", 0, "  Xin chào. ");
+
+    expect(await operator.getPassage(id)).toMatchObject({
+      english: ["Hello.", "See you."],
+      vietnamese: ["Xin chào.", "Hẹn gặp lại."],
+    });
+  });
+
+  it("lets an Operator merge two neighbouring Sentences on one side", async () => {
+    const { operator, id } = await withDraft({
+      english: "Send the report today, please.",
+      vietnamese: "Hãy gửi báo cáo. Ngay hôm nay nhé.",
+    });
+
+    await operator.mergeDraftSentences(id, "vietnamese", 0);
+
+    expect(await operator.getPassage(id)).toMatchObject({
+      english: ["Send the report today, please."],
+      vietnamese: ["Hãy gửi báo cáo. Ngay hôm nay nhé."],
+    });
+  });
+
+  it("refuses to merge the last Sentence of a side with nothing after it", async () => {
+    const { operator, id } = await withDraft({
+      english: "One. Two.",
+      vietnamese: "Một. Hai.",
+    });
+
+    await expect(operator.mergeDraftSentences(id, "english", 1)).rejects.toThrow(
+      "No Sentence at position 2",
+    );
+  });
+
+  it("lets an Operator split a Sentence in two on one side", async () => {
+    const { operator, id } = await withDraft({
+      english: "Check the numbers and send them back.",
+      vietnamese: "Kiểm tra số liệu. Rồi gửi lại.",
+    });
+    const english = "Check the numbers and send them back.";
+
+    await operator.splitDraftSentence(
+      id,
+      "english",
+      0,
+      english.indexOf("and send"),
+    );
+
+    expect(await operator.getPassage(id)).toMatchObject({
+      english: ["Check the numbers", "and send them back."],
+      vietnamese: ["Kiểm tra số liệu.", "Rồi gửi lại."],
+    });
+  });
+
+  it.each([0, 5, -1, 1.5])(
+    "refuses to split the Sentence \"Done.\" at %j",
+    async (at) => {
+      const { operator, id } = await withDraft({
+        english: "Done.",
+        vietnamese: "Xong.",
+      });
+
+      await expect(
+        operator.splitDraftSentence(id, "english", 0, at),
+      ).rejects.toThrow("Cannot split");
+      expect(await operator.getPassage(id)).toMatchObject({ english: ["Done."] });
+    },
+  );
+
+  it("lets an Operator change a draft's level, length and Topic", async () => {
+    const { core, operator, id } = await withDraft({
+      english: "Hello.",
+      vietnamese: "Xin chào.",
+    });
+    const software = await topicNamed(core, "IT & Phần mềm");
+
+    await operator.setDraftPassageDetails(id, {
+      level: "C1",
+      length: "long",
+      topicId: software.id,
+    });
+
+    expect(await operator.getPassage(id)).toMatchObject({
+      level: "C1",
+      length: "long",
+      topic: software,
+    });
+  });
+
   it("gives a Learner no way to create a Passage", async () => {
     const { core, signUp } = await createTestCore({ now });
     const userId = await signUp("lan@example.com");
@@ -64,6 +158,18 @@ async function topicNamed(core: Core, name: string) {
   const topic = (await core.listTopics()).find((t) => t.name === name);
   if (!topic) throw new Error(`No Topic named ${name}`);
   return topic;
+}
+
+async function withDraft(texts: { english: string; vietnamese: string }) {
+  const test = await withOperator();
+  const topic = await topicNamed(test.core, "Văn phòng");
+  const id = await test.operator.createPassage({
+    level: "A2",
+    length: "short",
+    topicId: topic.id,
+    ...texts,
+  });
+  return { ...test, id };
 }
 
 async function withOperator() {
