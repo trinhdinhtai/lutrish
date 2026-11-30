@@ -3,6 +3,8 @@ import { Suspense } from "react";
 import { Brand } from "@/components/brand";
 import { requireOperator } from "@/server/session";
 import { SignOutButton } from "@/components/sign-out-button";
+import { CreateTopicForm } from "./create-topic-form";
+import { DeckTopicSelect } from "./deck-topic-select";
 
 export const metadata: Metadata = {
   title: "Quản lý nội dung · Lutrish",
@@ -30,13 +32,25 @@ export default function OperatorPage() {
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <CuratedDeckTable />
       </Suspense>
+      <section className="flex flex-col gap-2">
+        <h2 className="text-xl font-semibold tracking-tight">Topic</h2>
+        <p className="text-muted-foreground">
+          Danh sách chủ đề dùng chung cho Curated Deck và Passage.
+        </p>
+      </section>
+      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+        <TopicList />
+      </Suspense>
     </main>
   );
 }
 
 async function CuratedDeckTable() {
   const operator = await requireOperator();
-  const decks = await operator.listCuratedDecks();
+  const [decks, topics] = await Promise.all([
+    operator.listCuratedDecks(),
+    operator.listTopics(),
+  ]);
 
   if (decks.length === 0) {
     return <p className="text-muted-foreground">Chưa có Curated Deck nào.</p>;
@@ -50,6 +64,9 @@ async function CuratedDeckTable() {
             <th scope="col" className="px-4 py-3 font-medium">
               Tiêu đề
             </th>
+            <th scope="col" className="px-4 py-3 font-medium">
+              Topic
+            </th>
             <th scope="col" className="px-4 py-3 text-right font-medium">
               Số từ
             </th>
@@ -62,6 +79,14 @@ async function CuratedDeckTable() {
                 <div className="font-medium">{deck.title}</div>
                 <div className="text-muted-foreground">{deck.description}</div>
               </td>
+              <td className="px-4 py-3">
+                <DeckTopicSelect
+                  slug={deck.slug}
+                  deckTitle={deck.title}
+                  topicId={deck.topic?.id ?? null}
+                  topics={topics}
+                />
+              </td>
               <td className="px-4 py-3 text-right tabular-nums">
                 {deck.wordCount}
               </td>
@@ -69,6 +94,27 @@ async function CuratedDeckTable() {
           ))}
         </tbody>
       </table>
+    </div>
+  );
+}
+
+async function TopicList() {
+  const operator = await requireOperator();
+  const topics = await operator.listTopics();
+
+  return (
+    <div className="flex flex-col gap-4">
+      <ul className="flex flex-wrap gap-2">
+        {topics.map((topic) => (
+          <li
+            key={topic.id}
+            className="rounded-md bg-muted px-2.5 py-1 text-sm"
+          >
+            {topic.name}
+          </li>
+        ))}
+      </ul>
+      <CreateTopicForm />
     </div>
   );
 }
