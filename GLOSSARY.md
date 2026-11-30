@@ -44,8 +44,8 @@ Phiên học mỗi ngày gồm các Card đến hạn và các Word mới trong 
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner hoặc đã ôn hết Card đến hạn, hoặc đã ôn ít nhất 10 Card — điều kiện nào đến trước.
+Một ngày (theo múi giờ của Learner) mà Learner hoặc đã ôn ít nhất 10 lượt Card, hoặc đã ôn ít nhất 1 lượt và không còn Card đến hạn — điều kiện nào đến trước. Ngày không có lượt ôn nào không phải Studied Day, kể cả khi không có Card đến hạn.
 
 ## Streak (Chuỗi ngày học)
 
-Số Studied Day liên tiếp tính đến hôm nay.
+Số Studied Day liên tiếp kết thúc ở hôm nay, hoặc ở hôm qua nếu hôm nay chưa phải Studied Day — Streak không mất giữa ngày khi Learner chưa kịp học.

@@ -2,6 +2,7 @@ import { and, asc, eq, gte, isNull, lt, max, notExists } from "drizzle-orm";
 import { DefaultScheduler, Rating as FsrsRating } from "ts-fsrs";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
+import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
 
 /** A Learner's self-assessments after flipping a Card: Quên / Khó / Được / Dễ. */
@@ -109,7 +110,7 @@ function reviveState(json: unknown): FsrsState {
   };
 }
 
-async function getLearner(db: Db, learnerId: string) {
+export async function getLearner(db: Db, learnerId: string) {
   const [learner] = await db
     .select()
     .from(schema.learner)
@@ -151,6 +152,53 @@ function reviewItem(
       exampleTranslation: row.exampleTranslation,
     },
   };
+}
+
+/**
+ * The Learner's Cards due today from Enrollments that are not paused,
+ * soonest first: Cards in review are due for the whole day, Cards in
+ * learning or relearning steps once their step is up (`dueNow`) and ahead
+ * of time otherwise (`later`).
+ */
+async function dueCardsToday(q: Db, learner: Learner, now: Date) {
+  const cards = await q
+    .select({
+      wordId: schema.word.id,
+      ...wordFields,
+      scheduleStatus: schema.card.scheduleStatus,
+      dueAt: schema.card.dueAt,
+    })
+    .from(schema.card)
+    .innerJoin(schema.word, eq(schema.word.id, schema.card.wordId))
+    .innerJoin(
+      schema.enrollment,
+      and(
+        eq(schema.enrollment.deckId, schema.word.deckId),
+        eq(schema.enrollment.learnerId, learner.id),
+        isNull(schema.enrollment.pausedAt),
+      ),
+    )
+    .where(
+      and(
+        eq(schema.card.learnerId, learner.id),
+        isNull(schema.word.retiredAt),
+        lt(schema.card.dueAt, startOfNextDay(now, learner.timezone)),
+      ),
+    )
+    .orderBy(asc(schema.card.dueAt), asc(schema.card.seq));
+
+  const isDueNow = (c: (typeof cards)[number]) =>
+    c.scheduleStatus === "review" || c.dueAt <= now;
+  return {
+    dueNow: cards.filter(isDueNow),
+    later: cards.filter((c) => !isDueNow(c)),
+  };
+}
+
+/** How many of the Learner's Cards are still due today. */
+export async function dueCountToday(q: Db, learner: Learner, now: Date) {
+  const { dueNow, later } = await dueCardsToday(q, learner, now);
+  return dueNow.length + later.length;
 }
 
 export function dailyReviews({ db, clock }: CoreDeps) {
@@ -236,47 +284,6 @@ export function dailyReviews({ db, clock }: CoreDeps) {
       next.lastTurn = turn++;
     }
     return picked;
-  }
-
-  /**
-   * The Learner's Cards due today from Enrollments that are not paused,
-   * soonest first: Cards in review are due for the whole day, Cards in
-   * learning or relearning steps once their step is up (`dueNow`) and ahead
-   * of time otherwise (`later`).
-   */
-  async function dueCardsToday(q: Db, learner: Learner, now: Date) {
-    const cards = await q
-      .select({
-        wordId: schema.word.id,
-        ...wordFields,
-        scheduleStatus: schema.card.scheduleStatus,
-        dueAt: schema.card.dueAt,
-      })
-      .from(schema.card)
-      .innerJoin(schema.word, eq(schema.word.id, schema.card.wordId))
-      .innerJoin(
-        schema.enrollment,
-        and(
-          eq(schema.enrollment.deckId, schema.word.deckId),
-          eq(schema.enrollment.learnerId, learner.id),
-          isNull(schema.enrollment.pausedAt),
-        ),
-      )
-      .where(
-        and(
-          eq(schema.card.learnerId, learner.id),
-          isNull(schema.word.retiredAt),
-          lt(schema.card.dueAt, startOfNextDay(now, learner.timezone)),
-        ),
-      )
-      .orderBy(asc(schema.card.dueAt), asc(schema.card.seq));
-
-    const isDueNow = (c: (typeof cards)[number]) =>
-      c.scheduleStatus === "review" || c.dueAt <= now;
-    return {
-      dueNow: cards.filter(isDueNow),
-      later: cards.filter((c) => !isDueNow(c)),
-    };
   }
 
   /** The Learner's undoable Rating, if they made it today. */
@@ -404,6 +411,10 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           .update(schema.learner)
           .set({ undoableReviewLogId: log.id })
           .where(eq(schema.learner.id, learnerId));
+        await recordStudiedDay(tx, learner, now, {
+          reviewLogId: log.id,
+          dueCount: await dueCountToday(tx, learner, now),
+        });
       });
     },
 
@@ -441,6 +452,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           await tx.update(schema.card).set(before).where(eq(schema.card.id, last.cardId));
           await tx.delete(schema.reviewLog).where(eq(schema.reviewLog.id, last.id));
         }
+        // A Studied Day made by this Rating goes with it.
         return true;
       });
     },

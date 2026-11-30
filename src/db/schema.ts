@@ -2,11 +2,13 @@ import {
   type AnyPgColumn,
   bigint,
   boolean,
+  date,
   doublePrecision,
   index,
   integer,
   jsonb,
   pgTable,
+  primaryKey,
   text,
   timestamp,
   unique,
@@ -205,4 +207,23 @@ export const reviewLog = pgTable(
     after: jsonb("after").notNull(),
   },
   (t) => [index("review_log_card_id_idx").on(t.cardId)],
+);
+
+/**
+ * A Studied Day of a Learner: a date in their timezone on which they rated
+ * enough Cards, or rated at least one and had no Card left due. It keeps the
+ * Rating that made it one, so undoing that Rating takes the day back.
+ */
+export const studiedDay = pgTable(
+  "studied_day",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    reviewLogId: uuid("review_log_id")
+      .notNull()
+      .references(() => reviewLog.id, { onDelete: "cascade" }),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.day] })],
 );
