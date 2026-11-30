@@ -6,11 +6,19 @@ Ngôn ngữ chung của Lutrish — ứng dụng học từ vựng tiếng Anh c
 
 Người dùng có tài khoản, học từ vựng trong ứng dụng. Đối tượng chính: người Việt đi làm, trình độ A2–B1.
 
+_Tránh_: người dùng, user.
+
+## Operator (Người vận hành)
+
+Người soạn, duyệt và đăng nội dung dùng chung (**Curated Deck**, **Passage**) cho mọi **Learner**.
+
+_Tránh_: admin.
+
 ## Deck (Bộ từ)
 
 Một tập hợp Word được học cùng nhau.
 
-- **Curated Deck** — bộ từ theo chủ đề do Lutrish biên soạn sẵn.
+- **Curated Deck** — bộ từ theo chủ đề do **Operator** soạn và đăng, dùng chung cho mọi Learner. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì Learner mới không đăng ký được, còn Learner đang học vẫn học tiếp.
 - **Personal Deck** — bộ từ do Learner tự tạo và tự thêm từ. Một Learner có thể có nhiều Personal Deck.
 
 ## Enrollment (Đăng ký học)
@@ -21,7 +29,7 @@ Việc một Learner đang học một Deck. Enrollment có thể **tạm dừng
 
 Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm phiên âm IPA, câu ví dụ và audio phát âm. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
 
-- **Curated Word** — Word trong Curated Deck, dùng chung, Learner chỉ đọc.
+- **Curated Word** — Word trong Curated Deck, dùng chung, Learner chỉ đọc. Gỡ một Curated Word khỏi Deck là **retire** nó: Word không còn được học nữa nhưng lịch sử ôn vẫn giữ.
 - **Personal Word** — Word do một Learner tự thêm, riêng tư và chỉ Learner đó sửa được. Hai Learner cùng thêm một từ là hai Personal Word khác nhau.
 
 ## Card (Thẻ)
@@ -29,6 +37,12 @@ Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại 
 Thẻ ôn tập riêng của một Learner cho một Word, theo một chiều hỏi. Card mang lịch ôn và độ nhớ của Learner đó. Hiện chỉ có chiều **nhận diện**: thấy từ tiếng Anh, nhớ nghĩa tiếng Việt.
 
 _Tránh_: dùng "từ" khi ý là Card — "từ đến hạn" thực chất là Card đến hạn.
+
+## Word đã học
+
+**Word** đã được đưa vào học, tức đã thành **Card** của Learner.
+
+_Tránh_: từ đã thuộc, từ đã giới thiệu.
 
 ## New Word Limit (Giới hạn từ mới)
 
@@ -44,8 +58,29 @@ Phiên học mỗi ngày gồm các Card đến hạn và các Word mới trong 
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner hoặc đã ôn ít nhất 10 lượt Card, hoặc đã ôn ít nhất 1 lượt và không còn Card đến hạn — điều kiện nào đến trước. Ngày không có lượt ôn nào không phải Studied Day, kể cả khi không có Card đến hạn.
+Một ngày (theo múi giờ của Learner) mà Learner hoặc đã ôn ít nhất 10 lượt Card, hoặc đã ôn ít nhất 1 lượt và học xong **Daily Review** hôm đó (hết cả Card đến hạn lẫn Word mới) — điều kiện nào đến trước. Ngày không có lượt ôn nào không phải Studied Day. Luyện dịch không tính.
 
 ## Streak (Chuỗi ngày học)
 
 Số Studied Day liên tiếp kết thúc ở hôm nay, hoặc ở hôm qua nếu hôm nay chưa phải Studied Day — Streak không mất giữa ngày khi Learner chưa kịp học.
+
+## Topic (Chủ đề)
+
+Lĩnh vực công việc mà một **Curated Deck** hoặc **Passage** thuộc về, ví dụ Họp hành hay IT & Phần mềm. Danh sách Topic dùng chung và do **Operator** quản lý.
+
+## Passage (Bài đọc)
+
+Một đoạn văn tiếng Anh kèm bản tiếng Việt khớp nhau từng **Sentence**, có cấp độ (A1, A2…), độ dài và **Topic**. Passage do **Operator** đăng thì dùng chung; Passage riêng do một **Learner** tạo chỉ Learner đó thấy, trừ khi họ đề xuất và Operator đăng.
+
+_Tránh_: bài, đoạn văn, bài dịch.
+
+## Sentence (Câu)
+
+Một cặp đoạn tiếng Anh – tiếng Việt ở một vị trí cố định trong **Passage**; là đơn vị để luyện dịch. Một Sentence có thể gồm nhiều câu theo dấu chấm.
+
+## Accepted Translation (Đáp án)
+
+Một bản dịch được chấp nhận của một **Sentence** theo một chiều dịch (Anh → Việt hoặc Việt → Anh): ban đầu là chính đoạn bên kia của Sentence, sau đó có thêm các bản dịch của Learner được AI chấm đúng.
+
+_Tránh_: đáp án mẫu, bản dịch chuẩn.
+
