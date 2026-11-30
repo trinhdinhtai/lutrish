@@ -73,6 +73,7 @@ describe("Daily Review", () => {
       next: {
         wordId: expect.any(String),
         isNew: true,
+        intervals: expect.any(Object),
         word: {
           term: "meeting1",
           partOfSpeech: "n",
@@ -377,6 +378,40 @@ describe("Daily Review", () => {
       dueCount: 1,
       newCount: 1,
       next: { isNew: false, word: { term: "meeting2" } },
+    });
+  });
+
+  describe("interval preview", () => {
+    it("tells how long each Rating of a new Word puts off its next review", async () => {
+      const { core, learner } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+
+      const { next } = await core.dailyReview(learner.id);
+
+      const { again, hard, good, easy } = next!.intervals;
+      expect(again).toBe(60_000);
+      expect(hard).toBeGreaterThan(again);
+      expect(good).toBeGreaterThan(hard);
+      expect(easy).toBeGreaterThanOrEqual(2 * 24 * 60 * 60_000);
+    });
+
+    it("matches when the Card actually comes back after the Rating", async () => {
+      const { core, clock, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("easy");
+      const [{ after }] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+      const reviewAt = minutesLater(after.dueAt, 30);
+      clock.set(reviewAt);
+
+      const { next } = await core.dailyReview(learner.id);
+      await rateNext("good");
+
+      const [, second] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+      expect(next!.intervals.good).toBe(
+        second.after.dueAt.getTime() - reviewAt.getTime(),
+      );
     });
   });
 

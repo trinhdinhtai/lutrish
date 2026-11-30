@@ -24,8 +24,16 @@ export type ReviewWord = {
   exampleTranslation: string;
 };
 
-/** What Daily Review shows next: a Card, or a new Word not yet a Card. */
-export type ReviewItem = { wordId: string; isNew: boolean; word: ReviewWord };
+/**
+ * What Daily Review shows next: a Card, or a new Word not yet a Card, with
+ * how long each Rating would put off its next review, in milliseconds.
+ */
+export type ReviewItem = {
+  wordId: string;
+  isNew: boolean;
+  word: ReviewWord;
+  intervals: Record<Rating, number>;
+};
 
 export type DailyReview = {
   /** Cards still to review today. */
@@ -108,11 +116,30 @@ async function getLearner(db: Db, learnerId: string) {
   return learner;
 }
 
+/** How long each Rating of `card` at `now` would put off its next review. */
+async function previewIntervals(
+  card: FsrsState & { cardId: string },
+  now: Date,
+): Promise<Record<Rating, number>> {
+  const fsrs = await getScheduler();
+  return Object.fromEntries(
+    RATINGS.map((rating) => {
+      const { dueAt } = fsrs.review({ card, grade: fsrsGrades[rating], now }).card;
+      return [rating, dueAt.getTime() - now.getTime()];
+    }),
+  ) as Record<Rating, number>;
+}
+
 /** A row with a Word's fields as the item Daily Review shows. */
-function reviewItem(row: { wordId: string } & ReviewWord, isNew: boolean): ReviewItem {
+function reviewItem(
+  row: { wordId: string } & ReviewWord,
+  isNew: boolean,
+  intervals: Record<Rating, number>,
+): ReviewItem {
   return {
     wordId: row.wordId,
     isNew,
+    intervals,
     word: {
       term: row.term,
       partOfSpeech: row.partOfSpeech,
@@ -255,10 +282,27 @@ export function dailyReviews({ db, clock }: CoreDeps) {
         newWordsToday(db, learner, now),
       ]);
 
+      const nextCard = dueNow[0] ?? (newWords.length === 0 ? later[0] : undefined);
       let next: ReviewItem | null = null;
-      if (dueNow.length > 0) next = reviewItem(dueNow[0], false);
-      else if (newWords.length > 0) next = reviewItem(newWords[0], true);
-      else if (later.length > 0) next = reviewItem(later[0], false);
+      if (nextCard) {
+        const [card] = await db
+          .select()
+          .from(schema.card)
+          .where(
+            and(
+              eq(schema.card.learnerId, learnerId),
+              eq(schema.card.wordId, nextCard.wordId),
+            ),
+          );
+        next = reviewItem(nextCard, false, await previewIntervals({ ...fsrsState(card), cardId: card.id }, now));
+      } else if (newWords.length > 0) {
+        const fsrs = await getScheduler();
+        next = reviewItem(
+          newWords[0],
+          true,
+          await previewIntervals({ ...fsrsState(fsrs.newCard({ now })), cardId: "new" }, now),
+        );
+      }
 
       return {
         dueCount: dueNow.length + later.length,
