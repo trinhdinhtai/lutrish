@@ -43,11 +43,11 @@ async function Greeting() {
       {enrollments.length === 0 ? (
         <div className="flex flex-col items-start gap-4">
           <p className="text-muted-foreground">
-            Chọn một bộ từ để bắt đầu. Mỗi ngày bạn sẽ học tối đa{" "}
+            Chọn một bộ từ của Lutrish để bắt đầu. Mỗi ngày bạn sẽ học tối đa{" "}
             {learner.newWordLimit} từ mới.
           </p>
           <Link href="/learn/decks" className={buttonVariants()}>
-            Chọn bộ từ
+            Xem bộ từ của Lutrish
           </Link>
         </div>
       ) : (
@@ -79,7 +79,7 @@ async function Greeting() {
               href="/learn/decks"
               className={buttonVariants({ variant: "outline", className: "h-11" })}
             >
-              Các bộ từ
+              Bộ từ của Lutrish
             </Link>
             <Link
               href="/learn/progress"
