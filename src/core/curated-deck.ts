@@ -29,6 +29,12 @@ export type CuratedDeckSummary = {
   wordCount: number;
 };
 
+/** How many Decks and Words an import created, updated or retired. */
+export type ImportSummary = {
+  decks: { created: number; updated: number };
+  words: { created: number; updated: number; retired: number };
+};
+
 export type CuratedDeck = Omit<CuratedDeckSummary, "wordCount"> & {
   words: CuratedWord[];
 };
@@ -43,9 +49,13 @@ export function curatedDecks({ db, clock }: CoreDeps) {
     /** Creates or updates Curated Decks and their Words from deck files. */
     async importCuratedDecks(
       files: { source: string; content: unknown }[],
-    ): Promise<void> {
+    ): Promise<ImportSummary> {
       const decks = files.map((f) => f.content as CuratedDeckFile);
       const now = clock.now();
+      const summary: ImportSummary = {
+        decks: { created: 0, updated: 0 },
+        words: { created: 0, updated: 0, retired: 0 },
+      };
 
       await db.transaction(async (tx) => {
         for (const input of decks) {
@@ -73,7 +83,9 @@ export function curatedDecks({ db, clock }: CoreDeps) {
                 updatedAt: now,
               })
               .returning();
+            summary.decks.created++;
           } else if (!sameFields(deck, deckFields)) {
+            summary.decks.updated++;
             await tx
               .update(schema.deck)
               .set({ ...deckFields, updatedAt: now })
@@ -100,7 +112,9 @@ export function curatedDecks({ db, clock }: CoreDeps) {
                 createdAt: now,
                 updatedAt: now,
               });
+              summary.words.created++;
             } else if (!sameFields(current, fields)) {
+              summary.words.updated++;
               await tx
                 .update(schema.word)
                 .set({ ...fields, updatedAt: now })
@@ -113,6 +127,7 @@ export function curatedDecks({ db, clock }: CoreDeps) {
           const kept = new Set(input.words.map((w) => w.key));
           for (const current of existing.values()) {
             if (current.retiredAt || kept.has(current.key!)) continue;
+            summary.words.retired++;
             await tx
               .update(schema.word)
               .set({ retiredAt: now, updatedAt: now })
@@ -120,6 +135,8 @@ export function curatedDecks({ db, clock }: CoreDeps) {
           }
         }
       });
+
+      return summary;
     },
 
     /** Curated Decks with their number of Words still in use, by title. */

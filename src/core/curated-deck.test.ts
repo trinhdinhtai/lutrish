@@ -149,4 +149,49 @@ describe("Curated Deck import", () => {
     const deck = await core.getCuratedDeck("hop-hanh");
     expect(deck?.words[0]).toEqual(agenda);
   });
+
+  it("reports what each import changed", async () => {
+    const { core } = await createTestCore({ now });
+
+    expect(await core.importCuratedDecks([file(meetings), file(email)])).toEqual(
+      {
+        decks: { created: 2, updated: 0 },
+        words: { created: 3, updated: 0, retired: 0 },
+      },
+    );
+
+    expect(
+      await core.importCuratedDecks([
+        file({ ...meetings, title: "Cuộc họp", words: [meetings.words[0]] }),
+        file({
+          ...email,
+          words: [
+            word("attach", "attach", { partOfSpeech: "v", ipa: "/əˈtætʃ/" }),
+            word("reply", "reply", { partOfSpeech: "v" }),
+          ],
+        }),
+      ]),
+    ).toEqual({
+      decks: { created: 0, updated: 1 },
+      words: { created: 1, updated: 1, retired: 1 },
+    });
+  });
+
+  it("changes nothing when the same files are imported twice in a row", async () => {
+    const { core, clock } = await createTestCore({ now });
+    const files = [file(meetings), file(email)];
+    await core.importCuratedDecks(files);
+    const decks = await core.listCuratedDecks();
+    const words = await core.getCuratedDeck("hop-hanh");
+
+    clock.set(new Date("2026-12-01T08:00:00Z"));
+    const summary = await core.importCuratedDecks(files);
+
+    expect(summary).toEqual({
+      decks: { created: 0, updated: 0 },
+      words: { created: 0, updated: 0, retired: 0 },
+    });
+    expect(await core.listCuratedDecks()).toEqual(decks);
+    expect(await core.getCuratedDeck("hop-hanh")).toEqual(words);
+  });
 });
