@@ -2,6 +2,8 @@
 
 Ngôn ngữ chung của Lutrish — ứng dụng học từ vựng tiếng Anh cho người Việt đi làm.
 
+Các thuật ngữ dưới đây dùng trong code, tài liệu và khi trao đổi. Trên giao diện, kể cả trang của Operator, luôn dùng tên tiếng Việt thân thiện (ví dụ "chủ đề" thay cho Topic, "bài đọc" thay cho Passage), không hiện tên tiếng Anh.
+
 ## Learner (Người học)
 
 Người dùng có tài khoản, học từ vựng trong ứng dụng. Đối tượng chính: người Việt đi làm, trình độ A2–B1.
@@ -20,6 +22,8 @@ Một tập hợp Word được học cùng nhau.
 
 - **Curated Deck** — bộ từ theo chủ đề do **Operator** soạn và đăng, dùng chung cho mọi Learner. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì Learner mới không đăng ký được, còn Learner đang học vẫn học tiếp.
 - **Personal Deck** — bộ từ do Learner tự tạo và tự thêm từ. Một Learner có thể có nhiều Personal Deck.
+
+Learner không thấy các tên tiếng Anh này. Trên giao diện người học, Curated Deck gọi là **"Bộ từ của Lutrish"**, Personal Deck gọi là **"Bộ từ của tôi"**. Khi không cần phân biệt hai loại thì nói chung là "bộ từ".
 
 ## Enrollment (Đăng ký học)
 
