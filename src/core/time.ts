@@ -59,3 +59,9 @@ export function addDays(day: string, days: number): string {
 function isoDate(utcMidnight: number) {
   return new Date(utcMidnight).toISOString().slice(0, 10);
 }
+
+/** When the calendar date `day` (as `YYYY-MM-DD`) starts in `timeZone`. */
+export function startOfLocalDate(day: string, timeZone: string): Date {
+  const [year, month, date] = day.split("-").map(Number);
+  return localMidnight(year, month, date, timeZone);
+}

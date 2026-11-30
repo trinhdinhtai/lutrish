@@ -185,3 +185,61 @@ describe("Studied Day and Streak", () => {
     });
   });
 });
+
+describe("Progress", () => {
+  it("counts the Cards due today and the Words the Learner has learned", async () => {
+    const { core, learner, rate } = await setup();
+    expect(await core.progress(learner.id)).toMatchObject({
+      dueToday: 0,
+      learnedWordCount: 0,
+    });
+
+    await rate(2, "again");
+    await rate(1, "easy");
+
+    expect(await core.progress(learner.id)).toMatchObject({
+      dueToday: 2,
+      learnedWordCount: 3,
+    });
+  });
+
+  it("forecasts the Cards due on each of the next 7 days", async () => {
+    const { core, clock, learner, rate } = await setup();
+    // On a new Word, Được waits about 4.8 days and Dễ about 54.
+    await rate(2, "good");
+    await rate(1, "easy");
+    // Quên keeps a Card due today, not in the forecast.
+    await rate(1, "again");
+
+    expect((await core.progress(learner.id)).forecast).toEqual([
+      { day: "2026-12-01", dueCount: 0 },
+      { day: "2026-12-02", dueCount: 0 },
+      { day: "2026-12-03", dueCount: 0 },
+      { day: "2026-12-04", dueCount: 0 },
+      { day: "2026-12-05", dueCount: 2 },
+      { day: "2026-12-06", dueCount: 0 },
+      { day: "2026-12-07", dueCount: 0 },
+    ]);
+
+    clock.set(daysLater(morning, 3));
+    expect((await core.progress(learner.id)).forecast.slice(0, 3)).toEqual([
+      { day: "2026-12-04", dueCount: 0 },
+      { day: "2026-12-05", dueCount: 2 },
+      { day: "2026-12-06", dueCount: 0 },
+    ]);
+  });
+
+  it("leaves a paused Deck's Cards out of what is due", async () => {
+    const { core, learner, rate } = await setup();
+    await rate(1, "good");
+    await rate(1, "again");
+
+    await core.pauseEnrollment(learner.id, "w");
+
+    const progress = await core.progress(learner.id);
+    expect(progress.dueToday).toBe(0);
+    expect(progress.forecast.every((d) => d.dueCount === 0)).toBe(true);
+    expect(progress.learnedWordCount).toBe(2);
+  });
+});
+
