@@ -43,3 +43,25 @@ export function startOfNextDay(date: Date, timeZone: string): Date {
   const { year, month, day } = wallClock(date, timeZone);
   return localMidnight(year, month, day + 1, timeZone);
 }
+
+/** The calendar date `date` falls on in `timeZone`, as `YYYY-MM-DD`. */
+export function localDate(date: Date, timeZone: string): string {
+  const { year, month, day } = wallClock(date, timeZone);
+  return isoDate(Date.UTC(year, month - 1, day));
+}
+
+/** The calendar date `days` days after `day`, both as `YYYY-MM-DD`. */
+export function addDays(day: string, days: number): string {
+  const [year, month, date] = day.split("-").map(Number);
+  return isoDate(Date.UTC(year, month - 1, date + days));
+}
+
+function isoDate(utcMidnight: number) {
+  return new Date(utcMidnight).toISOString().slice(0, 10);
+}
+
+/** When the calendar date `day` (as `YYYY-MM-DD`) starts in `timeZone`. */
+export function startOfLocalDate(day: string, timeZone: string): Date {
+  const [year, month, date] = day.split("-").map(Number);
+  return localMidnight(year, month, date, timeZone);
+}

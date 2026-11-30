@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { PGlite } from "@electric-sql/pglite";
+import { eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
@@ -34,5 +35,13 @@ export async function createTestCore({ now }: { now: Date }) {
     return id;
   }
 
-  return { core: createCore({ db, clock }), clock, signUp };
+  /** Stands in for the Learner choosing their timezone in settings. */
+  async function setTimezone(learnerId: string, timezone: string) {
+    await db
+      .update(schema.learner)
+      .set({ timezone })
+      .where(eq(schema.learner.id, learnerId));
+  }
+
+  return { core: createCore({ db, clock }), clock, signUp, setTimezone };
 }

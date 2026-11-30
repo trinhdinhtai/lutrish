@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { Flame } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
@@ -25,9 +26,10 @@ export default function LearnPage() {
 
 async function Greeting() {
   const { user, learner } = await requireLearner();
-  const [review, enrollments] = await Promise.all([
+  const [review, enrollments, progress] = await Promise.all([
     core.dailyReview(learner.id),
     core.enrollmentsOf(learner.id),
+    core.progress(learner.id),
   ]);
   const allPaused = enrollments.every((e) => e.paused);
 
@@ -50,6 +52,7 @@ async function Greeting() {
         </div>
       ) : (
         <div className="flex w-full flex-col gap-4">
+          <StreakBadge streak={progress.streak} studiedToday={progress.studiedToday} />
           <h2 className="font-medium">Ôn tập hôm nay</h2>
           <dl className="grid grid-cols-2 gap-3">
             <Stat label="Thẻ đến hạn" value={review.dueCount} />
@@ -71,12 +74,20 @@ async function Greeting() {
               Bạn đã học xong hôm nay. Hẹn gặp lại ngày mai!
             </p>
           )}
-          <Link
-            href="/learn/decks"
-            className={buttonVariants({ variant: "outline", className: "h-11" })}
-          >
-            Các bộ từ
-          </Link>
+          <div className="grid grid-cols-2 gap-3">
+            <Link
+              href="/learn/decks"
+              className={buttonVariants({ variant: "outline", className: "h-11" })}
+            >
+              Các bộ từ
+            </Link>
+            <Link
+              href="/learn/progress"
+              className={buttonVariants({ variant: "outline", className: "h-11" })}
+            >
+              Tiến độ
+            </Link>
+          </div>
         </div>
       )}
     </section>
@@ -88,6 +99,24 @@ function Stat({ label, value }: { label: string; value: number }) {
     <div className="flex flex-col gap-1 rounded-xl p-4 ring-1 ring-foreground/10">
       <dt className="text-sm text-muted-foreground">{label}</dt>
       <dd className="text-3xl font-semibold tabular-nums">{value}</dd>
+    </div>
+  );
+}
+
+/** The Learner's Streak and whether today counts toward it yet. */
+function StreakBadge({ streak, studiedToday }: { streak: number; studiedToday: boolean }) {
+  return (
+    <div className="flex items-center gap-3 rounded-xl p-4 ring-1 ring-foreground/10">
+      <Flame
+        aria-hidden
+        className={studiedToday ? "size-8 text-primary" : "size-8 text-muted-foreground"}
+      />
+      <div className="flex flex-col">
+        <span className="font-semibold tabular-nums">Chuỗi {streak} ngày</span>
+        <span className="text-sm text-muted-foreground">
+          {studiedToday ? "Hôm nay bạn đã học" : "Hôm nay bạn chưa học"}
+        </span>
+      </div>
     </div>
   );
 }
