@@ -6,6 +6,7 @@ import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Clock } from ".";
 import { setOperator } from "./operator";
+import type { PassageWriter, SentencePair } from "./passage-writer";
 
 /** A clock tests can move forward. */
 export type TestClock = Clock & { set(date: Date): void };
@@ -24,7 +25,13 @@ function createTestClock(start: Date): TestClock {
  * The core wired to an in-memory PGlite database migrated with the real
  * Drizzle migrations, plus an injectable clock.
  */
-export async function createTestCore({ now }: { now: Date }) {
+export async function createTestCore({
+  now,
+  passageWriter,
+}: {
+  now: Date;
+  passageWriter?: PassageWriter;
+}) {
   const db = drizzle({ client: new PGlite(), schema });
   await migrate(db, { migrationsFolder: "drizzle" });
   const clock = createTestClock(now);
@@ -49,10 +56,58 @@ export async function createTestCore({ now }: { now: Date }) {
     setOperator(db, email, isOperator);
 
   return {
-    core: createCore({ db, clock }),
+    core: createCore({ db, clock, passageWriter }),
     clock,
     signUp,
     setTimezone,
     setOperator: setOperatorFlag,
   };
+}
+
+type WriteBrief = Parameters<PassageWriter["writePassage"]>[0];
+type PlanBrief = Parameters<PassageWriter["planScenarios"]>[0];
+
+/**
+ * A PassageWriter that answers without AI. By default it plans "Tình huống
+ * 1", "Tình huống 2"… and writes the fewest Sentences asked for; `scenarios`
+ * and `write` change that, returning an Error to make the call fail. Every
+ * call is kept in `calls`. Each Passage is expected to cost 0.01 USD to
+ * write; planning costs 0.001 and writing 0.01.
+ */
+export function createFakePassageWriter({
+  scenarios = (count) =>
+    Array.from({ length: count }, (_, i) => `Tình huống ${i + 1}`),
+  write = (brief) =>
+    Array.from({ length: brief.sentences.min }, (_, i) => ({
+      english: `Sentence ${i + 1} of ${brief.scenario}.`,
+      vietnamese: `Câu ${i + 1} của ${brief.scenario}.`,
+    })),
+}: {
+  scenarios?: (count: number) => string[] | Error;
+  write?: (brief: WriteBrief, attempt: number) => SentencePair[] | Error;
+} = {}) {
+  const calls: (
+    | ({ kind: "plan" } & PlanBrief)
+    | ({ kind: "write" } & WriteBrief)
+  )[] = [];
+  const attempts = new Map<string, number>();
+  const writer: PassageWriter & { calls: typeof calls } = {
+    calls,
+    estimateCost: (_brief, count) => 0.01 * count,
+    async planScenarios(brief) {
+      calls.push({ kind: "plan", ...brief });
+      const result = scenarios(brief.count);
+      if (result instanceof Error) throw result;
+      return { result, costUsd: 0.001 };
+    },
+    async writePassage(brief) {
+      calls.push({ kind: "write", ...brief });
+      const attempt = (attempts.get(brief.scenario) ?? 0) + 1;
+      attempts.set(brief.scenario, attempt);
+      const result = write(brief, attempt);
+      if (result instanceof Error) throw result;
+      return { result, costUsd: 0.01 };
+    },
+  };
+  return writer;
 }

@@ -6,26 +6,33 @@ import { dailyReviews } from "./daily-review";
 import { enrollments } from "./enrollment";
 import { operators } from "./operator";
 import { progresses } from "./progress";
+import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
 
 export type Clock = { now(): Date };
 
-export type CoreDeps = { db: Db; clock: Clock };
+export type CoreDeps = {
+  db: Db;
+  clock: Clock;
+  /** Writes Passages with AI; missing when no AI is set up. */
+  passageWriter?: PassageWriter;
+};
 
 export type Learner = typeof schema.learner.$inferSelect;
 
 export const DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh";
 export const DEFAULT_NEW_WORD_LIMIT = 10;
 
-export function createCore({ db, clock }: CoreDeps) {
+export function createCore(deps: CoreDeps) {
+  const { db, clock } = deps;
   return {
     ...curatedDecks({ db, clock }),
     ...enrollments({ db, clock }),
     ...dailyReviews({ db, clock }),
     ...progresses({ db, clock }),
-    ...operators({ db, clock }),
+    ...operators(deps),
     ...topics({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
@@ -66,6 +73,23 @@ export type {
 } from "./daily-review";
 export type { EnrollmentSummary } from "./enrollment";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
+export {
+  AiNotConfiguredError,
+  MAX_PASSAGES_PER_RUN,
+  PassageCountError,
+  SENTENCES_BY_LENGTH,
+} from "./passage-generation";
+export type {
+  PassageBatch,
+  PassageBatchEstimate,
+  PassageRun,
+} from "./passage-generation";
+export type {
+  PassageBrief,
+  PassageWriter,
+  SentencePair,
+  Written,
+} from "./passage-writer";
 export type {
   AcceptedTranslation,
   Length,
@@ -75,6 +99,7 @@ export type {
   Passage,
   PassageDetails,
   PassageFilter,
+  PassageSource,
   PassageState,
   PassageSummary,
   Side,
