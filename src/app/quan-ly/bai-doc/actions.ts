@@ -2,7 +2,16 @@
 
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
-import type { PassageDetails, Side } from "@/core";
+import {
+  AiNotConfiguredError,
+  MAX_PASSAGES_PER_RUN,
+  PassageCountError,
+  type PassageBatch,
+  type PassageBatchEstimate,
+  type PassageDetails,
+  type PassageRun,
+  type Side,
+} from "@/core";
 import { requireOperator } from "@/server/session";
 import { blockerMessage, isLength, isLevel, isUuid } from "./labels";
 
@@ -105,4 +114,58 @@ export async function deletePassageAction(id: string): Promise<void> {
   const operator = await requireOperator();
   await operator.deleteDraftPassage(id);
   redirect("/quan-ly/bai-doc");
+}
+
+/** The batch of Passages a form asks AI for, or null when it is incomplete. */
+function batchFrom(formData: FormData): PassageBatch | null {
+  const details = detailsFrom(formData);
+  const count = Number(formData.get("count"));
+  if (!details || !Number.isInteger(count)) return null;
+  return { ...details, count };
+}
+
+const BATCH_ERROR = `Hãy chọn cấp độ, độ dài, chủ đề và số bài (1 đến ${MAX_PASSAGES_PER_RUN}).`;
+
+export type EstimatePassagesResult =
+  | { estimate: PassageBatchEstimate; error?: undefined }
+  | { error: string; estimate?: undefined };
+
+export async function estimatePassagesAction(
+  formData: FormData,
+): Promise<EstimatePassagesResult> {
+  const operator = await requireOperator();
+  const batch = batchFrom(formData);
+  if (!batch) return { error: BATCH_ERROR };
+  try {
+    return { estimate: await operator.estimatePassageBatch(batch) };
+  } catch (error) {
+    return { error: generationErrorMessage(error) };
+  }
+}
+
+export type GeneratePassagesResult =
+  | { run: PassageRun; error?: undefined }
+  | { error: string; run?: undefined };
+
+export async function generatePassagesAction(
+  formData: FormData,
+): Promise<GeneratePassagesResult> {
+  const operator = await requireOperator();
+  const batch = batchFrom(formData);
+  if (!batch) return { error: BATCH_ERROR };
+  try {
+    const run = await operator.generatePassages(batch);
+    refresh();
+    return { run };
+  } catch (error) {
+    return { error: generationErrorMessage(error) };
+  }
+}
+
+function generationErrorMessage(error: unknown): string {
+  if (error instanceof AiNotConfiguredError) {
+    return "Chưa cấu hình AI nên chưa sinh bài được.";
+  }
+  if (error instanceof PassageCountError) return BATCH_ERROR;
+  throw error;
 }

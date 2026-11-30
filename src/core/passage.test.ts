@@ -23,6 +23,7 @@ describe("Passage", () => {
       length: "short",
       topic: meetings,
       state: "draft",
+      source: "operator",
       english: [
         "The meeting starts at nine.",
         "Please be on time!",
@@ -304,6 +305,7 @@ describe("Passage", () => {
       length: "short",
       topic: meetings,
       state: "draft",
+      source: "operator",
       firstSentence: "Read the agenda.",
       sentenceCount: 2,
     });

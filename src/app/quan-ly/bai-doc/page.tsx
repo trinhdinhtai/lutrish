@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { Plus } from "lucide-react";
+import { Plus, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import type { PassageFilter } from "@/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../operator-shell";
@@ -35,15 +35,49 @@ export default function PassagesPage({
             Bài đọc để người học luyện dịch từng câu, Anh → Việt và Việt → Anh.
           </p>
         </div>
-        <Link href="/quan-ly/bai-doc/moi" className={buttonVariants()}>
-          <Plus />
-          Thêm bài đọc
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Suspense
+            fallback={
+              <Button variant="outline" disabled>
+                <Sparkles />
+                Sinh bằng AI
+              </Button>
+            }
+          >
+            <GenerateLink />
+          </Suspense>
+          <Link href="/quan-ly/bai-doc/moi" className={buttonVariants()}>
+            <Plus />
+            Thêm bài đọc
+          </Link>
+        </div>
       </section>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <PassageList searchParams={searchParams} />
       </Suspense>
     </OperatorShell>
+  );
+}
+
+/** The way to AI generation, or a note that AI is not set up. */
+async function GenerateLink() {
+  const operator = await requireOperator();
+  if (!operator.canGeneratePassages) {
+    return (
+      <Button variant="outline" disabled title="Chưa cấu hình AI">
+        <Sparkles />
+        Sinh bằng AI (chưa cấu hình AI)
+      </Button>
+    );
+  }
+  return (
+    <Link
+      href="/quan-ly/bai-doc/sinh-bang-ai"
+      className={buttonVariants({ variant: "outline" })}
+    >
+      <Sparkles />
+      Sinh bằng AI
+    </Link>
   );
 }
 
@@ -116,11 +150,18 @@ async function PassageList({ searchParams }: { searchParams: SearchParams }) {
                     {passage.sentenceCount}
                   </td>
                   <td className="px-4 py-3">
-                    <Badge
-                      variant={passage.state === "draft" ? "outline" : "secondary"}
-                    >
-                      {STATE_LABELS[passage.state]}
-                    </Badge>
+                    <div className="flex gap-1">
+                      <Badge
+                        variant={passage.state === "draft" ? "outline" : "secondary"}
+                      >
+                        {STATE_LABELS[passage.state]}
+                      </Badge>
+                      {passage.source === "ai" && (
+                        <Badge variant="ghost" title="Do AI viết">
+                          AI
+                        </Badge>
+                      )}
+                    </div>
                   </td>
                 </tr>
               ))}

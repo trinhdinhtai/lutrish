@@ -9,6 +9,8 @@ export const LENGTHS = ["short", "medium", "long"] as const;
 export type Level = (typeof LEVELS)[number];
 export type Length = (typeof LENGTHS)[number];
 export type PassageState = "draft" | "published" | "hidden";
+/** Who wrote a Passage: AI, or an Operator by hand. */
+export type PassageSource = "ai" | "operator";
 
 /** How a Passage is filed. */
 export type PassageDetails = { level: Level; length: Length; topicId: string };
@@ -26,6 +28,7 @@ export type PassageSummary = {
   length: Length;
   topic: Topic;
   state: PassageState;
+  source: PassageSource;
   firstSentence: string;
   sentenceCount: number;
 };
@@ -37,6 +40,7 @@ export type Passage = {
   length: Length;
   topic: Topic;
   state: PassageState;
+  source: PassageSource;
   english: string[];
   vietnamese: string[];
 };
@@ -72,23 +76,9 @@ export function passageEditing({ db, clock }: CoreDeps) {
       input: PassageDetails & { english: string; vietnamese: string },
     ): Promise<string> {
       await requireTopic(db, input.topicId);
-      return db.transaction(async (tx) => {
-        const [created] = await tx
-          .insert(schema.passage)
-          .values({
-            level: input.level,
-            length: input.length,
-            topicId: input.topicId,
-            state: "draft",
-            source: "operator",
-            createdAt: clock.now(),
-          })
-          .returning({ id: schema.passage.id });
-        await writeSides(tx, created.id, {
-          english: splitSentences(input.english),
-          vietnamese: splitSentences(input.vietnamese),
-        });
-        return created.id;
+      return insertDraftPassage(db, clock.now(), input, "operator", {
+        english: splitSentences(input.english),
+        vietnamese: splitSentences(input.vietnamese),
       });
     },
 
@@ -264,6 +254,7 @@ export function passageEditing({ db, clock }: CoreDeps) {
           level: schema.passage.level,
           length: schema.passage.length,
           state: schema.passage.state,
+          source: schema.passage.source,
           topicId: schema.topic.id,
           topicName: schema.topic.name,
           firstSentence: sql<string | null>`(
@@ -303,6 +294,7 @@ export function passageEditing({ db, clock }: CoreDeps) {
           level: schema.passage.level,
           length: schema.passage.length,
           state: schema.passage.state,
+          source: schema.passage.source,
           topicId: schema.topic.id,
           topicName: schema.topic.name,
         })
@@ -371,7 +363,8 @@ export class PassageNotDraftError extends Error {
   }
 }
 
-function tidy(text: string): string {
+/** `text` in NFC form, trimmed, with runs of spaces collapsed. */
+export function tidy(text: string): string {
   return text.normalize("NFC").trim().replace(/\s+/g, " ");
 }
 
@@ -425,6 +418,31 @@ async function readSides(db: Db, passageId: string): Promise<Sides> {
       r.vietnamese === null ? [] : [r.vietnamese],
     ),
   };
+}
+
+/** Saves a new draft Passage with `sides` as its Sentences. Returns its id. */
+export async function insertDraftPassage(
+  db: Db,
+  createdAt: Date,
+  details: PassageDetails,
+  source: PassageSource,
+  sides: Sides,
+): Promise<string> {
+  return db.transaction(async (tx) => {
+    const [created] = await tx
+      .insert(schema.passage)
+      .values({
+        level: details.level,
+        length: details.length,
+        topicId: details.topicId,
+        state: "draft",
+        source,
+        createdAt,
+      })
+      .returning({ id: schema.passage.id });
+    await writeSides(tx, created.id, sides);
+    return created.id;
+  });
 }
 
 /** Replaces a draft's Sentences with `sides`, paired by position. */
