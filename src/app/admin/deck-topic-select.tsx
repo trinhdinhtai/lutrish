@@ -1,6 +1,13 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import type { Topic } from "@/core";
 import { setCuratedDeckTopicAction } from "./actions";
 
@@ -19,9 +26,10 @@ export function DeckTopicSelect({
   topicId: string | null;
   topics: Topic[];
 }) {
-  const [value, setValue] = useState(topicId ?? "");
+  const [value, setValue] = useState<string | null>(topicId);
   const [failed, setFailed] = useState(false);
   const [pending, startTransition] = useTransition();
+  const items = topics.map((topic) => ({ value: topic.id, label: topic.name }));
 
   function save(nextTopicId: string) {
     const previous = value;
@@ -42,24 +50,28 @@ export function DeckTopicSelect({
 
   return (
     <div className="flex flex-col gap-1">
-      <select
-        aria-label={`Chủ đề của ${deckTitle}`}
+      <Select
+        items={items}
         value={value}
         disabled={pending}
-        onChange={(event) => save(event.currentTarget.value)}
-        className="h-8 w-full min-w-40 rounded-lg border border-input bg-transparent px-2 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:opacity-50 dark:bg-input/30"
+        onValueChange={(next) => {
+          if (next) save(next);
+        }}
       >
-        {value === "" && (
-          <option value="" disabled>
-            Chưa chọn chủ đề
-          </option>
-        )}
-        {topics.map((topic) => (
-          <option key={topic.id} value={topic.id}>
-            {topic.name}
-          </option>
-        ))}
-      </select>
+        <SelectTrigger
+          aria-label={`Chủ đề của ${deckTitle}`}
+          className="w-full min-w-44"
+        >
+          <SelectValue placeholder="Chưa chọn chủ đề" />
+        </SelectTrigger>
+        <SelectContent>
+          {items.map((item) => (
+            <SelectItem key={item.value} value={item.value}>
+              {item.label}
+            </SelectItem>
+          ))}
+        </SelectContent>
+      </Select>
       {failed && (
         <p role="alert" className="text-xs text-destructive">
           Không lưu được chủ đề. Hãy thử lại.
