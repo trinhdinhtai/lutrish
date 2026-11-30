@@ -26,6 +26,7 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 | `pnpm db:generate` | Sinh migration từ `src/db/schema.ts` |
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL` |
 | `pnpm db:import-decks` | Import Curated Deck từ `content/decks/` vào `DATABASE_URL` |
+| `pnpm db:set-operator <email> [--off]` | Bật (hoặc tắt với `--off`) cờ Operator cho tài khoản có email đó; tài khoản cần đăng nhập ít nhất một lần |
 
 ## Curated Deck
 
