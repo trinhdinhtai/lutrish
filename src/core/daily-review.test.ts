@@ -385,6 +385,67 @@ describe("Daily Review", () => {
     });
   });
 
+  describe("paused Enrollment", () => {
+    it("keeps the Deck's due Cards and new Words out of Daily Review", async () => {
+      const { core, clock, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda", "minutes"]),
+        deck("email", ["inbox", "reply"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await core.enroll(learner.id, "email");
+      expect([await rateNext("good"), await rateNext("good")]).toEqual(["agenda", "inbox"]);
+      const [{ after }] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+
+      await core.pauseEnrollment(learner.id, "hop-hanh");
+      clock.set(after.dueAt);
+
+      const review = await core.dailyReview(learner.id);
+      expect(review).toMatchObject({ dueCount: 1, newCount: 1 });
+      expect(review.next?.word.term).toBe("inbox");
+      await expect(
+        core.rate(learner.id, wordIds.get("agenda")!, "good"),
+      ).rejects.toThrow("is not due today");
+      const minutes = (await core.getCuratedDeck("hop-hanh"))!.words[1];
+      await expect(core.rate(learner.id, minutes.id, "good")).rejects.toThrow(
+        "is not a new Word for today",
+      );
+    });
+
+    it("brings the Deck's Cards back with their FSRS state and history once resumed", async () => {
+      const { core, clock, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda", "minutes"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("good");
+      const agenda = wordIds.get("agenda")!;
+      const history = await core.reviewHistory(learner.id, agenda);
+
+      await core.pauseEnrollment(learner.id, "hop-hanh");
+      clock.set(new Date("2026-12-05T01:00:00Z"));
+      expect(await core.dailyReview(learner.id)).toMatchObject({ dueCount: 0, newCount: 0 });
+
+      await core.resumeEnrollment(learner.id, "hop-hanh");
+
+      expect(await core.dailyReview(learner.id)).toMatchObject({
+        dueCount: 1,
+        newCount: 1,
+        next: { isNew: false, word: { term: "agenda" } },
+      });
+      expect(await core.reviewHistory(learner.id, agenda)).toEqual(history);
+      await core.rate(learner.id, agenda, "good");
+      const [, second] = await core.reviewHistory(learner.id, agenda);
+      expect(second.before).toEqual(history[0].after);
+    });
+
+    it("can only be set on a Deck the Learner is enrolled in", async () => {
+      const { core, learner } = await setup();
+
+      await expect(core.pauseEnrollment(learner.id, "hop-hanh")).rejects.toThrow(
+        'Not enrolled in Deck "hop-hanh"',
+      );
+    });
+  });
+
   describe("interval preview", () => {
     it("tells how long each Rating of a new Word puts off its next review", async () => {
       const { core, learner } = await setup();

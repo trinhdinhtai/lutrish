@@ -25,10 +25,11 @@ export default function LearnPage() {
 
 async function Greeting() {
   const { user, learner } = await requireLearner();
-  const [review, enrolled] = await Promise.all([
+  const [review, enrollments] = await Promise.all([
     core.dailyReview(learner.id),
-    core.enrolledDeckSlugs(learner.id),
+    core.enrollmentsOf(learner.id),
   ]);
+  const allPaused = enrollments.every((e) => e.paused);
 
   return (
     <section className="flex flex-col items-start gap-6">
@@ -37,7 +38,7 @@ async function Greeting() {
         {user.name ? `Xin chào, ${user.name}` : "Xin chào"}
       </h1>
 
-      {enrolled.length === 0 ? (
+      {enrollments.length === 0 ? (
         <div className="flex flex-col items-start gap-4">
           <p className="text-muted-foreground">
             Chọn một bộ từ để bắt đầu. Mỗi ngày bạn sẽ học tối đa{" "}
@@ -61,6 +62,10 @@ async function Greeting() {
             >
               Bắt đầu ôn tập
             </Link>
+          ) : allPaused ? (
+            <p className="text-muted-foreground">
+              Bạn đang tạm dừng mọi bộ từ. Tiếp tục một bộ để ôn tập lại.
+            </p>
           ) : (
             <p className="text-muted-foreground">
               Bạn đã học xong hôm nay. Hẹn gặp lại ngày mai!

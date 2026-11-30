@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowLeft, Check } from "lucide-react";
+import { ArrowLeft, Pause, Play } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
@@ -15,7 +15,12 @@ import {
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { SignOutButton } from "../sign-out-button";
-import { enrollAction } from "./actions";
+import type { EnrollmentSummary } from "@/core";
+import {
+  enrollAction,
+  pauseEnrollmentAction,
+  resumeEnrollmentAction,
+} from "./actions";
 
 export const metadata: Metadata = { title: "Bộ từ · Lutrish" };
 
@@ -52,10 +57,11 @@ export default function DecksPage() {
 
 async function DeckList() {
   const { learner } = await requireLearner();
-  const [decks, enrolled] = await Promise.all([
+  const [decks, enrollments] = await Promise.all([
     core.listCuratedDecks(),
-    core.enrolledDeckSlugs(learner.id),
+    core.enrollmentsOf(learner.id),
   ]);
+  const enrollmentOf = new Map(enrollments.map((e) => [e.deckSlug, e]));
 
   if (decks.length === 0) {
     return <p className="text-muted-foreground">Chưa có bộ từ nào.</p>;
@@ -74,21 +80,73 @@ async function DeckList() {
               </CardAction>
             </CardHeader>
             <CardFooter className="justify-end">
-              {enrolled.includes(deck.slug) ? (
-                <span className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
-                  <Check className="size-4" />
-                  Đang học
-                </span>
-              ) : (
-                <form action={enrollAction}>
-                  <input type="hidden" name="slug" value={deck.slug} />
-                  <Button type="submit">Học bộ này</Button>
-                </form>
-              )}
+              <DeckEnrollment
+                slug={deck.slug}
+                enrollment={enrollmentOf.get(deck.slug)}
+              />
             </CardFooter>
           </Card>
         </li>
       ))}
     </ul>
+  );
+}
+
+/** Whether the Learner studies a Deck, how far they got, and the action to change it. */
+function DeckEnrollment({
+  slug,
+  enrollment,
+}: {
+  slug: string;
+  enrollment: EnrollmentSummary | undefined;
+}) {
+  if (!enrollment) {
+    return (
+      <form action={enrollAction}>
+        <input type="hidden" name="slug" value={slug} />
+        <Button type="submit">Học bộ này</Button>
+      </form>
+    );
+  }
+
+  const { paused, introducedWordCount, wordCount } = enrollment;
+  const percent = wordCount === 0 ? 0 : (introducedWordCount / wordCount) * 100;
+  return (
+    <div className="flex w-full flex-wrap items-center justify-between gap-x-4 gap-y-3">
+      <div className="flex min-w-40 flex-1 flex-col gap-1.5">
+        <div className="flex items-baseline justify-between gap-2 text-sm">
+          <span
+            className={
+              paused ? "font-medium text-muted-foreground" : "font-medium text-primary"
+            }
+          >
+            {paused ? "Đang tạm dừng" : "Đang học"}
+          </span>
+          <span className="text-muted-foreground tabular-nums">
+            {introducedWordCount}/{wordCount} từ
+          </span>
+        </div>
+        <div
+          role="progressbar"
+          aria-label="Số từ đã đưa vào học"
+          aria-valuemin={0}
+          aria-valuemax={wordCount}
+          aria-valuenow={introducedWordCount}
+          className="h-1.5 overflow-hidden rounded-full bg-muted"
+        >
+          <div
+            className={paused ? "h-full bg-muted-foreground/50" : "h-full bg-primary"}
+            style={{ width: `${percent}%` }}
+          />
+        </div>
+      </div>
+      <form action={paused ? resumeEnrollmentAction : pauseEnrollmentAction}>
+        <input type="hidden" name="slug" value={slug} />
+        <Button type="submit" variant="outline">
+          {paused ? <Play /> : <Pause />}
+          {paused ? "Tiếp tục" : "Tạm dừng"}
+        </Button>
+      </form>
+    </div>
   );
 }

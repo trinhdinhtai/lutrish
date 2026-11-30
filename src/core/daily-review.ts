@@ -155,9 +155,10 @@ function reviewItem(
 
 export function dailyReviews({ db, clock }: CoreDeps) {
   /**
-   * The new Words the Learner can still be introduced to today, in order.
-   * Each Deck gives its Words in Deck order; Decks take turns, starting
-   * with the one whose last Word was introduced longest ago.
+   * The new Words the Learner can still be introduced to today, in order,
+   * from Enrollments that are not paused. Each Deck gives its Words in Deck
+   * order; Decks take turns, starting with the one whose last Word was
+   * introduced longest ago.
    */
   async function newWordsToday(q: Db, learner: Learner, now: Date) {
     const introduced = await q.$count(
@@ -184,7 +185,12 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           eq(schema.card.learnerId, learner.id),
         ),
       )
-      .where(eq(schema.enrollment.learnerId, learner.id))
+      .where(
+        and(
+          eq(schema.enrollment.learnerId, learner.id),
+          isNull(schema.enrollment.pausedAt),
+        ),
+      )
       .groupBy(schema.enrollment.id)
       .orderBy(asc(schema.enrollment.seq));
 
@@ -233,9 +239,10 @@ export function dailyReviews({ db, clock }: CoreDeps) {
   }
 
   /**
-   * The Learner's Cards due today, soonest first: Cards in review are due
-   * for the whole day, Cards in learning or relearning steps once their step
-   * is up (`dueNow`) and ahead of time otherwise (`later`).
+   * The Learner's Cards due today from Enrollments that are not paused,
+   * soonest first: Cards in review are due for the whole day, Cards in
+   * learning or relearning steps once their step is up (`dueNow`) and ahead
+   * of time otherwise (`later`).
    */
   async function dueCardsToday(q: Db, learner: Learner, now: Date) {
     const cards = await q
@@ -252,6 +259,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
         and(
           eq(schema.enrollment.deckId, schema.word.deckId),
           eq(schema.enrollment.learnerId, learner.id),
+          isNull(schema.enrollment.pausedAt),
         ),
       )
       .where(

@@ -130,7 +130,10 @@ export const word = pgTable(
   (t) => [unique("word_deck_id_key_unique").on(t.deckId, t.key)],
 );
 
-/** A Learner studying a Deck; `seq` orders Enrollments by when they began. */
+/**
+ * A Learner studying a Deck; `seq` orders Enrollments by when they began.
+ * A paused Enrollment keeps its Deck's Cards out of Daily Review.
+ */
 export const enrollment = pgTable(
   "enrollment",
   {
@@ -142,6 +145,7 @@ export const enrollment = pgTable(
     deckId: uuid("deck_id")
       .notNull()
       .references(() => deck.id, { onDelete: "cascade" }),
+    pausedAt: timestamp("paused_at", { withTimezone: true }),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   },
   (t) => [
