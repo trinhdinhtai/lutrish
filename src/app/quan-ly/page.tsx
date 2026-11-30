@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
-import { Brand } from "@/components/brand";
+import { ArrowRight } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
 import { requireOperator } from "@/server/session";
-import { SignOutButton } from "@/components/sign-out-button";
 import { CreateTopicForm } from "./create-topic-form";
 import { DeckTopicSelect } from "./deck-topic-select";
+import { OperatorShell } from "./operator-shell";
 
 export const metadata: Metadata = {
   title: "Quản lý nội dung · Lutrish",
@@ -13,16 +15,7 @@ export const metadata: Metadata = {
 
 export default function OperatorPage() {
   return (
-    <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-8 px-4 py-6 sm:px-6">
-      <header className="flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <Brand />
-          <span className="rounded-md bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground">
-            Quản lý nội dung
-          </span>
-        </div>
-        <SignOutButton />
-      </header>
+    <OperatorShell>
       <section className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">Bộ từ của Lutrish</h1>
         <p className="text-muted-foreground">
@@ -33,6 +26,22 @@ export default function OperatorPage() {
         <CuratedDeckTable />
       </Suspense>
       <section className="flex flex-col gap-2">
+        <h2 className="text-xl font-semibold tracking-tight">Bài đọc</h2>
+        <p className="text-muted-foreground">
+          Soạn, duyệt và đăng bài đọc để người học luyện dịch.
+        </p>
+        <Link
+          href="/quan-ly/bai-doc"
+          className={buttonVariants({
+            variant: "outline",
+            className: "mt-2 self-start",
+          })}
+        >
+          Quản lý bài đọc
+          <ArrowRight />
+        </Link>
+      </section>
+      <section className="flex flex-col gap-2">
         <h2 className="text-xl font-semibold tracking-tight">Chủ đề</h2>
         <p className="text-muted-foreground">
           Danh sách chủ đề dùng chung cho bộ từ và bài đọc.
@@ -41,7 +50,7 @@ export default function OperatorPage() {
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <TopicList />
       </Suspense>
-    </main>
+    </OperatorShell>
   );
 }
 
