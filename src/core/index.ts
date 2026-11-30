@@ -110,7 +110,10 @@ export type { Progress } from "./progress";
 export type { Topic } from "./topic";
 export { DIRECTIONS, MAX_ATTEMPTS, SentenceDoneError } from "./translation";
 export type {
+  CurrentSentence,
   Direction,
+  DoneSentence,
+  PassagePractice,
   SentenceToTranslate,
   TranslationPreferences,
   TranslationResult,

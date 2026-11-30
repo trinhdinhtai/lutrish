@@ -150,6 +150,112 @@ describe("Translating a Sentence of a Passage", () => {
   });
 });
 
+describe("Practising a Passage", () => {
+  it("starts at its first Sentence, shown in the language translated from", async () => {
+    const { core, learnerId, passageId } = await withPassage();
+
+    const practice = await core.passagePractice(learnerId, passageId, "vi-en");
+
+    expect(practice).toMatchObject({
+      sentenceCount: 3,
+      done: [],
+      current: {
+        position: 0,
+        text: "Cuộc họp bắt đầu lúc chín giờ.",
+        attemptsLeft: 3,
+        attempts: [],
+      },
+      finished: false,
+    });
+  });
+
+  it("resumes at the first Sentence not done, with the done ones and their answers above", async () => {
+    const { core, learnerId, passageId } = await withPassage();
+    const at = (position: number) => ({ passageId, position, direction: "en-vi" as const });
+    await core.submitTranslation(learnerId, at(0), "cuộc họp bắt đầu lúc chín giờ");
+    await core.submitTranslation(learnerId, at(1), "Đến đúng giờ nhé.");
+
+    const practice = await core.passagePractice(learnerId, passageId, "en-vi");
+
+    expect(practice).toMatchObject({
+      done: [
+        {
+          position: 0,
+          text: "The meeting starts at nine.",
+          attempts: ["cuộc họp bắt đầu lúc chín giờ"],
+          correct: true,
+          acceptedTranslations: ["Cuộc họp bắt đầu lúc chín giờ."],
+        },
+      ],
+      current: {
+        position: 1,
+        text: "Please be on time!",
+        attemptsLeft: 2,
+        attempts: ["Đến đúng giờ nhé."],
+      },
+      finished: false,
+    });
+  });
+
+  it("is finished once every Sentence is graded Đúng or out of tries", async () => {
+    const { core, learnerId, passageId } = await withPassage();
+    const at = (position: number) => ({ passageId, position, direction: "en-vi" as const });
+    await core.submitTranslation(learnerId, at(0), "Cuộc họp bắt đầu lúc chín giờ.");
+    for (const text of ["Một", "Hai", "Ba"]) {
+      await core.submitTranslation(learnerId, at(1), text);
+    }
+    await core.submitTranslation(learnerId, at(2), "Mang theo ghi chú.");
+
+    const practice = await core.passagePractice(learnerId, passageId, "en-vi");
+
+    expect(practice).toMatchObject({ current: null, finished: true });
+    expect(practice?.done.map((s) => s.correct)).toEqual([true, false, true]);
+  });
+
+  it("keeps progress separate for each direction", async () => {
+    const { core, learnerId, passageId } = await withPassage();
+    await core.submitTranslation(
+      learnerId,
+      { passageId, position: 0, direction: "en-vi" },
+      "Cuộc họp bắt đầu lúc chín giờ.",
+    );
+
+    const practice = await core.passagePractice(learnerId, passageId, "vi-en");
+
+    expect(practice).toMatchObject({ done: [], current: { position: 0 } });
+  });
+
+  it("starts over from the first Sentence when the Learner redoes it", async () => {
+    const { core, learnerId, passageId } = await withPassage();
+    const first = { passageId, position: 0, direction: "en-vi" } as const;
+    await core.submitTranslation(learnerId, first, "Cuộc họp bắt đầu lúc chín giờ.");
+
+    await core.redoPassage(learnerId, passageId, "en-vi");
+
+    expect(await core.passagePractice(learnerId, passageId, "en-vi")).toMatchObject({
+      done: [],
+      current: { position: 0, attemptsLeft: 3, attempts: [] },
+    });
+    expect(
+      await core.submitTranslation(learnerId, first, "Cuộc họp bắt đầu lúc chín giờ."),
+    ).toMatchObject({ grade: "correct", attemptsLeft: 2 });
+  });
+
+  it("is not offered for a Passage that is not published", async () => {
+    const { core, operator, learnerId, topicId } = await withPassage();
+    const draftId = await operator.createPassage({
+      level: "A2",
+      length: "short",
+      topicId,
+      english: "Hello.",
+      vietnamese: "Xin chào.",
+    });
+
+    expect(await core.passagePractice(learnerId, draftId, "en-vi")).toBeNull();
+    await expect(core.redoPassage(learnerId, draftId, "en-vi")).rejects.toThrow();
+  });
+});
+
 /**
  * A Learner and a published A2 Passage at the Topic "Văn phòng", with three
  * Sentences.
