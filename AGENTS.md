@@ -22,12 +22,12 @@ Before starting work on any ticket, create a new branch from an up-to-date `main
 
 Commit ticket work as several small commits, one per logical step, so each can be reviewed on its own. Never put a whole ticket in one commit. Put new dependencies in their own `build:` commit. Every commit must stand alone: typecheck, lint and its tests pass. Fold review fixes into the commit they fix while the branch is unpushed; after that, add a small `fix:` commit.
 
-<!-- BEGIN:nextjs-agent-rules -->
-
 ## UI
 
 - Build UI with shadcn/ui components (`components.json`, base-ui). When a component is missing from `src/components/ui`, add it with `pnpm exec shadcn add <name>` in its own `build:` commit; never fall back to native form controls like `<select>`.
 - Everything a person sees is Vietnamese: text, error messages, aria-labels and URL paths (unaccented slugs such as `/hoc/bo-tu`). Glossary terms in English (Curated Deck, Topic, Passage, Operator) stay in code and docs only; `GLOSSARY.md` gives the on-screen names.
+
+<!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
 
