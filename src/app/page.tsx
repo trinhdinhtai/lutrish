@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Brand } from "@/components/brand";
 import { buttonVariants } from "@/components/ui/button";
 
 const features = [
@@ -20,7 +21,7 @@ export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col px-4 py-6 sm:px-6">
       <header className="flex items-center justify-between">
-        <span className="text-lg font-semibold tracking-tight">Lutrish</span>
+        <Brand />
         <Link href="/sign-in" className={buttonVariants({ variant: "ghost" })}>
           Đăng nhập
         </Link>

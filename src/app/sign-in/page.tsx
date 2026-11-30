@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Brand } from "@/components/brand";
 import {
   Card,
   CardContent,
@@ -14,8 +15,8 @@ export const metadata: Metadata = { title: "Đăng nhập · Lutrish" };
 export default function SignInPage() {
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-12">
-      <Link href="/" className="text-lg font-semibold tracking-tight">
-        Lutrish
+      <Link href="/">
+        <Brand />
       </Link>
       <Card className="w-full max-w-sm">
         <CardHeader>
