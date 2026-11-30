@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <!-- ground shadow -->
+  <ellipse cx="120" cy="226" rx="66" ry="8" fill="#1f3038" opacity=".1"/>
+
+  <!-- tail -->
+  <path d="M160 196C196 200 214 186 222 160C226 148 214 144 208 154C198 172 184 178 160 176Z" fill="#7d4524"/>
+
+  <!-- body -->
+  <path d="M64 170C64 128 88 112 120 112C152 112 176 128 176 170C176 204 152 220 120 220C88 220 64 204 64 170Z" fill="#9c5a30"/>
+  <path d="M150 120C168 132 176 150 176 170C176 204 152 220 120 220C142 210 156 190 156 166C156 146 154 132 150 120Z" fill="#8a4c27"/>
+  <!-- belly -->
+  <path d="M88 172C88 150 102 138 120 138C138 138 152 150 152 172C152 196 138 210 120 210C102 210 88 196 88 172Z" fill="#f6d7ae"/>
+
+  <!-- feet -->
+  <ellipse cx="94" cy="216" rx="20" ry="11" fill="#6b3a1e"/>
+  <ellipse cx="146" cy="216" rx="20" ry="11" fill="#6b3a1e"/>
+
+  <!-- left arm waving -->
+  <path d="M72 142C60 128 48 112 44 98" stroke="#8a4c27" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <circle cx="42" cy="90" r="15" fill="#9c5a30"/>
+  <ellipse cx="42" cy="93" rx="7" ry="5.5" fill="#ff9fb0"/>
+  <circle cx="34" cy="83" r="3" fill="#ff9fb0"/>
+  <circle cx="42" cy="80" r="3" fill="#ff9fb0"/>
+  <circle cx="50" cy="83" r="3" fill="#ff9fb0"/>
+
+  <!-- flashcard (3D button style) -->
+  <g transform="rotate(8 170 168)">
+    <rect x="140" y="146" width="64" height="50" rx="12" fill="#0a5a63"/>
+    <rect x="140" y="140" width="64" height="50" rx="12" fill="#14a3b0"/>
+    <rect x="148" y="146" width="30" height="6" rx="3" fill="#ffffff" opacity=".35"/>
+    <text x="172" y="178" text-anchor="middle" font-family="Be Vietnam Pro, Nunito, Arial Rounded MT Bold, Arial, sans-serif" font-weight="800" font-size="26" fill="#ffffff">Aa</text>
+  </g>
+  <!-- right paw holding card -->
+  <circle cx="140" cy="164" r="13" fill="#9c5a30"/>
+  <path d="M133 158a7 7 0 0 1 12 0" stroke="#7d4524" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- ears -->
+  <circle cx="56" cy="62" r="13" fill="#8a4c27"/>
+  <circle cx="57" cy="63" r="6" fill="#5c3018"/>
+  <circle cx="184" cy="62" r="13" fill="#8a4c27"/>
+  <circle cx="183" cy="63" r="6" fill="#5c3018"/>
+
+  <!-- head -->
+  <ellipse cx="120" cy="90" rx="74" ry="56" fill="#a8653a"/>
+  <!-- flat shade on the right side -->
+  <path d="M172 50C188 62 194 76 194 90C194 122 162 146 120 146C152 136 180 118 180 88C180 74 177 62 172 50Z" fill="#975830"/>
+  <!-- flat highlight on top -->
+  <ellipse cx="104" cy="45" rx="28" ry="8" fill="#bd7a4c"/>
+
+  <!-- face mask -->
+  <path d="M120 74C134 74 142 82 150 82C170 82 184 94 184 110C184 132 158 144 120 144C82 144 56 132 56 110C56 94 70 82 90 82C98 82 106 74 120 74Z" fill="#f6d7ae"/>
+
+  <!-- eyes -->
+  <ellipse cx="90" cy="80" rx="21" ry="23" fill="#ffffff"/>
+  <ellipse cx="150" cy="80" rx="21" ry="23" fill="#ffffff"/>
+  <circle cx="95" cy="83" r="13" fill="#2a1a12"/>
+  <circle cx="145" cy="83" r="13" fill="#2a1a12"/>
+  <circle cx="99" cy="77" r="5" fill="#ffffff"/>
+  <circle cx="149" cy="77" r="5" fill="#ffffff"/>
+  <circle cx="91" cy="89" r="2.2" fill="#ffffff"/>
+  <circle cx="141" cy="89" r="2.2" fill="#ffffff"/>
+  <!-- brows -->
+  <path d="M74 52Q88 44 102 50" stroke="#5c3018" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M138 50Q152 44 166 52" stroke="#5c3018" stroke-width="5" stroke-linecap="round" fill="none"/>
+
+  <!-- cheeks -->
+  <ellipse cx="70" cy="114" rx="11" ry="7" fill="#ff9fb0"/>
+  <ellipse cx="170" cy="114" rx="11" ry="7" fill="#ff9fb0"/>
+
+  <!-- nose -->
+  <path d="M108 104C108 98 132 98 132 104C132 112 124 116 120 116C116 116 108 112 108 104Z" fill="#2a1a12"/>
+  <ellipse cx="114" cy="103" rx="4" ry="2.2" fill="#ffffff" opacity=".6"/>
+
+  <!-- mouth -->
+  <path d="M104 120Q120 118 136 120Q134 138 120 138Q106 138 104 120Z" fill="#7a2230"/>
+  <path d="M110 131Q120 124 130 131Q126 138 120 138Q114 138 110 131Z" fill="#ff7a8c"/>
+  <path d="M120 116V121" stroke="#2a1a12" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- whiskers -->
+  <g stroke="#5c3018" stroke-width="2.5" stroke-linecap="round" fill="none"><path d="M78 118L44 112"/><path d="M78 124L46 128"/><path d="M162 118L196 112"/><path d="M162 124L194 128"/></g>
+  <!-- whisker dots -->
+  <circle cx="94" cy="116" r="2" fill="#c08a5c"/>
+  <circle cx="88" cy="122" r="2" fill="#c08a5c"/>
+  <circle cx="146" cy="116" r="2" fill="#c08a5c"/>
+  <circle cx="152" cy="122" r="2" fill="#c08a5c"/>
+</svg>
