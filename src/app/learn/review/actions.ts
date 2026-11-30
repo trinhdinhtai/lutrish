@@ -14,3 +14,9 @@ export async function rateAction(wordId: string, rating: Rating) {
   await core.rate(learner.id, wordId, rating);
   refresh();
 }
+
+export async function undoAction() {
+  const { learner } = await requireLearner();
+  await core.undoLastRating(learner.id);
+  refresh();
+}

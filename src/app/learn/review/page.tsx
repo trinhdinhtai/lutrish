@@ -6,6 +6,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { ReviewCard } from "./review-card";
+import { UndoButton } from "./undo-button";
 
 export const metadata: Metadata = { title: "Ôn tập · Lutrish" };
 
@@ -21,7 +22,7 @@ export default function ReviewPage() {
 
 async function Review() {
   const { learner } = await requireLearner();
-  const { dueCount, newCount, next } = await core.dailyReview(learner.id);
+  const { dueCount, newCount, next, canUndo } = await core.dailyReview(learner.id);
 
   return (
     <>
@@ -33,14 +34,17 @@ async function Review() {
         >
           <X />
         </Link>
-        {next && (
-          <p className="flex gap-4 text-sm text-muted-foreground tabular-nums">
-            <span>Đến hạn: {dueCount}</span>
-            <span>Từ mới: {newCount}</span>
-          </p>
-        )}
+        <div className="flex items-center gap-2">
+          {next && (
+            <p className="flex gap-4 text-sm text-muted-foreground tabular-nums">
+              <span>Đến hạn: {dueCount}</span>
+              <span>Từ mới: {newCount}</span>
+            </p>
+          )}
+          {canUndo && <UndoButton />}
+        </div>
       </header>
-      {next ? <ReviewCard item={next} /> : <Done />}
+      {next ? <ReviewCard key={next.wordId} item={next} /> : <Done />}
     </>
   );
 }
