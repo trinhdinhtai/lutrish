@@ -76,6 +76,12 @@ Lĩnh vực công việc mà một **Curated Deck** hoặc **Passage** thuộc v
 
 Một đoạn văn tiếng Anh kèm bản tiếng Việt khớp nhau từng **Sentence**, có cấp độ (A1, A2…), độ dài và **Topic**. Passage do **Operator** đăng thì dùng chung; Passage riêng do một **Learner** tạo chỉ Learner đó thấy, trừ khi họ đề xuất và Operator đăng.
 
+Độ dài của Passage đo bằng số **Sentence**:
+
+- **Ngắn** — 4 đến 6 Sentence, khoảng 80 từ tiếng Anh.
+- **Vừa** — 8 đến 12 Sentence, khoảng 180 từ tiếng Anh.
+- **Dài** — 15 đến 20 Sentence, khoảng 350 từ tiếng Anh.
+
 _Tránh_: bài, đoạn văn, bài dịch.
 
 ## Sentence (Câu)
