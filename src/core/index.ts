@@ -55,6 +55,7 @@ export type {
   ReviewLogEntry,
   ReviewWord,
 } from "./daily-review";
+export type { EnrollmentSummary } from "./enrollment";
 export type {
   CuratedDeck,
   CuratedDeckSummary,

@@ -1,6 +1,15 @@
-import { and, asc, eq } from "drizzle-orm";
+import { and, asc, count, eq, isNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
+
+/** A Learner's Enrollment in a Deck, with how far they have got through it. */
+export type EnrollmentSummary = {
+  deckSlug: string;
+  paused: boolean;
+  /** Words of the Deck that became the Learner's Cards. */
+  introducedWordCount: number;
+  wordCount: number;
+};
 
 export function enrollments({ db, clock }: CoreDeps) {
   /** Sets when the Learner's Enrollment in a Curated Deck was paused. */
@@ -62,6 +71,41 @@ export function enrollments({ db, clock }: CoreDeps) {
         .where(eq(schema.enrollment.learnerId, learnerId))
         .orderBy(asc(schema.enrollment.seq));
       return rows.map((r) => r.slug!);
+    },
+
+    /**
+     * The Learner's Enrollments, oldest first, with how many of each Deck's
+     * Words became their Cards. Retired Words count in neither number.
+     */
+    async enrollmentsOf(learnerId: string): Promise<EnrollmentSummary[]> {
+      const rows = await db
+        .select({
+          deckSlug: schema.deck.slug,
+          pausedAt: schema.enrollment.pausedAt,
+          introducedWordCount: count(schema.card.id),
+          wordCount: count(schema.word.id),
+        })
+        .from(schema.enrollment)
+        .innerJoin(schema.deck, eq(schema.deck.id, schema.enrollment.deckId))
+        .leftJoin(
+          schema.word,
+          and(eq(schema.word.deckId, schema.deck.id), isNull(schema.word.retiredAt)),
+        )
+        .leftJoin(
+          schema.card,
+          and(
+            eq(schema.card.wordId, schema.word.id),
+            eq(schema.card.learnerId, learnerId),
+          ),
+        )
+        .where(eq(schema.enrollment.learnerId, learnerId))
+        .groupBy(schema.enrollment.id, schema.deck.slug)
+        .orderBy(asc(schema.enrollment.seq));
+      return rows.map(({ deckSlug, pausedAt, ...counts }) => ({
+        deckSlug: deckSlug!,
+        paused: pausedAt !== null,
+        ...counts,
+      }));
     },
   };
 }
