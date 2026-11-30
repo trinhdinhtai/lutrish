@@ -67,7 +67,10 @@ export type {
 export type { EnrollmentSummary } from "./enrollment";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
 export type {
+  AcceptedTranslation,
   Length,
+  PublishBlocker,
+  PublishResult,
   Level,
   Passage,
   PassageDetails,

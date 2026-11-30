@@ -1,4 +1,4 @@
-import { asc, eq } from "drizzle-orm";
+import { and, asc, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import type { Topic } from "./topic";
@@ -150,6 +150,81 @@ export function passageEditing({ db, clock }: CoreDeps) {
       });
     },
 
+    /**
+     * Publishes the draft `id` when both sides have the same number of
+     * Sentences, at least one, and none is empty. Each Sentence then keeps
+     * its position for good, and starts with the other side of its pair as
+     * its Accepted Translation in each direction. Otherwise returns every
+     * reason it cannot be published yet.
+     */
+    async publishPassage(id: string): Promise<PublishResult> {
+      return db.transaction(async (tx) => {
+        // Locked so two publishes at once cannot both add the answers.
+        const [row] = await tx
+          .select({ state: schema.passage.state })
+          .from(schema.passage)
+          .where(eq(schema.passage.id, id))
+          .for("update");
+        if (!row) throw new Error(`No Passage "${id}"`);
+        if (row.state !== "draft") {
+          return { published: false, reasons: [{ kind: "not-draft" }] };
+        }
+
+        const reasons = publishBlockers(await readSides(tx, id));
+        if (reasons.length > 0) return { published: false, reasons };
+
+        const now = clock.now();
+        await tx
+          .update(schema.passage)
+          .set({ state: "published", publishedAt: now })
+          .where(eq(schema.passage.id, id));
+        const sentences = await tx
+          .select()
+          .from(schema.sentence)
+          .where(eq(schema.sentence.passageId, id));
+        const fromPassage = { source: "passage", state: "accepted", createdAt: now } as const;
+        await tx.insert(schema.acceptedTranslation).values(
+          sentences.flatMap((s) => [
+            { ...fromPassage, sentenceId: s.id, direction: "en-vi" as const, text: s.vietnamese! },
+            { ...fromPassage, sentenceId: s.id, direction: "vi-en" as const, text: s.english! },
+          ]),
+        );
+        return { published: true };
+      });
+    },
+
+    /**
+     * Every Accepted Translation of the Sentence at `position` of Passage
+     * `passageId`, Anh → Việt first, oldest first within a direction.
+     */
+    async acceptedTranslationsOf(
+      passageId: string,
+      position: number,
+    ): Promise<AcceptedTranslation[]> {
+      return db
+        .select({
+          direction: schema.acceptedTranslation.direction,
+          text: schema.acceptedTranslation.text,
+          source: schema.acceptedTranslation.source,
+          state: schema.acceptedTranslation.state,
+        })
+        .from(schema.acceptedTranslation)
+        .innerJoin(
+          schema.sentence,
+          eq(schema.sentence.id, schema.acceptedTranslation.sentenceId),
+        )
+        .where(
+          and(
+            eq(schema.sentence.passageId, passageId),
+            eq(schema.sentence.position, position),
+          ),
+        )
+        .orderBy(
+          asc(schema.acceptedTranslation.direction),
+          asc(schema.acceptedTranslation.createdAt),
+        );
+    },
+
     /** The Passage `id` with both sides, or null when there is none. */
     async getPassage(id: string): Promise<Passage | null> {
       const [row] = await db
@@ -179,6 +254,44 @@ export function passageEditing({ db, clock }: CoreDeps) {
 export type Side = "english" | "vietnamese";
 
 type Sides = Record<Side, string[]>;
+
+/** Why a Passage cannot be published yet. */
+export type PublishBlocker =
+  | { kind: "not-draft" }
+  | { kind: "no-sentences" }
+  | { kind: "count-mismatch"; english: number; vietnamese: number }
+  | { kind: "empty-sentence"; side: Side; position: number };
+
+export type PublishResult =
+  | { published: true }
+  | { published: false; reasons: PublishBlocker[] };
+
+export type AcceptedTranslation = {
+  direction: "en-vi" | "vi-en";
+  text: string;
+  source: "passage" | "learner";
+  state: "accepted" | "pending" | "hidden";
+};
+
+function publishBlockers({ english, vietnamese }: Sides): PublishBlocker[] {
+  if (english.length === 0 && vietnamese.length === 0) {
+    return [{ kind: "no-sentences" }];
+  }
+  const reasons: PublishBlocker[] = [];
+  if (english.length !== vietnamese.length) {
+    reasons.push({
+      kind: "count-mismatch",
+      english: english.length,
+      vietnamese: vietnamese.length,
+    });
+  }
+  for (const side of ["english", "vietnamese"] as const) {
+    for (const [position, text] of { english, vietnamese }[side].entries()) {
+      if (!text) reasons.push({ kind: "empty-sentence", side, position });
+    }
+  }
+  return reasons;
+}
 
 /** Thrown when a change only a draft allows is asked of a published Passage. */
 export class PassageNotDraftError extends Error {

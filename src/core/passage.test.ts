@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { NotOperatorError, type Core } from ".";
+import { NotOperatorError, PassageNotDraftError, type Core } from ".";
 import { createTestCore } from "./testing";
 
 const now = new Date("2026-11-30T08:00:00Z");
@@ -142,6 +142,101 @@ describe("Passage", () => {
       level: "C1",
       length: "long",
       topic: software,
+    });
+  });
+
+  it("refuses to publish a draft whose sides have different Sentence counts", async () => {
+    const { operator, id } = await withDraft({
+      english: "Send the report today, please.",
+      vietnamese: "Hãy gửi báo cáo. Ngay hôm nay nhé.",
+    });
+
+    expect(await operator.publishPassage(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "count-mismatch", english: 1, vietnamese: 2 }],
+    });
+    expect(await operator.getPassage(id)).toMatchObject({ state: "draft" });
+  });
+
+  it("refuses to publish a draft with an empty Sentence, saying where", async () => {
+    const { operator, id } = await withDraft({
+      english: "One. Two.",
+      vietnamese: "Một. Hai.",
+    });
+    await operator.editDraftSentence(id, "english", 1, "  ");
+
+    expect(await operator.publishPassage(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "empty-sentence", side: "english", position: 1 }],
+    });
+  });
+
+  it("refuses to publish a draft with no Sentence at all", async () => {
+    const { operator, id } = await withDraft({ english: "", vietnamese: "" });
+
+    expect(await operator.publishPassage(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "no-sentences" }],
+    });
+  });
+
+  it("publishes a draft once both sides match, with each pair's other side accepted in each direction", async () => {
+    const { operator, id } = await withDraft({
+      english: "Send the report today, please.",
+      vietnamese: "Hãy gửi báo cáo. Ngay hôm nay nhé.",
+    });
+    await operator.mergeDraftSentences(id, "vietnamese", 0);
+
+    expect(await operator.publishPassage(id)).toEqual({ published: true });
+
+    expect(await operator.getPassage(id)).toMatchObject({ state: "published" });
+    expect(await operator.acceptedTranslationsOf(id, 0)).toEqual([
+      {
+        direction: "en-vi",
+        text: "Hãy gửi báo cáo. Ngay hôm nay nhé.",
+        source: "passage",
+        state: "accepted",
+      },
+      {
+        direction: "vi-en",
+        text: "Send the report today, please.",
+        source: "passage",
+        state: "accepted",
+      },
+    ]);
+  });
+
+  it("refuses to change a published Passage's Sentences or details as a draft", async () => {
+    const { core, operator, id } = await withDraft({
+      english: "One. Two.",
+      vietnamese: "Một. Hai.",
+    });
+    await operator.publishPassage(id);
+    const meetings = await topicNamed(core, "Họp hành");
+
+    await expect(
+      operator.editDraftSentence(id, "english", 0, "Uno."),
+    ).rejects.toThrow(PassageNotDraftError);
+    await expect(
+      operator.mergeDraftSentences(id, "english", 0),
+    ).rejects.toThrow(PassageNotDraftError);
+    await expect(
+      operator.splitDraftSentence(id, "english", 0, 2),
+    ).rejects.toThrow(PassageNotDraftError);
+    await expect(
+      operator.setDraftPassageDetails(id, {
+        level: "B2",
+        length: "long",
+        topicId: meetings.id,
+      }),
+    ).rejects.toThrow(PassageNotDraftError);
+    expect(await operator.publishPassage(id)).toEqual({
+      published: false,
+      reasons: [{ kind: "not-draft" }],
+    });
+    expect(await operator.getPassage(id)).toMatchObject({
+      level: "A2",
+      english: ["One.", "Two."],
     });
   });
 
