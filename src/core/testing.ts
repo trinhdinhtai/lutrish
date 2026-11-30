@@ -5,6 +5,7 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Clock } from ".";
+import { setOperator } from "./operator";
 
 /** A clock tests can move forward. */
 export type TestClock = Clock & { set(date: Date): void };
@@ -43,5 +44,15 @@ export async function createTestCore({ now }: { now: Date }) {
       .where(eq(schema.learner.id, learnerId));
   }
 
-  return { core: createCore({ db, clock }), clock, signUp, setTimezone };
+  /** Stands in for scripts/set-operator.ts. */
+  const setOperatorFlag = (email: string, isOperator: boolean) =>
+    setOperator(db, email, isOperator);
+
+  return {
+    core: createCore({ db, clock }),
+    clock,
+    signUp,
+    setTimezone,
+    setOperator: setOperatorFlag,
+  };
 }

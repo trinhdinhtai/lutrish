@@ -28,6 +28,11 @@ export const user = pgTable("user", {
     .defaultNow()
     .$onUpdate(() => new Date())
     .notNull(),
+  /**
+   * Whether this account is an Operator. Not a Better Auth field, so no
+   * auth endpoint can set it; only the database or scripts/set-operator.ts.
+   */
+  isOperator: boolean("is_operator").default(false).notNull(),
 });
 
 export const session = pgTable("session", {
