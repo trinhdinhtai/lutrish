@@ -74,7 +74,9 @@ export type {
   Level,
   Passage,
   PassageDetails,
+  PassageFilter,
   PassageState,
+  PassageSummary,
   Side,
 } from "./passage";
 export type { Progress } from "./progress";

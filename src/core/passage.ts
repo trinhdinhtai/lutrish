@@ -1,4 +1,4 @@
-import { and, asc, eq } from "drizzle-orm";
+import { and, asc, desc, eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import type { Topic } from "./topic";
@@ -12,6 +12,23 @@ export type PassageState = "draft" | "published" | "hidden";
 
 /** How a Passage is filed. */
 export type PassageDetails = { level: Level; length: Length; topicId: string };
+
+/** Which Passages to list; a missing field matches any value. */
+export type PassageFilter = {
+  state?: PassageState;
+  level?: Level;
+  topicId?: string;
+};
+
+export type PassageSummary = {
+  id: string;
+  level: Level;
+  length: Length;
+  topic: Topic;
+  state: PassageState;
+  firstSentence: string;
+  sentenceCount: number;
+};
 
 /** A Passage with both sides, Sentence by Sentence. */
 export type Passage = {
@@ -234,6 +251,48 @@ export function passageEditing({ db, clock }: CoreDeps) {
         await requireDraft(tx, id);
         await tx.delete(schema.passage).where(eq(schema.passage.id, id));
       });
+    },
+
+    /**
+     * Every Passage matching the filter, newest first, with its first
+     * English Sentence and its number of Sentence pairs.
+     */
+    async listPassages(filter: PassageFilter): Promise<PassageSummary[]> {
+      const rows = await db
+        .select({
+          id: schema.passage.id,
+          level: schema.passage.level,
+          length: schema.passage.length,
+          state: schema.passage.state,
+          topicId: schema.topic.id,
+          topicName: schema.topic.name,
+          firstSentence: sql<string | null>`(
+            select ${schema.sentence.english} from ${schema.sentence}
+            where ${schema.sentence.passageId} = ${schema.passage.id}
+            and ${schema.sentence.position} = 0)`,
+          sentenceCount: sql<number>`(
+            select count(*) from ${schema.sentence}
+            where ${schema.sentence.passageId} = ${schema.passage.id})`.mapWith(
+            Number,
+          ),
+        })
+        .from(schema.passage)
+        .innerJoin(schema.topic, eq(schema.topic.id, schema.passage.topicId))
+        .where(
+          and(
+            filter.state ? eq(schema.passage.state, filter.state) : undefined,
+            filter.level ? eq(schema.passage.level, filter.level) : undefined,
+            filter.topicId
+              ? eq(schema.passage.topicId, filter.topicId)
+              : undefined,
+          ),
+        )
+        .orderBy(desc(schema.passage.createdAt));
+      return rows.map(({ topicId, topicName, firstSentence, ...passage }) => ({
+        ...passage,
+        topic: { id: topicId, name: topicName },
+        firstSentence: firstSentence ?? "",
+      }));
     },
 
     /** The Passage `id` with both sides, or null when there is none. */

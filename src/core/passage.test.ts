@@ -265,6 +265,50 @@ describe("Passage", () => {
     expect(await operator.acceptedTranslationsOf(id, 0)).toHaveLength(2);
   });
 
+  it("lists Passages newest first, filtered by state, level and Topic", async () => {
+    const { core, clock, operator } = await withOperator();
+    const office = await topicNamed(core, "Văn phòng");
+    const meetings = await topicNamed(core, "Họp hành");
+    const create = async (
+      level: "A2" | "B1",
+      topicId: string,
+      english: string,
+      minutes: number,
+    ) => {
+      clock.set(new Date(now.getTime() + minutes * 60_000));
+      return operator.createPassage({
+        level,
+        length: "short",
+        topicId,
+        english,
+        vietnamese: "Một. Hai.",
+      });
+    };
+    const printer = await create("A2", office.id, "The printer is out. Fix it.", 1);
+    const agenda = await create("B1", meetings.id, "Read the agenda. Then reply.", 2);
+    const minutes = await create("A2", meetings.id, "Take minutes. Share them.", 3);
+    await operator.publishPassage(minutes);
+
+    const ids = async (filter: Parameters<typeof operator.listPassages>[0]) =>
+      (await operator.listPassages(filter)).map((p) => p.id);
+
+    expect(await ids({})).toEqual([minutes, agenda, printer]);
+    expect(await ids({ state: "draft" })).toEqual([agenda, printer]);
+    expect(await ids({ level: "A2" })).toEqual([minutes, printer]);
+    expect(await ids({ topicId: meetings.id, state: "published" })).toEqual([
+      minutes,
+    ]);
+    expect((await operator.listPassages({ level: "B1" }))[0]).toEqual({
+      id: agenda,
+      level: "B1",
+      length: "short",
+      topic: meetings,
+      state: "draft",
+      firstSentence: "Read the agenda.",
+      sentenceCount: 2,
+    });
+  });
+
   it("gives a Learner no way to create a Passage", async () => {
     const { core, signUp } = await createTestCore({ now });
     const userId = await signUp("lan@example.com");
