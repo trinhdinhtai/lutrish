@@ -12,7 +12,7 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
    - `BETTER_AUTH_SECRET`: tạo bằng `openssl rand -base64 32`.
    - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: OAuth client trên Google Cloud, redirect URI `http://localhost:3000/api/auth/callback/google`. Chưa có thì vẫn đăng nhập được bằng magic link.
    - `DATABASE_URL` và `MAILPIT_URL` đã trỏ sẵn vào Docker. `RESEND_API_KEY` để trống khi dev: email magic link sẽ vào Mailpit.
-4. `pnpm db:migrate` để tạo bảng.
+4. `pnpm db:migrate` để tạo bảng, rồi `pnpm db:import-decks` để nạp Curated Deck.
 5. `pnpm dev` rồi mở http://localhost:3000.
 
 ## Script
@@ -25,6 +25,36 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 | `pnpm test` | Test lõi nghiệp vụ (PGlite, không cần database) |
 | `pnpm db:generate` | Sinh migration từ `src/db/schema.ts` |
 | `pnpm db:migrate` | Áp migration vào `DATABASE_URL` |
+| `pnpm db:import-decks` | Import Curated Deck từ `content/decks/` vào `DATABASE_URL` |
+
+## Curated Deck
+
+Mỗi Curated Deck là một file JSON trong `content/decks/` (mẫu: `hop-hanh.json`):
+
+```json
+{
+  "slug": "hop-hanh",
+  "title": "Họp hành",
+  "description": "Từ vựng để tham gia và điều phối các cuộc họp công việc.",
+  "words": [
+    {
+      "key": "agenda-n",
+      "term": "agenda",
+      "partOfSpeech": "n",
+      "meaning": "chương trình họp",
+      "ipa": "/əˈdʒendə/",
+      "example": "Let's go through the agenda before we start.",
+      "exampleTranslation": "Chúng ta cùng xem qua chương trình họp trước khi bắt đầu nhé."
+    }
+  ]
+}
+```
+
+- `slug` (Deck) và `key` (Word) là khóa ổn định: chỉ gồm chữ thường, số và dấu gạch ngang. Đừng đổi khóa sau khi đã import, vì đổi khóa nghĩa là retire Word cũ và tạo Word mới.
+- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word, khóa `book-n` và `book-v`).
+- Import lại an toàn: Word mới được tạo, Word sửa nội dung được cập nhật tại chỗ, Word bị gỡ khỏi file được đánh dấu retired (không xóa) và quay lại nếu thêm lại vào file. Chạy hai lần liên tiếp không đổi gì.
+- Muốn gỡ cả một Deck thì giữ file và xóa hết `words`: import sẽ retire toàn bộ Word. Xóa hẳn file thì import bỏ qua Deck đó, Deck vẫn hiện với Word cũ.
+- File sai định dạng thì không import gì cả, script liệt kê từng lỗi kèm tên file và vị trí.
 
 ## Cấu trúc
 

@@ -8,6 +8,13 @@
       "when": 1795775253121,
       "tag": "0000_init",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796010742454,
+      "tag": "0001_curated_decks",
+      "breakpoints": true
     }
   ]
 }
