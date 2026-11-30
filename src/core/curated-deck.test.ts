@@ -120,4 +120,33 @@ describe("Curated Deck import", () => {
       "minutes",
     ]);
   });
+
+  it("retires Words removed from a file and leaves them out of the Deck", async () => {
+    const { core } = await createTestCore({ now });
+    await core.importCuratedDecks([file(meetings)]);
+
+    await core.importCuratedDecks([
+      file({ ...meetings, words: [meetings.words[1]] }),
+    ]);
+
+    const deck = await core.getCuratedDeck("hop-hanh");
+    expect(deck?.words.map((w) => w.key)).toEqual(["minutes"]);
+    expect(await core.listCuratedDecks()).toMatchObject([
+      { slug: "hop-hanh", wordCount: 1 },
+    ]);
+  });
+
+  it("keeps a retired Word, bringing the same Word back when it returns to the file", async () => {
+    const { core } = await createTestCore({ now });
+    await core.importCuratedDecks([file(meetings)]);
+    const [agenda] = (await core.getCuratedDeck("hop-hanh"))!.words;
+
+    await core.importCuratedDecks([
+      file({ ...meetings, words: [meetings.words[1]] }),
+    ]);
+    await core.importCuratedDecks([file(meetings)]);
+
+    const deck = await core.getCuratedDeck("hop-hanh");
+    expect(deck?.words[0]).toEqual(agenda);
+  });
 });

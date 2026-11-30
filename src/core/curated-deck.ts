@@ -90,7 +90,7 @@ export function curatedDecks({ db, clock }: CoreDeps) {
           );
 
           for (const [position, { key, ...content }] of input.words.entries()) {
-            const fields = { ...content, position };
+            const fields = { ...content, position, retiredAt: null };
             const current = existing.get(key);
             if (!current) {
               await tx.insert(schema.word).values({
@@ -106,6 +106,17 @@ export function curatedDecks({ db, clock }: CoreDeps) {
                 .set({ ...fields, updatedAt: now })
                 .where(eq(schema.word.id, current.id));
             }
+          }
+
+          // Removed Words are retired, not deleted: Learners' Cards and
+          // review history point at them.
+          const kept = new Set(input.words.map((w) => w.key));
+          for (const current of existing.values()) {
+            if (current.retiredAt || kept.has(current.key!)) continue;
+            await tx
+              .update(schema.word)
+              .set({ retiredAt: now, updatedAt: now })
+              .where(eq(schema.word.id, current.id));
           }
         }
       });
