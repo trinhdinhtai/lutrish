@@ -43,7 +43,7 @@ export function DeckTopicSelect({
   return (
     <div className="flex flex-col gap-1">
       <select
-        aria-label={`Topic của ${deckTitle}`}
+        aria-label={`Chủ đề của ${deckTitle}`}
         value={value}
         disabled={pending}
         onChange={(event) => save(event.currentTarget.value)}
@@ -51,7 +51,7 @@ export function DeckTopicSelect({
       >
         {value === "" && (
           <option value="" disabled>
-            Chưa có Topic
+            Chưa chọn chủ đề
           </option>
         )}
         {topics.map((topic) => (
@@ -62,7 +62,7 @@ export function DeckTopicSelect({
       </select>
       {failed && (
         <p role="alert" className="text-xs text-destructive">
-          Không lưu được Topic. Hãy thử lại.
+          Không lưu được chủ đề. Hãy thử lại.
         </p>
       )}
     </div>

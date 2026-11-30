@@ -21,7 +21,7 @@ export function CreateTopicForm() {
 
   return (
     <form ref={formRef} action={formAction} className="flex flex-col gap-2">
-      <Label htmlFor="topic-name">Thêm Topic</Label>
+      <Label htmlFor="topic-name">Thêm chủ đề</Label>
       <div className="flex gap-2">
         <Input
           id="topic-name"
