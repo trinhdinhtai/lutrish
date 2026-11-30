@@ -65,6 +65,20 @@ export type {
   ReviewWord,
 } from "./daily-review";
 export type { EnrollmentSummary } from "./enrollment";
+export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
+export type {
+  AcceptedTranslation,
+  Length,
+  PublishBlocker,
+  PublishResult,
+  Level,
+  Passage,
+  PassageDetails,
+  PassageFilter,
+  PassageState,
+  PassageSummary,
+  Side,
+} from "./passage";
 export type { Progress } from "./progress";
 export type { Topic } from "./topic";
 export type {
