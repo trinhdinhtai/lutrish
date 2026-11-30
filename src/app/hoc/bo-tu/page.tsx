@@ -33,7 +33,7 @@ export default function DecksPage() {
       </header>
       <section className="flex flex-col gap-2">
         <Link
-          href="/learn"
+          href="/hoc"
           className={buttonVariants({
             variant: "ghost",
             size: "sm",

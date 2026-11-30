@@ -46,7 +46,7 @@ async function Greeting() {
             Chọn một bộ từ của Lutrish để bắt đầu. Mỗi ngày bạn sẽ học tối đa{" "}
             {learner.newWordLimit} từ mới.
           </p>
-          <Link href="/learn/decks" className={buttonVariants()}>
+          <Link href="/hoc/bo-tu" className={buttonVariants()}>
             Xem bộ từ của Lutrish
           </Link>
         </div>
@@ -60,7 +60,7 @@ async function Greeting() {
           </dl>
           {review.next ? (
             <Link
-              href="/learn/review"
+              href="/hoc/on-tap"
               className={buttonVariants({ size: "lg", className: "h-11" })}
             >
               Bắt đầu ôn tập
@@ -76,13 +76,13 @@ async function Greeting() {
           )}
           <div className="grid grid-cols-2 gap-3">
             <Link
-              href="/learn/decks"
+              href="/hoc/bo-tu"
               className={buttonVariants({ variant: "outline", className: "h-11" })}
             >
               Bộ từ của Lutrish
             </Link>
             <Link
-              href="/learn/progress"
+              href="/hoc/tien-do"
               className={buttonVariants({ variant: "outline", className: "h-11" })}
             >
               Tiến độ

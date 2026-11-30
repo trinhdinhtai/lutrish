@@ -20,7 +20,7 @@ export default function ProgressPage() {
       </header>
       <section className="flex flex-col gap-2">
         <Link
-          href="/learn"
+          href="/hoc"
           className={buttonVariants({
             variant: "ghost",
             size: "sm",

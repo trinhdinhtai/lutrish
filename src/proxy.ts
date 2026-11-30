@@ -6,11 +6,11 @@ import { NextResponse, type NextRequest } from "next/server";
 // requireOperator().
 export function proxy(request: NextRequest) {
   if (!getSessionCookie(request)) {
-    return NextResponse.redirect(new URL("/sign-in", request.url));
+    return NextResponse.redirect(new URL("/dang-nhap", request.url));
   }
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ["/learn/:path*", "/admin/:path*"],
+  matcher: ["/hoc/:path*", "/quan-ly/:path*"],
 };

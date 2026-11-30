@@ -8,7 +8,7 @@ import { core } from "./core";
 /** The current session. Sends visitors without a valid one to sign in. */
 async function requireSession() {
   const session = await auth.api.getSession({ headers: await headers() });
-  if (!session) redirect("/sign-in");
+  if (!session) redirect("/dang-nhap");
   return session;
 }
 
@@ -25,7 +25,7 @@ export async function requireLearner() {
 
 /**
  * The signed-in account's Operator actions. Sends visitors to the sign-in page
- * and Learners who are not Operators back to /learn.
+ * and Learners who are not Operators back to /hoc.
  */
 export async function requireOperator() {
   const session = await requireSession();
@@ -33,7 +33,7 @@ export async function requireOperator() {
   try {
     return await core.asOperator(session.user.id);
   } catch (error) {
-    if (error instanceof NotOperatorError) redirect("/learn");
+    if (error instanceof NotOperatorError) redirect("/hoc");
     throw error;
   }
 }
