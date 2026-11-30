@@ -43,6 +43,13 @@
       "when": 1796018890956,
       "tag": "0005_undoable_rating",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796020206460,
+      "tag": "0006_enrollment_pause",
+      "breakpoints": true
     }
   ]
 }
