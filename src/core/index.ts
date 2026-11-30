@@ -2,6 +2,7 @@ import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import { eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import { curatedDecks } from "./curated-deck";
+import { dailyReviews } from "./daily-review";
 import { enrollments } from "./enrollment";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
@@ -19,6 +20,7 @@ export function createCore({ db, clock }: CoreDeps) {
   return {
     ...curatedDecks({ db, clock }),
     ...enrollments({ db, clock }),
+    ...dailyReviews({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -44,6 +46,14 @@ export function createCore({ db, clock }: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
+export type {
+  DailyReview,
+  FsrsState,
+  Rating,
+  ReviewItem,
+  ReviewLogEntry,
+  ReviewWord,
+} from "./daily-review";
 export type {
   CuratedDeck,
   CuratedDeckSummary,
