@@ -41,6 +41,8 @@ export type DailyReview = {
   /** New Words still to introduce today. */
   newCount: number;
   next: ReviewItem | null;
+  /** Whether the Learner's latest Rating can still be undone. */
+  canUndo: boolean;
 };
 
 /** The FSRS state of a Card, as recorded in its review log. */
@@ -269,6 +271,25 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     };
   }
 
+  /** The Learner's undoable Rating, if they made it today. */
+  async function undoableRating(q: Db, learner: Learner, now: Date) {
+    if (!learner.undoableReviewLogId) return undefined;
+    const [log] = await q
+      .select({
+        id: schema.reviewLog.id,
+        cardId: schema.reviewLog.cardId,
+        before: schema.reviewLog.before,
+      })
+      .from(schema.reviewLog)
+      .where(
+        and(
+          eq(schema.reviewLog.id, learner.undoableReviewLogId),
+          gte(schema.reviewLog.reviewedAt, startOfDay(now, learner.timezone)),
+        ),
+      );
+    return log;
+  }
+
   return {
     /**
      * Today's Daily Review for the Learner and what to show next: Cards due
@@ -277,9 +298,10 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     async dailyReview(learnerId: string): Promise<DailyReview> {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
-      const [{ dueNow, later }, newWords] = await Promise.all([
+      const [{ dueNow, later }, newWords, undoable] = await Promise.all([
         dueCardsToday(db, learner, now),
         newWordsToday(db, learner, now),
+        undoableRating(db, learner, now),
       ]);
 
       const nextCard = dueNow[0] ?? (newWords.length === 0 ? later[0] : undefined);
@@ -308,6 +330,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
         dueCount: dueNow.length + later.length,
         newCount: newWords.length,
         next,
+        canUndo: undoable !== undefined,
       };
     },
 
@@ -365,13 +388,52 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           }).card,
         );
         await tx.update(schema.card).set(after).where(eq(schema.card.id, card.id));
-        await tx.insert(schema.reviewLog).values({
-          cardId: card.id,
-          rating,
-          reviewedAt: now,
-          before,
-          after,
-        });
+        const [log] = await tx
+          .insert(schema.reviewLog)
+          .values({ cardId: card.id, rating, reviewedAt: now, before, after })
+          .returning({ id: schema.reviewLog.id });
+        await tx
+          .update(schema.learner)
+          .set({ undoableReviewLogId: log.id })
+          .where(eq(schema.learner.id, learnerId));
+      });
+    },
+
+    /**
+     * Takes back the Learner's latest Rating, if they made it today: its
+     * Card gets the FSRS state it had before and the Rating leaves the review
+     * log. A new Word rated for the first time becomes a new Word again. Only
+     * one Rating can be taken back; the next one becomes undoable once the
+     * Learner rates again.
+     * Returns whether there was a Rating to take back.
+     */
+    async undoLastRating(learnerId: string): Promise<boolean> {
+      const now = clock.now();
+      return db.transaction(async (tx) => {
+        // Locked like in `rate`, so an undo cannot race a Rating.
+        const [learner] = await tx
+          .select()
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        if (!learner) throw new Error(`No Learner "${learnerId}"`);
+        const last = await undoableRating(tx, learner, now);
+        if (!last) return false;
+
+        await tx
+          .update(schema.learner)
+          .set({ undoableReviewLogId: null })
+          .where(eq(schema.learner.id, learnerId));
+
+        const before = reviveState(last.before);
+        if (before.scheduleStatus === "new") {
+          // The Rating made the Card: removing it removes its log too.
+          await tx.delete(schema.card).where(eq(schema.card.id, last.cardId));
+        } else {
+          await tx.update(schema.card).set(before).where(eq(schema.card.id, last.cardId));
+          await tx.delete(schema.reviewLog).where(eq(schema.reviewLog.id, last.id));
+        }
+        return true;
       });
     },
 
