@@ -1,6 +1,7 @@
 import { and, asc, count, eq, isNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
+import type { Topic } from "./topic";
 import {
   parseCuratedDeckFiles,
   type CuratedWordInput,
@@ -12,6 +13,7 @@ export type CuratedDeckSummary = {
   slug: string;
   title: string;
   description: string;
+  topic: Topic | null;
   wordCount: number;
 };
 
@@ -21,7 +23,7 @@ export type ImportSummary = {
   words: { created: number; updated: number; retired: number };
 };
 
-export type CuratedDeck = Omit<CuratedDeckSummary, "wordCount"> & {
+export type CuratedDeck = Omit<CuratedDeckSummary, "wordCount" | "topic"> & {
   words: CuratedWord[];
 };
 
@@ -127,14 +129,17 @@ export function curatedDecks({ db, clock }: CoreDeps) {
 
     /** Curated Decks with their number of Words still in use, by title. */
     async listCuratedDecks(): Promise<CuratedDeckSummary[]> {
-      return db
+      const rows = await db
         .select({
           slug: schema.deck.slug,
           title: schema.deck.title,
           description: schema.deck.description,
+          topicId: schema.topic.id,
+          topicName: schema.topic.name,
           wordCount: count(schema.word.id),
         })
         .from(schema.deck)
+        .leftJoin(schema.topic, eq(schema.topic.id, schema.deck.topicId))
         .leftJoin(
           schema.word,
           and(
@@ -143,8 +148,13 @@ export function curatedDecks({ db, clock }: CoreDeps) {
           ),
         )
         .where(eq(schema.deck.kind, "curated"))
-        .groupBy(schema.deck.id)
-        .orderBy(asc(schema.deck.title)) as Promise<CuratedDeckSummary[]>;
+        .groupBy(schema.deck.id, schema.topic.id)
+        .orderBy(asc(schema.deck.title));
+      return rows.map(({ topicId, topicName, slug, ...deck }) => ({
+        ...deck,
+        slug: slug!,
+        topic: topicId ? { id: topicId, name: topicName! } : null,
+      }));
     },
 
     /** A Curated Deck with its Words still in use, in file order. */
@@ -180,6 +190,31 @@ export function curatedDecks({ db, clock }: CoreDeps) {
         description: deck.description,
         words: words as CuratedWord[],
       };
+    },
+  };
+}
+
+/**
+ * Curated Deck actions only an Operator may take. Reached through asOperator.
+ */
+export function curatedDeckEditing({ db, clock }: CoreDeps) {
+  return {
+    /** Gives the Curated Deck `slug` the Topic `topicId`, replacing any other. */
+    async setCuratedDeckTopic(slug: string, topicId: string): Promise<void> {
+      const [topic] = await db
+        .select({ id: schema.topic.id })
+        .from(schema.topic)
+        .where(eq(schema.topic.id, topicId));
+      if (!topic) throw new Error(`No Topic "${topicId}"`);
+
+      const updated = await db
+        .update(schema.deck)
+        .set({ topicId, updatedAt: clock.now() })
+        .where(
+          and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)),
+        )
+        .returning({ id: schema.deck.id });
+      if (updated.length === 0) throw new Error(`No Curated Deck "${slug}"`);
     },
   };
 }

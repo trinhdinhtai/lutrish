@@ -12,8 +12,10 @@ import {
   text,
   timestamp,
   unique,
+  uniqueIndex,
   uuid,
 } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
 
 // Better Auth core tables (user, session, account, verification).
 
@@ -100,6 +102,20 @@ export const learner = pgTable("learner", {
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
 });
 
+/**
+ * A Topic: the field of work a Curated Deck or Passage belongs to. The list
+ * is shared and managed by Operators; names are unique whatever their case.
+ */
+export const topic = pgTable(
+  "topic",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    name: text("name").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [uniqueIndex("topic_name_unique").on(sql`lower(${t.name})`)],
+);
+
 /** A Deck. Curated Decks have a stable slug so imports can find them again. */
 export const deck = pgTable("deck", {
   id: uuid("id").primaryKey().defaultRandom(),
@@ -107,6 +123,8 @@ export const deck = pgTable("deck", {
   slug: text("slug").unique(),
   title: text("title").notNull(),
   description: text("description").notNull(),
+  /** The Topic of a Curated Deck; none until an Operator gives it one. */
+  topicId: uuid("topic_id").references(() => topic.id),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
 });

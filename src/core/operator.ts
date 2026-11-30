@@ -1,7 +1,8 @@
 import { eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
-import { curatedDecks } from "./curated-deck";
+import { curatedDeckEditing, curatedDecks } from "./curated-deck";
+import { topicEditing, topics } from "./topic";
 
 /** Thrown when someone who is not an Operator asks for an Operator action. */
 export class NotOperatorError extends Error {
@@ -18,7 +19,7 @@ export function operators(deps: CoreDeps) {
      * The actions only an Operator may take, for the account `userId`.
      * Throws NotOperatorError for anyone else. Operator-only actions are
      * added here and never to the core itself, so they all go through this
-     * check. (Listing Curated Decks is open to Learners too.)
+     * check. (Listing Curated Decks and Topics is open to Learners too.)
      */
     async asOperator(userId: string) {
       const [account] = await db
@@ -28,9 +29,14 @@ export function operators(deps: CoreDeps) {
       if (!account?.isOperator) throw new NotOperatorError();
 
       const { listCuratedDecks } = curatedDecks(deps);
+      const { listTopics } = topics(deps);
       return {
-        /** Every Curated Deck with its number of Words still in use, by title. */
+        /** Every Curated Deck with its Topic and Words still in use, by title. */
         listCuratedDecks,
+        /** The shared Topics, by name. */
+        listTopics,
+        ...curatedDeckEditing(deps),
+        ...topicEditing(deps),
       };
     },
   };
