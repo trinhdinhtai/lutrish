@@ -15,6 +15,27 @@
       "when": 1796010742454,
       "tag": "0001_curated_decks",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796014046557,
+      "tag": "0002_enrollment",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796014216159,
+      "tag": "0003_daily_review",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796014441866,
+      "tag": "0004_enrollment_seq",
+      "breakpoints": true
     }
   ]
 }

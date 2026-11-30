@@ -1,19 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Check } from "lucide-react";
 import { Brand } from "@/components/brand";
-import { buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardAction,
   CardDescription,
+  CardFooter,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { SignOutButton } from "../sign-out-button";
+import { enrollAction } from "./actions";
 
 export const metadata: Metadata = { title: "Bộ từ · Lutrish" };
 
@@ -49,8 +51,11 @@ export default function DecksPage() {
 }
 
 async function DeckList() {
-  await requireLearner();
-  const decks = await core.listCuratedDecks();
+  const { learner } = await requireLearner();
+  const [decks, enrolled] = await Promise.all([
+    core.listCuratedDecks(),
+    core.enrolledDeckSlugs(learner.id),
+  ]);
 
   if (decks.length === 0) {
     return <p className="text-muted-foreground">Chưa có bộ từ nào.</p>;
@@ -68,6 +73,19 @@ async function DeckList() {
                 {deck.wordCount} từ
               </CardAction>
             </CardHeader>
+            <CardFooter className="justify-end">
+              {enrolled.includes(deck.slug) ? (
+                <span className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
+                  <Check className="size-4" />
+                  Đang học
+                </span>
+              ) : (
+                <form action={enrollAction}>
+                  <input type="hidden" name="slug" value={deck.slug} />
+                  <Button type="submit">Học bộ này</Button>
+                </form>
+              )}
+            </CardFooter>
           </Card>
         </li>
       ))}

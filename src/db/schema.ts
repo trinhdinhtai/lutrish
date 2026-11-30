@@ -1,6 +1,10 @@
 import {
+  bigint,
   boolean,
+  doublePrecision,
+  index,
   integer,
+  jsonb,
   pgTable,
   text,
   timestamp,
@@ -118,4 +122,77 @@ export const word = pgTable(
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
   },
   (t) => [unique("word_deck_id_key_unique").on(t.deckId, t.key)],
+);
+
+/** A Learner studying a Deck; `seq` orders Enrollments by when they began. */
+export const enrollment = pgTable(
+  "enrollment",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    deckId: uuid("deck_id")
+      .notNull()
+      .references(() => deck.id, { onDelete: "cascade" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    unique("enrollment_learner_id_deck_id_unique").on(t.learnerId, t.deckId),
+  ],
+);
+
+/**
+ * A Learner's Card for a Word, with its FSRS state (ADR 0001). Created when
+ * the Word is first rated; `seq` orders Cards by when they were created.
+ */
+export const card = pgTable(
+  "card",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    wordId: uuid("word_id")
+      .notNull()
+      .references(() => word.id, { onDelete: "cascade" }),
+    scheduleStatus: text("schedule_status", {
+      enum: ["new", "learning", "review"],
+    }).notNull(),
+    /** FSRS State: 0 New, 1 Learning, 2 Review, 3 Relearning. */
+    state: integer("state").$type<0 | 1 | 2 | 3>().notNull(),
+    dueAt: timestamp("due_at", { withTimezone: true }).notNull(),
+    lastReviewAt: timestamp("last_review_at", { withTimezone: true }),
+    stability: doublePrecision("stability").notNull(),
+    stabilityFast: doublePrecision("stability_fast").notNull(),
+    difficulty: doublePrecision("difficulty").notNull(),
+    reps: integer("reps").notNull(),
+    lapses: integer("lapses").notNull(),
+    scheduledDays: doublePrecision("scheduled_days").notNull(),
+    learningStep: integer("learning_step").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    unique("card_learner_id_word_id_unique").on(t.learnerId, t.wordId),
+    index("card_learner_id_due_at_idx").on(t.learnerId, t.dueAt),
+  ],
+);
+
+/** One rating of a Card, with its FSRS state before and after. */
+export const reviewLog = pgTable(
+  "review_log",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    cardId: uuid("card_id")
+      .notNull()
+      .references(() => card.id, { onDelete: "cascade" }),
+    rating: text("rating", { enum: ["again", "hard", "good", "easy"] }).notNull(),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }).notNull(),
+    before: jsonb("before").notNull(),
+    after: jsonb("after").notNull(),
+  },
+  (t) => [index("review_log_card_id_idx").on(t.cardId)],
 );
