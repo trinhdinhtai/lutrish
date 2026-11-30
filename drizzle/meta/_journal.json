@@ -36,6 +36,13 @@
       "when": 1796014441866,
       "tag": "0004_enrollment_seq",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796018890956,
+      "tag": "0005_undoable_rating",
+      "breakpoints": true
     }
   ]
 }

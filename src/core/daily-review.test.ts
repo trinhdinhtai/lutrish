@@ -73,6 +73,7 @@ describe("Daily Review", () => {
       next: {
         wordId: expect.any(String),
         isNew: true,
+        intervals: expect.any(Object),
         word: {
           term: "meeting1",
           partOfSpeech: "n",
@@ -82,6 +83,7 @@ describe("Daily Review", () => {
           exampleTranslation: "Đây là meeting1.",
         },
       },
+      canUndo: false,
     });
   });
 
@@ -96,6 +98,7 @@ describe("Daily Review", () => {
       dueCount: 0,
       newCount: 0,
       next: null,
+      canUndo: true,
     });
   });
 
@@ -177,6 +180,7 @@ describe("Daily Review", () => {
       dueCount: 0,
       newCount: 0,
       next: null,
+      canUndo: true,
     });
   });
 
@@ -283,6 +287,7 @@ describe("Daily Review", () => {
         dueCount: 0,
         newCount: 0,
         next: null,
+        canUndo: true,
       });
     });
 
@@ -377,6 +382,118 @@ describe("Daily Review", () => {
       dueCount: 1,
       newCount: 1,
       next: { isNew: false, word: { term: "meeting2" } },
+    });
+  });
+
+  describe("interval preview", () => {
+    it("tells how long each Rating of a new Word puts off its next review", async () => {
+      const { core, learner } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+
+      const { next } = await core.dailyReview(learner.id);
+
+      const { again, hard, good, easy } = next!.intervals;
+      expect(again).toBe(60_000);
+      expect(hard).toBeGreaterThan(again);
+      expect(good).toBeGreaterThan(hard);
+      expect(easy).toBeGreaterThanOrEqual(2 * 24 * 60 * 60_000);
+    });
+
+    it("matches when the Card actually comes back after the Rating", async () => {
+      const { core, clock, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("easy");
+      const [{ after }] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+      const reviewAt = minutesLater(after.dueAt, 30);
+      clock.set(reviewAt);
+
+      const { next } = await core.dailyReview(learner.id);
+      await rateNext("good");
+
+      const [, second] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+      expect(next!.intervals.good).toBe(
+        second.after.dueAt.getTime() - reviewAt.getTime(),
+      );
+    });
+  });
+
+  describe("undo", () => {
+    it("turns a just-rated new Word back into a new Word with no history", async () => {
+      const { core, learner, rateNext, wordIds } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+      const before = await core.dailyReview(learner.id);
+      await rateNext("easy");
+
+      expect(await core.undoLastRating(learner.id)).toBe(true);
+
+      expect(await core.dailyReview(learner.id)).toEqual(before);
+      expect(await core.reviewHistory(learner.id, wordIds.get("meeting1")!)).toEqual([]);
+    });
+
+    it("gives a reviewed Card back its FSRS state from before the Rating and puts it back in the queue", async () => {
+      const { core, clock, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda", "minutes"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("easy");
+      await rateNext("easy");
+      const agenda = wordIds.get("agenda")!;
+      const [first] = await core.reviewHistory(learner.id, agenda);
+      clock.set(first.after.dueAt);
+      const before = await core.dailyReview(learner.id);
+      await rateNext("again");
+
+      expect(await core.undoLastRating(learner.id)).toBe(true);
+
+      // Same intervals means the same FSRS state.
+      expect(await core.dailyReview(learner.id)).toEqual({ ...before, canUndo: false });
+      expect(await core.reviewHistory(learner.id, agenda)).toEqual([first]);
+    });
+
+    it("takes back only the latest Rating, however often the Learner asks", async () => {
+      const { core, learner, rateNext, wordIds } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("easy");
+      const afterFirst = await core.dailyReview(learner.id);
+      await rateNext("easy");
+
+      expect(await core.undoLastRating(learner.id)).toBe(true);
+      expect(await core.undoLastRating(learner.id)).toBe(false);
+
+      expect(await core.dailyReview(learner.id)).toEqual({ ...afterFirst, canUndo: false });
+      expect(await core.reviewHistory(learner.id, wordIds.get("meeting1")!)).toHaveLength(1);
+    });
+
+    it("has nothing to take back before the first Rating", async () => {
+      const { core, learner } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+
+      expect(await core.undoLastRating(learner.id)).toBe(false);
+    });
+
+    it("is offered once the Learner has rated, until they undo", async () => {
+      const { core, learner, rateNext } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+      expect((await core.dailyReview(learner.id)).canUndo).toBe(false);
+
+      await rateNext("good");
+      expect((await core.dailyReview(learner.id)).canUndo).toBe(true);
+
+      await core.undoLastRating(learner.id);
+      expect((await core.dailyReview(learner.id)).canUndo).toBe(false);
+    });
+
+    it("cannot take back a Rating from an earlier day", async () => {
+      const { core, clock, learner, rateNext, wordIds } = await setup();
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("easy");
+
+      clock.set(new Date("2026-11-30T17:00:00Z")); // midnight, the next day
+      expect((await core.dailyReview(learner.id)).canUndo).toBe(false);
+      expect(await core.undoLastRating(learner.id)).toBe(false);
+      expect(await core.reviewHistory(learner.id, wordIds.get("meeting1")!)).toHaveLength(1);
     });
   });
 

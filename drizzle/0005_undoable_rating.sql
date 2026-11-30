@@ -1,0 +1,2 @@
+ALTER TABLE "learner" ADD COLUMN "undoable_review_log_id" uuid;--> statement-breakpoint
+ALTER TABLE "learner" ADD CONSTRAINT "learner_undoable_review_log_id_review_log_id_fk" FOREIGN KEY ("undoable_review_log_id") REFERENCES "public"."review_log"("id") ON DELETE set null ON UPDATE no action;

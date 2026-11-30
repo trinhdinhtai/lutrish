@@ -3,6 +3,7 @@
 import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import type { Rating, ReviewItem } from "@/core";
+import { formatInterval } from "@/core/interval";
 import { rateAction } from "./actions";
 
 const partsOfSpeech: Record<string, string> = {
@@ -91,12 +92,16 @@ export function ReviewCard({ item }: { item: ReviewItem }) {
           {ratings.map(({ rating, label }) => (
             <Button
               key={rating}
+              aria-label={`${label}, ôn lại sau ${formatInterval(item.intervals[rating])}`}
               variant={rating === "again" ? "destructive" : "secondary"}
               disabled={pending}
               onClick={() => rate(rating)}
-              className="h-14 text-base"
+              className="h-14 flex-col gap-0 text-base"
             >
               {label}
+              <span className="text-xs font-normal opacity-75 tabular-nums">
+                {formatInterval(item.intervals[rating])}
+              </span>
             </Button>
           ))}
         </div>

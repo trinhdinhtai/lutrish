@@ -1,4 +1,5 @@
 import {
+  type AnyPgColumn,
   bigint,
   boolean,
   doublePrecision,
@@ -84,6 +85,11 @@ export const learner = pgTable("learner", {
     .references(() => user.id, { onDelete: "cascade" }),
   timezone: text("timezone").notNull(),
   newWordLimit: integer("new_word_limit").notNull(),
+  /** The Learner's latest Rating while it can still be undone. */
+  undoableReviewLogId: uuid("undoable_review_log_id").references(
+    (): AnyPgColumn => reviewLog.id,
+    { onDelete: "set null" },
+  ),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
 });
 

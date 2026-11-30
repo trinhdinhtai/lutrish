@@ -24,8 +24,16 @@ export type ReviewWord = {
   exampleTranslation: string;
 };
 
-/** What Daily Review shows next: a Card, or a new Word not yet a Card. */
-export type ReviewItem = { wordId: string; isNew: boolean; word: ReviewWord };
+/**
+ * What Daily Review shows next: a Card, or a new Word not yet a Card, with
+ * how long each Rating would put off its next review, in milliseconds.
+ */
+export type ReviewItem = {
+  wordId: string;
+  isNew: boolean;
+  word: ReviewWord;
+  intervals: Record<Rating, number>;
+};
 
 export type DailyReview = {
   /** Cards still to review today. */
@@ -33,6 +41,8 @@ export type DailyReview = {
   /** New Words still to introduce today. */
   newCount: number;
   next: ReviewItem | null;
+  /** Whether the Learner's latest Rating can still be undone. */
+  canUndo: boolean;
 };
 
 /** The FSRS state of a Card, as recorded in its review log. */
@@ -108,11 +118,30 @@ async function getLearner(db: Db, learnerId: string) {
   return learner;
 }
 
+/** How long each Rating of `card` at `now` would put off its next review. */
+async function previewIntervals(
+  card: FsrsState & { cardId: string },
+  now: Date,
+): Promise<Record<Rating, number>> {
+  const fsrs = await getScheduler();
+  return Object.fromEntries(
+    RATINGS.map((rating) => {
+      const { dueAt } = fsrs.review({ card, grade: fsrsGrades[rating], now }).card;
+      return [rating, dueAt.getTime() - now.getTime()];
+    }),
+  ) as Record<Rating, number>;
+}
+
 /** A row with a Word's fields as the item Daily Review shows. */
-function reviewItem(row: { wordId: string } & ReviewWord, isNew: boolean): ReviewItem {
+function reviewItem(
+  row: { wordId: string } & ReviewWord,
+  isNew: boolean,
+  intervals: Record<Rating, number>,
+): ReviewItem {
   return {
     wordId: row.wordId,
     isNew,
+    intervals,
     word: {
       term: row.term,
       partOfSpeech: row.partOfSpeech,
@@ -242,6 +271,25 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     };
   }
 
+  /** The Learner's undoable Rating, if they made it today. */
+  async function undoableRating(q: Db, learner: Learner, now: Date) {
+    if (!learner.undoableReviewLogId) return undefined;
+    const [log] = await q
+      .select({
+        id: schema.reviewLog.id,
+        cardId: schema.reviewLog.cardId,
+        before: schema.reviewLog.before,
+      })
+      .from(schema.reviewLog)
+      .where(
+        and(
+          eq(schema.reviewLog.id, learner.undoableReviewLogId),
+          gte(schema.reviewLog.reviewedAt, startOfDay(now, learner.timezone)),
+        ),
+      );
+    return log;
+  }
+
   return {
     /**
      * Today's Daily Review for the Learner and what to show next: Cards due
@@ -250,20 +298,39 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     async dailyReview(learnerId: string): Promise<DailyReview> {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
-      const [{ dueNow, later }, newWords] = await Promise.all([
+      const [{ dueNow, later }, newWords, undoable] = await Promise.all([
         dueCardsToday(db, learner, now),
         newWordsToday(db, learner, now),
+        undoableRating(db, learner, now),
       ]);
 
+      const nextCard = dueNow[0] ?? (newWords.length === 0 ? later[0] : undefined);
       let next: ReviewItem | null = null;
-      if (dueNow.length > 0) next = reviewItem(dueNow[0], false);
-      else if (newWords.length > 0) next = reviewItem(newWords[0], true);
-      else if (later.length > 0) next = reviewItem(later[0], false);
+      if (nextCard) {
+        const [card] = await db
+          .select()
+          .from(schema.card)
+          .where(
+            and(
+              eq(schema.card.learnerId, learnerId),
+              eq(schema.card.wordId, nextCard.wordId),
+            ),
+          );
+        next = reviewItem(nextCard, false, await previewIntervals({ ...fsrsState(card), cardId: card.id }, now));
+      } else if (newWords.length > 0) {
+        const fsrs = await getScheduler();
+        next = reviewItem(
+          newWords[0],
+          true,
+          await previewIntervals({ ...fsrsState(fsrs.newCard({ now })), cardId: "new" }, now),
+        );
+      }
 
       return {
         dueCount: dueNow.length + later.length,
         newCount: newWords.length,
         next,
+        canUndo: undoable !== undefined,
       };
     },
 
@@ -321,13 +388,52 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           }).card,
         );
         await tx.update(schema.card).set(after).where(eq(schema.card.id, card.id));
-        await tx.insert(schema.reviewLog).values({
-          cardId: card.id,
-          rating,
-          reviewedAt: now,
-          before,
-          after,
-        });
+        const [log] = await tx
+          .insert(schema.reviewLog)
+          .values({ cardId: card.id, rating, reviewedAt: now, before, after })
+          .returning({ id: schema.reviewLog.id });
+        await tx
+          .update(schema.learner)
+          .set({ undoableReviewLogId: log.id })
+          .where(eq(schema.learner.id, learnerId));
+      });
+    },
+
+    /**
+     * Takes back the Learner's latest Rating, if they made it today: its
+     * Card gets the FSRS state it had before and the Rating leaves the review
+     * log. A new Word rated for the first time becomes a new Word again. Only
+     * one Rating can be taken back; the next one becomes undoable once the
+     * Learner rates again.
+     * Returns whether there was a Rating to take back.
+     */
+    async undoLastRating(learnerId: string): Promise<boolean> {
+      const now = clock.now();
+      return db.transaction(async (tx) => {
+        // Locked like in `rate`, so an undo cannot race a Rating.
+        const [learner] = await tx
+          .select()
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        if (!learner) throw new Error(`No Learner "${learnerId}"`);
+        const last = await undoableRating(tx, learner, now);
+        if (!last) return false;
+
+        await tx
+          .update(schema.learner)
+          .set({ undoableReviewLogId: null })
+          .where(eq(schema.learner.id, learnerId));
+
+        const before = reviveState(last.before);
+        if (before.scheduleStatus === "new") {
+          // The Rating made the Card: removing it removes its log too.
+          await tx.delete(schema.card).where(eq(schema.card.id, last.cardId));
+        } else {
+          await tx.update(schema.card).set(before).where(eq(schema.card.id, last.cardId));
+          await tx.delete(schema.reviewLog).where(eq(schema.reviewLog.id, last.id));
+        }
+        return true;
       });
     },
 
