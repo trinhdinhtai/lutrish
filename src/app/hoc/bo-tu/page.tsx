@@ -22,7 +22,7 @@ import {
   resumeEnrollmentAction,
 } from "./actions";
 
-export const metadata: Metadata = { title: "Bộ từ · Lutrish" };
+export const metadata: Metadata = { title: "Bộ từ của Lutrish · Lutrish" };
 
 export default function DecksPage() {
   return (
@@ -33,7 +33,7 @@ export default function DecksPage() {
       </header>
       <section className="flex flex-col gap-2">
         <Link
-          href="/learn"
+          href="/hoc"
           className={buttonVariants({
             variant: "ghost",
             size: "sm",
@@ -43,7 +43,7 @@ export default function DecksPage() {
           <ArrowLeft />
           Trang học
         </Link>
-        <h1 className="text-2xl font-semibold tracking-tight">Bộ từ</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Bộ từ của Lutrish</h1>
         <p className="text-muted-foreground">
           Các bộ từ theo chủ đề công việc do Lutrish biên soạn.
         </p>

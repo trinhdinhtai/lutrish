@@ -15,10 +15,10 @@ export async function createTopicAction(
     await operator.createTopic(String(formData.get("name") ?? ""));
   } catch (error) {
     if (error instanceof DuplicateTopicError) {
-      return { error: "Đã có Topic với tên này." };
+      return { error: "Đã có chủ đề với tên này." };
     }
     if (error instanceof BlankTopicNameError) {
-      return { error: "Hãy nhập tên Topic." };
+      return { error: "Hãy nhập tên chủ đề." };
     }
     throw error;
   }

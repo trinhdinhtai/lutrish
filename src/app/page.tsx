@@ -22,7 +22,7 @@ export default function Home() {
     <main className="mx-auto flex w-full max-w-4xl flex-1 flex-col px-4 py-6 sm:px-6">
       <header className="flex items-center justify-between">
         <Brand />
-        <Link href="/sign-in" className={buttonVariants({ variant: "ghost" })}>
+        <Link href="/dang-nhap" className={buttonVariants({ variant: "ghost" })}>
           Đăng nhập
         </Link>
       </header>
@@ -35,7 +35,7 @@ export default function Home() {
           Lutrish giúp người đi làm ở trình độ A2–B1 nhớ lâu từ vựng tiếng Anh
           công việc, nhờ lịch ôn tự điều chỉnh theo trí nhớ của bạn.
         </p>
-        <Link href="/sign-in" className={buttonVariants({ size: "lg" })}>
+        <Link href="/dang-nhap" className={buttonVariants({ size: "lg" })}>
           Bắt đầu học miễn phí
         </Link>
       </section>

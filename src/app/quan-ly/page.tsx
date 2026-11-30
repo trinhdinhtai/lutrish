@@ -18,13 +18,13 @@ export default function OperatorPage() {
         <div className="flex items-center gap-3">
           <Brand />
           <span className="rounded-md bg-muted px-2 py-0.5 text-xs font-medium text-muted-foreground">
-            Operator
+            Quản lý nội dung
           </span>
         </div>
         <SignOutButton />
       </header>
       <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Curated Deck</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Bộ từ của Lutrish</h1>
         <p className="text-muted-foreground">
           Các bộ từ dùng chung cho mọi người học.
         </p>
@@ -33,9 +33,9 @@ export default function OperatorPage() {
         <CuratedDeckTable />
       </Suspense>
       <section className="flex flex-col gap-2">
-        <h2 className="text-xl font-semibold tracking-tight">Topic</h2>
+        <h2 className="text-xl font-semibold tracking-tight">Chủ đề</h2>
         <p className="text-muted-foreground">
-          Danh sách chủ đề dùng chung cho Curated Deck và Passage.
+          Danh sách chủ đề dùng chung cho bộ từ và bài đọc.
         </p>
       </section>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
@@ -53,7 +53,7 @@ async function CuratedDeckTable() {
   ]);
 
   if (decks.length === 0) {
-    return <p className="text-muted-foreground">Chưa có Curated Deck nào.</p>;
+    return <p className="text-muted-foreground">Chưa có bộ từ nào.</p>;
   }
 
   return (
@@ -65,7 +65,7 @@ async function CuratedDeckTable() {
               Tiêu đề
             </th>
             <th scope="col" className="px-4 py-3 font-medium">
-              Topic
+              Chủ đề
             </th>
             <th scope="col" className="px-4 py-3 text-right font-medium">
               Số từ
