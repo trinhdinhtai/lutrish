@@ -41,6 +41,7 @@ export function createCore({ db, clock }: CoreDeps) {
 
 export type Core = ReturnType<typeof createCore>;
 
+export { CuratedDeckValidationError } from "./curated-deck-file";
 export type {
   CuratedDeck,
   CuratedDeckSummary,

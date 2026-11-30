@@ -1,24 +1,10 @@
 import { and, asc, count, eq, isNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
-
-/** One Curated Deck file as the operator writes it. */
-export type CuratedDeckFile = {
-  slug: string;
-  title: string;
-  description: string;
-  words: CuratedWordInput[];
-};
-
-export type CuratedWordInput = {
-  key: string;
-  term: string;
-  partOfSpeech: string;
-  meaning: string;
-  ipa: string;
-  example: string;
-  exampleTranslation: string;
-};
+import {
+  parseCuratedDeckFiles,
+  type CuratedWordInput,
+} from "./curated-deck-file";
 
 export type CuratedWord = CuratedWordInput & { id: string };
 
@@ -50,7 +36,7 @@ export function curatedDecks({ db, clock }: CoreDeps) {
     async importCuratedDecks(
       files: { source: string; content: unknown }[],
     ): Promise<ImportSummary> {
-      const decks = files.map((f) => f.content as CuratedDeckFile);
+      const decks = parseCuratedDeckFiles(files);
       const now = clock.now();
       const summary: ImportSummary = {
         decks: { created: 0, updated: 0 },
