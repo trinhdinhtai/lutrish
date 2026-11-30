@@ -46,12 +46,14 @@ describe("Curated Deck import", () => {
         slug: "email",
         title: "Email & Giao tiếp công việc",
         description: "Viết và đọc email công việc.",
+        topic: null,
         wordCount: 1,
       },
       {
         slug: "hop-hanh",
         title: "Họp hành",
         description: "Từ vựng dùng trong các cuộc họp.",
+        topic: null,
         wordCount: 2,
       },
     ]);

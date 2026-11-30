@@ -71,6 +71,13 @@
       "when": 1796029890919,
       "tag": "0009_topic",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796030101067,
+      "tag": "0010_deck_topic",
+      "breakpoints": true
     }
   ]
 }

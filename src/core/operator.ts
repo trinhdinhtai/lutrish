@@ -1,7 +1,7 @@
 import { eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
-import { curatedDecks } from "./curated-deck";
+import { curatedDeckEditing, curatedDecks } from "./curated-deck";
 import { topicEditing } from "./topic";
 
 /** Thrown when someone who is not an Operator asks for an Operator action. */
@@ -32,6 +32,7 @@ export function operators(deps: CoreDeps) {
       return {
         /** Every Curated Deck with its number of Words still in use, by title. */
         listCuratedDecks,
+        ...curatedDeckEditing(deps),
         ...topicEditing(deps),
       };
     },

@@ -1,0 +1,2 @@
+ALTER TABLE "deck" ADD COLUMN "topic_id" uuid;--> statement-breakpoint
+ALTER TABLE "deck" ADD CONSTRAINT "deck_topic_id_topic_id_fk" FOREIGN KEY ("topic_id") REFERENCES "public"."topic"("id") ON DELETE no action ON UPDATE no action;

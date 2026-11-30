@@ -123,6 +123,8 @@ export const deck = pgTable("deck", {
   slug: text("slug").unique(),
   title: text("title").notNull(),
   description: text("description").notNull(),
+  /** The Topic of a Curated Deck; none until an Operator gives it one. */
+  topicId: uuid("topic_id").references(() => topic.id),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
 });
