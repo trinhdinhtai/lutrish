@@ -4,6 +4,7 @@ import * as schema from "@/db/schema";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { enrollments } from "./enrollment";
+import { operators } from "./operator";
 import { progresses } from "./progress";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
@@ -23,6 +24,7 @@ export function createCore({ db, clock }: CoreDeps) {
     ...enrollments({ db, clock }),
     ...dailyReviews({ db, clock }),
     ...progresses({ db, clock }),
+    ...operators({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -48,6 +50,8 @@ export function createCore({ db, clock }: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
+export { NotOperatorError } from "./operator";
+export type { Operator } from "./operator";
 export { RATINGS } from "./daily-review";
 export type {
   DailyReview,
