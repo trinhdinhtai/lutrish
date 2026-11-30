@@ -1,11 +1,12 @@
-import { and, asc, eq, gte, isNull, lt, notExists } from "drizzle-orm";
+import { and, asc, eq, gte, isNull, lt, max, notExists } from "drizzle-orm";
 import { DefaultScheduler, Rating as FsrsRating } from "ts-fsrs";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { startOfDay, startOfNextDay } from "./time";
 
-/** A Learner's self-assessment after flipping a Card (Quên / Khó / Được / Dễ). */
-export type Rating = "again" | "hard" | "good" | "easy";
+/** A Learner's self-assessments after flipping a Card: Quên / Khó / Được / Dễ. */
+export const RATINGS = ["again", "hard", "good", "easy"] as const;
+export type Rating = (typeof RATINGS)[number];
 
 const fsrsGrades = {
   again: FsrsRating.Again,
@@ -124,9 +125,13 @@ function reviewItem(row: { wordId: string } & ReviewWord, isNew: boolean): Revie
 }
 
 export function dailyReviews({ db, clock }: CoreDeps) {
-  /** The new Words the Learner can still be introduced to today, in order. */
-  async function newWordsToday(learner: Learner, now: Date) {
-    const introduced = await db.$count(
+  /**
+   * The new Words the Learner can still be introduced to today, in order.
+   * Each Deck gives its Words in Deck order; Decks take turns, starting
+   * with the one whose last Word was introduced longest ago.
+   */
+  async function newWordsToday(q: Db, learner: Learner, now: Date) {
+    const introduced = await q.$count(
       schema.card,
       and(
         eq(schema.card.learnerId, learner.id),
@@ -136,29 +141,66 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     const remaining = Math.max(learner.newWordLimit - introduced, 0);
     if (remaining === 0) return [];
 
-    return db
-      .select({ wordId: schema.word.id, ...wordFields })
+    const decks = await q
+      .select({
+        deckId: schema.enrollment.deckId,
+        lastIntroduced: max(schema.card.seq),
+      })
       .from(schema.enrollment)
-      .innerJoin(schema.word, eq(schema.word.deckId, schema.enrollment.deckId))
-      .where(
+      .leftJoin(schema.word, eq(schema.word.deckId, schema.enrollment.deckId))
+      .leftJoin(
+        schema.card,
         and(
-          eq(schema.enrollment.learnerId, learner.id),
-          isNull(schema.word.retiredAt),
-          notExists(
-            db
-              .select()
-              .from(schema.card)
-              .where(
-                and(
-                  eq(schema.card.learnerId, learner.id),
-                  eq(schema.card.wordId, schema.word.id),
-                ),
-              ),
-          ),
+          eq(schema.card.wordId, schema.word.id),
+          eq(schema.card.learnerId, learner.id),
         ),
       )
-      .orderBy(asc(schema.word.position))
-      .limit(remaining);
+      .where(eq(schema.enrollment.learnerId, learner.id))
+      .groupBy(schema.enrollment.id)
+      .orderBy(asc(schema.enrollment.seq));
+
+    const turns = await Promise.all(
+      decks.map(async ({ deckId, lastIntroduced }) => ({
+        lastTurn: lastIntroduced ?? 0,
+        words: await q
+          .select({ wordId: schema.word.id, ...wordFields })
+          .from(schema.word)
+          .where(
+            and(
+              eq(schema.word.deckId, deckId),
+              isNull(schema.word.retiredAt),
+              notExists(
+                q
+                  .select()
+                  .from(schema.card)
+                  .where(
+                    and(
+                      eq(schema.card.learnerId, learner.id),
+                      eq(schema.card.wordId, schema.word.id),
+                    ),
+                  ),
+              ),
+            ),
+          )
+          .orderBy(asc(schema.word.position))
+          .limit(remaining),
+      })),
+    );
+
+    // Card seqs start at 1, so turns taken here come after every real one.
+    let turn = Math.max(0, ...turns.map((t) => t.lastTurn)) + 1;
+    const picked = [];
+    while (picked.length < remaining) {
+      let next: (typeof turns)[number] | undefined;
+      for (const t of turns) {
+        // Strict < keeps Enrollment order among Decks tied on their last turn.
+        if (t.words.length > 0 && (!next || t.lastTurn < next.lastTurn)) next = t;
+      }
+      if (!next) break;
+      picked.push(next.words.shift()!);
+      next.lastTurn = turn++;
+    }
+    return picked;
   }
 
   /**
@@ -166,8 +208,8 @@ export function dailyReviews({ db, clock }: CoreDeps) {
    * for the whole day, Cards in learning or relearning steps once their step
    * is up (`dueNow`) and ahead of time otherwise (`later`).
    */
-  async function dueCardsToday(learner: Learner, now: Date) {
-    const cards = await db
+  async function dueCardsToday(q: Db, learner: Learner, now: Date) {
+    const cards = await q
       .select({
         wordId: schema.word.id,
         ...wordFields,
@@ -209,23 +251,19 @@ export function dailyReviews({ db, clock }: CoreDeps) {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
       const [{ dueNow, later }, newWords] = await Promise.all([
-        dueCardsToday(learner, now),
-        newWordsToday(learner, now),
+        dueCardsToday(db, learner, now),
+        newWordsToday(db, learner, now),
       ]);
 
-      const [nextDue] = dueNow;
-      const [nextNew] = newWords;
-      const [nextLater] = later;
+      let next: ReviewItem | null = null;
+      if (dueNow.length > 0) next = reviewItem(dueNow[0], false);
+      else if (newWords.length > 0) next = reviewItem(newWords[0], true);
+      else if (later.length > 0) next = reviewItem(later[0], false);
+
       return {
         dueCount: dueNow.length + later.length,
         newCount: newWords.length,
-        next: nextDue
-          ? reviewItem(nextDue, false)
-          : nextNew
-            ? reviewItem(nextNew, true)
-            : nextLater
-              ? reviewItem(nextLater, false)
-              : null,
+        next,
       };
     },
 
@@ -237,42 +275,51 @@ export function dailyReviews({ db, clock }: CoreDeps) {
       const now = clock.now();
       const fsrs = await getScheduler();
 
-      let [card] = await db
-        .select()
-        .from(schema.card)
-        .where(
-          and(eq(schema.card.learnerId, learnerId), eq(schema.card.wordId, wordId)),
-        );
-      if (!card) {
-        const learner = await getLearner(db, learnerId);
-        const newWords = await newWordsToday(learner, now);
-        if (!newWords.some((w) => w.wordId === wordId)) {
-          throw new Error(`Word "${wordId}" is not due for this Learner`);
-        }
-        [card] = await db
-          .insert(schema.card)
-          .values({
-            learnerId,
-            wordId,
-            ...fsrsState(fsrs.newCard({ now })),
-            createdAt: now,
-          })
-          .onConflictDoNothing()
-          .returning();
-        // A concurrent first rating already created it.
-        if (!card) return;
-      }
-
-      const before = fsrsState(card);
-      const after = fsrsState(
-        fsrs.review({
-          card: { ...before, cardId: card.id },
-          grade: fsrsGrades[rating],
-          now,
-        }).card,
-      );
-
       await db.transaction(async (tx) => {
+        // Locking the Learner serializes their Ratings, so racing requests
+        // cannot both introduce a Word over the limit or rate a Card twice.
+        const [learner] = await tx
+          .select()
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        if (!learner) throw new Error(`No Learner "${learnerId}"`);
+
+        let [card] = await tx
+          .select()
+          .from(schema.card)
+          .where(
+            and(eq(schema.card.learnerId, learnerId), eq(schema.card.wordId, wordId)),
+          );
+        if (card) {
+          const { dueNow, later } = await dueCardsToday(tx, learner, now);
+          if (![...dueNow, ...later].some((c) => c.wordId === wordId)) {
+            throw new Error(`The Card for Word "${wordId}" is not due today`);
+          }
+        } else {
+          const newWords = await newWordsToday(tx, learner, now);
+          if (!newWords.some((w) => w.wordId === wordId)) {
+            throw new Error(`Word "${wordId}" is not a new Word for today`);
+          }
+          [card] = await tx
+            .insert(schema.card)
+            .values({
+              learnerId,
+              wordId,
+              ...fsrsState(fsrs.newCard({ now })),
+              createdAt: now,
+            })
+            .returning();
+        }
+
+        const before = fsrsState(card);
+        const after = fsrsState(
+          fsrs.review({
+            card: { ...before, cardId: card.id },
+            grade: fsrsGrades[rating],
+            now,
+          }).card,
+        );
         await tx.update(schema.card).set(after).where(eq(schema.card.id, card.id));
         await tx.insert(schema.reviewLog).values({
           cardId: card.id,

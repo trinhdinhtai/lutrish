@@ -124,11 +124,12 @@ export const word = pgTable(
   (t) => [unique("word_deck_id_key_unique").on(t.deckId, t.key)],
 );
 
-/** A Learner studying a Deck. */
+/** A Learner studying a Deck; `seq` orders Enrollments by when they began. */
 export const enrollment = pgTable(
   "enrollment",
   {
     id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
     learnerId: uuid("learner_id")
       .notNull()
       .references(() => learner.id, { onDelete: "cascade" }),

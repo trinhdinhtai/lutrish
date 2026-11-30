@@ -29,7 +29,7 @@ export function enrollments({ db, clock }: CoreDeps) {
         .from(schema.enrollment)
         .innerJoin(schema.deck, eq(schema.deck.id, schema.enrollment.deckId))
         .where(eq(schema.enrollment.learnerId, learnerId))
-        .orderBy(asc(schema.enrollment.createdAt), asc(schema.enrollment.id));
+        .orderBy(asc(schema.enrollment.seq));
       return rows.map((r) => r.slug!);
     },
   };

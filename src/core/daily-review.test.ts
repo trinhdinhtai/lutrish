@@ -248,4 +248,163 @@ describe("Daily Review", () => {
     expect(await rateNext("easy")).toBe("minutes");
     expect(await rateNext("good")).toBe("agenda");
   });
+
+  describe("new Words", () => {
+    /** Rates `count` items Dễ and returns their terms. */
+    async function rateMany(rateNext: (r: Rating) => Promise<string>, count: number) {
+      const rated = [];
+      for (let i = 0; i < count; i++) rated.push(await rateNext("easy"));
+      return rated;
+    }
+
+    it("alternate between Decks, each in its own order", async () => {
+      const { core, learner, rateNext } = await setup([
+        deck("hop-hanh", terms("a", 3)),
+        deck("email", terms("b", 2)),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await core.enroll(learner.id, "email");
+
+      expect(await rateMany(rateNext, 5)).toEqual(["a1", "b1", "a2", "b2", "a3"]);
+    });
+
+    it("stop at the New Word Limit counted over every enrolled Deck", async () => {
+      const { core, learner, rateNext } = await setup([
+        deck("hop-hanh", terms("a", 8)),
+        deck("email", terms("b", 8)),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await core.enroll(learner.id, "email");
+      expect((await core.dailyReview(learner.id)).newCount).toBe(10);
+
+      await rateMany(rateNext, 10);
+
+      expect(await core.dailyReview(learner.id)).toEqual({
+        dueCount: 0,
+        newCount: 0,
+        next: null,
+      });
+    });
+
+    it("start again on the Learner's next day, picking up the round-robin where it stopped", async () => {
+      const { core, clock, learner, rateNext } = await setup([
+        deck("hop-hanh", terms("a", 9)),
+        deck("email", terms("b", 9)),
+        deck("du-an", terms("c", 9)),
+      ]);
+      for (const slug of ["hop-hanh", "email", "du-an"]) {
+        await core.enroll(learner.id, slug);
+      }
+      expect(await rateMany(rateNext, 10)).toEqual([
+        "a1", "b1", "c1", "a2", "b2", "c2", "a3", "b3", "c3", "a4",
+      ]);
+
+      // 23:59 in Hà Nội: still the same day.
+      clock.set(new Date("2026-11-30T16:59:00Z"));
+      expect((await core.dailyReview(learner.id)).newCount).toBe(0);
+
+      // Midnight in Hà Nội starts the next day.
+      clock.set(new Date("2026-11-30T17:00:00Z"));
+      const review = await core.dailyReview(learner.id);
+      expect(review.newCount).toBe(10);
+      expect(review.next?.word.term).toBe("b4");
+    });
+
+    it("give a Deck enrolled later its turn without waiting for the others", async () => {
+      const { core, clock, learner, rateNext } = await setup([
+        deck("hop-hanh", terms("a", 20)),
+        deck("email", terms("b", 20)),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateMany(rateNext, 10);
+
+      clock.set(new Date("2026-12-01T01:00:00Z"));
+      await core.enroll(learner.id, "email");
+
+      expect(await rateMany(rateNext, 4)).toEqual(["b1", "a11", "b2", "a12"]);
+    });
+
+    it("cannot be rated beyond today's New Word Limit", async () => {
+      const { core, learner, rateNext } = await setup([
+        deck("hop-hanh", terms("a", 11)),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateMany(rateNext, 10);
+      const eleventh = (await core.getCuratedDeck("hop-hanh"))!.words[10];
+
+      await expect(core.rate(learner.id, eleventh.id, "easy")).rejects.toThrow();
+    });
+
+    it("leave out retired Words", async () => {
+      const { core, learner, rateNext } = await setup([
+        deck("hop-hanh", ["agenda", "minutes", "deadline"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await core.importCuratedDecks([deck("hop-hanh", ["agenda", "deadline"])]);
+
+      expect(await rateMany(rateNext, 2)).toEqual(["agenda", "deadline"]);
+      expect((await core.dailyReview(learner.id)).next).toBeNull();
+    });
+  });
+
+  it("leaves out the Card of a Word retired after it was learned", async () => {
+    const { core, clock, learner, rateNext, wordIds } = await setup([
+      deck("hop-hanh", ["agenda", "minutes"]),
+    ]);
+    await core.enroll(learner.id, "hop-hanh");
+    await rateNext("easy");
+    await rateNext("easy");
+    const [{ after }] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+
+    await core.importCuratedDecks([deck("hop-hanh", ["minutes"])]);
+    clock.set(after.dueAt);
+
+    expect(await core.dailyReview(learner.id)).toMatchObject({
+      dueCount: 1,
+      next: { word: { term: "minutes" } },
+    });
+  });
+
+  it("picks up where the Learner left off when they come back the same day", async () => {
+    const { core, clock, learner, rateNext } = await setup();
+    await core.enroll(learner.id, "hop-hanh");
+    await rateNext("easy");
+    await rateNext("again");
+
+    clock.set(minutesLater(morning, 240));
+
+    expect(await core.dailyReview(learner.id)).toMatchObject({
+      dueCount: 1,
+      newCount: 1,
+      next: { isNew: false, word: { term: "meeting2" } },
+    });
+  });
+
+  describe("rating", () => {
+    it("rejects a Card that is not due today", async () => {
+      const { core, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("easy");
+
+      await expect(
+        core.rate(learner.id, wordIds.get("agenda")!, "good"),
+      ).rejects.toThrow();
+      expect(await core.reviewHistory(learner.id, wordIds.get("agenda")!)).toHaveLength(1);
+    });
+
+    it("rejects the Card of a retired Word", async () => {
+      const { core, learner, rateNext, wordIds } = await setup([
+        deck("hop-hanh", ["agenda", "minutes"]),
+      ]);
+      await core.enroll(learner.id, "hop-hanh");
+      await rateNext("again");
+      await core.importCuratedDecks([deck("hop-hanh", ["minutes"])]);
+
+      await expect(
+        core.rate(learner.id, wordIds.get("agenda")!, "good"),
+      ).rejects.toThrow();
+    });
+  });
 });
