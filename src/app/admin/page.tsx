@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Brand } from "@/components/brand";
 import { requireOperator } from "@/server/session";
-import { SignOutButton } from "../learn/sign-out-button";
+import { SignOutButton } from "@/components/sign-out-button";
 
 export const metadata: Metadata = {
   title: "Quản lý nội dung · Lutrish",

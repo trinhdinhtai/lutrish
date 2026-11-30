@@ -7,7 +7,7 @@ import { buttonVariants } from "@/components/ui/button";
 import type { Progress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { SignOutButton } from "../sign-out-button";
+import { SignOutButton } from "@/components/sign-out-button";
 
 export const metadata: Metadata = { title: "Tiến độ · Lutrish" };
 

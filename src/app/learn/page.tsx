@@ -6,7 +6,7 @@ import { Brand } from "@/components/brand";
 import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { SignOutButton } from "./sign-out-button";
+import { SignOutButton } from "@/components/sign-out-button";
 
 export const metadata: Metadata = { title: "Học · Lutrish" };
 

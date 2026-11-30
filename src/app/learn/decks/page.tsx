@@ -14,7 +14,7 @@ import {
 } from "@/components/ui/card";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { SignOutButton } from "../sign-out-button";
+import { SignOutButton } from "@/components/sign-out-button";
 import type { EnrollmentSummary } from "@/core";
 import {
   enrollAction,
