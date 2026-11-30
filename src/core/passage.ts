@@ -225,6 +225,17 @@ export function passageEditing({ db, clock }: CoreDeps) {
         );
     },
 
+    /**
+     * Deletes the draft `id` with its Sentences. A published Passage is
+     * never deleted: Learners' history points at its Sentences.
+     */
+    async deleteDraftPassage(id: string): Promise<void> {
+      await db.transaction(async (tx) => {
+        await requireDraft(tx, id);
+        await tx.delete(schema.passage).where(eq(schema.passage.id, id));
+      });
+    },
+
     /** The Passage `id` with both sides, or null when there is none. */
     async getPassage(id: string): Promise<Passage | null> {
       const [row] = await db

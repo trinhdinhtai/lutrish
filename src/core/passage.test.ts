@@ -240,6 +240,31 @@ describe("Passage", () => {
     });
   });
 
+  it("lets an Operator delete a draft Passage", async () => {
+    const { operator, id } = await withDraft({
+      english: "Hello.",
+      vietnamese: "Xin chào.",
+    });
+
+    await operator.deleteDraftPassage(id);
+
+    expect(await operator.getPassage(id)).toBeNull();
+  });
+
+  it("refuses to delete a published Passage", async () => {
+    const { operator, id } = await withDraft({
+      english: "Hello.",
+      vietnamese: "Xin chào.",
+    });
+    await operator.publishPassage(id);
+
+    await expect(operator.deleteDraftPassage(id)).rejects.toThrow(
+      PassageNotDraftError,
+    );
+    expect(await operator.getPassage(id)).toMatchObject({ state: "published" });
+    expect(await operator.acceptedTranslationsOf(id, 0)).toHaveLength(2);
+  });
+
   it("gives a Learner no way to create a Passage", async () => {
     const { core, signUp } = await createTestCore({ now });
     const userId = await signUp("lan@example.com");
