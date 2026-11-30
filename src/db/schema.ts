@@ -99,6 +99,14 @@ export const learner = pgTable("learner", {
     (): AnyPgColumn => reviewLog.id,
     { onDelete: "set null" },
   ),
+  /** The direction the Learner last practised translating in, if any. */
+  translationDirection: text("translation_direction", {
+    enum: ["en-vi", "vi-en"],
+  }),
+  /** The level the Learner last practised translating at, if any. */
+  translationLevel: text("translation_level", {
+    enum: ["A1", "A2", "B1", "B2", "C1", "C2"],
+  }),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
 });
 
