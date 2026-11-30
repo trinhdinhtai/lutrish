@@ -256,6 +256,78 @@ describe("Practising a Passage", () => {
   });
 });
 
+describe("Passages to translate", () => {
+  it("are the published ones at the level, by Topic, with the Learner's progress in the direction", async () => {
+    const { core, clock, operator, learnerId, passageId, topicId } = await withPassage();
+    clock.set(new Date("2026-11-30T09:00:00Z"));
+    const meetings = (await core.listTopics()).find((t) => t.name === "Họp hành")!;
+    const passage = (level: "A2" | "B1", topic: string, english: string) =>
+      operator.createPassage({
+        level,
+        length: "short",
+        topicId: topic,
+        english,
+        vietnamese: "Một câu.",
+      });
+    await operator.publishPassage(await passage("B1", topicId, "At B1."));
+    await operator.publishPassage(await passage("A2", meetings.id, "In meetings."));
+    await passage("A2", topicId, "Still a draft.");
+    await core.submitTranslation(
+      learnerId,
+      { passageId, position: 0, direction: "en-vi" },
+      "Cuộc họp bắt đầu lúc chín giờ.",
+    );
+
+    const list = await core.passagesToTranslate(learnerId, {
+      level: "A2",
+      topicId,
+      direction: "en-vi",
+    });
+
+    expect(list).toEqual([
+      {
+        id: passageId,
+        level: "A2",
+        length: "short",
+        topic: { id: topicId, name: "Văn phòng" },
+        firstSentence: "The meeting starts at nine.",
+        sentenceCount: 3,
+        doneCount: 1,
+        finished: false,
+      },
+    ]);
+    expect(
+      await core.passagesToTranslate(learnerId, { level: "A2", direction: "vi-en" }),
+    ).toEqual([
+      expect.objectContaining({ firstSentence: "Một câu.", doneCount: 0 }),
+      expect.objectContaining({ id: passageId, firstSentence: "Cuộc họp bắt đầu lúc chín giờ.", doneCount: 0 }),
+    ]);
+  });
+
+  it("show a finished Passage as finished, and back at the start once redone", async () => {
+    const { core, learnerId, passageId } = await withPassage();
+    const answers = [
+      "Cuộc họp bắt đầu lúc chín giờ.",
+      "Vui lòng đến đúng giờ!",
+      "Mang theo ghi chú.",
+    ];
+    for (const [position, text] of answers.entries()) {
+      await core.submitTranslation(learnerId, { passageId, position, direction: "en-vi" }, text);
+    }
+    const filter = { level: "A2", direction: "en-vi" } as const;
+
+    expect(await core.passagesToTranslate(learnerId, filter)).toMatchObject([
+      { doneCount: 3, finished: true },
+    ]);
+
+    await core.redoPassage(learnerId, passageId, "en-vi");
+
+    expect(await core.passagesToTranslate(learnerId, filter)).toMatchObject([
+      { doneCount: 0, finished: false },
+    ]);
+  });
+});
+
 /**
  * A Learner and a published A2 Passage at the Topic "Văn phòng", with three
  * Sentences.

@@ -114,6 +114,8 @@ export type {
   Direction,
   DoneSentence,
   PassagePractice,
+  PassagesToTranslateFilter,
+  PassageToTranslate,
   SentenceToTranslate,
   TranslationPreferences,
   TranslationResult,

@@ -1,8 +1,8 @@
-import { and, asc, desc, eq, inArray } from "drizzle-orm";
+import { and, asc, desc, eq, inArray, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { getLearner } from "./daily-review";
-import { tidy, type Level } from "./passage";
+import { tidy, type Length, type Level } from "./passage";
 import type { Topic } from "./topic";
 
 export const DIRECTIONS = ["en-vi", "vi-en"] as const;
@@ -68,6 +68,28 @@ export type PassagePractice = {
   finished: boolean;
 };
 
+/** Which published Passages a Learner wants to translate. */
+export type PassagesToTranslateFilter = {
+  level: Level;
+  direction: Direction;
+  /** Any Topic when missing. */
+  topicId?: string;
+};
+
+/** A published Passage with the Learner's progress in one direction. */
+export type PassageToTranslate = {
+  id: string;
+  level: Level;
+  length: Length;
+  topic: Topic;
+  /** Its first Sentence in the language translated from. */
+  firstSentence: string;
+  sentenceCount: number;
+  /** Sentences done in the Learner's current run. */
+  doneCount: number;
+  finished: boolean;
+};
+
 /** Thrown when a Learner submits again for a Sentence already finished. */
 export class SentenceDoneError extends Error {
   constructor() {
@@ -106,6 +128,63 @@ export function translations({ db, clock }: CoreDeps) {
         .update(schema.learner)
         .set({ translationDirection: direction, translationLevel: level })
         .where(eq(schema.learner.id, learnerId));
+    },
+
+    /**
+     * The published Passages at the filter's level, of its Topic if it has
+     * one, newest first, each with how many Sentences the Learner has done
+     * in their current run in the filter's direction.
+     */
+    async passagesToTranslate(
+      learnerId: string,
+      { level, direction, topicId }: PassagesToTranslateFilter,
+    ): Promise<PassageToTranslate[]> {
+      const firstSide =
+        direction === "en-vi" ? schema.sentence.english : schema.sentence.vietnamese;
+      const passages = await db
+        .select({
+          id: schema.passage.id,
+          level: schema.passage.level,
+          length: schema.passage.length,
+          topicId: schema.topic.id,
+          topicName: schema.topic.name,
+          firstSentence: sql<string | null>`(
+            select ${firstSide} from ${schema.sentence}
+            where ${schema.sentence.passageId} = ${schema.passage.id}
+            and ${schema.sentence.position} = 0)`,
+          sentenceCount: sql<number>`(
+            select count(*) from ${schema.sentence}
+            where ${schema.sentence.passageId} = ${schema.passage.id})`.mapWith(
+            Number,
+          ),
+        })
+        .from(schema.passage)
+        .innerJoin(schema.topic, eq(schema.topic.id, schema.passage.topicId))
+        .where(
+          and(
+            eq(schema.passage.state, "published"),
+            eq(schema.passage.level, level),
+            topicId ? eq(schema.passage.topicId, topicId) : undefined,
+          ),
+        )
+        .orderBy(desc(schema.passage.publishedAt), desc(schema.passage.createdAt));
+
+      const doneCounts = await doneCountsOf(
+        db,
+        learnerId,
+        direction,
+        passages.map((p) => p.id),
+      );
+      return passages.map(({ topicId, topicName, firstSentence, ...p }) => {
+        const doneCount = doneCounts.get(p.id) ?? 0;
+        return {
+          ...p,
+          topic: { id: topicId, name: topicName },
+          firstSentence: firstSentence ?? "",
+          doneCount,
+          finished: doneCount === p.sentenceCount,
+        };
+      });
     },
 
     /**
@@ -353,6 +432,58 @@ async function acceptedTexts(
     )
     .orderBy(asc(schema.acceptedTranslation.createdAt));
   return rows.map((r) => r.text);
+}
+
+/**
+ * How many Sentences of each Passage the Learner has done in their latest
+ * run in `direction`. Passages never tried are left out.
+ */
+async function doneCountsOf(
+  db: Db,
+  learnerId: string,
+  direction: Direction,
+  passageIds: string[],
+): Promise<Map<string, number>> {
+  const counts = new Map<string, number>();
+  if (passageIds.length === 0) return counts;
+  const runs = await db
+    .selectDistinctOn([schema.passageRun.passageId], {
+      id: schema.passageRun.id,
+      passageId: schema.passageRun.passageId,
+    })
+    .from(schema.passageRun)
+    .where(
+      and(
+        eq(schema.passageRun.learnerId, learnerId),
+        eq(schema.passageRun.direction, direction),
+        inArray(schema.passageRun.passageId, passageIds),
+      ),
+    )
+    .orderBy(schema.passageRun.passageId, desc(schema.passageRun.seq));
+  if (runs.length === 0) return counts;
+
+  const tries = await db
+    .select({
+      runId: schema.translationAttempt.runId,
+      grade: schema.translationAttempt.grade,
+      sentenceId: schema.translationAttempt.sentenceId,
+    })
+    .from(schema.translationAttempt)
+    .where(
+      inArray(
+        schema.translationAttempt.runId,
+        runs.map((r) => r.id),
+      ),
+    );
+  for (const run of runs) {
+    const bySentence = Map.groupBy(
+      tries.filter((t) => t.runId === run.id),
+      (t) => t.sentenceId,
+    );
+    const done = [...bySentence.values()].filter(isDone).length;
+    counts.set(run.passageId, done);
+  }
+  return counts;
 }
 
 /** The accepted answers of each Sentence in one direction, oldest first. */
