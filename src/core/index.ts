@@ -6,6 +6,7 @@ import { dailyReviews } from "./daily-review";
 import { enrollments } from "./enrollment";
 import { operators } from "./operator";
 import { progresses } from "./progress";
+import { topics } from "./topic";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
 
@@ -25,6 +26,7 @@ export function createCore({ db, clock }: CoreDeps) {
     ...dailyReviews({ db, clock }),
     ...progresses({ db, clock }),
     ...operators({ db, clock }),
+    ...topics({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -63,6 +65,7 @@ export type {
 } from "./daily-review";
 export type { EnrollmentSummary } from "./enrollment";
 export type { Progress } from "./progress";
+export type { Topic } from "./topic";
 export type {
   CuratedDeck,
   CuratedDeckSummary,

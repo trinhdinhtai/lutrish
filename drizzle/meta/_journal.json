@@ -64,6 +64,13 @@
       "when": 1796028008912,
       "tag": "0008_operator",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796029890919,
+      "tag": "0009_topic",
+      "breakpoints": true
     }
   ]
 }
