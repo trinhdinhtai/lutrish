@@ -8,6 +8,7 @@ import { operators } from "./operator";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
+import { translations } from "./translation";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
 
@@ -34,6 +35,7 @@ export function createCore(deps: CoreDeps) {
     ...progresses({ db, clock }),
     ...operators(deps),
     ...topics({ db, clock }),
+    ...translations(deps),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -106,6 +108,18 @@ export type {
 } from "./passage";
 export type { Progress } from "./progress";
 export type { Topic } from "./topic";
+export { DIRECTIONS, MAX_ATTEMPTS, SentenceDoneError } from "./translation";
+export type {
+  CurrentSentence,
+  Direction,
+  DoneSentence,
+  PassagePractice,
+  PassagesToTranslateFilter,
+  PassageToTranslate,
+  SentenceToTranslate,
+  TranslationPreferences,
+  TranslationResult,
+} from "./translation";
 export type {
   CuratedDeck,
   CuratedDeckSummary,

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { Flame } from "lucide-react";
+import { Flame, Languages } from "lucide-react";
 import { Brand } from "@/components/brand";
-import { buttonVariants } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { SignOutButton } from "@/components/sign-out-button";
@@ -90,7 +90,35 @@ async function Greeting() {
           </div>
         </div>
       )}
+
+      <TranslationPractice />
     </section>
+  );
+}
+
+/** The ways into translation practice, below Daily Review. */
+function TranslationPractice() {
+  return (
+    <div className="flex w-full flex-col gap-4 border-t pt-6">
+      <div className="flex items-center gap-2">
+        <Languages aria-hidden className="size-5 text-primary" />
+        <h2 className="font-medium">Luyện dịch</h2>
+      </div>
+      <p className="text-sm text-muted-foreground">
+        Dịch từng câu trong bài đọc về công việc, Anh → Việt hoặc Việt → Anh.
+      </p>
+      <div className="grid grid-cols-2 gap-3">
+        <Link
+          href="/hoc/luyen-dich/theo-bai"
+          className={buttonVariants({ variant: "outline", className: "h-11" })}
+        >
+          Theo bài
+        </Link>
+        <Button variant="outline" className="h-11" disabled>
+          Câu ngẫu nhiên (sắp có)
+        </Button>
+      </div>
+    </div>
   );
 }
 
