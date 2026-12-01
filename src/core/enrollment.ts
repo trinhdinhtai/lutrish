@@ -1,4 +1,14 @@
-import { and, asc, count, eq, exists, isNull } from "drizzle-orm";
+import {
+  and,
+  asc,
+  count,
+  eq,
+  exists,
+  isNotNull,
+  isNull,
+  not,
+  or,
+} from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 
@@ -12,26 +22,32 @@ export type EnrollmentSummary = {
 };
 
 /**
- * Whether the Learner's Card for a Word is in play: some Deck listing the
- * Word is one they are enrolled in, and that Enrollment is not paused.
+ * Whether the Learner's Card for a Word is in play: it is, unless every
+ * Deck they are enrolled in that lists the Word is paused. A Card whose
+ * Word no enrolled Deck lists any more, since an Operator took it out,
+ * stays in play: taking a Word out of a Deck affects no Card (ADR 0003).
  */
 export function cardInActiveEnrollment(q: Db, learnerId: string) {
-  return exists(
-    q
-      .select()
-      .from(schema.deckWord)
-      .innerJoin(
-        schema.enrollment,
-        eq(schema.enrollment.deckId, schema.deckWord.deckId),
-      )
-      .where(
-        and(
-          eq(schema.deckWord.wordId, schema.card.wordId),
-          eq(schema.enrollment.learnerId, learnerId),
-          isNull(schema.enrollment.pausedAt),
+  const enrolledDeckListsWord = (paused: boolean) =>
+    exists(
+      q
+        .select()
+        .from(schema.deckWord)
+        .innerJoin(
+          schema.enrollment,
+          eq(schema.enrollment.deckId, schema.deckWord.deckId),
+        )
+        .where(
+          and(
+            eq(schema.deckWord.wordId, schema.card.wordId),
+            eq(schema.enrollment.learnerId, learnerId),
+            paused
+              ? isNotNull(schema.enrollment.pausedAt)
+              : isNull(schema.enrollment.pausedAt),
+          ),
         ),
-      ),
-  );
+    );
+  return or(enrolledDeckListsWord(false), not(enrolledDeckListsWord(true)))!;
 }
 
 export function enrollments({ db, clock }: CoreDeps) {
