@@ -1,4 +1,4 @@
-import { and, asc, count, eq, sql, type SQL } from "drizzle-orm";
+import { and, asc, count, eq, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { freeSlug, tidyTitle } from "./content-text";
@@ -10,6 +10,7 @@ import {
   type ContentFile,
   type LibraryWordInput,
 } from "./curated-deck-file";
+import { libraryWordFields, sameLibraryWord } from "./library-word";
 
 export type LibraryWord = LibraryWordInput & { id: string };
 
@@ -179,15 +180,11 @@ export function curatedDecks(deps: CoreDeps) {
 
           for (const [position, content] of input.words.entries()) {
             const term = normalizeTerm(content.term);
-            let [word] = await tx
-              .select({ id: schema.word.id })
-              .from(schema.word)
-              .where(
-                and(
-                  eq(sql`lower(${schema.word.term})`, term.toLowerCase()),
-                  eq(schema.word.partOfSpeech, content.partOfSpeech),
-                ),
-              );
+            let word: { id: string } | null = await sameLibraryWord(
+              tx,
+              term,
+              content.partOfSpeech,
+            );
             if (word) {
               summary.words.reused++;
             } else {
@@ -275,16 +272,7 @@ export function curatedDecks(deps: CoreDeps) {
       if (!deck) return null;
 
       const words = await db
-        .select({
-          id: schema.word.id,
-          term: schema.word.term,
-          partOfSpeech: schema.word.partOfSpeech,
-          meaning: schema.word.meaning,
-          ipaUk: schema.word.ipaUk,
-          ipaUs: schema.word.ipaUs,
-          example: schema.word.example,
-          exampleTranslation: schema.word.exampleTranslation,
-        })
+        .select(libraryWordFields)
         .from(schema.deckWord)
         .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
         .where(eq(schema.deckWord.deckId, deck.id))

@@ -3,6 +3,8 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { courseEditing, courses } from "./course";
 import { curatedDeckEditing } from "./curated-deck";
+import { deckWordEditing } from "./deck-words";
+import { libraryWordEditing } from "./library-word";
 import { passageEditing } from "./passage";
 import { passageGeneration } from "./passage-generation";
 import { topicEditing, topics } from "./topic";
@@ -42,6 +44,8 @@ export function operators(deps: CoreDeps) {
         getCourse,
         ...courseEditing(deps),
         ...curatedDeckEditing(deps),
+        ...deckWordEditing(deps),
+        ...libraryWordEditing(deps),
         ...topicEditing(deps),
         ...passageEditing(deps),
         ...passageGeneration(deps),

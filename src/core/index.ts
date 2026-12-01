@@ -63,7 +63,8 @@ export function createCore(deps: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
-export type { ContentFile } from "./curated-deck-file";
+export type { ContentFile, LibraryWordInput } from "./curated-deck-file";
+export { PARTS_OF_SPEECH } from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
 export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
@@ -127,6 +128,13 @@ export { CourseHasDecksError, LEVEL_SCALES } from "./course";
 export type { Course, CourseInput, LevelScale } from "./course";
 export { BlankTitleError } from "./content-text";
 export { LevelNotOnScaleError } from "./curated-deck";
+export { WordInDeckError } from "./deck-words";
+export {
+  LibraryWordExistsError,
+  LibraryWordHasCardsError,
+  LibraryWordInputError,
+} from "./library-word";
+export type { LibraryWordDetails } from "./library-word";
 export type {
   CuratedDeck,
   CuratedDeckDetails,
