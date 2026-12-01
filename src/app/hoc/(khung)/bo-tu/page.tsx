@@ -19,15 +19,15 @@ import {
   resumeEnrollmentAction,
 } from "./actions";
 
-export const metadata: Metadata = { title: "Bộ từ của Lutrish · Lutrish" };
+export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
 export default function DecksPage() {
   return (
     <div className="flex w-full max-w-3xl flex-col gap-8">
       <section className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Bộ từ của Lutrish</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Từ vựng</h1>
         <p className="text-muted-foreground">
-          Các bộ từ theo chủ đề công việc do Lutrish biên soạn.
+          Các bộ từ Lutrish biên soạn theo từng khoá học, kèm nghĩa tiếng Việt, phiên âm và câu ví dụ.
         </p>
       </section>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
