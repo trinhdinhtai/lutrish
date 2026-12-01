@@ -126,8 +126,10 @@ export type {
 export { CourseHasDecksError, LEVEL_SCALES } from "./course";
 export type { Course, CourseInput, LevelScale } from "./course";
 export { BlankTitleError } from "./content-text";
+export { LevelNotOnScaleError } from "./curated-deck";
 export type {
   CuratedDeck,
+  CuratedDeckDetails,
   CuratedDeckFilter,
   CuratedDeckSummary,
   LibraryWord,
