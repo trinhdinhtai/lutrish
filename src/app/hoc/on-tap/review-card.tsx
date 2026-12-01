@@ -4,20 +4,8 @@ import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import type { Rating, ReviewItem } from "@/core";
 import { formatInterval } from "@/core/interval";
+import { partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
 import { rateAction } from "./actions";
-
-const partsOfSpeech: Record<string, string> = {
-  n: "danh từ",
-  v: "động từ",
-  adj: "tính từ",
-  adv: "trạng từ",
-  prep: "giới từ",
-  conj: "liên từ",
-  pron: "đại từ",
-  det: "từ hạn định",
-  phrase: "cụm từ",
-  "phrasal verb": "cụm động từ",
-};
 
 const ratings: { rating: Rating; label: string }[] = [
   { rating: "again", label: "Quên" },
@@ -77,7 +65,7 @@ export function ReviewCard({ item }: { item: ReviewItem }) {
               Mỹ <span lang="en">{word.ipaUs}</span>
               <span aria-hidden> · </span>
               <span className="italic">
-                {partsOfSpeech[word.partOfSpeech] ?? word.partOfSpeech}
+                {partOfSpeechLabel(word.partOfSpeech)}
               </span>
             </p>
             <p className="text-2xl font-medium">{word.meaning}</p>
