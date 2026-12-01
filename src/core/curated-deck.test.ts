@@ -296,7 +296,7 @@ describe("Curated Deck import", () => {
         "hop-hanh.json: slug: must be lowercase letters, digits and dashes",
         "hop-hanh.json: title: must be a non-empty string",
         "hop-hanh.json: description: must be a non-empty string",
-        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, phrase, phrasal verb (got "noun")',
+        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, num, interj, phrase, phrasal verb (got "noun")',
         "hop-hanh.json: words[1].term: must be a non-empty string",
         "hop-hanh.json: words[1].exmple: unknown field",
       ]);

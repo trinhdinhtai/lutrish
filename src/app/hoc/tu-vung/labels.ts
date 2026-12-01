@@ -13,6 +13,8 @@ const PARTS_OF_SPEECH: Record<string, string> = {
   conj: "liên từ",
   pron: "đại từ",
   det: "từ hạn định",
+  num: "số từ",
+  interj: "thán từ",
   phrase: "cụm từ",
   "phrasal verb": "cụm động từ",
 };

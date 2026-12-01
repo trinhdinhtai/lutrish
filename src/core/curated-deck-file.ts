@@ -38,6 +38,8 @@ export const PARTS_OF_SPEECH = [
   "conj",
   "pron",
   "det",
+  "num",
+  "interj",
   "phrase",
   "phrasal verb",
 ];
