@@ -1,6 +1,7 @@
-import { asc, eq, type SQL } from "drizzle-orm";
+import { and, asc, count, eq, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
+import { freeSlug, tidyTitle } from "./content-text";
 
 /**
  * The level scales a Course can use, with the labels its Curated Decks may
@@ -46,6 +47,93 @@ export function courses(deps: CoreDeps) {
     async getCourse(slug: string): Promise<Course | null> {
       const [course] = await selectCourses(deps, eq(schema.course.slug, slug));
       return course ?? null;
+    },
+  };
+}
+
+/** What an Operator writes for a Course. */
+export type CourseInput = { title: string; levelScale: LevelScale };
+
+/**
+ * Thrown when a Course's level scale would change while it has Curated
+ * Decks, whose levels are labels on the old scale.
+ */
+export class CourseHasDecksError extends Error {
+  constructor(slug: string) {
+    super(`Course "${slug}" has Curated Decks, so its level scale stays`);
+    this.name = "CourseHasDecksError";
+  }
+}
+
+function checkLevelScale(levelScale: string): asserts levelScale is LevelScale {
+  if (!(levelScale in LEVEL_SCALES)) {
+    throw new Error(`No level scale "${levelScale}"`);
+  }
+}
+
+/** Course actions only an Operator may take. Reached through asOperator. */
+export function courseEditing(deps: CoreDeps) {
+  const { db, clock } = deps;
+  const { getCourse } = courses(deps);
+  return {
+    /**
+     * Creates a Course. Its slug is made from the title and stays the same
+     * when the title changes, so links to it keep working. Throws
+     * BlankTitleError for a blank title.
+     */
+    async createCourse(input: CourseInput): Promise<Course> {
+      const title = tidyTitle(input.title);
+      checkLevelScale(input.levelScale);
+      const slug = await freeSlug(
+        db,
+        schema.course,
+        schema.course.slug,
+        title,
+        "khoa-hoc",
+      );
+      await db.insert(schema.course).values({
+        slug,
+        title,
+        levelScale: input.levelScale,
+        createdAt: clock.now(),
+      });
+      return (await getCourse(slug))!;
+    },
+
+    /**
+     * Changes the title and level scale of the Course `slug`. Throws
+     * BlankTitleError for a blank title, and CourseHasDecksError when the
+     * scale changes while the Course has Curated Decks.
+     */
+    async editCourse(slug: string, input: CourseInput): Promise<Course> {
+      const title = tidyTitle(input.title);
+      checkLevelScale(input.levelScale);
+      await db.transaction(async (tx) => {
+        const [course] = await tx
+          .select({ id: schema.course.id, levelScale: schema.course.levelScale })
+          .from(schema.course)
+          .where(eq(schema.course.slug, slug));
+        if (!course) throw new Error(`No Course "${slug}"`);
+
+        if (course.levelScale !== input.levelScale) {
+          const [{ decks }] = await tx
+            .select({ decks: count() })
+            .from(schema.deck)
+            .where(
+              and(
+                eq(schema.deck.kind, "curated"),
+                eq(schema.deck.courseId, course.id),
+              ),
+            );
+          if (decks > 0) throw new CourseHasDecksError(slug);
+        }
+
+        await tx
+          .update(schema.course)
+          .set({ title, levelScale: input.levelScale })
+          .where(eq(schema.course.id, course.id));
+      });
+      return (await getCourse(slug))!;
     },
   };
 }

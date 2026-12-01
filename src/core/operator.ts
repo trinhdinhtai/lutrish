@@ -1,6 +1,7 @@
 import { eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
+import { courseEditing, courses } from "./course";
 import { curatedDeckEditing } from "./curated-deck";
 import { passageEditing } from "./passage";
 import { passageGeneration } from "./passage-generation";
@@ -21,7 +22,7 @@ export function operators(deps: CoreDeps) {
      * The actions only an Operator may take, for the account `userId`.
      * Throws NotOperatorError for anyone else. Operator-only actions are
      * added here and never to the core itself, so they all go through this
-     * check. (Listing Curated Decks and Topics is open to Learners too.)
+     * check. (Listing Courses, Curated Decks and Topics is open to Learners too.)
      */
     async asOperator(userId: string) {
       const [account] = await db
@@ -31,9 +32,15 @@ export function operators(deps: CoreDeps) {
       if (!account?.isOperator) throw new NotOperatorError();
 
       const { listTopics } = topics(deps);
+      const { listCourses, getCourse } = courses(deps);
       return {
         /** The shared Topics, by name. */
         listTopics,
+        /** Every Course, in the order they were created. */
+        listCourses,
+        /** The Course `slug`, or null when there is none. */
+        getCourse,
+        ...courseEditing(deps),
         ...curatedDeckEditing(deps),
         ...topicEditing(deps),
         ...passageEditing(deps),

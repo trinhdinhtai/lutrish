@@ -123,8 +123,9 @@ export type {
   TranslationPreferences,
   TranslationResult,
 } from "./translation";
-export { LEVEL_SCALES } from "./course";
-export type { Course, LevelScale } from "./course";
+export { CourseHasDecksError, LEVEL_SCALES } from "./course";
+export type { Course, CourseInput, LevelScale } from "./course";
+export { BlankTitleError } from "./content-text";
 export type {
   CuratedDeck,
   CuratedDeckFilter,
