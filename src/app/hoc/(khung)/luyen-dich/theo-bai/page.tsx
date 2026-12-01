@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowLeft, CircleCheck } from "lucide-react";
-import { buttonVariants } from "@/components/ui/button";
+import { CircleCheck } from "lucide-react";
 import { isLevel, isUuid, LENGTH_LABELS } from "@/app/quan-ly/bai-doc/labels";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { directionFromSlug, directionSlug, sourceLang } from "../labels";
+import { directionFromSlug, directionSlug, sourceLang } from "@/app/hoc/luyen-dich/labels";
 import { PracticeFilters } from "./practice-filters";
 
 export const metadata: Metadata = { title: "Luyện dịch theo bài · Lutrish" };
@@ -17,26 +16,17 @@ export default function PassagesToTranslatePage({
   searchParams,
 }: PageProps<"/hoc/luyen-dich/theo-bai">) {
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 py-6 sm:px-6">
-      <header className="flex flex-col gap-4">
-        <Link
-          href="/hoc"
-          className={buttonVariants({ variant: "ghost", className: "-ml-2 self-start" })}
-        >
-          <ArrowLeft />
-          Trang học
-        </Link>
-        <div className="flex flex-col gap-1">
-          <h1 className="text-2xl font-semibold tracking-tight">Luyện dịch theo bài</h1>
-          <p className="text-muted-foreground">
-            Chọn một bài đọc và dịch lần lượt từng câu.
-          </p>
-        </div>
+    <div className="flex w-full max-w-3xl flex-col gap-6">
+      <header className="flex flex-col gap-1">
+        <h1 className="text-2xl font-semibold tracking-tight">Luyện dịch theo bài</h1>
+        <p className="text-muted-foreground">
+          Chọn một bài đọc và dịch lần lượt từng câu.
+        </p>
       </header>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <PassageList searchParams={searchParams} />
       </Suspense>
-    </main>
+    </div>
   );
 }
 

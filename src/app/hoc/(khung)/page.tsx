@@ -2,25 +2,19 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { Flame, Languages } from "lucide-react";
-import { Brand } from "@/components/brand";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { SignOutButton } from "@/components/sign-out-button";
 
 export const metadata: Metadata = { title: "Học · Lutrish" };
 
 export default function LearnPage() {
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-8 px-4 py-6 sm:px-6">
-      <header className="flex items-center justify-between">
-        <Brand />
-        <SignOutButton />
-      </header>
+    <div className="flex w-full max-w-2xl flex-col gap-8">
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <Greeting />
       </Suspense>
-    </main>
+    </div>
   );
 }
 

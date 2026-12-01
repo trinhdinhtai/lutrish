@@ -1,0 +1,119 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import {
+  ChartColumn,
+  House,
+  Languages,
+  Layers,
+  Library,
+  type LucideIcon,
+} from "lucide-react";
+import { cn } from "@/lib/utils";
+import {
+  SidebarMenu,
+  SidebarMenuButton,
+  SidebarMenuItem,
+} from "@/components/ui/sidebar";
+
+type NavItem = {
+  href: string;
+  label: string;
+  /** A shorter label for the narrow tab bar. */
+  short: string;
+  icon: LucideIcon;
+  /** Whether the item is the current page for `pathname`. */
+  matches: (pathname: string) => boolean;
+};
+
+const ITEMS: NavItem[] = [
+  { href: "/hoc", label: "Hôm nay", short: "Hôm nay", icon: House, matches: (p) => p === "/hoc" },
+  {
+    href: "/hoc/on-tap",
+    label: "Ôn tập",
+    short: "Ôn tập",
+    icon: Layers,
+    matches: (p) => p.startsWith("/hoc/on-tap"),
+  },
+  {
+    // The Decks live at /hoc/bo-tu until the Từ vựng area (/hoc/tu-vung) replaces it.
+    href: "/hoc/bo-tu",
+    label: "Từ vựng",
+    short: "Từ vựng",
+    icon: Library,
+    matches: (p) => p.startsWith("/hoc/bo-tu") || p.startsWith("/hoc/tu-vung"),
+  },
+  {
+    href: "/hoc/luyen-dich/theo-bai",
+    label: "Luyện dịch",
+    short: "Dịch",
+    icon: Languages,
+    matches: (p) => p.startsWith("/hoc/luyen-dich"),
+  },
+  {
+    href: "/hoc/tien-do",
+    label: "Tiến độ",
+    short: "Tiến độ",
+    icon: ChartColumn,
+    matches: (p) => p.startsWith("/hoc/tien-do"),
+  },
+];
+
+/** The Learner's places, as the menu of the desktop sidebar. */
+export function SidebarNav() {
+  const pathname = usePathname();
+  return (
+    <SidebarMenu>
+      {ITEMS.map((item) => {
+        const current = item.matches(pathname);
+        return (
+          <SidebarMenuItem key={item.href}>
+            <SidebarMenuButton
+              isActive={current}
+              size="lg"
+              render={
+                <Link href={item.href} aria-current={current ? "page" : undefined} />
+              }
+            >
+              <item.icon aria-hidden />
+              <span>{item.label}</span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+        );
+      })}
+    </SidebarMenu>
+  );
+}
+
+/** The Learner's places, as a tab bar fixed to the bottom on phones. */
+export function TabBar() {
+  const pathname = usePathname();
+  return (
+    <nav
+      aria-label="Điều hướng"
+      className="fixed inset-x-0 bottom-0 z-20 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
+    >
+      <ul className="mx-auto grid max-w-lg grid-cols-5">
+        {ITEMS.map((item) => {
+          const current = item.matches(pathname);
+          return (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                aria-current={current ? "page" : undefined}
+                className={cn(
+                  "flex min-h-14 flex-col items-center justify-center gap-1 text-[0.7rem] font-medium outline-none focus-visible:bg-muted",
+                  current ? "text-primary" : "text-muted-foreground",
+                )}
+              >
+                <item.icon aria-hidden className="size-5" />
+                {item.short}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}
