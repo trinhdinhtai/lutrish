@@ -1,36 +1,12 @@
 import { describe, expect, it } from "vitest";
 import type { Rating } from ".";
-import { createTestCore } from "./testing";
+import { createTestCore, deckFile as deck } from "./testing";
 
 // Learners default to Asia/Ho_Chi_Minh (UTC+7): their day starts at 17:00 UTC.
 const morning = new Date("2026-11-30T01:00:00Z"); // 08:00 in Hà Nội
 
 function minutesLater(date: Date, minutes: number) {
   return new Date(date.getTime() + minutes * 60_000);
-}
-
-function word(term: string) {
-  return {
-    key: term,
-    term,
-    partOfSpeech: "n",
-    meaning: `nghĩa của ${term}`,
-    ipa: `/${term}/`,
-    example: `This is the ${term}.`,
-    exampleTranslation: `Đây là ${term}.`,
-  };
-}
-
-function deck(slug: string, terms: string[]) {
-  return {
-    source: `${slug}.json`,
-    content: {
-      slug,
-      title: slug,
-      description: `Bộ từ ${slug}.`,
-      words: terms.map(word),
-    },
-  };
 }
 
 /** `count` terms named `${prefix}1`, `${prefix}2`, … */
@@ -40,7 +16,7 @@ function terms(prefix: string, count: number) {
 
 async function setup(decks = [deck("hop-hanh", terms("meeting", 3))]) {
   const test = await createTestCore({ now: morning });
-  await test.core.importCuratedDecks(decks);
+  await test.importDecks(...decks);
   const learner = await test.core.ensureLearner(
     await test.signUp("lan@example.com"),
   );

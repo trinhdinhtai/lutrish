@@ -55,12 +55,47 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
+  const core = createCore({ db, clock, passageWriter });
+
+  /** Imports deck files, as scripts/import-decks.ts does. */
+  const importDecks = (...decks: DeckFile[]) => core.importCuratedDecks(decks);
+
   return {
-    core: createCore({ db, clock, passageWriter }),
+    core,
     clock,
     signUp,
     setTimezone,
     setOperator: setOperatorFlag,
+    importDecks,
+  };
+}
+
+/** A Word as a deck file lists it, with content made up from its term. */
+export function wordInput(term: string, overrides: Record<string, string> = {}) {
+  return {
+    key: term,
+    term,
+    partOfSpeech: "n",
+    meaning: `nghĩa của ${term}`,
+    ipa: `/${term}/`,
+    example: `This is the ${term}.`,
+    exampleTranslation: `Đây là ${term}.`,
+    ...overrides,
+  };
+}
+
+export type DeckFile = { source: string; content: unknown };
+
+/** A deck file for the Curated Deck `slug` holding `terms`, in order. */
+export function deckFile(slug: string, terms: string[] = ["agenda"]): DeckFile {
+  return {
+    source: `${slug}.json`,
+    content: {
+      slug,
+      title: slug,
+      description: `Bộ từ ${slug}.`,
+      words: terms.map((term) => wordInput(term)),
+    },
   };
 }
 
