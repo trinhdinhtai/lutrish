@@ -1,0 +1,630 @@
+{
+  "slug": "toeic-a1-hanh-dong",
+  "course": "toeic",
+  "level": "120-224",
+  "title": "Hành động chung",
+  "description": "Hành động chung: từ vựng cho mục tiêu TOEIC 120–224 (A1).",
+  "words": [
+    {
+      "term": "create",
+      "partOfSpeech": "v",
+      "meaning": "tạo ra",
+      "ipaUk": "/kriˈeɪt/",
+      "ipaUs": "/kriˈeɪt/",
+      "example": "She creates beautiful paintings.",
+      "exampleTranslation": "Cô ấy tạo ra những bức tranh đẹp."
+    },
+    {
+      "term": "action",
+      "partOfSpeech": "n",
+      "meaning": "hành động",
+      "ipaUk": "/ˈækʃn/",
+      "ipaUs": "/ˈækʃn/",
+      "example": "We need to take action to solve this problem.",
+      "exampleTranslation": "Chúng ta cần hành động để giải quyết vấn đề này."
+    },
+    {
+      "term": "activity",
+      "partOfSpeech": "n",
+      "meaning": "hoạt động",
+      "ipaUk": "/ækˈtɪvəti/",
+      "ipaUs": "/ækˈtɪvəti/",
+      "example": "There are many activities for children at the park.",
+      "exampleTranslation": "Có nhiều hoạt động cho trẻ em ở công viên."
+    },
+    {
+      "term": "add",
+      "partOfSpeech": "v",
+      "meaning": "thêm vào",
+      "ipaUk": "/æd/",
+      "ipaUs": "/æd/",
+      "example": "Please add some sugar to my coffee.",
+      "exampleTranslation": "Làm ơn thêm đường vào cà phê của tôi."
+    },
+    {
+      "term": "agree",
+      "partOfSpeech": "v",
+      "meaning": "đồng ý",
+      "ipaUk": "/əˈɡriː/",
+      "ipaUs": "/əˈɡriː/",
+      "example": "I agree with you.",
+      "exampleTranslation": "Tôi đồng ý với bạn."
+    },
+    {
+      "term": "become",
+      "partOfSpeech": "v",
+      "meaning": "trở nên",
+      "ipaUk": "/bɪˈkʌm/",
+      "ipaUs": "/bɪˈkʌm/",
+      "example": "She wants to become a doctor.",
+      "exampleTranslation": "Cô ấy muốn trở thành bác sĩ."
+    },
+    {
+      "term": "begin",
+      "partOfSpeech": "v",
+      "meaning": "bắt đầu",
+      "ipaUk": "/bɪˈɡɪn/",
+      "ipaUs": "/bɪˈɡɪn/",
+      "example": "The film begins at 7 o'clock.",
+      "exampleTranslation": "Bộ phim bắt đầu lúc 7 giờ."
+    },
+    {
+      "term": "break",
+      "partOfSpeech": "v",
+      "meaning": "làm vỡ, gãy",
+      "ipaUk": "/breɪk/",
+      "ipaUs": "/breɪk/",
+      "example": "The cup broke when it fell.",
+      "exampleTranslation": "Cái cốc vỡ khi rơi."
+    },
+    {
+      "term": "bring",
+      "partOfSpeech": "v",
+      "meaning": "mang, đem lại",
+      "ipaUk": "/brɪŋ/",
+      "ipaUs": "/brɪŋ/",
+      "example": "Please bring me a glass of water.",
+      "exampleTranslation": "Làm ơn mang cho tôi một cốc nước."
+    },
+    {
+      "term": "carry",
+      "partOfSpeech": "v",
+      "meaning": "mang, vác",
+      "ipaUk": "/ˈkæri/",
+      "ipaUs": "/ˈkæri/",
+      "example": "Can you carry this bag for me?",
+      "exampleTranslation": "Bạn có thể mang cái túi này giúp tôi không?"
+    },
+    {
+      "term": "change",
+      "partOfSpeech": "v",
+      "meaning": "thay đổi",
+      "ipaUk": "/tʃeɪndʒ/",
+      "ipaUs": "/tʃeɪndʒ/",
+      "example": "The weather changed suddenly.",
+      "exampleTranslation": "Thời tiết thay đổi đột ngột."
+    },
+    {
+      "term": "check",
+      "partOfSpeech": "v",
+      "meaning": "kiểm tra",
+      "ipaUk": "/tʃek/",
+      "ipaUs": "/tʃek/",
+      "example": "Please check your answers before submitting.",
+      "exampleTranslation": "Vui lòng kiểm tra câu trả lời của bạn trước khi nộp."
+    },
+    {
+      "term": "choose",
+      "partOfSpeech": "v",
+      "meaning": "chọn",
+      "ipaUk": "/tʃuːz/",
+      "ipaUs": "/tʃuːz/",
+      "example": "Please choose a book from the shelf.",
+      "exampleTranslation": "Làm ơn chọn một cuốn sách từ trên kệ."
+    },
+    {
+      "term": "climb",
+      "partOfSpeech": "v",
+      "meaning": "leo lên",
+      "ipaUk": "/klaɪm/",
+      "ipaUs": "/klaɪm/",
+      "example": "The cat climbed the tree quickly.",
+      "exampleTranslation": "Con mèo leo lên cây nhanh chóng."
+    },
+    {
+      "term": "close",
+      "partOfSpeech": "v",
+      "meaning": "đóng",
+      "ipaUk": "/kləʊz/",
+      "ipaUs": "/kloʊz/",
+      "example": "Please close the door when you leave.",
+      "exampleTranslation": "Làm ơn đóng cửa khi bạn rời đi."
+    },
+    {
+      "term": "come",
+      "partOfSpeech": "v",
+      "meaning": "đến",
+      "ipaUk": "/kʌm/",
+      "ipaUs": "/kʌm/",
+      "example": "Please come here and sit down.",
+      "exampleTranslation": "Làm ơn đến đây và ngồi xuống."
+    },
+    {
+      "term": "cut",
+      "partOfSpeech": "v",
+      "meaning": "cắt",
+      "ipaUk": "/kʌt/",
+      "ipaUs": "/kʌt/",
+      "example": "He cut the paper with scissors.",
+      "exampleTranslation": "Anh ấy cắt giấy bằng kéo."
+    },
+    {
+      "term": "decide",
+      "partOfSpeech": "v",
+      "meaning": "quyết định",
+      "ipaUk": "/dɪˈsaɪd/",
+      "ipaUs": "/dɪˈsaɪd/",
+      "example": "I can't decide what to eat.",
+      "exampleTranslation": "Tôi không thể quyết định nên ăn gì."
+    },
+    {
+      "term": "do",
+      "partOfSpeech": "v",
+      "meaning": "làm",
+      "ipaUk": "/duː/",
+      "ipaUs": "/duː/",
+      "example": "What are you doing this weekend?",
+      "exampleTranslation": "Cuối tuần này bạn làm gì?"
+    },
+    {
+      "term": "fall",
+      "partOfSpeech": "v",
+      "meaning": "rơi",
+      "ipaUk": "/fɔːl/",
+      "ipaUs": "/fɔːl/",
+      "example": "The leaves fall from the trees in autumn.",
+      "exampleTranslation": "Lá rơi khỏi cây vào mùa thu."
+    },
+    {
+      "term": "fill",
+      "partOfSpeech": "v",
+      "meaning": "đổ đầy",
+      "ipaUk": "/fɪl/",
+      "ipaUs": "/fɪl/",
+      "example": "Please fill the glass with water.",
+      "exampleTranslation": "Vui lòng đổ đầy nước vào ly."
+    },
+    {
+      "term": "find",
+      "partOfSpeech": "v",
+      "meaning": "tìm thấy",
+      "ipaUk": "/faɪnd/",
+      "ipaUs": "/faɪnd/",
+      "example": "I found my keys under the sofa.",
+      "exampleTranslation": "Tôi tìm thấy chìa khoá dưới ghế sofa."
+    },
+    {
+      "term": "finish",
+      "partOfSpeech": "v",
+      "meaning": "hoàn thành",
+      "ipaUk": "/ˈfɪnɪʃ/",
+      "ipaUs": "/ˈfɪnɪʃ/",
+      "example": "I finish my homework before dinner.",
+      "exampleTranslation": "Tôi hoàn thành bài tập về nhà trước bữa tối."
+    },
+    {
+      "term": "follow",
+      "partOfSpeech": "v",
+      "meaning": "đi theo",
+      "ipaUk": "/ˈfɒləʊ/",
+      "ipaUs": "/ˈfɑːloʊ/",
+      "example": "The dog follows the boy to school.",
+      "exampleTranslation": "Con chó đi theo cậu bé đến trường."
+    },
+    {
+      "term": "forget",
+      "partOfSpeech": "v",
+      "meaning": "quên",
+      "ipaUk": "/fəˈɡet/",
+      "ipaUs": "/fərˈɡet/",
+      "example": "I often forget my keys at home.",
+      "exampleTranslation": "Tôi thường quên chìa khoá ở nhà."
+    },
+    {
+      "term": "get",
+      "partOfSpeech": "v",
+      "meaning": "nhận được, lấy",
+      "ipaUk": "/ɡet/",
+      "ipaUs": "/ɡet/",
+      "example": "I get a letter from my friend every week.",
+      "exampleTranslation": "Tôi nhận được một lá thư từ bạn tôi mỗi tuần."
+    },
+    {
+      "term": "give",
+      "partOfSpeech": "v",
+      "meaning": "đưa, cho",
+      "ipaUk": "/ɡɪv/",
+      "ipaUs": "/ɡɪv/",
+      "example": "Can you give me the book?",
+      "exampleTranslation": "Bạn có thể đưa tôi cuốn sách không?"
+    },
+    {
+      "term": "go",
+      "partOfSpeech": "v",
+      "meaning": "đi",
+      "ipaUk": "/ɡəʊ/",
+      "ipaUs": "/ɡoʊ/",
+      "example": "I go to school by bus.",
+      "exampleTranslation": "Tôi đi học bằng xe buýt."
+    },
+    {
+      "term": "grow",
+      "partOfSpeech": "v",
+      "meaning": "lớn lên, tăng trưởng",
+      "ipaUk": "/ɡrəʊ/",
+      "ipaUs": "/ɡroʊ/",
+      "example": "Plants need water and sunlight to grow.",
+      "exampleTranslation": "Cây cần nước và ánh nắng để lớn lên."
+    },
+    {
+      "term": "guess",
+      "partOfSpeech": "v",
+      "meaning": "đoán",
+      "ipaUk": "/ɡes/",
+      "ipaUs": "/ɡes/",
+      "example": "Can you guess my age?",
+      "exampleTranslation": "Bạn có thể đoán tuổi của tôi không?"
+    },
+    {
+      "term": "happen",
+      "partOfSpeech": "v",
+      "meaning": "xảy ra",
+      "ipaUk": "/ˈhæpən/",
+      "ipaUs": "/ˈhæpən/",
+      "example": "What happened at the meeting?",
+      "exampleTranslation": "Chuyện gì đã xảy ra ở cuộc họp?"
+    },
+    {
+      "term": "have",
+      "partOfSpeech": "v",
+      "meaning": "có, sở hữu",
+      "ipaUk": "/hæv/",
+      "ipaUs": "/hæv/",
+      "example": "I have a new book.",
+      "exampleTranslation": "Tôi có một cuốn sách mới."
+    },
+    {
+      "term": "have to",
+      "partOfSpeech": "phrase",
+      "meaning": "phải",
+      "ipaUk": "/ˈhæv tə/",
+      "ipaUs": "/ˈhæv tə/",
+      "example": "I have to go to school today.",
+      "exampleTranslation": "Hôm nay tôi phải đi học."
+    },
+    {
+      "term": "hear",
+      "partOfSpeech": "v",
+      "meaning": "nghe",
+      "ipaUk": "/hɪə(r)/",
+      "ipaUs": "/hɪr/",
+      "example": "I can hear the birds singing.",
+      "exampleTranslation": "Tôi có thể nghe thấy tiếng chim hót."
+    },
+    {
+      "term": "help",
+      "partOfSpeech": "v",
+      "meaning": "giúp đỡ",
+      "ipaUk": "/help/",
+      "ipaUs": "/help/",
+      "example": "Can you help me carry this box?",
+      "exampleTranslation": "Bạn có thể giúp tôi mang cái hộp này không?"
+    },
+    {
+      "term": "improve",
+      "partOfSpeech": "v",
+      "meaning": "cải thiện",
+      "ipaUk": "/ɪmˈpruːv/",
+      "ipaUs": "/ɪmˈpruːv/",
+      "example": "I want to improve my English skills.",
+      "exampleTranslation": "Tôi muốn cải thiện kỹ năng tiếng Anh của mình."
+    },
+    {
+      "term": "include",
+      "partOfSpeech": "v",
+      "meaning": "bao gồm",
+      "ipaUk": "/ɪnˈkluːd/",
+      "ipaUs": "/ɪnˈkluːd/",
+      "example": "The price includes breakfast and dinner.",
+      "exampleTranslation": "Giá bao gồm bữa sáng và bữa tối."
+    },
+    {
+      "term": "join",
+      "partOfSpeech": "v",
+      "meaning": "nối, ghép lại",
+      "ipaUk": "/dʒɔɪn/",
+      "ipaUs": "/dʒɔɪn/",
+      "example": "Please join the two pieces of wood together.",
+      "exampleTranslation": "Làm ơn nối hai mảnh gỗ lại với nhau."
+    },
+    {
+      "term": "keep",
+      "partOfSpeech": "v",
+      "meaning": "giữ, giữ lại",
+      "ipaUk": "/kiːp/",
+      "ipaUs": "/kiːp/",
+      "example": "You can keep the book – I don't need it.",
+      "exampleTranslation": "Bạn cứ giữ cuốn sách đi, tôi không cần nó."
+    },
+    {
+      "term": "leave",
+      "partOfSpeech": "v",
+      "meaning": "rời đi, rời khỏi",
+      "ipaUk": "/liːv/",
+      "ipaUs": "/liːv/",
+      "example": "He left the room quietly.",
+      "exampleTranslation": "Anh ấy lặng lẽ rời khỏi phòng."
+    },
+    {
+      "term": "let",
+      "partOfSpeech": "v",
+      "meaning": "để, cho phép",
+      "ipaUk": "/let/",
+      "ipaUs": "/let/",
+      "example": "Her parents let her go to the party.",
+      "exampleTranslation": "Bố mẹ cho phép cô ấy đi dự tiệc."
+    },
+    {
+      "term": "lie",
+      "partOfSpeech": "v",
+      "meaning": "nằm",
+      "ipaUk": "/laɪ/",
+      "ipaUs": "/laɪ/",
+      "example": "I lie on the bed when I am tired.",
+      "exampleTranslation": "Tôi nằm trên giường khi mệt."
+    },
+    {
+      "term": "look",
+      "partOfSpeech": "v",
+      "meaning": "nhìn",
+      "ipaUk": "/lʊk/",
+      "ipaUs": "/lʊk/",
+      "example": "Look at the blackboard.",
+      "exampleTranslation": "Hãy nhìn lên bảng."
+    },
+    {
+      "term": "lose",
+      "partOfSpeech": "v",
+      "meaning": "mất",
+      "ipaUk": "/luːz/",
+      "ipaUs": "/luːz/",
+      "example": "I always lose my keys.",
+      "exampleTranslation": "Tôi luôn làm mất chìa khoá của mình."
+    },
+    {
+      "term": "make",
+      "partOfSpeech": "v",
+      "meaning": "làm, tạo ra",
+      "ipaUk": "/meɪk/",
+      "ipaUs": "/meɪk/",
+      "example": "I make a cake every Sunday.",
+      "exampleTranslation": "Tôi làm bánh mỗi Chủ nhật."
+    },
+    {
+      "term": "miss",
+      "partOfSpeech": "v",
+      "meaning": "lỡ, nhỡ",
+      "ipaUk": "/mɪs/",
+      "ipaUs": "/mɪs/",
+      "example": "I missed the bus this morning.",
+      "exampleTranslation": "Sáng nay tôi bị nhỡ xe buýt."
+    },
+    {
+      "term": "move",
+      "partOfSpeech": "v",
+      "meaning": "di chuyển, chuyển động",
+      "ipaUk": "/muːv/",
+      "ipaUs": "/muːv/",
+      "example": "Please move your chair closer to the table.",
+      "exampleTranslation": "Làm ơn di chuyển ghế của bạn lại gần bàn hơn."
+    },
+    {
+      "term": "need",
+      "partOfSpeech": "v",
+      "meaning": "cần",
+      "ipaUk": "/niːd/",
+      "ipaUs": "/niːd/",
+      "example": "I need a pen to write.",
+      "exampleTranslation": "Tôi cần một cây bút để viết."
+    },
+    {
+      "term": "off",
+      "partOfSpeech": "adv",
+      "meaning": "rời ra, tháo ra",
+      "ipaUk": "/ɒf/",
+      "ipaUs": "/ɔːf/",
+      "example": "Take your coat off and sit down.",
+      "exampleTranslation": "Cởi áo khoác ra rồi ngồi xuống đi."
+    },
+    {
+      "term": "prepare",
+      "partOfSpeech": "v",
+      "meaning": "chuẩn bị",
+      "ipaUk": "/prɪˈpeə(r)/",
+      "ipaUs": "/prɪˈper/",
+      "example": "I prepare breakfast every morning.",
+      "exampleTranslation": "Tôi chuẩn bị bữa sáng mỗi sáng."
+    },
+    {
+      "term": "put",
+      "partOfSpeech": "v",
+      "meaning": "đặt",
+      "ipaUk": "/pʊt/",
+      "ipaUs": "/pʊt/",
+      "example": "Put the book on the table, please.",
+      "exampleTranslation": "Làm ơn đặt quyển sách lên bàn."
+    },
+    {
+      "term": "remember",
+      "partOfSpeech": "v",
+      "meaning": "nhớ",
+      "ipaUk": "/rɪˈmembə(r)/",
+      "ipaUs": "/rɪˈmembər/",
+      "example": "I remember your name.",
+      "exampleTranslation": "Tôi nhớ tên bạn."
+    },
+    {
+      "term": "repeat",
+      "partOfSpeech": "v",
+      "meaning": "lặp lại",
+      "ipaUk": "/rɪˈpiːt/",
+      "ipaUs": "/rɪˈpiːt/",
+      "example": "Please repeat the word after me.",
+      "exampleTranslation": "Hãy lặp lại từ đó theo tôi."
+    },
+    {
+      "term": "return",
+      "partOfSpeech": "v",
+      "meaning": "trở về",
+      "ipaUk": "/rɪˈtɜːn/",
+      "ipaUs": "/rɪˈtɜːrn/",
+      "example": "I will return home after work.",
+      "exampleTranslation": "Tôi sẽ trở về nhà sau giờ làm."
+    },
+    {
+      "term": "share",
+      "partOfSpeech": "v",
+      "meaning": "chia sẻ",
+      "ipaUk": "/ʃeə(r)/",
+      "ipaUs": "/ʃer/",
+      "example": "I share a room with my sister.",
+      "exampleTranslation": "Tôi ở chung phòng với chị gái."
+    },
+    {
+      "term": "show",
+      "partOfSpeech": "v",
+      "meaning": "cho thấy, chứng minh",
+      "ipaUk": "/ʃəʊ/",
+      "ipaUs": "/ʃoʊ/",
+      "example": "The study shows that exercise is important.",
+      "exampleTranslation": "Nghiên cứu cho thấy tập thể dục là quan trọng."
+    },
+    {
+      "term": "sit",
+      "partOfSpeech": "v",
+      "meaning": "ngồi",
+      "ipaUk": "/sɪt/",
+      "ipaUs": "/sɪt/",
+      "example": "Please sit on the chair.",
+      "exampleTranslation": "Làm ơn ngồi lên ghế."
+    },
+    {
+      "term": "stand",
+      "partOfSpeech": "v",
+      "meaning": "đứng",
+      "ipaUk": "/stænd/",
+      "ipaUs": "/stænd/",
+      "example": "Please stand up.",
+      "exampleTranslation": "Làm ơn đứng lên."
+    },
+    {
+      "term": "start",
+      "partOfSpeech": "v",
+      "meaning": "bắt đầu",
+      "ipaUk": "/stɑːt/",
+      "ipaUs": "/stɑːrt/",
+      "example": "I start work at 9 a.m.",
+      "exampleTranslation": "Tôi bắt đầu làm việc lúc 9 giờ sáng."
+    },
+    {
+      "term": "stay",
+      "partOfSpeech": "v",
+      "meaning": "ở lại",
+      "ipaUk": "/steɪ/",
+      "ipaUs": "/steɪ/",
+      "example": "We stayed at home all day.",
+      "exampleTranslation": "Chúng tôi đã ở nhà cả ngày."
+    },
+    {
+      "term": "stop",
+      "partOfSpeech": "v",
+      "meaning": "dừng lại",
+      "ipaUk": "/stɒp/",
+      "ipaUs": "/stɑːp/",
+      "example": "The bus stops near my house.",
+      "exampleTranslation": "Xe buýt dừng gần nhà tôi."
+    },
+    {
+      "term": "success",
+      "partOfSpeech": "n",
+      "meaning": "thành công",
+      "ipaUk": "/səkˈses/",
+      "ipaUs": "/səkˈses/",
+      "example": "His success made his family proud.",
+      "exampleTranslation": "Thành công của anh ấy khiến gia đình tự hào."
+    },
+    {
+      "term": "take",
+      "partOfSpeech": "v",
+      "meaning": "lấy",
+      "ipaUk": "/teɪk/",
+      "ipaUs": "/teɪk/",
+      "example": "Please take a biscuit from the jar.",
+      "exampleTranslation": "Làm ơn lấy một cái bánh quy từ lọ."
+    },
+    {
+      "term": "think",
+      "partOfSpeech": "v",
+      "meaning": "nghĩ, cho rằng",
+      "ipaUk": "/θɪŋk/",
+      "ipaUs": "/θɪŋk/",
+      "example": "I think it is a good idea.",
+      "exampleTranslation": "Tôi nghĩ đó là một ý kiến hay."
+    },
+    {
+      "term": "try",
+      "partOfSpeech": "v",
+      "meaning": "cố gắng, thử",
+      "ipaUk": "/traɪ/",
+      "ipaUs": "/traɪ/",
+      "example": "I will try to finish my homework.",
+      "exampleTranslation": "Tôi sẽ cố gắng hoàn thành bài tập về nhà."
+    },
+    {
+      "term": "turn",
+      "partOfSpeech": "v",
+      "meaning": "xoay, quay",
+      "ipaUk": "/tɜːn/",
+      "ipaUs": "/tɜːrn/",
+      "example": "Turn the key to open the door.",
+      "exampleTranslation": "Xoay chìa khoá để mở cửa."
+    },
+    {
+      "term": "use",
+      "partOfSpeech": "v",
+      "meaning": "sử dụng, dùng",
+      "ipaUk": "/juːz/",
+      "ipaUs": "/juːz/",
+      "example": "I use a pen to write.",
+      "exampleTranslation": "Tôi dùng bút để viết."
+    },
+    {
+      "term": "wait",
+      "partOfSpeech": "v",
+      "meaning": "đợi, chờ",
+      "ipaUk": "/weɪt/",
+      "ipaUs": "/weɪt/",
+      "example": "Please wait for me at the bus stop.",
+      "exampleTranslation": "Làm ơn đợi tôi ở trạm xe buýt."
+    },
+    {
+      "term": "walk",
+      "partOfSpeech": "v",
+      "meaning": "đi bộ",
+      "ipaUk": "/wɔːk/",
+      "ipaUs": "/wɔːk/",
+      "example": "I walk to school every day.",
+      "exampleTranslation": "Tôi đi bộ đến trường mỗi ngày."
+    }
+  ]
+}

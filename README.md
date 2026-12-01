@@ -70,13 +70,11 @@ Mỗi Curated Deck là một file JSON trong `content/decks/`, nằm trong một
 ```
 
 - `slug` của Course và Deck chỉ gồm chữ thường, số và dấu gạch ngang.
-- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word).
+- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `num` (số từ), `interj` (thán từ), `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word).
 - `ipaUk` và `ipaUs` là phiên âm IPA giọng Anh và giọng Mỹ; từ đọc giống nhau thì ghi giống nhau ở cả hai.
 - Word nằm trong Word Library dùng chung (ADR 0003): Word có cùng từ (không phân biệt hoa thường, bỏ khoảng trắng thừa) và loại từ là một Word. Import dùng lại Library Word đã có, giữ nguyên nội dung của nó; trong một Deck không được lặp Word.
 - Import chỉ tạo Course và Deck mới (ADR 0002); Deck mới ở trạng thái đã đăng. Course hay Deck có `slug` đã tồn tại thì bị bỏ qua và được liệt kê trong kết quả; muốn sửa thì sửa trong ứng dụng.
 - File sai định dạng thì không import gì cả, script liệt kê từng lỗi kèm tên file và vị trí.
-
-Nguồn headword: các từ của bộ `toeic-nen-tang` chọn từ [New General Service List 1.2](https://www.newgeneralservicelist.com/new-general-service-list) của Browne, C., Culligan, B. và Phillips, J., giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Nghĩa, phiên âm và ví dụ do Lutrish tự soạn.
 
 ## Cấu trúc
 

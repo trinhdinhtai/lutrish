@@ -1,0 +1,261 @@
+{
+  "slug": "toeic-a1-van-hoa",
+  "course": "toeic",
+  "level": "120-224",
+  "title": "Văn hoá & Nghệ thuật",
+  "description": "Văn hoá & Nghệ thuật: từ vựng cho mục tiêu TOEIC 120–224 (A1).",
+  "words": [
+    {
+      "term": "culture",
+      "partOfSpeech": "n",
+      "meaning": "văn hoá",
+      "ipaUk": "/ˈkʌltʃə(r)/",
+      "ipaUs": "/ˈkʌltʃər/",
+      "example": "I like learning about the culture of different countries.",
+      "exampleTranslation": "Tôi thích tìm hiểu về văn hoá của các quốc gia khác nhau."
+    },
+    {
+      "term": "design",
+      "partOfSpeech": "n",
+      "meaning": "thiết kế",
+      "ipaUk": "/dɪˈzaɪn/",
+      "ipaUs": "/dɪˈzaɪn/",
+      "example": "The architect showed us the design for the new building.",
+      "exampleTranslation": "Kiến trúc sư cho chúng tôi xem thiết kế cho toà nhà mới."
+    },
+    {
+      "term": "style",
+      "partOfSpeech": "n",
+      "meaning": "phong cách, kiểu",
+      "ipaUk": "/staɪl/",
+      "ipaUs": "/staɪl/",
+      "example": "She has a unique style of dressing.",
+      "exampleTranslation": "Cô ấy có phong cách ăn mặc độc đáo."
+    },
+    {
+      "term": "actor",
+      "partOfSpeech": "n",
+      "meaning": "diễn viên",
+      "ipaUk": "/ˈæktə(r)/",
+      "ipaUs": "/ˈæktər/",
+      "example": "The actor performed brilliantly in the play.",
+      "exampleTranslation": "Người diễn viên ấy đã diễn xuất sắc trong vở kịch."
+    },
+    {
+      "term": "actress",
+      "partOfSpeech": "n",
+      "meaning": "nữ diễn viên",
+      "ipaUk": "/ˈæktrəs/",
+      "ipaUs": "/ˈæktrəs/",
+      "example": "The actress won an award for her role.",
+      "exampleTranslation": "Nữ diễn viên đã giành giải thưởng cho vai diễn của mình."
+    },
+    {
+      "term": "art",
+      "partOfSpeech": "n",
+      "meaning": "nghệ thuật",
+      "ipaUk": "/ɑːt/",
+      "ipaUs": "/ɑːrt/",
+      "example": "She studies art at school.",
+      "exampleTranslation": "Cô ấy học nghệ thuật ở trường."
+    },
+    {
+      "term": "artist",
+      "partOfSpeech": "n",
+      "meaning": "nghệ sĩ",
+      "ipaUk": "/ˈɑːtɪst/",
+      "ipaUs": "/ˈɑːrtɪst/",
+      "example": "She is a famous artist.",
+      "exampleTranslation": "Cô ấy là một nghệ sĩ nổi tiếng."
+    },
+    {
+      "term": "band",
+      "partOfSpeech": "n",
+      "meaning": "ban nhạc",
+      "ipaUk": "/bænd/",
+      "ipaUs": "/bænd/",
+      "example": "The band played my favourite song.",
+      "exampleTranslation": "Ban nhạc đã chơi bài hát yêu thích của tôi."
+    },
+    {
+      "term": "concert",
+      "partOfSpeech": "n",
+      "meaning": "buổi hoà nhạc",
+      "ipaUk": "/ˈkɒnsət/",
+      "ipaUs": "/ˈkɑːnsərt/",
+      "example": "We went to a rock concert last night.",
+      "exampleTranslation": "Tối qua chúng tôi đã đi xem một buổi hoà nhạc rock."
+    },
+    {
+      "term": "dance",
+      "partOfSpeech": "n",
+      "meaning": "điệu nhảy",
+      "ipaUk": "/dɑːns/",
+      "ipaUs": "/dæns/",
+      "example": "They did a traditional dance.",
+      "exampleTranslation": "Họ đã biểu diễn một điệu nhảy truyền thống."
+    },
+    {
+      "term": "dancer",
+      "partOfSpeech": "n",
+      "meaning": "vũ công",
+      "ipaUk": "/ˈdɑːnsə(r)/",
+      "ipaUs": "/ˈdænsər/",
+      "example": "She is a professional dancer.",
+      "exampleTranslation": "Cô ấy là một vũ công chuyên nghiệp."
+    },
+    {
+      "term": "dancing",
+      "partOfSpeech": "n",
+      "meaning": "khiêu vũ",
+      "ipaUk": "/ˈdɑːnsɪŋ/",
+      "ipaUs": "/ˈdænsɪŋ/",
+      "example": "Dancing is fun.",
+      "exampleTranslation": "Khiêu vũ rất vui."
+    },
+    {
+      "term": "draw",
+      "partOfSpeech": "v",
+      "meaning": "vẽ",
+      "ipaUk": "/drɔː/",
+      "ipaUs": "/drɔː/",
+      "example": "She drew a picture of a house.",
+      "exampleTranslation": "Cô ấy đã vẽ một bức tranh ngôi nhà."
+    },
+    {
+      "term": "festival",
+      "partOfSpeech": "n",
+      "meaning": "lễ hội",
+      "ipaUk": "/ˈfestɪvl/",
+      "ipaUs": "/ˈfestɪvl/",
+      "example": "We went to a music festival last summer.",
+      "exampleTranslation": "Chúng tôi đã đi đến một lễ hội âm nhạc mùa hè năm ngoái."
+    },
+    {
+      "term": "film",
+      "partOfSpeech": "n",
+      "meaning": "phim",
+      "ipaUk": "/fɪlm/",
+      "ipaUs": "/fɪlm/",
+      "example": "We watched a film at the cinema.",
+      "exampleTranslation": "Chúng tôi đã xem một bộ phim ở rạp chiếu phim."
+    },
+    {
+      "term": "guitar",
+      "partOfSpeech": "n",
+      "meaning": "đàn ghi-ta",
+      "ipaUk": "/ɡɪˈtɑː(r)/",
+      "ipaUs": "/ɡɪˈtɑːr/",
+      "example": "He plays the guitar in a rock band.",
+      "exampleTranslation": "Anh ấy chơi ghi-ta trong một ban nhạc rock."
+    },
+    {
+      "term": "model",
+      "partOfSpeech": "n",
+      "meaning": "người mẫu",
+      "ipaUk": "/ˈmɒdl/",
+      "ipaUs": "/ˈmɑːdl/",
+      "example": "She works as a model for a famous fashion brand.",
+      "exampleTranslation": "Cô ấy làm người mẫu cho một thương hiệu thời trang nổi tiếng."
+    },
+    {
+      "term": "movie",
+      "partOfSpeech": "n",
+      "meaning": "phim",
+      "ipaUk": "/ˈmuːvi/",
+      "ipaUs": "/ˈmuːvi/",
+      "example": "We watched a funny movie last night.",
+      "exampleTranslation": "Tối qua chúng tôi đã xem một bộ phim hài hước."
+    },
+    {
+      "term": "music",
+      "partOfSpeech": "n",
+      "meaning": "âm nhạc",
+      "ipaUk": "/ˈmjuːzɪk/",
+      "ipaUs": "/ˈmjuːzɪk/",
+      "example": "I listen to music every day.",
+      "exampleTranslation": "Tôi nghe nhạc mỗi ngày."
+    },
+    {
+      "term": "paint",
+      "partOfSpeech": "n",
+      "meaning": "sơn, màu vẽ",
+      "ipaUk": "/peɪnt/",
+      "ipaUs": "/peɪnt/",
+      "example": "I need some blue paint for my room.",
+      "exampleTranslation": "Tôi cần một ít sơn màu xanh cho phòng của mình."
+    },
+    {
+      "term": "painting",
+      "partOfSpeech": "n",
+      "meaning": "bức tranh",
+      "ipaUk": "/ˈpeɪntɪŋ/",
+      "ipaUs": "/ˈpeɪntɪŋ/",
+      "example": "I like this painting.",
+      "exampleTranslation": "Tôi thích bức tranh này."
+    },
+    {
+      "term": "piano",
+      "partOfSpeech": "n",
+      "meaning": "đàn dương cầm",
+      "ipaUk": "/piˈænəʊ/",
+      "ipaUs": "/piˈænoʊ/",
+      "example": "She plays the piano every day.",
+      "exampleTranslation": "Cô ấy chơi đàn dương cầm mỗi ngày."
+    },
+    {
+      "term": "picture",
+      "partOfSpeech": "n",
+      "meaning": "bức tranh, ảnh",
+      "ipaUk": "/ˈpɪktʃə(r)/",
+      "ipaUs": "/ˈpɪktʃər/",
+      "example": "She drew a picture of a house.",
+      "exampleTranslation": "Cô ấy vẽ một bức tranh ngôi nhà."
+    },
+    {
+      "term": "sing",
+      "partOfSpeech": "v",
+      "meaning": "hát",
+      "ipaUk": "/sɪŋ/",
+      "ipaUs": "/sɪŋ/",
+      "example": "She likes to sing in the shower.",
+      "exampleTranslation": "Cô ấy thích hát trong phòng tắm."
+    },
+    {
+      "term": "singer",
+      "partOfSpeech": "n",
+      "meaning": "ca sĩ",
+      "ipaUk": "/ˈsɪŋə(r)/",
+      "ipaUs": "/ˈsɪŋər/",
+      "example": "The singer performed a beautiful song.",
+      "exampleTranslation": "Ca sĩ đã biểu diễn một bài hát hay."
+    },
+    {
+      "term": "song",
+      "partOfSpeech": "n",
+      "meaning": "bài hát",
+      "ipaUk": "/sɒŋ/",
+      "ipaUs": "/sɔːŋ/",
+      "example": "She sang a beautiful song.",
+      "exampleTranslation": "Cô ấy hát một bài hát hay."
+    },
+    {
+      "term": "star",
+      "partOfSpeech": "n",
+      "meaning": "ngôi sao",
+      "ipaUk": "/stɑː(r)/",
+      "ipaUs": "/stɑːr/",
+      "example": "I see a bright star in the sky.",
+      "exampleTranslation": "Tôi thấy một ngôi sao sáng trên bầu trời."
+    },
+    {
+      "term": "theatre",
+      "partOfSpeech": "n",
+      "meaning": "rạp hát",
+      "ipaUk": "/ˈθɪətə(r)/",
+      "ipaUs": "/ˈθiːətər/",
+      "example": "We went to the theatre last night.",
+      "exampleTranslation": "Tối qua chúng tôi đã đi đến rạp hát."
+    }
+  ]
+}

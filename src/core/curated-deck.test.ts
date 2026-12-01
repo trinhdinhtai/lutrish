@@ -241,20 +241,20 @@ describe("Curated Deck import", () => {
     expect(await core.listCourses()).toEqual([
       expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
     ]);
-    expect(await core.listCuratedDecks()).toEqual([
-      expect.objectContaining({
-        slug: "cong-so",
-        course: { slug: "toeic", title: "TOEIC" },
-        level: "225-549",
-        wordCount: 30,
-      }),
-      expect.objectContaining({
-        slug: "toeic-nen-tang",
-        course: { slug: "toeic", title: "TOEIC" },
-        level: "120-224",
-        wordCount: 30,
-      }),
-    ]);
+    const decks = await core.listCuratedDecks();
+    expect(new Set(decks.map((d) => d.course.slug))).toEqual(new Set(["toeic"]));
+
+    /** The number of Decks and of Words in them at a TOEIC level. */
+    const atLevel = (level: string) => {
+      const own = decks.filter((d) => d.level === level);
+      return {
+        decks: own.length,
+        words: own.reduce((sum, d) => sum + d.wordCount, 0),
+      };
+    };
+    // 21 A1 Decks from the team's word list; Công sở at A2.
+    expect(atLevel("120-224")).toEqual({ decks: 21, words: 878 });
+    expect(atLevel("225-549")).toEqual({ decks: 1, words: 30 });
   });
 
   describe("validation", () => {
@@ -296,7 +296,7 @@ describe("Curated Deck import", () => {
         "hop-hanh.json: slug: must be lowercase letters, digits and dashes",
         "hop-hanh.json: title: must be a non-empty string",
         "hop-hanh.json: description: must be a non-empty string",
-        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, phrase, phrasal verb (got "noun")',
+        'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, num, interj, phrase, phrasal verb (got "noun")',
         "hop-hanh.json: words[1].term: must be a non-empty string",
         "hop-hanh.json: words[1].exmple: unknown field",
       ]);
