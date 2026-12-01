@@ -452,5 +452,33 @@ export function curatedDeckEditing(deps: CoreDeps) {
 
     /** Hides the published Curated Deck `slug` from its Course. */
     hideCuratedDeck: (slug: string) => moveDeck(slug, ["published"], "hidden"),
+
+    /**
+     * Deletes the draft Curated Deck `slug`. Its Words stay in the Word
+     * Library. A Deck that was ever published is hidden instead, so this
+     * throws for one that is not a draft; one that is gone already is left
+     * as it is.
+     */
+    async deleteDraftDeck(slug: string): Promise<void> {
+      const deleted = await db
+        .delete(schema.deck)
+        .where(
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, slug),
+            eq(schema.deck.state, "draft"),
+          ),
+        )
+        .returning({ id: schema.deck.id });
+      if (deleted.length > 0) return;
+      const [deck] = await db
+        .select({ state: schema.deck.state })
+        .from(schema.deck)
+        .where(and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)));
+      // A Deck already gone is fine: the Operator may confirm twice.
+      if (deck) {
+        throw new Error(`Curated Deck "${slug}" is ${deck.state}, not draft`);
+      }
+    },
   };
 }
