@@ -119,7 +119,7 @@ export function deckFile(
     content: {
       slug,
       course: "toeic",
-      level: "470-725",
+      level: "550-784",
       title: slug,
       description: `Bộ từ ${slug}.`,
       words: terms.map((term) => wordInput(term)),

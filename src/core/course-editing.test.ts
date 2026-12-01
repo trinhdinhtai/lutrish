@@ -125,7 +125,7 @@ describe("Operator editing Curated Decks", () => {
   const details = {
     title: "Họp hành & Đàm phán",
     description: "  Từ vựng cho cuộc họp. ",
-    level: "470-725",
+    level: "550-784",
     topicId: null,
   };
 
@@ -160,7 +160,7 @@ describe("Operator editing Curated Decks", () => {
         title: "Họp hành & Đàm phán",
         description: "Từ vựng cho cuộc họp.",
         course: { slug: "toeic", title: "TOEIC" },
-        level: "470-725",
+        level: "550-784",
         state: "draft",
         topic: null,
         wordCount: 0,
@@ -202,7 +202,7 @@ describe("Operator editing Curated Decks", () => {
     await operator.editCuratedDeck(slug, {
       title: "Đàm phán",
       description: "Thương lượng hợp đồng.",
-      level: "730-855",
+      level: "785-944",
       topicId: topic.id,
     });
 
@@ -210,7 +210,7 @@ describe("Operator editing Curated Decks", () => {
       slug: "hop-hanh-dam-phan",
       title: "Đàm phán",
       description: "Thương lượng hợp đồng.",
-      level: "730-855",
+      level: "785-944",
       topic,
     });
   });

@@ -93,7 +93,7 @@ function deckDetails(topicId: string) {
   return {
     title: "hop-hanh",
     description: "Bộ từ hop-hanh.",
-    level: "470-725",
+    level: "550-784",
     topicId,
   };
 }
