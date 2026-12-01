@@ -23,7 +23,8 @@ export type CuratedWordInput = {
   term: string;
   partOfSpeech: string;
   meaning: string;
-  ipa: string;
+  ipaUk: string;
+  ipaUs: string;
   example: string;
   exampleTranslation: string;
 };
@@ -55,7 +56,8 @@ const DECK_FIELDS = ["slug", "course", "level", "title", "description", "words"]
 const WORD_TEXT_FIELDS = [
   "term",
   "meaning",
-  "ipa",
+  "ipaUk",
+  "ipaUs",
   "example",
   "exampleTranslation",
 ] as const;

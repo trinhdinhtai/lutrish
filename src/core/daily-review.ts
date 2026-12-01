@@ -20,7 +20,8 @@ export type ReviewWord = {
   term: string;
   partOfSpeech: string;
   meaning: string;
-  ipa: string;
+  ipaUk: string;
+  ipaUs: string;
   example: string;
   exampleTranslation: string;
 };
@@ -73,7 +74,8 @@ const wordFields = {
   term: schema.word.term,
   partOfSpeech: schema.word.partOfSpeech,
   meaning: schema.word.meaning,
-  ipa: schema.word.ipa,
+  ipaUk: schema.word.ipaUk,
+  ipaUs: schema.word.ipaUs,
   example: schema.word.example,
   exampleTranslation: schema.word.exampleTranslation,
 };
@@ -147,7 +149,8 @@ function reviewItem(
       term: row.term,
       partOfSpeech: row.partOfSpeech,
       meaning: row.meaning,
-      ipa: row.ipa,
+      ipaUk: row.ipaUk,
+      ipaUs: row.ipaUs,
       example: row.example,
       exampleTranslation: row.exampleTranslation,
     },

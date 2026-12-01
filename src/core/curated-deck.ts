@@ -214,7 +214,8 @@ export function curatedDecks(deps: CoreDeps) {
           term: schema.word.term,
           partOfSpeech: schema.word.partOfSpeech,
           meaning: schema.word.meaning,
-          ipa: schema.word.ipa,
+          ipaUk: schema.word.ipaUk,
+          ipaUs: schema.word.ipaUs,
           example: schema.word.example,
           exampleTranslation: schema.word.exampleTranslation,
         })

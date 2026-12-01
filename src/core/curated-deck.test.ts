@@ -121,24 +121,33 @@ describe("Curated Deck import", () => {
     ]);
   });
 
-  it("creates each Word with its meaning, IPA and example, in file order", async () => {
+  it("creates each Word with its meaning, British and American IPA and example, in file order", async () => {
     const { core } = await createTestCore({ now });
+    const schedule = word("schedule", {
+      partOfSpeech: "v",
+      meaning: "lên lịch",
+      ipaUk: "/ˈʃedjuːl/",
+      ipaUs: "/ˈskedʒuːl/",
+      example: "Let's schedule a call.",
+      exampleTranslation: "Hãy lên lịch một cuộc gọi.",
+    });
 
     await core.importContent({
       courses: [toeic],
-      decks: [edited(email, { words: [word("attach", { partOfSpeech: "v" }), word("reply")] })],
+      decks: [edited(email, { words: [schedule, word("reply")] })],
     });
 
     const deck = await core.getCuratedDeck("email");
     expect(deck?.words).toEqual([
       {
         id: expect.any(String),
-        term: "attach",
+        term: "schedule",
         partOfSpeech: "v",
-        meaning: "nghĩa của attach",
-        ipa: "/attach/",
-        example: "This is the attach.",
-        exampleTranslation: "Đây là attach.",
+        meaning: "lên lịch",
+        ipaUk: "/ˈʃedjuːl/",
+        ipaUs: "/ˈskedʒuːl/",
+        example: "Let's schedule a call.",
+        exampleTranslation: "Hãy lên lịch một cuộc gọi.",
       },
       expect.objectContaining({ term: "reply" }),
     ]);

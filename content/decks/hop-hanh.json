@@ -9,7 +9,8 @@
       "term": "agenda",
       "partOfSpeech": "n",
       "meaning": "chương trình họp, danh sách nội dung cần bàn",
-      "ipa": "/əˈdʒendə/",
+      "ipaUk": "/əˈdʒendə/",
+      "ipaUs": "/əˈdʒendə/",
       "example": "Let's go through the agenda before we start.",
       "exampleTranslation": "Chúng ta cùng xem qua chương trình họp trước khi bắt đầu nhé."
     },
@@ -17,7 +18,8 @@
       "term": "attendee",
       "partOfSpeech": "n",
       "meaning": "người tham dự",
-      "ipa": "/ˌætenˈdiː/",
+      "ipaUk": "/ˌætenˈdiː/",
+      "ipaUs": "/ˌætenˈdiː/",
       "example": "All attendees received the slides by email.",
       "exampleTranslation": "Tất cả người tham dự đã nhận được slide qua email."
     },
@@ -25,7 +27,8 @@
       "term": "minutes",
       "partOfSpeech": "n",
       "meaning": "biên bản cuộc họp",
-      "ipa": "/ˈmɪnɪts/",
+      "ipaUk": "/ˈmɪnɪts/",
+      "ipaUs": "/ˈmɪnɪts/",
       "example": "Could you take the minutes today?",
       "exampleTranslation": "Hôm nay bạn ghi biên bản cuộc họp được không?"
     },
@@ -33,7 +36,8 @@
       "term": "postpone",
       "partOfSpeech": "v",
       "meaning": "hoãn lại, dời sang thời điểm khác",
-      "ipa": "/pəʊstˈpəʊn/",
+      "ipaUk": "/pəʊstˈpəʊn/",
+      "ipaUs": "/poʊstˈpoʊn/",
       "example": "We need to postpone the meeting until Friday.",
       "exampleTranslation": "Chúng ta cần hoãn cuộc họp đến thứ Sáu."
     },
@@ -41,7 +45,8 @@
       "term": "action item",
       "partOfSpeech": "n",
       "meaning": "đầu việc cần làm sau cuộc họp",
-      "ipa": "/ˈækʃn ˌaɪtəm/",
+      "ipaUk": "/ˈækʃn ˌaɪtəm/",
+      "ipaUs": "/ˈækʃn ˌaɪtəm/",
       "example": "Each action item has an owner and a deadline.",
       "exampleTranslation": "Mỗi đầu việc đều có người phụ trách và hạn chót."
     },
@@ -49,7 +54,8 @@
       "term": "follow up",
       "partOfSpeech": "phrasal verb",
       "meaning": "theo dõi tiếp, liên hệ lại sau",
-      "ipa": "/ˌfɒləʊ ˈʌp/",
+      "ipaUk": "/ˌfɒləʊ ˈʌp/",
+      "ipaUs": "/ˌfɑːloʊ ˈʌp/",
       "example": "I'll follow up with the client after the call.",
       "exampleTranslation": "Tôi sẽ liên hệ lại với khách hàng sau cuộc gọi."
     },
@@ -57,7 +63,8 @@
       "term": "consensus",
       "partOfSpeech": "n",
       "meaning": "sự đồng thuận",
-      "ipa": "/kənˈsensəs/",
+      "ipaUk": "/kənˈsensəs/",
+      "ipaUs": "/kənˈsensəs/",
       "example": "We finally reached a consensus on the budget.",
       "exampleTranslation": "Cuối cùng chúng tôi đã đạt được đồng thuận về ngân sách."
     },
@@ -65,7 +72,8 @@
       "term": "brainstorm",
       "partOfSpeech": "v",
       "meaning": "cùng nhau đưa ra ý tưởng",
-      "ipa": "/ˈbreɪnstɔːm/",
+      "ipaUk": "/ˈbreɪnstɔːm/",
+      "ipaUs": "/ˈbreɪnstɔːrm/",
       "example": "Let's brainstorm some names for the new product.",
       "exampleTranslation": "Chúng ta cùng nghĩ vài cái tên cho sản phẩm mới nhé."
     },
@@ -73,7 +81,8 @@
       "term": "wrap up",
       "partOfSpeech": "phrasal verb",
       "meaning": "kết thúc, tổng kết",
-      "ipa": "/ˌræp ˈʌp/",
+      "ipaUk": "/ˌræp ˈʌp/",
+      "ipaUs": "/ˌræp ˈʌp/",
       "example": "We have five minutes left, so let's wrap up.",
       "exampleTranslation": "Chúng ta còn năm phút, vậy hãy tổng kết lại nhé."
     },
@@ -81,7 +90,8 @@
       "term": "on the same page",
       "partOfSpeech": "phrase",
       "meaning": "hiểu ý nhau, thống nhất cách hiểu",
-      "ipa": "/ɒn ðə seɪm peɪdʒ/",
+      "ipaUk": "/ɒn ðə seɪm peɪdʒ/",
+      "ipaUs": "/ɑːn ðə seɪm peɪdʒ/",
       "example": "I just want to make sure we're all on the same page.",
       "exampleTranslation": "Tôi chỉ muốn chắc rằng tất cả chúng ta đều hiểu giống nhau."
     }

@@ -171,7 +171,10 @@ export const word = pgTable(
     term: text("term").notNull(),
     partOfSpeech: text("part_of_speech").notNull(),
     meaning: text("meaning").notNull(),
-    ipa: text("ipa").notNull(),
+    /** IPA in a British accent. */
+    ipaUk: text("ipa_uk").notNull(),
+    /** IPA in an American accent. */
+    ipaUs: text("ipa_us").notNull(),
     example: text("example").notNull(),
     exampleTranslation: text("example_translation").notNull(),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),

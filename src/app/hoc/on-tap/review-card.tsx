@@ -72,7 +72,9 @@ export function ReviewCard({ item }: { item: ReviewItem }) {
         {flipped && (
           <div className="flex flex-col items-center gap-4">
             <p className="text-muted-foreground">
-              <span lang="en">{word.ipa}</span>
+              Anh <span lang="en">{word.ipaUk}</span>
+              <span aria-hidden> · </span>
+              Mỹ <span lang="en">{word.ipaUs}</span>
               <span aria-hidden> · </span>
               <span className="italic">
                 {partsOfSpeech[word.partOfSpeech] ?? word.partOfSpeech}
