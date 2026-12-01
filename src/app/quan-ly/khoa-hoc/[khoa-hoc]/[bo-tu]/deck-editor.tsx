@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState, useTransition } from "react";
-import { EyeOff, Send } from "lucide-react";
+import { EyeOff, Send, Trash2 } from "lucide-react";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -16,6 +16,7 @@ import {
 import { Button } from "@/components/ui/button";
 import type { CuratedDeckDetails, DeckState, Topic } from "@/core";
 import {
+  deleteDraftDeckAction,
   editDeckAction,
   hideDeckAction,
   publishDeckAction,
@@ -150,5 +151,48 @@ export function DeckStateActions({
         </p>
       )}
     </div>
+  );
+}
+
+/** Deletes the draft Deck once the Operator confirms. */
+export function DeleteDraftDeckButton({
+  courseSlug,
+  slug,
+}: {
+  courseSlug: string;
+  slug: string;
+}) {
+  const [pending, startTransition] = useTransition();
+
+  return (
+    <AlertDialog>
+      <AlertDialogTrigger
+        render={<Button variant="destructive" className="self-start" disabled={pending} />}
+      >
+        <Trash2 />
+        Xoá bản nháp
+      </AlertDialogTrigger>
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle>Xoá bản nháp này?</AlertDialogTitle>
+          <AlertDialogDescription>
+            Bộ từ sẽ bị xoá hẳn, không khôi phục được. Các từ trong bộ vẫn còn
+            trong thư viện từ.
+          </AlertDialogDescription>
+        </AlertDialogHeader>
+        <AlertDialogFooter>
+          <AlertDialogCancel>Huỷ</AlertDialogCancel>
+          <AlertDialogAction
+            variant="destructive"
+            disabled={pending}
+            onClick={() =>
+              startTransition(() => deleteDraftDeckAction(courseSlug, slug))
+            }
+          >
+            Xoá
+          </AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
   );
 }
