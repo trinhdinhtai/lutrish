@@ -1,0 +1,198 @@
+{
+  "slug": "toeic-a1-cong-viec",
+  "course": "toeic",
+  "level": "120-224",
+  "title": "Công việc",
+  "description": "Công việc: từ vựng cho mục tiêu TOEIC 120–224 (A1).",
+  "words": [
+    {
+      "term": "job",
+      "partOfSpeech": "n",
+      "meaning": "công việc",
+      "ipaUk": "/dʒɒb/",
+      "ipaUs": "/dʒɑːb/",
+      "example": "My brother has a new job at a bank.",
+      "exampleTranslation": "Anh trai tôi có công việc mới ở một ngân hàng."
+    },
+    {
+      "term": "team",
+      "partOfSpeech": "n",
+      "meaning": "đội",
+      "ipaUk": "/tiːm/",
+      "ipaUs": "/tiːm/",
+      "example": "Our team won the football match.",
+      "exampleTranslation": "Đội của chúng tôi đã thắng trận bóng đá."
+    },
+    {
+      "term": "bank",
+      "partOfSpeech": "n",
+      "meaning": "ngân hàng",
+      "ipaUk": "/bæŋk/",
+      "ipaUs": "/bæŋk/",
+      "example": "I need to go to the bank to withdraw money.",
+      "exampleTranslation": "Tôi cần đến ngân hàng để rút tiền."
+    },
+    {
+      "term": "bill",
+      "partOfSpeech": "n",
+      "meaning": "hoá đơn",
+      "ipaUk": "/bɪl/",
+      "ipaUs": "/bɪl/",
+      "example": "Can I have the bill, please?",
+      "exampleTranslation": "Làm ơn cho tôi xin hoá đơn."
+    },
+    {
+      "term": "business",
+      "partOfSpeech": "n",
+      "meaning": "doanh nghiệp",
+      "ipaUk": "/ˈbɪznəs/",
+      "ipaUs": "/ˈbɪznəs/",
+      "example": "She runs a small business.",
+      "exampleTranslation": "Cô ấy điều hành một doanh nghiệp nhỏ."
+    },
+    {
+      "term": "buy",
+      "partOfSpeech": "v",
+      "meaning": "mua",
+      "ipaUk": "/baɪ/",
+      "ipaUs": "/baɪ/",
+      "example": "I want to buy a new book.",
+      "exampleTranslation": "Tôi muốn mua một cuốn sách mới."
+    },
+    {
+      "term": "career",
+      "partOfSpeech": "n",
+      "meaning": "sự nghiệp",
+      "ipaUk": "/kəˈrɪə(r)/",
+      "ipaUs": "/kəˈrɪr/",
+      "example": "He has a successful career in medicine.",
+      "exampleTranslation": "Anh ấy có một sự nghiệp thành công trong ngành y."
+    },
+    {
+      "term": "company",
+      "partOfSpeech": "n",
+      "meaning": "công ty",
+      "ipaUk": "/ˈkʌmpəni/",
+      "ipaUs": "/ˈkʌmpəni/",
+      "example": "She works for a big company.",
+      "exampleTranslation": "Cô ấy làm việc cho một công ty lớn."
+    },
+    {
+      "term": "cost",
+      "partOfSpeech": "n",
+      "meaning": "chi phí",
+      "ipaUk": "/kɒst/",
+      "ipaUs": "/kɔːst/",
+      "example": "The cost of living has risen.",
+      "exampleTranslation": "Chi phí sinh hoạt đã tăng."
+    },
+    {
+      "term": "customer",
+      "partOfSpeech": "n",
+      "meaning": "khách hàng",
+      "ipaUk": "/ˈkʌstəmə(r)/",
+      "ipaUs": "/ˈkʌstəmər/",
+      "example": "The customer bought a new phone.",
+      "exampleTranslation": "Khách hàng đã mua một chiếc điện thoại mới."
+    },
+    {
+      "term": "interview",
+      "partOfSpeech": "n",
+      "meaning": "cuộc phỏng vấn",
+      "ipaUk": "/ˈɪntəvjuː/",
+      "ipaUs": "/ˈɪntərvjuː/",
+      "example": "I have a job interview tomorrow.",
+      "exampleTranslation": "Ngày mai tôi có một cuộc phỏng vấn xin việc."
+    },
+    {
+      "term": "meeting",
+      "partOfSpeech": "n",
+      "meaning": "cuộc họp",
+      "ipaUk": "/ˈmiːtɪŋ/",
+      "ipaUs": "/ˈmiːtɪŋ/",
+      "example": "We have a meeting at 10 o'clock.",
+      "exampleTranslation": "Chúng tôi có một cuộc họp lúc 10 giờ."
+    },
+    {
+      "term": "money",
+      "partOfSpeech": "n",
+      "meaning": "tiền",
+      "ipaUk": "/ˈmʌni/",
+      "ipaUs": "/ˈmʌni/",
+      "example": "I need some money to buy lunch.",
+      "exampleTranslation": "Tôi cần một ít tiền để mua bữa trưa."
+    },
+    {
+      "term": "office",
+      "partOfSpeech": "n",
+      "meaning": "văn phòng",
+      "ipaUk": "/ˈɒfɪs/",
+      "ipaUs": "/ˈɑːfɪs/",
+      "example": "I work in an office in the city centre.",
+      "exampleTranslation": "Tôi làm việc ở một văn phòng trong trung tâm thành phố."
+    },
+    {
+      "term": "pay",
+      "partOfSpeech": "v",
+      "meaning": "trả tiền",
+      "ipaUk": "/peɪ/",
+      "ipaUs": "/peɪ/",
+      "example": "I pay the rent every month.",
+      "exampleTranslation": "Tôi trả tiền thuê nhà mỗi tháng."
+    },
+    {
+      "term": "price",
+      "partOfSpeech": "n",
+      "meaning": "giá cả",
+      "ipaUk": "/praɪs/",
+      "ipaUs": "/praɪs/",
+      "example": "The price of milk is two dollars.",
+      "exampleTranslation": "Giá sữa là hai đô la."
+    },
+    {
+      "term": "product",
+      "partOfSpeech": "n",
+      "meaning": "sản phẩm",
+      "ipaUk": "/ˈprɒdʌkt/",
+      "ipaUs": "/ˈprɑːdʌkt/",
+      "example": "This store sells many different products.",
+      "exampleTranslation": "Cửa hàng này bán nhiều sản phẩm khác nhau."
+    },
+    {
+      "term": "sell",
+      "partOfSpeech": "v",
+      "meaning": "bán",
+      "ipaUk": "/sel/",
+      "ipaUs": "/sel/",
+      "example": "They sell fresh fruit at the market.",
+      "exampleTranslation": "Họ bán trái cây tươi ở chợ."
+    },
+    {
+      "term": "skill",
+      "partOfSpeech": "n",
+      "meaning": "kỹ năng",
+      "ipaUk": "/skɪl/",
+      "ipaUs": "/skɪl/",
+      "example": "She has great skill in painting.",
+      "exampleTranslation": "Cô ấy có kỹ năng tuyệt vời trong hội hoạ."
+    },
+    {
+      "term": "work",
+      "partOfSpeech": "v",
+      "meaning": "làm việc",
+      "ipaUk": "/wɜːk/",
+      "ipaUs": "/wɜːrk/",
+      "example": "I work in an office.",
+      "exampleTranslation": "Tôi làm việc trong một văn phòng."
+    },
+    {
+      "term": "worker",
+      "partOfSpeech": "n",
+      "meaning": "công nhân",
+      "ipaUk": "/ˈwɜːkə(r)/",
+      "ipaUs": "/ˈwɜːrkər/",
+      "example": "The worker is building a house.",
+      "exampleTranslation": "Người công nhân đang xây một ngôi nhà."
+    }
+  ]
+}

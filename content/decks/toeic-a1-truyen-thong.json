@@ -1,0 +1,585 @@
+{
+  "slug": "toeic-a1-truyen-thong",
+  "course": "toeic",
+  "level": "120-224",
+  "title": "Truyền thông",
+  "description": "Truyền thông: từ vựng cho mục tiêu TOEIC 120–224 (A1).",
+  "words": [
+    {
+      "term": "text",
+      "partOfSpeech": "n",
+      "meaning": "văn bản",
+      "ipaUk": "/tekst/",
+      "ipaUs": "/tekst/",
+      "example": "Please read the text on page 10.",
+      "exampleTranslation": "Vui lòng đọc văn bản ở trang 10."
+    },
+    {
+      "term": "topic",
+      "partOfSpeech": "n",
+      "meaning": "chủ đề",
+      "ipaUk": "/ˈtɒpɪk/",
+      "ipaUs": "/ˈtɑːpɪk/",
+      "example": "The teacher asked us to choose a topic for our project.",
+      "exampleTranslation": "Giáo viên yêu cầu chúng tôi chọn một chủ đề cho dự án."
+    },
+    {
+      "term": "chart",
+      "partOfSpeech": "n",
+      "meaning": "biểu đồ",
+      "ipaUk": "/tʃɑːt/",
+      "ipaUs": "/tʃɑːrt/",
+      "example": "The chart shows the weather patterns.",
+      "exampleTranslation": "Biểu đồ cho thấy các kiểu thời tiết."
+    },
+    {
+      "term": "paragraph",
+      "partOfSpeech": "n",
+      "meaning": "đoạn văn",
+      "ipaUk": "/ˈpærəɡrɑːf/",
+      "ipaUs": "/ˈpærəɡræf/",
+      "example": "Write a short paragraph about your family.",
+      "exampleTranslation": "Viết một đoạn văn ngắn về gia đình bạn."
+    },
+    {
+      "term": "advice",
+      "partOfSpeech": "n",
+      "meaning": "lời khuyên",
+      "ipaUk": "/ədˈvaɪs/",
+      "ipaUs": "/ədˈvaɪs/",
+      "example": "My mother gave me good advice about saving money.",
+      "exampleTranslation": "Mẹ tôi đã cho tôi lời khuyên hay về việc tiết kiệm tiền."
+    },
+    {
+      "term": "answer",
+      "partOfSpeech": "n",
+      "meaning": "câu trả lời",
+      "ipaUk": "/ˈɑːnsə(r)/",
+      "ipaUs": "/ˈænsər/",
+      "example": "She gave a clear answer to the question.",
+      "exampleTranslation": "Cô ấy đã đưa ra một câu trả lời rõ ràng cho câu hỏi."
+    },
+    {
+      "term": "article",
+      "partOfSpeech": "n",
+      "meaning": "bài báo",
+      "ipaUk": "/ˈɑːtɪkl/",
+      "ipaUs": "/ˈɑːrtɪkl/",
+      "example": "I read an interesting article about space.",
+      "exampleTranslation": "Tôi đọc một bài báo thú vị về không gian."
+    },
+    {
+      "term": "ask",
+      "partOfSpeech": "v",
+      "meaning": "hỏi",
+      "ipaUk": "/ɑːsk/",
+      "ipaUs": "/æsk/",
+      "example": "Can I ask you a question?",
+      "exampleTranslation": "Tôi có thể hỏi bạn một câu hỏi không?"
+    },
+    {
+      "term": "book",
+      "partOfSpeech": "n",
+      "meaning": "sách",
+      "ipaUk": "/bʊk/",
+      "ipaUs": "/bʊk/",
+      "example": "I am reading a book about history.",
+      "exampleTranslation": "Tôi đang đọc một cuốn sách về lịch sử."
+    },
+    {
+      "term": "call",
+      "partOfSpeech": "v",
+      "meaning": "gọi, đặt tên",
+      "ipaUk": "/kɔːl/",
+      "ipaUs": "/kɔːl/",
+      "example": "They call their dog Max.",
+      "exampleTranslation": "Họ gọi con chó của họ là Max."
+    },
+    {
+      "term": "cd",
+      "partOfSpeech": "n",
+      "meaning": "đĩa CD",
+      "ipaUk": "/ˌsiː ˈdiː/",
+      "ipaUs": "/ˌsiː ˈdiː/",
+      "example": "I bought a new CD.",
+      "exampleTranslation": "Tôi đã mua một đĩa CD mới."
+    },
+    {
+      "term": "conversation",
+      "partOfSpeech": "n",
+      "meaning": "cuộc trò chuyện",
+      "ipaUk": "/ˌkɒnvəˈseɪʃn/",
+      "ipaUs": "/ˌkɑːnvərˈseɪʃn/",
+      "example": "We had a nice conversation over coffee.",
+      "exampleTranslation": "Chúng tôi đã có một cuộc trò chuyện vui vẻ bên tách cà phê."
+    },
+    {
+      "term": "describe",
+      "partOfSpeech": "v",
+      "meaning": "mô tả",
+      "ipaUk": "/dɪˈskraɪb/",
+      "ipaUs": "/dɪˈskraɪb/",
+      "example": "Can you describe the man you saw?",
+      "exampleTranslation": "Bạn có thể mô tả người đàn ông bạn đã thấy không?"
+    },
+    {
+      "term": "description",
+      "partOfSpeech": "n",
+      "meaning": "sự mô tả, bài mô tả",
+      "ipaUk": "/dɪˈskrɪpʃn/",
+      "ipaUs": "/dɪˈskrɪpʃn/",
+      "example": "He gave a detailed description of the suspect.",
+      "exampleTranslation": "Anh ta đã đưa ra một mô tả chi tiết về nghi phạm."
+    },
+    {
+      "term": "dialogue",
+      "partOfSpeech": "n",
+      "meaning": "đối thoại, hội thoại",
+      "ipaUk": "/ˈdaɪəlɒɡ/",
+      "ipaUs": "/ˈdaɪəlɔːɡ/",
+      "example": "The students practised a short dialogue in English.",
+      "exampleTranslation": "Các học sinh đã thực hành một đoạn hội thoại ngắn bằng tiếng Anh."
+    },
+    {
+      "term": "discuss",
+      "partOfSpeech": "v",
+      "meaning": "thảo luận",
+      "ipaUk": "/dɪˈskʌs/",
+      "ipaUs": "/dɪˈskʌs/",
+      "example": "We discuss our plans every morning.",
+      "exampleTranslation": "Chúng tôi thảo luận kế hoạch của mình mỗi sáng."
+    },
+    {
+      "term": "dvd",
+      "partOfSpeech": "n",
+      "meaning": "đĩa DVD",
+      "ipaUk": "/ˌdiː viː ˈdiː/",
+      "ipaUs": "/ˌdiː viː ˈdiː/",
+      "example": "I bought a new DVD to watch tonight.",
+      "exampleTranslation": "Tôi đã mua một đĩa DVD mới để xem tối nay."
+    },
+    {
+      "term": "explain",
+      "partOfSpeech": "v",
+      "meaning": "giải thích",
+      "ipaUk": "/ɪkˈspleɪn/",
+      "ipaUs": "/ɪkˈspleɪn/",
+      "example": "Can you explain this word to me?",
+      "exampleTranslation": "Bạn có thể giải thích từ này cho tôi được không?"
+    },
+    {
+      "term": "famous",
+      "partOfSpeech": "adj",
+      "meaning": "nổi tiếng",
+      "ipaUk": "/ˈfeɪməs/",
+      "ipaUs": "/ˈfeɪməs/",
+      "example": "She is a famous actress.",
+      "exampleTranslation": "Cô ấy là một nữ diễn viên nổi tiếng."
+    },
+    {
+      "term": "information",
+      "partOfSpeech": "n",
+      "meaning": "thông tin",
+      "ipaUk": "/ˌɪnfəˈmeɪʃn/",
+      "ipaUs": "/ˌɪnfərˈmeɪʃn/",
+      "example": "I need more information about the course.",
+      "exampleTranslation": "Tôi cần thêm thông tin về khoá học."
+    },
+    {
+      "term": "introduce",
+      "partOfSpeech": "v",
+      "meaning": "giới thiệu",
+      "ipaUk": "/ˌɪntrəˈdjuːs/",
+      "ipaUs": "/ˌɪntrəˈduːs/",
+      "example": "Let me introduce my friend.",
+      "exampleTranslation": "Để tôi giới thiệu bạn tôi."
+    },
+    {
+      "term": "language",
+      "partOfSpeech": "n",
+      "meaning": "ngôn ngữ",
+      "ipaUk": "/ˈlæŋɡwɪdʒ/",
+      "ipaUs": "/ˈlæŋɡwɪdʒ/",
+      "example": "English is a global language.",
+      "exampleTranslation": "Tiếng Anh là một ngôn ngữ toàn cầu."
+    },
+    {
+      "term": "letter",
+      "partOfSpeech": "n",
+      "meaning": "thư, lá thư",
+      "ipaUk": "/ˈletə(r)/",
+      "ipaUs": "/ˈletər/",
+      "example": "I received a letter from my friend.",
+      "exampleTranslation": "Tôi nhận được một lá thư từ bạn tôi."
+    },
+    {
+      "term": "list",
+      "partOfSpeech": "n",
+      "meaning": "danh sách",
+      "ipaUk": "/lɪst/",
+      "ipaUs": "/lɪst/",
+      "example": "I made a list of things to buy.",
+      "exampleTranslation": "Tôi đã lập một danh sách những thứ cần mua."
+    },
+    {
+      "term": "listen",
+      "partOfSpeech": "v",
+      "meaning": "lắng nghe",
+      "ipaUk": "/ˈlɪsn/",
+      "ipaUs": "/ˈlɪsn/",
+      "example": "Please listen carefully to the instructions.",
+      "exampleTranslation": "Hãy lắng nghe hướng dẫn một cách cẩn thận."
+    },
+    {
+      "term": "magazine",
+      "partOfSpeech": "n",
+      "meaning": "tạp chí",
+      "ipaUk": "/ˌmæɡəˈziːn/",
+      "ipaUs": "/ˈmæɡəziːn/",
+      "example": "I read a fashion magazine every month.",
+      "exampleTranslation": "Tôi đọc một tạp chí thời trang mỗi tháng."
+    },
+    {
+      "term": "mean",
+      "partOfSpeech": "v",
+      "meaning": "có nghĩa là",
+      "ipaUk": "/miːn/",
+      "ipaUs": "/miːn/",
+      "example": "What does this word mean?",
+      "exampleTranslation": "Từ này có nghĩa là gì?"
+    },
+    {
+      "term": "meaning",
+      "partOfSpeech": "n",
+      "meaning": "nghĩa",
+      "ipaUk": "/ˈmiːnɪŋ/",
+      "ipaUs": "/ˈmiːnɪŋ/",
+      "example": "What is the meaning of this word?",
+      "exampleTranslation": "Nghĩa của từ này là gì?"
+    },
+    {
+      "term": "message",
+      "partOfSpeech": "n",
+      "meaning": "tin nhắn",
+      "ipaUk": "/ˈmesɪdʒ/",
+      "ipaUs": "/ˈmesɪdʒ/",
+      "example": "I sent you a message this morning.",
+      "exampleTranslation": "Tôi đã gửi cho bạn một tin nhắn sáng nay."
+    },
+    {
+      "term": "name",
+      "partOfSpeech": "n",
+      "meaning": "tên",
+      "ipaUk": "/neɪm/",
+      "ipaUs": "/neɪm/",
+      "example": "My name is John.",
+      "exampleTranslation": "Tên tôi là John."
+    },
+    {
+      "term": "news",
+      "partOfSpeech": "n",
+      "meaning": "tin tức",
+      "ipaUk": "/njuːz/",
+      "ipaUs": "/nuːz/",
+      "example": "I watch the news every morning.",
+      "exampleTranslation": "Tôi xem tin tức mỗi sáng."
+    },
+    {
+      "term": "newspaper",
+      "partOfSpeech": "n",
+      "meaning": "báo",
+      "ipaUk": "/ˈnjuːzpeɪpə(r)/",
+      "ipaUs": "/ˈnuːzpeɪpər/",
+      "example": "My grandfather reads the newspaper every day.",
+      "exampleTranslation": "Ông tôi đọc báo mỗi ngày."
+    },
+    {
+      "term": "note",
+      "partOfSpeech": "n",
+      "meaning": "ghi chú",
+      "ipaUk": "/nəʊt/",
+      "ipaUs": "/noʊt/",
+      "example": "I made a note of her phone number.",
+      "exampleTranslation": "Tôi đã ghi lại số điện thoại của cô ấy."
+    },
+    {
+      "term": "page",
+      "partOfSpeech": "n",
+      "meaning": "trang",
+      "ipaUk": "/peɪdʒ/",
+      "ipaUs": "/peɪdʒ/",
+      "example": "Please turn to page 10.",
+      "exampleTranslation": "Vui lòng mở trang 10."
+    },
+    {
+      "term": "photo",
+      "partOfSpeech": "n",
+      "meaning": "ảnh",
+      "ipaUk": "/ˈfəʊtəʊ/",
+      "ipaUs": "/ˈfoʊtoʊ/",
+      "example": "She took a photo of the sunset.",
+      "exampleTranslation": "Cô ấy chụp một bức ảnh hoàng hôn."
+    },
+    {
+      "term": "photograph",
+      "partOfSpeech": "n",
+      "meaning": "ảnh chụp",
+      "ipaUk": "/ˈfəʊtəɡrɑːf/",
+      "ipaUs": "/ˈfoʊtəɡræf/",
+      "example": "He hung a photograph on the wall.",
+      "exampleTranslation": "Anh ấy treo một bức ảnh lên tường."
+    },
+    {
+      "term": "phrase",
+      "partOfSpeech": "n",
+      "meaning": "cụm từ",
+      "ipaUk": "/freɪz/",
+      "ipaUs": "/freɪz/",
+      "example": "Can you repeat that phrase?",
+      "exampleTranslation": "Bạn có thể lặp lại cụm từ đó không?"
+    },
+    {
+      "term": "post",
+      "partOfSpeech": "n",
+      "meaning": "bưu điện, thư từ",
+      "ipaUk": "/pəʊst/",
+      "ipaUs": "/poʊst/",
+      "example": "I sent the letter by post.",
+      "exampleTranslation": "Tôi đã gửi thư qua bưu điện."
+    },
+    {
+      "term": "programme",
+      "partOfSpeech": "n",
+      "meaning": "chương trình (truyền hình, phát thanh)",
+      "ipaUk": "/ˈprəʊɡræm/",
+      "ipaUs": "/ˈproʊɡræm/",
+      "example": "The programme starts at 7 o'clock.",
+      "exampleTranslation": "Chương trình bắt đầu lúc 7 giờ."
+    },
+    {
+      "term": "question",
+      "partOfSpeech": "n",
+      "meaning": "câu hỏi",
+      "ipaUk": "/ˈkwestʃən/",
+      "ipaUs": "/ˈkwestʃən/",
+      "example": "Can I ask a question?",
+      "exampleTranslation": "Tôi có thể hỏi một câu hỏi không?"
+    },
+    {
+      "term": "radio",
+      "partOfSpeech": "n",
+      "meaning": "đài phát thanh",
+      "ipaUk": "/ˈreɪdiəʊ/",
+      "ipaUs": "/ˈreɪdioʊ/",
+      "example": "I listen to the radio every morning.",
+      "exampleTranslation": "Tôi nghe đài phát thanh mỗi sáng."
+    },
+    {
+      "term": "read",
+      "partOfSpeech": "v",
+      "meaning": "đọc",
+      "ipaUk": "/riːd/",
+      "ipaUs": "/riːd/",
+      "example": "I read a book every night before bed.",
+      "exampleTranslation": "Tôi đọc một cuốn sách mỗi tối trước khi ngủ."
+    },
+    {
+      "term": "reader",
+      "partOfSpeech": "n",
+      "meaning": "người đọc",
+      "ipaUk": "/ˈriːdə(r)/",
+      "ipaUs": "/ˈriːdər/",
+      "example": "She is an avid reader of science fiction.",
+      "exampleTranslation": "Cô ấy là người rất mê đọc truyện khoa học viễn tưởng."
+    },
+    {
+      "term": "reading",
+      "partOfSpeech": "n",
+      "meaning": "việc đọc",
+      "ipaUk": "/ˈriːdɪŋ/",
+      "ipaUs": "/ˈriːdɪŋ/",
+      "example": "She enjoys reading books in the evening.",
+      "exampleTranslation": "Cô ấy thích đọc sách vào buổi tối."
+    },
+    {
+      "term": "report",
+      "partOfSpeech": "n",
+      "meaning": "bản báo cáo, bản tường thuật",
+      "ipaUk": "/rɪˈpɔːt/",
+      "ipaUs": "/rɪˈpɔːrt/",
+      "example": "I read a report about the storm in the newspaper.",
+      "exampleTranslation": "Tôi đọc một bản tin về cơn bão trên báo."
+    },
+    {
+      "term": "say",
+      "partOfSpeech": "v",
+      "meaning": "nói",
+      "ipaUk": "/seɪ/",
+      "ipaUs": "/seɪ/",
+      "example": "She said hello to me.",
+      "exampleTranslation": "Cô ấy nói xin chào với tôi."
+    },
+    {
+      "term": "send",
+      "partOfSpeech": "v",
+      "meaning": "gửi",
+      "ipaUk": "/send/",
+      "ipaUs": "/send/",
+      "example": "I send a letter to my friend every month.",
+      "exampleTranslation": "Tôi gửi một lá thư cho bạn tôi mỗi tháng."
+    },
+    {
+      "term": "sentence",
+      "partOfSpeech": "n",
+      "meaning": "câu (ngữ pháp)",
+      "ipaUk": "/ˈsentəns/",
+      "ipaUs": "/ˈsentəns/",
+      "example": "Please write a complete sentence.",
+      "exampleTranslation": "Hãy viết một câu hoàn chỉnh."
+    },
+    {
+      "term": "sound",
+      "partOfSpeech": "n",
+      "meaning": "âm thanh",
+      "ipaUk": "/saʊnd/",
+      "ipaUs": "/saʊnd/",
+      "example": "I could hear the sound of waves crashing on the shore.",
+      "exampleTranslation": "Tôi có thể nghe thấy âm thanh của sóng vỗ bờ."
+    },
+    {
+      "term": "speak",
+      "partOfSpeech": "v",
+      "meaning": "nói",
+      "ipaUk": "/spiːk/",
+      "ipaUs": "/spiːk/",
+      "example": "Can I speak to you for a minute?",
+      "exampleTranslation": "Tôi nói chuyện với bạn một lát được không?"
+    },
+    {
+      "term": "spell",
+      "partOfSpeech": "v",
+      "meaning": "đánh vần",
+      "ipaUk": "/spel/",
+      "ipaUs": "/spel/",
+      "example": "Can you spell your name for me?",
+      "exampleTranslation": "Bạn có thể đánh vần tên của bạn cho tôi không?"
+    },
+    {
+      "term": "statement",
+      "partOfSpeech": "n",
+      "meaning": "lời phát biểu",
+      "ipaUk": "/ˈsteɪtmənt/",
+      "ipaUs": "/ˈsteɪtmənt/",
+      "example": "He made a statement about the incident.",
+      "exampleTranslation": "Anh ấy đã đưa ra một lời phát biểu về vụ việc."
+    },
+    {
+      "term": "story",
+      "partOfSpeech": "n",
+      "meaning": "câu chuyện",
+      "ipaUk": "/ˈstɔːri/",
+      "ipaUs": "/ˈstɔːri/",
+      "example": "She told a funny story.",
+      "exampleTranslation": "Cô ấy kể một câu chuyện hài hước."
+    },
+    {
+      "term": "subject",
+      "partOfSpeech": "n",
+      "meaning": "chủ đề, đề tài",
+      "ipaUk": "/ˈsʌbdʒɪkt/",
+      "ipaUs": "/ˈsʌbdʒɪkt/",
+      "example": "The subject of the lecture was climate change.",
+      "exampleTranslation": "Chủ đề của bài giảng là biến đổi khí hậu."
+    },
+    {
+      "term": "talk",
+      "partOfSpeech": "v",
+      "meaning": "nói chuyện",
+      "ipaUk": "/tɔːk/",
+      "ipaUs": "/tɔːk/",
+      "example": "We talked about the weather.",
+      "exampleTranslation": "Chúng tôi nói chuyện về thời tiết."
+    },
+    {
+      "term": "television",
+      "partOfSpeech": "n",
+      "meaning": "tivi",
+      "ipaUk": "/ˈtelɪvɪʒn/",
+      "ipaUs": "/ˈtelɪvɪʒn/",
+      "example": "We watch television in the evening.",
+      "exampleTranslation": "Chúng tôi xem tivi vào buổi tối."
+    },
+    {
+      "term": "tell",
+      "partOfSpeech": "v",
+      "meaning": "nói, kể",
+      "ipaUk": "/tel/",
+      "ipaUs": "/tel/",
+      "example": "Please tell me your name.",
+      "exampleTranslation": "Hãy cho tôi biết tên của bạn."
+    },
+    {
+      "term": "thank",
+      "partOfSpeech": "v",
+      "meaning": "cảm ơn",
+      "ipaUk": "/θæŋk/",
+      "ipaUs": "/θæŋk/",
+      "example": "I want to thank you for your help.",
+      "exampleTranslation": "Tôi muốn cảm ơn bạn vì sự giúp đỡ."
+    },
+    {
+      "term": "title",
+      "partOfSpeech": "n",
+      "meaning": "tên, tiêu đề",
+      "ipaUk": "/ˈtaɪtl/",
+      "ipaUs": "/ˈtaɪtl/",
+      "example": "What is the title of the book?",
+      "exampleTranslation": "Tên của cuốn sách là gì?"
+    },
+    {
+      "term": "tv",
+      "partOfSpeech": "n",
+      "meaning": "tivi",
+      "ipaUk": "/ˌtiː ˈviː/",
+      "ipaUs": "/ˌtiː ˈviː/",
+      "example": "I watch TV every evening.",
+      "exampleTranslation": "Tôi xem tivi mỗi tối."
+    },
+    {
+      "term": "word",
+      "partOfSpeech": "n",
+      "meaning": "từ",
+      "ipaUk": "/wɜːd/",
+      "ipaUs": "/wɜːrd/",
+      "example": "I don't understand this word.",
+      "exampleTranslation": "Tôi không hiểu từ này."
+    },
+    {
+      "term": "write",
+      "partOfSpeech": "v",
+      "meaning": "viết",
+      "ipaUk": "/raɪt/",
+      "ipaUs": "/raɪt/",
+      "example": "I write in my diary every night.",
+      "exampleTranslation": "Tôi viết vào nhật ký mỗi tối."
+    },
+    {
+      "term": "writer",
+      "partOfSpeech": "n",
+      "meaning": "nhà văn",
+      "ipaUk": "/ˈraɪtə(r)/",
+      "ipaUs": "/ˈraɪtər/",
+      "example": "The writer is working on a new novel.",
+      "exampleTranslation": "Nhà văn đang viết một cuốn tiểu thuyết mới."
+    },
+    {
+      "term": "writing",
+      "partOfSpeech": "n",
+      "meaning": "việc viết, kỹ năng viết",
+      "ipaUk": "/ˈraɪtɪŋ/",
+      "ipaUs": "/ˈraɪtɪŋ/",
+      "example": "I find writing much harder than speaking.",
+      "exampleTranslation": "Tôi thấy viết khó hơn nói nhiều."
+    }
+  ]
+}

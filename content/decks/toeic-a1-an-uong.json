@@ -1,0 +1,495 @@
+{
+  "slug": "toeic-a1-an-uong",
+  "course": "toeic",
+  "level": "120-224",
+  "title": "Ăn uống",
+  "description": "Ăn uống: từ vựng cho mục tiêu TOEIC 120–224 (A1).",
+  "words": [
+    {
+      "term": "apple",
+      "partOfSpeech": "n",
+      "meaning": "quả táo",
+      "ipaUk": "/ˈæpl/",
+      "ipaUs": "/ˈæpl/",
+      "example": "I eat an apple every morning.",
+      "exampleTranslation": "Tôi ăn một quả táo mỗi sáng."
+    },
+    {
+      "term": "banana",
+      "partOfSpeech": "n",
+      "meaning": "quả chuối",
+      "ipaUk": "/bəˈnɑːnə/",
+      "ipaUs": "/bəˈnænə/",
+      "example": "I eat a banana every morning.",
+      "exampleTranslation": "Tôi ăn một quả chuối mỗi sáng."
+    },
+    {
+      "term": "beer",
+      "partOfSpeech": "n",
+      "meaning": "bia",
+      "ipaUk": "/bɪə(r)/",
+      "ipaUs": "/bɪr/",
+      "example": "I like to drink beer with my friends.",
+      "exampleTranslation": "Tôi thích uống bia với bạn bè."
+    },
+    {
+      "term": "bread",
+      "partOfSpeech": "n",
+      "meaning": "bánh mì",
+      "ipaUk": "/bred/",
+      "ipaUs": "/bred/",
+      "example": "I eat bread for breakfast.",
+      "exampleTranslation": "Tôi ăn bánh mì vào bữa sáng."
+    },
+    {
+      "term": "breakfast",
+      "partOfSpeech": "n",
+      "meaning": "bữa sáng",
+      "ipaUk": "/ˈbrekfəst/",
+      "ipaUs": "/ˈbrekfəst/",
+      "example": "I eat breakfast at seven o'clock.",
+      "exampleTranslation": "Tôi ăn sáng lúc bảy giờ."
+    },
+    {
+      "term": "butter",
+      "partOfSpeech": "n",
+      "meaning": "bơ",
+      "ipaUk": "/ˈbʌtə(r)/",
+      "ipaUs": "/ˈbʌtər/",
+      "example": "I put butter on my bread.",
+      "exampleTranslation": "Tôi phết bơ lên bánh mì."
+    },
+    {
+      "term": "cafe",
+      "partOfSpeech": "n",
+      "meaning": "quán cà phê",
+      "ipaUk": "/ˈkæfeɪ/",
+      "ipaUs": "/kæˈfeɪ/",
+      "example": "We had lunch at a small cafe.",
+      "exampleTranslation": "Chúng tôi đã ăn trưa ở một quán cà phê nhỏ."
+    },
+    {
+      "term": "cake",
+      "partOfSpeech": "n",
+      "meaning": "bánh ngọt",
+      "ipaUk": "/keɪk/",
+      "ipaUs": "/keɪk/",
+      "example": "She baked a chocolate cake for the party.",
+      "exampleTranslation": "Cô ấy đã nướng một chiếc bánh sô-cô-la cho bữa tiệc."
+    },
+    {
+      "term": "carrot",
+      "partOfSpeech": "n",
+      "meaning": "cà rốt",
+      "ipaUk": "/ˈkærət/",
+      "ipaUs": "/ˈkærət/",
+      "example": "I eat a carrot every day.",
+      "exampleTranslation": "Tôi ăn một củ cà rốt mỗi ngày."
+    },
+    {
+      "term": "cheese",
+      "partOfSpeech": "n",
+      "meaning": "phô mai",
+      "ipaUk": "/tʃiːz/",
+      "ipaUs": "/tʃiːz/",
+      "example": "I like cheese on my sandwich.",
+      "exampleTranslation": "Tôi thích phô mai trên bánh mì sandwich của mình."
+    },
+    {
+      "term": "chicken",
+      "partOfSpeech": "n",
+      "meaning": "con gà, thịt gà",
+      "ipaUk": "/ˈtʃɪkɪn/",
+      "ipaUs": "/ˈtʃɪkɪn/",
+      "example": "We had roast chicken and vegetables for dinner.",
+      "exampleTranslation": "Bữa tối chúng tôi ăn gà quay với rau."
+    },
+    {
+      "term": "chocolate",
+      "partOfSpeech": "n",
+      "meaning": "sô cô la",
+      "ipaUk": "/ˈtʃɒklət/",
+      "ipaUs": "/ˈtʃɔːklət/",
+      "example": "I love chocolate ice cream.",
+      "exampleTranslation": "Tôi thích kem sô cô la."
+    },
+    {
+      "term": "coffee",
+      "partOfSpeech": "n",
+      "meaning": "cà phê",
+      "ipaUk": "/ˈkɒfi/",
+      "ipaUs": "/ˈkɔːfi/",
+      "example": "I drink coffee every morning.",
+      "exampleTranslation": "Tôi uống cà phê mỗi sáng."
+    },
+    {
+      "term": "cook",
+      "partOfSpeech": "v",
+      "meaning": "nấu ăn",
+      "ipaUk": "/kʊk/",
+      "ipaUs": "/kʊk/",
+      "example": "My mother cooks dinner every evening.",
+      "exampleTranslation": "Mẹ tôi nấu bữa tối mỗi buổi tối."
+    },
+    {
+      "term": "cooking",
+      "partOfSpeech": "n",
+      "meaning": "việc nấu ăn",
+      "ipaUk": "/ˈkʊkɪŋ/",
+      "ipaUs": "/ˈkʊkɪŋ/",
+      "example": "I like cooking with my mother.",
+      "exampleTranslation": "Tôi thích nấu ăn cùng mẹ."
+    },
+    {
+      "term": "cream",
+      "partOfSpeech": "n",
+      "meaning": "kem",
+      "ipaUk": "/kriːm/",
+      "ipaUs": "/kriːm/",
+      "example": "I like strawberries with cream.",
+      "exampleTranslation": "Tôi thích dâu tây với kem."
+    },
+    {
+      "term": "delicious",
+      "partOfSpeech": "adj",
+      "meaning": "ngon",
+      "ipaUk": "/dɪˈlɪʃəs/",
+      "ipaUs": "/dɪˈlɪʃəs/",
+      "example": "This cake is delicious.",
+      "exampleTranslation": "Cái bánh này ngon quá."
+    },
+    {
+      "term": "diet",
+      "partOfSpeech": "n",
+      "meaning": "chế độ ăn",
+      "ipaUk": "/ˈdaɪət/",
+      "ipaUs": "/ˈdaɪət/",
+      "example": "She has a healthy diet with lots of vegetables.",
+      "exampleTranslation": "Cô ấy có chế độ ăn lành mạnh với nhiều rau."
+    },
+    {
+      "term": "dinner",
+      "partOfSpeech": "n",
+      "meaning": "bữa tối",
+      "ipaUk": "/ˈdɪnə(r)/",
+      "ipaUs": "/ˈdɪnər/",
+      "example": "We have dinner at seven o'clock.",
+      "exampleTranslation": "Chúng tôi ăn bữa tối lúc bảy giờ."
+    },
+    {
+      "term": "dish",
+      "partOfSpeech": "n",
+      "meaning": "cái đĩa",
+      "ipaUk": "/dɪʃ/",
+      "ipaUs": "/dɪʃ/",
+      "example": "Please put the dish on the table.",
+      "exampleTranslation": "Làm ơn đặt cái đĩa lên bàn."
+    },
+    {
+      "term": "drink",
+      "partOfSpeech": "v",
+      "meaning": "uống",
+      "ipaUk": "/drɪŋk/",
+      "ipaUs": "/drɪŋk/",
+      "example": "I drink a glass of water every morning.",
+      "exampleTranslation": "Tôi uống một cốc nước mỗi sáng."
+    },
+    {
+      "term": "eat",
+      "partOfSpeech": "v",
+      "meaning": "ăn",
+      "ipaUk": "/iːt/",
+      "ipaUs": "/iːt/",
+      "example": "I eat breakfast at 7 o'clock every morning.",
+      "exampleTranslation": "Tôi ăn sáng lúc 7 giờ mỗi sáng."
+    },
+    {
+      "term": "egg",
+      "partOfSpeech": "n",
+      "meaning": "quả trứng",
+      "ipaUk": "/eɡ/",
+      "ipaUs": "/eɡ/",
+      "example": "I had an egg for breakfast.",
+      "exampleTranslation": "Tôi đã ăn một quả trứng cho bữa sáng."
+    },
+    {
+      "term": "farm",
+      "partOfSpeech": "n",
+      "meaning": "nông trại",
+      "ipaUk": "/fɑːm/",
+      "ipaUs": "/fɑːrm/",
+      "example": "They live on a farm.",
+      "exampleTranslation": "Họ sống trong một nông trại."
+    },
+    {
+      "term": "farmer",
+      "partOfSpeech": "n",
+      "meaning": "nông dân",
+      "ipaUk": "/ˈfɑːmə(r)/",
+      "ipaUs": "/ˈfɑːrmər/",
+      "example": "The farmer grows vegetables.",
+      "exampleTranslation": "Người nông dân trồng rau."
+    },
+    {
+      "term": "fish",
+      "partOfSpeech": "n",
+      "meaning": "cá",
+      "ipaUk": "/fɪʃ/",
+      "ipaUs": "/fɪʃ/",
+      "example": "I have a fish in my aquarium.",
+      "exampleTranslation": "Tôi có một con cá trong bể cá của mình."
+    },
+    {
+      "term": "food",
+      "partOfSpeech": "n",
+      "meaning": "thức ăn",
+      "ipaUk": "/fuːd/",
+      "ipaUs": "/fuːd/",
+      "example": "I like Italian food.",
+      "exampleTranslation": "Tôi thích thức ăn Ý."
+    },
+    {
+      "term": "fruit",
+      "partOfSpeech": "n",
+      "meaning": "trái cây",
+      "ipaUk": "/fruːt/",
+      "ipaUs": "/fruːt/",
+      "example": "I eat fruit every day.",
+      "exampleTranslation": "Tôi ăn trái cây mỗi ngày."
+    },
+    {
+      "term": "hungry",
+      "partOfSpeech": "adj",
+      "meaning": "đói",
+      "ipaUk": "/ˈhʌŋɡri/",
+      "ipaUs": "/ˈhʌŋɡri/",
+      "example": "I am hungry. Can I have a sandwich?",
+      "exampleTranslation": "Tôi đói. Tôi có thể ăn một cái bánh mì sandwich không?"
+    },
+    {
+      "term": "ice cream",
+      "partOfSpeech": "n",
+      "meaning": "kem",
+      "ipaUk": "/ˈaɪs kriːm/",
+      "ipaUs": "/ˈaɪs kriːm/",
+      "example": "I love eating ice cream on a hot day.",
+      "exampleTranslation": "Tôi thích ăn kem vào ngày nóng."
+    },
+    {
+      "term": "juice",
+      "partOfSpeech": "n",
+      "meaning": "nước ép",
+      "ipaUk": "/dʒuːs/",
+      "ipaUs": "/dʒuːs/",
+      "example": "I drink orange juice every morning.",
+      "exampleTranslation": "Tôi uống nước cam mỗi sáng."
+    },
+    {
+      "term": "lunch",
+      "partOfSpeech": "n",
+      "meaning": "bữa trưa",
+      "ipaUk": "/lʌntʃ/",
+      "ipaUs": "/lʌntʃ/",
+      "example": "I eat lunch at 12 o'clock.",
+      "exampleTranslation": "Tôi ăn trưa lúc 12 giờ."
+    },
+    {
+      "term": "meal",
+      "partOfSpeech": "n",
+      "meaning": "bữa ăn",
+      "ipaUk": "/miːl/",
+      "ipaUs": "/miːl/",
+      "example": "We had a delicious meal at the restaurant.",
+      "exampleTranslation": "Chúng tôi đã có một bữa ăn ngon ở nhà hàng."
+    },
+    {
+      "term": "meat",
+      "partOfSpeech": "n",
+      "meaning": "thịt",
+      "ipaUk": "/miːt/",
+      "ipaUs": "/miːt/",
+      "example": "She doesn't eat meat; she's a vegetarian.",
+      "exampleTranslation": "Cô ấy không ăn thịt; cô ấy là người ăn chay."
+    },
+    {
+      "term": "menu",
+      "partOfSpeech": "n",
+      "meaning": "thực đơn",
+      "ipaUk": "/ˈmenjuː/",
+      "ipaUs": "/ˈmenjuː/",
+      "example": "Can I see the menu, please?",
+      "exampleTranslation": "Làm ơn cho tôi xem thực đơn được không?"
+    },
+    {
+      "term": "milk",
+      "partOfSpeech": "n",
+      "meaning": "sữa",
+      "ipaUk": "/mɪlk/",
+      "ipaUs": "/mɪlk/",
+      "example": "I drink milk every morning.",
+      "exampleTranslation": "Tôi uống sữa mỗi sáng."
+    },
+    {
+      "term": "onion",
+      "partOfSpeech": "n",
+      "meaning": "củ hành",
+      "ipaUk": "/ˈʌnjən/",
+      "ipaUs": "/ˈʌnjən/",
+      "example": "I need an onion for the soup.",
+      "exampleTranslation": "Tôi cần một củ hành cho món súp."
+    },
+    {
+      "term": "orange",
+      "partOfSpeech": "n",
+      "meaning": "quả cam",
+      "ipaUk": "/ˈɒrɪndʒ/",
+      "ipaUs": "/ˈɔːrɪndʒ/",
+      "example": "I eat an orange every morning.",
+      "exampleTranslation": "Tôi ăn một quả cam mỗi sáng."
+    },
+    {
+      "term": "pepper",
+      "partOfSpeech": "n",
+      "meaning": "hạt tiêu",
+      "ipaUk": "/ˈpepə(r)/",
+      "ipaUs": "/ˈpepər/",
+      "example": "I added some pepper to the soup.",
+      "exampleTranslation": "Tôi đã thêm một ít hạt tiêu vào súp."
+    },
+    {
+      "term": "potato",
+      "partOfSpeech": "n",
+      "meaning": "khoai tây",
+      "ipaUk": "/pəˈteɪtəʊ/",
+      "ipaUs": "/pəˈteɪtoʊ/",
+      "example": "I like to eat potatoes with my dinner.",
+      "exampleTranslation": "Tôi thích ăn khoai tây với bữa tối."
+    },
+    {
+      "term": "restaurant",
+      "partOfSpeech": "n",
+      "meaning": "nhà hàng",
+      "ipaUk": "/ˈrestrɒnt/",
+      "ipaUs": "/ˈrestrɑːnt/",
+      "example": "We had dinner at an Italian restaurant.",
+      "exampleTranslation": "Chúng tôi đã ăn tối tại một nhà hàng Ý."
+    },
+    {
+      "term": "rice",
+      "partOfSpeech": "n",
+      "meaning": "gạo, cơm",
+      "ipaUk": "/raɪs/",
+      "ipaUs": "/raɪs/",
+      "example": "I eat rice every day.",
+      "exampleTranslation": "Tôi ăn cơm mỗi ngày."
+    },
+    {
+      "term": "salad",
+      "partOfSpeech": "n",
+      "meaning": "món rau trộn",
+      "ipaUk": "/ˈsæləd/",
+      "ipaUs": "/ˈsæləd/",
+      "example": "I had a fresh salad with tomatoes and lettuce for lunch.",
+      "exampleTranslation": "Tôi đã ăn một đĩa rau trộn tươi với cà chua và xà lách cho bữa trưa."
+    },
+    {
+      "term": "salt",
+      "partOfSpeech": "n",
+      "meaning": "muối",
+      "ipaUk": "/sɔːlt/",
+      "ipaUs": "/sɔːlt/",
+      "example": "Please pass the salt. The soup needs a little more.",
+      "exampleTranslation": "Làm ơn đưa muối. Món súp cần thêm một chút."
+    },
+    {
+      "term": "sandwich",
+      "partOfSpeech": "n",
+      "meaning": "bánh mì kẹp",
+      "ipaUk": "/ˈsænwɪtʃ/",
+      "ipaUs": "/ˈsænwɪtʃ/",
+      "example": "I had a cheese sandwich for lunch.",
+      "exampleTranslation": "Tôi đã ăn một chiếc bánh mì kẹp phô mai cho bữa trưa."
+    },
+    {
+      "term": "soup",
+      "partOfSpeech": "n",
+      "meaning": "súp",
+      "ipaUk": "/suːp/",
+      "ipaUs": "/suːp/",
+      "example": "I had a bowl of chicken soup for lunch.",
+      "exampleTranslation": "Tôi ăn một bát súp gà cho bữa trưa."
+    },
+    {
+      "term": "sugar",
+      "partOfSpeech": "n",
+      "meaning": "đường",
+      "ipaUk": "/ˈʃʊɡə(r)/",
+      "ipaUs": "/ˈʃʊɡər/",
+      "example": "I like sugar in my coffee.",
+      "exampleTranslation": "Tôi thích cho đường vào cà phê."
+    },
+    {
+      "term": "supermarket",
+      "partOfSpeech": "n",
+      "meaning": "siêu thị",
+      "ipaUk": "/ˈsuːpəmɑːkɪt/",
+      "ipaUs": "/ˈsuːpərmɑːrkɪt/",
+      "example": "I buy vegetables at the supermarket.",
+      "exampleTranslation": "Tôi mua rau ở siêu thị."
+    },
+    {
+      "term": "tea",
+      "partOfSpeech": "n",
+      "meaning": "trà",
+      "ipaUk": "/tiː/",
+      "ipaUs": "/tiː/",
+      "example": "I drink tea every morning.",
+      "exampleTranslation": "Tôi uống trà mỗi sáng."
+    },
+    {
+      "term": "thirsty",
+      "partOfSpeech": "adj",
+      "meaning": "khát",
+      "ipaUk": "/ˈθɜːsti/",
+      "ipaUs": "/ˈθɜːrsti/",
+      "example": "I am thirsty. Can I have some water?",
+      "exampleTranslation": "Tôi khát. Tôi có thể uống chút nước không?"
+    },
+    {
+      "term": "tomato",
+      "partOfSpeech": "n",
+      "meaning": "cà chua",
+      "ipaUk": "/təˈmɑːtəʊ/",
+      "ipaUs": "/təˈmeɪtoʊ/",
+      "example": "I like tomato soup.",
+      "exampleTranslation": "Tôi thích súp cà chua."
+    },
+    {
+      "term": "vegetable",
+      "partOfSpeech": "n",
+      "meaning": "rau củ",
+      "ipaUk": "/ˈvedʒtəbl/",
+      "ipaUs": "/ˈvedʒtəbl/",
+      "example": "I eat vegetables every day.",
+      "exampleTranslation": "Tôi ăn rau mỗi ngày."
+    },
+    {
+      "term": "waiter",
+      "partOfSpeech": "n",
+      "meaning": "bồi bàn",
+      "ipaUk": "/ˈweɪtə(r)/",
+      "ipaUs": "/ˈweɪtər/",
+      "example": "The waiter brought us the menu and took our order.",
+      "exampleTranslation": "Người bồi bàn mang thực đơn và ghi món cho chúng tôi."
+    },
+    {
+      "term": "wine",
+      "partOfSpeech": "n",
+      "meaning": "rượu vang",
+      "ipaUk": "/waɪn/",
+      "ipaUs": "/waɪn/",
+      "example": "They enjoyed a glass of red wine with dinner.",
+      "exampleTranslation": "Họ thưởng thức một ly rượu vang đỏ trong bữa tối."
+    }
+  ]
+}

@@ -241,20 +241,20 @@ describe("Curated Deck import", () => {
     expect(await core.listCourses()).toEqual([
       expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
     ]);
-    expect(await core.listCuratedDecks()).toEqual([
-      expect.objectContaining({
-        slug: "cong-so",
-        course: { slug: "toeic", title: "TOEIC" },
-        level: "225-549",
-        wordCount: 30,
-      }),
-      expect.objectContaining({
-        slug: "toeic-nen-tang",
-        course: { slug: "toeic", title: "TOEIC" },
-        level: "120-224",
-        wordCount: 30,
-      }),
-    ]);
+    const decks = await core.listCuratedDecks();
+    expect(new Set(decks.map((d) => d.course.slug))).toEqual(new Set(["toeic"]));
+
+    /** The number of Decks and of Words in them at a TOEIC level. */
+    const atLevel = (level: string) => {
+      const own = decks.filter((d) => d.level === level);
+      return {
+        decks: own.length,
+        words: own.reduce((sum, d) => sum + d.wordCount, 0),
+      };
+    };
+    // 21 A1 Decks from the team's word list plus Nền tảng; Công sở at A2.
+    expect(atLevel("120-224")).toEqual({ decks: 22, words: 878 + 30 });
+    expect(atLevel("225-549")).toEqual({ decks: 1, words: 30 });
   });
 
   describe("validation", () => {
