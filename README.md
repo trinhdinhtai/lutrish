@@ -76,6 +76,8 @@ Mỗi Curated Deck là một file JSON trong `content/decks/`, nằm trong một
 - Import chỉ tạo Course và Deck mới (ADR 0002); Deck mới ở trạng thái đã đăng. Course hay Deck có `slug` đã tồn tại thì bị bỏ qua và được liệt kê trong kết quả; muốn sửa thì sửa trong ứng dụng.
 - File sai định dạng thì không import gì cả, script liệt kê từng lỗi kèm tên file và vị trí.
 
+Nguồn headword: các từ của bộ `toeic-nen-tang` chọn từ [New General Service List 1.2](https://www.newgeneralservicelist.com/new-general-service-list) của Browne, C., Culligan, B. và Phillips, J., giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Nghĩa, phiên âm và ví dụ do Lutrish tự soạn.
+
 ## Cấu trúc
 
 - `src/core/`: lõi nghiệp vụ. Nhận database và đồng hồ qua injection; mọi quy tắc nghiệp vụ nằm ở đây. Đây là seam kiểm thử duy nhất: test gọi `createTestCore()` để chạy lõi trên PGlite với migration thật và đồng hồ điều khiển được.
