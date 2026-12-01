@@ -1,4 +1,7 @@
-import type { LevelScale } from "@/core";
+import { LEVEL_SCALES, type LevelScale } from "@/core";
+
+/** The CEFR level ETS maps each TOEIC score range to, in scale order. */
+const TOEIC_CEFR = ["A1", "A2", "B1", "B2", "C1"];
 
 /** A part of speech as Learners read it. */
 const PARTS_OF_SPEECH: Record<string, string> = {
@@ -20,7 +23,7 @@ export function partOfSpeechLabel(partOfSpeech: string) {
 
 /**
  * A level label of a Course's scale as Learners read it: "B1",
- * "Band 6.0–6.5" or "470–725 điểm".
+ * "Band 6.0–6.5" or "550–784 điểm (B1)".
  */
 export function levelLabel(scale: LevelScale, level: string) {
   const range = level.replace("-", "–");
@@ -29,7 +32,9 @@ export function levelLabel(scale: LevelScale, level: string) {
       return level;
     case "ielts":
       return `Band ${range}`;
-    case "toeic":
-      return `${range} điểm`;
+    case "toeic": {
+      const cefr = TOEIC_CEFR[(LEVEL_SCALES.toeic as readonly string[]).indexOf(level)];
+      return cefr ? `${range} điểm (${cefr})` : `${range} điểm`;
+    }
   }
 }
