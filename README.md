@@ -44,7 +44,7 @@ Mỗi Course là một file JSON trong `content/courses/` (mẫu: `toeic.json`):
 
 - `cefr`: `A1`, `A2`, `B1`, `B2`, `C1`, `C2`
 - `ielts`: `4.0-4.5`, `5.0-5.5`, `6.0-6.5`, `7.0-7.5`, `8.0-9.0`
-- `toeic`: `10-215`, `220-465`, `470-725`, `730-855`, `860-990`
+- `toeic`: `120-224`, `225-549`, `550-784`, `785-944`, `945-990`, tức A1, A2, B1, B2, C1 theo bảng đối chiếu TOEIC Listening & Reading với CEFR của ETS (mốc dưới là tổng điểm tối thiểu của mỗi bậc)
 
 Mỗi Curated Deck là một file JSON trong `content/decks/`, nằm trong một Course (`course` là `slug` của Course, có trong `content/courses/` hoặc đã có trong database) với một nhãn trình độ `level` theo thang của Course đó:
 
@@ -52,7 +52,7 @@ Mỗi Curated Deck là một file JSON trong `content/decks/`, nằm trong một
 {
   "slug": "cong-so",
   "course": "toeic",
-  "level": "470-725",
+  "level": "550-784",
   "title": "Công sở",
   "description": "Từ vựng dùng hằng ngày ở văn phòng.",
   "words": [

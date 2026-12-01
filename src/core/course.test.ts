@@ -32,9 +32,9 @@ describe("Course", () => {
           courseFile("ielts", { levelScale: "ielts" }),
         ],
         decks: [
-          deckFile("hop-hanh", ["agenda"], { level: "470-725" }),
-          deckFile("email", ["attach"], { level: "220-465" }),
-          deckFile("cong-so", ["office"], { level: "470-725" }),
+          deckFile("hop-hanh", ["agenda"], { level: "550-784" }),
+          deckFile("email", ["attach"], { level: "225-549" }),
+          deckFile("cong-so", ["office"], { level: "550-784" }),
           deckFile("moi-truong", ["climate"], { course: "ielts", level: "6.0-6.5" }),
         ],
       });
@@ -60,7 +60,7 @@ describe("Course", () => {
       const { core } = await setup();
 
       expect(
-        slugsOf(await core.listCuratedDecks({ course: "toeic", level: "470-725" })),
+        slugsOf(await core.listCuratedDecks({ course: "toeic", level: "550-784" })),
       ).toEqual(["cong-so", "hop-hanh"]);
       expect(
         await core.listCuratedDecks({ course: "toeic", level: "6.0-6.5" }),
@@ -74,7 +74,7 @@ describe("Course", () => {
       const draft = await operator.createDraftDeck("toeic", {
         title: "Đàm phán",
         description: "",
-        level: "470-725",
+        level: "550-784",
         topicId: null,
       });
       await operator.hideCuratedDeck("email");

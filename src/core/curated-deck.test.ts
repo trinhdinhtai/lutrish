@@ -24,7 +24,7 @@ const meetings = deckFile("hop-hanh", [], {
 const email = deckFile("email", [], {
   title: "Email & Giao tiếp công việc",
   description: "Viết và đọc email công việc.",
-  level: "220-465",
+  level: "225-549",
   words: [word("attach", { partOfSpeech: "v" })],
 });
 
@@ -50,7 +50,7 @@ describe("Curated Deck import", () => {
         title: "Email & Giao tiếp công việc",
         description: "Viết và đọc email công việc.",
         course: { slug: "toeic", title: "TOEIC" },
-        level: "220-465",
+        level: "225-549",
         state: "published",
         topic: null,
         wordCount: 1,
@@ -60,7 +60,7 @@ describe("Curated Deck import", () => {
         title: "Họp hành",
         description: "Từ vựng dùng trong các cuộc họp.",
         course: { slug: "toeic", title: "TOEIC" },
-        level: "470-725",
+        level: "550-784",
         state: "published",
         topic: null,
         wordCount: 2,
@@ -78,7 +78,7 @@ describe("Curated Deck import", () => {
         slug: "toeic",
         title: "TOEIC",
         levelScale: "toeic",
-        levels: ["10-215", "220-465", "470-725", "730-855", "860-990"],
+        levels: ["120-224", "225-549", "550-784", "785-944", "945-990"],
       },
       {
         slug: "ielts",
@@ -267,7 +267,7 @@ describe("Curated Deck import", () => {
               content: {
                 slug: "Họp Hành",
                 course: "toeic",
-                level: "470-725",
+                level: "550-784",
                 description: "",
                 words: [
                   word("agenda", { partOfSpeech: "noun" }),
@@ -342,7 +342,7 @@ describe("Curated Deck import", () => {
           }),
         ),
       ).toEqual([
-        'decks/hop-hanh.json: level: must be one of 10-215, 220-465, 470-725, 730-855, 860-990 for Course "toeic" (got "B1")',
+        'decks/hop-hanh.json: level: must be one of 120-224, 225-549, 550-784, 785-944, 945-990 for Course "toeic" (got "B1")',
         'decks/email.json: course: no Course "ielts" in the files or the database',
       ]);
     });
