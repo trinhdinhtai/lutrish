@@ -1,4 +1,4 @@
-import { and, asc, count, eq, type SQL } from "drizzle-orm";
+import { and, asc, count, eq, isNotNull, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { freeSlug, tidyTitle } from "./content-text";
@@ -66,10 +66,36 @@ export class LevelNotOnScaleError extends Error {
   }
 }
 
+/** Published Curated Decks of one Course with the same Topic, or with none. */
+export type CuratedDeckGroup = {
+  topic: Topic | null;
+  decks: CuratedDeckSummary[];
+};
+
+/**
+ * A Course's published Curated Decks in groups: by Topic when `byTopic`,
+ * otherwise all in one group with no Topic.
+ */
+export type CuratedDeckGroups = {
+  byTopic: boolean;
+  groups: CuratedDeckGroup[];
+};
+
 /** Which published Curated Decks a Learner looks at: a Course's, and a level's. */
 export type CuratedDeckFilter = { course?: string; level?: string };
 
 type Files = ContentFile[];
+
+/** The condition for published Curated Decks matching `filter`. */
+function publishedDecks(filter: CuratedDeckFilter): SQL | undefined {
+  return and(
+    eq(schema.deck.state, "published"),
+    filter.course === undefined
+      ? undefined
+      : eq(schema.course.slug, filter.course),
+    filter.level === undefined ? undefined : eq(schema.deck.level, filter.level),
+  );
+}
 
 /** Curated Decks matching `where`, with their number of Words, by title. */
 async function listDecks(
@@ -209,18 +235,66 @@ export function curatedDecks(deps: CoreDeps) {
      * one, or those of one Course, and of one level on its scale.
      */
     listCuratedDecks: (filter: CuratedDeckFilter = {}) =>
-      listDecks(
-        deps,
-        and(
-          eq(schema.deck.state, "published"),
-          filter.course === undefined
-            ? undefined
-            : eq(schema.course.slug, filter.course),
-          filter.level === undefined
-            ? undefined
-            : eq(schema.deck.level, filter.level),
-        ),
-      ),
+      listDecks(deps, publishedDecks(filter)),
+
+    /**
+     * The published Curated Decks of the Course `filter.course`, of every
+     * level or of `filter.level`, easiest level first and then by title, in
+     * groups. When any of the Course's published Decks has a Topic, whatever
+     * its level, there is a group for each Topic, by name, and one for the
+     * Decks with none last; groups with no Deck are left out. Otherwise
+     * every Deck is in one group with no Topic.
+     */
+    async curatedDeckGroups(
+      filter: CuratedDeckFilter & { course: string },
+    ): Promise<CuratedDeckGroups> {
+      const [course] = await db
+        .select({ levelScale: schema.course.levelScale })
+        .from(schema.course)
+        .where(eq(schema.course.slug, filter.course));
+      if (!course) return { byTopic: false, groups: [] };
+      const levels: readonly string[] = LEVEL_SCALES[course.levelScale];
+      const [decks, [{ withTopic }]] = await Promise.all([
+        listDecks(deps, publishedDecks(filter)),
+        // Of every level: a level's Decks keep the Course's grouping.
+        db
+          .select({ withTopic: count() })
+          .from(schema.deck)
+          .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
+          .where(
+            and(
+              eq(schema.deck.kind, "curated"),
+              publishedDecks({ course: filter.course }),
+              isNotNull(schema.deck.topicId),
+            ),
+          ),
+      ]);
+      // Sorting is stable, so Decks of one level stay in title order.
+      decks.sort((a, b) => levels.indexOf(a.level) - levels.indexOf(b.level));
+
+      if (withTopic === 0) {
+        return {
+          byTopic: false,
+          groups: decks.length > 0 ? [{ topic: null, decks }] : [],
+        };
+      }
+      const groups = new Map<string | null, CuratedDeckGroup>();
+      for (const deck of decks) {
+        const key = deck.topic?.id ?? null;
+        const group = groups.get(key) ?? { topic: deck.topic, decks: [] };
+        groups.set(key, group);
+        group.decks.push(deck);
+      }
+      const byName = new Intl.Collator("vi").compare;
+      return {
+        byTopic: true,
+        groups: [...groups.values()].sort((a, b) => {
+          if (!a.topic) return 1;
+          if (!b.topic) return -1;
+          return byName(a.topic.name, b.topic.name);
+        }),
+      };
+    },
 
     /**
      * The ids of the Words of the published Curated Deck `slug` that the

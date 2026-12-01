@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { Course } from "@/core";
+import type { Course, CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { levelLabel } from "@/app/hoc/tu-vung/labels";
@@ -49,10 +49,7 @@ async function CourseDecks({ params, searchParams }: Props) {
 
   const levelParam = first(query["trinh-do"]);
   const level = course.levels.includes(levelParam ?? "") ? levelParam : undefined;
-  // Easiest level first; Decks of one level stay in title order.
-  const decks = [...(await core.listCuratedDecks({ course: slug, level }))].sort(
-    (a, b) => course.levels.indexOf(a.level) - course.levels.indexOf(b.level),
-  );
+  const { byTopic, groups } = await core.curatedDeckGroups({ course: slug, level });
 
   return (
     <>
@@ -63,37 +60,66 @@ async function CourseDecks({ params, searchParams }: Props) {
 
       <LevelFilter course={course} level={level} />
 
-      {decks.length === 0 ? (
+      {groups.length === 0 ? (
         <p className="text-muted-foreground">
           {level ? "Chưa có bộ từ nào ở trình độ này." : "Khoá học này chưa có bộ từ nào."}
         </p>
+      ) : byTopic ? (
+        groups.map((group) => {
+          const headingId = `chu-de-${group.topic?.id ?? "khac"}`;
+          return (
+            <section
+              key={headingId}
+              aria-labelledby={headingId}
+              className="flex flex-col gap-3"
+            >
+              <h2 id={headingId} className="text-lg font-semibold tracking-tight">
+                {group.topic?.name ?? "Chủ đề khác"}
+              </h2>
+              <DeckList course={course} decks={group.decks} />
+            </section>
+          );
+        })
       ) : (
-        <ul className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
-          {decks.map((deck) => (
-            <li key={deck.slug}>
-              <Link
-                href={`/hoc/tu-vung/${course.slug}/${deck.slug}`}
-                className="flex items-center gap-4 rounded-2xl px-5 py-4 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
-              >
-                <span className="flex flex-1 flex-col gap-1">
-                  <span className="flex flex-wrap items-center gap-2">
-                    <span className="font-medium">{deck.title}</span>
-                    <Badge variant="secondary">
-                      {levelLabel(course.levelScale, deck.level)}
-                    </Badge>
-                  </span>
-                  <span className="text-sm text-muted-foreground">{deck.description}</span>
-                </span>
-                <span className="text-sm whitespace-nowrap text-muted-foreground tabular-nums">
-                  {deck.wordCount} từ
-                </span>
-                <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <DeckList course={course} decks={groups[0].decks} />
       )}
     </>
+  );
+}
+
+/** Links to the Decks `decks` of the Course `course`, in the order given. */
+function DeckList({
+  course,
+  decks,
+}: {
+  course: Course;
+  decks: CuratedDeckSummary[];
+}) {
+  return (
+    <ul className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
+      {decks.map((deck) => (
+        <li key={deck.slug}>
+          <Link
+            href={`/hoc/tu-vung/${course.slug}/${deck.slug}`}
+            className="flex items-center gap-4 rounded-2xl px-5 py-4 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
+          >
+            <span className="flex flex-1 flex-col gap-1">
+              <span className="flex flex-wrap items-center gap-2">
+                <span className="font-medium">{deck.title}</span>
+                <Badge variant="secondary">
+                  {levelLabel(course.levelScale, deck.level)}
+                </Badge>
+              </span>
+              <span className="text-sm text-muted-foreground">{deck.description}</span>
+            </span>
+            <span className="text-sm whitespace-nowrap text-muted-foreground tabular-nums">
+              {deck.wordCount} từ
+            </span>
+            <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
 

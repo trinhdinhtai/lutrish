@@ -139,6 +139,8 @@ export type {
   CuratedDeck,
   CuratedDeckDetails,
   CuratedDeckFilter,
+  CuratedDeckGroup,
+  CuratedDeckGroups,
   CuratedDeckSummary,
   LibraryWord,
   DeckState,
