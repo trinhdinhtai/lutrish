@@ -252,8 +252,8 @@ describe("Curated Deck import", () => {
         words: own.reduce((sum, d) => sum + d.wordCount, 0),
       };
     };
-    // 21 A1 Decks from the team's word list plus Nền tảng; Công sở at A2.
-    expect(atLevel("120-224")).toEqual({ decks: 22, words: 878 + 30 });
+    // 21 A1 Decks from the team's word list; Công sở at A2.
+    expect(atLevel("120-224")).toEqual({ decks: 21, words: 878 });
     expect(atLevel("225-549")).toEqual({ decks: 1, words: 30 });
   });
 
