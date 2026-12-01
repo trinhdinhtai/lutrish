@@ -37,8 +37,9 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/hoc/on-tap"),
   },
   {
-    // The Decks live at /hoc/bo-tu until the Từ vựng area (/hoc/tu-vung) replaces it.
-    href: "/hoc/bo-tu",
+    // /hoc/bo-tu, where Learners enroll, stays under Từ vựng until Learn
+    // Sessions replace Enrollment.
+    href: "/hoc/tu-vung",
     label: "Từ vựng",
     short: "Từ vựng",
     icon: Library,
