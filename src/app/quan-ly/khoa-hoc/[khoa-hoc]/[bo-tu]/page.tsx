@@ -13,6 +13,7 @@ import {
   DeleteDraftDeckButton,
   EditDeckForm,
 } from "./deck-editor";
+import { AddWordForm, DeckWordList } from "./deck-words";
 
 export const metadata: Metadata = {
   title: "Bộ từ · Lutrish",
@@ -50,6 +51,7 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
     operator.listTopics(),
   ]);
   if (!course || !deck || deck.course.slug !== course.slug) notFound();
+  const words = await operator.deckWords(deck.slug);
 
   return (
     <OperatorShell
@@ -91,10 +93,12 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
       />
       <section className="flex flex-col gap-3 border-t border-foreground/10 pt-6">
         <h2 className="text-lg font-semibold tracking-tight">
-          <span className="tabular-nums">{deck.wordCount}</span> từ trong bộ
+          <span className="tabular-nums">{words.length}</span> từ trong bộ
         </h2>
+        <DeckWordList slug={deck.slug} words={words} />
+        <AddWordForm slug={deck.slug} />
         <div className="flex flex-wrap items-start justify-between gap-4">
-          <DeckStateActions slug={deck.slug} state={deck.state} wordCount={deck.wordCount} />
+          <DeckStateActions slug={deck.slug} state={deck.state} wordCount={words.length} />
           {deck.state === "draft" && (
             <DeleteDraftDeckButton courseSlug={course.slug} slug={deck.slug} />
           )}
