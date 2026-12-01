@@ -127,6 +127,7 @@ export { LEVEL_SCALES } from "./course";
 export type { Course, LevelScale } from "./course";
 export type {
   CuratedDeck,
+  CuratedDeckFilter,
   CuratedDeckSummary,
   LibraryWord,
   DeckState,

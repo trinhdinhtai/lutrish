@@ -230,7 +230,7 @@ describe("Curated Deck import", () => {
     });
   });
 
-  it("puts the Họp hành Deck from the content folder in the TOEIC Course", async () => {
+  it("imports the content folder: the TOEIC Course, with no Deck yet", async () => {
     const { core } = await createTestCore({ now });
 
     await core.importContent({
@@ -238,13 +238,10 @@ describe("Curated Deck import", () => {
       decks: await contentFiles("decks"),
     });
 
-    expect(await core.listCuratedDecks()).toContainEqual(
-      expect.objectContaining({
-        slug: "hop-hanh",
-        title: "Họp hành",
-        course: { slug: "toeic", title: "TOEIC" },
-      }),
-    );
+    expect(await core.listCourses()).toEqual([
+      expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
+    ]);
+    expect(await core.listCuratedDecks()).toEqual([]);
   });
 
   describe("validation", () => {

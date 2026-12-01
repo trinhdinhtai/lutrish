@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Suspense } from "react";
 import {
   ChartColumn,
   House,
@@ -37,8 +38,9 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/hoc/on-tap"),
   },
   {
-    // The Decks live at /hoc/bo-tu until the Từ vựng area (/hoc/tu-vung) replaces it.
-    href: "/hoc/bo-tu",
+    // /hoc/bo-tu, where Learners enroll, stays under Từ vựng until Learn
+    // Sessions replace Enrollment.
+    href: "/hoc/tu-vung",
     label: "Từ vựng",
     short: "Từ vựng",
     icon: Library,
@@ -60,13 +62,29 @@ const ITEMS: NavItem[] = [
   },
 ];
 
+/*
+ * Below a page with a dynamic param, such as a Deck, the pathname is only
+ * known at request time. Until then the menus show no current place.
+ */
+
 /** The Learner's places, as the menu of the desktop sidebar. */
 export function SidebarNav() {
-  const pathname = usePathname();
+  return (
+    <Suspense fallback={<SidebarMenuItems pathname={null} />}>
+      <CurrentSidebarMenuItems />
+    </Suspense>
+  );
+}
+
+function CurrentSidebarMenuItems() {
+  return <SidebarMenuItems pathname={usePathname()} />;
+}
+
+function SidebarMenuItems({ pathname }: { pathname: string | null }) {
   return (
     <SidebarMenu>
       {ITEMS.map((item) => {
-        const current = item.matches(pathname);
+        const current = pathname !== null && item.matches(pathname);
         return (
           <SidebarMenuItem key={item.href}>
             <SidebarMenuButton
@@ -88,7 +106,18 @@ export function SidebarNav() {
 
 /** The Learner's places, as a tab bar fixed to the bottom on phones. */
 export function TabBar() {
-  const pathname = usePathname();
+  return (
+    <Suspense fallback={<TabBarItems pathname={null} />}>
+      <CurrentTabBarItems />
+    </Suspense>
+  );
+}
+
+function CurrentTabBarItems() {
+  return <TabBarItems pathname={usePathname()} />;
+}
+
+function TabBarItems({ pathname }: { pathname: string | null }) {
   return (
     <nav
       aria-label="Điều hướng"
@@ -96,7 +125,7 @@ export function TabBar() {
     >
       <ul className="mx-auto grid max-w-lg grid-cols-5">
         {ITEMS.map((item) => {
-          const current = item.matches(pathname);
+          const current = pathname !== null && item.matches(pathname);
           return (
             <li key={item.href}>
               <Link

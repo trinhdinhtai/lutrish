@@ -5,6 +5,7 @@ import {
   ChevronRight,
   CircleCheck,
   Flame,
+  Library,
   Pause,
   Shuffle,
   TextQuote,
@@ -83,6 +84,10 @@ async function Today() {
             <StudiedDecks enrollments={enrollments} titles={titles} />
           </div>
         )}
+
+        <div className="lg:col-start-1">
+          <Vocabulary />
+        </div>
 
         <div className="lg:col-start-1">
           <TranslationPractice />
@@ -310,6 +315,30 @@ function StudiedDecks({
           </li>
         ))}
       </ul>
+    </section>
+  );
+}
+
+/** The way into the Từ vựng area: its Courses and their Decks. */
+function Vocabulary() {
+  return (
+    <section aria-labelledby="tu-vung" className="flex flex-col gap-3">
+      <h2 id="tu-vung" className="font-medium">
+        Từ vựng
+      </h2>
+      <Link
+        href="/hoc/tu-vung"
+        className={`${panel} flex items-center gap-4 px-5 py-4 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50`}
+      >
+        <Library aria-hidden className="size-5 shrink-0 text-primary" />
+        <span className="flex flex-1 flex-col gap-0.5">
+          <span className="font-medium">Khoá học và bộ từ</span>
+          <span className="text-sm text-muted-foreground">
+            Bộ từ theo mục tiêu như TOEIC hay IELTS, lọc theo trình độ của bạn.
+          </span>
+        </span>
+        <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+      </Link>
     </section>
   );
 }
