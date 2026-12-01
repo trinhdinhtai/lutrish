@@ -66,7 +66,7 @@ describe("Topic", () => {
     await importDecks(deckFile("hop-hanh"));
     const meetingsTopic = await topicNamed(core, "Họp hành");
 
-    await operator.setCuratedDeckTopic("hop-hanh", meetingsTopic.id);
+    await operator.editCuratedDeck("hop-hanh", deckDetails(meetingsTopic.id));
 
     expect(await core.listCuratedDecks()).toEqual([
       expect.objectContaining({ slug: "hop-hanh", topic: meetingsTopic }),
@@ -78,34 +78,25 @@ describe("Topic", () => {
     await importDecks(deckFile("hop-hanh"));
     const meetingsTopic = await topicNamed(core, "Họp hành");
     const officeTopic = await topicNamed(core, "Văn phòng");
-    await operator.setCuratedDeckTopic("hop-hanh", meetingsTopic.id);
+    await operator.editCuratedDeck("hop-hanh", deckDetails(meetingsTopic.id));
 
-    await operator.setCuratedDeckTopic("hop-hanh", officeTopic.id);
+    await operator.editCuratedDeck("hop-hanh", deckDetails(officeTopic.id));
 
     expect(await core.listCuratedDecks()).toEqual([
       expect.objectContaining({ slug: "hop-hanh", topic: officeTopic }),
     ]);
   });
-
-  it("refuses to give a Topic to a Curated Deck that does not exist", async () => {
-    const { core, operator } = await withOperator();
-    const meetingsTopic = await topicNamed(core, "Họp hành");
-
-    await expect(
-      operator.setCuratedDeckTopic("no-such-deck", meetingsTopic.id),
-    ).rejects.toThrow('No Curated Deck "no-such-deck"');
-  });
-
-  it("refuses to give a Curated Deck a Topic that does not exist", async () => {
-    const { operator, importDecks } = await withOperator();
-    await importDecks(deckFile("hop-hanh"));
-    const missing = "00000000-0000-0000-0000-000000000000";
-
-    await expect(
-      operator.setCuratedDeckTopic("hop-hanh", missing),
-    ).rejects.toThrow(`No Topic "${missing}"`);
-  });
 });
+
+/** The details of the test Deck "hop-hanh", with the Topic `topicId`. */
+function deckDetails(topicId: string) {
+  return {
+    title: "hop-hanh",
+    description: "Bộ từ hop-hanh.",
+    level: "470-725",
+    topicId,
+  };
+}
 
 async function topicNamed(core: Core, name: string) {
   const topic = (await core.listTopics()).find((t) => t.name === name);

@@ -5,7 +5,6 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Clock } from ".";
-import type { DeckState } from "./curated-deck";
 import type { ContentFile } from "./curated-deck-file";
 import { setOperator } from "./operator";
 import type { PassageWriter, SentencePair } from "./passage-writer";
@@ -53,19 +52,19 @@ export async function createTestCore({
       .where(eq(schema.learner.id, learnerId));
   }
 
-  /** Stands in for an Operator publishing or hiding a Curated Deck (#71). */
-  async function setDeckState(slug: string, state: DeckState) {
-    await db
-      .update(schema.deck)
-      .set({ state })
-      .where(eq(schema.deck.slug, slug));
-  }
-
   /** Stands in for scripts/set-operator.ts. */
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
   const core = createCore({ db, clock, passageWriter });
+
+  /** The actions of a new Operator account, for tests that need content set up. */
+  async function signInOperator() {
+    const email = `op-${randomUUID()}@example.com`;
+    const userId = await signUp(email);
+    await setOperator(db, email, true);
+    return core.asOperator(userId);
+  }
 
   /** Imports deck files into the test Course, as scripts/import-decks.ts does. */
   const importDecks = (...decks: ContentFile[]) =>
@@ -76,7 +75,7 @@ export async function createTestCore({
     clock,
     signUp,
     setTimezone,
-    setDeckState,
+    signInOperator,
     setOperator: setOperatorFlag,
     importDecks,
   };

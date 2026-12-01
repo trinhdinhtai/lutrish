@@ -1,6 +1,8 @@
 import { and, asc, count, eq, sql, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
+import { freeSlug, tidyTitle } from "./content-text";
+import { LEVEL_SCALES } from "./course";
 import type { Topic } from "./topic";
 import {
   normalizeTerm,
@@ -43,6 +45,25 @@ export type CuratedDeck = Omit<
 > & {
   words: LibraryWord[];
 };
+
+/**
+ * What an Operator writes for a Curated Deck: its level is a label on its
+ * Course's scale, and it may have no Topic.
+ */
+export type CuratedDeckDetails = {
+  title: string;
+  description: string;
+  level: string;
+  topicId: string | null;
+};
+
+/** Thrown when a Curated Deck's level is not on its Course's level scale. */
+export class LevelNotOnScaleError extends Error {
+  constructor(level: string, course: string) {
+    super(`"${level}" is not a level of Course "${course}"`);
+    this.name = "LevelNotOnScaleError";
+  }
+}
 
 /** Which published Curated Decks a Learner looks at: a Course's, and a level's. */
 export type CuratedDeckFilter = { course?: string; level?: string };
@@ -282,30 +303,154 @@ export function curatedDecks(deps: CoreDeps) {
 }
 
 /**
+ * `details` tidied and checked against the Course `course`, whose level
+ * scale is `levelScale`: a blank title throws BlankTitleError, a level off
+ * the scale LevelNotOnScaleError, and a missing Topic an Error.
+ */
+async function checkDetails(
+  db: Db,
+  course: { slug: string; levelScale: keyof typeof LEVEL_SCALES },
+  details: CuratedDeckDetails,
+): Promise<CuratedDeckDetails> {
+  const title = tidyTitle(details.title);
+  const levels: readonly string[] = LEVEL_SCALES[course.levelScale];
+  if (!levels.includes(details.level)) {
+    throw new LevelNotOnScaleError(details.level, course.slug);
+  }
+  if (details.topicId !== null) {
+    const [topic] = await db
+      .select({ id: schema.topic.id })
+      .from(schema.topic)
+      .where(eq(schema.topic.id, details.topicId));
+    if (!topic) throw new Error(`No Topic "${details.topicId}"`);
+  }
+  return {
+    title,
+    description: details.description.normalize("NFC").trim(),
+    level: details.level,
+    topicId: details.topicId,
+  };
+}
+
+/**
  * Curated Deck actions only an Operator may take. Reached through asOperator.
  */
 export function curatedDeckEditing(deps: CoreDeps) {
   const { db, clock } = deps;
+
+  /** The Curated Deck `slug` moved to `state`, if it is now in one of `from`. */
+  async function moveDeck(
+    slug: string,
+    from: DeckState[],
+    state: DeckState,
+  ): Promise<void> {
+    const [deck] = await db
+      .select({ id: schema.deck.id, state: schema.deck.state })
+      .from(schema.deck)
+      .where(and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)));
+    if (!deck) throw new Error(`No Curated Deck "${slug}"`);
+    if (deck.state === state) return;
+    if (!from.includes(deck.state)) {
+      throw new Error(`Curated Deck "${slug}" is ${deck.state}, not ${from.join(" or ")}`);
+    }
+    await db
+      .update(schema.deck)
+      .set({ state, updatedAt: clock.now() })
+      .where(eq(schema.deck.id, deck.id));
+  }
+
   return {
-    /** Every Curated Deck, whatever its state, with its number of Words, by title. */
-    listCuratedDecks: () => listDecks(deps),
+    /**
+     * Curated Decks whatever their state, with their number of Words, by
+     * title: every one, or those of one Course.
+     */
+    listCuratedDecks: (filter: { course?: string } = {}) =>
+      listDecks(
+        deps,
+        filter.course === undefined
+          ? undefined
+          : eq(schema.course.slug, filter.course),
+      ),
 
-    /** Gives the Curated Deck `slug` the Topic `topicId`, replacing any other. */
-    async setCuratedDeckTopic(slug: string, topicId: string): Promise<void> {
-      const [topic] = await db
-        .select({ id: schema.topic.id })
-        .from(schema.topic)
-        .where(eq(schema.topic.id, topicId));
-      if (!topic) throw new Error(`No Topic "${topicId}"`);
-
-      const updated = await db
-        .update(schema.deck)
-        .set({ topicId, updatedAt: clock.now() })
-        .where(
-          and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)),
-        )
-        .returning({ id: schema.deck.id });
-      if (updated.length === 0) throw new Error(`No Curated Deck "${slug}"`);
+    /** The Curated Deck `slug` whatever its state, or null when there is none. */
+    async getCuratedDeckSummary(slug: string): Promise<CuratedDeckSummary | null> {
+      const [deck] = await listDecks(deps, eq(schema.deck.slug, slug));
+      return deck ?? null;
     },
+
+    /**
+     * Creates a draft Curated Deck with no Words in the Course `courseSlug`,
+     * and returns its slug, made unaccented from the title and kept when the
+     * title changes. Learners do not see it until it is published.
+     */
+    async createDraftDeck(
+      courseSlug: string,
+      details: CuratedDeckDetails,
+    ): Promise<string> {
+      const [course] = await db
+        .select({
+          id: schema.course.id,
+          slug: schema.course.slug,
+          levelScale: schema.course.levelScale,
+        })
+        .from(schema.course)
+        .where(eq(schema.course.slug, courseSlug));
+      if (!course) throw new Error(`No Course "${courseSlug}"`);
+      const checked = await checkDetails(db, course, details);
+      const slug = await freeSlug(
+        db,
+        schema.deck,
+        schema.deck.slug,
+        checked.title,
+        "bo-tu",
+      );
+      const now = clock.now();
+      await db.insert(schema.deck).values({
+        kind: "curated",
+        slug,
+        courseId: course.id,
+        state: "draft",
+        ...checked,
+        createdAt: now,
+        updatedAt: now,
+      });
+      return slug;
+    },
+
+    /**
+     * Changes the title, description, level and Topic of the Curated Deck
+     * `slug`, whatever its state.
+     */
+    async editCuratedDeck(
+      slug: string,
+      details: CuratedDeckDetails,
+    ): Promise<void> {
+      const [deck] = await db
+        .select({
+          id: schema.deck.id,
+          courseSlug: schema.course.slug,
+          levelScale: schema.course.levelScale,
+        })
+        .from(schema.deck)
+        .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
+        .where(and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)));
+      if (!deck) throw new Error(`No Curated Deck "${slug}"`);
+      const checked = await checkDetails(
+        db,
+        { slug: deck.courseSlug, levelScale: deck.levelScale },
+        details,
+      );
+      await db
+        .update(schema.deck)
+        .set({ ...checked, updatedAt: clock.now() })
+        .where(eq(schema.deck.id, deck.id));
+    },
+
+    /** Publishes the draft or hidden Curated Deck `slug` for Learners. */
+    publishCuratedDeck: (slug: string) =>
+      moveDeck(slug, ["draft", "hidden"], "published"),
+
+    /** Hides the published Curated Deck `slug` from its Course. */
+    hideCuratedDeck: (slug: string) => moveDeck(slug, ["published"], "hidden"),
   };
 }

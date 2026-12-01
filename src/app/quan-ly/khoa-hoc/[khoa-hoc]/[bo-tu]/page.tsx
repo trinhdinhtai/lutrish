@@ -1,0 +1,96 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { ExternalLink } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { requireOperator } from "@/server/session";
+import { levelLabel } from "@/app/hoc/tu-vung/labels";
+import { OperatorShell } from "../../../operator-shell";
+import { DECK_STATE_LABELS } from "../../labels";
+import { DeckStateActions, EditDeckForm } from "./deck-editor";
+
+export const metadata: Metadata = {
+  title: "Bộ từ · Lutrish",
+  robots: { index: false },
+};
+
+type Props = PageProps<"/quan-ly/khoa-hoc/[khoa-hoc]/[bo-tu]">;
+
+const STATE_NOTES = {
+  draft: "Bản nháp: người học chưa thấy bộ từ này.",
+  published: "Người học thấy bộ từ này trong khoá học.",
+  hidden: "Đã ẩn: bộ từ không còn hiện trong khoá học.",
+} as const;
+
+export default function OperatorDeckPage({ params }: Props) {
+  return (
+    <Suspense
+      fallback={
+        <OperatorShell>
+          <p className="text-muted-foreground">Đang tải…</p>
+        </OperatorShell>
+      }
+    >
+      <DeckEditor params={params} />
+    </Suspense>
+  );
+}
+
+async function DeckEditor({ params }: { params: Props["params"] }) {
+  const operator = await requireOperator();
+  const { "khoa-hoc": courseSlug, "bo-tu": slug } = await params;
+  const [course, deck, topics] = await Promise.all([
+    operator.getCourse(courseSlug),
+    operator.getCuratedDeckSummary(slug),
+    operator.listTopics(),
+  ]);
+  if (!course || !deck || deck.course.slug !== course.slug) notFound();
+
+  return (
+    <OperatorShell
+      back={{ href: `/quan-ly/khoa-hoc/${course.slug}`, label: course.title }}
+    >
+      <section className="flex flex-col gap-2">
+        <div className="flex flex-wrap items-center gap-3">
+          <h1 className="text-2xl font-semibold tracking-tight">{deck.title}</h1>
+          <Badge variant={deck.state === "published" ? "secondary" : "outline"}>
+            {DECK_STATE_LABELS[deck.state]}
+          </Badge>
+        </div>
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-muted-foreground">
+          <span>{STATE_NOTES[deck.state]}</span>
+          {deck.state === "published" && (
+            <Link
+              href={`/hoc/tu-vung/${course.slug}/${deck.slug}`}
+              className="inline-flex items-center gap-1 underline-offset-4 hover:text-foreground hover:underline"
+            >
+              Xem như người học
+              <ExternalLink aria-hidden className="size-3.5" />
+            </Link>
+          )}
+        </p>
+      </section>
+      <EditDeckForm
+        slug={deck.slug}
+        deck={{
+          title: deck.title,
+          description: deck.description,
+          level: deck.level,
+          topicId: deck.topic?.id ?? null,
+        }}
+        levels={course.levels.map((level) => ({
+          value: level,
+          label: levelLabel(course.levelScale, level),
+        }))}
+        topics={topics}
+      />
+      <section className="flex flex-col gap-3 border-t border-foreground/10 pt-6">
+        <h2 className="text-lg font-semibold tracking-tight">
+          <span className="tabular-nums">{deck.wordCount}</span> từ trong bộ
+        </h2>
+        <DeckStateActions slug={deck.slug} state={deck.state} wordCount={deck.wordCount} />
+      </section>
+    </OperatorShell>
+  );
+}
