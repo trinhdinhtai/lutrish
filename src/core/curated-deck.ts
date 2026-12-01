@@ -44,6 +44,9 @@ export type CuratedDeck = Omit<
   words: LibraryWord[];
 };
 
+/** Which published Curated Decks a Learner looks at: a Course's, and a level's. */
+export type CuratedDeckFilter = { course?: string; level?: string };
+
 type Files = ContentFile[];
 
 /** Curated Decks matching `where`, with their number of Words, by title. */
@@ -183,9 +186,23 @@ export function curatedDecks(deps: CoreDeps) {
       return summary;
     },
 
-    /** Published Curated Decks with their number of Words, by title. */
-    listCuratedDecks: () =>
-      listDecks(deps, eq(schema.deck.state, "published")),
+    /**
+     * Published Curated Decks with their number of Words, by title: every
+     * one, or those of one Course, and of one level on its scale.
+     */
+    listCuratedDecks: (filter: CuratedDeckFilter = {}) =>
+      listDecks(
+        deps,
+        and(
+          eq(schema.deck.state, "published"),
+          filter.course === undefined
+            ? undefined
+            : eq(schema.course.slug, filter.course),
+          filter.level === undefined
+            ? undefined
+            : eq(schema.deck.level, filter.level),
+        ),
+      ),
 
     /** A published Curated Deck with its Words, in Deck order. */
     async getCuratedDeck(slug: string): Promise<CuratedDeck | null> {
