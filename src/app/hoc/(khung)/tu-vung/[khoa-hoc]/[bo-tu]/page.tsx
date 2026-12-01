@@ -1,0 +1,114 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { ChevronLeft, CircleCheck } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { buttonVariants } from "@/components/ui/button";
+import { Progress, ProgressLabel } from "@/components/ui/progress";
+import { core } from "@/server/core";
+import { requireLearner } from "@/server/session";
+import { levelLabel, partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
+
+type Props = PageProps<"/hoc/tu-vung/[khoa-hoc]/[bo-tu]">;
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { "khoa-hoc": courseSlug, "bo-tu": deckSlug } = await params;
+  const deck = await core.getCuratedDeck(deckSlug);
+  const title = deck?.course.slug === courseSlug ? deck.title : "Bộ từ";
+  return { title: `${title} · Lutrish` };
+}
+
+export default function DeckPage({ params }: Props) {
+  return (
+    <div className="flex w-full max-w-3xl flex-col gap-6">
+      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+        <DeckWords params={params} />
+      </Suspense>
+    </div>
+  );
+}
+
+async function DeckWords({ params }: { params: Props["params"] }) {
+  const { learner } = await requireLearner();
+  const { "khoa-hoc": courseSlug, "bo-tu": deckSlug } = await params;
+  const [course, deck, learnedIds] = await Promise.all([
+    core.getCourse(courseSlug),
+    core.getCuratedDeck(deckSlug),
+    core.learnedWordIds(learner.id, deckSlug),
+  ]);
+  if (!course || !deck || deck.course.slug !== course.slug) notFound();
+
+  const learned = new Set(learnedIds);
+  const total = deck.words.length;
+
+  return (
+    <>
+      <Link
+        href={`/hoc/tu-vung/${course.slug}`}
+        className={buttonVariants({
+          variant: "link",
+          className: "h-auto self-start px-0 text-muted-foreground",
+        })}
+      >
+        <ChevronLeft aria-hidden />
+        {course.title}
+      </Link>
+
+      <header className="flex flex-col gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <h1 className="text-2xl font-semibold tracking-tight">{deck.title}</h1>
+          <Badge variant="secondary">{levelLabel(course.levelScale, deck.level)}</Badge>
+        </div>
+        <p className="text-muted-foreground">{deck.description}</p>
+      </header>
+
+      <Progress
+        value={learned.size}
+        max={Math.max(total, 1)}
+        aria-valuetext={`${learned.size}/${total} từ đã học`}
+      >
+        <ProgressLabel>Đã học</ProgressLabel>
+        <span className="ml-auto text-sm text-muted-foreground tabular-nums">
+          {learned.size}/{total} từ
+        </span>
+      </Progress>
+
+      {total === 0 ? (
+        <p className="text-muted-foreground">Bộ từ này chưa có từ nào.</p>
+      ) : (
+        <ol className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
+          {deck.words.map((word) => {
+            const isLearned = learned.has(word.id);
+            return (
+              <li key={word.id} className="flex items-start gap-4 px-5 py-4">
+                <div className="flex min-w-0 flex-1 flex-col gap-1">
+                  <p className="flex flex-wrap items-baseline gap-x-2">
+                    <span lang="en" className="font-medium break-words">
+                      {word.term}
+                    </span>
+                    <span className="text-sm text-muted-foreground italic">
+                      {partOfSpeechLabel(word.partOfSpeech)}
+                    </span>
+                  </p>
+                  <p className="text-sm text-muted-foreground">
+                    Anh <span lang="en">{word.ipaUk}</span>
+                    <span aria-hidden> · </span>
+                    Mỹ <span lang="en">{word.ipaUs}</span>
+                  </p>
+                  <p>{word.meaning}</p>
+                </div>
+                {isLearned && (
+                  <Badge variant="outline" className="mt-0.5 text-primary">
+                    <CircleCheck aria-hidden />
+                    Đã học
+                  </Badge>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      )}
+    </>
+  );
+}
