@@ -80,4 +80,72 @@ describe("Course", () => {
       expect(await core.getCuratedDeck("email")).toBeNull();
     });
   });
+
+  describe("Words learned in a Curated Deck", () => {
+    async function setup() {
+      const test = await createTestCore({ now });
+      await test.importDecks(
+        deckFile("hop-hanh", ["agenda", "minutes"]),
+        deckFile("cong-so", ["office", "agenda", "desk"]),
+      );
+      const signIn = async (email: string) =>
+        test.core.ensureLearner(await test.signUp(email));
+
+      /** Gives the Learner Cards for the first `count` Words of `deck`. */
+      async function learn(learnerId: string, deck: string, count: number) {
+        await test.core.enroll(learnerId, deck);
+        for (let i = 0; i < count; i++) {
+          const { next } = await test.core.dailyReview(learnerId);
+          await test.core.rate(learnerId, next!.wordId, "good");
+        }
+      }
+
+      /** The terms of `deck` the Learner has Cards for, in Deck order. */
+      async function learnedTerms(learnerId: string, deck: string) {
+        const learned = new Set(await test.core.learnedWordIds(learnerId, deck));
+        const { words } = (await test.core.getCuratedDeck(deck))!;
+        return words.filter((w) => learned.has(w.id)).map((w) => w.term);
+      }
+
+      return { ...test, signIn, learn, learnedTerms };
+    }
+
+    it("are the Words the Learner has Cards for", async () => {
+      const { signIn, learn, learnedTerms } = await setup();
+      const lan = await signIn("lan@example.com");
+
+      await learn(lan.id, "cong-so", 2);
+
+      expect(await learnedTerms(lan.id, "cong-so")).toEqual(["office", "agenda"]);
+    });
+
+    it("include a Word learned through another Deck", async () => {
+      const { signIn, learn, learnedTerms } = await setup();
+      const lan = await signIn("lan@example.com");
+
+      await learn(lan.id, "hop-hanh", 1);
+
+      expect(await learnedTerms(lan.id, "cong-so")).toEqual(["agenda"]);
+    });
+
+    it("count only the Learner's own Cards", async () => {
+      const { signIn, learn, learnedTerms } = await setup();
+      const lan = await signIn("lan@example.com");
+      const minh = await signIn("minh@example.com");
+
+      await learn(lan.id, "cong-so", 3);
+
+      expect(await learnedTerms(minh.id, "cong-so")).toEqual([]);
+    });
+
+    it("are none in a Deck that is not published", async () => {
+      const { core, signIn, learn, setDeckState } = await setup();
+      const lan = await signIn("lan@example.com");
+      await learn(lan.id, "cong-so", 2);
+
+      await setDeckState("cong-so", "hidden");
+
+      expect(await core.learnedWordIds(lan.id, "cong-so")).toEqual([]);
+    });
+  });
 });

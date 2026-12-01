@@ -204,6 +204,33 @@ export function curatedDecks(deps: CoreDeps) {
         ),
       ),
 
+    /**
+     * The ids of the Words of the published Curated Deck `slug` that the
+     * Learner has Cards for, learned through this Deck or another one.
+     */
+    async learnedWordIds(learnerId: string, slug: string): Promise<string[]> {
+      const rows = await db
+        .select({ wordId: schema.card.wordId })
+        .from(schema.deck)
+        .innerJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
+        .innerJoin(
+          schema.card,
+          and(
+            eq(schema.card.wordId, schema.deckWord.wordId),
+            eq(schema.card.learnerId, learnerId),
+          ),
+        )
+        .where(
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, slug),
+            eq(schema.deck.state, "published"),
+          ),
+        )
+        .orderBy(asc(schema.deckWord.position));
+      return rows.map((r) => r.wordId);
+    },
+
     /** A published Curated Deck with its Words, in Deck order. */
     async getCuratedDeck(slug: string): Promise<CuratedDeck | null> {
       const [deck] = await db
