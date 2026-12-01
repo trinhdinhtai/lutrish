@@ -46,15 +46,15 @@ Mỗi Course là một file JSON trong `content/courses/` (mẫu: `toeic.json`):
 - `ielts`: `4.0-4.5`, `5.0-5.5`, `6.0-6.5`, `7.0-7.5`, `8.0-9.0`
 - `toeic`: `10-215`, `220-465`, `470-725`, `730-855`, `860-990`
 
-Mỗi Curated Deck là một file JSON trong `content/decks/` (mẫu: `hop-hanh.json`), nằm trong một Course (`course` là `slug` của Course, có trong `content/courses/` hoặc đã có trong database) với một nhãn trình độ `level` theo thang của Course đó:
+Mỗi Curated Deck là một file JSON trong `content/decks/`, nằm trong một Course (`course` là `slug` của Course, có trong `content/courses/` hoặc đã có trong database) với một nhãn trình độ `level` theo thang của Course đó:
 
 ```json
 {
-  "slug": "hop-hanh",
+  "slug": "cong-so",
   "course": "toeic",
   "level": "470-725",
-  "title": "Họp hành",
-  "description": "Từ vựng để tham gia và điều phối các cuộc họp công việc.",
+  "title": "Công sở",
+  "description": "Từ vựng dùng hằng ngày ở văn phòng.",
   "words": [
     {
       "term": "agenda",
