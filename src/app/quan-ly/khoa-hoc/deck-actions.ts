@@ -82,3 +82,12 @@ export async function hideDeckAction(slug: string): Promise<void> {
   await operator.hideCuratedDeck(slug);
   refresh();
 }
+
+export async function deleteDraftDeckAction(
+  courseSlug: string,
+  slug: string,
+): Promise<void> {
+  const operator = await requireOperator();
+  await operator.deleteDraftDeck(slug);
+  redirect(`/quan-ly/khoa-hoc/${courseSlug}`);
+}

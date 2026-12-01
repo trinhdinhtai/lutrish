@@ -8,7 +8,11 @@ import { requireOperator } from "@/server/session";
 import { levelLabel } from "@/app/hoc/tu-vung/labels";
 import { OperatorShell } from "../../../operator-shell";
 import { DECK_STATE_LABELS } from "../../labels";
-import { DeckStateActions, EditDeckForm } from "./deck-editor";
+import {
+  DeckStateActions,
+  DeleteDraftDeckButton,
+  EditDeckForm,
+} from "./deck-editor";
 
 export const metadata: Metadata = {
   title: "Bộ từ · Lutrish",
@@ -89,7 +93,12 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
         <h2 className="text-lg font-semibold tracking-tight">
           <span className="tabular-nums">{deck.wordCount}</span> từ trong bộ
         </h2>
-        <DeckStateActions slug={deck.slug} state={deck.state} wordCount={deck.wordCount} />
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <DeckStateActions slug={deck.slug} state={deck.state} wordCount={deck.wordCount} />
+          {deck.state === "draft" && (
+            <DeleteDraftDeckButton courseSlug={course.slug} slug={deck.slug} />
+          )}
+        </div>
       </section>
     </OperatorShell>
   );

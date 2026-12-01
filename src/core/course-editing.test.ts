@@ -143,6 +143,7 @@ describe("Operator editing Curated Decks", () => {
       "editCuratedDeck",
       "publishCuratedDeck",
       "hideCuratedDeck",
+      "deleteDraftDeck",
     ]) {
       expect(core).not.toHaveProperty(action);
     }
@@ -283,5 +284,41 @@ describe("Operator editing Curated Decks", () => {
     await expect(operator.hideCuratedDeck(slug)).rejects.toThrow(
       `Curated Deck "${slug}" is draft`,
     );
+  });
+
+  it("deletes a draft Deck and leaves other Decks as they are", async () => {
+    const { operator, importDecks } = await withCourse();
+    await importDecks(deckFile("hop-hanh", ["agenda"]));
+    const slug = await operator.createDraftDeck("toeic", details);
+
+    await operator.deleteDraftDeck(slug);
+
+    expect(await operator.getCuratedDeckSummary(slug)).toBeNull();
+    expect(await operator.listCuratedDecks()).toEqual([
+      expect.objectContaining({ slug: "hop-hanh", wordCount: 1 }),
+    ]);
+  });
+
+  it("does not delete a Deck that was published", async () => {
+    const { operator } = await withCourse();
+    const slug = await operator.createDraftDeck("toeic", details);
+    await operator.publishCuratedDeck(slug);
+
+    await expect(operator.deleteDraftDeck(slug)).rejects.toThrow(
+      `Curated Deck "${slug}" is published, not draft`,
+    );
+    await operator.hideCuratedDeck(slug);
+    await expect(operator.deleteDraftDeck(slug)).rejects.toThrow(
+      `Curated Deck "${slug}" is hidden, not draft`,
+    );
+    expect(await operator.getCuratedDeckSummary(slug)).not.toBeNull();
+  });
+
+  it("does nothing when the draft Deck is already deleted", async () => {
+    const { operator } = await withCourse();
+    const slug = await operator.createDraftDeck("toeic", details);
+    await operator.deleteDraftDeck(slug);
+
+    await expect(operator.deleteDraftDeck(slug)).resolves.toBeUndefined();
   });
 });
