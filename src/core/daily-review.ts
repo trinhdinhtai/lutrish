@@ -1,7 +1,8 @@
-import { and, asc, eq, exists, gte, isNull, lt, max, notExists } from "drizzle-orm";
+import { and, asc, eq, gte, isNull, lt, max, notExists } from "drizzle-orm";
 import { DefaultScheduler, Rating as FsrsRating } from "ts-fsrs";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
+import { cardInActiveEnrollment } from "./enrollment";
 import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
 
@@ -155,29 +156,6 @@ function reviewItem(
       exampleTranslation: row.exampleTranslation,
     },
   };
-}
-
-/**
- * Whether the Learner's Card for a Word is in play: some Deck listing the
- * Word is one they are enrolled in, and that Enrollment is not paused.
- */
-export function cardInActiveEnrollment(q: Db, learnerId: string) {
-  return exists(
-    q
-      .select()
-      .from(schema.deckWord)
-      .innerJoin(
-        schema.enrollment,
-        eq(schema.enrollment.deckId, schema.deckWord.deckId),
-      )
-      .where(
-        and(
-          eq(schema.deckWord.wordId, schema.card.wordId),
-          eq(schema.enrollment.learnerId, learnerId),
-          isNull(schema.enrollment.pausedAt),
-        ),
-      ),
-  );
 }
 
 /**

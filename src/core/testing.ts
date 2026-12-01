@@ -5,6 +5,7 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Clock } from ".";
+import type { ContentFile } from "./curated-deck-file";
 import { setOperator } from "./operator";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 
@@ -85,7 +86,7 @@ export function wordInput(term: string, overrides: Record<string, string> = {}) 
   };
 }
 
-export type ContentFile = { source: string; content: unknown };
+export type { ContentFile };
 
 /** A course file; by default the TOEIC Course test Decks go in. */
 export function courseFile(

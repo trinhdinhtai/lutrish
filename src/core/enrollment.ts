@@ -1,15 +1,38 @@
-import { and, asc, count, eq } from "drizzle-orm";
+import { and, asc, count, eq, exists, isNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 
 /** A Learner's Enrollment in a Deck, with how far they have got through it. */
 export type EnrollmentSummary = {
   deckSlug: string;
   paused: boolean;
-  /** Words of the Deck that became the Learner's Cards. */
+  /** Words of the Deck that are the Learner's Cards. */
   introducedWordCount: number;
   wordCount: number;
 };
+
+/**
+ * Whether the Learner's Card for a Word is in play: some Deck listing the
+ * Word is one they are enrolled in, and that Enrollment is not paused.
+ */
+export function cardInActiveEnrollment(q: Db, learnerId: string) {
+  return exists(
+    q
+      .select()
+      .from(schema.deckWord)
+      .innerJoin(
+        schema.enrollment,
+        eq(schema.enrollment.deckId, schema.deckWord.deckId),
+      )
+      .where(
+        and(
+          eq(schema.deckWord.wordId, schema.card.wordId),
+          eq(schema.enrollment.learnerId, learnerId),
+          isNull(schema.enrollment.pausedAt),
+        ),
+      ),
+  );
+}
 
 export function enrollments({ db, clock }: CoreDeps) {
   /** Sets when the Learner's Enrollment in a Curated Deck was paused. */

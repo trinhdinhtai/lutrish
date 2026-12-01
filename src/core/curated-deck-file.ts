@@ -16,10 +16,10 @@ export type CuratedDeckFile = {
   level: string;
   title: string;
   description: string;
-  words: CuratedWordInput[];
+  words: LibraryWordInput[];
 };
 
-export type CuratedWordInput = {
+export type LibraryWordInput = {
   term: string;
   partOfSpeech: string;
   meaning: string;
@@ -84,7 +84,10 @@ function isText(value: unknown) {
   return typeof value === "string" && value.trim() !== "";
 }
 
-type Files = { source: string; content: unknown }[];
+/** A course or deck file: where it came from and its parsed JSON. */
+export type ContentFile = { source: string; content: unknown };
+
+type Files = ContentFile[];
 
 /**
  * Checks course and deck files and returns them typed, or throws a

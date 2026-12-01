@@ -1,11 +1,8 @@
 import { and, count, eq, gte, lt } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
-import {
-  cardInActiveEnrollment,
-  dueCountToday,
-  getLearner,
-} from "./daily-review";
+import { dueCountToday, getLearner } from "./daily-review";
+import { cardInActiveEnrollment } from "./enrollment";
 import { streakOf } from "./studied-day";
 import { addDays, localDate, startOfLocalDate } from "./time";
 

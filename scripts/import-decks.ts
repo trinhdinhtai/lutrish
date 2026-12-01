@@ -10,10 +10,12 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
-import { createCore, CuratedDeckValidationError } from "@/core";
+import {
+  createCore,
+  CuratedDeckValidationError,
+  type ContentFile,
+} from "@/core";
 import * as schema from "@/db/schema";
-
-type Files = { source: string; content: unknown }[];
 
 /** The JSON files of content/`folder`, adding any that do not parse to `problems`. */
 async function readContentFiles(folder: string, problems: string[]) {
@@ -21,7 +23,7 @@ async function readContentFiles(folder: string, problems: string[]) {
   const names = (await readdir(dir))
     .filter((name) => name.endsWith(".json"))
     .sort();
-  const files: Files = [];
+  const files: ContentFile[] = [];
   for (const name of names) {
     const source = `content/${folder}/${name}`;
     try {
@@ -36,8 +38,8 @@ async function readContentFiles(folder: string, problems: string[]) {
   return files;
 }
 
-/** "2 created, 1 skipped (already exist: a)" */
-function created({ created, skipped }: { created: number; skipped: string[] }) {
+/** Describes what an import did, e.g. "2 created, 1 skipped (already exist: a)". */
+function describeImported({ created, skipped }: { created: number; skipped: string[] }) {
   const which = skipped.length ? ` (already exist: ${skipped.join(", ")})` : "";
   return `${created} created, ${skipped.length} skipped${which}`;
 }
@@ -60,8 +62,8 @@ async function main() {
     const { courses, decks, words } = await core.importContent(files);
     console.log(
       `Imported ${files.courses.length} course file(s) and ${files.decks.length} deck file(s).\n` +
-        `  Courses: ${created(courses)}\n` +
-        `  Decks: ${created(decks)}\n` +
+        `  Courses: ${describeImported(courses)}\n` +
+        `  Decks: ${describeImported(decks)}\n` +
         `  Words: ${words.created} created, ${words.reused} reused from the Word Library`,
     );
   } finally {

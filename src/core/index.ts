@@ -63,6 +63,7 @@ export function createCore(deps: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
+export type { ContentFile } from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
 export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
@@ -127,7 +128,7 @@ export type { Course, LevelScale } from "./course";
 export type {
   CuratedDeck,
   CuratedDeckSummary,
-  CuratedWord,
+  LibraryWord,
   DeckState,
   ImportSummary,
 } from "./curated-deck";

@@ -5,12 +5,13 @@ import type { Topic } from "./topic";
 import {
   normalizeTerm,
   parseContentFiles,
-  type CuratedWordInput,
+  type ContentFile,
+  type LibraryWordInput,
 } from "./curated-deck-file";
 
-export type CuratedWord = CuratedWordInput & { id: string };
+export type LibraryWord = LibraryWordInput & { id: string };
 
-/** Nháp, đã đăng or ẩn: Learners only see published Decks. */
+/** Draft, published or hidden: Learners only see published Decks. */
 export type DeckState = (typeof schema.deck.state.enumValues)[number];
 
 export type CuratedDeckSummary = {
@@ -40,10 +41,10 @@ export type CuratedDeck = Omit<
   CuratedDeckSummary,
   "wordCount" | "topic" | "state"
 > & {
-  words: CuratedWord[];
+  words: LibraryWord[];
 };
 
-type Files = { source: string; content: unknown }[];
+type Files = ContentFile[];
 
 /** Curated Decks matching `where`, with their number of Words, by title. */
 async function listDecks(
