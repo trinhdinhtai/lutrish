@@ -1,0 +1,279 @@
+{
+  "slug": "toeic-nen-tang",
+  "course": "toeic",
+  "level": "120-224",
+  "title": "Nền tảng: văn phòng, mua sắm, đi lại",
+  "description": "Những từ cơ bản nhất hay gặp trong đề TOEIC: nơi làm việc, mua bán và đi lại.",
+  "words": [
+    {
+      "term": "office",
+      "partOfSpeech": "n",
+      "meaning": "văn phòng",
+      "ipaUk": "/ˈɒfɪs/",
+      "ipaUs": "/ˈɑːfɪs/",
+      "example": "Our office is on the third floor.",
+      "exampleTranslation": "Văn phòng của chúng tôi ở tầng ba."
+    },
+    {
+      "term": "desk",
+      "partOfSpeech": "n",
+      "meaning": "bàn làm việc",
+      "ipaUk": "/desk/",
+      "ipaUs": "/desk/",
+      "example": "There is a computer on her desk.",
+      "exampleTranslation": "Có một chiếc máy tính trên bàn làm việc của cô ấy."
+    },
+    {
+      "term": "chair",
+      "partOfSpeech": "n",
+      "meaning": "ghế",
+      "ipaUk": "/tʃeə(r)/",
+      "ipaUs": "/tʃer/",
+      "example": "Please take a chair and wait here.",
+      "exampleTranslation": "Mời anh lấy ghế ngồi và đợi ở đây."
+    },
+    {
+      "term": "computer",
+      "partOfSpeech": "n",
+      "meaning": "máy tính",
+      "ipaUk": "/kəmˈpjuːtə(r)/",
+      "ipaUs": "/kəmˈpjuːtər/",
+      "example": "I use a computer at work every day.",
+      "exampleTranslation": "Tôi dùng máy tính ở chỗ làm mỗi ngày."
+    },
+    {
+      "term": "phone",
+      "partOfSpeech": "n",
+      "meaning": "điện thoại",
+      "ipaUk": "/fəʊn/",
+      "ipaUs": "/foʊn/",
+      "example": "The phone on my desk is ringing.",
+      "exampleTranslation": "Điện thoại trên bàn tôi đang reo."
+    },
+    {
+      "term": "job",
+      "partOfSpeech": "n",
+      "meaning": "công việc, việc làm",
+      "ipaUk": "/dʒɒb/",
+      "ipaUs": "/dʒɑːb/",
+      "example": "She has a new job at a bank.",
+      "exampleTranslation": "Cô ấy có công việc mới ở một ngân hàng."
+    },
+    {
+      "term": "company",
+      "partOfSpeech": "n",
+      "meaning": "công ty",
+      "ipaUk": "/ˈkʌmpəni/",
+      "ipaUs": "/ˈkʌmpəni/",
+      "example": "He works for a small company in Da Nang.",
+      "exampleTranslation": "Anh ấy làm cho một công ty nhỏ ở Đà Nẵng."
+    },
+    {
+      "term": "customer",
+      "partOfSpeech": "n",
+      "meaning": "khách hàng",
+      "ipaUk": "/ˈkʌstəmə(r)/",
+      "ipaUs": "/ˈkʌstəmər/",
+      "example": "The customer wants to see the manager.",
+      "exampleTranslation": "Khách hàng muốn gặp quản lý."
+    },
+    {
+      "term": "price",
+      "partOfSpeech": "n",
+      "meaning": "giá",
+      "ipaUk": "/praɪs/",
+      "ipaUs": "/praɪs/",
+      "example": "What is the price of this bag?",
+      "exampleTranslation": "Chiếc túi này giá bao nhiêu?"
+    },
+    {
+      "term": "bank",
+      "partOfSpeech": "n",
+      "meaning": "ngân hàng",
+      "ipaUk": "/bæŋk/",
+      "ipaUs": "/bæŋk/",
+      "example": "The bank opens at eight o'clock.",
+      "exampleTranslation": "Ngân hàng mở cửa lúc tám giờ."
+    },
+    {
+      "term": "store",
+      "partOfSpeech": "n",
+      "meaning": "cửa hàng",
+      "ipaUk": "/stɔː(r)/",
+      "ipaUs": "/stɔːr/",
+      "example": "The store is next to the station.",
+      "exampleTranslation": "Cửa hàng ở cạnh nhà ga."
+    },
+    {
+      "term": "restaurant",
+      "partOfSpeech": "n",
+      "meaning": "nhà hàng",
+      "ipaUk": "/ˈrestrɒnt/",
+      "ipaUs": "/ˈrestərɑːnt/",
+      "example": "We have lunch at a restaurant near the office.",
+      "exampleTranslation": "Chúng tôi ăn trưa ở một nhà hàng gần văn phòng."
+    },
+    {
+      "term": "hotel",
+      "partOfSpeech": "n",
+      "meaning": "khách sạn",
+      "ipaUk": "/həʊˈtel/",
+      "ipaUs": "/hoʊˈtel/",
+      "example": "My hotel is close to the airport.",
+      "exampleTranslation": "Khách sạn của tôi gần sân bay."
+    },
+    {
+      "term": "ticket",
+      "partOfSpeech": "n",
+      "meaning": "vé",
+      "ipaUk": "/ˈtɪkɪt/",
+      "ipaUs": "/ˈtɪkɪt/",
+      "example": "I need two tickets to Hanoi.",
+      "exampleTranslation": "Tôi cần hai vé đi Hà Nội."
+    },
+    {
+      "term": "train",
+      "partOfSpeech": "n",
+      "meaning": "tàu hoả",
+      "ipaUk": "/treɪn/",
+      "ipaUs": "/treɪn/",
+      "example": "The train leaves at nine.",
+      "exampleTranslation": "Tàu khởi hành lúc chín giờ."
+    },
+    {
+      "term": "bus",
+      "partOfSpeech": "n",
+      "meaning": "xe buýt",
+      "ipaUk": "/bʌs/",
+      "ipaUs": "/bʌs/",
+      "example": "I take the bus to work.",
+      "exampleTranslation": "Tôi đi xe buýt đến chỗ làm."
+    },
+    {
+      "term": "station",
+      "partOfSpeech": "n",
+      "meaning": "nhà ga, bến",
+      "ipaUk": "/ˈsteɪʃn/",
+      "ipaUs": "/ˈsteɪʃn/",
+      "example": "Let's meet at the train station.",
+      "exampleTranslation": "Hẹn gặp nhau ở ga tàu nhé."
+    },
+    {
+      "term": "flight",
+      "partOfSpeech": "n",
+      "meaning": "chuyến bay",
+      "ipaUk": "/flaɪt/",
+      "ipaUs": "/flaɪt/",
+      "example": "My flight is at six in the morning.",
+      "exampleTranslation": "Chuyến bay của tôi lúc sáu giờ sáng."
+    },
+    {
+      "term": "seat",
+      "partOfSpeech": "n",
+      "meaning": "chỗ ngồi",
+      "ipaUk": "/siːt/",
+      "ipaUs": "/siːt/",
+      "example": "Is this seat free?",
+      "exampleTranslation": "Chỗ ngồi này còn trống không?"
+    },
+    {
+      "term": "bag",
+      "partOfSpeech": "n",
+      "meaning": "túi, cặp",
+      "ipaUk": "/bæɡ/",
+      "ipaUs": "/bæɡ/",
+      "example": "She puts her bag under the desk.",
+      "exampleTranslation": "Cô ấy để túi dưới bàn làm việc."
+    },
+    {
+      "term": "key",
+      "partOfSpeech": "n",
+      "meaning": "chìa khoá",
+      "ipaUk": "/kiː/",
+      "ipaUs": "/kiː/",
+      "example": "I can't find the key to the meeting room.",
+      "exampleTranslation": "Tôi không tìm thấy chìa khoá phòng họp."
+    },
+    {
+      "term": "address",
+      "partOfSpeech": "n",
+      "meaning": "địa chỉ",
+      "ipaUk": "/əˈdres/",
+      "ipaUs": "/ˈædres/",
+      "example": "Please write your address on this form.",
+      "exampleTranslation": "Vui lòng ghi địa chỉ của bạn vào mẫu này."
+    },
+    {
+      "term": "afternoon",
+      "partOfSpeech": "n",
+      "meaning": "buổi chiều",
+      "ipaUk": "/ˌɑːftəˈnuːn/",
+      "ipaUs": "/ˌæftərˈnuːn/",
+      "example": "The meeting is on Monday afternoon.",
+      "exampleTranslation": "Cuộc họp vào chiều thứ Hai."
+    },
+    {
+      "term": "arrive",
+      "partOfSpeech": "v",
+      "meaning": "đến nơi",
+      "ipaUk": "/əˈraɪv/",
+      "ipaUs": "/əˈraɪv/",
+      "example": "The bus arrives at ten.",
+      "exampleTranslation": "Xe buýt đến lúc mười giờ."
+    },
+    {
+      "term": "leave",
+      "partOfSpeech": "v",
+      "meaning": "rời đi, rời khỏi",
+      "ipaUk": "/liːv/",
+      "ipaUs": "/liːv/",
+      "example": "I leave the office at five every day.",
+      "exampleTranslation": "Tôi rời văn phòng lúc năm giờ mỗi ngày."
+    },
+    {
+      "term": "wait",
+      "partOfSpeech": "v",
+      "meaning": "đợi, chờ",
+      "ipaUk": "/weɪt/",
+      "ipaUs": "/weɪt/",
+      "example": "Please wait here for a moment.",
+      "exampleTranslation": "Vui lòng đợi ở đây một lát."
+    },
+    {
+      "term": "buy",
+      "partOfSpeech": "v",
+      "meaning": "mua",
+      "ipaUk": "/baɪ/",
+      "ipaUs": "/baɪ/",
+      "example": "I want to buy a new phone.",
+      "exampleTranslation": "Tôi muốn mua một chiếc điện thoại mới."
+    },
+    {
+      "term": "pay",
+      "partOfSpeech": "v",
+      "meaning": "trả tiền, thanh toán",
+      "ipaUk": "/peɪ/",
+      "ipaUs": "/peɪ/",
+      "example": "Can I pay by card?",
+      "exampleTranslation": "Tôi có thể thanh toán bằng thẻ không?"
+    },
+    {
+      "term": "send",
+      "partOfSpeech": "v",
+      "meaning": "gửi",
+      "ipaUk": "/send/",
+      "ipaUs": "/send/",
+      "example": "I will send you the file today.",
+      "exampleTranslation": "Hôm nay tôi sẽ gửi bạn tệp đó."
+    },
+    {
+      "term": "busy",
+      "partOfSpeech": "adj",
+      "meaning": "bận",
+      "ipaUk": "/ˈbɪzi/",
+      "ipaUs": "/ˈbɪzi/",
+      "example": "The manager is busy right now.",
+      "exampleTranslation": "Quản lý đang bận."
+    }
+  ]
+}

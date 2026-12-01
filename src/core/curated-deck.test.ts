@@ -230,7 +230,7 @@ describe("Curated Deck import", () => {
     });
   });
 
-  it("imports the content folder: the TOEIC Course, with no Deck yet", async () => {
+  it("imports the content folder: the TOEIC Course and its Decks", async () => {
     const { core } = await createTestCore({ now });
 
     await core.importContent({
@@ -241,7 +241,20 @@ describe("Curated Deck import", () => {
     expect(await core.listCourses()).toEqual([
       expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
     ]);
-    expect(await core.listCuratedDecks()).toEqual([]);
+    expect(await core.listCuratedDecks()).toEqual([
+      expect.objectContaining({
+        slug: "cong-so",
+        course: { slug: "toeic", title: "TOEIC" },
+        level: "225-549",
+        wordCount: 30,
+      }),
+      expect.objectContaining({
+        slug: "toeic-nen-tang",
+        course: { slug: "toeic", title: "TOEIC" },
+        level: "120-224",
+        wordCount: 30,
+      }),
+    ]);
   });
 
   describe("validation", () => {
