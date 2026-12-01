@@ -1,36 +1,12 @@
 import { describe, expect, it } from "vitest";
 import type { Rating } from ".";
-import { createTestCore } from "./testing";
+import { createTestCore, deckFile as deck } from "./testing";
 
 // Learners default to Asia/Ho_Chi_Minh (UTC+7): their day starts at 17:00 UTC.
 const morning = new Date("2026-11-30T01:00:00Z"); // 08:00 in Hà Nội
 
 function minutesLater(date: Date, minutes: number) {
   return new Date(date.getTime() + minutes * 60_000);
-}
-
-function word(term: string) {
-  return {
-    key: term,
-    term,
-    partOfSpeech: "n",
-    meaning: `nghĩa của ${term}`,
-    ipa: `/${term}/`,
-    example: `This is the ${term}.`,
-    exampleTranslation: `Đây là ${term}.`,
-  };
-}
-
-function deck(slug: string, terms: string[]) {
-  return {
-    source: `${slug}.json`,
-    content: {
-      slug,
-      title: slug,
-      description: `Bộ từ ${slug}.`,
-      words: terms.map(word),
-    },
-  };
 }
 
 /** `count` terms named `${prefix}1`, `${prefix}2`, … */
@@ -40,7 +16,7 @@ function terms(prefix: string, count: number) {
 
 async function setup(decks = [deck("hop-hanh", terms("meeting", 3))]) {
   const test = await createTestCore({ now: morning });
-  await test.core.importCuratedDecks(decks);
+  await test.importDecks(...decks);
   const learner = await test.core.ensureLearner(
     await test.signUp("lan@example.com"),
   );
@@ -78,7 +54,8 @@ describe("Daily Review", () => {
           term: "meeting1",
           partOfSpeech: "n",
           meaning: "nghĩa của meeting1",
-          ipa: "/meeting1/",
+          ipaUk: "/meeting1/",
+          ipaUs: "/meeting1-us/",
           example: "This is the meeting1.",
           exampleTranslation: "Đây là meeting1.",
         },
@@ -340,34 +317,38 @@ describe("Daily Review", () => {
       await expect(core.rate(learner.id, eleventh.id, "easy")).rejects.toThrow();
     });
 
-    it("leave out retired Words", async () => {
+    it("are not offered again when the Learner learned them in another Deck", async () => {
       const { core, learner, rateNext } = await setup([
-        deck("hop-hanh", ["agenda", "minutes", "deadline"]),
+        deck("hop-hanh", ["agenda", "meeting"]),
+        deck("cong-so", ["meeting", "office"]),
       ]);
       await core.enroll(learner.id, "hop-hanh");
-      await core.importCuratedDecks([deck("hop-hanh", ["agenda", "deadline"])]);
+      await core.enroll(learner.id, "cong-so");
 
-      expect(await rateMany(rateNext, 2)).toEqual(["agenda", "deadline"]);
+      expect((await core.dailyReview(learner.id)).newCount).toBe(3);
+      expect(await rateMany(rateNext, 3)).toEqual(["agenda", "meeting", "office"]);
       expect((await core.dailyReview(learner.id)).next).toBeNull();
     });
   });
 
-  it("leaves out the Card of a Word retired after it was learned", async () => {
+  it("gives a Learner one Card for a Word that two of their Decks share", async () => {
     const { core, clock, learner, rateNext, wordIds } = await setup([
-      deck("hop-hanh", ["agenda", "minutes"]),
+      deck("hop-hanh", ["meeting"]),
+      deck("cong-so", ["meeting"]),
     ]);
     await core.enroll(learner.id, "hop-hanh");
+    await core.enroll(learner.id, "cong-so");
     await rateNext("easy");
-    await rateNext("easy");
-    const [{ after }] = await core.reviewHistory(learner.id, wordIds.get("agenda")!);
+    const [{ after }] = await core.reviewHistory(learner.id, wordIds.get("meeting")!);
 
-    await core.importCuratedDecks([deck("hop-hanh", ["minutes"])]);
     clock.set(after.dueAt);
 
     expect(await core.dailyReview(learner.id)).toMatchObject({
       dueCount: 1,
-      next: { word: { term: "minutes" } },
+      newCount: 0,
+      next: { word: { term: "meeting" } },
     });
+    expect(await core.progress(learner.id)).toMatchObject({ learnedWordCount: 1 });
   });
 
   it("picks up where the Learner left off when they come back the same day", async () => {
@@ -570,19 +551,6 @@ describe("Daily Review", () => {
         core.rate(learner.id, wordIds.get("agenda")!, "good"),
       ).rejects.toThrow();
       expect(await core.reviewHistory(learner.id, wordIds.get("agenda")!)).toHaveLength(1);
-    });
-
-    it("rejects the Card of a retired Word", async () => {
-      const { core, learner, rateNext, wordIds } = await setup([
-        deck("hop-hanh", ["agenda", "minutes"]),
-      ]);
-      await core.enroll(learner.id, "hop-hanh");
-      await rateNext("again");
-      await core.importCuratedDecks([deck("hop-hanh", ["minutes"])]);
-
-      await expect(
-        core.rate(learner.id, wordIds.get("agenda")!, "good"),
-      ).rejects.toThrow();
     });
   });
 });

@@ -1,7 +1,7 @@
 import { eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
-import { curatedDeckEditing, curatedDecks } from "./curated-deck";
+import { curatedDeckEditing } from "./curated-deck";
 import { passageEditing } from "./passage";
 import { passageGeneration } from "./passage-generation";
 import { topicEditing, topics } from "./topic";
@@ -30,11 +30,8 @@ export function operators(deps: CoreDeps) {
         .where(eq(schema.user.id, userId));
       if (!account?.isOperator) throw new NotOperatorError();
 
-      const { listCuratedDecks } = curatedDecks(deps);
       const { listTopics } = topics(deps);
       return {
-        /** Every Curated Deck with its Topic and Words still in use, by title. */
-        listCuratedDecks,
         /** The shared Topics, by name. */
         listTopics,
         ...curatedDeckEditing(deps),

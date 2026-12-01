@@ -5,6 +5,7 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Clock } from ".";
+import type { ContentFile } from "./curated-deck-file";
 import { setOperator } from "./operator";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 
@@ -55,12 +56,66 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
+  const core = createCore({ db, clock, passageWriter });
+
+  /** Imports deck files into the test Course, as scripts/import-decks.ts does. */
+  const importDecks = (...decks: ContentFile[]) =>
+    core.importContent({ courses: [courseFile()], decks });
+
   return {
-    core: createCore({ db, clock, passageWriter }),
+    core,
     clock,
     signUp,
     setTimezone,
     setOperator: setOperatorFlag,
+    importDecks,
+  };
+}
+
+/** A Word as a deck file lists it, with content made up from its term. */
+export function wordInput(term: string, overrides: Record<string, string> = {}) {
+  return {
+    term,
+    partOfSpeech: "n",
+    meaning: `nghĩa của ${term}`,
+    ipaUk: `/${term}/`,
+    ipaUs: `/${term}-us/`,
+    example: `This is the ${term}.`,
+    exampleTranslation: `Đây là ${term}.`,
+    ...overrides,
+  };
+}
+
+export type { ContentFile };
+
+/** A course file; by default the TOEIC Course test Decks go in. */
+export function courseFile(
+  slug = "toeic",
+  overrides: Record<string, unknown> = {},
+): ContentFile {
+  return {
+    source: `courses/${slug}.json`,
+    content: { slug, title: slug.toUpperCase(), levelScale: "toeic", ...overrides },
+  };
+}
+
+/** A deck file for the Curated Deck `slug` holding `terms`, in order. */
+export function deckFile(
+  slug: string,
+  terms: string[] = ["agenda"],
+  overrides: Record<string, unknown> = {},
+): ContentFile {
+  return {
+    source: `decks/${slug}.json`,
+    content: {
+      slug,
+      course: "toeic",
+      level: "470-725",
+      title: slug,
+      description: `Bộ từ ${slug}.`,
+      words: terms.map((term) => wordInput(term)),
+      ...overrides,
+    },
   };
 }
 

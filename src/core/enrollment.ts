@@ -1,15 +1,38 @@
-import { and, asc, count, eq, isNull } from "drizzle-orm";
+import { and, asc, count, eq, exists, isNull } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 
 /** A Learner's Enrollment in a Deck, with how far they have got through it. */
 export type EnrollmentSummary = {
   deckSlug: string;
   paused: boolean;
-  /** Words of the Deck that became the Learner's Cards. */
+  /** Words of the Deck that are the Learner's Cards. */
   introducedWordCount: number;
   wordCount: number;
 };
+
+/**
+ * Whether the Learner's Card for a Word is in play: some Deck listing the
+ * Word is one they are enrolled in, and that Enrollment is not paused.
+ */
+export function cardInActiveEnrollment(q: Db, learnerId: string) {
+  return exists(
+    q
+      .select()
+      .from(schema.deckWord)
+      .innerJoin(
+        schema.enrollment,
+        eq(schema.enrollment.deckId, schema.deckWord.deckId),
+      )
+      .where(
+        and(
+          eq(schema.deckWord.wordId, schema.card.wordId),
+          eq(schema.enrollment.learnerId, learnerId),
+          isNull(schema.enrollment.pausedAt),
+        ),
+      ),
+  );
+}
 
 export function enrollments({ db, clock }: CoreDeps) {
   /** Sets when the Learner's Enrollment in a Curated Deck was paused. */
@@ -31,13 +54,20 @@ export function enrollments({ db, clock }: CoreDeps) {
   }
 
   return {
-    /** Enrolls the Learner in a Curated Deck; enrolling again changes nothing. */
+    /**
+     * Enrolls the Learner in a published Curated Deck; enrolling again
+     * changes nothing.
+     */
     async enroll(learnerId: string, deckSlug: string): Promise<void> {
       const [deck] = await db
         .select({ id: schema.deck.id })
         .from(schema.deck)
         .where(
-          and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, deckSlug)),
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, deckSlug),
+            eq(schema.deck.state, "published"),
+          ),
         );
       if (!deck) throw new Error(`No Curated Deck "${deckSlug}"`);
 
@@ -75,7 +105,7 @@ export function enrollments({ db, clock }: CoreDeps) {
 
     /**
      * The Learner's Enrollments, oldest first, with how many of each Deck's
-     * Words became their Cards. Retired Words count in neither number.
+     * Words are their Cards, learned through this Deck or another one.
      */
     async enrollmentsOf(learnerId: string): Promise<EnrollmentSummary[]> {
       const rows = await db
@@ -83,18 +113,15 @@ export function enrollments({ db, clock }: CoreDeps) {
           deckSlug: schema.deck.slug,
           pausedAt: schema.enrollment.pausedAt,
           introducedWordCount: count(schema.card.id),
-          wordCount: count(schema.word.id),
+          wordCount: count(schema.deckWord.wordId),
         })
         .from(schema.enrollment)
         .innerJoin(schema.deck, eq(schema.deck.id, schema.enrollment.deckId))
-        .leftJoin(
-          schema.word,
-          and(eq(schema.word.deckId, schema.deck.id), isNull(schema.word.retiredAt)),
-        )
+        .leftJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
         .leftJoin(
           schema.card,
           and(
-            eq(schema.card.wordId, schema.word.id),
+            eq(schema.card.wordId, schema.deckWord.wordId),
             eq(schema.card.learnerId, learnerId),
           ),
         )

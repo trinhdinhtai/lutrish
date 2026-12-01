@@ -1,17 +1,30 @@
-/** One Curated Deck file as the operator writes it. */
-export type CuratedDeckFile = {
+import { LEVEL_SCALES, type LevelScale } from "./course";
+
+/** One course file as the Operator writes it. */
+export type CourseFile = {
   slug: string;
   title: string;
-  description: string;
-  words: CuratedWordInput[];
+  levelScale: LevelScale;
 };
 
-export type CuratedWordInput = {
-  key: string;
+/** One Curated Deck file as the Operator writes it. */
+export type CuratedDeckFile = {
+  slug: string;
+  /** The slug of the Deck's Course. */
+  course: string;
+  /** A label on the level scale of the Deck's Course. */
+  level: string;
+  title: string;
+  description: string;
+  words: LibraryWordInput[];
+};
+
+export type LibraryWordInput = {
   term: string;
   partOfSpeech: string;
   meaning: string;
-  ipa: string;
+  ipaUk: string;
+  ipaUs: string;
   example: string;
   exampleTranslation: string;
 };
@@ -29,7 +42,7 @@ export const PARTS_OF_SPEECH = [
   "phrasal verb",
 ];
 
-/** Thrown when deck files are malformed. Nothing is imported. */
+/** Thrown when course or deck files are malformed. Nothing is imported. */
 export class CuratedDeckValidationError extends Error {
   constructor(readonly problems: string[]) {
     super(`Invalid Curated Deck files:\n${problems.join("\n")}`);
@@ -38,15 +51,30 @@ export class CuratedDeckValidationError extends Error {
 }
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-const DECK_FIELDS = ["slug", "title", "description", "words"];
+const COURSE_FIELDS = ["slug", "title", "levelScale"];
+const DECK_FIELDS = ["slug", "course", "level", "title", "description", "words"];
 const WORD_TEXT_FIELDS = [
   "term",
   "meaning",
-  "ipa",
+  "ipaUk",
+  "ipaUs",
   "example",
   "exampleTranslation",
 ] as const;
-const WORD_FIELDS = ["key", "partOfSpeech", ...WORD_TEXT_FIELDS];
+const WORD_FIELDS = ["partOfSpeech", ...WORD_TEXT_FIELDS];
+
+/** A term with single spaces between its words and none around them. */
+export function normalizeTerm(term: string) {
+  return term.trim().replace(/\s+/g, " ");
+}
+
+/**
+ * What makes two Words the same Word: the term, whatever its case and extra
+ * spaces, and the part of speech.
+ */
+export function sameWordKey(term: string, partOfSpeech: string) {
+  return `${normalizeTerm(term).toLowerCase()} (${partOfSpeech})`;
+}
 
 function isObject(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -56,32 +84,87 @@ function isText(value: unknown) {
   return typeof value === "string" && value.trim() !== "";
 }
 
+/** A course or deck file: where it came from and its parsed JSON. */
+export type ContentFile = { source: string; content: unknown };
+
+type Files = ContentFile[];
+
 /**
- * Checks deck files and returns them typed, or throws a
+ * Checks course and deck files and returns them typed, or throws a
  * CuratedDeckValidationError listing every problem with its file and place.
+ * A Deck's Course is one in the files or in `existingCourses`, which gives
+ * the level scale of each Course already in the database.
  */
-export function parseCuratedDeckFiles(
-  files: { source: string; content: unknown }[],
-): CuratedDeckFile[] {
+export function parseContentFiles(
+  files: { courses: Files; decks: Files },
+  existingCourses: Map<string, LevelScale>,
+): { courses: CourseFile[]; decks: CuratedDeckFile[] } {
   const problems: string[] = [];
-  const slugSources = new Map<string, string>();
+  const problemIn = (source: string) => (path: string, message: string) =>
+    problems.push(`${source}: ${path ? `${path}: ` : ""}${message}`);
 
-  for (const { source, content } of files) {
-    const problem = (path: string, message: string) =>
-      problems.push(`${source}: ${path ? `${path}: ` : ""}${message}`);
+  /** Checks the slug of a file's object, which must be unique among `used`. */
+  function checkSlug(
+    content: Record<string, unknown>,
+    source: string,
+    used: Map<string, string>,
+  ) {
+    const { slug } = content;
+    const problem = problemIn(source);
+    if (typeof slug !== "string" || !SLUG.test(slug)) {
+      problem("slug", "must be lowercase letters, digits and dashes");
+    } else if (used.has(slug)) {
+      problem("slug", `"${slug}" is already used by ${used.get(slug)}`);
+    } else {
+      used.set(slug, source);
+    }
+  }
 
+  const scales = new Map(existingCourses);
+  const courseSources = new Map<string, string>();
+  for (const { source, content } of files.courses) {
+    const problem = problemIn(source);
     if (!isObject(content)) {
       problem("", "must be an object");
       continue;
     }
-
-    const { slug } = content;
-    if (typeof slug !== "string" || !SLUG.test(slug)) {
-      problem("slug", "must be lowercase letters, digits and dashes");
-    } else if (slugSources.has(slug)) {
-      problem("slug", `"${slug}" is already used by ${slugSources.get(slug)}`);
+    checkSlug(content, source, courseSources);
+    if (!isText(content.title)) problem("title", "must be a non-empty string");
+    const { levelScale } = content;
+    if (typeof levelScale === "string" && levelScale in LEVEL_SCALES) {
+      if (typeof content.slug === "string" && !scales.has(content.slug)) {
+        scales.set(content.slug, levelScale as LevelScale);
+      }
     } else {
-      slugSources.set(slug, source);
+      problem(
+        "levelScale",
+        `must be one of ${Object.keys(LEVEL_SCALES).join(", ")} (got ${JSON.stringify(levelScale)})`,
+      );
+    }
+    for (const field of Object.keys(content)) {
+      if (!COURSE_FIELDS.includes(field)) problem(field, "unknown field");
+    }
+  }
+
+  const deckSources = new Map<string, string>();
+  for (const { source, content } of files.decks) {
+    const problem = problemIn(source);
+    if (!isObject(content)) {
+      problem("", "must be an object");
+      continue;
+    }
+    checkSlug(content, source, deckSources);
+    const scale = scales.get(content.course as string);
+    if (!scale) {
+      problem(
+        "course",
+        `no Course ${JSON.stringify(content.course)} in the files or the database`,
+      );
+    } else if (!(LEVEL_SCALES[scale] as readonly unknown[]).includes(content.level)) {
+      problem(
+        "level",
+        `must be one of ${LEVEL_SCALES[scale].join(", ")} for Course "${content.course}" (got ${JSON.stringify(content.level)})`,
+      );
     }
     for (const field of ["title", "description"]) {
       if (!isText(content[field])) problem(field, "must be a non-empty string");
@@ -94,19 +177,12 @@ export function parseCuratedDeckFiles(
       problem("words", "must be a list");
       continue;
     }
-    const keys = new Set<string>();
+    const seen = new Set<string>();
     content.words.forEach((word: unknown, i) => {
       const at = `words[${i}]`;
       if (!isObject(word)) {
         problem(at, "must be an object");
         return;
-      }
-      if (typeof word.key !== "string" || !SLUG.test(word.key)) {
-        problem(`${at}.key`, "must be lowercase letters, digits and dashes");
-      } else if (keys.has(word.key)) {
-        problem(`${at}.key`, `"${word.key}" is already used in this Deck`);
-      } else {
-        keys.add(word.key);
       }
       if (!PARTS_OF_SPEECH.includes(word.partOfSpeech as string)) {
         problem(
@@ -124,9 +200,17 @@ export function parseCuratedDeckFiles(
           problem(`${at}.${field}`, "unknown field");
         }
       }
+      if (isText(word.term) && typeof word.partOfSpeech === "string") {
+        const key = sameWordKey(word.term as string, word.partOfSpeech);
+        if (seen.has(key)) problem(at, `"${key}" is already in this Deck`);
+        seen.add(key);
+      }
     });
   }
 
   if (problems.length > 0) throw new CuratedDeckValidationError(problems);
-  return files.map((f) => f.content as CuratedDeckFile);
+  return {
+    courses: files.courses.map((f) => f.content as CourseFile),
+    decks: files.decks.map((f) => f.content as CuratedDeckFile),
+  };
 }

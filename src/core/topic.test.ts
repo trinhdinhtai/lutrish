@@ -5,7 +5,7 @@ import {
   NotOperatorError,
   type Core,
 } from ".";
-import { createTestCore } from "./testing";
+import { createTestCore, deckFile } from "./testing";
 
 const now = new Date("2026-11-30T08:00:00Z");
 
@@ -62,8 +62,8 @@ describe("Topic", () => {
   });
 
   it("lets an Operator give a Curated Deck a Topic", async () => {
-    const { core, operator } = await withOperator();
-    await core.importCuratedDecks([{ source: "deck.json", content: meetings }]);
+    const { core, operator, importDecks } = await withOperator();
+    await importDecks(deckFile("hop-hanh"));
     const meetingsTopic = await topicNamed(core, "Họp hành");
 
     await operator.setCuratedDeckTopic("hop-hanh", meetingsTopic.id);
@@ -74,8 +74,8 @@ describe("Topic", () => {
   });
 
   it("lets an Operator change a Curated Deck's Topic", async () => {
-    const { core, operator } = await withOperator();
-    await core.importCuratedDecks([{ source: "deck.json", content: meetings }]);
+    const { core, operator, importDecks } = await withOperator();
+    await importDecks(deckFile("hop-hanh"));
     const meetingsTopic = await topicNamed(core, "Họp hành");
     const officeTopic = await topicNamed(core, "Văn phòng");
     await operator.setCuratedDeckTopic("hop-hanh", meetingsTopic.id);
@@ -97,8 +97,8 @@ describe("Topic", () => {
   });
 
   it("refuses to give a Curated Deck a Topic that does not exist", async () => {
-    const { core, operator } = await withOperator();
-    await core.importCuratedDecks([{ source: "deck.json", content: meetings }]);
+    const { operator, importDecks } = await withOperator();
+    await importDecks(deckFile("hop-hanh"));
     const missing = "00000000-0000-0000-0000-000000000000";
 
     await expect(
@@ -119,20 +119,3 @@ async function withOperator() {
   await test.setOperator("op@example.com", true);
   return { ...test, operator: await test.core.asOperator(userId) };
 }
-
-const meetings = {
-  slug: "hop-hanh",
-  title: "Họp hành",
-  description: "Từ vựng dùng trong các cuộc họp.",
-  words: [
-    {
-      key: "agenda",
-      term: "agenda",
-      partOfSpeech: "n",
-      meaning: "chương trình họp",
-      ipa: "/əˈdʒendə/",
-      example: "Let's look at the agenda.",
-      exampleTranslation: "Hãy xem chương trình họp.",
-    },
-  ],
-};

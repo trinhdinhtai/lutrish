@@ -1,6 +1,7 @@
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import { eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
+import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { enrollments } from "./enrollment";
@@ -29,6 +30,7 @@ export const DEFAULT_NEW_WORD_LIMIT = 10;
 export function createCore(deps: CoreDeps) {
   const { db, clock } = deps;
   return {
+    ...courses({ db, clock }),
     ...curatedDecks({ db, clock }),
     ...enrollments({ db, clock }),
     ...dailyReviews({ db, clock }),
@@ -61,6 +63,7 @@ export function createCore(deps: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
+export type { ContentFile } from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
 export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
@@ -120,9 +123,12 @@ export type {
   TranslationPreferences,
   TranslationResult,
 } from "./translation";
+export { LEVEL_SCALES } from "./course";
+export type { Course, LevelScale } from "./course";
 export type {
   CuratedDeck,
   CuratedDeckSummary,
-  CuratedWord,
+  LibraryWord,
+  DeckState,
   ImportSummary,
 } from "./curated-deck";

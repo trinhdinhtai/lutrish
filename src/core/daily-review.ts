@@ -2,6 +2,7 @@ import { and, asc, eq, gte, isNull, lt, max, notExists } from "drizzle-orm";
 import { DefaultScheduler, Rating as FsrsRating } from "ts-fsrs";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
+import { cardInActiveEnrollment } from "./enrollment";
 import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
 
@@ -20,7 +21,8 @@ export type ReviewWord = {
   term: string;
   partOfSpeech: string;
   meaning: string;
-  ipa: string;
+  ipaUk: string;
+  ipaUs: string;
   example: string;
   exampleTranslation: string;
 };
@@ -73,7 +75,8 @@ const wordFields = {
   term: schema.word.term,
   partOfSpeech: schema.word.partOfSpeech,
   meaning: schema.word.meaning,
-  ipa: schema.word.ipa,
+  ipaUk: schema.word.ipaUk,
+  ipaUs: schema.word.ipaUs,
   example: schema.word.example,
   exampleTranslation: schema.word.exampleTranslation,
 };
@@ -147,7 +150,8 @@ function reviewItem(
       term: row.term,
       partOfSpeech: row.partOfSpeech,
       meaning: row.meaning,
-      ipa: row.ipa,
+      ipaUk: row.ipaUk,
+      ipaUs: row.ipaUs,
       example: row.example,
       exampleTranslation: row.exampleTranslation,
     },
@@ -170,19 +174,11 @@ async function dueCardsToday(q: Db, learner: Learner, now: Date) {
     })
     .from(schema.card)
     .innerJoin(schema.word, eq(schema.word.id, schema.card.wordId))
-    .innerJoin(
-      schema.enrollment,
-      and(
-        eq(schema.enrollment.deckId, schema.word.deckId),
-        eq(schema.enrollment.learnerId, learner.id),
-        isNull(schema.enrollment.pausedAt),
-      ),
-    )
     .where(
       and(
         eq(schema.card.learnerId, learner.id),
-        isNull(schema.word.retiredAt),
         lt(schema.card.dueAt, startOfNextDay(now, learner.timezone)),
+        cardInActiveEnrollment(q, learner.id),
       ),
     )
     .orderBy(asc(schema.card.dueAt), asc(schema.card.seq));
@@ -206,7 +202,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
    * The new Words the Learner can still be introduced to today, in order,
    * from Enrollments that are not paused. Each Deck gives its Words in Deck
    * order; Decks take turns, starting with the one whose last Word was
-   * introduced longest ago.
+   * introduced longest ago. A Word several Decks share comes once.
    */
   async function newWordsToday(q: Db, learner: Learner, now: Date) {
     const introduced = await q.$count(
@@ -225,11 +221,14 @@ export function dailyReviews({ db, clock }: CoreDeps) {
         lastIntroduced: max(schema.card.seq),
       })
       .from(schema.enrollment)
-      .leftJoin(schema.word, eq(schema.word.deckId, schema.enrollment.deckId))
+      .leftJoin(
+        schema.deckWord,
+        eq(schema.deckWord.deckId, schema.enrollment.deckId),
+      )
       .leftJoin(
         schema.card,
         and(
-          eq(schema.card.wordId, schema.word.id),
+          eq(schema.card.wordId, schema.deckWord.wordId),
           eq(schema.card.learnerId, learner.id),
         ),
       )
@@ -247,11 +246,11 @@ export function dailyReviews({ db, clock }: CoreDeps) {
         lastTurn: lastIntroduced ?? 0,
         words: await q
           .select({ wordId: schema.word.id, ...wordFields })
-          .from(schema.word)
+          .from(schema.deckWord)
+          .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
           .where(
             and(
-              eq(schema.word.deckId, deckId),
-              isNull(schema.word.retiredAt),
+              eq(schema.deckWord.deckId, deckId),
               notExists(
                 q
                   .select()
@@ -265,7 +264,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
               ),
             ),
           )
-          .orderBy(asc(schema.word.position))
+          .orderBy(asc(schema.deckWord.position))
           .limit(remaining),
       })),
     );
@@ -273,14 +272,21 @@ export function dailyReviews({ db, clock }: CoreDeps) {
     // Card seqs start at 1, so turns taken here come after every real one.
     let turn = Math.max(0, ...turns.map((t) => t.lastTurn)) + 1;
     const picked = [];
+    const pickedIds = new Set<string>();
     while (picked.length < remaining) {
+      // A Word already picked from another Deck is no turn for this one.
+      for (const t of turns) {
+        while (t.words.length > 0 && pickedIds.has(t.words[0].wordId)) t.words.shift();
+      }
       let next: (typeof turns)[number] | undefined;
       for (const t of turns) {
         // Strict < keeps Enrollment order among Decks tied on their last turn.
         if (t.words.length > 0 && (!next || t.lastTurn < next.lastTurn)) next = t;
       }
       if (!next) break;
-      picked.push(next.words.shift()!);
+      const word = next.words.shift()!;
+      picked.push(word);
+      pickedIds.add(word.wordId);
       next.lastTurn = turn++;
     }
     return picked;

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Rating } from ".";
-import { createTestCore } from "./testing";
+import { createTestCore, deckFile } from "./testing";
 
 // Learners default to Asia/Ho_Chi_Minh (UTC+7): their day starts at 17:00 UTC.
 const morning = new Date("2026-11-30T01:00:00Z"); // 08:00 on 30/11 in Hà Nội
@@ -14,31 +14,15 @@ function daysLater(date: Date, days: number) {
 }
 
 function deck(slug: string, count: number) {
-  return {
-    source: `${slug}.json`,
-    content: {
-      slug,
-      title: slug,
-      description: `Bộ từ ${slug}.`,
-      words: Array.from({ length: count }, (_, i) => {
-        const term = `${slug}${i + 1}`;
-        return {
-          key: term,
-          term,
-          partOfSpeech: "n",
-          meaning: `nghĩa của ${term}`,
-          ipa: `/${term}/`,
-          example: `This is the ${term}.`,
-          exampleTranslation: `Đây là ${term}.`,
-        };
-      }),
-    },
-  };
+  return deckFile(
+    slug,
+    Array.from({ length: count }, (_, i) => `${slug}${i + 1}`),
+  );
 }
 
 async function setup({ words = 30 }: { words?: number } = {}) {
   const test = await createTestCore({ now: morning });
-  await test.core.importCuratedDecks([deck("w", words)]);
+  await test.importDecks(deck("w", words));
   const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
   await test.core.enroll(learner.id, "w");
 

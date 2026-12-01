@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { NotOperatorError } from ".";
-import { createTestCore } from "./testing";
+import { createTestCore, deckFile } from "./testing";
 
 const now = new Date("2026-11-30T08:00:00Z");
 
@@ -13,15 +13,17 @@ describe("Operator", () => {
   });
 
   it("lets an Operator list the Curated Decks with their Word count", async () => {
-    const { core, signUp, setOperator } = await createTestCore({ now });
+    const { core, signUp, setOperator, importDecks } = await createTestCore({
+      now,
+    });
     const userId = await signUp("op@example.com");
-    await core.importCuratedDecks([{ source: "deck.json", content: meetings }]);
+    await importDecks(deckFile("hop-hanh", ["agenda", "minutes"]));
     await setOperator("op@example.com", true);
 
     const operator = await core.asOperator(userId);
 
     expect(await operator.listCuratedDecks()).toEqual([
-      expect.objectContaining({ title: "Họp hành", wordCount: 2 }),
+      expect.objectContaining({ slug: "hop-hanh", wordCount: 2 }),
     ]);
   });
 
@@ -57,18 +59,3 @@ describe("Operator", () => {
     );
   });
 });
-
-const meetings = {
-  slug: "hop-hanh",
-  title: "Họp hành",
-  description: "Từ vựng dùng trong các cuộc họp.",
-  words: ["agenda", "minutes"].map((term) => ({
-    key: term,
-    term,
-    partOfSpeech: "n",
-    meaning: `nghĩa của ${term}`,
-    ipa: `/${term}/`,
-    example: `This is the ${term}.`,
-    exampleTranslation: `Đây là ${term}.`,
-  })),
-};
