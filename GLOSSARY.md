@@ -1,44 +1,56 @@
 # Glossary
 
-Ngôn ngữ chung của Lutrish — ứng dụng học từ vựng tiếng Anh cho người Việt đi làm.
+Ngôn ngữ chung của Lutrish — ứng dụng học từ vựng tiếng Anh cho người Việt.
 
 Các thuật ngữ dưới đây dùng trong code, tài liệu và khi trao đổi. Trên giao diện, kể cả trang của Operator, luôn dùng tên tiếng Việt thân thiện (ví dụ "chủ đề" thay cho Topic, "bài đọc" thay cho Passage), không hiện tên tiếng Anh.
 
 ## Learner (Người học)
 
-Người dùng có tài khoản, học từ vựng trong ứng dụng. Đối tượng chính: người Việt đi làm, trình độ A2–B1.
+Người dùng có tài khoản, học từ vựng trong ứng dụng. Đối tượng: người Việt học tiếng Anh cho đời sống, công việc, thi IELTS/TOEIC hay học thuật, trình độ A1 đến C1.
 
 _Tránh_: người dùng, user.
 
 ## Operator (Người vận hành)
 
-Người soạn, duyệt và đăng nội dung dùng chung (**Curated Deck**, **Passage**) cho mọi **Learner**.
+Người soạn, duyệt và đăng nội dung dùng chung (**Library Word**, **Course**, **Curated Deck**, **Passage**) cho mọi **Learner**.
 
 _Tránh_: admin.
 
-## Deck (Bộ từ)
+## Word Library (Thư viện từ)
 
-Một tập hợp Word được học cùng nhau.
+Kho dùng chung chứa mọi **Library Word**. Mỗi Word chuẩn chỉ có một bản trong thư viện, dù nó nằm ở bao nhiêu **Curated Deck** hay **Word List**. Từ điển tra trong thư viện trước.
 
-- **Curated Deck** — bộ từ theo chủ đề do **Operator** soạn và đăng, dùng chung cho mọi Learner. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì Learner mới không đăng ký được, còn Learner đang học vẫn học tiếp.
-- **Personal Deck** — bộ từ do Learner tự tạo và tự thêm từ. Một Learner có thể có nhiều Personal Deck.
+## Course (Khoá học)
 
-Learner không thấy các tên tiếng Anh này. Trên giao diện người học, Curated Deck gọi là **"Bộ từ của Lutrish"**, Personal Deck gọi là **"Bộ từ của tôi"**. Khi không cần phân biệt hai loại thì nói chung là "bộ từ".
+Nhóm lớn các **Curated Deck** cùng mục đích, ví dụ Bộ từ vựng đề xuất, IELTS, TOEIC, Mở rộng – Nâng cao. Do **Operator** quản lý.
 
-## Enrollment (Đăng ký học)
+_Tránh_: dùng "khoá học" cho một bộ từ đơn lẻ.
 
-Việc một Learner đang học một Deck. Enrollment có thể **tạm dừng**: Card của Deck đó không vào Daily Review nhưng giữ nguyên lịch sử, học lại thì tiếp tục từ chỗ cũ.
+## Curated Deck (Bộ từ)
+
+Một tập Library Word có thứ tự, thuộc đúng một **Course**, do **Operator** soạn và đăng, ví dụ "IELTS band 6.5 – Môi trường". Có một nhãn trình độ theo thang của Course đó (CEFR, band IELTS hay mức điểm TOEIC) để lọc; Topic là tuỳ chọn. Curated Deck chỉ *tham chiếu* Word, không sở hữu Word: gỡ một Word khỏi Deck không ảnh hưởng Card của ai. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì không còn hiện trong Course.
+
+_Tránh_: Personal Deck (đã thay bằng **Word List**).
+
+## Word List (Danh sách từ)
+
+Danh sách riêng của một **Learner**, chứa tham chiếu tới Word: Library Word hoặc Personal Word của chính Learner đó. Một Word có thể nằm ở nhiều Word List. Mỗi Learner luôn có danh sách mặc định **"Đã lưu"** và tạo thêm được tối đa 20 danh sách. Trên giao diện gọi chung là **"Từ vựng của tôi"**.
 
 ## Word (Từ)
 
-Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm phiên âm IPA, câu ví dụ và audio phát âm. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
+Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm phiên âm IPA và audio phát âm giọng Anh lẫn giọng Mỹ, câu ví dụ. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
 
-- **Curated Word** — Word trong Curated Deck, dùng chung, Learner chỉ đọc. Gỡ một Curated Word khỏi Deck là **retire** nó: Word không còn được học nữa nhưng lịch sử ôn vẫn giữ.
-- **Personal Word** — Word do một Learner tự thêm, riêng tư và chỉ Learner đó sửa được. Hai Learner cùng thêm một từ là hai Personal Word khác nhau.
+- **Library Word** — Word chuẩn trong **Word Library**, dùng chung, Learner chỉ đọc. Learner chỉ gặp Library Word trong bộ khi nó nằm ở ít nhất một Curated Deck đã đăng; Từ điển thì tra được mọi Library Word. Library Word đã có Card của ai đó thì chỉ sửa được, không xoá được.
+- **Personal Word** — Word do một Learner tự thêm khi thư viện chưa có, riêng tư và chỉ Learner đó sửa được. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
+
+_Tránh_: Curated Word.
 
 ## Card (Thẻ)
 
-Thẻ ôn tập riêng của một Learner cho một Word, theo một chiều hỏi. Card mang lịch ôn và độ nhớ của Learner đó. Hiện chỉ có chiều **nhận diện**: thấy từ tiếng Anh, nhớ nghĩa tiếng Việt.
+Thẻ ôn tập riêng của một Learner cho một Word. Card mang lịch ôn và độ nhớ của Learner đó. Một Learner có nhiều nhất một Card cho mỗi Word, dù gặp Word đó ở bao nhiêu Deck hay Word List. Ôn nhanh (lật thẻ) hay Ôn sâu (gõ lại, nghe rồi viết) chỉ là cách hỏi khác nhau của cùng một Card.
+
+- **Tạm ẩn** — Card bị Learner đưa ra khỏi Daily Review, giữ nguyên lịch sử, khôi phục được.
+- **Cần học lại** (leech) — Card đã bị chấm Quên rồi từ 4 lần trở lên sau Learn Session.
 
 _Tránh_: dùng "từ" khi ý là Card — "từ đến hạn" thực chất là Card đến hạn.
 
@@ -48,21 +60,41 @@ _Tránh_: dùng "từ" khi ý là Card — "từ đến hạn" thực chất là
 
 _Tránh_: từ đã thuộc, từ đã giới thiệu.
 
+## Learn Session (Học từ mới)
+
+Buổi Learner chủ động đưa Word mới vào học từ một Curated Deck hoặc Word List. Learner phân loại từng Word chưa có Card:
+
+- **Học** — đủ 5 Word thì vào bài, theo kiểu **Nạp nhanh** hoặc **Nạp sâu**. Card ra đời ở vòng Lật thẻ cuối bài.
+- **Biết rồi** — thành Card ngay, lượt đầu tính là Quá dễ.
+- **Bỏ qua** — Word không hiện lại trong Learn Session nào của Learner đó, cho tới khi được khôi phục.
+
+Word chỉ trở thành Card qua Learn Session. Biết rồi và Bỏ qua không tính vào New Word Limit.
+
+## Practice (Luyện lại)
+
+Luyện thêm các Word đã có Card trong một Word List. Practice không đổi lịch ôn của Card và không tính vào Studied Day.
+
+_Tránh_: gọi Practice là ôn tập.
+
 ## New Word Limit (Giới hạn từ mới)
 
-Số Word mới tối đa được đưa vào học mỗi ngày từ các Deck của Learner (mặc định 10, Learner chỉnh được). Word chỉ trở thành Card khi được đưa vào học.
+Số Word mới tối đa một Learner đưa vào học mỗi ngày: 200, cố định.
 
 ## Daily Review (Ôn tập hằng ngày)
 
-Phiên học mỗi ngày gồm các Card đến hạn và các Word mới trong New Word Limit.
+Phiên ôn các Card đến hạn trong ngày. Daily Review không đưa Word mới vào học; việc đó thuộc về **Learn Session**.
 
 ## Rating (Tự chấm)
 
-Đánh giá của Learner sau khi lật Card: **Quên / Khó / Được / Dễ**. Rating quyết định lần ôn tiếp theo của Card.
+Đánh giá cho một lượt ôn Card: **Quên rồi / Mơ hồ / Đã nhớ / Quá dễ**. Rating quyết định lần ôn tiếp theo của Card. Ở Ôn sâu, app gợi ý Rating theo câu trả lời: sai hoặc hiện đáp án là Quên rồi, dùng gợi ý là Mơ hồ.
+
+## Mastery Tier (Bậc ghi nhớ)
+
+Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dưới 3 ngày, bậc 2 từ 3 đến 7 ngày, bậc 3 từ 7 đến 21 ngày, bậc 4 từ 21 đến 60 ngày, bậc 5 từ 60 ngày trở lên. Card ở bậc 5 gọi là **đã thuộc**.
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner hoặc đã ôn ít nhất 10 lượt Card, hoặc đã ôn ít nhất 1 lượt và học xong **Daily Review** hôm đó (hết cả Card đến hạn lẫn Word mới) — điều kiện nào đến trước. Ngày không có lượt ôn nào không phải Studied Day. Luyện dịch không tính.
+Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch không tính.
 
 ## Streak (Chuỗi ngày học)
 
@@ -70,7 +102,7 @@ Số Studied Day liên tiếp kết thúc ở hôm nay, hoặc ở hôm qua nế
 
 ## Topic (Chủ đề)
 
-Lĩnh vực công việc mà một **Curated Deck** hoặc **Passage** thuộc về, ví dụ Họp hành hay IT & Phần mềm. Danh sách Topic dùng chung và do **Operator** quản lý.
+Chủ đề mà một **Curated Deck** hoặc **Passage** thuộc về, ví dụ Họp hành, IT & Phần mềm hay Môi trường. Danh sách Topic dùng chung và do **Operator** quản lý.
 
 ## Passage (Bài đọc)
 

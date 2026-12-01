@@ -9,7 +9,7 @@ Lutrish xếp lịch ôn Card theo lặp lại ngắt quãng. Hai lựa chọn c
 
 ## Quyết định
 
-Dùng FSRS qua `ts-fsrs`. Learner tự chấm bằng 4 mức (Quên / Khó / Được / Dễ), ánh xạ thẳng sang Again / Hard / Good / Easy của FSRS.
+Dùng FSRS qua `ts-fsrs`. Learner tự chấm bằng 4 mức (Quên rồi / Mơ hồ / Đã nhớ / Quá dễ; trước 2026-12-01 là Quên / Khó / Được / Dễ), ánh xạ thẳng sang Again / Hard / Good / Easy của FSRS.
 
 ## Hệ quả
 
