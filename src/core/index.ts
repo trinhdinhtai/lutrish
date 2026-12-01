@@ -131,8 +131,10 @@ export { LevelNotOnScaleError } from "./curated-deck";
 export { WordInDeckError } from "./deck-words";
 export {
   LibraryWordExistsError,
+  LibraryWordHasCardsError,
   LibraryWordInputError,
 } from "./library-word";
+export type { LibraryWordDetails } from "./library-word";
 export type {
   CuratedDeck,
   CuratedDeckDetails,
