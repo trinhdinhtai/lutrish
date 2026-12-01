@@ -1,61 +1,144 @@
-import { and, asc, count, eq, sql } from "drizzle-orm";
+import { and, asc, count, eq, sql, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import type { Topic } from "./topic";
 import {
   normalizeTerm,
-  parseCuratedDeckFiles,
+  parseContentFiles,
   type CuratedWordInput,
 } from "./curated-deck-file";
 
 export type CuratedWord = CuratedWordInput & { id: string };
 
+/** Nháp, đã đăng or ẩn: Learners only see published Decks. */
+export type DeckState = (typeof schema.deck.state.enumValues)[number];
+
 export type CuratedDeckSummary = {
   slug: string;
   title: string;
   description: string;
+  course: { slug: string; title: string };
+  /** A label on the level scale of the Deck's Course. */
+  level: string;
+  state: DeckState;
   topic: Topic | null;
   wordCount: number;
 };
 
 /**
- * What an import did: the Decks it created and the slugs it skipped because
- * the Deck already exists, and the Library Words it created or reused.
+ * What an import did: the Courses and Decks it created and the slugs it
+ * skipped because they already exist, and the Library Words it created or
+ * reused.
  */
 export type ImportSummary = {
+  courses: { created: number; skipped: string[] };
   decks: { created: number; skipped: string[] };
   words: { created: number; reused: number };
 };
 
-export type CuratedDeck = Omit<CuratedDeckSummary, "wordCount" | "topic"> & {
+export type CuratedDeck = Omit<
+  CuratedDeckSummary,
+  "wordCount" | "topic" | "state"
+> & {
   words: CuratedWord[];
 };
 
-export function curatedDecks({ db, clock }: CoreDeps) {
+type Files = { source: string; content: unknown }[];
+
+/** Curated Decks matching `where`, with their number of Words, by title. */
+async function listDecks(
+  { db }: CoreDeps,
+  where?: SQL,
+): Promise<CuratedDeckSummary[]> {
+  const rows = await db
+    .select({
+      slug: schema.deck.slug,
+      title: schema.deck.title,
+      description: schema.deck.description,
+      courseSlug: schema.course.slug,
+      courseTitle: schema.course.title,
+      level: schema.deck.level,
+      state: schema.deck.state,
+      topicId: schema.topic.id,
+      topicName: schema.topic.name,
+      wordCount: count(schema.deckWord.wordId),
+    })
+    .from(schema.deck)
+    .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
+    .leftJoin(schema.topic, eq(schema.topic.id, schema.deck.topicId))
+    .leftJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
+    .where(and(eq(schema.deck.kind, "curated"), where))
+    .groupBy(schema.deck.id, schema.course.id, schema.topic.id)
+    .orderBy(asc(schema.deck.title));
+  return rows.map((row) => ({
+    slug: row.slug!,
+    title: row.title,
+    description: row.description,
+    course: { slug: row.courseSlug, title: row.courseTitle },
+    level: row.level,
+    state: row.state,
+    topic: row.topicId ? { id: row.topicId, name: row.topicName! } : null,
+    wordCount: row.wordCount,
+  }));
+}
+
+export function curatedDecks(deps: CoreDeps) {
+  const { db, clock } = deps;
   return {
     /**
-     * Creates the Curated Decks of deck files that do not exist yet. A Deck
-     * whose slug exists is skipped, since Decks are edited in the app (ADR
-     * 0002). Each Word is the Library Word with the same term and part of
-     * speech if there is one, as it is in the library; otherwise it is new.
+     * Creates the Courses and Curated Decks of course and deck files that do
+     * not exist yet; one whose slug exists is skipped, since content is
+     * edited in the app (ADR 0002). Imported Decks are published. Each Word
+     * is the Library Word with the same term and part of speech if there is
+     * one, as it is in the library; otherwise it is new.
      */
-    async importCuratedDecks(
-      files: { source: string; content: unknown }[],
-    ): Promise<ImportSummary> {
-      const decks = parseCuratedDeckFiles(files);
+    async importContent(files: {
+      courses: Files;
+      decks: Files;
+    }): Promise<ImportSummary> {
       const now = clock.now();
       const summary: ImportSummary = {
+        courses: { created: 0, skipped: [] },
         decks: { created: 0, skipped: [] },
         words: { created: 0, reused: 0 },
       };
 
       await db.transaction(async (tx) => {
+        const existing = await tx
+          .select({
+            id: schema.course.id,
+            slug: schema.course.slug,
+            levelScale: schema.course.levelScale,
+          })
+          .from(schema.course);
+        const { courses, decks } = parseContentFiles(
+          files,
+          new Map(existing.map((c) => [c.slug, c.levelScale])),
+        );
+        const courseIds = new Map(existing.map((c) => [c.slug, c.id]));
+
+        for (const input of courses) {
+          if (courseIds.has(input.slug)) {
+            summary.courses.skipped.push(input.slug);
+            continue;
+          }
+          const [course] = await tx
+            .insert(schema.course)
+            .values({ ...input, createdAt: now })
+            .returning({ id: schema.course.id });
+          courseIds.set(input.slug, course.id);
+          summary.courses.created++;
+        }
+
         for (const input of decks) {
           const [deck] = await tx
             .insert(schema.deck)
             .values({
               kind: "curated",
               slug: input.slug,
+              courseId: courseIds.get(input.course)!,
+              level: input.level,
+              state: "published",
               title: input.title,
               description: input.description,
               createdAt: now,
@@ -99,37 +182,29 @@ export function curatedDecks({ db, clock }: CoreDeps) {
       return summary;
     },
 
-    /** Curated Decks with their number of Words, by title. */
-    async listCuratedDecks(): Promise<CuratedDeckSummary[]> {
-      const rows = await db
-        .select({
-          slug: schema.deck.slug,
-          title: schema.deck.title,
-          description: schema.deck.description,
-          topicId: schema.topic.id,
-          topicName: schema.topic.name,
-          wordCount: count(schema.deckWord.wordId),
-        })
-        .from(schema.deck)
-        .leftJoin(schema.topic, eq(schema.topic.id, schema.deck.topicId))
-        .leftJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
-        .where(eq(schema.deck.kind, "curated"))
-        .groupBy(schema.deck.id, schema.topic.id)
-        .orderBy(asc(schema.deck.title));
-      return rows.map(({ topicId, topicName, slug, ...deck }) => ({
-        ...deck,
-        slug: slug!,
-        topic: topicId ? { id: topicId, name: topicName! } : null,
-      }));
-    },
+    /** Published Curated Decks with their number of Words, by title. */
+    listCuratedDecks: () =>
+      listDecks(deps, eq(schema.deck.state, "published")),
 
-    /** A Curated Deck with its Words, in Deck order. */
+    /** A published Curated Deck with its Words, in Deck order. */
     async getCuratedDeck(slug: string): Promise<CuratedDeck | null> {
       const [deck] = await db
-        .select()
+        .select({
+          id: schema.deck.id,
+          title: schema.deck.title,
+          description: schema.deck.description,
+          level: schema.deck.level,
+          courseSlug: schema.course.slug,
+          courseTitle: schema.course.title,
+        })
         .from(schema.deck)
+        .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
         .where(
-          and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)),
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, slug),
+            eq(schema.deck.state, "published"),
+          ),
         );
       if (!deck) return null;
 
@@ -152,6 +227,8 @@ export function curatedDecks({ db, clock }: CoreDeps) {
         slug,
         title: deck.title,
         description: deck.description,
+        course: { slug: deck.courseSlug, title: deck.courseTitle },
+        level: deck.level,
         words,
       };
     },
@@ -161,8 +238,12 @@ export function curatedDecks({ db, clock }: CoreDeps) {
 /**
  * Curated Deck actions only an Operator may take. Reached through asOperator.
  */
-export function curatedDeckEditing({ db, clock }: CoreDeps) {
+export function curatedDeckEditing(deps: CoreDeps) {
+  const { db, clock } = deps;
   return {
+    /** Every Curated Deck, whatever its state, with its number of Words, by title. */
+    listCuratedDecks: () => listDecks(deps),
+
     /** Gives the Curated Deck `slug` the Topic `topicId`, replacing any other. */
     async setCuratedDeckTopic(slug: string, topicId: string): Promise<void> {
       const [topic] = await db

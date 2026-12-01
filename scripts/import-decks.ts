@@ -1,7 +1,7 @@
 /**
- * Imports every Curated Deck file in content/decks/ into DATABASE_URL.
- * Only creates Decks that do not exist yet: see importCuratedDecks in
- * src/core/curated-deck.ts.
+ * Imports every course file in content/courses/ and Curated Deck file in
+ * content/decks/ into DATABASE_URL. Only creates Courses and Decks that do
+ * not exist yet: see importContent in src/core/curated-deck.ts.
  *
  *   pnpm db:import-decks
  */
@@ -13,32 +13,43 @@ import postgres from "postgres";
 import { createCore, CuratedDeckValidationError } from "@/core";
 import * as schema from "@/db/schema";
 
-const DECKS_DIR = path.join(process.cwd(), "content", "decks");
+type Files = { source: string; content: unknown }[];
 
-async function readDeckFiles() {
-  const names = (await readdir(DECKS_DIR))
+/** The JSON files of content/`folder`, adding any that do not parse to `problems`. */
+async function readContentFiles(folder: string, problems: string[]) {
+  const dir = path.join(process.cwd(), "content", folder);
+  const names = (await readdir(dir))
     .filter((name) => name.endsWith(".json"))
     .sort();
-  const problems: string[] = [];
-  const files: { source: string; content: unknown }[] = [];
+  const files: Files = [];
   for (const name of names) {
-    const source = `content/decks/${name}`;
+    const source = `content/${folder}/${name}`;
     try {
       files.push({
         source,
-        content: JSON.parse(await readFile(path.join(DECKS_DIR, name), "utf8")),
+        content: JSON.parse(await readFile(path.join(dir, name), "utf8")),
       });
     } catch (error) {
       problems.push(`${source}: ${(error as Error).message}`);
     }
   }
-  if (problems.length > 0) throw new CuratedDeckValidationError(problems);
   return files;
+}
+
+/** "2 created, 1 skipped (already exist: a)" */
+function created({ created, skipped }: { created: number; skipped: string[] }) {
+  const which = skipped.length ? ` (already exist: ${skipped.join(", ")})` : "";
+  return `${created} created, ${skipped.length} skipped${which}`;
 }
 
 async function main() {
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is not set");
-  const files = await readDeckFiles();
+  const problems: string[] = [];
+  const files = {
+    courses: await readContentFiles("courses", problems),
+    decks: await readContentFiles("decks", problems),
+  };
+  if (problems.length > 0) throw new CuratedDeckValidationError(problems);
 
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
@@ -46,13 +57,11 @@ async function main() {
       db: drizzle({ client, schema }),
       clock: { now: () => new Date() },
     });
-    const { decks, words } = await core.importCuratedDecks(files);
-    const skipped = decks.skipped.length
-      ? ` (already exist: ${decks.skipped.join(", ")})`
-      : "";
+    const { courses, decks, words } = await core.importContent(files);
     console.log(
-      `Imported ${files.length} deck file(s).\n` +
-        `  Decks: ${decks.created} created, ${decks.skipped.length} skipped${skipped}\n` +
+      `Imported ${files.courses.length} course file(s) and ${files.decks.length} deck file(s).\n` +
+        `  Courses: ${created(courses)}\n` +
+        `  Decks: ${created(decks)}\n` +
         `  Words: ${words.created} created, ${words.reused} reused from the Word Library`,
     );
   } finally {

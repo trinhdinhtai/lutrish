@@ -57,8 +57,9 @@ export async function createTestCore({
 
   const core = createCore({ db, clock, passageWriter });
 
-  /** Imports deck files, as scripts/import-decks.ts does. */
-  const importDecks = (...decks: DeckFile[]) => core.importCuratedDecks(decks);
+  /** Imports deck files into the test Course, as scripts/import-decks.ts does. */
+  const importDecks = (...decks: ContentFile[]) =>
+    core.importContent({ courses: [courseFile()], decks });
 
   return {
     core,
@@ -83,17 +84,35 @@ export function wordInput(term: string, overrides: Record<string, string> = {}) 
   };
 }
 
-export type DeckFile = { source: string; content: unknown };
+export type ContentFile = { source: string; content: unknown };
+
+/** A course file; by default the TOEIC Course test Decks go in. */
+export function courseFile(
+  slug = "toeic",
+  overrides: Record<string, unknown> = {},
+): ContentFile {
+  return {
+    source: `courses/${slug}.json`,
+    content: { slug, title: slug.toUpperCase(), levelScale: "toeic", ...overrides },
+  };
+}
 
 /** A deck file for the Curated Deck `slug` holding `terms`, in order. */
-export function deckFile(slug: string, terms: string[] = ["agenda"]): DeckFile {
+export function deckFile(
+  slug: string,
+  terms: string[] = ["agenda"],
+  overrides: Record<string, unknown> = {},
+): ContentFile {
   return {
-    source: `${slug}.json`,
+    source: `decks/${slug}.json`,
     content: {
       slug,
+      course: "toeic",
+      level: "470-725",
       title: slug,
       description: `Bộ từ ${slug}.`,
       words: terms.map((term) => wordInput(term)),
+      ...overrides,
     },
   };
 }

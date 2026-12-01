@@ -31,13 +31,20 @@ export function enrollments({ db, clock }: CoreDeps) {
   }
 
   return {
-    /** Enrolls the Learner in a Curated Deck; enrolling again changes nothing. */
+    /**
+     * Enrolls the Learner in a published Curated Deck; enrolling again
+     * changes nothing.
+     */
     async enroll(learnerId: string, deckSlug: string): Promise<void> {
       const [deck] = await db
         .select({ id: schema.deck.id })
         .from(schema.deck)
         .where(
-          and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, deckSlug)),
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, deckSlug),
+            eq(schema.deck.state, "published"),
+          ),
         );
       if (!deck) throw new Error(`No Curated Deck "${deckSlug}"`);
 

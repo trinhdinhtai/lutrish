@@ -124,11 +124,33 @@ export const topic = pgTable(
   (t) => [uniqueIndex("topic_name_unique").on(sql`lower(${t.name})`)],
 );
 
-/** A Deck. Curated Decks have a stable slug so imports can find them again. */
+/**
+ * A Course: Curated Decks with one purpose, such as TOEIC. Its Decks' levels
+ * are labels on the Course's level scale; `seq` orders Courses as created.
+ */
+export const course = pgTable("course", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+  slug: text("slug").notNull().unique(),
+  title: text("title").notNull(),
+  levelScale: text("level_scale", { enum: ["cefr", "ielts", "toeic"] }).notNull(),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+});
+
+/**
+ * A Curated Deck, in exactly one Course. Its slug is stable so imports can
+ * find it again; Learners only see it once it is published.
+ */
 export const deck = pgTable("deck", {
   id: uuid("id").primaryKey().defaultRandom(),
   kind: text("kind", { enum: ["curated"] }).notNull(),
   slug: text("slug").unique(),
+  courseId: uuid("course_id")
+    .notNull()
+    .references(() => course.id),
+  /** A label on the level scale of the Deck's Course. */
+  level: text("level").notNull(),
+  state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
   title: text("title").notNull(),
   description: text("description").notNull(),
   /** The Topic of a Curated Deck; none until an Operator gives it one. */
