@@ -138,29 +138,47 @@ export const deck = pgTable("deck", {
 });
 
 /**
- * A Word: one meaning of an English term. Curated Words have a key that is
- * stable within their Deck, and are retired instead of deleted.
+ * A Library Word: one meaning of an English term, shared by every Curated
+ * Deck that lists it (ADR 0003). The Word Library holds one Word per term,
+ * whatever its case, and part of speech; terms are kept with single spaces.
  */
 export const word = pgTable(
   "word",
   {
     id: uuid("id").primaryKey().defaultRandom(),
-    deckId: uuid("deck_id")
-      .notNull()
-      .references(() => deck.id, { onDelete: "cascade" }),
-    key: text("key"),
-    position: integer("position").notNull(),
     term: text("term").notNull(),
     partOfSpeech: text("part_of_speech").notNull(),
     meaning: text("meaning").notNull(),
     ipa: text("ipa").notNull(),
     example: text("example").notNull(),
     exampleTranslation: text("example_translation").notNull(),
-    retiredAt: timestamp("retired_at", { withTimezone: true }),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
   },
-  (t) => [unique("word_deck_id_key_unique").on(t.deckId, t.key)],
+  (t) => [
+    uniqueIndex("word_term_part_of_speech_unique").on(
+      sql`lower(${t.term})`,
+      t.partOfSpeech,
+    ),
+  ],
+);
+
+/** A Library Word listed by a Curated Deck, at its place in the Deck. */
+export const deckWord = pgTable(
+  "deck_word",
+  {
+    deckId: uuid("deck_id")
+      .notNull()
+      .references(() => deck.id, { onDelete: "cascade" }),
+    wordId: uuid("word_id")
+      .notNull()
+      .references(() => word.id),
+    position: integer("position").notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.deckId, t.wordId] }),
+    index("deck_word_word_id_idx").on(t.wordId),
+  ],
 );
 
 /**

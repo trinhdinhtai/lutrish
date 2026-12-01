@@ -73,7 +73,6 @@ export async function createTestCore({
 /** A Word as a deck file lists it, with content made up from its term. */
 export function wordInput(term: string, overrides: Record<string, string> = {}) {
   return {
-    key: term,
     term,
     partOfSpeech: "n",
     meaning: `nghĩa của ${term}`,

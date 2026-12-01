@@ -1,7 +1,11 @@
-import { and, count, eq, gte, isNull, lt } from "drizzle-orm";
+import { and, count, eq, gte, lt } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
-import { dueCountToday, getLearner } from "./daily-review";
+import {
+  cardInActiveEnrollment,
+  dueCountToday,
+  getLearner,
+} from "./daily-review";
 import { streakOf } from "./studied-day";
 import { addDays, localDate, startOfLocalDate } from "./time";
 
@@ -33,21 +37,12 @@ async function forecastOf(q: Db, learner: Learner, now: Date) {
   const cards = await q
     .select({ dueAt: schema.card.dueAt })
     .from(schema.card)
-    .innerJoin(schema.word, eq(schema.word.id, schema.card.wordId))
-    .innerJoin(
-      schema.enrollment,
-      and(
-        eq(schema.enrollment.deckId, schema.word.deckId),
-        eq(schema.enrollment.learnerId, learner.id),
-        isNull(schema.enrollment.pausedAt),
-      ),
-    )
     .where(
       and(
         eq(schema.card.learnerId, learner.id),
-        isNull(schema.word.retiredAt),
         gte(schema.card.dueAt, from),
         lt(schema.card.dueAt, until),
+        cardInActiveEnrollment(q, learner.id),
       ),
     );
 
@@ -64,7 +59,7 @@ export function progresses({ db, clock }: CoreDeps) {
     /**
      * The Learner's Streak, whether they have studied today, how many Cards
      * are due today and in the coming days, and how many Words they have
-     * learned. Retired Words count in none of these.
+     * learned.
      */
     async progress(learnerId: string): Promise<Progress> {
       const now = clock.now();
@@ -77,10 +72,7 @@ export function progresses({ db, clock }: CoreDeps) {
         db
           .select({ learnedWordCount: count() })
           .from(schema.card)
-          .innerJoin(schema.word, eq(schema.word.id, schema.card.wordId))
-          .where(
-            and(eq(schema.card.learnerId, learnerId), isNull(schema.word.retiredAt)),
-          ),
+          .where(eq(schema.card.learnerId, learnerId)),
       ]);
       return { ...streak, dueToday, learnedWordCount, forecast };
     },

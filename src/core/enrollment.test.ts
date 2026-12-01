@@ -5,7 +5,7 @@ const now = new Date("2026-11-30T08:00:00Z");
 
 async function setup() {
   const test = await createTestCore({ now });
-  await test.importDecks(deck("hop-hanh"), deck("email"));
+  await test.importDecks(deck("hop-hanh"), deck("email", ["inbox"]));
   const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
   return { ...test, learner };
 }
@@ -52,8 +52,8 @@ describe("Enrollment", () => {
   describe("progress", () => {
     it("counts the Words of each Deck that became Cards, and which Enrollments are paused", async () => {
       const { core, importDecks, learner } = await setup();
-      await importDecks(deck("hop-hanh", ["agenda", "minutes", "deadline"]));
-      await core.enroll(learner.id, "hop-hanh");
+      await importDecks(deck("du-an", ["budget", "deadline", "milestone"]));
+      await core.enroll(learner.id, "du-an");
       await core.enroll(learner.id, "email");
       await core.pauseEnrollment(learner.id, "email");
 
@@ -61,24 +61,23 @@ describe("Enrollment", () => {
       await core.rate(learner.id, next!.wordId, "easy");
 
       expect(await core.enrollmentsOf(learner.id)).toEqual([
-        { deckSlug: "hop-hanh", paused: false, introducedWordCount: 1, wordCount: 3 },
+        { deckSlug: "du-an", paused: false, introducedWordCount: 1, wordCount: 3 },
         { deckSlug: "email", paused: true, introducedWordCount: 0, wordCount: 1 },
       ]);
     });
 
-    it("leaves retired Words out of both counts", async () => {
+    it("counts a Word learned through another Deck as introduced", async () => {
       const { core, importDecks, learner } = await setup();
-      await importDecks(deck("hop-hanh", ["agenda", "minutes", "deadline"]));
+      await importDecks(deck("cong-so", ["agenda", "office"]));
       await core.enroll(learner.id, "hop-hanh");
-      for (let i = 0; i < 2; i++) {
-        const { next } = await core.dailyReview(learner.id);
-        await core.rate(learner.id, next!.wordId, "easy");
-      }
+      const { next } = await core.dailyReview(learner.id);
+      await core.rate(learner.id, next!.wordId, "easy");
 
-      await importDecks(deck("hop-hanh", ["minutes", "deadline"]));
+      await core.enroll(learner.id, "cong-so");
 
       expect(await core.enrollmentsOf(learner.id)).toEqual([
-        { deckSlug: "hop-hanh", paused: false, introducedWordCount: 1, wordCount: 2 },
+        { deckSlug: "hop-hanh", paused: false, introducedWordCount: 1, wordCount: 1 },
+        { deckSlug: "cong-so", paused: false, introducedWordCount: 1, wordCount: 2 },
       ]);
     });
 

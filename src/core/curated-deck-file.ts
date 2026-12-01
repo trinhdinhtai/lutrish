@@ -7,7 +7,6 @@ export type CuratedDeckFile = {
 };
 
 export type CuratedWordInput = {
-  key: string;
   term: string;
   partOfSpeech: string;
   meaning: string;
@@ -46,7 +45,20 @@ const WORD_TEXT_FIELDS = [
   "example",
   "exampleTranslation",
 ] as const;
-const WORD_FIELDS = ["key", "partOfSpeech", ...WORD_TEXT_FIELDS];
+const WORD_FIELDS = ["partOfSpeech", ...WORD_TEXT_FIELDS];
+
+/** A term with single spaces between its words and none around them. */
+export function normalizeTerm(term: string) {
+  return term.trim().replace(/\s+/g, " ");
+}
+
+/**
+ * What makes two Words the same Word: the term, whatever its case and extra
+ * spaces, and the part of speech.
+ */
+export function sameWordKey(term: string, partOfSpeech: string) {
+  return `${normalizeTerm(term).toLowerCase()} (${partOfSpeech})`;
+}
 
 function isObject(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -94,19 +106,12 @@ export function parseCuratedDeckFiles(
       problem("words", "must be a list");
       continue;
     }
-    const keys = new Set<string>();
+    const seen = new Set<string>();
     content.words.forEach((word: unknown, i) => {
       const at = `words[${i}]`;
       if (!isObject(word)) {
         problem(at, "must be an object");
         return;
-      }
-      if (typeof word.key !== "string" || !SLUG.test(word.key)) {
-        problem(`${at}.key`, "must be lowercase letters, digits and dashes");
-      } else if (keys.has(word.key)) {
-        problem(`${at}.key`, `"${word.key}" is already used in this Deck`);
-      } else {
-        keys.add(word.key);
       }
       if (!PARTS_OF_SPEECH.includes(word.partOfSpeech as string)) {
         problem(
@@ -123,6 +128,11 @@ export function parseCuratedDeckFiles(
         if (!WORD_FIELDS.includes(field)) {
           problem(`${at}.${field}`, "unknown field");
         }
+      }
+      if (isText(word.term) && typeof word.partOfSpeech === "string") {
+        const key = sameWordKey(word.term as string, word.partOfSpeech);
+        if (seen.has(key)) problem(at, `"${key}" is already in this Deck`);
+        seen.add(key);
       }
     });
   }

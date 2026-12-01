@@ -39,7 +39,6 @@ Mỗi Curated Deck là một file JSON trong `content/decks/` (mẫu: `hop-hanh.
   "description": "Từ vựng để tham gia và điều phối các cuộc họp công việc.",
   "words": [
     {
-      "key": "agenda-n",
       "term": "agenda",
       "partOfSpeech": "n",
       "meaning": "chương trình họp",
@@ -51,10 +50,10 @@ Mỗi Curated Deck là một file JSON trong `content/decks/` (mẫu: `hop-hanh.
 }
 ```
 
-- `slug` (Deck) và `key` (Word) là khóa ổn định: chỉ gồm chữ thường, số và dấu gạch ngang. Đừng đổi khóa sau khi đã import, vì đổi khóa nghĩa là retire Word cũ và tạo Word mới.
-- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word, khóa `book-n` và `book-v`).
-- Import lại an toàn: Word mới được tạo, Word sửa nội dung được cập nhật tại chỗ, Word bị gỡ khỏi file được đánh dấu retired (không xóa) và quay lại nếu thêm lại vào file. Chạy hai lần liên tiếp không đổi gì.
-- Muốn gỡ cả một Deck thì giữ file và xóa hết `words`: import sẽ retire toàn bộ Word. Xóa hẳn file thì import bỏ qua Deck đó, Deck vẫn hiện với Word cũ.
+- `slug` của Deck chỉ gồm chữ thường, số và dấu gạch ngang.
+- `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word).
+- Word nằm trong Word Library dùng chung (ADR 0003): Word có cùng từ (không phân biệt hoa thường, bỏ khoảng trắng thừa) và loại từ là một Word. Import dùng lại Library Word đã có, giữ nguyên nội dung của nó; trong một Deck không được lặp Word.
+- Import chỉ tạo Deck mới (ADR 0002). Deck có `slug` đã tồn tại thì bị bỏ qua và được liệt kê trong kết quả; muốn sửa Deck đã có thì sửa trong ứng dụng.
 - File sai định dạng thì không import gì cả, script liệt kê từng lỗi kèm tên file và vị trí.
 
 ## Cấu trúc

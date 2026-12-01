@@ -4,7 +4,6 @@
   "description": "Từ vựng để tham gia và điều phối các cuộc họp công việc.",
   "words": [
     {
-      "key": "agenda-n",
       "term": "agenda",
       "partOfSpeech": "n",
       "meaning": "chương trình họp, danh sách nội dung cần bàn",
@@ -13,7 +12,6 @@
       "exampleTranslation": "Chúng ta cùng xem qua chương trình họp trước khi bắt đầu nhé."
     },
     {
-      "key": "attendee-n",
       "term": "attendee",
       "partOfSpeech": "n",
       "meaning": "người tham dự",
@@ -22,7 +20,6 @@
       "exampleTranslation": "Tất cả người tham dự đã nhận được slide qua email."
     },
     {
-      "key": "minutes-n",
       "term": "minutes",
       "partOfSpeech": "n",
       "meaning": "biên bản cuộc họp",
@@ -31,7 +28,6 @@
       "exampleTranslation": "Hôm nay bạn ghi biên bản cuộc họp được không?"
     },
     {
-      "key": "postpone-v",
       "term": "postpone",
       "partOfSpeech": "v",
       "meaning": "hoãn lại, dời sang thời điểm khác",
@@ -40,7 +36,6 @@
       "exampleTranslation": "Chúng ta cần hoãn cuộc họp đến thứ Sáu."
     },
     {
-      "key": "action-item-n",
       "term": "action item",
       "partOfSpeech": "n",
       "meaning": "đầu việc cần làm sau cuộc họp",
@@ -49,7 +44,6 @@
       "exampleTranslation": "Mỗi đầu việc đều có người phụ trách và hạn chót."
     },
     {
-      "key": "follow-up-v",
       "term": "follow up",
       "partOfSpeech": "phrasal verb",
       "meaning": "theo dõi tiếp, liên hệ lại sau",
@@ -58,7 +52,6 @@
       "exampleTranslation": "Tôi sẽ liên hệ lại với khách hàng sau cuộc gọi."
     },
     {
-      "key": "consensus-n",
       "term": "consensus",
       "partOfSpeech": "n",
       "meaning": "sự đồng thuận",
@@ -67,7 +60,6 @@
       "exampleTranslation": "Cuối cùng chúng tôi đã đạt được đồng thuận về ngân sách."
     },
     {
-      "key": "brainstorm-v",
       "term": "brainstorm",
       "partOfSpeech": "v",
       "meaning": "cùng nhau đưa ra ý tưởng",
@@ -76,7 +68,6 @@
       "exampleTranslation": "Chúng ta cùng nghĩ vài cái tên cho sản phẩm mới nhé."
     },
     {
-      "key": "wrap-up-v",
       "term": "wrap up",
       "partOfSpeech": "phrasal verb",
       "meaning": "kết thúc, tổng kết",
@@ -85,7 +76,6 @@
       "exampleTranslation": "Chúng ta còn năm phút, vậy hãy tổng kết lại nhé."
     },
     {
-      "key": "on-the-same-page-phrase",
       "term": "on the same page",
       "partOfSpeech": "phrase",
       "meaning": "hiểu ý nhau, thống nhất cách hiểu",

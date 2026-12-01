@@ -1,4 +1,4 @@
-import { and, asc, count, eq, isNull } from "drizzle-orm";
+import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 
@@ -75,7 +75,7 @@ export function enrollments({ db, clock }: CoreDeps) {
 
     /**
      * The Learner's Enrollments, oldest first, with how many of each Deck's
-     * Words became their Cards. Retired Words count in neither number.
+     * Words are their Cards, learned through this Deck or another one.
      */
     async enrollmentsOf(learnerId: string): Promise<EnrollmentSummary[]> {
       const rows = await db
@@ -83,18 +83,15 @@ export function enrollments({ db, clock }: CoreDeps) {
           deckSlug: schema.deck.slug,
           pausedAt: schema.enrollment.pausedAt,
           introducedWordCount: count(schema.card.id),
-          wordCount: count(schema.word.id),
+          wordCount: count(schema.deckWord.wordId),
         })
         .from(schema.enrollment)
         .innerJoin(schema.deck, eq(schema.deck.id, schema.enrollment.deckId))
-        .leftJoin(
-          schema.word,
-          and(eq(schema.word.deckId, schema.deck.id), isNull(schema.word.retiredAt)),
-        )
+        .leftJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
         .leftJoin(
           schema.card,
           and(
-            eq(schema.card.wordId, schema.word.id),
+            eq(schema.card.wordId, schema.deckWord.wordId),
             eq(schema.card.learnerId, learnerId),
           ),
         )

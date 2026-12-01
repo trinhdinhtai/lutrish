@@ -1,8 +1,9 @@
-import { and, asc, count, eq, isNull } from "drizzle-orm";
+import { and, asc, count, eq, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
 import type { Topic } from "./topic";
 import {
+  normalizeTerm,
   parseCuratedDeckFiles,
   type CuratedWordInput,
 } from "./curated-deck-file";
@@ -17,109 +18,80 @@ export type CuratedDeckSummary = {
   wordCount: number;
 };
 
-/** How many Decks and Words an import created, updated or retired. */
+/**
+ * What an import did: the Decks it created and the slugs it skipped because
+ * the Deck already exists, and the Library Words it created or reused.
+ */
 export type ImportSummary = {
-  decks: { created: number; updated: number };
-  words: { created: number; updated: number; retired: number };
+  decks: { created: number; skipped: string[] };
+  words: { created: number; reused: number };
 };
 
 export type CuratedDeck = Omit<CuratedDeckSummary, "wordCount" | "topic"> & {
   words: CuratedWord[];
 };
 
-/** Whether `row` already holds every value in `fields`. */
-function sameFields(row: Record<string, unknown>, fields: Record<string, unknown>) {
-  return Object.entries(fields).every(([name, value]) => row[name] === value);
-}
-
 export function curatedDecks({ db, clock }: CoreDeps) {
   return {
-    /** Creates or updates Curated Decks and their Words from deck files. */
+    /**
+     * Creates the Curated Decks of deck files that do not exist yet. A Deck
+     * whose slug exists is skipped, since Decks are edited in the app (ADR
+     * 0002). Each Word is the Library Word with the same term and part of
+     * speech if there is one, as it is in the library; otherwise it is new.
+     */
     async importCuratedDecks(
       files: { source: string; content: unknown }[],
     ): Promise<ImportSummary> {
       const decks = parseCuratedDeckFiles(files);
       const now = clock.now();
       const summary: ImportSummary = {
-        decks: { created: 0, updated: 0 },
-        words: { created: 0, updated: 0, retired: 0 },
+        decks: { created: 0, skipped: [] },
+        words: { created: 0, reused: 0 },
       };
 
       await db.transaction(async (tx) => {
         for (const input of decks) {
-          const deckFields = {
-            title: input.title,
-            description: input.description,
-          };
-          let [deck] = await tx
-            .select()
-            .from(schema.deck)
-            .where(
-              and(
-                eq(schema.deck.kind, "curated"),
-                eq(schema.deck.slug, input.slug),
-              ),
-            );
+          const [deck] = await tx
+            .insert(schema.deck)
+            .values({
+              kind: "curated",
+              slug: input.slug,
+              title: input.title,
+              description: input.description,
+              createdAt: now,
+              updatedAt: now,
+            })
+            .onConflictDoNothing({ target: schema.deck.slug })
+            .returning({ id: schema.deck.id });
           if (!deck) {
-            [deck] = await tx
-              .insert(schema.deck)
-              .values({
-                kind: "curated",
-                slug: input.slug,
-                ...deckFields,
-                createdAt: now,
-                updatedAt: now,
-              })
-              .returning();
-            summary.decks.created++;
-          } else if (!sameFields(deck, deckFields)) {
-            summary.decks.updated++;
-            await tx
-              .update(schema.deck)
-              .set({ ...deckFields, updatedAt: now })
-              .where(eq(schema.deck.id, deck.id));
+            summary.decks.skipped.push(input.slug);
+            continue;
           }
+          summary.decks.created++;
 
-          const existing = new Map(
-            (
-              await tx
-                .select()
-                .from(schema.word)
-                .where(eq(schema.word.deckId, deck.id))
-            ).map((w) => [w.key, w]),
-          );
-
-          for (const [position, { key, ...content }] of input.words.entries()) {
-            const fields = { ...content, position, retiredAt: null };
-            const current = existing.get(key);
-            if (!current) {
-              await tx.insert(schema.word).values({
-                deckId: deck.id,
-                key,
-                ...fields,
-                createdAt: now,
-                updatedAt: now,
-              });
+          for (const [position, content] of input.words.entries()) {
+            const term = normalizeTerm(content.term);
+            let [word] = await tx
+              .select({ id: schema.word.id })
+              .from(schema.word)
+              .where(
+                and(
+                  eq(sql`lower(${schema.word.term})`, term.toLowerCase()),
+                  eq(schema.word.partOfSpeech, content.partOfSpeech),
+                ),
+              );
+            if (word) {
+              summary.words.reused++;
+            } else {
+              [word] = await tx
+                .insert(schema.word)
+                .values({ ...content, term, createdAt: now, updatedAt: now })
+                .returning({ id: schema.word.id });
               summary.words.created++;
-            } else if (!sameFields(current, fields)) {
-              summary.words.updated++;
-              await tx
-                .update(schema.word)
-                .set({ ...fields, updatedAt: now })
-                .where(eq(schema.word.id, current.id));
             }
-          }
-
-          // Removed Words are retired, not deleted: Learners' Cards and
-          // review history point at them.
-          const kept = new Set(input.words.map((w) => w.key));
-          for (const current of existing.values()) {
-            if (current.retiredAt || kept.has(current.key!)) continue;
-            summary.words.retired++;
             await tx
-              .update(schema.word)
-              .set({ retiredAt: now, updatedAt: now })
-              .where(eq(schema.word.id, current.id));
+              .insert(schema.deckWord)
+              .values({ deckId: deck.id, wordId: word.id, position });
           }
         }
       });
@@ -127,7 +99,7 @@ export function curatedDecks({ db, clock }: CoreDeps) {
       return summary;
     },
 
-    /** Curated Decks with their number of Words still in use, by title. */
+    /** Curated Decks with their number of Words, by title. */
     async listCuratedDecks(): Promise<CuratedDeckSummary[]> {
       const rows = await db
         .select({
@@ -136,17 +108,11 @@ export function curatedDecks({ db, clock }: CoreDeps) {
           description: schema.deck.description,
           topicId: schema.topic.id,
           topicName: schema.topic.name,
-          wordCount: count(schema.word.id),
+          wordCount: count(schema.deckWord.wordId),
         })
         .from(schema.deck)
         .leftJoin(schema.topic, eq(schema.topic.id, schema.deck.topicId))
-        .leftJoin(
-          schema.word,
-          and(
-            eq(schema.word.deckId, schema.deck.id),
-            isNull(schema.word.retiredAt),
-          ),
-        )
+        .leftJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
         .where(eq(schema.deck.kind, "curated"))
         .groupBy(schema.deck.id, schema.topic.id)
         .orderBy(asc(schema.deck.title));
@@ -157,7 +123,7 @@ export function curatedDecks({ db, clock }: CoreDeps) {
       }));
     },
 
-    /** A Curated Deck with its Words still in use, in file order. */
+    /** A Curated Deck with its Words, in Deck order. */
     async getCuratedDeck(slug: string): Promise<CuratedDeck | null> {
       const [deck] = await db
         .select()
@@ -170,7 +136,6 @@ export function curatedDecks({ db, clock }: CoreDeps) {
       const words = await db
         .select({
           id: schema.word.id,
-          key: schema.word.key,
           term: schema.word.term,
           partOfSpeech: schema.word.partOfSpeech,
           meaning: schema.word.meaning,
@@ -178,17 +143,16 @@ export function curatedDecks({ db, clock }: CoreDeps) {
           example: schema.word.example,
           exampleTranslation: schema.word.exampleTranslation,
         })
-        .from(schema.word)
-        .where(
-          and(eq(schema.word.deckId, deck.id), isNull(schema.word.retiredAt)),
-        )
-        .orderBy(asc(schema.word.position));
+        .from(schema.deckWord)
+        .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
+        .where(eq(schema.deckWord.deckId, deck.id))
+        .orderBy(asc(schema.deckWord.position));
 
       return {
         slug,
         title: deck.title,
         description: deck.description,
-        words: words as CuratedWord[],
+        words,
       };
     },
   };

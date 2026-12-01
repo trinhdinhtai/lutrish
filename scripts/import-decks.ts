@@ -1,6 +1,7 @@
 /**
  * Imports every Curated Deck file in content/decks/ into DATABASE_URL.
- * Safe to re-run: see importCuratedDecks in src/core/curated-deck.ts.
+ * Only creates Decks that do not exist yet: see importCuratedDecks in
+ * src/core/curated-deck.ts.
  *
  *   pnpm db:import-decks
  */
@@ -46,10 +47,13 @@ async function main() {
       clock: { now: () => new Date() },
     });
     const { decks, words } = await core.importCuratedDecks(files);
+    const skipped = decks.skipped.length
+      ? ` (already exist: ${decks.skipped.join(", ")})`
+      : "";
     console.log(
       `Imported ${files.length} deck file(s).\n` +
-        `  Decks: ${decks.created} created, ${decks.updated} updated\n` +
-        `  Words: ${words.created} created, ${words.updated} updated, ${words.retired} retired`,
+        `  Decks: ${decks.created} created, ${decks.skipped.length} skipped${skipped}\n` +
+        `  Words: ${words.created} created, ${words.reused} reused from the Word Library`,
     );
   } finally {
     await client.end();
