@@ -141,6 +141,8 @@ describe("Operator editing Curated Decks", () => {
     for (const action of [
       "createDraftDeck",
       "editCuratedDeck",
+      "publishCuratedDeck",
+      "hideCuratedDeck",
     ]) {
       expect(core).not.toHaveProperty(action);
     }
@@ -242,5 +244,44 @@ describe("Operator editing Curated Decks", () => {
     await expect(
       operator.editCuratedDeck("no-such-deck", details),
     ).rejects.toThrow('No Curated Deck "no-such-deck"');
+  });
+
+  it("publishes a draft Deck for Learners", async () => {
+    const { core, operator } = await withCourse();
+    const slug = await operator.createDraftDeck("toeic", details);
+
+    await operator.publishCuratedDeck(slug);
+
+    expect(await core.listCuratedDecks({ course: "toeic" })).toEqual([
+      expect.objectContaining({ slug, state: "published" }),
+    ]);
+    expect(await core.getCuratedDeck(slug)).not.toBeNull();
+  });
+
+  it("hides a published Deck from its Course, and publishes it again", async () => {
+    const { core, operator } = await withCourse();
+    const slug = await operator.createDraftDeck("toeic", details);
+    await operator.publishCuratedDeck(slug);
+
+    await operator.hideCuratedDeck(slug);
+
+    expect(await core.listCuratedDecks({ course: "toeic" })).toEqual([]);
+    expect(await core.getCuratedDeck(slug)).toBeNull();
+    expect(await operator.getCuratedDeckSummary(slug)).toMatchObject({
+      state: "hidden",
+    });
+
+    await operator.publishCuratedDeck(slug);
+
+    expect(await core.getCuratedDeck(slug)).not.toBeNull();
+  });
+
+  it("does not hide a draft Deck", async () => {
+    const { operator } = await withCourse();
+    const slug = await operator.createDraftDeck("toeic", details);
+
+    await expect(operator.hideCuratedDeck(slug)).rejects.toThrow(
+      `Curated Deck "${slug}" is draft`,
+    );
   });
 });

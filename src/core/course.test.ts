@@ -68,15 +68,22 @@ describe("Course", () => {
     });
 
     it("are shown only once published", async () => {
-      const { core, setDeckState } = await setup();
+      const { core, signInOperator } = await setup();
+      const operator = await signInOperator();
 
-      await setDeckState("hop-hanh", "draft");
-      await setDeckState("email", "hidden");
+      const draft = await operator.createDraftDeck("toeic", {
+        title: "Đàm phán",
+        description: "",
+        level: "470-725",
+        topicId: null,
+      });
+      await operator.hideCuratedDeck("email");
 
       expect(slugsOf(await core.listCuratedDecks({ course: "toeic" }))).toEqual([
         "cong-so",
+        "hop-hanh",
       ]);
-      expect(await core.getCuratedDeck("hop-hanh")).toBeNull();
+      expect(await core.getCuratedDeck(draft)).toBeNull();
       expect(await core.getCuratedDeck("email")).toBeNull();
     });
   });
@@ -139,11 +146,11 @@ describe("Course", () => {
     });
 
     it("are none in a Deck that is not published", async () => {
-      const { core, signIn, learn, setDeckState } = await setup();
+      const { core, signIn, learn, signInOperator } = await setup();
       const lan = await signIn("lan@example.com");
       await learn(lan.id, "cong-so", 2);
 
-      await setDeckState("cong-so", "hidden");
+      await (await signInOperator()).hideCuratedDeck("cong-so");
 
       expect(await core.learnedWordIds(lan.id, "cong-so")).toEqual([]);
     });

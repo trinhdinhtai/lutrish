@@ -338,6 +338,27 @@ async function checkDetails(
 export function curatedDeckEditing(deps: CoreDeps) {
   const { db, clock } = deps;
 
+  /** The Curated Deck `slug` moved to `state`, if it is now in one of `from`. */
+  async function moveDeck(
+    slug: string,
+    from: DeckState[],
+    state: DeckState,
+  ): Promise<void> {
+    const [deck] = await db
+      .select({ id: schema.deck.id, state: schema.deck.state })
+      .from(schema.deck)
+      .where(and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)));
+    if (!deck) throw new Error(`No Curated Deck "${slug}"`);
+    if (deck.state === state) return;
+    if (!from.includes(deck.state)) {
+      throw new Error(`Curated Deck "${slug}" is ${deck.state}, not ${from.join(" or ")}`);
+    }
+    await db
+      .update(schema.deck)
+      .set({ state, updatedAt: clock.now() })
+      .where(eq(schema.deck.id, deck.id));
+  }
+
   return {
     /**
      * Curated Decks whatever their state, with their number of Words, by
@@ -424,6 +445,13 @@ export function curatedDeckEditing(deps: CoreDeps) {
         .set({ ...checked, updatedAt: clock.now() })
         .where(eq(schema.deck.id, deck.id));
     },
+
+    /** Publishes the draft or hidden Curated Deck `slug` for Learners. */
+    publishCuratedDeck: (slug: string) =>
+      moveDeck(slug, ["draft", "hidden"], "published"),
+
+    /** Hides the published Curated Deck `slug` from its Course. */
+    hideCuratedDeck: (slug: string) => moveDeck(slug, ["published"], "hidden"),
 
     /** Gives the Curated Deck `slug` the Topic `topicId`, replacing any other. */
     async setCuratedDeckTopic(slug: string, topicId: string): Promise<void> {
