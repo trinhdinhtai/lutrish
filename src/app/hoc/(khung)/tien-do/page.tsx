@@ -1,41 +1,19 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowLeft } from "lucide-react";
-import { Brand } from "@/components/brand";
-import { buttonVariants } from "@/components/ui/button";
 import type { Progress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { SignOutButton } from "@/components/sign-out-button";
 
 export const metadata: Metadata = { title: "Tiến độ · Lutrish" };
 
 export default function ProgressPage() {
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-8 px-4 py-6 sm:px-6">
-      <header className="flex items-center justify-between">
-        <Brand />
-        <SignOutButton />
-      </header>
-      <section className="flex flex-col gap-2">
-        <Link
-          href="/hoc"
-          className={buttonVariants({
-            variant: "ghost",
-            size: "sm",
-            className: "-ml-2 self-start",
-          })}
-        >
-          <ArrowLeft />
-          Trang học
-        </Link>
-        <h1 className="text-2xl font-semibold tracking-tight">Tiến độ</h1>
-      </section>
+    <div className="flex w-full max-w-3xl flex-col gap-8">
+      <h1 className="text-2xl font-semibold tracking-tight">Tiến độ</h1>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <ProgressReport />
       </Suspense>
-    </main>
+    </div>
   );
 }
 

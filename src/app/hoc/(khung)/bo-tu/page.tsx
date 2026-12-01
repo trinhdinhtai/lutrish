@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
-import { ArrowLeft, Pause, Play } from "lucide-react";
-import { Brand } from "@/components/brand";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Pause, Play } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardAction,
@@ -14,7 +12,6 @@ import {
 } from "@/components/ui/card";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { SignOutButton } from "@/components/sign-out-button";
 import type { EnrollmentSummary } from "@/core";
 import {
   enrollAction,
@@ -22,36 +19,21 @@ import {
   resumeEnrollmentAction,
 } from "./actions";
 
-export const metadata: Metadata = { title: "Bộ từ của Lutrish · Lutrish" };
+export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
 export default function DecksPage() {
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-8 px-4 py-6 sm:px-6">
-      <header className="flex items-center justify-between">
-        <Brand />
-        <SignOutButton />
-      </header>
+    <div className="flex w-full max-w-3xl flex-col gap-8">
       <section className="flex flex-col gap-2">
-        <Link
-          href="/hoc"
-          className={buttonVariants({
-            variant: "ghost",
-            size: "sm",
-            className: "-ml-2 self-start",
-          })}
-        >
-          <ArrowLeft />
-          Trang học
-        </Link>
-        <h1 className="text-2xl font-semibold tracking-tight">Bộ từ của Lutrish</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Từ vựng</h1>
         <p className="text-muted-foreground">
-          Các bộ từ theo chủ đề công việc do Lutrish biên soạn.
+          Các bộ từ Lutrish biên soạn theo từng khoá học, kèm nghĩa tiếng Việt, phiên âm và câu ví dụ.
         </p>
       </section>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <DeckList />
       </Suspense>
-    </main>
+    </div>
   );
 }
 
