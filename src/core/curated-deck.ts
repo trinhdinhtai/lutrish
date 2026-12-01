@@ -452,23 +452,5 @@ export function curatedDeckEditing(deps: CoreDeps) {
 
     /** Hides the published Curated Deck `slug` from its Course. */
     hideCuratedDeck: (slug: string) => moveDeck(slug, ["published"], "hidden"),
-
-    /** Gives the Curated Deck `slug` the Topic `topicId`, replacing any other. */
-    async setCuratedDeckTopic(slug: string, topicId: string): Promise<void> {
-      const [topic] = await db
-        .select({ id: schema.topic.id })
-        .from(schema.topic)
-        .where(eq(schema.topic.id, topicId));
-      if (!topic) throw new Error(`No Topic "${topicId}"`);
-
-      const updated = await db
-        .update(schema.deck)
-        .set({ topicId, updatedAt: clock.now() })
-        .where(
-          and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)),
-        )
-        .returning({ id: schema.deck.id });
-      if (updated.length === 0) throw new Error(`No Curated Deck "${slug}"`);
-    },
   };
 }

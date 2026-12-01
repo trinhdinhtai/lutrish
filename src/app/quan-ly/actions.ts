@@ -25,14 +25,3 @@ export async function createTopicAction(
   refresh();
   return { error: null };
 }
-
-export async function setCuratedDeckTopicAction(formData: FormData) {
-  const operator = await requireOperator();
-  const slug = formData.get("slug");
-  const topicId = formData.get("topicId");
-  if (typeof slug !== "string" || typeof topicId !== "string" || !topicId) {
-    throw new Error("Missing Deck slug or Topic");
-  }
-  await operator.setCuratedDeckTopic(slug, topicId);
-  refresh();
-}

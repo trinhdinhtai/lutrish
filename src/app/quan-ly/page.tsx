@@ -5,7 +5,6 @@ import { ArrowRight, ChevronRight, Plus } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { requireOperator } from "@/server/session";
 import { CreateTopicForm } from "./create-topic-form";
-import { DeckTopicSelect } from "./deck-topic-select";
 import { LEVEL_SCALE_LABELS } from "./khoa-hoc/labels";
 import { OperatorShell } from "./operator-shell";
 
@@ -31,15 +30,6 @@ export default function OperatorPage() {
       </section>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
         <CourseList />
-      </Suspense>
-      <section className="flex flex-col gap-2">
-        <h2 className="text-xl font-semibold tracking-tight">Bộ từ của Lutrish</h2>
-        <p className="text-muted-foreground">
-          Các bộ từ dùng chung cho mọi người học.
-        </p>
-      </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
-        <CuratedDeckTable />
       </Suspense>
       <section className="flex flex-col gap-2">
         <h2 className="text-xl font-semibold tracking-tight">Bài đọc</h2>
@@ -109,59 +99,6 @@ async function CourseList() {
         );
       })}
     </ul>
-  );
-}
-
-async function CuratedDeckTable() {
-  const operator = await requireOperator();
-  const [decks, topics] = await Promise.all([
-    operator.listCuratedDecks(),
-    operator.listTopics(),
-  ]);
-
-  if (decks.length === 0) {
-    return <p className="text-muted-foreground">Chưa có bộ từ nào.</p>;
-  }
-
-  return (
-    <div className="overflow-x-auto rounded-xl ring-1 ring-foreground/10">
-      <table className="w-full text-sm">
-        <thead className="bg-muted/50 text-left text-muted-foreground">
-          <tr>
-            <th scope="col" className="px-4 py-3 font-medium">
-              Tiêu đề
-            </th>
-            <th scope="col" className="px-4 py-3 font-medium">
-              Chủ đề
-            </th>
-            <th scope="col" className="px-4 py-3 text-right font-medium">
-              Số từ
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {decks.map((deck) => (
-            <tr key={deck.slug} className="border-t border-foreground/10">
-              <td className="px-4 py-3">
-                <div className="font-medium">{deck.title}</div>
-                <div className="text-muted-foreground">{deck.description}</div>
-              </td>
-              <td className="px-4 py-3">
-                <DeckTopicSelect
-                  slug={deck.slug}
-                  deckTitle={deck.title}
-                  topicId={deck.topic?.id ?? null}
-                  topics={topics}
-                />
-              </td>
-              <td className="px-4 py-3 text-right tabular-nums">
-                {deck.wordCount}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
   );
 }
 

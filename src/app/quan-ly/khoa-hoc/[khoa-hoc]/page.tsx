@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Plus } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { buttonVariants } from "@/components/ui/button";
 import type { Course, CuratedDeckSummary } from "@/core";
 import { requireOperator } from "@/server/session";
 import { levelLabel } from "@/app/hoc/tu-vung/labels";
@@ -59,7 +60,16 @@ async function CourseEditor({ params }: { params: Props["params"] }) {
         scaleLocked={decks.length > 0}
       />
       <section className="flex flex-col gap-4">
-        <h2 className="text-xl font-semibold tracking-tight">Bộ từ</h2>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-xl font-semibold tracking-tight">Bộ từ</h2>
+          <Link
+            href={`/quan-ly/khoa-hoc/${course.slug}/moi`}
+            className={buttonVariants()}
+          >
+            <Plus />
+            Thêm bộ từ
+          </Link>
+        </div>
         <DeckTable course={course} decks={decks} />
       </section>
     </>
@@ -84,7 +94,7 @@ function DeckTable({
   return (
     <div className="overflow-x-auto rounded-xl ring-1 ring-foreground/10">
       <table className="w-full text-sm">
-        <thead className="bg-muted/50 text-left text-muted-foreground">
+        <thead className="bg-muted/50 text-left whitespace-nowrap text-muted-foreground">
           <tr>
             <th scope="col" className="px-4 py-3 font-medium">
               Tiêu đề
@@ -106,8 +116,13 @@ function DeckTable({
         <tbody>
           {sorted.map((deck) => (
             <tr key={deck.slug} className="border-t border-foreground/10">
-              <td className="max-w-sm px-4 py-3">
-                <div className="font-medium">{deck.title}</div>
+              <td className="max-w-sm min-w-48 px-4 py-3">
+                <Link
+                  href={`/quan-ly/khoa-hoc/${course.slug}/${deck.slug}`}
+                  className="font-medium underline-offset-4 hover:underline"
+                >
+                  {deck.title}
+                </Link>
                 {deck.description && (
                   <div className="line-clamp-2 text-muted-foreground">
                     {deck.description}
