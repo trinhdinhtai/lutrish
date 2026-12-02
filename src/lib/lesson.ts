@@ -2,19 +2,19 @@ import type { LessonResult } from "@/core";
 
 /**
  * The rounds of a lesson:
- * - Chép lại (`copy`): type the Word shown, to get familiar; not scored.
+ * - Làm quen (`intro`): see and hear the Word, then go on; not scored.
  * - Quiz (`choice`): pick the meaning of the Word.
  * - Quiz ngược (`reverse`): pick the Word for the meaning shown.
  * - Viết lại (`write`): type the Word from its meaning, with hints.
  * - Lật thẻ (`flip`): show the answer, then say Chưa nhớ or Đã nhớ.
  */
-export type Round = "copy" | "choice" | "reverse" | "write" | "flip";
+export type Round = "intro" | "choice" | "reverse" | "write" | "flip";
 
 /** How many Words a Learner picks Học for before a lesson starts. */
 export const LESSON_SIZE = 5;
 
-/** Nạp sâu ghi nhớ: Chép lại, Quiz, Quiz ngược, then Viết lại. */
-export const DEEP_ROUNDS: readonly Round[] = ["copy", "choice", "reverse", "write"];
+/** Nạp sâu ghi nhớ: Làm quen, Quiz, Quiz ngược, then Viết lại. */
+export const DEEP_ROUNDS: readonly Round[] = ["intro", "choice", "reverse", "write"];
 
 /** Nạp nhanh với Flashcard: Lật thẻ only. */
 export const QUICK_ROUNDS: readonly Round[] = ["flip"];
@@ -64,7 +64,7 @@ export function currentStep(lesson: Lesson): Step | null {
 /**
  * The lesson after the Learner answered the current step: right or wrong,
  * or Đã nhớ or Chưa nhớ on Lật thẻ. A Word answered wrong is missed and
- * asked again at the end of the round, except in Chép lại, which is not
+ * asked again at the end of the round, except in Làm quen, which is not
  * scored.
  */
 export function answer(lesson: Lesson, correct: boolean): Lesson {
@@ -72,7 +72,7 @@ export function answer(lesson: Lesson, correct: boolean): Lesson {
   if (!step) throw new Error("The lesson is over");
   const [wordId, ...rest] = lesson.queue;
   const next: Lesson =
-    correct || step.round === "copy"
+    correct || step.round === "intro"
       ? { ...lesson, queue: rest }
       : {
           ...lesson,

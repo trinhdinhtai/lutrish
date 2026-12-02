@@ -25,11 +25,11 @@ function play(
 }
 
 describe("Nạp sâu lesson", () => {
-  it("asks each Word in Chép lại, Quiz, Quiz ngược and Viết lại, in that order", () => {
+  it("asks each Word in Làm quen, Quiz, Quiz ngược and Viết lại, in that order", () => {
     const { steps, lesson } = play(startLesson(["a", "b"], DEEP_ROUNDS), () => true);
 
     expect(steps).toEqual([
-      "copy:a", "copy:b",
+      "intro:a", "intro:b",
       "choice:a", "choice:b",
       "reverse:a", "reverse:b",
       "write:a", "write:b",
@@ -40,10 +40,10 @@ describe("Nạp sâu lesson", () => {
     ]);
   });
 
-  it("does not score Chép lại", () => {
-    const { steps, lesson } = play(startLesson(["a"], DEEP_ROUNDS), (step) => step.round !== "copy");
+  it("does not score Làm quen", () => {
+    const { steps, lesson } = play(startLesson(["a"], DEEP_ROUNDS), (step) => step.round !== "intro");
 
-    expect(steps).toEqual(["copy:a", "choice:a", "reverse:a", "write:a"]);
+    expect(steps).toEqual(["intro:a", "choice:a", "reverse:a", "write:a"]);
     expect(lessonResults(lesson)).toEqual([{ wordId: "a", missed: false }]);
   });
 
