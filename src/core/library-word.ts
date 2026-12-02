@@ -22,6 +22,8 @@ export const libraryWordFields = {
   meaning: schema.word.meaning,
   ipaUk: schema.word.ipaUk,
   ipaUs: schema.word.ipaUs,
+  audioUk: schema.word.audioUk,
+  audioUs: schema.word.audioUs,
   example: schema.word.example,
   exampleTranslation: schema.word.exampleTranslation,
 };

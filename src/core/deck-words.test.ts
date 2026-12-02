@@ -68,6 +68,8 @@ describe("Operator managing the Words of a Curated Deck", () => {
     expect((await operator.deckWords(draft))[0]).toEqual({
       id: agenda,
       ...wordInput("agenda"),
+      audioUk: null,
+      audioUs: null,
     });
   });
 
@@ -86,6 +88,8 @@ describe("Operator managing the Words of a Curated Deck", () => {
     expect(await operator.findLibraryWord("  AGENDA ", "n")).toEqual({
       id: await idOf("agenda"),
       ...wordInput("agenda"),
+      audioUk: null,
+      audioUs: null,
     });
     expect(await operator.findLibraryWord("agenda", "v")).toBeNull();
     expect(await operator.findLibraryWord("schedule", "n")).toBeNull();
@@ -104,6 +108,8 @@ describe("Operator managing the Words of a Curated Deck", () => {
     const word = {
       id,
       ...wordInput("schedule"),
+      audioUk: null,
+      audioUs: null,
       term: "set up",
       partOfSpeech: "phrasal verb",
       meaning: "sắp xếp",

@@ -183,6 +183,13 @@
       "when": 1796195639707,
       "tag": "0025_learner_accent",
       "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1796201801199,
+      "tag": "0026_word_audio",
+      "breakpoints": true
     }
   ]
 }

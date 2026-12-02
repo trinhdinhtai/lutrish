@@ -75,7 +75,14 @@ describe("Operator editing Library Words", () => {
       meaning: "  chương trình  họp ",
     });
 
-    const edited = { id: agenda, ...wordInput("agenda"), term: "Agenda", meaning: "chương trình họp" };
+    const edited = {
+      id: agenda,
+      ...wordInput("agenda"),
+      audioUk: null,
+      audioUs: null,
+      term: "Agenda",
+      meaning: "chương trình họp",
+    };
     expect((await operator.getLibraryWord(agenda))?.word).toEqual(edited);
     expect((await core.getCuratedDeck("email"))?.words[1]).toEqual(edited);
   });
@@ -93,6 +100,8 @@ describe("Operator editing Library Words", () => {
     expect((await operator.getLibraryWord(agenda))?.word).toEqual({
       id: agenda,
       ...wordInput("agenda"),
+      audioUk: null,
+      audioUs: null,
     });
   });
 
