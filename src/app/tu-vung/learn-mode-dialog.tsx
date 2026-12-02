@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useLayoutEffect, useState, type ReactNode } from "react";
 import { ChevronRight, GraduationCap, Zap } from "lucide-react";
 import {
   Dialog,
@@ -37,8 +37,14 @@ export function LearnModeDialog({
   /** What the Deck shows before it is clicked. */
   children: ReactNode;
 }) {
+  const [open, setOpen] = useState(false);
+  // Next keeps a page's state when the Learner leaves it, so a dialog left
+  // open by choosing a way to learn would be open again on Back. Closing
+  // it as the page is hidden avoids that.
+  useLayoutEffect(() => () => setOpen(false), []);
+
   return (
-    <Dialog>
+    <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger className={className}>{children}</DialogTrigger>
       <DialogContent>
         <DialogHeader>
