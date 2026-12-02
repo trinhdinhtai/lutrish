@@ -93,7 +93,6 @@ export const learner = pgTable("learner", {
     .unique()
     .references(() => user.id, { onDelete: "cascade" }),
   timezone: text("timezone").notNull(),
-  newWordLimit: integer("new_word_limit").notNull(),
   /** The Learner's latest Rating while it can still be undone. */
   undoableReviewLogId: uuid("undoable_review_log_id").references(
     (): AnyPgColumn => reviewLog.id,
@@ -213,29 +212,6 @@ export const deckWord = pgTable(
   (t) => [
     primaryKey({ columns: [t.deckId, t.wordId] }),
     index("deck_word_word_id_idx").on(t.wordId),
-  ],
-);
-
-/**
- * A Learner studying a Deck; `seq` orders Enrollments by when they began.
- * A paused Enrollment keeps its Deck's Cards out of Daily Review.
- */
-export const enrollment = pgTable(
-  "enrollment",
-  {
-    id: uuid("id").primaryKey().defaultRandom(),
-    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
-    learnerId: uuid("learner_id")
-      .notNull()
-      .references(() => learner.id, { onDelete: "cascade" }),
-    deckId: uuid("deck_id")
-      .notNull()
-      .references(() => deck.id, { onDelete: "cascade" }),
-    pausedAt: timestamp("paused_at", { withTimezone: true }),
-    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
-  },
-  (t) => [
-    unique("enrollment_learner_id_deck_id_unique").on(t.learnerId, t.deckId),
   ],
 );
 

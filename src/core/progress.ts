@@ -2,7 +2,6 @@ import { and, count, eq, gte, lt } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { dueCountToday, getLearner } from "./daily-review";
-import { cardInActiveEnrollment } from "./enrollment";
 import { streakOf } from "./studied-day";
 import { addDays, localDate, startOfLocalDate } from "./time";
 
@@ -24,7 +23,7 @@ export type Progress = {
 
 /**
  * How many of the Learner's Cards fall due on each of the next
- * `FORECAST_DAYS` days, from Enrollments that are not paused.
+ * `FORECAST_DAYS` days.
  */
 async function forecastOf(q: Db, learner: Learner, now: Date) {
   const today = localDate(now, learner.timezone);
@@ -39,7 +38,6 @@ async function forecastOf(q: Db, learner: Learner, now: Date) {
         eq(schema.card.learnerId, learner.id),
         gte(schema.card.dueAt, from),
         lt(schema.card.dueAt, until),
-        cardInActiveEnrollment(q, learner.id),
       ),
     );
 

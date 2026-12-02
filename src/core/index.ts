@@ -4,7 +4,6 @@ import * as schema from "@/db/schema";
 import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
-import { enrollments } from "./enrollment";
 import { learnSessions } from "./learn-session";
 import { operators } from "./operator";
 import { progresses } from "./progress";
@@ -26,14 +25,12 @@ export type CoreDeps = {
 export type Learner = typeof schema.learner.$inferSelect;
 
 export const DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh";
-export const DEFAULT_NEW_WORD_LIMIT = 10;
 
 export function createCore(deps: CoreDeps) {
   const { db, clock } = deps;
   return {
     ...courses({ db, clock }),
     ...curatedDecks({ db, clock }),
-    ...enrollments({ db, clock }),
     ...dailyReviews({ db, clock }),
     ...learnSessions({ db, clock }),
     ...progresses({ db, clock }),
@@ -48,7 +45,6 @@ export function createCore(deps: CoreDeps) {
         .values({
           userId,
           timezone: DEFAULT_TIMEZONE,
-          newWordLimit: DEFAULT_NEW_WORD_LIMIT,
           createdAt: clock.now(),
         })
         .onConflictDoNothing({ target: schema.learner.userId });
@@ -79,7 +75,6 @@ export type {
   ReviewLogEntry,
   ReviewWord,
 } from "./daily-review";
-export type { EnrollmentSummary } from "./enrollment";
 export {
   NEW_WORD_LIMIT,
   NewWordLimitError,

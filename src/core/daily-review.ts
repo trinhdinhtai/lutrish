@@ -2,7 +2,6 @@ import { and, asc, eq, gte, lt } from "drizzle-orm";
 import { DefaultScheduler, Rating as FsrsRating } from "ts-fsrs";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
-import { cardInActiveEnrollment } from "./enrollment";
 import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
 
@@ -188,10 +187,9 @@ function reviewItem(
 }
 
 /**
- * The Learner's Cards due today from Enrollments that are not paused,
- * soonest first: Cards in review are due for the whole day, Cards in
- * learning or relearning steps once their step is up (`dueNow`) and ahead
- * of time otherwise (`later`).
+ * The Learner's Cards due today, soonest first: Cards in review are due
+ * for the whole day, Cards in learning or relearning steps once their step
+ * is up (`dueNow`) and ahead of time otherwise (`later`).
  */
 async function dueCardsToday(q: Db, learner: Learner, now: Date) {
   const cards = await q
@@ -207,7 +205,6 @@ async function dueCardsToday(q: Db, learner: Learner, now: Date) {
       and(
         eq(schema.card.learnerId, learner.id),
         lt(schema.card.dueAt, startOfNextDay(now, learner.timezone)),
-        cardInActiveEnrollment(q, learner.id),
       ),
     )
     .orderBy(asc(schema.card.dueAt), asc(schema.card.seq));

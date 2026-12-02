@@ -13,7 +13,6 @@ describe("Learner", () => {
     expect(learner).toMatchObject({
       userId,
       timezone: "Asia/Ho_Chi_Minh",
-      newWordLimit: 10,
       createdAt: new Date("2026-11-27T08:00:00Z"),
     });
   });

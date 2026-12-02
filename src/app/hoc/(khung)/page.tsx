@@ -6,19 +6,12 @@ import {
   CircleCheck,
   Flame,
   Library,
-  Pause,
   Shuffle,
   TextQuote,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import { Progress, ProgressLabel } from "@/components/ui/progress";
-import { deckLabel } from "@/app/tu-vung-labels";
-import type {
-  DailyReview,
-  EnrollmentSummary,
-  Progress as LearnerProgress,
-} from "@/core";
+import type { DailyReview, Progress as LearnerProgress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
@@ -38,14 +31,10 @@ export default function TodayPage() {
 
 async function Today() {
   const { user, learner } = await requireLearner();
-  const [review, enrollments, progress, decks] = await Promise.all([
+  const [review, progress] = await Promise.all([
     core.dailyReview(learner.id),
-    core.enrollmentsOf(learner.id),
     core.progress(learner.id),
-    core.listCuratedDecks(),
   ]);
-  const titles = new Map(decks.map((d) => [d.slug, deckLabel(d)]));
-  const started = enrollments.length > 0;
 
   return (
     <div className="flex w-full max-w-5xl flex-col gap-6">
@@ -60,32 +49,23 @@ async function Today() {
       */}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8 lg:gap-y-10">
         <div className="lg:col-start-1">
-          {started ? (
+          {progress.learnedWordCount > 0 ? (
             <ReviewToday
               review={review}
-              allPaused={enrollments.every((e) => e.paused)}
               dueTomorrow={progress.forecast[0]?.dueCount ?? 0}
             />
           ) : (
-            <FirstDeck newWordLimit={learner.newWordLimit} />
+            <FirstWords />
           )}
         </div>
 
-        {started && (
-          <aside
-            aria-label="Thành tích"
-            className="flex flex-col gap-4 lg:col-start-2 lg:row-span-3 lg:row-start-1"
-          >
-            <Streak progress={progress} />
-            <Forecast forecast={progress.forecast} />
-          </aside>
-        )}
-
-        {started && (
-          <div className="lg:col-start-1">
-            <StudiedDecks enrollments={enrollments} titles={titles} />
-          </div>
-        )}
+        <aside
+          aria-label="Thành tích"
+          className="flex flex-col gap-4 lg:col-start-2 lg:row-span-3 lg:row-start-1"
+        >
+          <Streak progress={progress} />
+          <Forecast forecast={progress.forecast} />
+        </aside>
 
         <div className="lg:col-start-1">
           <Vocabulary />
@@ -102,11 +82,9 @@ async function Today() {
 /** The one place to start today's study: Daily Review, or why there is none. */
 function ReviewToday({
   review,
-  allPaused,
   dueTomorrow,
 }: {
   review: DailyReview;
-  allPaused: boolean;
   dueTomorrow: number;
 }) {
   return (
@@ -130,16 +108,11 @@ function ReviewToday({
         >
           Bắt đầu ôn tập
         </Link>
-      ) : allPaused ? (
-        <p className="flex items-start gap-2 text-sm text-muted-foreground">
-          <Pause aria-hidden className="mt-0.5 size-4 shrink-0" />
-          Bạn đang tạm dừng mọi bộ từ. Tiếp tục một bộ để ôn tập lại.
-        </p>
       ) : (
         <p className="flex items-start gap-2 text-sm">
           <CircleCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
           <span>
-            Bạn đã học xong hôm nay.{" "}
+            Bạn đã ôn hết thẻ hôm nay.{" "}
             <span className="text-muted-foreground">
               {dueTomorrow > 0
                 ? `Ngày mai có ${dueTomorrow} thẻ đến hạn.`
@@ -161,8 +134,8 @@ function Figure({ label, value }: { label: string; value: number }) {
   );
 }
 
-/** For a Learner with no Deck yet: the way to their first one. */
-function FirstDeck({ newWordLimit }: { newWordLimit: number }) {
+/** For a Learner with no Card yet: the way to their first new Words. */
+function FirstWords() {
   return (
     <section
       aria-labelledby="bat-dau"
@@ -170,14 +143,14 @@ function FirstDeck({ newWordLimit }: { newWordLimit: number }) {
     >
       <div className="flex flex-col gap-1.5">
         <h2 id="bat-dau" className="font-medium">
-          Bắt đầu với một bộ từ
+          Bắt đầu học từ mới
         </h2>
         <p className="max-w-prose text-sm text-muted-foreground">
-          Chọn một bộ từ của Lutrish. Mỗi ngày bạn sẽ học tối đa {newWordLimit} từ
-          mới và ôn lại đúng lúc sắp quên.
+          Chọn một bộ từ của Lutrish rồi chọn những từ bạn muốn học. Từ đã học sẽ
+          được nhắc ôn lại đúng lúc sắp quên.
         </p>
       </div>
-      <Link href="/hoc/bo-tu" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
+      <Link href="/tu-vung" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
         Xem bộ từ của Lutrish
       </Link>
     </section>
@@ -272,50 +245,6 @@ function Forecast({ forecast }: { forecast: LearnerProgress["forecast"] }) {
           ))}
         </ul>
       )}
-    </section>
-  );
-}
-
-/** The Decks the Learner studies, with how far they have got in each. */
-function StudiedDecks({
-  enrollments,
-  titles,
-}: {
-  enrollments: EnrollmentSummary[];
-  titles: Map<string, string>;
-}) {
-  return (
-    <section aria-labelledby="bo-tu-dang-hoc" className="flex flex-col gap-3">
-      <div className="flex items-baseline justify-between gap-4">
-        <h2 id="bo-tu-dang-hoc" className="font-medium">
-          Bộ từ đang học
-        </h2>
-        <Link
-          href="/hoc/bo-tu"
-          className={buttonVariants({ variant: "link", className: "h-auto px-0" })}
-        >
-          Tất cả bộ từ
-        </Link>
-      </div>
-      <ul className={`${panel} flex flex-col divide-y`}>
-        {enrollments.map((e) => (
-          <li key={e.deckSlug} className="px-5 py-4">
-            <Progress
-              value={e.introducedWordCount}
-              max={Math.max(e.wordCount, 1)}
-              aria-valuetext={`${e.introducedWordCount}/${e.wordCount} từ`}
-            >
-              <ProgressLabel className="flex items-center gap-2">
-                {titles.get(e.deckSlug) ?? e.deckSlug}
-                {e.paused && <Badge variant="secondary">Tạm dừng</Badge>}
-              </ProgressLabel>
-              <span className="ml-auto text-sm text-muted-foreground tabular-nums">
-                {e.introducedWordCount}/{e.wordCount} từ
-              </span>
-            </Progress>
-          </li>
-        ))}
-      </ul>
     </section>
   );
 }
