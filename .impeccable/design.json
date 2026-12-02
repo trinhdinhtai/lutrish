@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "title": "Design System: Lutrish",
+  "extensions": {
+    "colorMeta": {
+      "teal": { "role": "primary", "displayName": "Desk Teal", "tonalRamp": ["#032a2f", "#064249", "#0a5c66", "#0d7480", "#3a909a", "#7bb7be", "#bcdcdf", "#e4f1f2"] },
+      "teal-deep": { "role": "primary", "displayName": "Deep Teal" },
+      "teal-tint": { "role": "primary", "displayName": "Teal Wash" },
+      "frost": { "role": "neutral", "displayName": "Frost" },
+      "paper": { "role": "neutral", "displayName": "Paper" },
+      "slate-ink": { "role": "neutral", "displayName": "Slate Ink", "tonalRamp": ["#111c21", "#1f3038", "#3a4b53", "#55666e", "#7d8b91", "#a9b4b9", "#dde3e6", "#f7f9fa"] },
+      "slate-muted": { "role": "neutral", "displayName": "Slate Muted" },
+      "mist": { "role": "neutral", "displayName": "Mist" },
+      "hairline": { "role": "neutral", "displayName": "Hairline" },
+      "destructive": { "role": "error", "displayName": "Destructive", "canonical": "oklch(0.577 0.245 27.325)" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Landing hero only." },
+      "headline": { "displayName": "Headline", "purpose": "Page titles inside the app." },
+      "title": { "displayName": "Title", "purpose": "Card titles and section names." },
+      "body": { "displayName": "Body", "purpose": "Most UI text and descriptions." },
+      "label": { "displayName": "Label", "purpose": "Badges, meta and counts." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "press", "value": "translateY(1px)", "purpose": "Buttons nudge down 1px while pressed." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one teal action on a screen.",
+      "html": "<button class=\"ds-btn-primary\">Bắt đầu học</button>",
+      "css": ".ds-btn-primary { height: 32px; padding: 0 10px; border: 1px solid transparent; border-radius: 10px; background: #0d7480; color: #fff; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-primary:hover { background: color-mix(in srgb, #0d7480 80%, transparent); } .ds-btn-primary:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action beside a primary one.",
+      "html": "<button class=\"ds-btn-outline\">Bỏ qua</button>",
+      "css": ".ds-btn-outline { height: 32px; padding: 0 10px; border: 1px solid #dde3e6; border-radius: 10px; background: #f7f9fa; color: #1f3038; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-outline:hover { background: #ecf0f2; } .ds-btn-outline:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); } .ds-btn-outline:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost-hover",
+      "description": "Header and navigation actions.",
+      "html": "<button class=\"ds-btn-ghost\">Cài đặt</button>",
+      "css": ".ds-btn-ghost { height: 32px; padding: 0 10px; border: 1px solid transparent; border-radius: 10px; background: transparent; color: #1f3038; font: 500 0.875rem/1 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: all .15s; } .ds-btn-ghost:hover { background: #ecf0f2; } .ds-btn-ghost:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Single-line field with hairline stroke and teal focus.",
+      "html": "<input class=\"ds-input\" placeholder=\"Nhập email của bạn\" />",
+      "css": ".ds-input { height: 32px; width: 240px; padding: 4px 10px; border: 1px solid #dde3e6; border-radius: 10px; background: transparent; color: #1f3038; font: 400 0.875rem/1.43 'Be Vietnam Pro', sans-serif; transition: border-color .15s, box-shadow .15s; } .ds-input::placeholder { color: #55666e; } .ds-input:focus-visible { outline: none; border-color: #0d7480; box-shadow: 0 0 0 3px color-mix(in srgb, #0d7480 50%, transparent); }"
+    },
+    {
+      "name": "Badge",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Pill label for levels and counts.",
+      "html": "<span class=\"ds-badge\">550-784</span> <span class=\"ds-badge ds-badge-secondary\">Nháp</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; height: 20px; padding: 2px 8px; border-radius: 26px; background: #0d7480; color: #fff; font: 500 0.75rem/1 'Be Vietnam Pro', sans-serif; } .ds-badge-secondary { background: #ecf0f2; color: #1f3038; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White paper on frost, ring instead of shadow.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-title\">Công sở</div><div class=\"ds-card-desc\">Từ vựng dùng hằng ngày ở văn phòng.</div></div>",
+      "css": ".ds-card { display: flex; flex-direction: column; gap: 4px; width: 280px; padding: 16px; border-radius: 14px; background: #fff; color: #1f3038; box-shadow: 0 0 0 1px rgba(31,48,56,.1); font-family: 'Be Vietnam Pro', sans-serif; } .ds-card-title { font-size: 1rem; font-weight: 500; line-height: 1.375; } .ds-card-desc { font-size: .875rem; color: #55666e; }"
+    },
+    {
+      "name": "Sidebar Nav Item",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Sidebar link; the current page is a teal wash.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item ds-nav-active\" href=\"#\">Học</a><a class=\"ds-nav-item\" href=\"#\">Từ vựng</a><a class=\"ds-nav-item\" href=\"#\">Tiến độ</a></nav>",
+      "css": ".ds-nav { display: flex; flex-direction: column; gap: 2px; width: 220px; padding: 12px; background: #fff; border-right: 1px solid #dde3e6; font-family: 'Be Vietnam Pro', sans-serif; } .ds-nav-item { padding: 8px 10px; border-radius: 8px; color: #1f3038; font-size: .875rem; text-decoration: none; } .ds-nav-item:hover { background: #ecf0f2; } .ds-nav-active, .ds-nav-active:hover { background: #e4f1f2; color: #0a5c66; font-weight: 500; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Desk",
+    "overview": "Lutrish is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one teal does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.\n\nThe system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.",
+    "keyCharacteristics": [
+      "Cool frost ground, white paper surfaces, slate ink.",
+      "One teal accent for action, selection and focus.",
+      "Flat: hairline rings and tonal steps instead of shadows.",
+      "Compact controls (32px), gently rounded (10px).",
+      "Be Vietnam Pro at 400/500/600 only.",
+      "Light theme only for now; dark theme is undecided (see Colors)."
+    ],
+    "rules": [
+      { "name": "The One Teal Rule", "body": "Teal marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.", "section": "colors" },
+      { "name": "The Light-Only Rule (for now)", "body": "The `.dark` tokens in `globals.css` are untouched shadcn grey defaults with no brand color. Dark mode is an open decision that needs its own palette; do not ship or design against the current dark tokens.", "section": "colors" },
+      { "name": "The Three Weights Rule", "body": "Only 400, 500 and 600 are loaded. Never use 700 or above; emphasis comes from 600 at most.", "section": "typography" },
+      { "name": "The No-Shadow Rule", "body": "Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the teal, never a drop shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep one teal action as the visual focus of each screen.",
+      "Do separate surfaces with white-on-frost and a 1px ring or hairline.",
+      "Do use the shadcn components in `src/components/ui`, added through the shadcn CLI.",
+      "Do write every visible word, aria-label and URL path in Vietnamese.",
+      "Do keep loading skeletons still under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't add drop shadows.",
+      "Don't use teal for decoration, headings or large background fills.",
+      "Don't use font weights above 600 or a second typeface.",
+      "Don't use native `<select>` or other unstyled form controls.",
+      "Don't design against the current `.dark` or chart tokens; they are unbranded defaults."
+    ]
+  }
+}
