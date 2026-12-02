@@ -1,6 +1,7 @@
 import { asc } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
+import { isUniqueViolation } from "./db-errors";
 
 export type Topic = { id: string; name: string };
 
@@ -20,15 +21,6 @@ export class BlankTopicNameError extends Error {
   }
 }
 
-/** Postgres' code for a broken unique constraint. */
-const UNIQUE_VIOLATION = "23505";
-
-function isUniqueViolation(error: unknown): boolean {
-  for (let e = error; e instanceof Error; e = e.cause) {
-    if ((e as { code?: unknown }).code === UNIQUE_VIOLATION) return true;
-  }
-  return false;
-}
 
 export function topics({ db }: CoreDeps) {
   return {

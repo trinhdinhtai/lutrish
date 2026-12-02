@@ -3,9 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { Course, CuratedDeckSummary } from "@/core";
+import type { Course, CuratedDeckGroup, CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { levelLabel } from "@/app/hoc/tu-vung/labels";
@@ -49,13 +48,15 @@ async function CourseDecks({ params, searchParams }: Props) {
 
   const levelParam = first(query["trinh-do"]);
   const level = course.levels.includes(levelParam ?? "") ? levelParam : undefined;
-  const { byTopic, groups } = await core.curatedDeckGroups({ course: slug, level });
+  const groups = await core.curatedDeckGroups({ course: slug, level });
 
   return (
     <>
       <header className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">{course.title}</h1>
-        <p className="text-muted-foreground">Các bộ từ của khoá học, lọc theo trình độ.</p>
+        <p className="text-muted-foreground">
+          Các bộ từ của khoá học theo chủ đề, lọc theo trình độ.
+        </p>
       </header>
 
       <LevelFilter course={course} level={level} />
@@ -64,62 +65,73 @@ async function CourseDecks({ params, searchParams }: Props) {
         <p className="text-muted-foreground">
           {level ? "Chưa có bộ từ nào ở trình độ này." : "Khoá học này chưa có bộ từ nào."}
         </p>
-      ) : byTopic ? (
-        groups.map((group) => {
-          const headingId = `chu-de-${group.topic?.key ?? "khac"}`;
-          return (
-            <section
-              key={headingId}
-              aria-labelledby={headingId}
-              className="flex flex-col gap-3"
-            >
-              <h2 id={headingId} className="text-lg font-semibold tracking-tight">
-                {group.topic?.name ?? "Chủ đề khác"}
-              </h2>
-              <DeckList course={course} decks={group.decks} />
-            </section>
-          );
-        })
       ) : (
-        <DeckList course={course} decks={groups[0].decks} />
+        <ul className="grid gap-3 sm:grid-cols-2">
+          {groups.map((group) => (
+            <li key={group.topic.key}>
+              <TopicCard course={course} group={group} />
+            </li>
+          ))}
+        </ul>
       )}
     </>
   );
 }
 
-/** Links to the Decks `decks` of the Course `course`, in the order given. */
-function DeckList({
-  course,
-  decks,
-}: {
-  course: Course;
-  decks: CuratedDeckSummary[];
-}) {
+/**
+ * A Vocabulary Topic of the Course `course`, with its Deck of each level,
+ * easiest first. With one Deck the whole card links to it; with several,
+ * each level's row does.
+ */
+function TopicCard({ course, group }: { course: Course; group: CuratedDeckGroup }) {
+  const card =
+    "flex h-full flex-col rounded-2xl bg-card ring-1 ring-foreground/10";
+  const link =
+    "outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50";
+  const href = (deck: CuratedDeckSummary) =>
+    `/hoc/tu-vung/${course.slug}/${deck.slug}`;
+
+  if (group.decks.length === 1) {
+    const [deck] = group.decks;
+    return (
+      <Link href={href(deck)} className={`${card} ${link} gap-1 px-5 py-4`}>
+        <span className="flex items-center gap-3">
+          <span className="flex-1 font-semibold tracking-tight">{group.topic.name}</span>
+          <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+        </span>
+        <span className="text-sm text-muted-foreground">
+          {levelLabel(course.levelScale, deck.level)} ·{" "}
+          <span className="tabular-nums">{deck.wordCount} từ</span>
+        </span>
+      </Link>
+    );
+  }
+
+  const headingId = `chu-de-${group.topic.key}`;
   return (
-    <ul className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
-      {decks.map((deck) => (
-        <li key={deck.slug}>
-          <Link
-            href={`/hoc/tu-vung/${course.slug}/${deck.slug}`}
-            className="flex items-center gap-4 rounded-2xl px-5 py-4 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50"
-          >
-            <span className="flex flex-1 flex-col gap-1">
-              <span className="flex flex-wrap items-center gap-2">
-                <span className="font-medium">{deck.title}</span>
-                <Badge variant="secondary">
-                  {levelLabel(course.levelScale, deck.level)}
-                </Badge>
+    <section aria-labelledby={headingId} className={card}>
+      <h2 id={headingId} className="px-5 pt-4 pb-2 font-semibold tracking-tight">
+        {group.topic.name}
+      </h2>
+      <ul className="flex flex-col divide-y">
+        {group.decks.map((deck) => (
+          <li key={deck.slug}>
+            <Link
+              href={href(deck)}
+              className={`${link} flex items-center gap-3 px-5 py-3 last:rounded-b-2xl`}
+            >
+              <span className="flex-1 text-sm">
+                {levelLabel(course.levelScale, deck.level)}
               </span>
-              <span className="text-sm text-muted-foreground">{deck.description}</span>
-            </span>
-            <span className="text-sm whitespace-nowrap text-muted-foreground tabular-nums">
-              {deck.wordCount} từ
-            </span>
-            <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
-          </Link>
-        </li>
-      ))}
-    </ul>
+              <span className="text-sm whitespace-nowrap text-muted-foreground tabular-nums">
+                {deck.wordCount} từ
+              </span>
+              <ChevronRight aria-hidden className="size-4 shrink-0 text-muted-foreground" />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

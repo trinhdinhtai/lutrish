@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button";
 import {
   Card,
   CardAction,
-  CardDescription,
   CardFooter,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { deckLabel } from "@/app/hoc/tu-vung/labels";
 import type { EnrollmentSummary } from "@/core";
 import {
   enrollAction,
@@ -55,8 +55,7 @@ async function DeckList() {
         <li key={deck.slug}>
           <Card>
             <CardHeader>
-              <CardTitle>{deck.title}</CardTitle>
-              <CardDescription>{deck.description}</CardDescription>
+              <CardTitle>{deckLabel(deck)}</CardTitle>
               <CardAction className="text-sm whitespace-nowrap text-muted-foreground tabular-nums">
                 {deck.wordCount} từ
               </CardAction>

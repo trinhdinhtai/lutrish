@@ -1,7 +1,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { CuratedDeckValidationError, type Core } from ".";
+import { CuratedDeckValidationError, VOCABULARY_TOPICS, type Core } from ".";
 import {
   courseFile,
   createTestCore,
@@ -16,14 +16,12 @@ const toeic = courseFile("toeic", { title: "TOEIC" });
 const ielts = courseFile("ielts", { title: "IELTS", levelScale: "ielts" });
 
 const meetings = deckFile("hop-hanh", [], {
-  title: "Họp hành",
-  description: "Từ vựng dùng trong các cuộc họp.",
+  topic: "cong-viec",
   words: [word("agenda"), word("minutes")],
 });
 
 const email = deckFile("email", [], {
-  title: "Email & Giao tiếp công việc",
-  description: "Viết và đọc email công việc.",
+  topic: "truyen-thong",
   level: "225-549",
   words: [word("attach", { partOfSpeech: "v" })],
 });
@@ -39,31 +37,27 @@ async function wordIdsOf(core: Core, slug: string) {
 }
 
 describe("Curated Deck import", () => {
-  it("creates Curated Decks that Learners see with Course, level, topic and Word count", async () => {
+  it("creates Curated Decks that Learners see with Course, level, Vocabulary Topic and Word count, in Topic order", async () => {
     const { core } = await createTestCore({ now });
 
-    await core.importContent({ courses: [toeic], decks: [meetings, email] });
+    await core.importContent({ courses: [toeic], decks: [email, meetings] });
 
     expect(await core.listCuratedDecks()).toEqual([
       {
-        slug: "email",
-        title: "Email & Giao tiếp công việc",
-        description: "Viết và đọc email công việc.",
-        course: { slug: "toeic", title: "TOEIC" },
-        level: "225-549",
-        state: "published",
-        topic: null,
-        wordCount: 1,
-      },
-      {
         slug: "hop-hanh",
-        title: "Họp hành",
-        description: "Từ vựng dùng trong các cuộc họp.",
-        course: { slug: "toeic", title: "TOEIC" },
+        course: { slug: "toeic", title: "TOEIC", levelScale: "toeic" },
         level: "550-784",
         state: "published",
-        topic: null,
+        topic: { key: "cong-viec", name: "Công việc" },
         wordCount: 2,
+      },
+      {
+        slug: "email",
+        course: { slug: "toeic", title: "TOEIC", levelScale: "toeic" },
+        level: "225-549",
+        state: "published",
+        topic: { key: "truyen-thong", name: "Truyền thông" },
+        wordCount: 1,
       },
     ]);
   });
@@ -101,7 +95,7 @@ describe("Curated Deck import", () => {
     expect(await core.listCuratedDecks()).toEqual([
       expect.objectContaining({
         slug: "moi-truong",
-        course: { slug: "ielts", title: "IELTS" },
+        course: { slug: "ielts", title: "IELTS", levelScale: "ielts" },
         level: "6.0-6.5",
       }),
     ]);
@@ -201,12 +195,28 @@ describe("Curated Deck import", () => {
 
     await importDecks(
       edited(meetings, {
-        title: "Cuộc họp",
+        topic: "an-uong",
         words: [word("agenda", { meaning: "nghị trình" }), word("deadline")],
       }),
     );
 
     expect(await core.getCuratedDeck("hop-hanh")).toEqual(before);
+  });
+
+  it("skips a Deck whose Course has a Deck of its level and Topic", async () => {
+    const { importDecks, core } = await createTestCore({ now });
+    await importDecks(meetings);
+
+    expect(
+      await importDecks(
+        deckFile("cuoc-hop", ["deadline"], { topic: "cong-viec" }),
+        deckFile("cuoc-hop-b2", ["deadline"], { topic: "cong-viec", level: "785-944" }),
+      ),
+    ).toMatchObject({ decks: { created: 1, skipped: ["cuoc-hop"] } });
+    expect((await core.listCuratedDecks()).map((d) => d.slug)).toEqual([
+      "hop-hanh",
+      "cuoc-hop-b2",
+    ]);
   });
 
   it("reports what each import created, reused and skipped", async () => {
@@ -281,7 +291,7 @@ describe("Curated Deck import", () => {
                 slug: "Họp Hành",
                 course: "toeic",
                 level: "550-784",
-                description: "",
+                topic: "hop-hanh",
                 words: [
                   word("agenda", { partOfSpeech: "noun" }),
                   { ...word(""), exmple: "typo" },
@@ -294,8 +304,7 @@ describe("Curated Deck import", () => {
 
       expect(problems).toEqual([
         "hop-hanh.json: slug: must be lowercase letters, digits and dashes",
-        "hop-hanh.json: title: must be a non-empty string",
-        "hop-hanh.json: description: must be a non-empty string",
+        `hop-hanh.json: topic: must be one of ${VOCABULARY_TOPICS.map((t) => t.key).join(", ")} (got "hop-hanh")`,
         'hop-hanh.json: words[0].partOfSpeech: must be one of n, v, adj, adv, prep, conj, pron, det, num, interj, phrase, phrasal verb (got "noun")',
         "hop-hanh.json: words[1].term: must be a non-empty string",
         "hop-hanh.json: words[1].exmple: unknown field",
@@ -360,7 +369,7 @@ describe("Curated Deck import", () => {
       ]);
     });
 
-    it("rejects the same Word twice in a Deck, and repeated Deck and Course slugs", async () => {
+    it("rejects the same Word twice in a Deck, repeated Deck and Course slugs, and two Decks of one Course, level and Topic", async () => {
       const { core } = await createTestCore({ now });
 
       expect(
@@ -377,6 +386,7 @@ describe("Curated Deck import", () => {
         'courses/toeic-2.json: slug: "toeic" is already used by courses/toeic.json',
         'decks/hop-hanh.json: words[2]: "agenda (n)" is already in this Deck',
         'decks/b.json: slug: "hop-hanh" is already used by decks/hop-hanh.json',
+        "decks/b.json: topic: decks/hop-hanh.json has a Deck of this Course, level and Topic already",
       ]);
     });
   });

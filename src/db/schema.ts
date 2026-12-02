@@ -138,10 +138,14 @@ export const course = pgTable("course", {
 });
 
 /**
- * A Curated Deck, in exactly one Course. Its slug is stable so imports can
- * find it again; Learners only see it once it is published.
+ * A Curated Deck: the Words of one Vocabulary Topic at one level of exactly
+ * one Course, which has no other Deck of that level and Topic (ADR 0005).
+ * Its slug is stable so imports can find it again; Learners only see it
+ * once it is published.
  */
-export const deck = pgTable("deck", {
+export const deck = pgTable(
+  "deck",
+  {
   id: uuid("id").primaryKey().defaultRandom(),
   kind: text("kind", { enum: ["curated"] }).notNull(),
   slug: text("slug").unique(),
@@ -151,16 +155,19 @@ export const deck = pgTable("deck", {
   /** A label on the level scale of the Deck's Course. */
   level: text("level").notNull(),
   state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
-  title: text("title").notNull(),
-  description: text("description").notNull(),
-  /**
-   * The key of the Deck's Vocabulary Topic on VOCABULARY_TOPICS; none until
-   * an Operator gives it one (ADR 0004).
-   */
-  topicKey: text("topic_key"),
+  /** The key of the Deck's Vocabulary Topic on VOCABULARY_TOPICS (ADR 0004). */
+  topicKey: text("topic_key").notNull(),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
-});
+  },
+  (t) => [
+    uniqueIndex("deck_course_id_level_topic_key_unique").on(
+      t.courseId,
+      t.level,
+      t.topicKey,
+    ),
+  ],
+);
 
 /**
  * A Library Word: one meaning of an English term, shared by every Curated

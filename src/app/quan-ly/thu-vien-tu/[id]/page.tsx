@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Badge } from "@/components/ui/badge";
-import { partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
+import { deckLabel, partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { DECK_STATE_LABELS } from "../../khoa-hoc/labels";
@@ -68,11 +68,8 @@ async function LibraryWordEditor({ params }: { params: Props["params"] }) {
                   href={`/quan-ly/khoa-hoc/${deck.course.slug}/${deck.slug}`}
                   className="font-medium underline-offset-4 hover:underline"
                 >
-                  {deck.title}
+                  {deckLabel(deck)}
                 </Link>
-                <span className="text-sm text-muted-foreground">
-                  {deck.course.title}
-                </span>
                 <Badge variant={deck.state === "published" ? "secondary" : "outline"}>
                   {DECK_STATE_LABELS[deck.state]}
                 </Badge>

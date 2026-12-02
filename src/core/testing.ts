@@ -7,6 +7,7 @@ import * as schema from "@/db/schema";
 import { createCore, type Clock } from ".";
 import type { ContentFile } from "./curated-deck-file";
 import { setOperator } from "./operator";
+import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 
 /** A clock tests can move forward. */
@@ -33,6 +34,7 @@ export async function createTestCore({
   now: Date;
   passageWriter?: PassageWriter;
 }) {
+  defaultTopics = 0;
   const db = drizzle({ client: new PGlite(), schema });
   await migrate(db, { migrationsFolder: "drizzle" });
   const clock = createTestClock(now);
@@ -108,20 +110,29 @@ export function courseFile(
   };
 }
 
-/** A deck file for the Curated Deck `slug` holding `terms`, in order. */
+/** How many deck files have taken a default Topic since the last test core. */
+let defaultTopics = 0;
+
+/**
+ * A deck file for the Curated Deck `slug` holding `terms`, in order. Unless
+ * `overrides` gives one, its Topic is the next one from the end of
+ * VOCABULARY_TOPICS, counted afresh for each test core, so up to 21 test
+ * Decks of one level differ and rarely meet a Topic a test picks.
+ */
 export function deckFile(
   slug: string,
   terms: string[] = ["agenda"],
   overrides: Record<string, unknown> = {},
 ): ContentFile {
+  const n = VOCABULARY_TOPICS.length;
+  const topic = VOCABULARY_TOPICS[n - 1 - (defaultTopics++ % n)].key;
   return {
     source: `decks/${slug}.json`,
     content: {
       slug,
       course: "toeic",
       level: "550-784",
-      title: slug,
-      description: `Bộ từ ${slug}.`,
+      topic,
       words: terms.map((term) => wordInput(term)),
       ...overrides,
     },

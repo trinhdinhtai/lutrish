@@ -13,6 +13,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
+import { deckLabel } from "@/app/hoc/tu-vung/labels";
 import type {
   DailyReview,
   EnrollmentSummary,
@@ -42,7 +43,7 @@ async function Today() {
     core.progress(learner.id),
     core.listCuratedDecks(),
   ]);
-  const titles = new Map(decks.map((d) => [d.slug, d.title]));
+  const titles = new Map(decks.map((d) => [d.slug, deckLabel(d)]));
   const started = enrollments.length > 0;
 
   return (

@@ -32,10 +32,14 @@ describe("Course", () => {
           courseFile("ielts", { levelScale: "ielts" }),
         ],
         decks: [
-          deckFile("hop-hanh", ["agenda"], { level: "550-784" }),
-          deckFile("email", ["attach"], { level: "225-549" }),
-          deckFile("cong-so", ["office"], { level: "550-784" }),
-          deckFile("moi-truong", ["climate"], { course: "ielts", level: "6.0-6.5" }),
+          deckFile("hop-hanh", ["agenda"], { level: "550-784", topic: "cong-viec" }),
+          deckFile("email", ["attach"], { level: "225-549", topic: "truyen-thong" }),
+          deckFile("cong-so", ["office"], { level: "550-784", topic: "nha-cua" }),
+          deckFile("moi-truong", ["climate"], {
+            course: "ielts",
+            level: "6.0-6.5",
+            topic: "thien-nhien",
+          }),
         ],
       });
       return test;
@@ -43,13 +47,13 @@ describe("Course", () => {
 
     const slugsOf = (decks: { slug: string }[]) => decks.map((d) => d.slug);
 
-    it("are listed for one Course", async () => {
+    it("are listed for one Course, by Vocabulary Topic", async () => {
       const { core } = await setup();
 
       expect(slugsOf(await core.listCuratedDecks({ course: "toeic" }))).toEqual([
         "cong-so",
-        "email",
         "hop-hanh",
+        "email",
       ]);
       expect(slugsOf(await core.listCuratedDecks({ course: "ielts" }))).toEqual([
         "moi-truong",
@@ -72,10 +76,8 @@ describe("Course", () => {
       const operator = await signInOperator();
 
       const draft = await operator.createDraftDeck("toeic", {
-        title: "Đàm phán",
-        description: "",
         level: "550-784",
-        topicKey: null,
+        topicKey: "an-uong",
       });
       await operator.hideCuratedDeck("email");
 

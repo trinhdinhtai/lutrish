@@ -40,3 +40,16 @@ export function levelLabel(scale: LevelScale, level: string) {
     }
   }
 }
+
+/**
+ * A Curated Deck as people read it where Decks of several Courses are
+ * listed: its Topic, then its Course and level, as
+ * "Ăn uống · TOEIC 120–224 điểm (A1)".
+ */
+export function deckLabel(deck: {
+  topic: { name: string };
+  course: { title: string; levelScale: LevelScale };
+  level: string;
+}) {
+  return `${deck.topic.name} · ${deck.course.title} ${levelLabel(deck.course.levelScale, deck.level)}`;
+}

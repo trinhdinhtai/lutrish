@@ -86,10 +86,6 @@ function DeckTable({
   if (decks.length === 0) {
     return <p className="text-muted-foreground">Khoá học này chưa có bộ từ nào.</p>;
   }
-  // Easiest level first, as Learners see them; one level stays in title order.
-  const sorted = [...decks].sort(
-    (a, b) => course.levels.indexOf(a.level) - course.levels.indexOf(b.level),
-  );
 
   return (
     <div className="overflow-x-auto rounded-xl ring-1 ring-foreground/10">
@@ -97,13 +93,10 @@ function DeckTable({
         <thead className="bg-muted/50 text-left whitespace-nowrap text-muted-foreground">
           <tr>
             <th scope="col" className="px-4 py-3 font-medium">
-              Tiêu đề
+              Chủ đề
             </th>
             <th scope="col" className="px-4 py-3 font-medium">
               Trình độ
-            </th>
-            <th scope="col" className="px-4 py-3 font-medium">
-              Chủ đề
             </th>
             <th scope="col" className="px-4 py-3 text-right font-medium">
               Số từ
@@ -114,28 +107,19 @@ function DeckTable({
           </tr>
         </thead>
         <tbody>
-          {sorted.map((deck) => (
+          {/* By Topic, then easiest level first. */}
+          {decks.map((deck) => (
             <tr key={deck.slug} className="border-t border-foreground/10">
-              <td className="max-w-sm min-w-48 px-4 py-3">
+              <td className="min-w-48 px-4 py-3">
                 <Link
                   href={`/quan-ly/khoa-hoc/${course.slug}/${deck.slug}`}
                   className="font-medium underline-offset-4 hover:underline"
                 >
-                  {deck.title}
+                  {deck.topic.name}
                 </Link>
-                {deck.description && (
-                  <div className="line-clamp-2 text-muted-foreground">
-                    {deck.description}
-                  </div>
-                )}
               </td>
               <td className="px-4 py-3 whitespace-nowrap">
                 {levelLabel(course.levelScale, deck.level)}
-              </td>
-              <td className="px-4 py-3">
-                {deck.topic?.name ?? (
-                  <span className="text-muted-foreground">Chưa có</span>
-                )}
               </td>
               <td className="px-4 py-3 text-right tabular-nums">
                 {deck.wordCount}

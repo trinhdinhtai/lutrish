@@ -28,7 +28,7 @@ _Tránh_: dùng "khoá học" cho một bộ từ đơn lẻ.
 
 ## Curated Deck (Bộ từ)
 
-Một tập Library Word có thứ tự, thuộc đúng một **Course**, do **Operator** soạn và đăng, ví dụ "IELTS band 6.5 – Môi trường". Có một nhãn trình độ theo thang của Course đó (CEFR, band IELTS hay mức điểm TOEIC) để lọc; **Vocabulary Topic** là tuỳ chọn. Curated Deck chỉ *tham chiếu* Word, không sở hữu Word: gỡ một Word khỏi Deck không ảnh hưởng Card của ai. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì không còn hiện trong Course.
+Một tập Library Word có thứ tự về đúng một **Vocabulary Topic**, ở một trình độ của đúng một **Course**, do **Operator** soạn và đăng, ví dụ "Môi trường" ở band IELTS 6.0–6.5. Trình độ là một nhãn theo thang của Course đó (CEFR, band IELTS hay mức điểm TOEIC). Curated Deck không có tiêu đề hay mô tả riêng: người ta gọi nó theo Vocabulary Topic, và trong một Course mỗi Vocabulary Topic có nhiều nhất một Deck ở mỗi trình độ (ADR 0005). Curated Deck chỉ *tham chiếu* Word, không sở hữu Word: gỡ một Word khỏi Deck không ảnh hưởng Card của ai. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì không còn hiện trong Course.
 
 _Tránh_: Personal Deck (đã thay bằng **Word List**).
 
@@ -106,7 +106,7 @@ Chủ đề theo tình huống mà một **Passage** thuộc về, ví dụ Họ
 
 ## Vocabulary Topic (Chủ đề từ vựng)
 
-Chủ đề ngữ nghĩa mà một **Curated Deck** thuộc về, ví dụ Con người & Quan hệ, Ăn uống hay Công việc. Đây là danh sách cố định trong code, dùng chung cho mọi **Course**; Operator chỉ chọn, không thêm hay sửa. Mỗi Vocabulary Topic có một key không dấu ổn định, ví dụ `cong-viec`. Trang khoá học nhóm Deck theo Vocabulary Topic, theo thứ tự của danh sách; Deck không có Vocabulary Topic nằm trong nhóm "Chủ đề khác", và nhóm này không phải một Vocabulary Topic.
+Chủ đề ngữ nghĩa mà một **Curated Deck** thuộc về, ví dụ Con người & Quan hệ, Ăn uống hay Công việc. Đây là danh sách cố định trong code, dùng chung cho mọi **Course**; Operator chỉ chọn, không thêm hay sửa. Mỗi Vocabulary Topic có một key không dấu ổn định, ví dụ `cong-viec`. Mọi Curated Deck có đúng một Vocabulary Topic; trang khoá học nhóm Deck theo Vocabulary Topic, theo thứ tự của danh sách.
 
 ## Passage (Bài đọc)
 

@@ -58,7 +58,12 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
     >
       <section className="flex flex-col gap-2">
         <div className="flex flex-wrap items-center gap-3">
-          <h1 className="text-2xl font-semibold tracking-tight">{deck.title}</h1>
+          <h1 className="text-2xl font-semibold tracking-tight">
+            {deck.topic.name}{" "}
+            <span className="font-normal text-muted-foreground">
+              · {levelLabel(course.levelScale, deck.level)}
+            </span>
+          </h1>
           <Badge variant={deck.state === "published" ? "secondary" : "outline"}>
             {DECK_STATE_LABELS[deck.state]}
           </Badge>
@@ -78,12 +83,7 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
       </section>
       <EditDeckForm
         slug={deck.slug}
-        deck={{
-          title: deck.title,
-          description: deck.description,
-          level: deck.level,
-          topicKey: deck.topic?.key ?? null,
-        }}
+        deck={{ level: deck.level, topicKey: deck.topic.key }}
         levels={course.levels.map((level) => ({
           value: level,
           label: levelLabel(course.levelScale, level),
