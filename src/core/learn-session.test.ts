@@ -170,4 +170,27 @@ describe("Learn Session", () => {
 
     expect(await termsLeft("cong-so")).toEqual(["office"]);
   });
+
+  describe("Decks in progress", () => {
+    it("are the Decks the Learner has started and not finished sorting, latest first", async () => {
+      const { core, clock, learner, wordId } = await setup([
+        deck("hop-hanh", ["agenda", "minutes"]),
+        deck("email", ["inbox", "reply"]),
+        deck("du-an", ["deadline"]),
+        deck("cong-so", ["office"]),
+      ]);
+      expect(await core.decksInProgress(learner.id)).toEqual([]);
+
+      await core.finishLesson(learner.id, [{ wordId: await wordId("agenda", "hop-hanh"), missed: false }]);
+      clock.set(new Date("2026-11-30T02:00:00Z"));
+      await core.skipWord(learner.id, await wordId("inbox", "email"));
+      // Sorting every Word of a Deck finishes it.
+      await core.markWordKnown(learner.id, await wordId("deadline", "du-an"));
+
+      expect(await core.decksInProgress(learner.id)).toEqual([
+        expect.objectContaining({ slug: "email", wordCount: 2, learnedCount: 0, leftCount: 1 }),
+        expect.objectContaining({ slug: "hop-hanh", wordCount: 2, learnedCount: 1, leftCount: 1 }),
+      ]);
+    });
+  });
 });

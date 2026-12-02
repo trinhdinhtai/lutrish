@@ -80,7 +80,7 @@ export {
   NewWordLimitError,
   OVERLOAD_DUE_COUNT,
 } from "./learn-session";
-export type { LearnSession, LessonResult } from "./learn-session";
+export type { DeckInProgress, LearnSession, LessonResult } from "./learn-session";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
 export {
   AiNotConfiguredError,

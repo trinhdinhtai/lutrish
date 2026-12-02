@@ -1,7 +1,7 @@
-import { and, asc, eq, gte, inArray, notExists } from "drizzle-orm";
+import { and, asc, count, eq, gte, inArray, max, notExists } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
-import type { LibraryWord } from "./curated-deck";
+import { listDecks, type CuratedDeckSummary, type LibraryWord } from "./curated-deck";
 import { dueCountToday, getLearner, learnWord } from "./daily-review";
 import { libraryWordFields } from "./library-word";
 import { markStudiedDay } from "./studied-day";
@@ -50,7 +50,19 @@ async function newWordsLeftToday(q: Db, learner: Learner, now: Date) {
   return Math.max(NEW_WORD_LIMIT - learned, 0);
 }
 
-export function learnSessions({ db, clock }: CoreDeps) {
+/**
+ * A published Curated Deck the Learner has started sorting in a Learn
+ * Session and has Words left to sort in.
+ */
+export type DeckInProgress = CuratedDeckSummary & {
+  /** Words of the Deck that are the Learner's Cards, learned in any Deck. */
+  learnedCount: number;
+  /** Words of the Deck still to sort: no Card and not skipped. */
+  leftCount: number;
+};
+
+export function learnSessions(deps: CoreDeps) {
+  const { db, clock } = deps;
   return {
     /**
      * The Learn Session of the Learner on the published Curated Deck
@@ -181,6 +193,61 @@ export function learnSessions({ db, clock }: CoreDeps) {
         }
         if (lastLog) await markStudiedDay(tx, learner, now, lastLog);
       });
+    },
+
+    /**
+     * The published Curated Decks the Learner has learned or skipped some
+     * Words of, but not all: the Decks they are part way through, the one
+     * they last sorted a Word of first.
+     */
+    async decksInProgress(learnerId: string): Promise<DeckInProgress[]> {
+      const rows = await db
+        .select({
+          slug: schema.deck.slug,
+          wordCount: count(schema.deckWord.wordId),
+          learnedCount: count(schema.card.id),
+          skippedCount: count(schema.skippedWord.wordId),
+          lastLearned: max(schema.card.createdAt),
+          lastSkipped: max(schema.skippedWord.createdAt),
+        })
+        .from(schema.deck)
+        .innerJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
+        .leftJoin(
+          schema.card,
+          and(eq(schema.card.wordId, schema.deckWord.wordId), eq(schema.card.learnerId, learnerId)),
+        )
+        .leftJoin(
+          schema.skippedWord,
+          and(
+            eq(schema.skippedWord.wordId, schema.deckWord.wordId),
+            eq(schema.skippedWord.learnerId, learnerId),
+          ),
+        )
+        .where(and(eq(schema.deck.kind, "curated"), eq(schema.deck.state, "published")))
+        .groupBy(schema.deck.id);
+
+      const started = rows
+        .map((row) => ({
+          slug: row.slug!,
+          learnedCount: row.learnedCount,
+          leftCount: row.wordCount - row.learnedCount - row.skippedCount,
+          sorted: row.learnedCount + row.skippedCount,
+          lastSorted: Math.max(row.lastLearned?.getTime() ?? 0, row.lastSkipped?.getTime() ?? 0),
+        }))
+        .filter((d) => d.sorted > 0 && d.leftCount > 0)
+        .sort((a, b) => b.lastSorted - a.lastSorted);
+      if (started.length === 0) return [];
+
+      const summaries = new Map(
+        (await listDecks(deps, inArray(schema.deck.slug, started.map((d) => d.slug)))).map(
+          (d) => [d.slug, d],
+        ),
+      );
+      return started.map(({ slug, learnedCount, leftCount }) => ({
+        ...summaries.get(slug)!,
+        learnedCount,
+        leftCount,
+      }));
     },
   };
 }
