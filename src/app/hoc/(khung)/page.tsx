@@ -119,7 +119,6 @@ function ReviewToday({
       </h2>
       <dl className="flex gap-10 sm:gap-14">
         <Figure label="Thẻ đến hạn" value={review.dueCount} />
-        <Figure label="Từ mới" value={review.newCount} />
       </dl>
       {review.next ? (
         <Link

@@ -25,16 +25,15 @@ async function setup() {
   const idOf = async (term: string) =>
     (await operator.deckWords("hop-hanh")).find((w) => w.term === term)!.id;
   /**
-   * A new Learner who has rated the first Word of "hop-hanh", `term`, so has
-   * a Card for it. Returns the Learner's id.
+   * A new Learner who has learned the first Word of "hop-hanh", `term`, in a
+   * lesson, so has a Card for it. Returns the Learner's id.
    */
   async function learnerWithCard(term: string) {
     const { core } = test;
     const learner = await core.ensureLearner(await test.signUp(`${term}@example.com`));
-    await core.enroll(learner.id, "hop-hanh");
-    const { next } = await core.dailyReview(learner.id);
-    expect(next?.word.term).toBe(term);
-    await core.rate(learner.id, next!.wordId, "good");
+    const [first] = (await core.learnSession(learner.id, "hop-hanh"))!.words;
+    expect(first.term).toBe(term);
+    await core.finishLesson(learner.id, [{ wordId: first.id, missed: false, remembered: true }]);
     return learner.id;
   }
   return { ...test, operator, draft, terms, idOf, learnerWithCard };
@@ -171,8 +170,7 @@ describe("Operator managing the Words of a Curated Deck", () => {
 
     expect(await core.dailyReview(learner)).toMatchObject({
       dueCount: 1,
-      newCount: 0,
-      next: { wordId: agenda, isNew: false },
+      next: { wordId: agenda },
     });
   });
 

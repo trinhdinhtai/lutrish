@@ -102,11 +102,11 @@ describe("Course", () => {
 
       /** Gives the Learner Cards for the first `count` Words of `deck`. */
       async function learn(learnerId: string, deck: string, count: number) {
-        await test.core.enroll(learnerId, deck);
-        for (let i = 0; i < count; i++) {
-          const { next } = await test.core.dailyReview(learnerId);
-          await test.core.rate(learnerId, next!.wordId, "good");
-        }
+        const { words } = (await test.core.learnSession(learnerId, deck))!;
+        await test.core.finishLesson(
+          learnerId,
+          words.slice(0, count).map((w) => ({ wordId: w.id, missed: false, remembered: true })),
+        );
       }
 
       /** The terms of `deck` the Learner has Cards for, in Deck order. */

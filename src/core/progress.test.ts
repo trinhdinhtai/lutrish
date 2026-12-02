@@ -13,18 +13,23 @@ function daysLater(date: Date, days: number) {
   return minutesLater(date, days * 24 * 60);
 }
 
-function deck(slug: string, count: number) {
-  return deckFile(
-    slug,
-    Array.from({ length: count }, (_, i) => `${slug}${i + 1}`),
-  );
-}
+/** Long enough before `morning` that Cards marked Biết rồi then are due by it. */
+const longBefore = new Date("2026-09-01T01:00:00Z");
 
-async function setup({ words = 30 }: { words?: number } = {}) {
-  const test = await createTestCore({ now: morning });
-  await test.importDecks(deck("w", words));
+/**
+ * A Learner with `due` Cards marked Biết rồi long ago, all due this
+ * morning, and 10 more Words of the Deck "w" still to learn.
+ */
+async function setup({ due = 30 }: { due?: number } = {}) {
+  const test = await createTestCore({ now: longBefore });
+  const terms = Array.from({ length: due + 10 }, (_, i) => `w${i + 1}`);
+  await test.importDecks(deckFile("w", terms));
   const learner = await test.core.ensureLearner(await test.signUp("lan@example.com"));
-  await test.core.enroll(learner.id, "w");
+  const { words } = (await test.core.learnSession(learner.id, "w"))!;
+  for (const word of words.slice(0, due)) {
+    await test.core.markWordKnown(learner.id, word.id);
+  }
+  test.clock.set(morning);
 
   /** Rates whatever Daily Review shows next `times` times. */
   async function rate(times: number, rating: Rating = "good") {
@@ -35,14 +40,31 @@ async function setup({ words = 30 }: { words?: number } = {}) {
     }
   }
 
-  return { ...test, learner, rate };
+  /**
+   * Learns the next `count` Words of the Deck: in a lesson, remembered or
+   * missed, or marked Biết rồi.
+   */
+  async function learn(count: number, how: "remembered" | "missed" | "known" = "remembered") {
+    const { words } = (await test.core.learnSession(learner.id, "w"))!;
+    const ids = words.slice(0, count).map((w) => w.id);
+    if (how === "known") {
+      for (const id of ids) await test.core.markWordKnown(learner.id, id);
+    } else {
+      await test.core.finishLesson(
+        learner.id,
+        ids.map((wordId) => ({ wordId, missed: how === "missed", remembered: true })),
+      );
+    }
+  }
+
+  return { ...test, learner, rate, learn };
 }
 
 describe("Studied Day and Streak", () => {
   it("makes today a Studied Day once the Learner rates 10 Cards", async () => {
     const { core, learner, rate } = await setup();
 
-    // Quên keeps each Card due today, in its learning steps.
+    // Quên keeps each Card due today, in relearning.
     await rate(9, "again");
     expect(await core.progress(learner.id)).toMatchObject({
       streak: 0,
@@ -57,9 +79,8 @@ describe("Studied Day and Streak", () => {
   });
 
   it("makes today a Studied Day once no Card is left due, after even one rating", async () => {
-    const { core, learner, rate } = await setup();
+    const { core, learner, rate } = await setup({ due: 1 });
 
-    // Dễ puts a new Word's Card days away, leaving nothing due today.
     await rate(1, "easy");
 
     expect(await core.progress(learner.id)).toMatchObject({
@@ -68,8 +89,28 @@ describe("Studied Day and Streak", () => {
     });
   });
 
+  it("makes today a Studied Day once the Learner finishes a lesson", async () => {
+    const { core, learner, learn } = await setup({ due: 0 });
+
+    await learn(1, "missed");
+
+    expect(await core.progress(learner.id)).toMatchObject({
+      streak: 1,
+      studiedToday: true,
+    });
+  });
+
+  it("does not count Words marked Biết rồi as reviews", async () => {
+    const { core, learner, learn, rate } = await setup({ due: 2 });
+
+    await learn(9, "known");
+    await rate(1, "again");
+
+    expect(await core.progress(learner.id)).toMatchObject({ studiedToday: false });
+  });
+
   it("does not count a day without ratings, even with no Card due", async () => {
-    const { core, clock, learner, rate } = await setup();
+    const { core, clock, learner, rate } = await setup({ due: 1 });
     await rate(1, "easy");
 
     clock.set(daysLater(morning, 1));
@@ -84,10 +125,10 @@ describe("Studied Day and Streak", () => {
   });
 
   it("counts Studied Days in a row, keeping yesterday's Streak until today is studied", async () => {
-    const { core, clock, learner, rate } = await setup();
+    const { core, clock, learner, learn } = await setup({ due: 0 });
     for (const day of [0, 1, 2]) {
       clock.set(daysLater(morning, day));
-      await rate(1, "easy");
+      await learn(1);
     }
     expect(await core.progress(learner.id)).toMatchObject({ streak: 3, studiedToday: true });
 
@@ -95,25 +136,26 @@ describe("Studied Day and Streak", () => {
     clock.set(daysLater(morning, 3));
     expect(await core.progress(learner.id)).toMatchObject({ streak: 3, studiedToday: false });
 
-    await rate(1, "easy");
+    await learn(1);
     expect(await core.progress(learner.id)).toMatchObject({ streak: 4, studiedToday: true });
   });
 
   it("starts the Streak over after a day missed", async () => {
-    const { core, clock, learner, rate } = await setup();
-    await rate(1, "easy");
+    const { core, clock, learner, learn } = await setup({ due: 0 });
+    await learn(1);
 
     clock.set(daysLater(morning, 2));
     expect(await core.progress(learner.id)).toMatchObject({ streak: 0 });
 
-    await rate(1, "easy");
+    await learn(1);
     expect(await core.progress(learner.id)).toMatchObject({ streak: 1 });
   });
 
   it("keeps a Studied Day once earned, even when later Ratings leave Cards due", async () => {
-    const { core, learner, rate } = await setup();
+    const { core, learner, rate, learn } = await setup({ due: 1 });
     await rate(1, "easy");
 
+    await learn(1, "missed");
     await rate(1, "again");
     expect(await core.progress(learner.id)).toMatchObject({ streak: 1, studiedToday: true });
 
@@ -136,17 +178,17 @@ describe("Studied Day and Streak", () => {
 
   describe("days in the Learner's timezone", () => {
     it("counts 23:30 in Hà Nội for that day and 00:30 for the next", async () => {
-      const { core, clock, learner, rate } = await setup();
+      const { core, clock, learner, learn } = await setup({ due: 0 });
 
       clock.set(new Date("2026-11-30T16:30:00Z")); // 23:30 on 30/11 in Hà Nội
-      await rate(1, "easy");
+      await learn(1);
       clock.set(new Date("2026-11-30T17:30:00Z")); // 00:30 on 1/12 in Hà Nội
       expect(await core.progress(learner.id)).toMatchObject({
         streak: 1,
         studiedToday: false,
       });
 
-      await rate(1, "easy");
+      await learn(1);
       expect(await core.progress(learner.id)).toMatchObject({
         streak: 2,
         studiedToday: true,
@@ -154,13 +196,13 @@ describe("Studied Day and Streak", () => {
     });
 
     it("follows a Learner in another timezone", async () => {
-      const { core, clock, learner, rate, setTimezone } = await setup();
+      const { core, clock, learner, learn, setTimezone } = await setup({ due: 0 });
       await setTimezone(learner.id, "America/New_York"); // UTC-5
 
       clock.set(new Date("2026-12-01T03:00:00Z")); // 22:00 on 30/11 in New York
-      await rate(1, "easy");
+      await learn(1);
       clock.set(new Date("2026-12-01T06:00:00Z")); // 01:00 on 1/12 in New York
-      await rate(1, "easy");
+      await learn(1);
 
       expect(await core.progress(learner.id)).toMatchObject({
         streak: 2,
@@ -172,14 +214,14 @@ describe("Studied Day and Streak", () => {
 
 describe("Progress", () => {
   it("counts the Cards due today and the Words the Learner has learned", async () => {
-    const { core, learner, rate } = await setup();
+    const { core, learner, learn } = await setup({ due: 0 });
     expect(await core.progress(learner.id)).toMatchObject({
       dueToday: 0,
       learnedWordCount: 0,
     });
 
-    await rate(2, "again");
-    await rate(1, "easy");
+    await learn(2, "missed");
+    await learn(1, "known");
 
     expect(await core.progress(learner.id)).toMatchObject({
       dueToday: 2,
@@ -188,12 +230,12 @@ describe("Progress", () => {
   });
 
   it("forecasts the Cards due on each of the next 7 days", async () => {
-    const { core, clock, learner, rate } = await setup();
-    // On a new Word, Được waits about 4.8 days and Dễ about 54.
-    await rate(2, "good");
-    await rate(1, "easy");
-    // Quên keeps a Card due today, not in the forecast.
-    await rate(1, "again");
+    const { core, clock, learner, learn } = await setup({ due: 0 });
+    // On a new Word, Đã nhớ waits about 4.8 days and Quá dễ about 54.
+    await learn(2, "remembered");
+    await learn(1, "known");
+    // Quên rồi keeps a Card due today, not in the forecast.
+    await learn(1, "missed");
 
     expect((await core.progress(learner.id)).forecast).toEqual([
       { day: "2026-12-01", dueCount: 0 },
@@ -212,18 +254,4 @@ describe("Progress", () => {
       { day: "2026-12-06", dueCount: 0 },
     ]);
   });
-
-  it("leaves a paused Deck's Cards out of what is due", async () => {
-    const { core, learner, rate } = await setup();
-    await rate(1, "good");
-    await rate(1, "again");
-
-    await core.pauseEnrollment(learner.id, "w");
-
-    const progress = await core.progress(learner.id);
-    expect(progress.dueToday).toBe(0);
-    expect(progress.forecast.every((d) => d.dueCount === 0)).toBe(true);
-    expect(progress.learnedWordCount).toBe(2);
-  });
 });
-
