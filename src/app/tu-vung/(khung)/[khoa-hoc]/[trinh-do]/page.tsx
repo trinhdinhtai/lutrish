@@ -3,12 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { deckPath, levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
+import { learnPath, levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
+import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
 import { TOPIC_ICONS } from "../../topic-icons";
 import { TopicsSkeleton } from "@/components/loading";
 
@@ -54,10 +56,12 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   if (!course || !level) notFound();
   // A Course has at most one Deck of each level and Topic (ADR 0005).
   const filter = { course: course.slug, level };
-  const [decks, learned] = await Promise.all([
+  const [decks, learned, inProgress] = await Promise.all([
     core.listCuratedDecks(filter),
     core.learnedWordCounts(learner.id, filter),
+    core.decksInProgress(learner.id),
   ]);
+  const studying = new Set(inProgress.map((d) => d.slug));
   if (decks.length === 0) notFound();
 
   const wordCount = decks.reduce((sum, d) => sum + d.wordCount, 0);
@@ -76,7 +80,7 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           <p className="text-muted-foreground">
             <span className="tabular-nums">{decks.length}</span> chủ đề,{" "}
             <span className="tabular-nums">{wordCount}</span> từ. Chọn một chủ đề
-            để xem và học các từ trong đó.
+            để học từ mới.
           </p>
         </div>
         <Progress
@@ -94,7 +98,11 @@ async function BandTopics({ params }: { params: Props["params"] }) {
       <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
         {decks.map((deck) => (
           <li key={deck.slug}>
-            <TopicCard deck={deck} learned={learned[deck.slug] ?? 0} />
+            <TopicCard
+              deck={deck}
+              learned={learned[deck.slug] ?? 0}
+              studying={studying.has(deck.slug)}
+            />
           </li>
         ))}
       </ul>
@@ -102,22 +110,29 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   );
 }
 
-/** A Vocabulary Topic's Deck, with how much of it the Learner has learned. */
+/**
+ * A Vocabulary Topic's Deck, with how much of it the Learner has learned;
+ * clicking it opens the choice of how to learn it.
+ */
 function TopicCard({
   deck,
   learned,
+  studying,
 }: {
   deck: CuratedDeckSummary;
   learned: number;
+  /** Whether the Learner has started sorting its Words and not finished. */
+  studying: boolean;
 }) {
   const Icon = TOPIC_ICONS[deck.topic.key];
   const done = deck.wordCount > 0 && learned >= deck.wordCount;
   const share = deck.wordCount > 0 ? learned / deck.wordCount : 0;
 
   return (
-    <Link
-      href={deckPath(deck)}
-      className="group flex h-full flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
+    <LearnModeDialog
+      topicName={deck.topic.name}
+      learnHref={learnPath(deck)}
+      className="group flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       <span className="flex items-start gap-3">
         <span
@@ -127,8 +142,11 @@ function TopicCard({
           <Icon className="size-5" />
         </span>
         <span className="flex min-w-0 flex-1 flex-col">
-          <span className="font-semibold tracking-tight text-balance">
-            {deck.topic.name}
+          <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span className="font-semibold tracking-tight text-balance">
+              {deck.topic.name}
+            </span>
+            {studying && <Badge variant="secondary">Đang học</Badge>}
           </span>
           <span className="text-sm text-muted-foreground tabular-nums">
             {deck.wordCount} từ
@@ -157,6 +175,6 @@ function TopicCard({
           </span>
         )}
       </span>
-    </Link>
+    </LearnModeDialog>
   );
 }

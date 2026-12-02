@@ -1,0 +1,1 @@
+ALTER TABLE "learner" ADD COLUMN "accent" text DEFAULT 'uk' NOT NULL;

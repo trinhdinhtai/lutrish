@@ -8,7 +8,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/sign-in", destination: "/dang-nhap", permanent: true },
-      { source: "/learn/decks", destination: "/hoc/bo-tu", permanent: true },
+      { source: "/learn/decks", destination: "/tu-vung", permanent: true },
+      // Curated Decks used to be listed for Enrollment at /hoc/bo-tu.
+      { source: "/hoc/bo-tu", destination: "/tu-vung", permanent: true },
       { source: "/learn/review", destination: "/hoc/on-tap", permanent: true },
       { source: "/learn/progress", destination: "/hoc/tien-do", permanent: true },
       { source: "/learn", destination: "/hoc", permanent: true },

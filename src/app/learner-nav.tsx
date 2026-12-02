@@ -38,13 +38,11 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/hoc/on-tap"),
   },
   {
-    // /hoc/bo-tu, where Learners enroll, stays under Từ vựng until Learn
-    // Sessions replace Enrollment.
     href: "/tu-vung",
     label: "Từ vựng",
     short: "Từ vựng",
     icon: Library,
-    matches: (p) => p.startsWith("/hoc/bo-tu") || p.startsWith("/tu-vung"),
+    matches: (p) => p.startsWith("/tu-vung"),
   },
   {
     href: "/hoc/luyen-dich/theo-bai",

@@ -109,7 +109,7 @@ function topicPlace(topic: VocabularyTopic): number {
  * their Courses were created, then of their Topics on VOCABULARY_TOPICS,
  * then easiest level first.
  */
-async function listDecks(
+export async function listDecks(
   { db }: CoreDeps,
   where?: SQL,
 ): Promise<CuratedDeckSummary[]> {

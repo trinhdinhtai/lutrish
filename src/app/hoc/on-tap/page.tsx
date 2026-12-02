@@ -23,7 +23,7 @@ export default function ReviewPage() {
 
 async function Review() {
   const { learner } = await requireLearner();
-  const { dueCount, newCount, next, canUndo } = await core.dailyReview(learner.id);
+  const { dueCount, next, canUndo } = await core.dailyReview(learner.id);
 
   return (
     <>
@@ -37,15 +37,12 @@ async function Review() {
         </Link>
         <div className="flex items-center gap-2">
           {next && (
-            <p className="flex gap-4 text-sm text-muted-foreground tabular-nums">
-              <span>Đến hạn: {dueCount}</span>
-              <span>Từ mới: {newCount}</span>
-            </p>
+            <p className="text-sm text-muted-foreground tabular-nums">Đến hạn: {dueCount}</p>
           )}
           {canUndo && <UndoButton />}
         </div>
       </header>
-      {next ? <ReviewCard key={next.wordId} item={next} /> : <Done />}
+      {next ? <ReviewCard key={next.wordId} item={next} accent={learner.accent} /> : <Done />}
     </>
   );
 }
@@ -56,7 +53,7 @@ function Done() {
       <PartyPopper className="size-12 text-primary" aria-hidden />
       <h1 className="text-2xl font-semibold tracking-tight">Xong hôm nay!</h1>
       <p className="max-w-xs text-muted-foreground">
-        Bạn đã ôn hết thẻ đến hạn và học đủ từ mới. Hẹn gặp lại ngày mai.
+        Bạn đã ôn hết thẻ đến hạn hôm nay. Hẹn gặp lại ngày mai.
       </p>
       <Link href="/hoc" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
         Về trang học

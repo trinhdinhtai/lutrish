@@ -93,7 +93,8 @@ export const learner = pgTable("learner", {
     .unique()
     .references(() => user.id, { onDelete: "cascade" }),
   timezone: text("timezone").notNull(),
-  newWordLimit: integer("new_word_limit").notNull(),
+  /** The accent whose IPA the Learner sees on a Word. */
+  accent: text("accent", { enum: ["uk", "us"] }).default("uk").notNull(),
   /** The Learner's latest Rating while it can still be undone. */
   undoableReviewLogId: uuid("undoable_review_log_id").references(
     (): AnyPgColumn => reviewLog.id,
@@ -217,31 +218,8 @@ export const deckWord = pgTable(
 );
 
 /**
- * A Learner studying a Deck; `seq` orders Enrollments by when they began.
- * A paused Enrollment keeps its Deck's Cards out of Daily Review.
- */
-export const enrollment = pgTable(
-  "enrollment",
-  {
-    id: uuid("id").primaryKey().defaultRandom(),
-    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
-    learnerId: uuid("learner_id")
-      .notNull()
-      .references(() => learner.id, { onDelete: "cascade" }),
-    deckId: uuid("deck_id")
-      .notNull()
-      .references(() => deck.id, { onDelete: "cascade" }),
-    pausedAt: timestamp("paused_at", { withTimezone: true }),
-    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
-  },
-  (t) => [
-    unique("enrollment_learner_id_deck_id_unique").on(t.learnerId, t.deckId),
-  ],
-);
-
-/**
- * A Learner's Card for a Word, with its FSRS state (ADR 0001). Created when
- * the Word is first rated; `seq` orders Cards by when they were created.
+ * A Learner's Card for a Word, with its FSRS state (ADR 0001). Created by a
+ * Learn Session; `seq` orders Cards by when they were created.
  */
 export const card = pgTable(
   "card",
@@ -268,12 +246,37 @@ export const card = pgTable(
     lapses: integer("lapses").notNull(),
     scheduledDays: doublePrecision("scheduled_days").notNull(),
     learningStep: integer("learning_step").notNull(),
+    /**
+     * How the Word became the Card in a Learn Session: through a lesson
+     * (Học), or marked Biết rồi. Only lessons count toward the New Word Limit.
+     */
+    origin: text("origin", { enum: ["lesson", "known"] })
+      .default("lesson")
+      .notNull(),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   },
   (t) => [
     unique("card_learner_id_word_id_unique").on(t.learnerId, t.wordId),
     index("card_learner_id_due_at_idx").on(t.learnerId, t.dueAt),
   ],
+);
+
+/**
+ * A Word a Learner chose Bỏ qua for in a Learn Session: no Learn Session
+ * offers it to them again.
+ */
+export const skippedWord = pgTable(
+  "skipped_word",
+  {
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    wordId: uuid("word_id")
+      .notNull()
+      .references(() => word.id, { onDelete: "cascade" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.learnerId, t.wordId] })],
 );
 
 /** One rating of a Card, with its FSRS state before and after. */

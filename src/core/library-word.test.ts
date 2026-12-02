@@ -111,8 +111,7 @@ describe("Operator editing Library Words", () => {
     const { core, operator, signUp, idOf } = await setup();
     const agenda = await idOf("agenda");
     const learner = await core.ensureLearner(await signUp("lan@example.com"));
-    await core.enroll(learner.id, "hop-hanh");
-    await core.rate(learner.id, agenda, "good");
+    await core.finishLesson(learner.id, [{ wordId: agenda, missed: false }]);
 
     expect((await operator.getLibraryWord(agenda))?.hasCards).toBe(true);
     await expect(operator.deleteLibraryWord(agenda)).rejects.toThrow(

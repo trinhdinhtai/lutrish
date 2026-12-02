@@ -77,3 +77,8 @@ export function deckPath(deck: {
 }) {
   return `${bandPath(deck.course.slug, deck.level)}/${deck.topic.key}`;
 }
+
+/** A Curated Deck's Learn Session: /tu-vung/toeic/120-224/an-uong/hoc. */
+export function learnPath(deck: Parameters<typeof deckPath>[0]) {
+  return `${deckPath(deck)}/hoc`;
+}

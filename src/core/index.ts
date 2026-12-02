@@ -4,7 +4,7 @@ import * as schema from "@/db/schema";
 import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
-import { enrollments } from "./enrollment";
+import { learnSessions } from "./learn-session";
 import { operators } from "./operator";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
@@ -23,17 +23,18 @@ export type CoreDeps = {
 };
 
 export type Learner = typeof schema.learner.$inferSelect;
+/** Which IPA a Learner sees: British (`uk`) or American (`us`). */
+export type Accent = Learner["accent"];
 
 export const DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh";
-export const DEFAULT_NEW_WORD_LIMIT = 10;
 
 export function createCore(deps: CoreDeps) {
   const { db, clock } = deps;
   return {
     ...courses({ db, clock }),
     ...curatedDecks({ db, clock }),
-    ...enrollments({ db, clock }),
     ...dailyReviews({ db, clock }),
+    ...learnSessions({ db, clock }),
     ...progresses({ db, clock }),
     ...operators(deps),
     ...topics({ db, clock }),
@@ -46,7 +47,6 @@ export function createCore(deps: CoreDeps) {
         .values({
           userId,
           timezone: DEFAULT_TIMEZONE,
-          newWordLimit: DEFAULT_NEW_WORD_LIMIT,
           createdAt: clock.now(),
         })
         .onConflictDoNothing({ target: schema.learner.userId });
@@ -56,6 +56,11 @@ export function createCore(deps: CoreDeps) {
         .from(schema.learner)
         .where(eq(schema.learner.userId, userId));
       return learner;
+    },
+
+    /** Sets the accent whose IPA the Learner sees on a Word. */
+    async setAccent(learnerId: string, accent: Accent): Promise<void> {
+      await db.update(schema.learner).set({ accent }).where(eq(schema.learner.id, learnerId));
     },
   };
 }
@@ -77,7 +82,12 @@ export type {
   ReviewLogEntry,
   ReviewWord,
 } from "./daily-review";
-export type { EnrollmentSummary } from "./enrollment";
+export {
+  NEW_WORD_LIMIT,
+  NewWordLimitError,
+  OVERLOAD_DUE_COUNT,
+} from "./learn-session";
+export type { DeckInProgress, LearnSession, LessonResult } from "./learn-session";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
 export {
   AiNotConfiguredError,

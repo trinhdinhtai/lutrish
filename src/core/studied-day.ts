@@ -1,9 +1,12 @@
-import { and, eq, gte } from "drizzle-orm";
+import { and, eq, gte, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { Db, Learner } from ".";
 import { addDays, localDate, startOfDay } from "./time";
 
-/** Ratings in a day that make it a Studied Day whatever is left due. */
+/**
+ * Ratings in Daily Review in a day that make it a Studied Day whatever is
+ * left due. The first review a Learn Session gives a new Card is no Rating.
+ */
 const STUDIED_DAY_RATINGS = 10;
 
 /**
@@ -25,11 +28,24 @@ export async function recordStudiedDay(
       and(
         eq(schema.card.learnerId, learner.id),
         gte(schema.reviewLog.reviewedAt, startOfDay(now, learner.timezone)),
+        sql`${schema.reviewLog.before}->>'scheduleStatus' <> 'new'`,
       ),
     )
     .limit(STUDIED_DAY_RATINGS);
   if (ratings.length < STUDIED_DAY_RATINGS && dueCount > 0) return;
+  await markStudiedDay(q, learner, now, reviewLogId);
+}
 
+/**
+ * Makes today a Studied Day for the Learner, made by the review
+ * `reviewLogId`, unless it is one already.
+ */
+export async function markStudiedDay(
+  q: Db,
+  learner: Learner,
+  now: Date,
+  reviewLogId: string,
+) {
   await q
     .insert(schema.studiedDay)
     .values({ learnerId: learner.id, day: localDate(now, learner.timezone), reviewLogId })
