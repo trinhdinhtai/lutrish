@@ -12,6 +12,7 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:import-decks": "tsx scripts/import-decks.ts",
+    "db:generate-audio": "tsx scripts/generate-word-audio.ts",
     "db:set-operator": "tsx scripts/set-operator.ts"
   },
   "dependencies": {
