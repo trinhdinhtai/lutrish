@@ -48,9 +48,10 @@ export default function OperatorPage() {
         </Link>
       </section>
       <section className="flex flex-col gap-2">
-        <h2 className="text-xl font-semibold tracking-tight">Chủ đề</h2>
+        <h2 className="text-xl font-semibold tracking-tight">Chủ đề bài đọc</h2>
         <p className="text-muted-foreground">
-          Danh sách chủ đề dùng chung cho bộ từ và bài đọc.
+          Chủ đề của bài đọc trong Luyện dịch. Bộ từ dùng danh sách chủ đề từ
+          vựng cố định riêng.
         </p>
       </section>
       <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
