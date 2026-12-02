@@ -52,20 +52,33 @@ describe("Learn Session", () => {
     });
   });
 
-  describe("Bỏ qua", () => {
-    it("keeps the Word out of every Learn Session of that Learner, and only theirs", async () => {
+  describe("Để sau", () => {
+    it("puts the Word after every unsorted one, in that Learner's sessions only", async () => {
       const { core, learner, signUp, termsLeft, wordId } = await setup([
-        deck("hop-hanh", ["agenda", "meeting"]),
+        deck("hop-hanh", ["agenda", "meeting", "memo"]),
         deck("cong-so", ["meeting", "office"]),
       ]);
       const other = await core.ensureLearner(await signUp("minh@example.com"));
 
       await core.skipWord(learner.id, await wordId("meeting"));
 
-      expect(await termsLeft("hop-hanh")).toEqual(["agenda"]);
-      expect(await termsLeft("cong-so")).toEqual(["office"]);
+      expect(await termsLeft("hop-hanh")).toEqual(["agenda", "memo", "meeting"]);
+      expect(await termsLeft("cong-so")).toEqual(["office", "meeting"]);
       const theirs = await core.learnSession(other.id, "cong-so");
       expect(theirs!.words.map((w) => w.term)).toEqual(["meeting", "office"]);
+    });
+
+    it("offers Words put off earlier first, and one put off again last", async () => {
+      const { core, clock, learner, termsLeft, wordId } = await setup();
+
+      await core.skipWord(learner.id, await wordId("agenda"));
+      clock.set(new Date("2026-11-30T01:01:00Z"));
+      await core.skipWord(learner.id, await wordId("minutes"));
+      expect(await termsLeft()).toEqual(["memo", "agenda", "minutes"]);
+
+      clock.set(new Date("2026-11-30T01:02:00Z"));
+      await core.skipWord(learner.id, await wordId("agenda"));
+      expect(await termsLeft()).toEqual(["memo", "minutes", "agenda"]);
     });
   });
 
@@ -172,7 +185,7 @@ describe("Learn Session", () => {
   });
 
   describe("Decks in progress", () => {
-    it("are the Decks the Learner has started and not finished sorting, latest first", async () => {
+    it("are the Decks the Learner has started and not learned every Word of, latest first", async () => {
       const { core, clock, learner, wordId } = await setup([
         deck("hop-hanh", ["agenda", "minutes"]),
         deck("email", ["inbox", "reply"]),
@@ -184,11 +197,15 @@ describe("Learn Session", () => {
       await core.finishLesson(learner.id, [{ wordId: await wordId("agenda", "hop-hanh"), missed: false }]);
       clock.set(new Date("2026-11-30T02:00:00Z"));
       await core.skipWord(learner.id, await wordId("inbox", "email"));
-      // Sorting every Word of a Deck finishes it.
+      // Every Word of a Deck becoming a Card finishes it…
       await core.markWordKnown(learner.id, await wordId("deadline", "du-an"));
+      // …but one put off is still to learn.
+      clock.set(new Date("2026-11-30T03:00:00Z"));
+      await core.skipWord(learner.id, await wordId("office", "cong-so"));
 
       expect(await core.decksInProgress(learner.id)).toEqual([
-        expect.objectContaining({ slug: "email", wordCount: 2, learnedCount: 0, leftCount: 1 }),
+        expect.objectContaining({ slug: "cong-so", wordCount: 1, learnedCount: 0, leftCount: 1 }),
+        expect.objectContaining({ slug: "email", wordCount: 2, learnedCount: 0, leftCount: 2 }),
         expect.objectContaining({ slug: "hop-hanh", wordCount: 2, learnedCount: 1, leftCount: 1 }),
       ]);
     });

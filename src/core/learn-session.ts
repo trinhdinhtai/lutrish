@@ -1,4 +1,4 @@
-import { and, asc, count, eq, gte, inArray, max, notExists } from "drizzle-orm";
+import { and, asc, count, eq, gte, inArray, max, notExists, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { listDecks, type CuratedDeckSummary, type LibraryWord } from "./curated-deck";
@@ -15,7 +15,10 @@ export const OVERLOAD_DUE_COUNT = 100;
 
 /** A Learn Session on a Curated Deck: the Words the Learner can still sort. */
 export type LearnSession = {
-  /** Words with no Card of the Learner's and not skipped by them, in Deck order. */
+  /**
+   * Words with no Card of the Learner's: unsorted ones in Deck order, then
+   * those they put off (Để sau), earliest first.
+   */
   words: LibraryWord[];
   /** How many more Words the Learner may learn through Học today. */
   newWordsLeftToday: number;
@@ -57,7 +60,7 @@ async function newWordsLeftToday(q: Db, learner: Learner, now: Date) {
 export type DeckInProgress = CuratedDeckSummary & {
   /** Words of the Deck that are the Learner's Cards, learned in any Deck. */
   learnedCount: number;
-  /** Words of the Deck still to sort: no Card and not skipped. */
+  /** Words of the Deck still to learn: no Card, put off (Để sau) or not. */
   leftCount: number;
 };
 
@@ -87,6 +90,13 @@ export function learnSessions(deps: CoreDeps) {
         .select(libraryWordFields)
         .from(schema.deckWord)
         .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
+        .leftJoin(
+          schema.skippedWord,
+          and(
+            eq(schema.skippedWord.learnerId, learnerId),
+            eq(schema.skippedWord.wordId, schema.word.id),
+          ),
+        )
         .where(
           and(
             eq(schema.deckWord.deckId, deck.id),
@@ -101,20 +111,14 @@ export function learnSessions(deps: CoreDeps) {
                   ),
                 ),
             ),
-            notExists(
-              db
-                .select()
-                .from(schema.skippedWord)
-                .where(
-                  and(
-                    eq(schema.skippedWord.learnerId, learnerId),
-                    eq(schema.skippedWord.wordId, schema.word.id),
-                  ),
-                ),
-            ),
           ),
         )
-        .orderBy(asc(schema.deckWord.position));
+        // Unsorted Words in Deck order, then those put off, earliest first.
+        .orderBy(
+          sql`${schema.skippedWord.createdAt} is not null`,
+          asc(schema.skippedWord.createdAt),
+          asc(schema.deckWord.position),
+        );
       const [left, dueCount] = await Promise.all([
         newWordsLeftToday(db, learner, now),
         dueCountToday(db, learner, now),
@@ -123,14 +127,19 @@ export function learnSessions(deps: CoreDeps) {
     },
 
     /**
-     * Bỏ qua: no Learn Session of the Learner offers the Word again.
-     * Skipping it again changes nothing.
+     * Để sau: the Learner's Learn Sessions offer the Word after every
+     * unsorted one, and after Words put off before it. Putting it off again
+     * moves it to the end.
      */
     async skipWord(learnerId: string, wordId: string): Promise<void> {
+      const now = clock.now();
       await db
         .insert(schema.skippedWord)
-        .values({ learnerId, wordId, createdAt: clock.now() })
-        .onConflictDoNothing();
+        .values({ learnerId, wordId, createdAt: now })
+        .onConflictDoUpdate({
+          target: [schema.skippedWord.learnerId, schema.skippedWord.wordId],
+          set: { createdAt: now },
+        });
     },
 
     /**
@@ -196,9 +205,9 @@ export function learnSessions(deps: CoreDeps) {
     },
 
     /**
-     * The published Curated Decks the Learner has learned or skipped some
-     * Words of, but not all: the Decks they are part way through, the one
-     * they last sorted a Word of first.
+     * The published Curated Decks the Learner has learned or put off some
+     * Words of, but not learned all: the Decks they are part way through,
+     * the one they last sorted a Word of first.
      */
     async decksInProgress(learnerId: string): Promise<DeckInProgress[]> {
       const rows = await db
@@ -230,7 +239,8 @@ export function learnSessions(deps: CoreDeps) {
         .map((row) => ({
           slug: row.slug!,
           learnedCount: row.learnedCount,
-          leftCount: row.wordCount - row.learnedCount - row.skippedCount,
+          // Words put off are still to learn.
+          leftCount: row.wordCount - row.learnedCount,
           sorted: row.learnedCount + row.skippedCount,
           lastSorted: Math.max(row.lastLearned?.getTime() ?? 0, row.lastSkipped?.getTime() ?? 0),
         }))
