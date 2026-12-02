@@ -23,6 +23,8 @@ export type CoreDeps = {
 };
 
 export type Learner = typeof schema.learner.$inferSelect;
+/** Which IPA a Learner sees: British (`uk`) or American (`us`). */
+export type Accent = Learner["accent"];
 
 export const DEFAULT_TIMEZONE = "Asia/Ho_Chi_Minh";
 
@@ -54,6 +56,11 @@ export function createCore(deps: CoreDeps) {
         .from(schema.learner)
         .where(eq(schema.learner.userId, userId));
       return learner;
+    },
+
+    /** Sets the accent whose IPA the Learner sees on a Word. */
+    async setAccent(learnerId: string, accent: Accent): Promise<void> {
+      await db.update(schema.learner).set({ accent }).where(eq(schema.learner.id, learnerId));
     },
   };
 }

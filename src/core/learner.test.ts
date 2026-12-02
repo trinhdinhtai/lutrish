@@ -13,6 +13,7 @@ describe("Learner", () => {
     expect(learner).toMatchObject({
       userId,
       timezone: "Asia/Ho_Chi_Minh",
+      accent: "uk",
       createdAt: new Date("2026-11-27T08:00:00Z"),
     });
   });
@@ -38,5 +39,21 @@ describe("Learner", () => {
     const minh = await core.ensureLearner(await signUp("minh@example.com"));
 
     expect(minh.id).not.toBe(lan.id);
+  });
+
+  it("sees IPA in the accent they choose, for themselves only", async () => {
+    const { core, signUp } = await createTestCore({
+      now: new Date("2026-11-27T08:00:00Z"),
+    });
+    const lan = await core.ensureLearner(await signUp("lan@example.com"));
+    const minh = await core.ensureLearner(await signUp("minh@example.com"));
+
+    await core.setAccent(lan.id, "us");
+
+    expect(await core.ensureLearner(lan.userId)).toMatchObject({ accent: "us" });
+    expect(await core.ensureLearner(minh.userId)).toMatchObject({ accent: "uk" });
+
+    await core.setAccent(lan.id, "uk");
+    expect(await core.ensureLearner(lan.userId)).toMatchObject({ accent: "uk" });
   });
 });
