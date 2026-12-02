@@ -57,6 +57,7 @@ async function Learn({
       pool={deck.words}
       newWordsLeftToday={session.newWordsLeftToday}
       overloaded={session.dueCount > OVERLOAD_DUE_COUNT}
+      accent={learner.accent}
     />
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState, useTransition, type FormEvent, type ReactNode } from "react";
+import { createContext, use, useEffect, useState, useTransition, type FormEvent, type ReactNode } from "react";
 import {
   Check,
   CircleCheck,
@@ -19,7 +19,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
-import type { LessonResult, LibraryWord } from "@/core";
+import type { Accent, LessonResult, LibraryWord } from "@/core";
 import {
   answer,
   choices,
@@ -35,6 +35,7 @@ import {
   type Round,
   type Step,
 } from "@/lib/lesson";
+import { Ipa } from "@/app/ipa";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
 
@@ -63,6 +64,9 @@ const MODES: Record<LessonMode, { name: string; rounds: readonly Round[] }> = {
   nhanh: { name: "Nạp nhanh với Flashcard", rounds: QUICK_ROUNDS },
 };
 
+/** The accent whose IPA the Learner sees, from Cài đặt. */
+const AccentContext = createContext<Accent>("uk");
+
 /** The card a Word, a question or a message sits on. */
 const card =
   "flex flex-col items-center justify-center gap-6 rounded-3xl bg-card px-5 py-8 text-center shadow-sm ring-1 ring-foreground/10 sm:px-8 sm:py-10";
@@ -80,6 +84,7 @@ export function LearnSessionView({
   pool,
   newWordsLeftToday,
   overloaded,
+  accent,
 }: {
   mode: LessonMode;
   deckName: string;
@@ -92,6 +97,7 @@ export function LearnSessionView({
   newWordsLeftToday: number;
   /** Whether so many Cards are due that the Learner should review first. */
   overloaded: boolean;
+  accent: Accent;
 }) {
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<LibraryWord[]>([]);
@@ -172,13 +178,13 @@ export function LearnSessionView({
 
   function frame(progress: ReactNode, body: ReactNode) {
     return (
-      <>
+      <AccentContext value={accent}>
         <SessionHeader backHref={backHref} modeName={MODES[mode].name} deckName={deckName}>
           {progress}
         </SessionHeader>
         {errorAlert}
         {body}
-      </>
+      </AccentContext>
     );
   }
 
@@ -481,13 +487,8 @@ function WordFace({ word }: { word: LibraryWord }) {
       <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words sm:text-5xl">
         {word.term}
       </h1>
-      <p className="flex flex-wrap justify-center gap-2 text-sm">
-        <span className="rounded-full bg-muted px-2.5 py-0.5">
-          <span className="text-muted-foreground">Anh</span> <span lang="en">{word.ipaUk}</span>
-        </span>
-        <span className="rounded-full bg-muted px-2.5 py-0.5">
-          <span className="text-muted-foreground">Mỹ</span> <span lang="en">{word.ipaUs}</span>
-        </span>
+      <p className="text-lg text-muted-foreground">
+        <Ipa word={word} accent={use(AccentContext)} />
       </p>
     </div>
   );

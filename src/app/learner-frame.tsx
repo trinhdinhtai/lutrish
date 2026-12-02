@@ -1,4 +1,7 @@
+import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
+import { Settings } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
 import { Brand } from "@/components/brand";
 import { SignOutButton } from "@/components/sign-out-button";
 import {
@@ -37,6 +40,13 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
           <Suspense>
             <Account />
           </Suspense>
+          <Link
+            href="/hoc/cai-dat"
+            className={buttonVariants({ variant: "ghost", className: "justify-start" })}
+          >
+            <Settings aria-hidden />
+            Cài đặt
+          </Link>
           <SignOutButton className="justify-start" />
         </SidebarFooter>
       </Sidebar>
@@ -44,7 +54,16 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
       <SidebarInset className="pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0">
         <header className="flex items-center justify-between px-4 pt-5 md:hidden">
           <Brand />
-          <SignOutButton />
+          <div className="flex items-center gap-1">
+            <Link
+              href="/hoc/cai-dat"
+              aria-label="Cài đặt"
+              className={buttonVariants({ variant: "ghost", size: "icon" })}
+            >
+              <Settings />
+            </Link>
+            <SignOutButton />
+          </div>
         </header>
         <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:py-10">
           {children}

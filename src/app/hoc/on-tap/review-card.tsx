@@ -2,7 +2,8 @@
 
 import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
-import type { Rating, ReviewItem } from "@/core";
+import type { Accent, Rating, ReviewItem } from "@/core";
+import { Ipa } from "@/app/ipa";
 import { formatInterval } from "@/core/interval";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { rateAction } from "./actions";
@@ -14,7 +15,7 @@ const ratings: { rating: Rating; label: string }[] = [
   { rating: "easy", label: "Dễ" },
 ];
 
-export function ReviewCard({ item }: { item: ReviewItem }) {
+export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent }) {
   const [flipped, setFlipped] = useState(false);
   const [pending, startTransition] = useTransition();
   const { word } = item;
@@ -55,9 +56,7 @@ export function ReviewCard({ item }: { item: ReviewItem }) {
         {flipped && (
           <div className="flex flex-col items-center gap-4">
             <p className="text-muted-foreground">
-              Anh <span lang="en">{word.ipaUk}</span>
-              <span aria-hidden> · </span>
-              Mỹ <span lang="en">{word.ipaUs}</span>
+              <Ipa word={word} accent={accent} />
               <span aria-hidden> · </span>
               <span className="italic">
                 {partOfSpeechLabel(word.partOfSpeech)}

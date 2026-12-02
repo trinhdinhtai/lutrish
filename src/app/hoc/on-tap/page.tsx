@@ -42,7 +42,7 @@ async function Review() {
           {canUndo && <UndoButton />}
         </div>
       </header>
-      {next ? <ReviewCard key={next.wordId} item={next} /> : <Done />}
+      {next ? <ReviewCard key={next.wordId} item={next} accent={learner.accent} /> : <Done />}
     </>
   );
 }
