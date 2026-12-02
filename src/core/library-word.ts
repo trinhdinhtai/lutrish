@@ -2,6 +2,7 @@ import { and, asc, eq, ne, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
+import { isUniqueViolation } from "./db-errors";
 import type { DeckState, LibraryWord } from "./curated-deck";
 import {
   normalizeTerm,
@@ -65,12 +66,6 @@ export class LibraryWordHasCardsError extends Error {
     super("Learners have Cards for this Library Word, so it stays");
     this.name = "LibraryWordHasCardsError";
   }
-}
-
-/** Whether `error` is Postgres refusing a row a unique index has already. */
-function isUniqueViolation(error: unknown): boolean {
-  const cause = error instanceof Error ? error.cause : undefined;
-  return (cause as { code?: string } | undefined)?.code === "23505";
 }
 
 const WORD_FIELDS = [
