@@ -6,13 +6,13 @@ import type { Accent, CoreDeps } from ".";
 /** Says an English term aloud with TTS. */
 export type SpeechSynthesizer = {
   /** MP3 audio of `term` spoken in `accent`. */
-  speak(term: string, accent: Accent): Promise<Uint8Array>;
+  speak(term: string, accent: Accent): Promise<Uint8Array<ArrayBuffer>>;
 };
 
 /** Keeps audio files where Learners' browsers can fetch them. */
 export type AudioStore = {
   /** Stores `audio` as `key`, replacing any file there, and gives its public URL. */
-  put(key: string, audio: Uint8Array): Promise<string>;
+  put(key: string, audio: Uint8Array<ArrayBuffer>): Promise<string>;
 };
 
 /** What making Word audio needs (ADR 0006). */
