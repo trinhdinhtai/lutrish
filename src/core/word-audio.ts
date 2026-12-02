@@ -1,0 +1,113 @@
+import { createHash } from "node:crypto";
+import { and, eq, inArray, isNotNull, isNull, or, sql } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { Accent, CoreDeps } from ".";
+
+/** Says an English term aloud with TTS. */
+export type SpeechSynthesizer = {
+  /** MP3 audio of `term` spoken in `accent`. */
+  speak(term: string, accent: Accent): Promise<Uint8Array>;
+};
+
+/** Keeps audio files where Learners' browsers can fetch them. */
+export type AudioStore = {
+  /** Stores `audio` as `key`, replacing any file there, and gives its public URL. */
+  put(key: string, audio: Uint8Array): Promise<string>;
+};
+
+/** What making Word audio needs (ADR 0006). */
+export type WordAudio = {
+  synthesizer: SpeechSynthesizer;
+  store: AudioStore;
+};
+
+/** How a run of generateWordAudio went: audio files made and failed. */
+export type AudioRun = { made: number; failed: number };
+
+const ACCENTS = ["uk", "us"] as const satisfies Accent[];
+
+const COLUMN = { uk: "audioUk", us: "audioUs" } as const;
+
+/**
+ * Where the audio of `term` in `accent` is stored. Words with the same
+ * term, whatever its case, share one file.
+ */
+function audioKey(term: string, accent: Accent): string {
+  const hash = createHash("sha256").update(term.toLowerCase()).digest("hex");
+  return `words/${accent}/${hash}.mp3`;
+}
+
+export function wordAudios({ db, wordAudio }: CoreDeps) {
+  /** The audio of `term` in `accent` another Word has already, or null. */
+  async function sharedAudio(term: string, accent: Accent) {
+    const column = schema.word[COLUMN[accent]];
+    const [other] = await db
+      .select({ url: column })
+      .from(schema.word)
+      .where(
+        and(
+          eq(sql`lower(${schema.word.term})`, term.toLowerCase()),
+          isNotNull(column),
+        ),
+      )
+      .limit(1);
+    return other?.url ?? null;
+  }
+
+  return {
+    /**
+     * Speaks and stores the audio the Library Words `wordIds`, or else
+     * every Library Word, are missing, and says how many files it made and
+     * how many it could not. One that fails is logged and left null, so the
+     * next run tries it again; it never stops the rest.
+     */
+    async generateWordAudio(wordIds?: string[]): Promise<AudioRun> {
+      const run = { made: 0, failed: 0 };
+      if (!wordAudio) return run;
+      const words = await db
+        .select({
+          id: schema.word.id,
+          term: schema.word.term,
+          audioUk: schema.word.audioUk,
+          audioUs: schema.word.audioUs,
+        })
+        .from(schema.word)
+        .where(
+          and(
+            or(isNull(schema.word.audioUk), isNull(schema.word.audioUs)),
+            wordIds === undefined ? undefined : inArray(schema.word.id, wordIds),
+          ),
+        );
+      for (const word of words) {
+        for (const accent of ACCENTS) {
+          if (word[COLUMN[accent]] !== null) continue;
+          try {
+            const url =
+              (await sharedAudio(word.term, accent)) ??
+              (await wordAudio.store.put(
+                audioKey(word.term, accent),
+                await wordAudio.synthesizer.speak(word.term, accent),
+              ));
+            // Skipped when an Operator changed the term meanwhile: that term
+            // needs its own audio.
+            await db
+              .update(schema.word)
+              .set({ [COLUMN[accent]]: url })
+              .where(
+                and(
+                  eq(schema.word.id, word.id),
+                  eq(schema.word.term, word.term),
+                  isNull(schema.word[COLUMN[accent]]),
+                ),
+              );
+            run.made++;
+          } catch (error) {
+            console.error(`No ${accent} audio for "${word.term}":`, error);
+            run.failed++;
+          }
+        }
+      }
+      return run;
+    },
+  };
+}

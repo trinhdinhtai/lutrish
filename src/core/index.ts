@@ -10,6 +10,7 @@ import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
 import { translations } from "./translation";
+import { wordAudios, type WordAudio } from "./word-audio";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
 
@@ -20,6 +21,8 @@ export type CoreDeps = {
   clock: Clock;
   /** Writes Passages with AI; missing when no AI is set up. */
   passageWriter?: PassageWriter;
+  /** Speaks and stores Word audio; missing when no TTS is set up. */
+  wordAudio?: WordAudio;
 };
 
 export type Learner = typeof schema.learner.$inferSelect;
@@ -39,6 +42,7 @@ export function createCore(deps: CoreDeps) {
     ...operators(deps),
     ...topics({ db, clock }),
     ...translations(deps),
+    ...wordAudios(deps),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -122,6 +126,12 @@ export type {
 } from "./passage";
 export type { Progress } from "./progress";
 export type { Topic } from "./topic";
+export type {
+  AudioRun,
+  AudioStore,
+  SpeechSynthesizer,
+  WordAudio,
+} from "./word-audio";
 export { VOCABULARY_TOPICS } from "./vocabulary-topic";
 export type {
   VocabularyTopic,
