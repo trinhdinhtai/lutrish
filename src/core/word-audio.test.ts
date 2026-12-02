@@ -78,4 +78,26 @@ describe("Word audio", () => {
     expect(spoken.filter((s) => s.toLowerCase() === "us:book")).toHaveLength(1);
   });
 
+  it("speaks a Word again when an Operator changes its term, and only then", async () => {
+    const { core, words, heard, signInOperator } = await setup();
+    await core.generateWordAudio();
+    const operator = await signInOperator();
+    const [agenda, minutes] = await words();
+
+    await operator.editLibraryWord(minutes.id, {
+      ...wordInput("Minutes"),
+      meaning: "biên bản",
+    });
+    await operator.editLibraryWord(agenda.id, wordInput("schedule"));
+
+    const [schedule, edited] = await words();
+    expect(edited.audioUk).toBe(minutes.audioUk);
+    expect(schedule.audioUk).toBeNull();
+    expect(schedule.audioUs).toBeNull();
+
+    await core.generateWordAudio();
+    const [spoken] = await words();
+    expect(heard(spoken.audioUk)).toBe("uk:schedule");
+    expect(heard(spoken.audioUs)).toBe("us:schedule");
+  });
 });

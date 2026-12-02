@@ -161,9 +161,16 @@ export function libraryWordEditing(deps: CoreDeps) {
       const same = () => sameLibraryWord(db, word.term, word.partOfSpeech, id);
       const clash = await same();
       if (clash) throw new LibraryWordExistsError(clash);
+      // A new term needs new audio; a change of case alone does not.
+      const termChanged = sql`lower(${schema.word.term}) <> ${word.term.toLowerCase()}`;
       const updated = await db
         .update(schema.word)
-        .set({ ...word, updatedAt: clock.now() })
+        .set({
+          ...word,
+          audioUk: sql`case when ${termChanged} then null else ${schema.word.audioUk} end`,
+          audioUs: sql`case when ${termChanged} then null else ${schema.word.audioUs} end`,
+          updatedAt: clock.now(),
+        })
         .where(eq(schema.word.id, id))
         .returning({ id: schema.word.id })
         .catch(async (error: unknown) => {
