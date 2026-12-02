@@ -93,7 +93,7 @@ export const learner = pgTable("learner", {
     .unique()
     .references(() => user.id, { onDelete: "cascade" }),
   timezone: text("timezone").notNull(),
-  /** The accent whose IPA the Learner sees on a Word. */
+  /** The accent of the IPA and audio the Learner gets on a Word. */
   accent: text("accent", { enum: ["uk", "us"] }).default("uk").notNull(),
   /** The Learner's latest Rating while it can still be undone. */
   undoableReviewLogId: uuid("undoable_review_log_id").references(
@@ -186,6 +186,13 @@ export const word = pgTable(
     ipaUk: text("ipa_uk").notNull(),
     /** IPA in an American accent. */
     ipaUs: text("ipa_us").notNull(),
+    /**
+     * Public URL of the term spoken in a British accent, or null until it
+     * is made (ADR 0006).
+     */
+    audioUk: text("audio_uk"),
+    /** Public URL of the term spoken in an American accent, or null. */
+    audioUs: text("audio_us"),
     example: text("example").notNull(),
     exampleTranslation: text("example_translation").notNull(),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),

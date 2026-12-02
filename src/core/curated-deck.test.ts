@@ -140,6 +140,8 @@ describe("Curated Deck import", () => {
         meaning: "lên lịch",
         ipaUk: "/ˈʃedjuːl/",
         ipaUs: "/ˈskedʒuːl/",
+        audioUk: null,
+        audioUs: null,
         example: "Let's schedule a call.",
         exampleTranslation: "Hãy lên lịch một cuộc gọi.",
       },

@@ -4,6 +4,7 @@ import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import type { Accent, Rating, ReviewItem } from "@/core";
 import { Ipa } from "@/app/ipa";
+import { WordAudioButton } from "@/components/word-audio-button";
 import { formatInterval } from "@/core/interval";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { rateAction } from "./actions";
@@ -50,9 +51,12 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
         aria-live="polite"
         className="flex flex-1 flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10"
       >
-        <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words">
-          {word.term}
-        </h1>
+        <div className="flex items-center gap-1">
+          <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words">
+            {word.term}
+          </h1>
+          <WordAudioButton word={word} accent={accent} />
+        </div>
         {flipped && (
           <div className="flex flex-col items-center gap-4">
             <p className="text-muted-foreground">

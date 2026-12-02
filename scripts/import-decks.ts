@@ -1,7 +1,8 @@
 /**
  * Imports every course file in content/courses/ and Curated Deck file in
  * content/decks/ into DATABASE_URL. Only creates Courses and Decks that do
- * not exist yet: see importContent in src/core/curated-deck.ts.
+ * not exist yet: see importContent in src/core/curated-deck.ts. Then makes
+ * the audio new Words are missing, when Word audio is set up.
  *
  *   pnpm db:import-decks
  */
@@ -16,6 +17,7 @@ import {
   type ContentFile,
 } from "@/core";
 import * as schema from "@/db/schema";
+import { wordAudioFromEnv } from "@/server/word-audio";
 
 /** The JSON files of content/`folder`, adding any that do not parse to `problems`. */
 async function readContentFiles(folder: string, problems: string[]) {
@@ -53,11 +55,13 @@ async function main() {
   };
   if (problems.length > 0) throw new CuratedDeckValidationError(problems);
 
+  const wordAudio = wordAudioFromEnv();
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
     const core = createCore({
       db: drizzle({ client, schema }),
       clock: { now: () => new Date() },
+      wordAudio,
     });
     const { courses, decks, words } = await core.importContent(files);
     console.log(
@@ -66,6 +70,13 @@ async function main() {
         `  Decks: ${describeImported(decks)}\n` +
         `  Words: ${words.created} created, ${words.reused} reused from the Word Library`,
     );
+    if (wordAudio) {
+      const audio = await core.generateWordAudio();
+      console.log(`  Audio: ${audio.made} made, ${audio.failed} failed`);
+      if (audio.failed > 0) process.exitCode = 1;
+    } else {
+      console.log("  Audio: not set up, skipped (see .env.example)");
+    }
   } finally {
     await client.end();
   }

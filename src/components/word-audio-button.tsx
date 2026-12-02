@@ -1,0 +1,47 @@
+"use client";
+
+import { Volume2Icon } from "lucide-react";
+import type { Accent } from "@/core";
+import { Button } from "@/components/ui/button";
+
+/** The one player every Word audio button shares, made on first use. */
+let player: HTMLAudioElement | undefined;
+
+/**
+ * Plays `url`, cutting off any other Word that was playing. While `url`
+ * is still playing, clicking again does nothing, so quick clicks do not
+ * make the Word stutter. A file that will not play is left silent.
+ */
+function play(url: string) {
+  player ??= new Audio();
+  if (player.src === url && !player.paused && !player.ended) return;
+  if (player.src !== url) player.src = url;
+  player.currentTime = 0;
+  player.play().catch(() => {});
+}
+
+/**
+ * Plays a Word's term in the accent the Learner chose in Cài đặt. Shows
+ * nothing while the Word has no audio in that accent.
+ */
+export function WordAudioButton({
+  word,
+  accent,
+}: {
+  word: { audioUk: string | null; audioUs: string | null };
+  accent: Accent;
+}) {
+  const url = accent === "uk" ? word.audioUk : word.audioUs;
+  if (!url) return null;
+  return (
+    <Button
+      type="button"
+      variant="ghost"
+      size="icon-lg"
+      aria-label={accent === "uk" ? "Nghe giọng Anh-Anh" : "Nghe giọng Anh-Mỹ"}
+      onClick={() => play(url)}
+    >
+      <Volume2Icon />
+    </Button>
+  );
+}

@@ -2,6 +2,7 @@ import "server-only";
 import { createCore } from "@/core";
 import { db } from "./db";
 import { createGeminiPassageWriter } from "./gemini-passage-writer";
+import { wordAudioFromEnv } from "./word-audio";
 
 const geminiApiKey = process.env.GEMINI_API_KEY;
 
@@ -13,4 +14,6 @@ export const core = createCore({
   passageWriter: geminiApiKey
     ? createGeminiPassageWriter(geminiApiKey)
     : undefined,
+  // Without Google TTS and R2 set up, Words have no audio.
+  wordAudio: wordAudioFromEnv(),
 });

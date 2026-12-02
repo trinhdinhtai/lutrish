@@ -1,6 +1,7 @@
 "use server";
 
 import { refresh } from "next/cache";
+import { after } from "next/server";
 import {
   LibraryWordExistsError,
   LibraryWordInputError,
@@ -8,6 +9,7 @@ import {
   WordInDeckError,
   type LibraryWord,
 } from "@/core";
+import { core } from "@/server/core";
 import { requireOperator } from "@/server/session";
 import { wordFrom, wordInputMessage } from "../thu-vien-tu/word-form";
 
@@ -63,8 +65,9 @@ export async function addWordAction(
 
   if (intent === "create") {
     const input = wordFrom(formData);
+    let wordId: string;
     try {
-      await operator.addNewWordToDeck(slug, input);
+      wordId = await operator.addNewWordToDeck(slug, input);
     } catch (error) {
       if (error instanceof LibraryWordExistsError) {
         return { round, step: "existing", word: error.word };
@@ -80,6 +83,8 @@ export async function addWordAction(
       }
       throw error;
     }
+    // The new Word's audio is made once the Operator has the answer.
+    after(() => core.generateWordAudio([wordId]));
     refresh();
     return { round, step: "find", added: input.term.trim() };
   }

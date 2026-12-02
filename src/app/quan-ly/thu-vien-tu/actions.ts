@@ -2,12 +2,14 @@
 
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
+import { after } from "next/server";
 import {
   LibraryWordExistsError,
   LibraryWordHasCardsError,
   LibraryWordInputError,
 } from "@/core";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
+import { core } from "@/server/core";
 import { requireOperator } from "@/server/session";
 import { HAS_CARDS, wordFrom, wordInputMessage } from "./word-form";
 
@@ -37,6 +39,9 @@ export async function editLibraryWordAction(
     }
     throw error;
   }
+  // A new term lost its audio; it is made again once the Operator has the
+  // answer.
+  after(() => core.generateWordAudio([id]));
   refresh();
   return { error: null, saved: true };
 }

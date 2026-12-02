@@ -4,11 +4,12 @@ import { eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
-import { createCore, type Clock } from ".";
+import { createCore, type Accent, type Clock } from ".";
 import type { ContentFile } from "./curated-deck-file";
 import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { PassageWriter, SentencePair } from "./passage-writer";
+import type { WordAudio } from "./word-audio";
 
 /** A clock tests can move forward. */
 export type TestClock = Clock & { set(date: Date): void };
@@ -30,9 +31,11 @@ function createTestClock(start: Date): TestClock {
 export async function createTestCore({
   now,
   passageWriter,
+  wordAudio,
 }: {
   now: Date;
   passageWriter?: PassageWriter;
+  wordAudio?: WordAudio;
 }) {
   defaultTopics = 0;
   const db = drizzle({ client: new PGlite(), schema });
@@ -58,7 +61,7 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
-  const core = createCore({ db, clock, passageWriter });
+  const core = createCore({ db, clock, passageWriter, wordAudio });
 
   /** The actions of a new Operator account, for tests that need content set up. */
   async function signInOperator() {
@@ -185,4 +188,39 @@ export function createFakePassageWriter({
     },
   };
   return writer;
+}
+
+/**
+ * Word audio without TTS or storage. Speaking `term` in `accent` gives the
+ * bytes of "accent:term"; storing keeps them at a made-up URL. `fail` makes
+ * speaking fail for the term and accent it is true for. `heard(url)` says
+ * what the stored audio at `url` says, or null when nothing is there, and
+ * `spoken` lists every "accent:term" asked for.
+ */
+export function createFakeWordAudio({
+  fail = () => false,
+}: { fail?: (term: string, accent: Accent) => boolean } = {}) {
+  const files = new Map<string, Uint8Array>();
+  const spoken: string[] = [];
+  const wordAudio: WordAudio = {
+    synthesizer: {
+      async speak(term, accent) {
+        spoken.push(`${accent}:${term}`);
+        if (fail(term, accent)) throw new Error(`Cannot say "${term}"`);
+        return new TextEncoder().encode(`${accent}:${term}`);
+      },
+    },
+    store: {
+      async put(key, audio) {
+        const url = `https://audio.test/${key}`;
+        files.set(url, audio);
+        return url;
+      },
+    },
+  };
+  const heard = (url: string | null) => {
+    const audio = url === null ? undefined : files.get(url);
+    return audio ? new TextDecoder().decode(audio) : null;
+  };
+  return { wordAudio, heard, spoken };
 }

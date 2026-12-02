@@ -17,7 +17,15 @@ import {
 } from "./curated-deck-file";
 import { libraryWordFields, sameLibraryWord } from "./library-word";
 
-export type LibraryWord = LibraryWordInput & { id: string };
+/**
+ * A Library Word, with the public URL of its term spoken in each accent,
+ * or null while there is none (ADR 0006).
+ */
+export type LibraryWord = LibraryWordInput & {
+  id: string;
+  audioUk: string | null;
+  audioUs: string | null;
+};
 
 /** Draft, published or hidden: Learners only see published Decks. */
 export type DeckState = (typeof schema.deck.state.enumValues)[number];

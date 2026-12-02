@@ -22,6 +22,10 @@ export type ReviewWord = {
   meaning: string;
   ipaUk: string;
   ipaUs: string;
+  /** Public URL of the term spoken in a British accent, or null. */
+  audioUk: string | null;
+  /** Public URL of the term spoken in an American accent, or null. */
+  audioUs: string | null;
   example: string;
   exampleTranslation: string;
 };
@@ -73,6 +77,8 @@ const wordFields = {
   meaning: schema.word.meaning,
   ipaUk: schema.word.ipaUk,
   ipaUs: schema.word.ipaUs,
+  audioUk: schema.word.audioUk,
+  audioUs: schema.word.audioUs,
   example: schema.word.example,
   exampleTranslation: schema.word.exampleTranslation,
 };
@@ -180,6 +186,8 @@ function reviewItem(
       meaning: row.meaning,
       ipaUk: row.ipaUk,
       ipaUs: row.ipaUs,
+      audioUk: row.audioUk,
+      audioUs: row.audioUs,
       example: row.example,
       exampleTranslation: row.exampleTranslation,
     },
