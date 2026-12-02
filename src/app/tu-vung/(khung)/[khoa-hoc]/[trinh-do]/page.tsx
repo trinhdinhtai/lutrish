@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
 import type { CuratedDeckSummary } from "@/core";
@@ -55,10 +56,12 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   if (!course || !level) notFound();
   // A Course has at most one Deck of each level and Topic (ADR 0005).
   const filter = { course: course.slug, level };
-  const [decks, learned] = await Promise.all([
+  const [decks, learned, inProgress] = await Promise.all([
     core.listCuratedDecks(filter),
     core.learnedWordCounts(learner.id, filter),
+    core.decksInProgress(learner.id),
   ]);
+  const studying = new Set(inProgress.map((d) => d.slug));
   if (decks.length === 0) notFound();
 
   const wordCount = decks.reduce((sum, d) => sum + d.wordCount, 0);
@@ -95,7 +98,11 @@ async function BandTopics({ params }: { params: Props["params"] }) {
       <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
         {decks.map((deck) => (
           <li key={deck.slug}>
-            <TopicCard deck={deck} learned={learned[deck.slug] ?? 0} />
+            <TopicCard
+              deck={deck}
+              learned={learned[deck.slug] ?? 0}
+              studying={studying.has(deck.slug)}
+            />
           </li>
         ))}
       </ul>
@@ -110,9 +117,12 @@ async function BandTopics({ params }: { params: Props["params"] }) {
 function TopicCard({
   deck,
   learned,
+  studying,
 }: {
   deck: CuratedDeckSummary;
   learned: number;
+  /** Whether the Learner has started sorting its Words and not finished. */
+  studying: boolean;
 }) {
   const Icon = TOPIC_ICONS[deck.topic.key];
   const done = deck.wordCount > 0 && learned >= deck.wordCount;
@@ -132,8 +142,11 @@ function TopicCard({
           <Icon className="size-5" />
         </span>
         <span className="flex min-w-0 flex-1 flex-col">
-          <span className="font-semibold tracking-tight text-balance">
-            {deck.topic.name}
+          <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span className="font-semibold tracking-tight text-balance">
+              {deck.topic.name}
+            </span>
+            {studying && <Badge variant="secondary">Đang học</Badge>}
           </span>
           <span className="text-sm text-muted-foreground tabular-nums">
             {deck.wordCount} từ
