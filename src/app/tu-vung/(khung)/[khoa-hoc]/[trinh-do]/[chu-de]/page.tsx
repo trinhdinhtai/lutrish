@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronLeft, CircleCheck, GraduationCap } from "lucide-react";
+import { ChevronLeft, CircleCheck, GraduationCap, Zap } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
@@ -68,13 +68,39 @@ async function DeckWords({ params }: { params: Props["params"] }) {
           <Badge variant="secondary">{levelLabel(course.levelScale, deck.level)}</Badge>
         </div>
         {learned.size < total && (
-          <Link
-            href={learnPath(deck)}
-            className={buttonVariants({ size: "lg", className: "h-11 self-start px-6" })}
-          >
-            <GraduationCap aria-hidden />
-            Học từ mới
-          </Link>
+          <div className="grid gap-2 sm:grid-cols-2" role="group" aria-label="Học từ mới">
+            <Link
+              href={learnPath(deck)}
+              className={buttonVariants({
+                size: "lg",
+                className: "h-auto flex-col items-start gap-0.5 px-4 py-3 text-left whitespace-normal",
+              })}
+            >
+              <span className="flex items-center gap-2">
+                <GraduationCap aria-hidden />
+                Nạp sâu ghi nhớ
+              </span>
+              <span className="text-xs font-normal opacity-85">
+                Học kỹ từng từ qua chép lại, quiz và viết lại.
+              </span>
+            </Link>
+            <Link
+              href={`${learnPath(deck)}?mode=nhanh`}
+              className={buttonVariants({
+                variant: "outline",
+                size: "lg",
+                className: "h-auto flex-col items-start gap-0.5 px-4 py-3 text-left whitespace-normal",
+              })}
+            >
+              <span className="flex items-center gap-2">
+                <Zap aria-hidden />
+                Nạp nhanh với Flashcard
+              </span>
+              <span className="text-xs font-normal text-muted-foreground">
+                Chỉ lật thẻ và tự chấm, đi qua nhiều từ nhanh hơn.
+              </span>
+            </Link>
+          </div>
         )}
       </header>
 
