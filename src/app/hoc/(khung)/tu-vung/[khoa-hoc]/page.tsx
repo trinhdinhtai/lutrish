@@ -66,7 +66,7 @@ async function CourseDecks({ params, searchParams }: Props) {
         </p>
       ) : byTopic ? (
         groups.map((group) => {
-          const headingId = `chu-de-${group.topic?.id ?? "khac"}`;
+          const headingId = `chu-de-${group.topic?.key ?? "khac"}`;
           return (
             <section
               key={headingId}

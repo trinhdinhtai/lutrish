@@ -10,32 +10,30 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
-import type { CuratedDeckDetails, Topic } from "@/core";
+import { VOCABULARY_TOPICS, type CuratedDeckDetails } from "@/core";
 import { NO_TOPIC } from "./labels";
 
 type Item = { value: string; label: string };
 
 /**
- * A Curated Deck's title, level, Topic and description, submitted with their
- * form as `title`, `level`, `topicId` and `description`. `levels` are the
- * labels of the Course's scale.
+ * A Curated Deck's title, level, Vocabulary Topic and description,
+ * submitted with their form as `title`, `level`, `topicKey` and
+ * `description`. `levels` are the labels of the Course's scale.
  */
 export function DeckFields({
   levels,
-  topics,
   deck,
   disabled,
   onChange,
 }: {
   levels: Item[];
-  topics: Topic[];
   deck?: CuratedDeckDetails;
   disabled?: boolean;
   onChange?: () => void;
 }) {
   const topicItems: Item[] = [
     { value: NO_TOPIC, label: "Không có chủ đề" },
-    ...topics.map((topic) => ({ value: topic.id, label: topic.name })),
+    ...VOCABULARY_TOPICS.map((topic) => ({ value: topic.key, label: topic.name })),
   ];
 
   return (
@@ -67,10 +65,10 @@ export function DeckFields({
         <Picker
           id="deck-topic"
           label="Chủ đề"
-          name="topicId"
+          name="topicKey"
           placeholder="Chọn chủ đề"
           items={topicItems}
-          defaultValue={deck ? (deck.topicId ?? NO_TOPIC) : NO_TOPIC}
+          defaultValue={deck?.topicKey ?? NO_TOPIC}
           disabled={disabled}
           onChange={onChange}
         />

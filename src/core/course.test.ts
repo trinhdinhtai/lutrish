@@ -75,7 +75,7 @@ describe("Course", () => {
         title: "Đàm phán",
         description: "",
         level: "550-784",
-        topicId: null,
+        topicKey: null,
       });
       await operator.hideCuratedDeck("email");
 

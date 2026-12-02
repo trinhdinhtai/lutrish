@@ -1,9 +1,13 @@
 import { and, asc, count, eq, isNotNull, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps, Db } from ".";
+import type { CoreDeps } from ".";
 import { freeSlug, tidyTitle } from "./content-text";
 import { LEVEL_SCALES } from "./course";
-import type { Topic } from "./topic";
+import {
+  VOCABULARY_TOPICS,
+  vocabularyTopic,
+  type VocabularyTopic,
+} from "./vocabulary-topic";
 import {
   normalizeTerm,
   parseContentFiles,
@@ -25,7 +29,8 @@ export type CuratedDeckSummary = {
   /** A label on the level scale of the Deck's Course. */
   level: string;
   state: DeckState;
-  topic: Topic | null;
+  /** The Deck's Vocabulary Topic, if it has one. */
+  topic: VocabularyTopic | null;
   wordCount: number;
 };
 
@@ -49,13 +54,14 @@ export type CuratedDeck = Omit<
 
 /**
  * What an Operator writes for a Curated Deck: its level is a label on its
- * Course's scale, and it may have no Topic.
+ * Course's scale, and it may have no Vocabulary Topic.
  */
 export type CuratedDeckDetails = {
   title: string;
   description: string;
   level: string;
-  topicId: string | null;
+  /** The key of a Vocabulary Topic on VOCABULARY_TOPICS, or null for none. */
+  topicKey: string | null;
 };
 
 /** Thrown when a Curated Deck's level is not on its Course's level scale. */
@@ -66,9 +72,12 @@ export class LevelNotOnScaleError extends Error {
   }
 }
 
-/** Published Curated Decks of one Course with the same Topic, or with none. */
+/**
+ * Published Curated Decks of one Course with the same Vocabulary Topic, or
+ * with none.
+ */
 export type CuratedDeckGroup = {
-  topic: Topic | null;
+  topic: VocabularyTopic | null;
   decks: CuratedDeckSummary[];
 };
 
@@ -111,16 +120,14 @@ async function listDecks(
       courseTitle: schema.course.title,
       level: schema.deck.level,
       state: schema.deck.state,
-      topicId: schema.topic.id,
-      topicName: schema.topic.name,
+      topicKey: schema.deck.topicKey,
       wordCount: count(schema.deckWord.wordId),
     })
     .from(schema.deck)
     .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
-    .leftJoin(schema.topic, eq(schema.topic.id, schema.deck.topicId))
     .leftJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
     .where(and(eq(schema.deck.kind, "curated"), where))
-    .groupBy(schema.deck.id, schema.course.id, schema.topic.id)
+    .groupBy(schema.deck.id, schema.course.id)
     .orderBy(asc(schema.deck.title));
   return rows.map((row) => ({
     slug: row.slug!,
@@ -129,7 +136,7 @@ async function listDecks(
     course: { slug: row.courseSlug, title: row.courseTitle },
     level: row.level,
     state: row.state,
-    topic: row.topicId ? { id: row.topicId, name: row.topicName! } : null,
+    topic: (row.topicKey && vocabularyTopic(row.topicKey)) || null,
     wordCount: row.wordCount,
   }));
 }
@@ -240,10 +247,11 @@ export function curatedDecks(deps: CoreDeps) {
     /**
      * The published Curated Decks of the Course `filter.course`, of every
      * level or of `filter.level`, easiest level first and then by title, in
-     * groups. When any of the Course's published Decks has a Topic, whatever
-     * its level, there is a group for each Topic, by name, and one for the
-     * Decks with none last; groups with no Deck are left out. Otherwise
-     * every Deck is in one group with no Topic.
+     * groups. When any of the Course's published Decks has a vocabulary
+     * Topic, whatever its level, there is a group for each Topic, in
+     * VOCABULARY_TOPICS order, and one for the Decks with none last; groups
+     * with no Deck are left out. Otherwise every Deck is in one group with
+     * no Topic.
      */
     async curatedDeckGroups(
       filter: CuratedDeckFilter & { course: string },
@@ -265,7 +273,7 @@ export function curatedDecks(deps: CoreDeps) {
             and(
               eq(schema.deck.kind, "curated"),
               publishedDecks({ course: filter.course }),
-              isNotNull(schema.deck.topicId),
+              isNotNull(schema.deck.topicKey),
             ),
           ),
       ]);
@@ -280,19 +288,19 @@ export function curatedDecks(deps: CoreDeps) {
       }
       const groups = new Map<string | null, CuratedDeckGroup>();
       for (const deck of decks) {
-        const key = deck.topic?.id ?? null;
+        const key = deck.topic?.key ?? null;
         const group = groups.get(key) ?? { topic: deck.topic, decks: [] };
         groups.set(key, group);
         group.decks.push(deck);
       }
-      const byName = new Intl.Collator("vi").compare;
+      // In list order; the Decks with no Topic, not on it, come last.
+      const place = ({ topic }: CuratedDeckGroup) =>
+        topic
+          ? VOCABULARY_TOPICS.findIndex((t) => t.key === topic.key)
+          : VOCABULARY_TOPICS.length;
       return {
         byTopic: true,
-        groups: [...groups.values()].sort((a, b) => {
-          if (!a.topic) return 1;
-          if (!b.topic) return -1;
-          return byName(a.topic.name, b.topic.name);
-        }),
+        groups: [...groups.values()].sort((a, b) => place(a) - place(b)),
       };
     },
 
@@ -367,30 +375,26 @@ export function curatedDecks(deps: CoreDeps) {
 /**
  * `details` tidied and checked against the Course `course`, whose level
  * scale is `levelScale`: a blank title throws BlankTitleError, a level off
- * the scale LevelNotOnScaleError, and a missing Topic an Error.
+ * the scale LevelNotOnScaleError, and a Topic key not on VOCABULARY_TOPICS
+ * an Error.
  */
-async function checkDetails(
-  db: Db,
+function checkDetails(
   course: { slug: string; levelScale: keyof typeof LEVEL_SCALES },
   details: CuratedDeckDetails,
-): Promise<CuratedDeckDetails> {
+): CuratedDeckDetails {
   const title = tidyTitle(details.title);
   const levels: readonly string[] = LEVEL_SCALES[course.levelScale];
   if (!levels.includes(details.level)) {
     throw new LevelNotOnScaleError(details.level, course.slug);
   }
-  if (details.topicId !== null) {
-    const [topic] = await db
-      .select({ id: schema.topic.id })
-      .from(schema.topic)
-      .where(eq(schema.topic.id, details.topicId));
-    if (!topic) throw new Error(`No Topic "${details.topicId}"`);
+  if (details.topicKey !== null && !vocabularyTopic(details.topicKey)) {
+    throw new Error(`No Vocabulary Topic "${details.topicKey}"`);
   }
   return {
     title,
     description: details.description.normalize("NFC").trim(),
     level: details.level,
-    topicId: details.topicId,
+    topicKey: details.topicKey,
   };
 }
 
@@ -458,7 +462,7 @@ export function curatedDeckEditing(deps: CoreDeps) {
         .from(schema.course)
         .where(eq(schema.course.slug, courseSlug));
       if (!course) throw new Error(`No Course "${courseSlug}"`);
-      const checked = await checkDetails(db, course, details);
+      const checked = checkDetails(course, details);
       const slug = await freeSlug(
         db,
         schema.deck,
@@ -497,8 +501,7 @@ export function curatedDeckEditing(deps: CoreDeps) {
         .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
         .where(and(eq(schema.deck.kind, "curated"), eq(schema.deck.slug, slug)));
       if (!deck) throw new Error(`No Curated Deck "${slug}"`);
-      const checked = await checkDetails(
-        db,
+      const checked = checkDetails(
         { slug: deck.courseSlug, levelScale: deck.levelScale },
         details,
       );

@@ -18,14 +18,17 @@ function detailsFrom(formData: FormData): CuratedDeckDetails | null {
   const title = formData.get("title");
   const description = formData.get("description") ?? "";
   const level = formData.get("level");
-  const topicId = formData.get("topicId");
+  const topicKey = formData.get("topicKey");
   if (typeof title !== "string" || typeof description !== "string") return null;
   if (typeof level !== "string" || !level) return null;
   return {
     title,
     description,
     level,
-    topicId: typeof topicId === "string" && topicId && topicId !== NO_TOPIC ? topicId : null,
+    topicKey:
+      typeof topicKey === "string" && topicKey && topicKey !== NO_TOPIC
+        ? topicKey
+        : null,
   };
 }
 

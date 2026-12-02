@@ -112,6 +112,11 @@ export type {
 } from "./passage";
 export type { Progress } from "./progress";
 export type { Topic } from "./topic";
+export { VOCABULARY_TOPICS } from "./vocabulary-topic";
+export type {
+  VocabularyTopic,
+  VocabularyTopicKey,
+} from "./vocabulary-topic";
 export { DIRECTIONS, MAX_ATTEMPTS, SentenceDoneError } from "./translation";
 export type {
   CurrentSentence,

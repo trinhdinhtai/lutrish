@@ -127,6 +127,20 @@
       "when": 1796113365541,
       "tag": "0017_toeic_ets_levels",
       "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1796179928578,
+      "tag": "0018_vocabulary_topics",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1796179930913,
+      "tag": "0019_drop_deck_topic_id",
+      "breakpoints": true
     }
   ]
 }

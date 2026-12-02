@@ -3,13 +3,12 @@ import {
   BlankTopicNameError,
   DuplicateTopicError,
   NotOperatorError,
-  type Core,
 } from ".";
-import { createTestCore, deckFile } from "./testing";
+import { createTestCore } from "./testing";
 
 const now = new Date("2026-11-30T08:00:00Z");
 
-describe("Topic", () => {
+describe("Topic of translation practice", () => {
   it("starts with the shared Topics, by name", async () => {
     const { core } = await createTestCore({ now });
 
@@ -60,49 +59,7 @@ describe("Topic", () => {
     await expect(operator.createTopic("   ")).rejects.toThrow(BlankTopicNameError);
     expect(await core.listTopics()).toHaveLength(5);
   });
-
-  it("lets an Operator give a Curated Deck a Topic", async () => {
-    const { core, operator, importDecks } = await withOperator();
-    await importDecks(deckFile("hop-hanh"));
-    const meetingsTopic = await topicNamed(core, "Họp hành");
-
-    await operator.editCuratedDeck("hop-hanh", deckDetails(meetingsTopic.id));
-
-    expect(await core.listCuratedDecks()).toEqual([
-      expect.objectContaining({ slug: "hop-hanh", topic: meetingsTopic }),
-    ]);
-  });
-
-  it("lets an Operator change a Curated Deck's Topic", async () => {
-    const { core, operator, importDecks } = await withOperator();
-    await importDecks(deckFile("hop-hanh"));
-    const meetingsTopic = await topicNamed(core, "Họp hành");
-    const officeTopic = await topicNamed(core, "Văn phòng");
-    await operator.editCuratedDeck("hop-hanh", deckDetails(meetingsTopic.id));
-
-    await operator.editCuratedDeck("hop-hanh", deckDetails(officeTopic.id));
-
-    expect(await core.listCuratedDecks()).toEqual([
-      expect.objectContaining({ slug: "hop-hanh", topic: officeTopic }),
-    ]);
-  });
 });
-
-/** The details of the test Deck "hop-hanh", with the Topic `topicId`. */
-function deckDetails(topicId: string) {
-  return {
-    title: "hop-hanh",
-    description: "Bộ từ hop-hanh.",
-    level: "550-784",
-    topicId,
-  };
-}
-
-async function topicNamed(core: Core, name: string) {
-  const topic = (await core.listTopics()).find((t) => t.name === name);
-  if (!topic) throw new Error(`No Topic named ${name}`);
-  return topic;
-}
 
 async function withOperator() {
   const test = await createTestCore({ now });

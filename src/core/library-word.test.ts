@@ -24,7 +24,7 @@ async function setup() {
     title: "Nhap",
     description: "",
     level: "550-784",
-    topicId: null,
+    topicKey: null,
   });
   /** The id of the Library Word `term` (a noun). */
   const idOf = async (term: string) =>
