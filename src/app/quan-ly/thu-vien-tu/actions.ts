@@ -7,7 +7,7 @@ import {
   LibraryWordHasCardsError,
   LibraryWordInputError,
 } from "@/core";
-import { partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
+import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { requireOperator } from "@/server/session";
 import { HAS_CARDS, wordFrom, wordInputMessage } from "./word-form";
 

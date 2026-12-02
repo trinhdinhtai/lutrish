@@ -9,7 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
+import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { PARTS_OF_SPEECH, type LibraryWordInput } from "@/core";
 import { WORD_FIELD_LABELS } from "./word-form";
 

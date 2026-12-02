@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/card";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { deckLabel } from "@/app/hoc/tu-vung/labels";
+import { deckLabel } from "@/app/tu-vung-labels";
 import type { EnrollmentSummary } from "@/core";
 import {
   enrollAction,

@@ -53,3 +53,27 @@ export function deckLabel(deck: {
 }) {
   return `${deck.topic.name} · ${deck.course.title} ${levelLabel(deck.course.levelScale, deck.level)}`;
 }
+
+/** A level label as a URL path segment: "120-224", "a1" or "6.0-6.5". */
+export function levelSlug(level: string) {
+  return level.toLowerCase();
+}
+
+/** The level of `levels` whose path segment is `slug`, if there is one. */
+export function levelOfSlug(levels: readonly string[], slug: string) {
+  return levels.find((level) => levelSlug(level) === slug.toLowerCase());
+}
+
+/** The page of a Course's level: /tu-vung/toeic/120-224. */
+export function bandPath(courseSlug: string, level: string) {
+  return `/tu-vung/${courseSlug}/${levelSlug(level)}`;
+}
+
+/** A Curated Deck's page: /tu-vung/toeic/120-224/an-uong. */
+export function deckPath(deck: {
+  course: { slug: string };
+  level: string;
+  topic: { key: string };
+}) {
+  return `${bandPath(deck.course.slug, deck.level)}/${deck.topic.key}`;
+}

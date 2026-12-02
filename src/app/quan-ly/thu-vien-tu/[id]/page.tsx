@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Badge } from "@/components/ui/badge";
-import { deckLabel, partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
+import { deckLabel, partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { DECK_STATE_LABELS } from "../../khoa-hoc/labels";

@@ -4,7 +4,7 @@ import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import type { Rating, ReviewItem } from "@/core";
 import { formatInterval } from "@/core/interval";
-import { partOfSpeechLabel } from "@/app/hoc/tu-vung/labels";
+import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { rateAction } from "./actions";
 
 const ratings: { rating: Rating; label: string }[] = [

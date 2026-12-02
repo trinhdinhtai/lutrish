@@ -13,7 +13,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
-import { deckLabel } from "@/app/hoc/tu-vung/labels";
+import { deckLabel } from "@/app/tu-vung-labels";
 import type {
   DailyReview,
   EnrollmentSummary,
@@ -328,7 +328,7 @@ function Vocabulary() {
         Từ vựng
       </h2>
       <Link
-        href="/hoc/tu-vung"
+        href="/tu-vung"
         className={`${panel} flex items-center gap-4 px-5 py-4 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50`}
       >
         <Library aria-hidden className="size-5 shrink-0 text-primary" />

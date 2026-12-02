@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import type { Course, CuratedDeckSummary } from "@/core";
 import { requireOperator } from "@/server/session";
-import { levelLabel } from "@/app/hoc/tu-vung/labels";
+import { levelLabel } from "@/app/tu-vung-labels";
 import { OperatorShell } from "../../operator-shell";
 import { DECK_STATE_LABELS, LEVEL_SCALE_LABELS } from "../labels";
 import { EditCourseForm } from "./edit-course-form";
@@ -45,10 +45,10 @@ async function CourseEditor({ params }: { params: Props["params"] }) {
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-muted-foreground">
           <span>{LEVEL_SCALE_LABELS[course.levelScale]}</span>
           <Link
-            href={`/hoc/tu-vung/${course.slug}`}
+            href={`/tu-vung/${course.slug}`}
             className="inline-flex items-center gap-1 underline-offset-4 hover:text-foreground hover:underline"
           >
-            /hoc/tu-vung/{course.slug}
+            /tu-vung/{course.slug}
             <ExternalLink aria-hidden className="size-3.5" />
           </Link>
         </p>
