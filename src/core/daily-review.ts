@@ -113,6 +113,40 @@ function reviveState(json: unknown): FsrsState {
   };
 }
 
+/**
+ * Makes the Word `wordId` the Learner's Card through a Learn Session, with
+ * `rating` as its first review, and returns that review's log id; or null,
+ * changing nothing, when the Learner has a Card for the Word already.
+ */
+export async function learnWord(
+  q: Db,
+  { learnerId, wordId, rating, origin, now }: {
+    learnerId: string;
+    wordId: string;
+    rating: Rating;
+    origin: (typeof schema.card.origin.enumValues)[number];
+    now: Date;
+  },
+): Promise<string | null> {
+  const fsrs = await getScheduler();
+  const before = fsrsState(fsrs.newCard({ now }));
+  const [card] = await q
+    .insert(schema.card)
+    .values({ learnerId, wordId, ...before, origin, createdAt: now })
+    .onConflictDoNothing()
+    .returning({ id: schema.card.id });
+  if (!card) return null;
+  const after = fsrsState(
+    fsrs.review({ card: { ...before, cardId: card.id }, grade: fsrsGrades[rating], now }).card,
+  );
+  await q.update(schema.card).set(after).where(eq(schema.card.id, card.id));
+  const [log] = await q
+    .insert(schema.reviewLog)
+    .values({ cardId: card.id, rating, reviewedAt: now, before, after })
+    .returning({ id: schema.reviewLog.id });
+  return log.id;
+}
+
 export async function getLearner(db: Db, learnerId: string) {
   const [learner] = await db
     .select()

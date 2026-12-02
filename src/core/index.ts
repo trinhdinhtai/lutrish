@@ -5,6 +5,7 @@ import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { enrollments } from "./enrollment";
+import { learnSessions } from "./learn-session";
 import { operators } from "./operator";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
@@ -34,6 +35,7 @@ export function createCore(deps: CoreDeps) {
     ...curatedDecks({ db, clock }),
     ...enrollments({ db, clock }),
     ...dailyReviews({ db, clock }),
+    ...learnSessions({ db, clock }),
     ...progresses({ db, clock }),
     ...operators(deps),
     ...topics({ db, clock }),
@@ -78,6 +80,12 @@ export type {
   ReviewWord,
 } from "./daily-review";
 export type { EnrollmentSummary } from "./enrollment";
+export {
+  NEW_WORD_LIMIT,
+  NewWordLimitError,
+  OVERLOAD_DUE_COUNT,
+} from "./learn-session";
+export type { LearnSession, LessonResult } from "./learn-session";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
 export {
   AiNotConfiguredError,

@@ -162,6 +162,13 @@
       "when": 1796183135676,
       "tag": "0022_topic_only_decks",
       "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1796186762259,
+      "tag": "0023_learn_session",
+      "breakpoints": true
     }
   ]
 }

@@ -29,7 +29,19 @@ export async function recordStudiedDay(
     )
     .limit(STUDIED_DAY_RATINGS);
   if (ratings.length < STUDIED_DAY_RATINGS && dueCount > 0) return;
+  await markStudiedDay(q, learner, now, reviewLogId);
+}
 
+/**
+ * Makes today a Studied Day for the Learner, made by the review
+ * `reviewLogId`, unless it is one already.
+ */
+export async function markStudiedDay(
+  q: Db,
+  learner: Learner,
+  now: Date,
+  reviewLogId: string,
+) {
   await q
     .insert(schema.studiedDay)
     .values({ learnerId: learner.id, day: localDate(now, learner.timezone), reviewLogId })

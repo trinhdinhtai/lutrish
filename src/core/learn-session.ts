@@ -1,0 +1,186 @@
+import { and, asc, eq, gte, inArray, notExists } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { CoreDeps, Db, Learner } from ".";
+import type { LibraryWord } from "./curated-deck";
+import { dueCountToday, getLearner, learnWord } from "./daily-review";
+import { libraryWordFields } from "./library-word";
+import { markStudiedDay } from "./studied-day";
+import { startOfDay } from "./time";
+
+/** The New Word Limit: Words a Learner may learn through Học each day. */
+export const NEW_WORD_LIMIT = 200;
+
+/** Over this many Cards due, the Learner is reminded to review before learning more. */
+export const OVERLOAD_DUE_COUNT = 100;
+
+/** A Learn Session on a Curated Deck: the Words the Learner can still sort. */
+export type LearnSession = {
+  /** Words with no Card of the Learner's and not skipped by them, in Deck order. */
+  words: LibraryWord[];
+  /** How many more Words the Learner may learn through Học today. */
+  newWordsLeftToday: number;
+  /** The Learner's Cards due today, as Daily Review counts them. */
+  dueCount: number;
+};
+
+/**
+ * How one Word went in a lesson: whether the Learner missed it in any
+ * round, and whether they said Đã nhớ on the final flip.
+ */
+export type LessonResult = { wordId: string; missed: boolean; remembered: boolean };
+
+/** Thrown when a lesson would take the Learner past today's New Word Limit. */
+export class NewWordLimitError extends Error {
+  constructor() {
+    super(`The Learner may learn at most ${NEW_WORD_LIMIT} new Words a day`);
+    this.name = "NewWordLimitError";
+  }
+}
+
+/** How many more Words the Learner may learn through Học today. */
+async function newWordsLeftToday(q: Db, learner: Learner, now: Date) {
+  const learned = await q.$count(
+    schema.card,
+    and(
+      eq(schema.card.learnerId, learner.id),
+      eq(schema.card.origin, "lesson"),
+      gte(schema.card.createdAt, startOfDay(now, learner.timezone)),
+    ),
+  );
+  return Math.max(NEW_WORD_LIMIT - learned, 0);
+}
+
+export function learnSessions({ db, clock }: CoreDeps) {
+  return {
+    /**
+     * The Learn Session of the Learner on the published Curated Deck
+     * `slug`, or null when there is no such Deck.
+     */
+    async learnSession(learnerId: string, slug: string): Promise<LearnSession | null> {
+      const [deck] = await db
+        .select({ id: schema.deck.id })
+        .from(schema.deck)
+        .where(
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, slug),
+            eq(schema.deck.state, "published"),
+          ),
+        );
+      if (!deck) return null;
+      const now = clock.now();
+      const learner = await getLearner(db, learnerId);
+
+      const words = await db
+        .select(libraryWordFields)
+        .from(schema.deckWord)
+        .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
+        .where(
+          and(
+            eq(schema.deckWord.deckId, deck.id),
+            notExists(
+              db
+                .select()
+                .from(schema.card)
+                .where(
+                  and(
+                    eq(schema.card.learnerId, learnerId),
+                    eq(schema.card.wordId, schema.word.id),
+                  ),
+                ),
+            ),
+            notExists(
+              db
+                .select()
+                .from(schema.skippedWord)
+                .where(
+                  and(
+                    eq(schema.skippedWord.learnerId, learnerId),
+                    eq(schema.skippedWord.wordId, schema.word.id),
+                  ),
+                ),
+            ),
+          ),
+        )
+        .orderBy(asc(schema.deckWord.position));
+      const [left, dueCount] = await Promise.all([
+        newWordsLeftToday(db, learner, now),
+        dueCountToday(db, learner, now),
+      ]);
+      return { words, newWordsLeftToday: left, dueCount };
+    },
+
+    /**
+     * Bỏ qua: no Learn Session of the Learner offers the Word again.
+     * Skipping it again changes nothing.
+     */
+    async skipWord(learnerId: string, wordId: string): Promise<void> {
+      await db
+        .insert(schema.skippedWord)
+        .values({ learnerId, wordId, createdAt: clock.now() })
+        .onConflictDoNothing();
+    },
+
+    /**
+     * Biết rồi: makes the Word the Learner's Card at once, its first review
+     * rated Quá dễ. A Word that is their Card already stays as it is.
+     */
+    async markWordKnown(learnerId: string, wordId: string): Promise<void> {
+      const now = clock.now();
+      await getLearner(db, learnerId);
+      await db.transaction((tx) =>
+        learnWord(tx, { learnerId, wordId, rating: "easy", origin: "known", now }),
+      );
+    },
+
+    /**
+     * Ends a lesson: each Word becomes the Learner's Card, its first review
+     * rated Đã nhớ, or Quên rồi when it was missed or not remembered, and
+     * today becomes a Studied Day. A Word that is their Card already, as when
+     * the same lesson is sent again, stays as it is. Throws NewWordLimitError
+     * when the new Cards would pass today's New Word Limit; then no Word
+     * becomes a Card.
+     */
+    async finishLesson(learnerId: string, results: LessonResult[]): Promise<void> {
+      if (results.length === 0) throw new Error("A lesson has at least one Word");
+      const now = clock.now();
+      await db.transaction(async (tx) => {
+        // Locking the Learner serializes their lessons against the limit.
+        const [learner] = await tx
+          .select()
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        if (!learner) throw new Error(`No Learner "${learnerId}"`);
+        const cards = await tx
+          .select({ wordId: schema.card.wordId })
+          .from(schema.card)
+          .where(
+            and(
+              eq(schema.card.learnerId, learnerId),
+              inArray(schema.card.wordId, results.map((r) => r.wordId)),
+            ),
+          );
+        const learned = new Set(cards.map((c) => c.wordId));
+        const fresh = results.filter((r) => !learned.has(r.wordId));
+        if (fresh.length === 0) return;
+        if (fresh.length > (await newWordsLeftToday(tx, learner, now))) {
+          throw new NewWordLimitError();
+        }
+
+        let lastLog: string | null = null;
+        for (const { wordId, missed, remembered } of fresh) {
+          lastLog =
+            (await learnWord(tx, {
+              learnerId,
+              wordId,
+              rating: missed || !remembered ? "again" : "good",
+              origin: "lesson",
+              now,
+            })) ?? lastLog;
+        }
+        if (lastLog) await markStudiedDay(tx, learner, now, lastLog);
+      });
+    },
+  };
+}
