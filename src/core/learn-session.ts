@@ -25,9 +25,9 @@ export type LearnSession = {
 
 /**
  * How one Word went in a lesson: whether the Learner missed it in any
- * round, and whether they said Đã nhớ on the final flip.
+ * round, or marked it Chưa nhớ.
  */
-export type LessonResult = { wordId: string; missed: boolean; remembered: boolean };
+export type LessonResult = { wordId: string; missed: boolean };
 
 /** Thrown when a lesson would take the Learner past today's New Word Limit. */
 export class NewWordLimitError extends Error {
@@ -135,7 +135,7 @@ export function learnSessions({ db, clock }: CoreDeps) {
 
     /**
      * Ends a lesson: each Word becomes the Learner's Card, its first review
-     * rated Đã nhớ, or Quên rồi when it was missed or not remembered, and
+     * rated Đã nhớ, or Quên rồi when it was missed, and
      * today becomes a Studied Day. A Word that is their Card already, as when
      * the same lesson is sent again, stays as it is. Throws NewWordLimitError
      * when the new Cards would pass today's New Word Limit; then no Word
@@ -169,12 +169,12 @@ export function learnSessions({ db, clock }: CoreDeps) {
         }
 
         let lastLog: string | null = null;
-        for (const { wordId, missed, remembered } of fresh) {
+        for (const { wordId, missed } of fresh) {
           lastLog =
             (await learnWord(tx, {
               learnerId,
               wordId,
-              rating: missed || !remembered ? "again" : "good",
+              rating: missed ? "again" : "good",
               origin: "lesson",
               now,
             })) ?? lastLog;

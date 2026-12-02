@@ -40,7 +40,7 @@ async function setup(decks = [deck("hop-hanh", terms("meeting", 3))]) {
     } else {
       await test.core.finishLesson(
         learner.id,
-        ids.map((wordId) => ({ wordId, missed: how === "missed", remembered: true })),
+        ids.map((wordId) => ({ wordId, missed: how === "missed" })),
       );
     }
   }

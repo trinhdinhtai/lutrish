@@ -1,33 +1,54 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useTransition } from "react";
+import { useEffect, useState, useTransition, type FormEvent, type ReactNode } from "react";
 import { CircleCheck, CircleX, PartyPopper, TriangleAlert, X } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 import type { LibraryWord } from "@/core";
 import {
   answer,
+  choices,
   currentStep,
+  DEEP_ROUNDS,
+  hint,
   LESSON_SIZE,
   lessonResults,
-  meaningChoices,
+  matchesTerm,
+  QUICK_ROUNDS,
   startLesson,
   type Lesson,
+  type Round,
   type Step,
 } from "@/lib/lesson";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
 
-const ROUND_NAMES = { choice: "Trắc nghiệm nghĩa", flip: "Lật thẻ" } as const;
+const ROUND_NAMES: Record<Round, string> = {
+  copy: "Chép lại",
+  choice: "Quiz",
+  reverse: "Quiz ngược",
+  write: "Viết lại",
+  flip: "Lật thẻ",
+};
+
+/** The ways to learn a lesson: Nạp sâu ghi nhớ, or Nạp nhanh với Flashcard. */
+export type LessonMode = "sau" | "nhanh";
+
+const MODES: Record<LessonMode, { name: string; rounds: readonly Round[] }> = {
+  sau: { name: "Nạp sâu ghi nhớ", rounds: DEEP_ROUNDS },
+  nhanh: { name: "Nạp nhanh với Flashcard", rounds: QUICK_ROUNDS },
+};
 
 /**
  * A Learn Session: the Learner sorts the Deck's Words into Học, Biết rồi
- * and Bỏ qua; once LESSON_SIZE Words are picked for Học, a Nạp nhanh
- * lesson on them starts, and its end makes them Cards.
+ * and Bỏ qua; once LESSON_SIZE Words are picked for Học, a lesson on them
+ * starts in the chosen mode, and its end makes them Cards.
  */
 export function LearnSessionView({
+  mode,
   deckName,
   deckHref,
   words,
@@ -35,11 +56,12 @@ export function LearnSessionView({
   newWordsLeftToday,
   overloaded,
 }: {
+  mode: LessonMode;
   deckName: string;
   deckHref: string;
   /** The Words still to sort, in Deck order. */
   words: LibraryWord[];
-  /** Every Word of the Deck, for the wrong meanings in Trắc nghiệm. */
+  /** Every Word of the Deck, for the wrong options in a Quiz. */
   pool: LibraryWord[];
   newWordsLeftToday: number;
   /** Whether so many Cards are due that the Learner should review first. */
@@ -59,7 +81,7 @@ export function LearnSessionView({
   const canPick = picked.length < leftToday;
 
   function start(lessonWords: LibraryWord[]) {
-    setLesson(startLesson(lessonWords.map((w) => w.id)));
+    setLesson(startLesson(lessonWords.map((w) => w.id), MODES[mode].rounds));
   }
 
   function pick() {
@@ -123,7 +145,9 @@ export function LearnSessionView({
       >
         <X />
       </Link>
-      <p className="truncate text-sm text-muted-foreground">Học từ mới · {deckName}</p>
+      <p className="truncate text-sm text-muted-foreground">
+        {MODES[mode].name} · {deckName}
+      </p>
     </header>
   );
 
@@ -321,71 +345,165 @@ function LessonStep({
   onAnswer: (correct: boolean) => void;
 }) {
   const word = words.find((w) => w.id === step.wordId)!;
+  const props = { word, pending, onAnswer };
   return (
     <div className="flex flex-1 flex-col gap-4">
       <p className="text-sm text-muted-foreground tabular-nums">
-        Vòng {step.roundIndex + 1}/{step.roundCount} · {ROUND_NAMES[step.round]} · {step.done}/
-        {step.total}
+        {step.roundCount > 1 && `Bước ${step.roundIndex + 1}/${step.roundCount} · `}
+        {ROUND_NAMES[step.round]} · {step.done}/{step.total}
       </p>
-      {step.round === "choice" ? (
-        <ChoiceStep word={word} words={words} pending={pending} onAnswer={onAnswer} />
-      ) : (
-        <FlipStep word={word} pending={pending} onAnswer={onAnswer} />
-      )}
+      {step.round === "copy" && <CopyStep {...props} />}
+      {step.round === "choice" && <QuizStep {...props} words={words} reverse={false} />}
+      {step.round === "reverse" && <QuizStep {...props} words={words} reverse />}
+      {step.round === "write" && <WriteStep {...props} />}
+      {step.round === "flip" && <FlipStep {...props} />}
     </div>
   );
 }
 
-/** Trắc nghiệm nghĩa: pick the meaning of the Word, then see whether it was right. */
-function ChoiceStep({
-  word,
-  words,
-  pending,
-  onAnswer,
-}: {
+type StepProps = {
   word: LibraryWord;
-  words: LibraryWord[];
   pending: boolean;
   onAnswer: (correct: boolean) => void;
+};
+
+const panel =
+  "flex flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10";
+
+/** The meaning of the Word, as Quiz ngược and Viết lại ask from it. */
+function MeaningFace({ word }: { word: LibraryWord }) {
+  return (
+    <div className="flex flex-col items-center gap-2">
+      <p className="text-2xl font-medium">{word.meaning}</p>
+      <p className="text-muted-foreground italic">{partOfSpeechLabel(word.partOfSpeech)}</p>
+    </div>
+  );
+}
+
+/** A box to type the Word in, sent with Enter or the button. */
+function TermForm({
+  label,
+  disabled,
+  onSubmit,
+  children,
+}: {
+  label: string;
+  disabled: boolean;
+  onSubmit: (typed: string) => void;
+  children?: ReactNode;
 }) {
+  const [typed, setTyped] = useState("");
+  function submit(event: FormEvent) {
+    event.preventDefault();
+    if (typed.trim()) onSubmit(typed);
+  }
+  return (
+    <form onSubmit={submit} className="flex flex-col gap-2">
+      <Input
+        autoFocus
+        lang="en"
+        autoComplete="off"
+        autoCapitalize="off"
+        spellCheck={false}
+        aria-label={label}
+        placeholder="Gõ từ tiếng Anh…"
+        value={typed}
+        disabled={disabled}
+        onChange={(e) => setTyped(e.target.value)}
+        className="h-12 text-base"
+      />
+      <div className="flex gap-2">
+        {children}
+        <Button type="submit" size="lg" className="h-12 flex-1" disabled={disabled || !typed.trim()}>
+          Kiểm tra
+        </Button>
+      </div>
+    </form>
+  );
+}
+
+/** Chép lại: type the Word shown, to get familiar. Not scored. */
+function CopyStep({ word, pending, onAnswer }: StepProps) {
+  const [wrong, setWrong] = useState(false);
+  return (
+    <>
+      <section className={cn(panel, "flex-1")}>
+        <WordFace word={word} />
+        <WordBack word={word} />
+      </section>
+      {wrong && (
+        <p className="text-destructive" aria-live="polite">
+          Chưa khớp. Hãy gõ đúng từ đang hiện.
+        </p>
+      )}
+      <TermForm
+        label="Gõ lại từ đang hiện"
+        disabled={pending}
+        onSubmit={(typed) => (matchesTerm(typed, word.term) ? onAnswer(true) : setWrong(true))}
+      />
+    </>
+  );
+}
+
+/**
+ * Quiz: pick the meaning of the Word. Quiz ngược (`reverse`): pick the Word
+ * for its meaning. A wrong pick shows the Word's Card again before moving on.
+ */
+function QuizStep({
+  word,
+  words,
+  reverse,
+  pending,
+  onAnswer,
+}: StepProps & { words: LibraryWord[]; reverse: boolean }) {
+  const label = (w: LibraryWord) => (reverse ? w.term : w.meaning);
   // Shuffled once per question, as the step is keyed.
-  const [choices] = useState(() => meaningChoices(word, words, Math.random));
+  const [options] = useState(() => choices(word, words, label, Math.random));
   const [chosen, setChosen] = useState<string | null>(null);
   const correct = chosen === word.id;
 
   return (
     <>
-      <section className="flex flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10">
-        <WordFace word={word} />
+      <section className={panel}>
+        {reverse ? <MeaningFace word={word} /> : <WordFace word={word} />}
       </section>
-      <ul className="flex flex-col gap-2" aria-label="Chọn nghĩa đúng">
-        {choices.map((choice) => {
-          const isAnswer = choice.id === word.id;
+      <ul className="flex flex-col gap-2" aria-label={reverse ? "Chọn từ đúng" : "Chọn nghĩa đúng"}>
+        {options.map((option) => {
+          const isAnswer = option.id === word.id;
           return (
-            <li key={choice.id}>
+            <li key={option.id}>
               <Button
                 variant="outline"
                 disabled={chosen !== null}
-                onClick={() => setChosen(choice.id)}
+                onClick={() => setChosen(option.id)}
+                lang={reverse ? "en" : undefined}
                 className={cn(
                   "h-auto min-h-12 w-full justify-start py-3 text-left text-base whitespace-normal disabled:opacity-100",
                   chosen !== null && isAnswer && "border-primary bg-primary/10 text-primary",
-                  chosen === choice.id && !isAnswer && "border-destructive bg-destructive/10 text-destructive",
+                  chosen === option.id && !isAnswer && "border-destructive bg-destructive/10 text-destructive",
                 )}
               >
                 {chosen !== null && isAnswer && <CircleCheck aria-label="Đúng" />}
-                {chosen === choice.id && !isAnswer && <CircleX aria-label="Sai" />}
-                {choice.meaning}
+                {chosen === option.id && !isAnswer && <CircleX aria-label="Sai" />}
+                {label(option)}
               </Button>
             </li>
           );
         })}
       </ul>
       {chosen !== null && (
-        <div className="flex flex-col gap-2" aria-live="polite">
-          <p className={correct ? "text-primary" : "text-destructive"}>
-            {correct ? "Chính xác!" : "Chưa đúng. Từ này sẽ được hỏi lại ở cuối vòng."}
-          </p>
+        <div className="flex flex-col gap-3" aria-live="polite">
+          {correct ? (
+            <p className="text-primary">Chính xác!</p>
+          ) : (
+            <>
+              <p className="text-destructive">Chưa đúng. Xem lại từ này, nó sẽ được hỏi lại ở cuối vòng.</p>
+              <section className={panel}>
+                <WordFace word={word} />
+                <WordBack word={word} />
+              </section>
+            </>
+          )}
           <Button size="lg" className="h-12" disabled={pending} onClick={() => onAnswer(correct)}>
             Tiếp tục
           </Button>
@@ -395,23 +513,84 @@ function ChoiceStep({
   );
 }
 
-/** Lật thẻ: flip the Card, then say Chưa nhớ or Đã nhớ. */
-function FlipStep({
-  word,
-  pending,
-  onAnswer,
-}: {
-  word: LibraryWord;
-  pending: boolean;
-  onAnswer: (remembered: boolean) => void;
-}) {
-  const [flipped, setFlipped] = useState(false);
+/**
+ * Viết lại: type the Word from its meaning. Each Gợi ý shows one more
+ * letter; showing them all counts as a miss.
+ */
+function WriteStep({ word, pending, onAnswer }: StepProps) {
+  const [revealed, setRevealed] = useState(0);
+  const [result, setResult] = useState<boolean | null>(null);
+  const shown = hint(word.term, revealed);
+
   return (
     <>
-      <section
-        aria-live="polite"
-        className="flex flex-1 flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10"
-      >
+      <section className={cn(panel, "flex-1")}>
+        <MeaningFace word={word} />
+        {revealed > 0 && (
+          <p lang="en" className="font-mono text-2xl tracking-[0.3em]" aria-label="Gợi ý">
+            {shown.text}
+          </p>
+        )}
+        {result !== null && <WordFace word={word} />}
+      </section>
+      {result === null ? (
+        <TermForm
+          label="Gõ từ có nghĩa này"
+          disabled={pending}
+          onSubmit={(typed) => setResult(matchesTerm(typed, word.term) && !shown.revealedAll)}
+        >
+          <Button
+            type="button"
+            variant="outline"
+            size="lg"
+            className="h-12"
+            disabled={pending || shown.revealedAll}
+            onClick={() => setRevealed((r) => r + 1)}
+          >
+            Gợi ý
+          </Button>
+        </TermForm>
+      ) : (
+        <div className="flex flex-col gap-3" aria-live="polite">
+          <p className={result ? "text-primary" : "text-destructive"}>
+            {result
+              ? "Chính xác!"
+              : shown.revealedAll
+                ? "Bạn đã xem hết đáp án, lần này tính là sai. Từ này sẽ được hỏi lại ở cuối vòng."
+                : "Chưa đúng. Từ này sẽ được hỏi lại ở cuối vòng."}
+          </p>
+          <Button size="lg" className="h-12" disabled={pending} onClick={() => onAnswer(result)}>
+            Tiếp tục
+          </Button>
+        </div>
+      )}
+    </>
+  );
+}
+
+/**
+ * Lật thẻ: Hiện đáp án (Space), then say Chưa nhớ or Đã nhớ. A Card marked
+ * Chưa nhớ comes back later in the lesson.
+ */
+function FlipStep({ word, pending, onAnswer }: StepProps) {
+  const [flipped, setFlipped] = useState(false);
+
+  // Space shows the answer.
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
+      if (!flipped && event.key === " ") {
+        event.preventDefault();
+        setFlipped(true);
+      }
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [flipped]);
+
+  return (
+    <>
+      <section aria-live="polite" className={cn(panel, "flex-1")}>
         <WordFace word={word} />
         {flipped && <WordBack word={word} />}
       </section>
@@ -430,8 +609,14 @@ function FlipStep({
           </Button>
         </div>
       ) : (
-        <Button size="lg" className="h-14 text-base" onClick={() => setFlipped(true)}>
-          Lật thẻ
+        <Button
+          size="lg"
+          className="h-14 text-base"
+          aria-keyshortcuts="Space"
+          onClick={() => setFlipped(true)}
+        >
+          Hiện đáp án
+          <kbd className="ml-1 rounded border px-1.5 text-xs font-normal opacity-75">Space</kbd>
         </Button>
       )}
     </>

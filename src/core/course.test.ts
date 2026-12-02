@@ -105,7 +105,7 @@ describe("Course", () => {
         const { words } = (await test.core.learnSession(learnerId, deck))!;
         await test.core.finishLesson(
           learnerId,
-          words.slice(0, count).map((w) => ({ wordId: w.id, missed: false, remembered: true })),
+          words.slice(0, count).map((w) => ({ wordId: w.id, missed: false })),
         );
       }
 

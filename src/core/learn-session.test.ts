@@ -70,31 +70,27 @@ describe("Learn Session", () => {
   });
 
   describe("a finished lesson", () => {
-    it("makes each Word a Card: Đã nhớ when never missed, Quên rồi when missed or not remembered", async () => {
+    it("makes each Word a Card: Đã nhớ when never missed, Quên rồi when missed", async () => {
       const { core, learner, termsLeft, wordId } = await setup();
-      const [agenda, minutes, memo] = await Promise.all(
-        ["agenda", "minutes", "memo"].map((t) => wordId(t)),
-      );
+      const [agenda, minutes] = await Promise.all(["agenda", "minutes"].map((t) => wordId(t)));
 
       await core.finishLesson(learner.id, [
-        { wordId: agenda, missed: false, remembered: true },
-        { wordId: minutes, missed: true, remembered: true },
-        { wordId: memo, missed: false, remembered: false },
+        { wordId: agenda, missed: false },
+        { wordId: minutes, missed: true },
       ]);
 
-      expect(await termsLeft()).toEqual([]);
+      expect(await termsLeft()).toEqual(["memo"]);
       const firstRating = async (id: string) =>
         (await core.reviewHistory(learner.id, id)).map((r) => r.rating);
       expect(await firstRating(agenda)).toEqual(["good"]);
       expect(await firstRating(minutes)).toEqual(["again"]);
-      expect(await firstRating(memo)).toEqual(["again"]);
     });
 
     it("makes the day a Studied Day", async () => {
       const { core, learner, wordId } = await setup();
 
       await core.finishLesson(learner.id, [
-        { wordId: await wordId("agenda"), missed: true, remembered: false },
+        { wordId: await wordId("agenda"), missed: true },
       ]);
 
       expect(await core.progress(learner.id)).toMatchObject({
@@ -106,7 +102,7 @@ describe("Learn Session", () => {
     it("keeps a Card the Learner has already as it is, so a lesson sent twice counts once", async () => {
       const { core, learner, wordId } = await setup();
       const agenda = await wordId("agenda");
-      const lesson = [{ wordId: agenda, missed: false, remembered: true }];
+      const lesson = [{ wordId: agenda, missed: false }];
       await core.markWordKnown(learner.id, agenda);
 
       await core.finishLesson(learner.id, lesson);
@@ -125,7 +121,7 @@ describe("Learn Session", () => {
       const { words } = (await test.core.learnSession(test.learner.id, "nhieu"))!;
       await test.core.finishLesson(
         test.learner.id,
-        words.slice(0, count).map((w) => ({ wordId: w.id, missed: false, remembered: true })),
+        words.slice(0, count).map((w) => ({ wordId: w.id, missed: false })),
       );
     }
 
@@ -157,8 +153,8 @@ describe("Learn Session", () => {
   it("counts the Cards due today, so the Learner can be told to review first", async () => {
     const { core, learner, wordId } = await setup();
     await core.finishLesson(learner.id, [
-      { wordId: await wordId("agenda"), missed: true, remembered: false },
-      { wordId: await wordId("minutes"), missed: true, remembered: false },
+      { wordId: await wordId("agenda"), missed: true },
+      { wordId: await wordId("minutes"), missed: true },
     ]);
 
     expect((await core.learnSession(learner.id, "hop-hanh"))!.dueCount).toBe(2);

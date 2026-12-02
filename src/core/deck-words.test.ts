@@ -33,7 +33,7 @@ async function setup() {
     const learner = await core.ensureLearner(await test.signUp(`${term}@example.com`));
     const [first] = (await core.learnSession(learner.id, "hop-hanh"))!.words;
     expect(first.term).toBe(term);
-    await core.finishLesson(learner.id, [{ wordId: first.id, missed: false, remembered: true }]);
+    await core.finishLesson(learner.id, [{ wordId: first.id, missed: false }]);
     return learner.id;
   }
   return { ...test, operator, draft, terms, idOf, learnerWithCard };

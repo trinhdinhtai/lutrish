@@ -7,7 +7,7 @@ import { requireLearner } from "@/server/session";
 import { deckPath } from "@/app/tu-vung-labels";
 import { deckAt } from "@/app/tu-vung/deck-at";
 import { PageSkeleton } from "@/components/loading";
-import { LearnSessionView } from "./learn-session-view";
+import { LearnSessionView, type LessonMode } from "./learn-session-view";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]/hoc">;
 
@@ -21,19 +21,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: `Học từ mới · ${found?.deck.topic.name ?? "Bộ từ"} · Lutrish` };
 }
 
-/** A Learn Session on a Curated Deck, full screen like Ôn tập. */
-export default function LearnPage({ params }: Props) {
+/**
+ * A Learn Session on a Curated Deck, full screen like Ôn tập: Nạp sâu ghi
+ * nhớ, or Nạp nhanh với Flashcard with ?mode=nhanh.
+ */
+export default function LearnPage({ params, searchParams }: Props) {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6">
       <Suspense fallback={<PageSkeleton />}>
-        <Learn params={params} />
+        <Learn params={params} searchParams={searchParams} />
       </Suspense>
     </main>
   );
 }
 
-async function Learn({ params }: { params: Props["params"] }) {
+async function Learn({
+  params,
+  searchParams,
+}: Pick<Props, "params" | "searchParams">) {
   const { learner } = await requireLearner();
+  const mode: LessonMode = (await searchParams).mode === "nhanh" ? "nhanh" : "sau";
   const found = await deckOf(params);
   if (!found) notFound();
   const { deck } = found;
@@ -42,6 +49,8 @@ async function Learn({ params }: { params: Props["params"] }) {
 
   return (
     <LearnSessionView
+      key={mode}
+      mode={mode}
       deckName={deck.topic.name}
       deckHref={deckPath(deck)}
       words={session.words}

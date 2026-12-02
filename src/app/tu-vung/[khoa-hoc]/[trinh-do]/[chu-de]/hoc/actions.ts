@@ -33,9 +33,7 @@ export async function finishLessonAction(
     !Array.isArray(results) ||
     !results.every(
       (r) =>
-        typeof r?.wordId === "string" &&
-        typeof r.missed === "boolean" &&
-        typeof r.remembered === "boolean",
+        typeof r?.wordId === "string" && typeof r.missed === "boolean",
     )
   ) {
     throw new Error("Invalid lesson results");
@@ -44,7 +42,7 @@ export async function finishLessonAction(
   try {
     await core.finishLesson(
       learner.id,
-      results.map(({ wordId, missed, remembered }) => ({ wordId, missed, remembered })),
+      results.map(({ wordId, missed }) => ({ wordId, missed })),
     );
     return { ok: true };
   } catch (error) {
