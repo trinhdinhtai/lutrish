@@ -332,6 +332,32 @@ export function curatedDecks(deps: CoreDeps) {
       return rows.map((r) => r.wordId);
     },
 
+    /**
+     * How many Words of each published Curated Deck matching `filter` the
+     * Learner has Cards for, by the Deck's slug, as learnedWordIds counts
+     * them. Decks with none are left out.
+     */
+    async learnedWordCounts(
+      learnerId: string,
+      filter: CuratedDeckFilter,
+    ): Promise<Record<string, number>> {
+      const rows = await db
+        .select({ slug: schema.deck.slug, learned: count() })
+        .from(schema.deck)
+        .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
+        .innerJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
+        .innerJoin(
+          schema.card,
+          and(
+            eq(schema.card.wordId, schema.deckWord.wordId),
+            eq(schema.card.learnerId, learnerId),
+          ),
+        )
+        .where(and(eq(schema.deck.kind, "curated"), publishedDecks(filter)))
+        .groupBy(schema.deck.id);
+      return Object.fromEntries(rows.map((r) => [r.slug!, r.learned]));
+    },
+
     /** A published Curated Deck with its Words, in Deck order. */
     async getCuratedDeck(slug: string): Promise<CuratedDeck | null> {
       const [deck] = await db

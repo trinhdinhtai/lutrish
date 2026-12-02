@@ -156,5 +156,21 @@ describe("Course", () => {
 
       expect(await core.learnedWordIds(lan.id, "cong-so")).toEqual([]);
     });
+
+    it("are counted for each published Deck of a Course and level at once", async () => {
+      const { core, signIn, learn, signInOperator } = await setup();
+      const lan = await signIn("lan@example.com");
+      await learn(lan.id, "hop-hanh", 2);
+      await signInOperator().then((op) =>
+        op.createDraftDeck("toeic", { level: "550-784", topicKey: "an-uong" }),
+      );
+
+      expect(
+        await core.learnedWordCounts(lan.id, { course: "toeic", level: "550-784" }),
+      ).toEqual({ "hop-hanh": 2, "cong-so": 1 });
+      expect(
+        await core.learnedWordCounts(lan.id, { course: "toeic", level: "120-224" }),
+      ).toEqual({});
+    });
   });
 });
