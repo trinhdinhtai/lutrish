@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { CourseBands, bandsOf } from "./course-bands";
+import { BandsSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
@@ -16,7 +17,7 @@ export default function VocabularyPage() {
           xem các từ trong đó.
         </p>
       </header>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<BandsSkeleton />}>
         <CourseList />
       </Suspense>
     </div>

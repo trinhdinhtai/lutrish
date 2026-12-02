@@ -11,6 +11,7 @@ import {
   DeleteLibraryWordButton,
   EditLibraryWordForm,
 } from "./library-word-editor";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Từ trong thư viện · Lutrish",
@@ -24,7 +25,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export default function LibraryWordPage({ params }: Props) {
   return (
     <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <LibraryWordEditor params={params} />
       </Suspense>
     </OperatorShell>

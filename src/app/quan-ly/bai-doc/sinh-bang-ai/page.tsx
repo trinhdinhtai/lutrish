@@ -6,6 +6,7 @@ import { MAX_PASSAGES_PER_RUN } from "@/core";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { GeneratePassagesForm } from "./generate-passages-form";
+import { PageSkeleton } from "@/components/loading";
 
 // A run may plan twice and write a Passage twice, each call up to 60s.
 export const maxDuration = 300;
@@ -28,7 +29,7 @@ export default function GeneratePassagesPage() {
           chạy, và mọi bài sinh ra đều là bản nháp chờ duyệt.
         </p>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <Generator />
       </Suspense>
     </OperatorShell>

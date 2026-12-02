@@ -11,6 +11,7 @@ import {
   PublishButton,
 } from "./draft-actions";
 import { SentencePairsEditor } from "./sentence-pairs-editor";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Duyệt bài đọc · Lutrish",
@@ -24,7 +25,7 @@ export default function PassagePage({
 }: PageProps<"/quan-ly/bai-doc/[id]">) {
   return (
     <OperatorShell back={{ href: "/quan-ly/bai-doc", label: "Bài đọc" }}>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <PassageReview params={params} />
       </Suspense>
     </OperatorShell>

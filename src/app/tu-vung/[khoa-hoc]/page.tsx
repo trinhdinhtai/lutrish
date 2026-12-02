@@ -7,6 +7,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { CourseBands } from "../course-bands";
+import { BandsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]">;
 
@@ -28,7 +29,7 @@ export default function CoursePage({ params }: Props) {
         <ChevronLeft aria-hidden />
         Từ vựng
       </Link>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<BandsSkeleton />}>
         <Bands params={params} />
       </Suspense>
     </div>

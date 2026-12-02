@@ -14,6 +14,7 @@ import {
   EditDeckForm,
 } from "./deck-editor";
 import { AddWordForm, DeckWordList } from "./deck-words";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Bộ từ · Lutrish",
@@ -33,7 +34,7 @@ export default function OperatorDeckPage({ params }: Props) {
     <Suspense
       fallback={
         <OperatorShell>
-          <p className="text-muted-foreground">Đang tải…</p>
+          <PageSkeleton />
         </OperatorShell>
       }
     >

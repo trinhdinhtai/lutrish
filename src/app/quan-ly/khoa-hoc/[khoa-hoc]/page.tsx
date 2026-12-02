@@ -11,6 +11,7 @@ import { levelLabel } from "@/app/tu-vung-labels";
 import { OperatorShell } from "../../operator-shell";
 import { DECK_STATE_LABELS, LEVEL_SCALE_LABELS } from "../labels";
 import { EditCourseForm } from "./edit-course-form";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Khoá học · Lutrish",
@@ -22,7 +23,7 @@ type Props = PageProps<"/quan-ly/khoa-hoc/[khoa-hoc]">;
 export default function OperatorCoursePage({ params }: Props) {
   return (
     <OperatorShell back={{ href: "/quan-ly", label: "Quản lý nội dung" }}>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <CourseEditor params={params} />
       </Suspense>
     </OperatorShell>

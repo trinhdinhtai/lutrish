@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { CreateCourseForm } from "./create-course-form";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Thêm khoá học · Lutrish",
@@ -19,7 +20,7 @@ export default function NewCoursePage() {
           của khoá học lấy từ tên và giữ nguyên khi đổi tên sau này.
         </p>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <NewCourseForm />
       </Suspense>
     </OperatorShell>

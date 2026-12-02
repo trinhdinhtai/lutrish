@@ -21,6 +21,7 @@ import type {
 } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Hôm nay · Lutrish" };
 
@@ -29,7 +30,7 @@ const panel = "rounded-2xl bg-card ring-1 ring-foreground/10";
 
 export default function TodayPage() {
   return (
-    <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+    <Suspense fallback={<PageSkeleton />}>
       <Today />
     </Suspense>
   );

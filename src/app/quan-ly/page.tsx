@@ -7,6 +7,7 @@ import { requireOperator } from "@/server/session";
 import { CreateTopicForm } from "./create-topic-form";
 import { LEVEL_SCALE_LABELS } from "./khoa-hoc/labels";
 import { OperatorShell } from "./operator-shell";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Quản lý nội dung · Lutrish",
@@ -28,7 +29,7 @@ export default function OperatorPage() {
           Thêm khoá học
         </Link>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <CourseList />
       </Suspense>
       <section className="flex flex-col gap-2">
@@ -54,7 +55,7 @@ export default function OperatorPage() {
           vựng cố định riêng.
         </p>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <TopicList />
       </Suspense>
     </OperatorShell>

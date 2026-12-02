@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Suspense } from "react";
+import { cache, Suspense } from "react";
 import { ChevronLeft, CircleCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
@@ -14,13 +14,15 @@ import {
   levelOfSlug,
   partOfSpeechLabel,
 } from "@/app/tu-vung-labels";
+import { WordsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]">;
 
-/** The published Curated Deck a Deck page's path names, with its Course. */
-async function deckOf(params: Props["params"]) {
-  const { "khoa-hoc": courseSlug, "trinh-do": levelParam, "chu-de": topicKey } =
-    await params;
+/**
+ * The published Curated Deck a Deck page's path names, with its Course.
+ * Cached for the request, so the page and its metadata look it up once.
+ */
+const deckAt = cache(async (courseSlug: string, levelParam: string, topicKey: string) => {
   const course = await core.getCourse(courseSlug);
   const level = course && levelOfSlug(course.levels, levelParam);
   if (!course || !level) return null;
@@ -28,6 +30,11 @@ async function deckOf(params: Props["params"]) {
   const summary = decks.find((d) => d.topic.key === topicKey);
   const deck = summary && (await core.getCuratedDeck(summary.slug));
   return deck ? { course, deck } : null;
+});
+
+async function deckOf(params: Props["params"]) {
+  const { "khoa-hoc": course, "trinh-do": level, "chu-de": topic } = await params;
+  return deckAt(course, level, topic);
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -38,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default function DeckPage({ params }: Props) {
   return (
     <div className="flex w-full max-w-3xl flex-col gap-6">
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<WordsSkeleton />}>
         <DeckWords params={params} />
       </Suspense>
     </div>

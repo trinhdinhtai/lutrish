@@ -10,6 +10,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { deckPath, levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
 import { TOPIC_ICONS } from "../../topic-icons";
+import { TopicsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]">;
 
@@ -37,7 +38,7 @@ export default function BandPage({ params }: Props) {
         <ChevronLeft aria-hidden />
         Từ vựng
       </Link>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<TopicsSkeleton />}>
         <BandTopics params={params} />
       </Suspense>
     </div>
