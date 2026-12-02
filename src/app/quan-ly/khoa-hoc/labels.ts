@@ -19,6 +19,3 @@ export const DECK_STATE_LABELS: Record<DeckState, string> = {
   published: "Đã đăng",
   hidden: "Đã ẩn",
 };
-
-/** The Topic picker's value for a Curated Deck with no Vocabulary Topic. */
-export const NO_TOPIC = "none";

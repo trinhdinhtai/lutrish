@@ -3,37 +3,28 @@
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import {
-  BlankTitleError,
+  DeckTopicTakenError,
   LevelNotOnScaleError,
   type CuratedDeckDetails,
 } from "@/core";
 import { requireOperator } from "@/server/session";
-import { NO_TOPIC } from "./labels";
 
 export type DeckFormState = { error: string | null; saved?: boolean };
 
-const MISSING = "Hãy nhập tiêu đề và chọn trình độ.";
+const MISSING = "Hãy chọn chủ đề và trình độ.";
 
 function detailsFrom(formData: FormData): CuratedDeckDetails | null {
-  const title = formData.get("title");
-  const description = formData.get("description") ?? "";
   const level = formData.get("level");
   const topicKey = formData.get("topicKey");
-  if (typeof title !== "string" || typeof description !== "string") return null;
   if (typeof level !== "string" || !level) return null;
-  return {
-    title,
-    description,
-    level,
-    topicKey:
-      typeof topicKey === "string" && topicKey && topicKey !== NO_TOPIC
-        ? topicKey
-        : null,
-  };
+  if (typeof topicKey !== "string" || !topicKey) return null;
+  return { level, topicKey };
 }
 
 function deckErrorMessage(error: unknown): string {
-  if (error instanceof BlankTitleError) return "Hãy nhập tiêu đề bộ từ.";
+  if (error instanceof DeckTopicTakenError) {
+    return "Khoá học đã có bộ từ của chủ đề này ở trình độ này.";
+  }
   if (error instanceof LevelNotOnScaleError) {
     return "Trình độ này không thuộc thang của khoá học.";
   }

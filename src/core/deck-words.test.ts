@@ -15,10 +15,8 @@ async function setup() {
   await test.importDecks(deckFile("hop-hanh", ["agenda", "minutes"]));
   const operator = await test.signInOperator();
   const draft = await operator.createDraftDeck("toeic", {
-    title: "Nháp",
-    description: "",
     level: "550-784",
-    topicKey: null,
+    topicKey: "an-uong",
   });
   /** The terms of the Deck `slug`, in Deck order. */
   const terms = async (slug: string) =>

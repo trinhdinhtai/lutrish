@@ -132,7 +132,7 @@ export type {
 export { CourseHasDecksError, LEVEL_SCALES } from "./course";
 export type { Course, CourseInput, LevelScale } from "./course";
 export { BlankTitleError } from "./content-text";
-export { LevelNotOnScaleError } from "./curated-deck";
+export { DeckTopicTakenError, LevelNotOnScaleError } from "./curated-deck";
 export { WordInDeckError } from "./deck-words";
 export {
   LibraryWordExistsError,
@@ -145,7 +145,6 @@ export type {
   CuratedDeckDetails,
   CuratedDeckFilter,
   CuratedDeckGroup,
-  CuratedDeckGroups,
   CuratedDeckSummary,
   LibraryWord,
   DeckState,

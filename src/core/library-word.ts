@@ -1,9 +1,13 @@
-import { and, asc, eq, ne, sql } from "drizzle-orm";
+import { and, eq, ne, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import { isUniqueViolation } from "./db-errors";
-import type { DeckState, LibraryWord } from "./curated-deck";
+import {
+  decksListingWord,
+  type CuratedDeckSummary,
+  type LibraryWord,
+} from "./curated-deck";
 import {
   normalizeTerm,
   PARTS_OF_SPEECH,
@@ -29,12 +33,7 @@ export const libraryWordFields = {
  */
 export type LibraryWordDetails = {
   word: LibraryWord;
-  decks: {
-    slug: string;
-    title: string;
-    course: { slug: string; title: string };
-    state: DeckState;
-  }[];
+  decks: CuratedDeckSummary[];
   hasCards: boolean;
 };
 
@@ -121,7 +120,8 @@ export async function sameLibraryWord(
 }
 
 /** Library Word actions only an Operator may take. Reached through asOperator. */
-export function libraryWordEditing({ db, clock }: CoreDeps) {
+export function libraryWordEditing(deps: CoreDeps) {
+  const { db, clock } = deps;
   return {
     /**
      * The Library Word with the term `term`, whatever its case and extra
@@ -142,31 +142,10 @@ export function libraryWordEditing({ db, clock }: CoreDeps) {
         .where(eq(schema.word.id, id));
       if (!word) return null;
       const [decks, hasCards] = await Promise.all([
-        db
-          .select({
-            slug: schema.deck.slug,
-            title: schema.deck.title,
-            courseSlug: schema.course.slug,
-            courseTitle: schema.course.title,
-            state: schema.deck.state,
-          })
-          .from(schema.deckWord)
-          .innerJoin(schema.deck, eq(schema.deck.id, schema.deckWord.deckId))
-          .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
-          .where(eq(schema.deckWord.wordId, id))
-          .orderBy(asc(schema.deck.title)),
+        decksListingWord(deps, id),
         db.$count(schema.card, eq(schema.card.wordId, id)),
       ]);
-      return {
-        word,
-        decks: decks.map((d) => ({
-          slug: d.slug!,
-          title: d.title,
-          course: { slug: d.courseSlug, title: d.courseTitle },
-          state: d.state,
-        })),
-        hasCards: hasCards > 0,
-      };
+      return { word, decks, hasCards: hasCards > 0 };
     },
 
     /**

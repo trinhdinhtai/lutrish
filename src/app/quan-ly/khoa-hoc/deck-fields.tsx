@@ -1,6 +1,5 @@
 "use client";
 
-import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
   Select,
@@ -9,16 +8,18 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { Textarea } from "@/components/ui/textarea";
 import { VOCABULARY_TOPICS, type CuratedDeckDetails } from "@/core";
-import { NO_TOPIC } from "./labels";
 
 type Item = { value: string; label: string };
 
+const TOPIC_ITEMS: Item[] = VOCABULARY_TOPICS.map((topic) => ({
+  value: topic.key,
+  label: topic.name,
+}));
+
 /**
- * A Curated Deck's title, level, Vocabulary Topic and description,
- * submitted with their form as `title`, `level`, `topicKey` and
- * `description`. `levels` are the labels of the Course's scale.
+ * A Curated Deck's Vocabulary Topic and level, submitted with their form as
+ * `topicKey` and `level`. `levels` are the labels of the Course's scale.
  */
 export function DeckFields({
   levels,
@@ -31,61 +32,28 @@ export function DeckFields({
   disabled?: boolean;
   onChange?: () => void;
 }) {
-  const topicItems: Item[] = [
-    { value: NO_TOPIC, label: "Không có chủ đề" },
-    ...VOCABULARY_TOPICS.map((topic) => ({ value: topic.key, label: topic.name })),
-  ];
-
   return (
-    <div className="flex flex-col gap-4">
-      <div className="flex flex-col gap-2">
-        <Label htmlFor="deck-title">Tiêu đề</Label>
-        <Input
-          id="deck-title"
-          name="title"
-          required
-          maxLength={100}
-          defaultValue={deck?.title}
-          disabled={disabled}
-          placeholder="Ví dụ: Môi trường và khí hậu"
-          onChange={onChange}
-        />
-      </div>
-      <div className="grid gap-4 sm:grid-cols-2">
-        <Picker
-          id="deck-level"
-          label="Trình độ"
-          name="level"
-          placeholder="Chọn trình độ"
-          items={levels}
-          defaultValue={deck?.level}
-          disabled={disabled}
-          onChange={onChange}
-        />
-        <Picker
-          id="deck-topic"
-          label="Chủ đề"
-          name="topicKey"
-          placeholder="Chọn chủ đề"
-          items={topicItems}
-          defaultValue={deck?.topicKey ?? NO_TOPIC}
-          disabled={disabled}
-          onChange={onChange}
-        />
-      </div>
-      <div className="flex flex-col gap-2">
-        <Label htmlFor="deck-description">Mô tả</Label>
-        <Textarea
-          id="deck-description"
-          name="description"
-          rows={3}
-          maxLength={300}
-          defaultValue={deck?.description}
-          disabled={disabled}
-          placeholder="Một câu cho người học biết bộ từ này dùng vào việc gì."
-          onChange={onChange}
-        />
-      </div>
+    <div className="grid gap-4 sm:grid-cols-2">
+      <Picker
+        id="deck-topic"
+        label="Chủ đề"
+        name="topicKey"
+        placeholder="Chọn chủ đề"
+        items={TOPIC_ITEMS}
+        defaultValue={deck?.topicKey}
+        disabled={disabled}
+        onChange={onChange}
+      />
+      <Picker
+        id="deck-level"
+        label="Trình độ"
+        name="level"
+        placeholder="Chọn trình độ"
+        items={levels}
+        defaultValue={deck?.level}
+        disabled={disabled}
+        onChange={onChange}
+      />
     </div>
   );
 }

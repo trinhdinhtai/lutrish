@@ -154,7 +154,7 @@ describe("Operator editing Curated Decks", () => {
     expect(await operator.listCuratedDecks({ course: "toeic" })).toEqual([
       {
         slug,
-        course: { slug: "toeic", title: "TOEIC" },
+        course: { slug: "toeic", title: "TOEIC", levelScale: "toeic" },
         level: "550-784",
         state: "draft",
         topic: { key: "cong-viec", name: "Công việc" },

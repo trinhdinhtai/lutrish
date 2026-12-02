@@ -11,25 +11,23 @@ const now = new Date("2026-11-30T01:00:00Z");
 
 /**
  * An Operator with the published Decks "hop-hanh" and "email", which share
- * "agenda", and an empty draft Deck "nhap".
+ * "agenda", and an empty draft Deck `draft`.
  */
 async function setup() {
   const test = await createTestCore({ now });
   await test.importDecks(
-    deckFile("hop-hanh", ["agenda", "minutes"], { title: "Họp hành" }),
-    deckFile("email", ["inbox", "agenda"], { title: "Email" }),
+    deckFile("hop-hanh", ["agenda", "minutes"], { topic: "cong-viec" }),
+    deckFile("email", ["inbox", "agenda"], { topic: "truyen-thong" }),
   );
   const operator = await test.signInOperator();
-  await operator.createDraftDeck("toeic", {
-    title: "Nhap",
-    description: "",
+  const draft = await operator.createDraftDeck("toeic", {
     level: "550-784",
-    topicKey: null,
+    topicKey: "an-uong",
   });
   /** The id of the Library Word `term` (a noun). */
   const idOf = async (term: string) =>
     (await operator.findLibraryWord(term, "n"))!.id;
-  return { ...test, operator, idOf };
+  return { ...test, operator, draft, idOf };
 }
 
 describe("Operator editing Library Words", () => {
@@ -48,34 +46,22 @@ describe("Operator editing Library Words", () => {
   });
 
   it("shows a Library Word with the Decks that have it, whatever their state", async () => {
-    const { operator, idOf } = await setup();
+    const { operator, draft, idOf } = await setup();
     const agenda = await idOf("agenda");
-    await operator.addWordToDeck("nhap", agenda);
+    await operator.addWordToDeck(draft, agenda);
 
-    expect(await operator.getLibraryWord(agenda)).toEqual({
+    const details = await operator.getLibraryWord(agenda);
+    expect(details).toMatchObject({
       word: { id: agenda, ...wordInput("agenda") },
-      decks: [
-        {
-          slug: "email",
-          title: "Email",
-          course: { slug: "toeic", title: "TOEIC" },
-          state: "published",
-        },
-        {
-          slug: "hop-hanh",
-          title: "Họp hành",
-          course: { slug: "toeic", title: "TOEIC" },
-          state: "published",
-        },
-        {
-          slug: "nhap",
-          title: "Nhap",
-          course: { slug: "toeic", title: "TOEIC" },
-          state: "draft",
-        },
-      ],
       hasCards: false,
     });
+    expect(
+      details!.decks.map((d) => [d.slug, d.topic.name, d.state]),
+    ).toEqual([
+      [draft, "Ăn uống", "draft"],
+      ["hop-hanh", "Công việc", "published"],
+      ["email", "Truyền thông", "published"],
+    ]);
     expect(await operator.getLibraryWord(crypto.randomUUID())).toBeNull();
   });
 
@@ -134,7 +120,7 @@ describe("Operator editing Library Words", () => {
     );
     expect(await operator.getLibraryWord(agenda)).toMatchObject({
       word: { id: agenda },
-      decks: [{ slug: "email" }, { slug: "hop-hanh" }],
+      decks: [{ slug: "hop-hanh" }, { slug: "email" }],
     });
     expect(await core.reviewHistory(learner.id, agenda)).toHaveLength(1);
   });

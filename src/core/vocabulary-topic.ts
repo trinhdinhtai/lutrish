@@ -1,8 +1,8 @@
 /**
  * The Vocabulary Topics a Curated Deck may have, in the order Learners see
  * them (ADR 0004). The list is fixed: each key is a stable, unaccented slug
- * kept on the Deck, and the name is what people read. A Deck with no Topic
- * is shown under "Chủ đề khác", which is not a Topic.
+ * kept on the Deck, and the name is what people read. Every Curated Deck
+ * has one (ADR 0005).
  */
 export const VOCABULARY_TOPICS = [
   { key: "con-nguoi", name: "Con người & Quan hệ" },

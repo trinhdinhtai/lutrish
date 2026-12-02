@@ -148,6 +148,20 @@
       "when": 1796182651880,
       "tag": "0020_deck_topic_from_title",
       "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1796183131646,
+      "tag": "0021_decks_need_a_topic",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1796183135676,
+      "tag": "0022_topic_only_decks",
+      "breakpoints": true
     }
   ]
 }

@@ -15,7 +15,7 @@ type Props = PageProps<"/hoc/tu-vung/[khoa-hoc]/[bo-tu]">;
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { "khoa-hoc": courseSlug, "bo-tu": deckSlug } = await params;
   const deck = await core.getCuratedDeck(deckSlug);
-  const title = deck?.course.slug === courseSlug ? deck.title : "Bộ từ";
+  const title = deck?.course.slug === courseSlug ? deck.topic.name : "Bộ từ";
   return { title: `${title} · Lutrish` };
 }
 
@@ -57,10 +57,9 @@ async function DeckWords({ params }: { params: Props["params"] }) {
 
       <header className="flex flex-col gap-2">
         <div className="flex flex-wrap items-center gap-2">
-          <h1 className="text-2xl font-semibold tracking-tight">{deck.title}</h1>
+          <h1 className="text-2xl font-semibold tracking-tight">{deck.topic.name}</h1>
           <Badge variant="secondary">{levelLabel(course.levelScale, deck.level)}</Badge>
         </div>
-        <p className="text-muted-foreground">{deck.description}</p>
       </header>
 
       <Progress

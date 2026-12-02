@@ -1,4 +1,5 @@
 import { LEVEL_SCALES, type LevelScale } from "./course";
+import { VOCABULARY_TOPICS, vocabularyTopic } from "./vocabulary-topic";
 
 /** One course file as the Operator writes it. */
 export type CourseFile = {
@@ -14,8 +15,8 @@ export type CuratedDeckFile = {
   course: string;
   /** A label on the level scale of the Deck's Course. */
   level: string;
-  title: string;
-  description: string;
+  /** The key of the Deck's Vocabulary Topic on VOCABULARY_TOPICS. */
+  topic: string;
   words: LibraryWordInput[];
 };
 
@@ -54,7 +55,7 @@ export class CuratedDeckValidationError extends Error {
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const COURSE_FIELDS = ["slug", "title", "levelScale"];
-const DECK_FIELDS = ["slug", "course", "level", "title", "description", "words"];
+const DECK_FIELDS = ["slug", "course", "level", "topic", "words"];
 const WORD_TEXT_FIELDS = [
   "term",
   "meaning",
@@ -149,6 +150,8 @@ export function parseContentFiles(
   }
 
   const deckSources = new Map<string, string>();
+  /** The file of each Course, level and Topic a Deck has, as a key. */
+  const deckTopics = new Map<string, string>();
   for (const { source, content } of files.decks) {
     const problem = problemIn(source);
     if (!isObject(content)) {
@@ -168,8 +171,19 @@ export function parseContentFiles(
         `must be one of ${LEVEL_SCALES[scale].join(", ")} for Course "${content.course}" (got ${JSON.stringify(content.level)})`,
       );
     }
-    for (const field of ["title", "description"]) {
-      if (!isText(content[field])) problem(field, "must be a non-empty string");
+    if (!vocabularyTopic(content.topic as string)) {
+      problem(
+        "topic",
+        `must be one of ${VOCABULARY_TOPICS.map((t) => t.key).join(", ")} (got ${JSON.stringify(content.topic)})`,
+      );
+    } else {
+      const key = JSON.stringify([content.course, content.level, content.topic]);
+      const other = deckTopics.get(key);
+      if (other) {
+        problem("topic", `${other} has a Deck of this Course, level and Topic already`);
+      } else {
+        deckTopics.set(key, source);
+      }
     }
     for (const field of Object.keys(content)) {
       if (!DECK_FIELDS.includes(field)) problem(field, "unknown field");
