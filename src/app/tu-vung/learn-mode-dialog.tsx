@@ -13,7 +13,11 @@ import {
 } from "@/components/ui/dialog";
 
 const option =
-  "group flex items-start gap-3 rounded-xl p-4 ring-1 ring-foreground/10 outline-none transition-colors hover:bg-muted/60 hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50";
+  "group flex items-start gap-3 rounded-xl p-4 outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50";
+
+/** The default way to learn stands out: tinted, with a filled icon. */
+const defaultOption = `${option} bg-primary/5 ring-2 ring-primary/50 hover:bg-primary/10`;
+const otherOption = `${option} ring-1 ring-foreground/10 hover:bg-muted/60 hover:ring-primary/30`;
 
 /**
  * A Curated Deck as something to click: it opens a dialog to choose how to
@@ -43,30 +47,37 @@ export function LearnModeDialog({
         </DialogHeader>
         <ul className="flex flex-col gap-3">
           <li>
-            <Link href={learnHref} className={option}>
-              <GraduationCap aria-hidden className="mt-0.5 size-5 shrink-0 text-primary" />
+            <Link href={learnHref} className={defaultOption}>
+              <span
+                aria-hidden
+                className="grid size-8 shrink-0 place-items-center rounded-lg bg-primary text-primary-foreground"
+              >
+                <GraduationCap className="size-4" />
+              </span>
               <span className="flex flex-1 flex-col gap-1">
-                <span className="font-medium">
-                  Nạp sâu ghi nhớ{" "}
-                  <span className="text-sm font-normal text-muted-foreground">(mặc định)</span>
-                </span>
+                <span className="font-medium">Nạp sâu ghi nhớ</span>
                 <span className="text-sm text-muted-foreground">
                   Học kỹ từng từ qua chép lại, quiz, quiz ngược và viết lại.
                 </span>
               </span>
-              <ChevronRight aria-hidden className="mt-0.5 size-4 shrink-0 text-muted-foreground" />
+              <ChevronRight aria-hidden className="mt-2 size-4 shrink-0 text-muted-foreground" />
             </Link>
           </li>
           <li>
-            <Link href={`${learnHref}?mode=nhanh`} className={option}>
-              <Zap aria-hidden className="mt-0.5 size-5 shrink-0 text-primary" />
+            <Link href={`${learnHref}?mode=nhanh`} className={otherOption}>
+              <span
+                aria-hidden
+                className="grid size-8 shrink-0 place-items-center rounded-lg bg-primary/10 text-primary"
+              >
+                <Zap className="size-4" />
+              </span>
               <span className="flex flex-1 flex-col gap-1">
                 <span className="font-medium">Nạp nhanh với Flashcard</span>
                 <span className="text-sm text-muted-foreground">
                   Chỉ lật thẻ và tự chấm, đi qua nhiều từ nhanh hơn.
                 </span>
               </span>
-              <ChevronRight aria-hidden className="mt-0.5 size-4 shrink-0 text-muted-foreground" />
+              <ChevronRight aria-hidden className="mt-2 size-4 shrink-0 text-muted-foreground" />
             </Link>
           </li>
         </ul>
