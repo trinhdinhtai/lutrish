@@ -153,8 +153,11 @@ export const deck = pgTable("deck", {
   state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
   title: text("title").notNull(),
   description: text("description").notNull(),
-  /** The Topic of a Curated Deck; none until an Operator gives it one. */
-  topicId: uuid("topic_id").references(() => topic.id),
+  /**
+   * The key of the Deck's Vocabulary Topic on VOCABULARY_TOPICS; none until
+   * an Operator gives it one (ADR 0004).
+   */
+  topicKey: text("topic_key"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
 });

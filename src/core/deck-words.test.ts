@@ -18,7 +18,7 @@ async function setup() {
     title: "Nháp",
     description: "",
     level: "550-784",
-    topicId: null,
+    topicKey: null,
   });
   /** The terms of the Deck `slug`, in Deck order. */
   const terms = async (slug: string) =>

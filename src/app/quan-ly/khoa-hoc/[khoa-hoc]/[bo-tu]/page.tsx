@@ -45,10 +45,9 @@ export default function OperatorDeckPage({ params }: Props) {
 async function DeckEditor({ params }: { params: Props["params"] }) {
   const operator = await requireOperator();
   const { "khoa-hoc": courseSlug, "bo-tu": slug } = await params;
-  const [course, deck, topics] = await Promise.all([
+  const [course, deck] = await Promise.all([
     operator.getCourse(courseSlug),
     operator.getCuratedDeckSummary(slug),
-    operator.listTopics(),
   ]);
   if (!course || !deck || deck.course.slug !== course.slug) notFound();
   const words = await operator.deckWords(deck.slug);
@@ -83,13 +82,12 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
           title: deck.title,
           description: deck.description,
           level: deck.level,
-          topicId: deck.topic?.id ?? null,
+          topicKey: deck.topic?.key ?? null,
         }}
         levels={course.levels.map((level) => ({
           value: level,
           label: levelLabel(course.levelScale, level),
         }))}
-        topics={topics}
       />
       <section className="flex flex-col gap-3 border-t border-foreground/10 pt-6">
         <h2 className="text-lg font-semibold tracking-tight">

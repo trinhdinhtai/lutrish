@@ -126,7 +126,7 @@ describe("Operator editing Curated Decks", () => {
     title: "Họp hành & Đàm phán",
     description: "  Từ vựng cho cuộc họp. ",
     level: "550-784",
-    topicId: null,
+    topicKey: null,
   };
 
   async function withCourse() {
@@ -180,7 +180,7 @@ describe("Operator editing Curated Decks", () => {
     );
   });
 
-  it("refuses a Deck with a blank title, a level off its Course's scale or a missing Course", async () => {
+  it("refuses a Deck with a blank title, a level off its Course's scale, a Topic not on the Vocabulary Topic list or a missing Course", async () => {
     const { operator } = await withCourse();
 
     await expect(
@@ -192,36 +192,42 @@ describe("Operator editing Curated Decks", () => {
     await expect(operator.createDraftDeck("toefl", details)).rejects.toThrow(
       'No Course "toefl"',
     );
+    await expect(
+      operator.createDraftDeck("toeic", { ...details, topicKey: "hop-hanh" }),
+    ).rejects.toThrow('No Vocabulary Topic "hop-hanh"');
     expect(await operator.listCuratedDecks()).toEqual([]);
   });
 
-  it("edits a Deck's title, description, level and Topic, keeping its slug", async () => {
+  it("edits a Deck's title, description, level and Vocabulary Topic, keeping its slug", async () => {
     const { core, operator } = await withCourse();
     const slug = await operator.createDraftDeck("toeic", details);
-    const [topic] = await core.listTopics();
 
     await operator.editCuratedDeck(slug, {
       title: "Đàm phán",
       description: "Thương lượng hợp đồng.",
       level: "785-944",
-      topicId: topic.id,
+      topicKey: "cong-viec",
     });
 
-    expect(await operator.getCuratedDeckSummary(slug)).toMatchObject({
+    const summary = {
       slug: "hop-hanh-dam-phan",
       title: "Đàm phán",
       description: "Thương lượng hợp đồng.",
       level: "785-944",
-      topic,
-    });
+      topic: { key: "cong-viec", name: "Công việc" },
+    };
+    expect(await operator.getCuratedDeckSummary(slug)).toMatchObject(summary);
+    await operator.publishCuratedDeck(slug);
+    expect(await core.listCuratedDecks()).toEqual([
+      expect.objectContaining(summary),
+    ]);
   });
 
   it("takes a Topic off a Deck", async () => {
-    const { core, operator } = await withCourse();
-    const [topic] = await core.listTopics();
+    const { operator } = await withCourse();
     const slug = await operator.createDraftDeck("toeic", {
       ...details,
-      topicId: topic.id,
+      topicKey: "cong-viec",
     });
 
     await operator.editCuratedDeck(slug, details);
@@ -231,17 +237,21 @@ describe("Operator editing Curated Decks", () => {
     });
   });
 
-  it("refuses edits with a level off the scale, a missing Topic or a missing Deck", async () => {
-    const { operator } = await withCourse();
+  it("refuses edits with a level off the scale, a Topic not on the vocabulary list or a missing Deck", async () => {
+    const { core, operator } = await withCourse();
     const slug = await operator.createDraftDeck("toeic", details);
-    const missing = "00000000-0000-0000-0000-000000000000";
+    // Translation practice Topics are not Vocabulary Topics.
+    const [passageTopic] = await core.listTopics();
 
     await expect(
       operator.editCuratedDeck(slug, { ...details, level: "6.0-6.5" }),
     ).rejects.toThrow(LevelNotOnScaleError);
     await expect(
-      operator.editCuratedDeck(slug, { ...details, topicId: missing }),
-    ).rejects.toThrow(`No Topic "${missing}"`);
+      operator.editCuratedDeck(slug, { ...details, topicKey: "khac" }),
+    ).rejects.toThrow('No Vocabulary Topic "khac"');
+    await expect(
+      operator.editCuratedDeck(slug, { ...details, topicKey: passageTopic.id }),
+    ).rejects.toThrow(`No Vocabulary Topic "${passageTopic.id}"`);
     await expect(
       operator.editCuratedDeck("no-such-deck", details),
     ).rejects.toThrow('No Curated Deck "no-such-deck"');

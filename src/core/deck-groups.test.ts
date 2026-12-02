@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import type { VocabularyTopicKey } from ".";
 import { createTestCore, deckFile } from "./testing";
 
 const now = new Date("2026-11-30T01:00:00Z");
@@ -14,17 +15,14 @@ async function setup(decks: [string, string][]) {
   );
   const operator = await test.signInOperator();
 
-  /** Gives the Deck `slug` the Topic `name`, created on first use. */
-  async function setTopic(slug: string, name: string) {
-    const topic =
-      (await operator.listTopics()).find((t) => t.name === name) ??
-      (await operator.createTopic(name));
+  /** Gives the Deck `slug` the Vocabulary Topic `key`. */
+  async function setTopic(slug: string, key: VocabularyTopicKey) {
     const deck = (await operator.getCuratedDeckSummary(slug))!;
     await operator.editCuratedDeck(slug, {
       title: deck.title,
       description: deck.description,
       level: deck.level,
-      topicId: topic.id,
+      topicKey: key,
     });
   }
 
@@ -56,23 +54,27 @@ describe("Curated Decks of a Course grouped by Topic", () => {
     });
   });
 
-  it("groups Decks by Topic name, with the Decks that have none last", async () => {
+  it("groups Decks by Topic, in the order of the Vocabulary Topic list, with the Decks that have none last", async () => {
     const { groups, setTopic } = await setup([
       ["hop-hanh", "550-784"],
       ["email", "550-784"],
-      ["an-uong", "120-224"],
+      ["truong-hoc", "120-224"],
       ["du-an", "225-549"],
+      ["tien-bac", "225-549"],
       ["chao-hoi", "120-224"],
     ]);
-    await setTopic("hop-hanh", "Công việc");
-    await setTopic("email", "Công việc");
-    await setTopic("du-an", "Công việc");
-    await setTopic("an-uong", "Ăn uống");
+    await setTopic("hop-hanh", "cong-viec");
+    await setTopic("email", "cong-viec");
+    await setTopic("du-an", "cong-viec");
+    await setTopic("truong-hoc", "giao-duc");
+    await setTopic("tien-bac", "kinh-te");
 
+    // Kinh tế comes before Giáo dục on the list, though not by name.
     expect(await groups()).toEqual({
       byTopic: true,
       groups: [
-        ["Ăn uống", ["an-uong"]],
+        ["Kinh tế & Tiền bạc", ["tien-bac"]],
+        ["Giáo dục", ["truong-hoc"]],
         ["Công việc", ["du-an", "email", "hop-hanh"]],
         [null, ["chao-hoi"]],
       ],
@@ -84,7 +86,7 @@ describe("Curated Decks of a Course grouped by Topic", () => {
       ["hop-hanh", "550-784"],
       ["chao-hoi", "120-224"],
     ]);
-    await setTopic("hop-hanh", "Công việc");
+    await setTopic("hop-hanh", "cong-viec");
 
     expect(await groups("120-224")).toEqual({
       byTopic: true,
@@ -98,7 +100,7 @@ describe("Curated Decks of a Course grouped by Topic", () => {
       ["hop-hanh", "550-784"],
       ["chao-hoi", "120-224"],
     ]);
-    await setTopic("hop-hanh", "Công việc");
+    await setTopic("hop-hanh", "cong-viec");
     await operator.hideCuratedDeck("hop-hanh");
 
     expect(await groups()).toEqual({

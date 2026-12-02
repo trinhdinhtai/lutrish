@@ -30,10 +30,7 @@ export default function NewDeckPage({ params }: Props) {
 async function NewDeck({ params }: { params: Props["params"] }) {
   const operator = await requireOperator();
   const { "khoa-hoc": courseSlug } = await params;
-  const [course, topics] = await Promise.all([
-    operator.getCourse(courseSlug),
-    operator.listTopics(),
-  ]);
+  const course = await operator.getCourse(courseSlug);
   if (!course) notFound();
 
   return (
@@ -54,7 +51,6 @@ async function NewDeck({ params }: { params: Props["params"] }) {
           value: level,
           label: levelLabel(course.levelScale, level),
         }))}
-        topics={topics}
       />
     </OperatorShell>
   );

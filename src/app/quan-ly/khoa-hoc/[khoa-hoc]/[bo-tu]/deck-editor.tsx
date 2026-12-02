@@ -14,7 +14,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
-import type { CuratedDeckDetails, DeckState, Topic } from "@/core";
+import type { CuratedDeckDetails, DeckState } from "@/core";
 import {
   deleteDraftDeckAction,
   editDeckAction,
@@ -31,12 +31,10 @@ export function EditDeckForm({
   slug,
   deck,
   levels,
-  topics,
 }: {
   slug: string;
   deck: CuratedDeckDetails;
   levels: { value: string; label: string }[];
-  topics: Topic[];
 }) {
   const [dirty, setDirty] = useState(false);
   const [state, formAction, pending] = useActionState(
@@ -52,7 +50,6 @@ export function EditDeckForm({
     <form action={formAction} className="flex flex-col gap-4">
       <DeckFields
         levels={levels}
-        topics={topics}
         deck={deck}
         disabled={pending}
         onChange={() => setDirty(true)}
