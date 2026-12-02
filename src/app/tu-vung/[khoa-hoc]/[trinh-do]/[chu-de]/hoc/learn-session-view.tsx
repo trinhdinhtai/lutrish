@@ -36,6 +36,7 @@ import {
   type Step,
 } from "@/lib/lesson";
 import { Ipa } from "@/app/ipa";
+import { WordAudioButton } from "@/components/word-audio-button";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
 
@@ -481,15 +482,19 @@ function Message({
 
 /** The Word as the front of its Card shows it. */
 function WordFace({ word }: { word: LibraryWord }) {
+  const accent = use(AccentContext);
   return (
     <div className="flex flex-col items-center gap-3">
       <Badge variant="secondary">{partOfSpeechLabel(word.partOfSpeech)}</Badge>
       <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words sm:text-5xl">
         {word.term}
       </h1>
-      <p className="text-lg text-muted-foreground">
-        <Ipa word={word} accent={use(AccentContext)} />
-      </p>
+      <div className="flex items-center gap-1">
+        <p className="text-lg text-muted-foreground">
+          <Ipa word={word} accent={accent} />
+        </p>
+        <WordAudioButton word={word} accent={accent} />
+      </div>
     </div>
   );
 }

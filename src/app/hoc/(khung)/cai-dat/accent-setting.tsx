@@ -5,7 +5,7 @@ import type { Accent } from "@/core";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { setAccentAction } from "./actions";
 
-/** Chooses Anh-Anh or Anh-Mỹ IPA, saved as soon as it is picked. */
+/** Chooses Anh-Anh or Anh-Mỹ IPA and audio, saved as soon as it is picked. */
 export function AccentSetting({ accent }: { accent: Accent }) {
   const [shown, setShown] = useOptimistic(accent);
   const [, startTransition] = useTransition();

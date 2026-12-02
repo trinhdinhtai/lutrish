@@ -30,7 +30,7 @@ async function Settings() {
           Giọng đọc
         </h2>
         <p className="text-sm text-muted-foreground">
-          Phiên âm hiện trên thẻ từ khi học và ôn tập.
+          Phiên âm và âm thanh trên thẻ từ khi học và ôn tập.
         </p>
       </div>
       <AccentSetting accent={learner.accent} />
