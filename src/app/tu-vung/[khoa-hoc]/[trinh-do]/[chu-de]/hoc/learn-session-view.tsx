@@ -50,7 +50,7 @@ const MODES: Record<LessonMode, { name: string; rounds: readonly Round[] }> = {
 export function LearnSessionView({
   mode,
   deckName,
-  deckHref,
+  backHref,
   words,
   pool,
   newWordsLeftToday,
@@ -58,7 +58,8 @@ export function LearnSessionView({
 }: {
   mode: LessonMode;
   deckName: string;
-  deckHref: string;
+  /** The level page the Deck is on, to leave the session for. */
+  backHref: string;
   /** The Words still to sort, in Deck order. */
   words: LibraryWord[];
   /** Every Word of the Deck, for the wrong options in a Quiz. */
@@ -139,7 +140,7 @@ export function LearnSessionView({
   const header = (
     <header className="flex items-center justify-between gap-4">
       <Link
-        href={deckHref}
+        href={backHref}
         aria-label="Thoát học từ mới"
         className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2" })}
       >
@@ -204,14 +205,14 @@ export function LearnSessionView({
               </Button>
             )}
             <Link
-              href={deckHref}
+              href={backHref}
               className={buttonVariants({
                 variant: canLearnMore ? "outline" : "default",
                 size: "lg",
                 className: "h-11 px-6",
               })}
             >
-              Về bộ từ
+              Về các chủ đề
             </Link>
           </div>
         </section>
@@ -293,8 +294,8 @@ export function LearnSessionView({
           <p className="max-w-xs text-muted-foreground">
             Không còn từ nào trong bộ này để học mới.
           </p>
-          <Link href={deckHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
-            Về bộ từ
+          <Link href={backHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
+            Về các chủ đề
           </Link>
         </section>
       )}

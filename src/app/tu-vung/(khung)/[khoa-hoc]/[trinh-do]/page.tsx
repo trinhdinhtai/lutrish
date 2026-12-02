@@ -8,7 +8,8 @@ import { Progress, ProgressLabel } from "@/components/ui/progress";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { deckPath, levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
+import { learnPath, levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
+import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
 import { TOPIC_ICONS } from "../../topic-icons";
 import { TopicsSkeleton } from "@/components/loading";
 
@@ -76,7 +77,7 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           <p className="text-muted-foreground">
             <span className="tabular-nums">{decks.length}</span> chủ đề,{" "}
             <span className="tabular-nums">{wordCount}</span> từ. Chọn một chủ đề
-            để xem và học các từ trong đó.
+            để học từ mới.
           </p>
         </div>
         <Progress
@@ -102,7 +103,10 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   );
 }
 
-/** A Vocabulary Topic's Deck, with how much of it the Learner has learned. */
+/**
+ * A Vocabulary Topic's Deck, with how much of it the Learner has learned;
+ * clicking it opens the choice of how to learn it.
+ */
 function TopicCard({
   deck,
   learned,
@@ -115,9 +119,10 @@ function TopicCard({
   const share = deck.wordCount > 0 ? learned / deck.wordCount : 0;
 
   return (
-    <Link
-      href={deckPath(deck)}
-      className="group flex h-full flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
+    <LearnModeDialog
+      topicName={deck.topic.name}
+      learnHref={learnPath(deck)}
+      className="group flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       <span className="flex items-start gap-3">
         <span
@@ -157,6 +162,6 @@ function TopicCard({
           </span>
         )}
       </span>
-    </Link>
+    </LearnModeDialog>
   );
 }

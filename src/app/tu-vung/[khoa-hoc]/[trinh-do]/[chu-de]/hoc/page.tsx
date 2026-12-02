@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { OVERLOAD_DUE_COUNT } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { deckPath } from "@/app/tu-vung-labels";
+import { bandPath } from "@/app/tu-vung-labels";
 import { deckAt } from "@/app/tu-vung/deck-at";
 import { PageSkeleton } from "@/components/loading";
 import { LearnSessionView, type LessonMode } from "./learn-session-view";
@@ -52,7 +52,7 @@ async function Learn({
       key={mode}
       mode={mode}
       deckName={deck.topic.name}
-      deckHref={deckPath(deck)}
+      backHref={bandPath(deck.course.slug, deck.level)}
       words={session.words}
       pool={deck.words}
       newWordsLeftToday={session.newWordsLeftToday}
