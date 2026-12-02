@@ -41,7 +41,7 @@ import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
 
 const ROUND_NAMES: Record<Round, string> = {
-  copy: "Chép lại",
+  intro: "Làm quen",
   choice: "Quiz",
   reverse: "Quiz ngược",
   write: "Viết lại",
@@ -50,7 +50,7 @@ const ROUND_NAMES: Record<Round, string> = {
 
 /** What each round asks the Learner to do, above its question. */
 const ROUND_PROMPTS: Record<Round, string> = {
-  copy: "Gõ lại từ này để làm quen",
+  intro: "Nghe và làm quen với từ mới",
   choice: "Chọn nghĩa đúng của từ",
   reverse: "Chọn từ đúng với nghĩa",
   write: "Gõ từ có nghĩa này",
@@ -481,7 +481,7 @@ function Message({
 }
 
 /** The Word as the front of its Card shows it. */
-function WordFace({ word }: { word: LibraryWord }) {
+function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPlay?: boolean }) {
   const accent = use(AccentContext);
   return (
     <div className="flex flex-col items-center gap-3">
@@ -493,7 +493,7 @@ function WordFace({ word }: { word: LibraryWord }) {
         <p className="text-lg text-muted-foreground">
           <Ipa word={word} accent={accent} />
         </p>
-        <WordAudioButton word={word} accent={accent} />
+        <WordAudioButton word={word} accent={accent} autoPlay={autoPlay} />
       </div>
     </div>
   );
@@ -530,7 +530,7 @@ function LessonStep({
   return (
     <div className="flex flex-1 flex-col gap-4">
       <p className="text-sm font-medium text-muted-foreground">{ROUND_PROMPTS[step.round]}</p>
-      {step.round === "copy" && <CopyStep {...props} />}
+      {step.round === "intro" && <IntroStep {...props} />}
       {step.round === "choice" && <QuizStep {...props} words={words} reverse={false} />}
       {step.round === "reverse" && <QuizStep {...props} words={words} reverse />}
       {step.round === "write" && <WriteStep {...props} />}
@@ -617,21 +617,17 @@ function TermForm({
   );
 }
 
-/** Chép lại: type the Word shown, to get familiar. Not scored. */
-function CopyStep({ word, pending, onAnswer }: StepProps) {
-  const [wrong, setWrong] = useState(false);
+/** Làm quen: the whole Card, heard as it shows, then on. Not scored. */
+function IntroStep({ word, pending, onAnswer }: StepProps) {
   return (
     <>
       <section className={cn(card, "flex-1")}>
-        <WordFace word={word} />
+        <WordFace word={word} autoPlay />
         <WordBack word={word} />
       </section>
-      {wrong && <Feedback correct={false}>Chưa khớp. Hãy gõ đúng từ đang hiện.</Feedback>}
-      <TermForm
-        label="Gõ lại từ đang hiện"
-        disabled={pending}
-        onSubmit={(typed) => (matchesTerm(typed, word.term) ? onAnswer(true) : setWrong(true))}
-      />
+      <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(true)}>
+        Tiếp tục
+      </Button>
     </>
   );
 }

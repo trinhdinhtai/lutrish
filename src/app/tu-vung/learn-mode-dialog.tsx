@@ -57,7 +57,7 @@ export function LearnModeDialog({
               <span className="flex flex-1 flex-col gap-1">
                 <span className="font-medium">Nạp sâu ghi nhớ</span>
                 <span className="text-sm text-muted-foreground">
-                  Học kỹ từng từ qua chép lại, quiz, quiz ngược và viết lại.
+                  Học kỹ từng từ qua làm quen, quiz, quiz ngược và viết lại.
                 </span>
               </span>
               <ChevronRight aria-hidden className="mt-2 size-4 shrink-0 text-muted-foreground" />

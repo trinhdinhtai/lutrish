@@ -1,6 +1,7 @@
 "use client";
 
 import { Volume2Icon } from "lucide-react";
+import { useEffect } from "react";
 import type { Accent } from "@/core";
 import { Button } from "@/components/ui/button";
 
@@ -21,17 +22,23 @@ function play(url: string) {
 }
 
 /**
- * Plays a Word's term in the accent the Learner chose in Cài đặt. Shows
- * nothing while the Word has no audio in that accent.
+ * Plays a Word's term in the accent the Learner chose in Cài đặt, and with
+ * `autoPlay` also as soon as it shows. Shows nothing while the Word has no
+ * audio in that accent.
  */
 export function WordAudioButton({
   word,
   accent,
+  autoPlay = false,
 }: {
   word: { audioUk: string | null; audioUs: string | null };
   accent: Accent;
+  autoPlay?: boolean;
 }) {
   const url = accent === "uk" ? word.audioUk : word.audioUs;
+  useEffect(() => {
+    if (autoPlay && url) play(url);
+  }, [autoPlay, url]);
   if (!url) return null;
   return (
     <Button
