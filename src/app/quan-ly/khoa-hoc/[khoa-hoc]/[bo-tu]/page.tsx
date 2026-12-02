@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { requireOperator } from "@/server/session";
-import { levelLabel } from "@/app/hoc/tu-vung/labels";
+import { deckPath, levelLabel } from "@/app/tu-vung-labels";
 import { OperatorShell } from "../../../operator-shell";
 import { DECK_STATE_LABELS } from "../../labels";
 import {
@@ -14,6 +14,7 @@ import {
   EditDeckForm,
 } from "./deck-editor";
 import { AddWordForm, DeckWordList } from "./deck-words";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Bộ từ · Lutrish",
@@ -33,7 +34,7 @@ export default function OperatorDeckPage({ params }: Props) {
     <Suspense
       fallback={
         <OperatorShell>
-          <p className="text-muted-foreground">Đang tải…</p>
+          <PageSkeleton />
         </OperatorShell>
       }
     >
@@ -72,7 +73,7 @@ async function DeckEditor({ params }: { params: Props["params"] }) {
           <span>{STATE_NOTES[deck.state]}</span>
           {deck.state === "published" && (
             <Link
-              href={`/hoc/tu-vung/${course.slug}/${deck.slug}`}
+              href={deckPath(deck)}
               className="inline-flex items-center gap-1 underline-offset-4 hover:text-foreground hover:underline"
             >
               Xem như người học

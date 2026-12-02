@@ -7,6 +7,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { directionFromSlug, directionSlug, sourceLang } from "@/app/hoc/luyen-dich/labels";
 import { PracticeFilters } from "./practice-filters";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Luyện dịch theo bài · Lutrish" };
 
@@ -23,7 +24,7 @@ export default function PassagesToTranslatePage({
           Chọn một bài đọc và dịch lần lượt từng câu.
         </p>
       </header>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <PassageList searchParams={searchParams} />
       </Suspense>
     </div>

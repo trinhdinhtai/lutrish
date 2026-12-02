@@ -1,0 +1,120 @@
+import type { ReactNode } from "react";
+import { Skeleton } from "@/components/ui/skeleton";
+
+/**
+ * Placeholders shown while a page's content loads, shaped like what comes.
+ * Screen readers hear "Đang tải…" once; globals.css keeps the shapes still
+ * for people who ask for reduced motion.
+ */
+function Loading({ children }: { children: ReactNode }) {
+  return (
+    <div role="status" className="flex w-full flex-col gap-6">
+      <span className="sr-only">Đang tải…</span>
+      <div aria-hidden className="contents">
+        {children}
+      </div>
+    </div>
+  );
+}
+
+/** A page heading and the line under it. */
+function HeadingSkeleton() {
+  return (
+    <div className="flex flex-col gap-3">
+      <Skeleton className="h-7 w-56 max-w-full" />
+      <Skeleton className="h-4 w-80 max-w-full" />
+    </div>
+  );
+}
+
+const GRID = "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4";
+
+/** Any page: a heading and a list. */
+export function PageSkeleton() {
+  return (
+    <Loading>
+      <HeadingSkeleton />
+      <div className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
+        {Array.from({ length: 4 }, (_, i) => (
+          <div key={i} className="flex items-center gap-4 px-5 py-4">
+            <div className="flex flex-1 flex-col gap-2">
+              <Skeleton className="h-4 w-2/5" />
+              <Skeleton className="h-3 w-3/5" />
+            </div>
+            <Skeleton className="h-4 w-12" />
+          </div>
+        ))}
+      </div>
+    </Loading>
+  );
+}
+
+/** Courses, each with a card for each of its levels. */
+export function BandsSkeleton() {
+  return (
+    <Loading>
+      <div className="flex flex-col gap-3">
+        <Skeleton className="h-6 w-32" />
+        <div className={GRID}>
+          {Array.from({ length: 5 }, (_, i) => (
+            <div
+              key={i}
+              className="flex flex-col gap-2 rounded-2xl bg-card px-5 py-4 ring-1 ring-foreground/10"
+            >
+              <Skeleton className="h-5 w-40 max-w-full" />
+              <Skeleton className="h-4 w-28" />
+            </div>
+          ))}
+        </div>
+      </div>
+    </Loading>
+  );
+}
+
+/** A level of a Course: its heading, progress and Topic cards. */
+export function TopicsSkeleton() {
+  return (
+    <Loading>
+      <div className="flex flex-col gap-4">
+        <HeadingSkeleton />
+        <Skeleton className="h-2 w-full max-w-md" />
+      </div>
+      <div className={GRID}>
+        {Array.from({ length: 8 }, (_, i) => (
+          <div
+            key={i}
+            className="flex flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10"
+          >
+            <div className="flex items-start gap-3">
+              <Skeleton className="size-10 rounded-xl" />
+              <div className="flex flex-1 flex-col gap-2 pt-0.5">
+                <Skeleton className="h-4 w-3/4" />
+                <Skeleton className="h-3 w-12" />
+              </div>
+            </div>
+            <Skeleton className="h-1.5 w-full rounded-full" />
+          </div>
+        ))}
+      </div>
+    </Loading>
+  );
+}
+
+/** A Deck: its heading, progress and Words. */
+export function WordsSkeleton() {
+  return (
+    <Loading>
+      <HeadingSkeleton />
+      <Skeleton className="h-2 w-full" />
+      <div className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
+        {Array.from({ length: 6 }, (_, i) => (
+          <div key={i} className="flex flex-col gap-2 px-5 py-4">
+            <Skeleton className="h-4 w-32" />
+            <Skeleton className="h-3 w-48" />
+            <Skeleton className="h-4 w-2/3" />
+          </div>
+        ))}
+      </div>
+    </Loading>
+  );
+}

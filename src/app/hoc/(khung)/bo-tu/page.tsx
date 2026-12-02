@@ -11,13 +11,14 @@ import {
 } from "@/components/ui/card";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { deckLabel } from "@/app/hoc/tu-vung/labels";
+import { deckLabel } from "@/app/tu-vung-labels";
 import type { EnrollmentSummary } from "@/core";
 import {
   enrollAction,
   pauseEnrollmentAction,
   resumeEnrollmentAction,
 } from "./actions";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
@@ -30,7 +31,7 @@ export default function DecksPage() {
           Các bộ từ Lutrish biên soạn theo từng khoá học, kèm nghĩa tiếng Việt, phiên âm và câu ví dụ.
         </p>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <DeckList />
       </Suspense>
     </div>

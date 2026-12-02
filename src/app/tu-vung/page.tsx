@@ -1,0 +1,43 @@
+import type { Metadata } from "next";
+import { Suspense } from "react";
+import { core } from "@/server/core";
+import { requireLearner } from "@/server/session";
+import { CourseBands, bandsOf } from "./course-bands";
+import { BandsSkeleton } from "@/components/loading";
+
+export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
+
+export default function VocabularyPage() {
+  return (
+    <div className="flex w-full flex-col gap-8">
+      <header className="flex flex-col gap-2">
+        <h1 className="text-2xl font-semibold tracking-tight">Từ vựng</h1>
+        <p className="text-muted-foreground">
+          Chọn khoá học và trình độ theo mục tiêu của bạn, rồi mở một chủ đề để
+          xem các từ trong đó.
+        </p>
+      </header>
+      <Suspense fallback={<BandsSkeleton />}>
+        <CourseList />
+      </Suspense>
+    </div>
+  );
+}
+
+/** Every Course with published Decks, each with its levels. */
+async function CourseList() {
+  await requireLearner();
+  const [courses, decks] = await Promise.all([
+    core.listCourses(),
+    core.listCuratedDecks(),
+  ]);
+  // A Course shows once it has a published Deck.
+  const open = courses.filter((course) => bandsOf(course, decks).length > 0);
+
+  if (open.length === 0) {
+    return <p className="text-muted-foreground">Chưa có khoá học nào.</p>;
+  }
+  return open.map((course) => (
+    <CourseBands key={course.slug} course={course} decks={decks} />
+  ));
+}

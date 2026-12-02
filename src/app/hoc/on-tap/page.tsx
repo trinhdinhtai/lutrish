@@ -7,13 +7,14 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { ReviewCard } from "./review-card";
 import { UndoButton } from "./undo-button";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Ôn tập · Lutrish" };
 
 export default function ReviewPage() {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6">
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <Review />
       </Suspense>
     </main>

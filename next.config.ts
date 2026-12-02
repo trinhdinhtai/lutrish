@@ -13,6 +13,17 @@ const nextConfig: NextConfig = {
       { source: "/learn/progress", destination: "/hoc/tien-do", permanent: true },
       { source: "/learn", destination: "/hoc", permanent: true },
       { source: "/admin", destination: "/quan-ly", permanent: true },
+      // Từ vựng moved out of /hoc. Old Deck pages, named by the Deck's slug,
+      // are sent on by src/app/hoc/(khung)/tu-vung/[khoa-hoc]/[bo-tu].
+      { source: "/hoc/tu-vung", destination: "/tu-vung", permanent: true },
+      // A Course filtered to one level is now that level's page.
+      {
+        source: "/hoc/tu-vung/:course",
+        has: [{ type: "query", key: "trinh-do", value: "(?<level>.+)" }],
+        destination: "/tu-vung/:course/:level",
+        permanent: true,
+      },
+      { source: "/hoc/tu-vung/:course", destination: "/tu-vung/:course", permanent: true },
     ];
   },
   turbopack: {

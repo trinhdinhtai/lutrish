@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import type { Progress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Tiến độ · Lutrish" };
 
@@ -10,7 +11,7 @@ export default function ProgressPage() {
   return (
     <div className="flex w-full max-w-3xl flex-col gap-8">
       <h1 className="text-2xl font-semibold tracking-tight">Tiến độ</h1>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <ProgressReport />
       </Suspense>
     </div>

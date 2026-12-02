@@ -17,6 +17,7 @@ import {
 } from "../../labels";
 import { RedoButton } from "./redo-button";
 import { TranslationForm } from "./translation-form";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Luyện dịch · Lutrish" };
 
@@ -25,7 +26,7 @@ export default function PassagePracticePage(
 ) {
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 pt-4 pb-6 sm:px-6">
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <Practice {...props} />
       </Suspense>
     </main>

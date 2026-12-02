@@ -13,7 +13,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
-import { deckLabel } from "@/app/hoc/tu-vung/labels";
+import { deckLabel } from "@/app/tu-vung-labels";
 import type {
   DailyReview,
   EnrollmentSummary,
@@ -21,6 +21,7 @@ import type {
 } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = { title: "Hôm nay · Lutrish" };
 
@@ -29,7 +30,7 @@ const panel = "rounded-2xl bg-card ring-1 ring-foreground/10";
 
 export default function TodayPage() {
   return (
-    <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+    <Suspense fallback={<PageSkeleton />}>
       <Today />
     </Suspense>
   );
@@ -328,7 +329,7 @@ function Vocabulary() {
         Từ vựng
       </h2>
       <Link
-        href="/hoc/tu-vung"
+        href="/tu-vung"
         className={`${panel} flex items-center gap-4 px-5 py-4 outline-none transition-colors hover:bg-muted/60 focus-visible:ring-3 focus-visible:ring-ring/50`}
       >
         <Library aria-hidden className="size-5 shrink-0 text-primary" />

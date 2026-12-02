@@ -129,3 +129,10 @@
     @apply font-sans;
   }
 }
+
+/* Loading placeholders stay still for people who ask for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="skeleton"] {
+    animation: none;
+  }
+}

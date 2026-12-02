@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { requireOperator } from "@/server/session";
-import { levelLabel } from "@/app/hoc/tu-vung/labels";
+import { levelLabel } from "@/app/tu-vung-labels";
 import { OperatorShell } from "../../../operator-shell";
 import { CreateDeckForm } from "./create-deck-form";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Thêm bộ từ · Lutrish",
@@ -18,7 +19,7 @@ export default function NewDeckPage({ params }: Props) {
     <Suspense
       fallback={
         <OperatorShell>
-          <p className="text-muted-foreground">Đang tải…</p>
+          <PageSkeleton />
         </OperatorShell>
       }
     >

@@ -15,6 +15,7 @@ import {
   STATE_LABELS,
 } from "./labels";
 import { PassageFilters } from "./passage-filters";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Bài đọc · Lutrish",
@@ -52,7 +53,7 @@ export default function PassagesPage({
           </Link>
         </div>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <PassageList searchParams={searchParams} />
       </Suspense>
     </OperatorShell>

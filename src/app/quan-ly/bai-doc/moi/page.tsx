@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { CreatePassageForm } from "./create-passage-form";
+import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
   title: "Thêm bài đọc · Lutrish",
@@ -18,7 +19,7 @@ export default function NewPassagePage() {
           Bài đọc mới là bản nháp: người học chưa thấy cho đến khi bạn đăng.
         </p>
       </section>
-      <Suspense fallback={<p className="text-muted-foreground">Đang tải…</p>}>
+      <Suspense fallback={<PageSkeleton />}>
         <NewPassageForm />
       </Suspense>
     </OperatorShell>
