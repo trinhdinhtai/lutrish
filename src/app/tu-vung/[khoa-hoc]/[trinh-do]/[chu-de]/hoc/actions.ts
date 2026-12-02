@@ -18,7 +18,7 @@ export async function markWordKnownAction(wordId: string) {
   await core.markWordKnown(learner.id, wordId);
 }
 
-/** Bỏ qua. */
+/** Để sau: puts the Word at the end of the Learner's Learn Sessions. */
 export async function skipWordAction(wordId: string) {
   checkWordId(wordId);
   const { learner } = await requireLearner();

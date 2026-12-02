@@ -74,7 +74,8 @@ const card =
 
 /**
  * A Learn Session: the Learner sorts the Deck's Words into Học, Biết rồi
- * and Bỏ qua; once LESSON_SIZE Words are picked for Học, a lesson on them
+ * and Để sau, which puts a Word at the end of the queue; once LESSON_SIZE
+ * Words are picked for Học, a lesson on them
  * starts in the chosen mode, and its end makes them Cards.
  */
 export function LearnSessionView({
@@ -91,7 +92,7 @@ export function LearnSessionView({
   deckName: string;
   /** The level page the Deck is on, to leave the session for. */
   backHref: string;
-  /** The Words still to sort, in Deck order. */
+  /** The Words still to sort: unsorted ones in Deck order, then those put off. */
   words: LibraryWord[];
   /** Every Word of the Deck, for the wrong options in a Quiz. */
   pool: LibraryWord[];
@@ -100,7 +101,8 @@ export function LearnSessionView({
   overloaded: boolean;
   accent: Accent;
 }) {
-  const [index, setIndex] = useState(0);
+  /** The Words still to sort this visit; the first is shown. */
+  const [queue, setQueue] = useState(words);
   const [picked, setPicked] = useState<LibraryWord[]>([]);
   const [leftToday, setLeftToday] = useState(newWordsLeftToday);
   const [lesson, setLesson] = useState<Lesson | null>(null);
@@ -111,7 +113,7 @@ export function LearnSessionView({
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
 
-  const word = index < words.length ? words[index] : undefined;
+  const word = queue[0] as LibraryWord | undefined;
   const canPick = picked.length < leftToday;
 
   function start(lessonWords: LibraryWord[]) {
@@ -121,19 +123,27 @@ export function LearnSessionView({
   function pick() {
     if (!word || !canPick || pending) return;
     const next = [...picked, word];
-    setIndex(index + 1);
+    setQueue((q) => q.slice(1));
     if (next.length >= LESSON_SIZE) start(next);
     else setPicked(next);
   }
 
-  /** Saves the Learner's Bỏ qua or Biết rồi for the Word, then moves on. */
-  function saveChoice(action: (wordId: string) => Promise<void>) {
+  /**
+   * Saves the Learner's Để sau or Biết rồi for the Word, then moves on; a
+   * Word put off goes to the end of the queue.
+   */
+  function saveChoice(choice: "later" | "known") {
     if (!word || pending) return;
     setError(null);
     startTransition(async () => {
       try {
-        await action(word.id);
-        setIndex((i) => i + 1);
+        if (choice === "later") {
+          await skipWordAction(word.id);
+          setQueue(([first, ...rest]) => [...rest, first]);
+        } else {
+          await markWordKnownAction(word.id);
+          setQueue((q) => q.slice(1));
+        }
       } catch {
         setError("Chưa lưu được lựa chọn của bạn. Hãy thử lại.");
       }
@@ -208,7 +218,7 @@ export function LearnSessionView({
   }
 
   if (finished) {
-    const canLearnMore = index < words.length && leftToday > 0;
+    const canLearnMore = queue.length > 0 && leftToday > 0;
     const missed = finished.filter((r) => r.missed).length;
     return frame(
       null,
@@ -276,7 +286,7 @@ export function LearnSessionView({
         <Message
           icon={<CircleCheck />}
           title="Không còn từ mới"
-          description="Bạn đã phân loại mọi từ của bộ này. Hãy chọn một chủ đề khác."
+          description="Bạn đã học mọi từ của bộ này. Hãy chọn một chủ đề khác."
         >
           <Link href={backHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
             Về các chủ đề
@@ -287,7 +297,7 @@ export function LearnSessionView({
   }
 
   return frame(
-    <PickProgress picked={picked.length} left={words.length - index} />,
+    <PickProgress picked={picked.length} left={queue.length} />,
     <>
       {overloaded && (
         <Alert>
@@ -317,7 +327,7 @@ export function LearnSessionView({
 
       {!canPick && (
         <p className="text-sm text-muted-foreground">
-          Hôm nay bạn đã chọn đủ số từ mới tối đa. Bạn vẫn có thể chọn Biết rồi hoặc Bỏ qua.
+          Hôm nay bạn đã chọn đủ số từ mới tối đa. Bạn vẫn có thể chọn Biết rồi hoặc Để sau.
         </p>
       )}
 
@@ -327,16 +337,16 @@ export function LearnSessionView({
             variant="ghost"
             className="h-14 text-base text-muted-foreground"
             disabled={pending}
-            onClick={() => saveChoice(skipWordAction)}
+            onClick={() => saveChoice("later")}
           >
             <SkipForward aria-hidden />
-            Bỏ qua
+            Để sau
           </Button>
           <Button
             variant="outline"
             className="h-14 text-base"
             disabled={pending}
-            onClick={() => saveChoice(markWordKnownAction)}
+            onClick={() => saveChoice("known")}
           >
             <Check aria-hidden />
             Biết rồi

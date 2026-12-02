@@ -151,7 +151,7 @@ describe("Learn Session", () => {
       await learn(test, 1);
     });
 
-    it("does not count Biết rồi or Bỏ qua", async () => {
+    it("does not count Biết rồi or Để sau", async () => {
       const test = await setup([deck("nhieu", terms(10))]);
       const { core, learner } = test;
       const { words } = (await core.learnSession(learner.id, "nhieu"))!;
