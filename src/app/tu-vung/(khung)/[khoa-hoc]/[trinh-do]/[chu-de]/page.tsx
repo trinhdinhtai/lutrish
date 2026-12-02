@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { cache, Suspense } from "react";
-import { ChevronLeft, CircleCheck } from "lucide-react";
+import { Suspense } from "react";
+import { ChevronLeft, CircleCheck, GraduationCap } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
@@ -10,27 +10,14 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import {
   bandPath,
+  learnPath,
   levelLabel,
-  levelOfSlug,
   partOfSpeechLabel,
 } from "@/app/tu-vung-labels";
+import { deckAt } from "@/app/tu-vung/deck-at";
 import { WordsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]">;
-
-/**
- * The published Curated Deck a Deck page's path names, with its Course.
- * Cached for the request, so the page and its metadata look it up once.
- */
-const deckAt = cache(async (courseSlug: string, levelParam: string, topicKey: string) => {
-  const course = await core.getCourse(courseSlug);
-  const level = course && levelOfSlug(course.levels, levelParam);
-  if (!course || !level) return null;
-  const decks = await core.listCuratedDecks({ course: course.slug, level });
-  const summary = decks.find((d) => d.topic.key === topicKey);
-  const deck = summary && (await core.getCuratedDeck(summary.slug));
-  return deck ? { course, deck } : null;
-});
 
 async function deckOf(params: Props["params"]) {
   const { "khoa-hoc": course, "trinh-do": level, "chu-de": topic } = await params;
@@ -75,11 +62,20 @@ async function DeckWords({ params }: { params: Props["params"] }) {
         {course.title} · {levelLabel(course.levelScale, deck.level)}
       </Link>
 
-      <header className="flex flex-col gap-2">
+      <header className="flex flex-col gap-4">
         <div className="flex flex-wrap items-center gap-2">
           <h1 className="text-2xl font-semibold tracking-tight">{deck.topic.name}</h1>
           <Badge variant="secondary">{levelLabel(course.levelScale, deck.level)}</Badge>
         </div>
+        {learned.size < total && (
+          <Link
+            href={learnPath(deck)}
+            className={buttonVariants({ size: "lg", className: "h-11 self-start px-6" })}
+          >
+            <GraduationCap aria-hidden />
+            Học từ mới
+          </Link>
+        )}
       </header>
 
       <Progress
