@@ -23,8 +23,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 /**
- * A Learn Session on a Curated Deck, full screen like Ôn tập: Nạp sâu ghi
- * nhớ, or Nạp nhanh với Flashcard with ?mode=nhanh.
+ * A Learn Session on a Curated Deck, full screen like Ôn tập: Ghi nhớ sâu,
+ * or Học nhanh với Flashcard with ?mode=nhanh.
  */
 export default function LearnPage({ params, searchParams }: Props) {
   return (

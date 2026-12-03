@@ -24,7 +24,7 @@ function play(
   return { steps, lesson };
 }
 
-describe("Nạp sâu lesson", () => {
+describe("Ghi nhớ sâu lesson", () => {
   it("asks each Word in Quiz, Quiz ngược and Viết lại, in that order", () => {
     const { steps, lesson } = play(startLesson(["a", "b"], DEEP_ROUNDS), () => true);
 
@@ -70,7 +70,7 @@ describe("Nạp sâu lesson", () => {
   });
 });
 
-describe("Nạp nhanh lesson", () => {
+describe("Học nhanh lesson", () => {
   it("only flips each Card", () => {
     const { steps, lesson } = play(startLesson(["a", "b"], QUICK_ROUNDS), () => true);
 

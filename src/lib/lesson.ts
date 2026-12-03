@@ -13,12 +13,12 @@ export type Round = "choice" | "reverse" | "write" | "flip";
 export const LESSON_SIZE = 5;
 
 /**
- * Nạp sâu ghi nhớ: Quiz, Quiz ngược, then Viết lại. No round shows the Card
+ * Ghi nhớ sâu: Quiz, Quiz ngược, then Viết lại. No round shows the Card
  * first: the Learner saw it when picking Học, and a lesson asks from there.
  */
 export const DEEP_ROUNDS: readonly Round[] = ["choice", "reverse", "write"];
 
-/** Nạp nhanh với Flashcard: Lật thẻ only. */
+/** Học nhanh với Flashcard: Lật thẻ only. */
 export const QUICK_ROUNDS: readonly Round[] = ["flip"];
 
 /** The ways to run a lesson: the deep rounds, or Lật thẻ only (?mode=nhanh). */
@@ -34,13 +34,13 @@ export const MODES: Record<
 > = {
   sau: {
     rounds: DEEP_ROUNDS,
-    learnName: "Nạp sâu ghi nhớ",
+    learnName: "Ghi nhớ sâu",
     practiceName: "Luyện lại kỹ",
     detail: "Từng từ qua quiz, quiz ngược và viết lại.",
   },
   nhanh: {
     rounds: QUICK_ROUNDS,
-    learnName: "Nạp nhanh với Flashcard",
+    learnName: "Học nhanh với Flashcard",
     practiceName: "Luyện lại nhanh với Flashcard",
     detail: "Chỉ lật thẻ và tự chấm, đi qua nhiều từ nhanh hơn.",
   },

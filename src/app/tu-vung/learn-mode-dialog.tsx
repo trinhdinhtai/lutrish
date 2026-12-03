@@ -60,7 +60,7 @@ const DESCRIPTIONS = {
 
 /**
  * A Curated Deck as something to click: it opens a dialog to choose how to
- * learn its new Words, Nạp sâu ghi nhớ or Nạp nhanh với Flashcard, or, once
+ * learn its new Words, Ghi nhớ sâu or Học nhanh với Flashcard, or, once
  * every Word is learned, how to practice them (Luyện lại). With
  * `listHref` it also leads to the Deck's list of Words. On phones and
  * upright tablets the choice is a drawer from the bottom instead.
