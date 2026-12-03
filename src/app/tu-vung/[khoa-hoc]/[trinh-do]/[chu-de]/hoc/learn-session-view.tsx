@@ -11,7 +11,6 @@ import {
   TriangleAlert,
 } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
@@ -251,7 +250,7 @@ export function LearnSessionView({
   }
 
   return frame(
-    <PickProgress picked={picked.length} left={queue.length} />,
+    <PickProgress picked={picked} left={queue.length} />,
     <>
       {overloaded && (
         <Alert>
@@ -267,17 +266,6 @@ export function LearnSessionView({
         <WordFace word={word} autoPlay />
         <WordBack word={word} />
       </section>
-
-      {picked.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 text-sm">
-          <span className="text-muted-foreground">Sẽ học:</span>
-          {picked.map((w) => (
-            <Badge key={w.id} variant="secondary" lang="en">
-              {w.term}
-            </Badge>
-          ))}
-        </div>
-      )}
 
       {!canPick && (
         <p className="text-sm text-muted-foreground">
@@ -322,28 +310,44 @@ export function LearnSessionView({
 }
 
 
-/** How many Words are picked for the coming lesson, as LESSON_SIZE slots. */
-function PickProgress({ picked, left }: { picked: number; left: number }) {
+/**
+ * The Words picked for the coming lesson, each in one of LESSON_SIZE slots
+ * in the order picked; the slots still empty wait for the next.
+ */
+function PickProgress({ picked, left }: { picked: LibraryWord[]; left: number }) {
   return (
     <div className="flex flex-col gap-2">
-      <div className="flex gap-1.5" aria-hidden>
-        {Array.from({ length: LESSON_SIZE }, (_, i) => (
-          <span
-            key={i}
-            className={cn(
-              "h-1.5 flex-1 rounded-full transition-colors duration-300",
-              i < picked ? "bg-primary" : "bg-muted",
-            )}
-          />
-        ))}
-      </div>
+      <ol className="grid grid-cols-5 gap-1.5" aria-label="Từ sẽ học">
+        {Array.from({ length: LESSON_SIZE }, (_, i) => {
+          const word = picked[i];
+          return word ? (
+            <li
+              key={word.id}
+              lang="en"
+              title={word.term}
+              className="flex h-8 min-w-0 items-center justify-center rounded-lg bg-primary/10 px-1.5 text-sm font-medium text-primary motion-safe:animate-in motion-safe:fade-in motion-safe:zoom-in-95 motion-safe:duration-300"
+            >
+              <span className="truncate">{word.term}</span>
+            </li>
+          ) : (
+            <li
+              key={`empty-${i}`}
+              aria-hidden
+              className="h-8 rounded-lg border border-dashed border-foreground/15"
+            />
+          );
+        })}
+      </ol>
       <p className="flex justify-between gap-4 text-sm text-muted-foreground tabular-nums">
         <span>
-          Đã chọn <span className="font-medium text-foreground">{picked}/{LESSON_SIZE}</span> từ để học
+          Đã chọn{" "}
+          <span className="font-medium text-foreground">
+            {picked.length}/{LESSON_SIZE}
+          </span>{" "}
+          từ để học
         </span>
         <span>Còn {left} từ</span>
       </p>
     </div>
   );
 }
-
