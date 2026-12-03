@@ -1,9 +1,7 @@
-import Link from "next/link";
 import { Suspense, type ReactNode } from "react";
-import { Settings } from "lucide-react";
-import { buttonVariants } from "@/components/ui/button";
 import { Brand } from "@/components/brand";
-import { SignOutButton } from "@/components/sign-out-button";
+import { Skeleton } from "@/components/ui/skeleton";
+import { UserMenu } from "@/components/user-menu";
 import {
   Sidebar,
   SidebarContent,
@@ -36,34 +34,19 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
             <SidebarNav />
           </SidebarGroup>
         </SidebarContent>
-        <SidebarFooter className="gap-1 border-t px-3 py-3">
-          <Suspense>
+        <SidebarFooter className="border-t p-3">
+          <Suspense fallback={<AccountSkeleton />}>
             <Account />
           </Suspense>
-          <Link
-            href="/hoc/cai-dat"
-            className={buttonVariants({ variant: "ghost", className: "justify-start" })}
-          >
-            <Settings aria-hidden />
-            Cài đặt
-          </Link>
-          <SignOutButton className="justify-start" />
         </SidebarFooter>
       </Sidebar>
 
       <SidebarInset className="pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0">
         <header className="flex items-center justify-between px-4 pt-5 md:hidden">
           <Brand />
-          <div className="flex items-center gap-1">
-            <Link
-              href="/hoc/cai-dat"
-              aria-label="Cài đặt"
-              className={buttonVariants({ variant: "ghost", size: "icon" })}
-            >
-              <Settings />
-            </Link>
-            <SignOutButton />
-          </div>
+          <Suspense fallback={<Skeleton className="size-9 rounded-full" />}>
+            <Account compact />
+          </Suspense>
         </header>
         <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:py-10">
           {children}
@@ -74,12 +57,26 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
   );
 }
 
-/** Who is signed in, above the sign-out button. */
-async function Account() {
+/** Who is signed in, as the menu of their account. */
+async function Account({ compact = false }: { compact?: boolean }) {
   const { user } = await requireLearner();
   return (
-    <p className="truncate px-2 text-sm text-muted-foreground" title={user.email}>
-      {user.name || user.email}
-    </p>
+    <UserMenu
+      user={{ name: user.name, email: user.email, image: user.image }}
+      compact={compact}
+    />
+  );
+}
+
+/** The account row while it loads: avatar, name and email. */
+function AccountSkeleton() {
+  return (
+    <div className="flex items-center gap-3 p-2">
+      <Skeleton className="size-8 rounded-full" />
+      <div className="flex flex-1 flex-col gap-1.5">
+        <Skeleton className="h-3.5 w-24" />
+        <Skeleton className="h-3 w-36" />
+      </div>
+    </div>
   );
 }
