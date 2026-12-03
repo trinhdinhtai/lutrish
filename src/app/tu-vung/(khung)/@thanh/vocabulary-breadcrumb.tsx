@@ -15,8 +15,8 @@ import { cn } from "@/lib/utils";
 
 type Crumb = { label: string; href: string; icon?: LucideIcon };
 
-/** The first steps of every trail: Trang chủ (Hôm nay, /hoc), Từ vựng, then a Course. */
-const HOME: Crumb = { label: "Trang chủ", href: "/hoc", icon: House };
+/** The first steps of every trail: Trang chủ, Từ vựng, then a Course. */
+const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
 export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };
 export function courseCrumb(course: { slug: string; title: string }): Crumb {
   return { label: course.title, href: `/tu-vung/${course.slug}`, icon: GraduationCap };

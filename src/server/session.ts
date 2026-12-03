@@ -33,7 +33,7 @@ export async function requireOperator() {
   try {
     return await core.asOperator(session.user.id);
   } catch (error) {
-    if (error instanceof NotOperatorError) redirect("/hoc");
+    if (error instanceof NotOperatorError) redirect("/");
     throw error;
   }
 }
