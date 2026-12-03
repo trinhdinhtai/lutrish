@@ -23,6 +23,7 @@ import {
   Message,
   SessionHeader,
 } from "@/components/lesson";
+import { playFeedback } from "@/components/feedback-sound";
 
 /**
  * Luyện lại on a Curated Deck: lessons of LESSON_SIZE of its Words, in Deck
@@ -74,6 +75,7 @@ export function PracticeView({
     } else {
       setLesson(null);
       setFinished(lessonResults(next));
+      playFeedback("done");
     }
   }
 

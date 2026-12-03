@@ -36,6 +36,7 @@ import {
   WordBack,
   WordFace,
 } from "@/components/lesson";
+import { playFeedback } from "@/components/feedback-sound";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
 
 
@@ -129,6 +130,7 @@ export function LearnSessionView({
         if (outcome.ok) {
           setLeftToday((l) => l - results.length);
           setFinished(results);
+          playFeedback("done");
         } else {
           setLeftToday(0);
           setError(outcome.error);

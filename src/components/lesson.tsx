@@ -7,12 +7,16 @@ import {
   CircleCheck,
   CircleX,
   Lightbulb,
+  Volume2,
+  VolumeOff,
   X,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
+import { Toggle } from "@/components/ui/toggle";
+import { playFeedback, setFeedbackSoundOn, useFeedbackSoundOn } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
 import {
@@ -82,9 +86,27 @@ export function SessionHeader({
           <span className="truncate text-xs font-medium text-primary">{modeName}</span>
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
         </div>
+        <FeedbackSoundToggle />
       </div>
       {children}
     </header>
+  );
+}
+
+/** Turns the sounds for right and wrong answers on or off. */
+function FeedbackSoundToggle() {
+  const on = useFeedbackSoundOn();
+  return (
+    <Toggle
+      size="lg"
+      className="ml-auto shrink-0 text-muted-foreground"
+      aria-label="Âm thanh đúng sai"
+      title={on ? "Tắt âm thanh đúng sai" : "Bật âm thanh đúng sai"}
+      pressed={on}
+      onPressedChange={setFeedbackSoundOn}
+    >
+      {on ? <Volume2 /> : <VolumeOff />}
+    </Toggle>
   );
 }
 
@@ -338,7 +360,10 @@ function QuizStep({
               <Button
                 variant="outline"
                 disabled={chosen !== null}
-                onClick={() => setChosen(option.id)}
+                onClick={() => {
+                  setChosen(option.id);
+                  playFeedback(isAnswer ? "right" : "wrong");
+                }}
                 className={cn(
                   "h-auto min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
                   showRight && "border-primary bg-primary/10 text-primary",
@@ -416,7 +441,11 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
         <TermForm
           label="Gõ từ có nghĩa này"
           disabled={pending}
-          onSubmit={(typed) => setResult(matchesTerm(typed, word.term) && !shown.revealedAll)}
+          onSubmit={(typed) => {
+            const right = matchesTerm(typed, word.term) && !shown.revealedAll;
+            setResult(right);
+            playFeedback(right ? "right" : "wrong");
+          }}
         >
           <Button
             type="button"
