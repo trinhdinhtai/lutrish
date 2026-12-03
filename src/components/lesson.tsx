@@ -185,7 +185,9 @@ export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPl
   const accent = use(AccentContext);
   return (
     <div className="flex flex-col items-center gap-3">
-      <Badge variant="secondary">{partOfSpeechLabel(word.partOfSpeech)}</Badge>
+      <Badge variant="secondary" className="h-7 px-3 text-sm">
+        {partOfSpeechLabel(word.partOfSpeech)}
+      </Badge>
       <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words sm:text-5xl">
         {word.term}
       </h1>
@@ -262,7 +264,9 @@ type StepProps = {
 function MeaningFace({ word }: { word: LibraryWord }) {
   return (
     <div className="flex flex-col items-center gap-3">
-      <Badge variant="secondary">{partOfSpeechLabel(word.partOfSpeech)}</Badge>
+      <Badge variant="secondary" className="h-7 px-3 text-sm">
+        {partOfSpeechLabel(word.partOfSpeech)}
+      </Badge>
       <p className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">{word.meaning}</p>
     </div>
   );
