@@ -1,3 +1,4 @@
+import type * as React from "react";
 import { cn } from "@/lib/utils";
 
 const SIZE = 64;
@@ -57,8 +58,11 @@ export function ProgressRing({
           strokeLinecap="round"
           strokeDasharray={CIRCUMFERENCE}
           strokeDashoffset={CIRCUMFERENCE * (1 - share)}
+          // Fills up from empty as it shows, the page's one moment of motion;
+          // still under reduced motion.
+          style={{ "--ring-empty": CIRCUMFERENCE } as React.CSSProperties}
           // A round cap would show a dot at 0%.
-          className={cn("stroke-primary", share === 0 && "hidden")}
+          className={cn("stroke-primary motion-safe:animate-ring-fill", share === 0 && "hidden")}
         />
       </svg>
       <span aria-hidden className="text-sm font-semibold tabular-nums">

@@ -138,12 +138,14 @@
   }
 }
 
-/* How an answer went, and a finished lesson: see src/components/lesson.tsx. */
+/* How an answer went, and a finished lesson: see src/components/lesson.tsx.
+   A progress ring filling up to where it stands: see src/components/progress-ring.tsx. */
 @theme {
   --animate-answer-pop: answer-pop 320ms ease-out;
   --animate-answer-shake: answer-shake 380ms ease-in-out;
   --animate-celebrate: celebrate 600ms cubic-bezier(0.34, 1.56, 0.64, 1);
   --animate-burst: burst 700ms ease-out forwards;
+  --animate-ring-fill: ring-fill 700ms cubic-bezier(0.22, 1, 0.36, 1);
 
   @keyframes answer-pop {
     50% {
@@ -164,6 +166,11 @@
     from {
       transform: scale(0.4) rotate(-15deg);
       opacity: 0;
+    }
+  }
+  @keyframes ring-fill {
+    from {
+      stroke-dashoffset: var(--ring-empty);
     }
   }
   @keyframes burst {
