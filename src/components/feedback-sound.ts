@@ -1,7 +1,9 @@
+import { WebHaptics } from "web-haptics";
 import { soundOn } from "@/components/sound-setting";
 
-// Short tones for how an answer went, made with Web Audio so there is no
-// file to load. They follow the sound setting in Cài đặt.
+// How an answer went, felt and heard: a haptic tap on phones, and short
+// tones made with Web Audio so there is no file to load. The tones follow
+// the sound setting in Cài đặt; the taps make no noise, so they do not.
 
 export type FeedbackSound = "right" | "wrong" | "done";
 
@@ -23,16 +25,27 @@ const NOTES: Record<FeedbackSound, [number, number, number][]> = {
   ],
 };
 
+/** The tap each sound is felt as: two light taps for right and done, three sharp ones for wrong. */
+const HAPTICS = { right: "success", wrong: "error", done: "success" } as const;
+
 /** The one audio context every sound shares, made on first use. */
 let context: AudioContext | undefined;
+/** The one haptics player, made on first use. */
+let haptics: WebHaptics | undefined;
 
 /**
- * Plays `sound` unless the Learner turned sounds off; a wrong answer also
- * buzzes a phone that can. A browser that cannot play it stays silent.
+ * Taps a phone for `sound`, on Android with the Vibration API and on iOS
+ * through the tap of a switch control, then plays it unless the Learner
+ * turned sounds off. A browser that can do neither stays still and silent.
  */
 export function playFeedback(sound: FeedbackSound) {
+  try {
+    haptics ??= new WebHaptics();
+    haptics.trigger(HAPTICS[sound]).catch(() => {});
+  } catch {
+    // No haptics here.
+  }
   if (!soundOn()) return;
-  if (sound === "wrong") navigator.vibrate?.(120);
   try {
     context ??= new AudioContext();
     if (context.state === "suspended") void context.resume();
