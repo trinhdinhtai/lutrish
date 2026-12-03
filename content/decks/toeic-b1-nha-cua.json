@@ -1,0 +1,359 @@
+{
+  "slug": "toeic-b1-nha-cua",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "nha-cua",
+  "words": [
+    {
+      "term": "tape",
+      "partOfSpeech": "n",
+      "meaning": "băng dính",
+      "ipaUk": "/teɪp/",
+      "ipaUs": "/teɪp/",
+      "example": "I need some tape to fix the poster.",
+      "exampleTranslation": "Tôi cần một ít băng dính để dán tấm áp phích."
+    },
+    {
+      "term": "appointment",
+      "partOfSpeech": "n",
+      "meaning": "cuộc hẹn",
+      "ipaUk": "/əˈpɔɪntmənt/",
+      "ipaUs": "/əˈpɔɪntmənt/",
+      "example": "I have a doctor's appointment at 3 p.m.",
+      "exampleTranslation": "Tôi có một cuộc hẹn với bác sĩ lúc 3 giờ chiều."
+    },
+    {
+      "term": "bell",
+      "partOfSpeech": "n",
+      "meaning": "chuông",
+      "ipaUk": "/bel/",
+      "ipaUs": "/bel/",
+      "example": "The church bell rings every hour.",
+      "exampleTranslation": "Chuông nhà thờ reo mỗi giờ."
+    },
+    {
+      "term": "cap",
+      "partOfSpeech": "n",
+      "meaning": "mũ lưỡi trai",
+      "ipaUk": "/kæp/",
+      "ipaUs": "/kæp/",
+      "example": "He wore a baseball cap to the game.",
+      "exampleTranslation": "Anh ấy đội mũ lưỡi trai đến trận đấu."
+    },
+    {
+      "term": "ceiling",
+      "partOfSpeech": "n",
+      "meaning": "trần nhà",
+      "ipaUk": "/ˈsiːlɪŋ/",
+      "ipaUs": "/ˈsiːlɪŋ/",
+      "example": "The ceiling is painted white.",
+      "exampleTranslation": "Trần nhà được sơn màu trắng."
+    },
+    {
+      "term": "cloth",
+      "partOfSpeech": "n",
+      "meaning": "vải",
+      "ipaUk": "/klɒθ/",
+      "ipaUs": "/klɔːθ/",
+      "example": "She bought some cloth to make a dress.",
+      "exampleTranslation": "Cô ấy đã mua một ít vải để may váy."
+    },
+    {
+      "term": "container",
+      "partOfSpeech": "n",
+      "meaning": "thùng chứa, vật đựng",
+      "ipaUk": "/kənˈteɪnə(r)/",
+      "ipaUs": "/kənˈteɪnər/",
+      "example": "She put the leftovers in a plastic container.",
+      "exampleTranslation": "Cô ấy để thức ăn thừa vào một hộp nhựa."
+    },
+    {
+      "term": "convenient",
+      "partOfSpeech": "adj",
+      "meaning": "tiện lợi",
+      "ipaUk": "/kənˈviːniənt/",
+      "ipaUs": "/kənˈviːniənt/",
+      "example": "Is it convenient for you to meet at 3 PM?",
+      "exampleTranslation": "Có tiện cho bạn gặp lúc 3 giờ chiều không?"
+    },
+    {
+      "term": "cottage",
+      "partOfSpeech": "n",
+      "meaning": "ngôi nhà nhỏ",
+      "ipaUk": "/ˈkɒtɪdʒ/",
+      "ipaUs": "/ˈkɑːtɪdʒ/",
+      "example": "They spent the weekend in a cosy cottage by the lake.",
+      "exampleTranslation": "Họ đã dành cuối tuần trong một ngôi nhà nhỏ ấm cúng bên hồ."
+    },
+    {
+      "term": "cotton",
+      "partOfSpeech": "n",
+      "meaning": "vải bông, cotton",
+      "ipaUk": "/ˈkɒtn/",
+      "ipaUs": "/ˈkɑːtn/",
+      "example": "This shirt is made of cotton.",
+      "exampleTranslation": "Chiếc áo này được làm từ bông."
+    },
+    {
+      "term": "curtain",
+      "partOfSpeech": "n",
+      "meaning": "rèm cửa",
+      "ipaUk": "/ˈkɜːtn/",
+      "ipaUs": "/ˈkɜːrtn/",
+      "example": "She opened the curtains to let in the sunlight.",
+      "exampleTranslation": "Cô ấy kéo rèm cửa để ánh nắng chiếu vào."
+    },
+    {
+      "term": "decorate",
+      "partOfSpeech": "v",
+      "meaning": "trang trí",
+      "ipaUk": "/ˈdekəreɪt/",
+      "ipaUs": "/ˈdekəreɪt/",
+      "example": "We decorate the house with lights for the holiday.",
+      "exampleTranslation": "Chúng tôi trang trí nhà bằng đèn cho ngày lễ."
+    },
+    {
+      "term": "diamond",
+      "partOfSpeech": "n",
+      "meaning": "kim cương",
+      "ipaUk": "/ˈdaɪmənd/",
+      "ipaUs": "/ˈdaɪmənd/",
+      "example": "She wore a beautiful diamond ring on her finger.",
+      "exampleTranslation": "Cô ấy đeo một chiếc nhẫn kim cương đẹp trên ngón tay."
+    },
+    {
+      "term": "dressed",
+      "partOfSpeech": "adj",
+      "meaning": "đã mặc quần áo",
+      "ipaUk": "/drest/",
+      "ipaUs": "/drest/",
+      "example": "Hurry up, you need to get dressed for school.",
+      "exampleTranslation": "Nhanh lên, con cần mặc quần áo để đi học."
+    },
+    {
+      "term": "dust",
+      "partOfSpeech": "n",
+      "meaning": "bụi",
+      "ipaUk": "/dʌst/",
+      "ipaUs": "/dʌst/",
+      "example": "She wiped the dust off the shelf with a cloth.",
+      "exampleTranslation": "Cô ấy lau bụi trên kệ bằng một miếng vải."
+    },
+    {
+      "term": "fashionable",
+      "partOfSpeech": "adj",
+      "meaning": "hợp thời trang",
+      "ipaUk": "/ˈfæʃnəbl/",
+      "ipaUs": "/ˈfæʃnəbl/",
+      "example": "That coat is very fashionable.",
+      "exampleTranslation": "Cái áo khoác đó rất hợp thời trang."
+    },
+    {
+      "term": "fence",
+      "partOfSpeech": "n",
+      "meaning": "hàng rào",
+      "ipaUk": "/fens/",
+      "ipaUs": "/fens/",
+      "example": "They built a wooden fence around the garden.",
+      "exampleTranslation": "Họ đã dựng một hàng rào gỗ quanh khu vườn."
+    },
+    {
+      "term": "fold",
+      "partOfSpeech": "v",
+      "meaning": "gấp",
+      "ipaUk": "/fəʊld/",
+      "ipaUs": "/foʊld/",
+      "example": "She folded the letter and put it in an envelope.",
+      "exampleTranslation": "Cô ấy gấp lá thư và cho vào phong bì."
+    },
+    {
+      "term": "frame",
+      "partOfSpeech": "n",
+      "meaning": "khung",
+      "ipaUk": "/freɪm/",
+      "ipaUs": "/freɪm/",
+      "example": "The picture frame is made of wood.",
+      "exampleTranslation": "Khung ảnh được làm bằng gỗ."
+    },
+    {
+      "term": "garage",
+      "partOfSpeech": "n",
+      "meaning": "nhà để xe",
+      "ipaUk": "/ˈɡærɑːʒ/",
+      "ipaUs": "/ɡəˈrɑːʒ/",
+      "example": "He parked his car in the garage.",
+      "exampleTranslation": "Anh ấy đỗ xe trong nhà để xe."
+    },
+    {
+      "term": "glove",
+      "partOfSpeech": "n",
+      "meaning": "găng tay",
+      "ipaUk": "/ɡlʌv/",
+      "ipaUs": "/ɡlʌv/",
+      "example": "She put on her gloves before going outside.",
+      "exampleTranslation": "Cô ấy đeo găng tay trước khi ra ngoài."
+    },
+    {
+      "term": "heating",
+      "partOfSpeech": "n",
+      "meaning": "hệ thống sưởi",
+      "ipaUk": "/ˈhiːtɪŋ/",
+      "ipaUs": "/ˈhiːtɪŋ/",
+      "example": "The heating is on in the winter.",
+      "exampleTranslation": "Hệ thống sưởi được bật vào mùa đông."
+    },
+    {
+      "term": "indoor",
+      "partOfSpeech": "adj",
+      "meaning": "trong nhà",
+      "ipaUk": "/ˈɪndɔː(r)/",
+      "ipaUs": "/ˈɪndɔːr/",
+      "example": "We have an indoor swimming pool.",
+      "exampleTranslation": "Chúng tôi có một hồ bơi trong nhà."
+    },
+    {
+      "term": "indoors",
+      "partOfSpeech": "adv",
+      "meaning": "ở trong nhà",
+      "ipaUk": "/ˌɪnˈdɔːz/",
+      "ipaUs": "/ˌɪnˈdɔːrz/",
+      "example": "Let's go indoors; it's starting to rain.",
+      "exampleTranslation": "Chúng ta vào trong nhà đi; trời bắt đầu mưa rồi."
+    },
+    {
+      "term": "leather",
+      "partOfSpeech": "n",
+      "meaning": "da thuộc",
+      "ipaUk": "/ˈleðə(r)/",
+      "ipaUs": "/ˈleðər/",
+      "example": "She bought a leather jacket.",
+      "exampleTranslation": "Cô ấy đã mua một chiếc áo khoác da."
+    },
+    {
+      "term": "mall",
+      "partOfSpeech": "n",
+      "meaning": "trung tâm mua sắm",
+      "ipaUk": "/mɔːl/",
+      "ipaUs": "/mɔːl/",
+      "example": "We went to the mall to buy new clothes.",
+      "exampleTranslation": "Chúng tôi đến trung tâm mua sắm để mua quần áo mới."
+    },
+    {
+      "term": "marriage",
+      "partOfSpeech": "n",
+      "meaning": "hôn nhân",
+      "ipaUk": "/ˈmærɪdʒ/",
+      "ipaUs": "/ˈmærɪdʒ/",
+      "example": "Their marriage lasted for fifty years.",
+      "exampleTranslation": "Cuộc hôn nhân của họ kéo dài năm mươi năm."
+    },
+    {
+      "term": "mess",
+      "partOfSpeech": "n",
+      "meaning": "mớ hỗn độn",
+      "ipaUk": "/mes/",
+      "ipaUs": "/mes/",
+      "example": "The room was a mess after the party.",
+      "exampleTranslation": "Căn phòng là một mớ hỗn độn sau bữa tiệc."
+    },
+    {
+      "term": "needle",
+      "partOfSpeech": "n",
+      "meaning": "kim",
+      "ipaUk": "/ˈniːdl/",
+      "ipaUs": "/ˈniːdl/",
+      "example": "She used a needle to sew the button.",
+      "exampleTranslation": "Cô ấy dùng kim để khâu cúc."
+    },
+    {
+      "term": "neighbourhood",
+      "partOfSpeech": "n",
+      "meaning": "khu phố, vùng lân cận",
+      "ipaUk": "/ˈneɪbəhʊd/",
+      "ipaUs": "/ˈneɪbərhʊd/",
+      "example": "There is a nice park in our neighbourhood.",
+      "exampleTranslation": "Có một công viên đẹp trong khu phố của chúng tôi."
+    },
+    {
+      "term": "pin",
+      "partOfSpeech": "n",
+      "meaning": "ghim, đinh ghim",
+      "ipaUk": "/pɪn/",
+      "ipaUs": "/pɪn/",
+      "example": "She used a pin to attach the note to the board.",
+      "exampleTranslation": "Cô ấy dùng ghim để gắn tờ giấy lên bảng."
+    },
+    {
+      "term": "pipe",
+      "partOfSpeech": "n",
+      "meaning": "ống",
+      "ipaUk": "/paɪp/",
+      "ipaUs": "/paɪp/",
+      "example": "Water flows through the pipe.",
+      "exampleTranslation": "Nước chảy qua đường ống."
+    },
+    {
+      "term": "relative",
+      "partOfSpeech": "n",
+      "meaning": "họ hàng, người thân",
+      "ipaUk": "/ˈrelətɪv/",
+      "ipaUs": "/ˈrelətɪv/",
+      "example": "My relatives live in the countryside.",
+      "exampleTranslation": "Họ hàng của tôi sống ở nông thôn."
+    },
+    {
+      "term": "rent",
+      "partOfSpeech": "n",
+      "meaning": "tiền thuê",
+      "ipaUk": "/rent/",
+      "ipaUs": "/rent/",
+      "example": "I pay rent every month.",
+      "exampleTranslation": "Tôi trả tiền thuê nhà hàng tháng."
+    },
+    {
+      "term": "shelf",
+      "partOfSpeech": "n",
+      "meaning": "cái kệ",
+      "ipaUk": "/ʃelf/",
+      "ipaUs": "/ʃelf/",
+      "example": "Put the books back on the shelf.",
+      "exampleTranslation": "Đặt những cuốn sách trở lại kệ."
+    },
+    {
+      "term": "smart",
+      "partOfSpeech": "adj",
+      "meaning": "lịch sự, gọn gàng",
+      "ipaUk": "/smɑːt/",
+      "ipaUs": "/smɑːrt/",
+      "example": "He looked very smart in his new suit.",
+      "exampleTranslation": "Anh ấy trông rất lịch sự trong bộ com lê mới."
+    },
+    {
+      "term": "underwear",
+      "partOfSpeech": "n",
+      "meaning": "đồ lót",
+      "ipaUk": "/ˈʌndəweə(r)/",
+      "ipaUs": "/ˈʌndərwer/",
+      "example": "He bought new underwear for his trip.",
+      "exampleTranslation": "Anh ấy đã mua đồ lót mới cho chuyến đi của mình."
+    },
+    {
+      "term": "wool",
+      "partOfSpeech": "n",
+      "meaning": "len",
+      "ipaUk": "/wʊl/",
+      "ipaUs": "/wʊl/",
+      "example": "This sweater is made of wool.",
+      "exampleTranslation": "Chiếc áo len này được làm từ len."
+    },
+    {
+      "term": "yard",
+      "partOfSpeech": "n",
+      "meaning": "sân",
+      "ipaUk": "/jɑːd/",
+      "ipaUs": "/jɑːrd/",
+      "example": "The children are playing in the yard.",
+      "exampleTranslation": "Bọn trẻ đang chơi trong sân."
+    }
+  ]
+}

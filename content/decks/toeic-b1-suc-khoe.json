@@ -1,0 +1,242 @@
+{
+  "slug": "toeic-b1-suc-khoe",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "suc-khoe",
+  "words": [
+    {
+      "term": "injure",
+      "partOfSpeech": "v",
+      "meaning": "làm bị thương",
+      "ipaUk": "/ˈɪndʒə(r)/",
+      "ipaUs": "/ˈɪndʒər/",
+      "example": "He fell and injured his knee.",
+      "exampleTranslation": "Anh ấy ngã và bị thương ở đầu gối."
+    },
+    {
+      "term": "mental",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về tinh thần",
+      "ipaUk": "/ˈmentl/",
+      "ipaUs": "/ˈmentl/",
+      "example": "He is doing mental exercises to improve his focus.",
+      "exampleTranslation": "Anh ấy đang tập các bài tập tinh thần để cải thiện sự tập trung."
+    },
+    {
+      "term": "breath",
+      "partOfSpeech": "n",
+      "meaning": "hơi thở",
+      "ipaUk": "/breθ/",
+      "ipaUs": "/breθ/",
+      "example": "Take a deep breath before you speak.",
+      "exampleTranslation": "Hãy hít một hơi thật sâu trước khi nói."
+    },
+    {
+      "term": "breathe",
+      "partOfSpeech": "v",
+      "meaning": "thở",
+      "ipaUk": "/briːð/",
+      "ipaUs": "/briːð/",
+      "example": "It's hard to breathe in this smoky room.",
+      "exampleTranslation": "Thật khó thở trong căn phòng đầy khói này."
+    },
+    {
+      "term": "breathing",
+      "partOfSpeech": "n",
+      "meaning": "sự thở",
+      "ipaUk": "/ˈbriːðɪŋ/",
+      "ipaUs": "/ˈbriːðɪŋ/",
+      "example": "Deep breathing helps you relax.",
+      "exampleTranslation": "Thở sâu giúp bạn thư giãn."
+    },
+    {
+      "term": "chest",
+      "partOfSpeech": "n",
+      "meaning": "ngực",
+      "ipaUk": "/tʃest/",
+      "ipaUs": "/tʃest/",
+      "example": "He felt a sharp pain in his chest.",
+      "exampleTranslation": "Anh ấy cảm thấy đau nhói ở ngực."
+    },
+    {
+      "term": "drunk",
+      "partOfSpeech": "adj",
+      "meaning": "say rượu",
+      "ipaUk": "/drʌŋk/",
+      "ipaUs": "/drʌŋk/",
+      "example": "He was too drunk to drive home.",
+      "exampleTranslation": "Anh ấy quá say để lái xe về nhà."
+    },
+    {
+      "term": "emergency",
+      "partOfSpeech": "n",
+      "meaning": "tình trạng khẩn cấp",
+      "ipaUk": "/ɪˈmɜːdʒənsi/",
+      "ipaUs": "/ɪˈmɜːrdʒənsi/",
+      "example": "Call an ambulance in an emergency.",
+      "exampleTranslation": "Hãy gọi xe cứu thương trong trường hợp khẩn cấp."
+    },
+    {
+      "term": "fitness",
+      "partOfSpeech": "n",
+      "meaning": "sức khoẻ thể chất",
+      "ipaUk": "/ˈfɪtnəs/",
+      "ipaUs": "/ˈfɪtnəs/",
+      "example": "Regular exercise improves fitness.",
+      "exampleTranslation": "Tập thể dục thường xuyên cải thiện sức khoẻ thể chất."
+    },
+    {
+      "term": "injured",
+      "partOfSpeech": "adj",
+      "meaning": "bị thương",
+      "ipaUk": "/ˈɪndʒəd/",
+      "ipaUs": "/ˈɪndʒərd/",
+      "example": "The injured player was taken to the hospital.",
+      "exampleTranslation": "Cầu thủ bị thương đã được đưa đến bệnh viện."
+    },
+    {
+      "term": "lip",
+      "partOfSpeech": "n",
+      "meaning": "môi",
+      "ipaUk": "/lɪp/",
+      "ipaUs": "/lɪp/",
+      "example": "She bit her lower lip nervously.",
+      "exampleTranslation": "Cô ấy cắn môi dưới một cách lo lắng."
+    },
+    {
+      "term": "muscle",
+      "partOfSpeech": "n",
+      "meaning": "cơ bắp",
+      "ipaUk": "/ˈmʌsl/",
+      "ipaUs": "/ˈmʌsl/",
+      "example": "Regular exercise helps build strong muscles.",
+      "exampleTranslation": "Tập thể dục thường xuyên giúp xây dựng cơ bắp khoẻ mạnh."
+    },
+    {
+      "term": "nail",
+      "partOfSpeech": "n",
+      "meaning": "móng (tay, chân)",
+      "ipaUk": "/neɪl/",
+      "ipaUs": "/neɪl/",
+      "example": "She painted her nails bright red.",
+      "exampleTranslation": "Cô ấy sơn móng tay màu đỏ tươi."
+    },
+    {
+      "term": "operation",
+      "partOfSpeech": "n",
+      "meaning": "ca phẫu thuật",
+      "ipaUk": "/ˌɒpəˈreɪʃn/",
+      "ipaUs": "/ˌɑːpəˈreɪʃn/",
+      "example": "The operation took three hours.",
+      "exampleTranslation": "Ca phẫu thuật kéo dài ba tiếng."
+    },
+    {
+      "term": "painful",
+      "partOfSpeech": "adj",
+      "meaning": "đau đớn",
+      "ipaUk": "/ˈpeɪnfl/",
+      "ipaUs": "/ˈpeɪnfl/",
+      "example": "The injection was a little painful.",
+      "exampleTranslation": "Mũi tiêm hơi đau một chút."
+    },
+    {
+      "term": "pale",
+      "partOfSpeech": "adj",
+      "meaning": "nhợt nhạt",
+      "ipaUk": "/peɪl/",
+      "ipaUs": "/peɪl/",
+      "example": "She looked pale after being sick.",
+      "exampleTranslation": "Cô ấy trông nhợt nhạt sau khi bị ốm."
+    },
+    {
+      "term": "poison",
+      "partOfSpeech": "n",
+      "meaning": "chất độc",
+      "ipaUk": "/ˈpɔɪzn/",
+      "ipaUs": "/ˈpɔɪzn/",
+      "example": "Some mushrooms contain poison.",
+      "exampleTranslation": "Một số nấm chứa chất độc."
+    },
+    {
+      "term": "poisonous",
+      "partOfSpeech": "adj",
+      "meaning": "có độc",
+      "ipaUk": "/ˈpɔɪzənəs/",
+      "ipaUs": "/ˈpɔɪzənəs/",
+      "example": "That snake is poisonous.",
+      "exampleTranslation": "Con rắn đó có độc."
+    },
+    {
+      "term": "sight",
+      "partOfSpeech": "n",
+      "meaning": "thị lực",
+      "ipaUk": "/saɪt/",
+      "ipaUs": "/saɪt/",
+      "example": "His sight is getting worse with age.",
+      "exampleTranslation": "Thị lực của ông ấy ngày càng kém đi theo tuổi tác."
+    },
+    {
+      "term": "strength",
+      "partOfSpeech": "n",
+      "meaning": "sức mạnh",
+      "ipaUk": "/streŋkθ/",
+      "ipaUs": "/streŋkθ/",
+      "example": "He has great physical strength.",
+      "exampleTranslation": "Anh ấy có sức mạnh thể chất tuyệt vời."
+    },
+    {
+      "term": "suffer",
+      "partOfSpeech": "v",
+      "meaning": "chịu đựng",
+      "ipaUk": "/ˈsʌfə(r)/",
+      "ipaUs": "/ˈsʌfər/",
+      "example": "Many people suffer from allergies in the spring.",
+      "exampleTranslation": "Nhiều người chịu đựng chứng dị ứng vào mùa xuân."
+    },
+    {
+      "term": "symptom",
+      "partOfSpeech": "n",
+      "meaning": "triệu chứng",
+      "ipaUk": "/ˈsɪmptəm/",
+      "ipaUs": "/ˈsɪmptəm/",
+      "example": "Fever is a common symptom of flu.",
+      "exampleTranslation": "Sốt là triệu chứng phổ biến của cúm."
+    },
+    {
+      "term": "throat",
+      "partOfSpeech": "n",
+      "meaning": "cổ họng",
+      "ipaUk": "/θrəʊt/",
+      "ipaUs": "/θroʊt/",
+      "example": "I have a sore throat.",
+      "exampleTranslation": "Tôi bị đau cổ họng."
+    },
+    {
+      "term": "toe",
+      "partOfSpeech": "n",
+      "meaning": "ngón chân",
+      "ipaUk": "/təʊ/",
+      "ipaUs": "/toʊ/",
+      "example": "He hurt his big toe.",
+      "exampleTranslation": "Anh ấy bị đau ngón chân cái."
+    },
+    {
+      "term": "tongue",
+      "partOfSpeech": "n",
+      "meaning": "lưỡi",
+      "ipaUk": "/tʌŋ/",
+      "ipaUs": "/tʌŋ/",
+      "example": "He burned his tongue on the hot soup.",
+      "exampleTranslation": "Anh ấy bị bỏng lưỡi vì súp nóng."
+    },
+    {
+      "term": "treatment",
+      "partOfSpeech": "n",
+      "meaning": "sự điều trị",
+      "ipaUk": "/ˈtriːtmənt/",
+      "ipaUs": "/ˈtriːtmənt/",
+      "example": "The patient received excellent treatment at the hospital.",
+      "exampleTranslation": "Bệnh nhân đã nhận được sự điều trị tuyệt vời tại bệnh viện."
+    }
+  ]
+}

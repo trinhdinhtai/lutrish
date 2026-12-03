@@ -267,6 +267,7 @@ describe("Curated Deck import", () => {
     // 21 A1 Decks from the team's word list; Công sở at A2.
     expect(atLevel("120-224")).toEqual({ decks: 21, words: 878 });
     expect(atLevel("225-549")).toEqual({ decks: 20, words: 794 });
+    expect(atLevel("550-784")).toEqual({ decks: 21, words: 695 });
   });
 
   describe("validation", () => {

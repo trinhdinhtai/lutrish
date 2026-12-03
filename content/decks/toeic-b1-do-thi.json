@@ -1,0 +1,98 @@
+{
+  "slug": "toeic-b1-do-thi",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "do-thi",
+  "words": [
+    {
+      "term": "central",
+      "partOfSpeech": "adj",
+      "meaning": "trung tâm",
+      "ipaUk": "/ˈsentrəl/",
+      "ipaUs": "/ˈsentrəl/",
+      "example": "The hotel is in a central location near the station.",
+      "exampleTranslation": "Khách sạn nằm ở vị trí trung tâm gần nhà ga."
+    },
+    {
+      "term": "eastern",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc phía đông",
+      "ipaUk": "/ˈiːstən/",
+      "ipaUs": "/ˈiːstərn/",
+      "example": "They travelled to the eastern part of the country.",
+      "exampleTranslation": "Họ đã đi du lịch đến phần phía đông của đất nước."
+    },
+    {
+      "term": "entrance",
+      "partOfSpeech": "n",
+      "meaning": "lối vào",
+      "ipaUk": "/ˈentrəns/",
+      "ipaUs": "/ˈentrəns/",
+      "example": "The entrance to the museum is on the left.",
+      "exampleTranslation": "Lối vào bảo tàng nằm ở bên trái."
+    },
+    {
+      "term": "located",
+      "partOfSpeech": "adj",
+      "meaning": "toạ lạc, nằm ở",
+      "ipaUk": "/ləʊˈkeɪtɪd/",
+      "ipaUs": "/ˈloʊkeɪtɪd/",
+      "example": "The hotel is located near the beach.",
+      "exampleTranslation": "Khách sạn nằm gần bãi biển."
+    },
+    {
+      "term": "location",
+      "partOfSpeech": "n",
+      "meaning": "địa điểm, vị trí",
+      "ipaUk": "/ləʊˈkeɪʃn/",
+      "ipaUs": "/loʊˈkeɪʃn/",
+      "example": "The location of the meeting has changed.",
+      "exampleTranslation": "Địa điểm cuộc họp đã thay đổi."
+    },
+    {
+      "term": "northern",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc phía bắc",
+      "ipaUk": "/ˈnɔːðən/",
+      "ipaUs": "/ˈnɔːrðərn/",
+      "example": "We visited the northern part of the country.",
+      "exampleTranslation": "Chúng tôi đã thăm phần phía bắc của đất nước."
+    },
+    {
+      "term": "path",
+      "partOfSpeech": "n",
+      "meaning": "con đường",
+      "ipaUk": "/pɑːθ/",
+      "ipaUs": "/pæθ/",
+      "example": "We walked along a narrow path.",
+      "exampleTranslation": "Chúng tôi đi dọc theo một con đường hẹp."
+    },
+    {
+      "term": "remote",
+      "partOfSpeech": "adj",
+      "meaning": "xa xôi",
+      "ipaUk": "/rɪˈməʊt/",
+      "ipaUs": "/rɪˈmoʊt/",
+      "example": "They live in a remote village.",
+      "exampleTranslation": "Họ sống ở một ngôi làng xa xôi."
+    },
+    {
+      "term": "southern",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc phía nam",
+      "ipaUk": "/ˈsʌðən/",
+      "ipaUs": "/ˈsʌðərn/",
+      "example": "We visited a southern city in Italy.",
+      "exampleTranslation": "Chúng tôi đã thăm một thành phố phía nam ở Ý."
+    },
+    {
+      "term": "western",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc phía tây",
+      "ipaUk": "/ˈwestən/",
+      "ipaUs": "/ˈwestərn/",
+      "example": "It will be sunny in western Scotland tomorrow.",
+      "exampleTranslation": "Ngày mai miền tây Scotland sẽ có nắng."
+    }
+  ]
+}

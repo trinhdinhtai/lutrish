@@ -1,0 +1,161 @@
+{
+  "slug": "toeic-b1-giao-duc",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "giao-duc",
+  "words": [
+    {
+      "term": "grade",
+      "partOfSpeech": "n",
+      "meaning": "điểm (bài thi, bài làm)",
+      "ipaUk": "/ɡreɪd/",
+      "ipaUs": "/ɡreɪd/",
+      "example": "I got a good grade on my test.",
+      "exampleTranslation": "Tôi đã đạt điểm tốt trong bài kiểm tra."
+    },
+    {
+      "term": "revise",
+      "partOfSpeech": "v",
+      "meaning": "sửa đổi",
+      "ipaUk": "/rɪˈvaɪz/",
+      "ipaUs": "/rɪˈvaɪz/",
+      "example": "She needs to revise her essay before submitting it.",
+      "exampleTranslation": "Cô ấy cần sửa đổi bài luận trước khi nộp."
+    },
+    {
+      "term": "academic",
+      "partOfSpeech": "adj",
+      "meaning": "học thuật",
+      "ipaUk": "/ˌækəˈdemɪk/",
+      "ipaUs": "/ˌækəˈdemɪk/",
+      "example": "She has a strong academic background.",
+      "exampleTranslation": "Cô ấy có nền tảng học thuật vững chắc."
+    },
+    {
+      "term": "advanced",
+      "partOfSpeech": "adj",
+      "meaning": "nâng cao, trình độ cao",
+      "ipaUk": "/ədˈvɑːnst/",
+      "ipaUs": "/ədˈvænst/",
+      "example": "She is taking an advanced English course this term.",
+      "exampleTranslation": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao."
+    },
+    {
+      "term": "assignment",
+      "partOfSpeech": "n",
+      "meaning": "bài tập",
+      "ipaUk": "/əˈsaɪnmənt/",
+      "ipaUs": "/əˈsaɪnmənt/",
+      "example": "I have a maths assignment due tomorrow.",
+      "exampleTranslation": "Tôi có bài tập toán phải nộp vào ngày mai."
+    },
+    {
+      "term": "campus",
+      "partOfSpeech": "n",
+      "meaning": "khuôn viên trường",
+      "ipaUk": "/ˈkæmpəs/",
+      "ipaUs": "/ˈkæmpəs/",
+      "example": "The students walked across the campus.",
+      "exampleTranslation": "Các sinh viên đi bộ qua khuôn viên trường."
+    },
+    {
+      "term": "educate",
+      "partOfSpeech": "v",
+      "meaning": "giáo dục",
+      "ipaUk": "/ˈedʒukeɪt/",
+      "ipaUs": "/ˈedʒukeɪt/",
+      "example": "She was educated at a school in London.",
+      "exampleTranslation": "Cô ấy được học ở một trường tại London."
+    },
+    {
+      "term": "educated",
+      "partOfSpeech": "adj",
+      "meaning": "có học thức",
+      "ipaUk": "/ˈedʒukeɪtɪd/",
+      "ipaUs": "/ˈedʒukeɪtɪd/",
+      "example": "She is an educated woman with a master's degree.",
+      "exampleTranslation": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ."
+    },
+    {
+      "term": "educational",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc giáo dục",
+      "ipaUk": "/ˌedʒuˈkeɪʃənl/",
+      "ipaUs": "/ˌedʒuˈkeɪʃənl/",
+      "example": "We watched an educational video about animals.",
+      "exampleTranslation": "Chúng tôi đã xem một video giáo dục về động vật."
+    },
+    {
+      "term": "graduate",
+      "partOfSpeech": "v",
+      "meaning": "tốt nghiệp",
+      "ipaUk": "/ˈɡrædʒueɪt/",
+      "ipaUs": "/ˈɡrædʒueɪt/",
+      "example": "She graduated from university last year.",
+      "exampleTranslation": "Cô ấy đã tốt nghiệp đại học năm ngoái."
+    },
+    {
+      "term": "laboratory",
+      "partOfSpeech": "n",
+      "meaning": "phòng thí nghiệm",
+      "ipaUk": "/ləˈbɒrətri/",
+      "ipaUs": "/ˈlæbrətɔːri/",
+      "example": "The scientist works in a laboratory.",
+      "exampleTranslation": "Nhà khoa học làm việc trong một phòng thí nghiệm."
+    },
+    {
+      "term": "literature",
+      "partOfSpeech": "n",
+      "meaning": "văn học",
+      "ipaUk": "/ˈlɪtrətʃə(r)/",
+      "ipaUs": "/ˈlɪtrətʃər/",
+      "example": "She studied English literature at university.",
+      "exampleTranslation": "Cô ấy học văn học Anh ở đại học."
+    },
+    {
+      "term": "qualification",
+      "partOfSpeech": "n",
+      "meaning": "bằng cấp, chứng chỉ",
+      "ipaUk": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "ipaUs": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+      "example": "He has the necessary qualifications for the job.",
+      "exampleTranslation": "Anh ấy có các bằng cấp cần thiết cho công việc."
+    },
+    {
+      "term": "qualified",
+      "partOfSpeech": "adj",
+      "meaning": "đủ tiêu chuẩn",
+      "ipaUk": "/ˈkwɒlɪfaɪd/",
+      "ipaUs": "/ˈkwɑːlɪfaɪd/",
+      "example": "He is a qualified teacher.",
+      "exampleTranslation": "Anh ấy là một giáo viên đủ tiêu chuẩn."
+    },
+    {
+      "term": "qualify",
+      "partOfSpeech": "v",
+      "meaning": "đủ điều kiện, đạt tiêu chuẩn",
+      "ipaUk": "/ˈkwɒlɪfaɪ/",
+      "ipaUs": "/ˈkwɑːlɪfaɪ/",
+      "example": "She qualified as a doctor last year.",
+      "exampleTranslation": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái."
+    },
+    {
+      "term": "reference",
+      "partOfSpeech": "n",
+      "meaning": "tài liệu tham khảo",
+      "ipaUk": "/ˈrefrəns/",
+      "ipaUs": "/ˈrefrəns/",
+      "example": "You need to include a list of references at the end of your essay.",
+      "exampleTranslation": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận."
+    },
+    {
+      "term": "secondary",
+      "partOfSpeech": "adj",
+      "meaning": "trung học",
+      "ipaUk": "/ˈsekəndri/",
+      "ipaUs": "/ˈsekənderi/",
+      "example": "She teaches at a secondary school.",
+      "exampleTranslation": "Cô ấy dạy ở một trường trung học."
+    }
+  ]
+}
