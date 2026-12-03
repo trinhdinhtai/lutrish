@@ -182,10 +182,11 @@ function TopicCard({
       <span className="flex items-start gap-3">
         <span
           aria-hidden
-          // A topic under way has its icon filled, to be found at a glance.
+          // Teal marks selection, not decoration (DESIGN.md): icons rest neutral,
+          // so the topic under way, filled, is the one found at a glance.
           className={cn(
             "grid size-10 shrink-0 place-items-center rounded-xl transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground",
-            studying ? "bg-primary text-primary-foreground" : "bg-primary/10 text-primary",
+            studying ? "bg-primary text-primary-foreground" : "bg-muted text-foreground/70",
           )}
         >
           <Icon className="size-5" />
@@ -195,8 +196,11 @@ function TopicCard({
           {/* Where the Learner stands sits by the word count, so every bar spans the card. */}
           {done ? (
             // One phrase, like "Đã học 12/35 từ", so a narrow card wraps it as text.
-            <span className="text-sm font-medium text-primary tabular-nums">
-              <CircleCheck aria-hidden className="mr-1 inline size-3.5 align-[-0.15em]" />
+            <span className="text-sm font-medium tabular-nums">
+              <CircleCheck
+                aria-hidden
+                className="mr-1 inline size-3.5 align-[-0.15em] text-primary"
+              />
               Đã học hết <span className="whitespace-nowrap">{deck.wordCount} từ</span>
             </span>
           ) : (
