@@ -142,8 +142,10 @@ function TopicCard({
       href={done ? practicePath(deck) : learnPath(deck)}
       practice={done}
       listHref={deckPath(deck)}
-      className="group flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="group relative flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
+      {/* On the card's top edge, clear of the title. */}
+      {studying && <Badge className="absolute -top-2.5 right-4">Đang học</Badge>}
       <span className="flex items-start gap-3">
         <span
           aria-hidden
@@ -156,12 +158,7 @@ function TopicCard({
           <Icon className="size-5" />
         </span>
         <span className="flex min-w-0 flex-1 flex-col">
-          <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span className="font-semibold tracking-tight text-balance">
-              {deck.topic.name}
-            </span>
-            {studying && <Badge variant="secondary">Đang học</Badge>}
-          </span>
+          <span className="font-semibold tracking-tight text-balance">{deck.topic.name}</span>
           {/* Where the Learner stands sits by the word count, so every bar spans the card. */}
           {done ? (
             <span className="inline-flex items-center gap-1 text-sm text-muted-foreground tabular-nums">
