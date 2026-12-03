@@ -5,6 +5,7 @@ import { useState, useTransition, type ReactNode } from "react";
 import {
   Check,
   CircleCheck,
+  Eye,
   PartyPopper,
   Plus,
   SkipForward,
@@ -79,9 +80,12 @@ export function LearnSessionView({
   const [finished, setFinished] = useState<LessonResult[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
+  /** The Word whose meaning the Learner has uncovered; another Word starts covered. */
+  const [revealedId, setRevealedId] = useState<string | null>(null);
 
   const word = queue[0] as LibraryWord | undefined;
   const canPick = picked.length < leftToday;
+  const revealed = word !== undefined && revealedId === word.id;
 
   function start(lessonWords: LibraryWord[]) {
     setLesson(startLesson(lessonWords.map((w) => w.id), MODES[mode].rounds));
@@ -271,8 +275,31 @@ export function LearnSessionView({
         <div className="flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
           <WordFace word={word} autoPlay />
         </div>
-        <div className="flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-8 sm:px-8">
-          <WordBack word={word} />
+        {/* The meaning stays covered until asked for, so Biết rồi is the Learner's own recall. */}
+        <div className="relative flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-8 sm:px-8">
+          {/* Keyed by Word, so the next Word starts covered rather than fading into it. */}
+          <div
+            key={word.id}
+            inert={!revealed}
+            className={cn(
+              "flex w-full flex-col items-center transition-[filter,opacity] duration-300 motion-reduce:transition-none",
+              !revealed && "opacity-40 blur-md select-none",
+            )}
+          >
+            <WordBack word={word} />
+          </div>
+          {!revealed && (
+            <Button
+              variant="ghost"
+              className="absolute inset-0 h-auto rounded-none text-base text-muted-foreground hover:bg-transparent"
+              onClick={() => setRevealedId(word.id)}
+            >
+              <span className="flex items-center gap-2 rounded-full bg-background px-4 py-2 shadow-sm ring-1 ring-foreground/10">
+                <Eye aria-hidden />
+                Chạm để xem nghĩa
+              </span>
+            </Button>
+          )}
         </div>
       </section>
 
@@ -296,7 +323,8 @@ export function LearnSessionView({
           <Button
             variant="outline"
             className="h-14 text-base"
-            disabled={pending}
+            disabled={pending || !revealed}
+            title={revealed ? undefined : "Xem nghĩa trước để chắc bạn biết từ này"}
             onClick={() => saveChoice("known")}
           >
             <Check aria-hidden />
