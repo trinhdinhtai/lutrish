@@ -1,0 +1,197 @@
+{
+  "slug": "toeic-b2-kinh-te",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "kinh-te",
+  "words": [
+    {
+      "term": "distribute",
+      "partOfSpeech": "v",
+      "meaning": "phân phối",
+      "ipaUk": "/dɪˈstrɪbjuːt/",
+      "ipaUs": "/dɪˈstrɪbjuːt/",
+      "example": "The charity distributes food to homeless people.",
+      "exampleTranslation": "Tổ chức từ thiện phân phối thức ăn cho người vô gia cư."
+    },
+    {
+      "term": "sum",
+      "partOfSpeech": "n",
+      "meaning": "số tiền",
+      "ipaUk": "/sʌm/",
+      "ipaUs": "/sʌm/",
+      "example": "He paid a large sum for the car.",
+      "exampleTranslation": "Anh ấy đã trả một số tiền lớn cho chiếc xe."
+    },
+    {
+      "term": "decline",
+      "partOfSpeech": "n",
+      "meaning": "sự suy giảm",
+      "ipaUk": "/dɪˈklaɪn/",
+      "ipaUs": "/dɪˈklaɪn/",
+      "example": "There has been a decline in the number of students this year.",
+      "exampleTranslation": "Số lượng sinh viên năm nay đã suy giảm."
+    },
+    {
+      "term": "affordable",
+      "partOfSpeech": "adj",
+      "meaning": "giá cả phải chăng",
+      "ipaUk": "/əˈfɔːdəbl/",
+      "ipaUs": "/əˈfɔːrdəbl/",
+      "example": "They found an affordable flat in the city centre.",
+      "exampleTranslation": "Họ tìm được một căn hộ giá phải chăng ở trung tâm thành phố."
+    },
+    {
+      "term": "asset",
+      "partOfSpeech": "n",
+      "meaning": "tài sản",
+      "ipaUk": "/ˈæset/",
+      "ipaUs": "/ˈæset/",
+      "example": "Her language skills are a great asset to the company.",
+      "exampleTranslation": "Kỹ năng ngoại ngữ của cô ấy là một tài sản quý đối với công ty."
+    },
+    {
+      "term": "auction",
+      "partOfSpeech": "n",
+      "meaning": "buổi đấu giá",
+      "ipaUk": "/ˈɔːkʃn/",
+      "ipaUs": "/ˈɔːkʃn/",
+      "example": "The painting was sold at auction for a million dollars.",
+      "exampleTranslation": "Bức tranh đã được bán tại buổi đấu giá với giá một triệu đô la."
+    },
+    {
+      "term": "bid",
+      "partOfSpeech": "v",
+      "meaning": "trả giá",
+      "ipaUk": "/bɪd/",
+      "ipaUs": "/bɪd/",
+      "example": "She bid £500 for the antique vase.",
+      "exampleTranslation": "Cô ấy trả giá 500 bảng cho chiếc bình cổ."
+    },
+    {
+      "term": "boost",
+      "partOfSpeech": "v",
+      "meaning": "thúc đẩy, tăng cường",
+      "ipaUk": "/buːst/",
+      "ipaUs": "/buːst/",
+      "example": "The new policy boosted the economy.",
+      "exampleTranslation": "Chính sách mới đã thúc đẩy nền kinh tế."
+    },
+    {
+      "term": "distribution",
+      "partOfSpeech": "n",
+      "meaning": "sự phân bố, sự phân phối",
+      "ipaUk": "/ˌdɪstrɪˈbjuːʃn/",
+      "ipaUs": "/ˌdɪstrɪˈbjuːʃn/",
+      "example": "The distribution of resources was unfair.",
+      "exampleTranslation": "Sự phân phối tài nguyên không công bằng."
+    },
+    {
+      "term": "consumption",
+      "partOfSpeech": "n",
+      "meaning": "sự tiêu thụ",
+      "ipaUk": "/kənˈsʌmpʃn/",
+      "ipaUs": "/kənˈsʌmpʃn/",
+      "example": "The consumption of fast food has increased recently.",
+      "exampleTranslation": "Việc tiêu thụ thức ăn nhanh đã tăng gần đây."
+    },
+    {
+      "term": "fortune",
+      "partOfSpeech": "n",
+      "meaning": "tài sản lớn",
+      "ipaUk": "/ˈfɔːtʃuːn/",
+      "ipaUs": "/ˈfɔːrtʃən/",
+      "example": "He inherited a fortune from his grandfather.",
+      "exampleTranslation": "Anh ấy thừa kế một tài sản lớn từ ông nội."
+    },
+    {
+      "term": "dealer",
+      "partOfSpeech": "n",
+      "meaning": "người buôn bán",
+      "ipaUk": "/ˈdiːlə(r)/",
+      "ipaUs": "/ˈdiːlər/",
+      "example": "The car dealer showed us several models.",
+      "exampleTranslation": "Người buôn bán xe hơi đã cho chúng tôi xem vài mẫu xe."
+    },
+    {
+      "term": "deposit",
+      "partOfSpeech": "n",
+      "meaning": "tiền đặt cọc",
+      "ipaUk": "/dɪˈpɒzɪt/",
+      "ipaUs": "/dɪˈpɑːzɪt/",
+      "example": "We paid a deposit to secure the flat.",
+      "exampleTranslation": "Chúng tôi đã trả tiền đặt cọc để giữ căn hộ."
+    },
+    {
+      "term": "owe",
+      "partOfSpeech": "v",
+      "meaning": "nợ",
+      "ipaUk": "/əʊ/",
+      "ipaUs": "/oʊ/",
+      "example": "I still owe him ten pounds.",
+      "exampleTranslation": "Tôi vẫn còn nợ anh ấy mười bảng."
+    },
+    {
+      "term": "saving",
+      "partOfSpeech": "n",
+      "meaning": "sự tiết kiệm",
+      "ipaUk": "/ˈseɪvɪŋ/",
+      "ipaUs": "/ˈseɪvɪŋ/",
+      "example": "The new system resulted in significant cost savings.",
+      "exampleTranslation": "Hệ thống mới đã mang lại sự tiết kiệm chi phí đáng kể."
+    },
+    {
+      "term": "lottery",
+      "partOfSpeech": "n",
+      "meaning": "xổ số",
+      "ipaUk": "/ˈlɒtəri/",
+      "ipaUs": "/ˈlɑːtəri/",
+      "example": "He won a million pounds in the lottery.",
+      "exampleTranslation": "Anh ấy đã trúng một triệu bảng từ xổ số."
+    },
+    {
+      "term": "wealth",
+      "partOfSpeech": "n",
+      "meaning": "sự giàu có",
+      "ipaUk": "/welθ/",
+      "ipaUs": "/welθ/",
+      "example": "He gained great wealth from his business.",
+      "exampleTranslation": "Ông ấy đã có được sự giàu có lớn từ việc kinh doanh."
+    },
+    {
+      "term": "wealthy",
+      "partOfSpeech": "adj",
+      "meaning": "giàu có",
+      "ipaUk": "/ˈwelθi/",
+      "ipaUs": "/ˈwelθi/",
+      "example": "She comes from a wealthy family.",
+      "exampleTranslation": "Cô ấy xuất thân từ một gia đình giàu có."
+    },
+    {
+      "term": "sponsorship",
+      "partOfSpeech": "n",
+      "meaning": "sự tài trợ",
+      "ipaUk": "/ˈspɒnsəʃɪp/",
+      "ipaUs": "/ˈspɑːnsərʃɪp/",
+      "example": "The team secured sponsorship from a major corporation.",
+      "exampleTranslation": "Đội đã nhận được tài trợ từ một tập đoàn lớn."
+    },
+    {
+      "term": "trading",
+      "partOfSpeech": "n",
+      "meaning": "giao dịch, buôn bán",
+      "ipaUk": "/ˈtreɪdɪŋ/",
+      "ipaUs": "/ˈtreɪdɪŋ/",
+      "example": "Trading on the stock exchange was heavy today.",
+      "exampleTranslation": "Hôm nay giao dịch trên sàn chứng khoán diễn ra sôi động."
+    },
+    {
+      "term": "withdraw",
+      "partOfSpeech": "v",
+      "meaning": "rút (tiền)",
+      "ipaUk": "/wɪðˈdrɔː/",
+      "ipaUs": "/wɪðˈdrɔː/",
+      "example": "I need to withdraw some money from the cash machine.",
+      "exampleTranslation": "Tôi cần rút ít tiền từ máy rút tiền."
+    }
+  ]
+}
