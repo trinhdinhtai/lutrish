@@ -261,7 +261,7 @@ export function LearnSessionView({
       )}
 
       <section aria-live="polite" aria-label="Từ cần phân loại" className={cn(card, "flex-1")}>
-        <WordFace word={word} />
+        <WordFace word={word} autoPlay />
         <WordBack word={word} />
       </section>
 
