@@ -15,6 +15,12 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 4. `pnpm db:migrate` để tạo bảng, rồi `pnpm db:import-decks` để nạp Course và Curated Deck.
 5. `pnpm dev` rồi mở http://localhost:3000.
 
+## Deploy (Vercel)
+
+Database production là Neon, gắn vào project Vercel qua Storage, chỉ cho môi trường Production. Vercel build bằng `pnpm vercel-build`: với bản production, chạy `pnpm db:migrate` rồi `next build`, nên mỗi lần deploy production tự áp migration mới. Bản preview chỉ build, không có database. Migration đi qua kết nối direct `DATABASE_URL_UNPOOLED` nếu có.
+
+Migration chạy trước khi build xong, nên một migration chỉ nên thêm (bảng, cột); xóa hay đổi tên thì để một lần deploy sau, khi code không còn dùng chỗ đó. `pnpm db:import-decks` không chạy khi deploy: chạy tay khi nội dung bộ từ đổi.
+
 ## Script
 
 | Lệnh | Việc |
@@ -24,7 +30,7 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 | `pnpm lint` | ESLint |
 | `pnpm test` | Test lõi nghiệp vụ (PGlite, không cần database) |
 | `pnpm db:generate` | Sinh migration từ `src/db/schema.ts` |
-| `pnpm db:migrate` | Áp migration vào `DATABASE_URL` |
+| `pnpm db:migrate` | Áp migration vào `DATABASE_URL_UNPOOLED`, không có thì vào `DATABASE_URL` |
 | `pnpm db:import-decks` | Import Course từ `content/courses/` và Curated Deck từ `content/decks/` vào `DATABASE_URL` |
 | `pnpm db:set-operator <email> [--off]` | Bật (hoặc tắt với `--off`) cờ Operator cho tài khoản có email đó; tài khoản cần đăng nhập ít nhất một lần |
 
