@@ -136,3 +136,43 @@
     animation: none;
   }
 }
+
+/* How an answer went, and a finished lesson: see src/components/lesson.tsx. */
+@theme {
+  --animate-answer-pop: answer-pop 320ms ease-out;
+  --animate-answer-shake: answer-shake 380ms ease-in-out;
+  --animate-celebrate: celebrate 600ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  --animate-burst: burst 700ms ease-out forwards;
+
+  @keyframes answer-pop {
+    50% {
+      transform: scale(1.03);
+    }
+  }
+  @keyframes answer-shake {
+    20%,
+    60% {
+      transform: translateX(-6px);
+    }
+    40%,
+    80% {
+      transform: translateX(6px);
+    }
+  }
+  @keyframes celebrate {
+    from {
+      transform: scale(0.4) rotate(-15deg);
+      opacity: 0;
+    }
+  }
+  @keyframes burst {
+    from {
+      transform: rotate(var(--angle)) translateY(0) scale(1);
+      opacity: 1;
+    }
+    to {
+      transform: rotate(var(--angle)) translateY(-52px) scale(0.4);
+      opacity: 0;
+    }
+  }
+}

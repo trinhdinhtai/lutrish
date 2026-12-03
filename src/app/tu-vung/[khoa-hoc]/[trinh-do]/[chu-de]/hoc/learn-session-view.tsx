@@ -194,6 +194,7 @@ export function LearnSessionView({
       <Message
         icon={<PartyPopper />}
         title="Xong một bài!"
+        celebrate
         description={
           missed > 0
             ? `${finished.length} từ mới đã vào lịch ôn tập. ${missed} từ bạn còn nhầm sẽ được nhắc ôn sớm hơn.`

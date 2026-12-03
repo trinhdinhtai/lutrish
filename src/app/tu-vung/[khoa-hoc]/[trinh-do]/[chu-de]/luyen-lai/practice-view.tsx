@@ -137,6 +137,7 @@ function Finished({
     <Message
       icon={<PartyPopper />}
       title="Xong một lượt luyện!"
+      celebrate
       description={
         missed > 0
           ? `Bạn còn nhầm ${missed} từ. Lịch ôn tập của bạn không đổi.`
