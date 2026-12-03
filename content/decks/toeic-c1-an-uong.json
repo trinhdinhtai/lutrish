@@ -1,0 +1,107 @@
+{
+  "slug": "toeic-c1-an-uong",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "an-uong",
+  "words": [
+    {
+      "term": "agricultural",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc nông nghiệp",
+      "ipaUk": "/ˌæɡrɪˈkʌltʃərəl/",
+      "ipaUs": "/ˌæɡrɪˈkʌltʃərəl/",
+      "example": "The country's economy is mainly agricultural.",
+      "exampleTranslation": "Nền kinh tế của đất nước chủ yếu là nông nghiệp."
+    },
+    {
+      "term": "appetite",
+      "partOfSpeech": "n",
+      "meaning": "cảm giác thèm ăn",
+      "ipaUk": "/ˈæpɪtaɪt/",
+      "ipaUs": "/ˈæpɪtaɪt/",
+      "example": "After the long walk, I had a huge appetite.",
+      "exampleTranslation": "Sau chuyến đi bộ dài, tôi có cảm giác thèm ăn rất lớn."
+    },
+    {
+      "term": "blend",
+      "partOfSpeech": "v",
+      "meaning": "trộn lẫn",
+      "ipaUk": "/blend/",
+      "ipaUs": "/blend/",
+      "example": "Blend the ingredients until smooth.",
+      "exampleTranslation": "Trộn các nguyên liệu cho đến khi mịn."
+    },
+    {
+      "term": "cater",
+      "partOfSpeech": "v",
+      "meaning": "cung cấp, phục vụ",
+      "ipaUk": "/ˈkeɪtə(r)/",
+      "ipaUs": "/ˈkeɪtər/",
+      "example": "The hotel caters for weddings and conferences.",
+      "exampleTranslation": "Khách sạn phục vụ cho các đám cưới và hội nghị."
+    },
+    {
+      "term": "cocktail",
+      "partOfSpeech": "n",
+      "meaning": "rượu cocktail",
+      "ipaUk": "/ˈkɒkteɪl/",
+      "ipaUs": "/ˈkɑːkteɪl/",
+      "example": "He ordered a cocktail at the bar.",
+      "exampleTranslation": "Anh ấy gọi một ly cocktail tại quầy bar."
+    },
+    {
+      "term": "dip",
+      "partOfSpeech": "v",
+      "meaning": "nhúng, chấm",
+      "ipaUk": "/dɪp/",
+      "ipaUs": "/dɪp/",
+      "example": "She dipped the brush into the paint.",
+      "exampleTranslation": "Cô ấy nhúng cọ vào sơn."
+    },
+    {
+      "term": "fibre",
+      "partOfSpeech": "n",
+      "meaning": "chất xơ",
+      "ipaUk": "/ˈfaɪbə(r)/",
+      "ipaUs": "/ˈfaɪbər/",
+      "example": "Eating enough fibre is important for digestion.",
+      "exampleTranslation": "Ăn đủ chất xơ rất quan trọng cho tiêu hoá."
+    },
+    {
+      "term": "grind",
+      "partOfSpeech": "v",
+      "meaning": "nghiền, xay",
+      "ipaUk": "/ɡraɪnd/",
+      "ipaUs": "/ɡraɪnd/",
+      "example": "She grinds coffee beans every morning.",
+      "exampleTranslation": "Cô ấy xay hạt cà phê mỗi sáng."
+    },
+    {
+      "term": "harvest",
+      "partOfSpeech": "n",
+      "meaning": "vụ thu hoạch, sự thu hoạch",
+      "ipaUk": "/ˈhɑːvɪst/",
+      "ipaUs": "/ˈhɑːrvɪst/",
+      "example": "The farmers were busy with the harvest.",
+      "exampleTranslation": "Những người nông dân đang bận rộn với vụ thu hoạch."
+    },
+    {
+      "term": "stir",
+      "partOfSpeech": "v",
+      "meaning": "khuấy",
+      "ipaUk": "/stɜː(r)/",
+      "ipaUs": "/stɜːr/",
+      "example": "Stir the soup gently.",
+      "exampleTranslation": "Khuấy súp nhẹ nhàng."
+    },
+    {
+      "term": "suck",
+      "partOfSpeech": "v",
+      "meaning": "hút, mút",
+      "ipaUk": "/sʌk/",
+      "ipaUs": "/sʌk/",
+      "example": "The baby sucked on the bottle eagerly.",
+      "exampleTranslation": "Đứa bé háo hức mút bình sữa."
+    }
+  ]
+}
