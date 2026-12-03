@@ -2,11 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
+import { ChevronRight, CircleCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { buttonVariants } from "@/components/ui/button";
-import { Progress, ProgressLabel } from "@/components/ui/progress";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
+import { ProgressRing } from "@/components/progress-ring";
 import { Separator } from "@/components/ui/separator";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
@@ -38,16 +44,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default function BandPage({ params }: Props) {
   return (
     <div className="@container flex w-full flex-col gap-6">
-      <Link
-        href="/tu-vung"
-        className={buttonVariants({
-          variant: "link",
-          className: "h-auto self-start px-0 text-muted-foreground",
-        })}
-      >
-        <ChevronLeft aria-hidden />
-        Từ vựng
-      </Link>
       <Suspense fallback={<TopicsSkeleton />}>
         <BandTopics params={params} />
       </Suspense>
@@ -77,37 +73,43 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   const doneCount = decks.filter(
     (d) => d.wordCount > 0 && (learned[d.slug] ?? 0) >= d.wordCount,
   ).length;
-  // Rounded down, so 100% means every Word; a start shows as under 1%.
-  const percent = wordCount > 0 ? Math.floor((learnedCount / wordCount) * 100) : 0;
-
   return (
     <>
-      <header className="flex flex-col gap-3">
-        {/* The Course above, the level as the title: two tiers need no separator. */}
-        <div className="flex flex-col gap-0.5">
-          <p className="text-sm font-medium text-muted-foreground">{course.title}</p>
-          <h1 className="text-2xl font-semibold tracking-tight text-balance">
-            <span className="sr-only">{course.title} </span>
-            {levelLabel(course.levelScale, level)}
-          </h1>
-        </div>
-        {/* Where the Learner stands in the level, in figures rather than a sliver of bar. */}
-        <Progress
-          value={learnedCount}
-          max={Math.max(wordCount, 1)}
-          aria-valuetext={`${learnedCount}/${wordCount} từ đã học, ${doneCount}/${decks.length} chủ đề đã xong`}
-          className="gap-x-4 gap-y-3"
-        >
-          <ProgressLabel className="sr-only">Tiến độ của trình độ</ProgressLabel>
-          <div className="flex gap-4">
-            <LevelFigure done={learnedCount} total={wordCount} label="Từ đã học" />
-            <Separator orientation="vertical" />
-            <LevelFigure done={doneCount} total={decks.length} label="Chủ đề đã xong" />
+      <header className="flex flex-col gap-4">
+        {/* Where the level sits, as links: one line for what a back link and the Course name said. */}
+        <Breadcrumb aria-label="Đường dẫn">
+          <BreadcrumbList>
+            <BreadcrumbItem>
+              <BreadcrumbLink render={<Link href="/tu-vung" />}>Từ vựng</BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbLink render={<Link href={`/tu-vung/${course.slug}`} />}>
+                {course.title}
+              </BreadcrumbLink>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+        {/* A ring stays compact where a bar would cross a wide page as a sliver. */}
+        <div className="flex items-center gap-4">
+          <ProgressRing
+            value={learnedCount}
+            max={wordCount}
+            label="Tiến độ của trình độ"
+            valueText={`${learnedCount}/${wordCount} từ đã học, ${doneCount}/${decks.length} chủ đề đã xong`}
+          />
+          <div className="flex min-w-0 flex-col gap-2">
+            <h1 className="text-2xl font-semibold tracking-tight text-balance">
+              <span className="sr-only">{course.title} </span>
+              {levelLabel(course.levelScale, level)}
+            </h1>
+            <div className="flex gap-4">
+              <LevelFigure done={learnedCount} total={wordCount} label="Từ đã học" />
+              <Separator orientation="vertical" />
+              <LevelFigure done={doneCount} total={decks.length} label="Chủ đề đã xong" />
+            </div>
           </div>
-          <span className="ml-auto self-end text-lg font-semibold text-primary tabular-nums">
-            {learnedCount > 0 && percent === 0 ? "<1" : percent}%
-          </span>
-        </Progress>
+        </div>
       </header>
       {/* Columns follow the room beside the sidebar, not the window, so a card stays wide enough for its title. */}
       {/* Rows sit apart enough for the Đang học badge on a card's top edge. */}
