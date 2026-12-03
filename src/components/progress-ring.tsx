@@ -15,6 +15,7 @@ export function ProgressRing({
   max,
   label,
   valueText,
+  size = "md",
   className,
 }: {
   value: number;
@@ -23,6 +24,8 @@ export function ProgressRing({
   label: string;
   /** How screen readers read the value, such as "36/878 từ đã học". */
   valueText: string;
+  /** md heads a page; sm sits on a card. */
+  size?: "sm" | "md";
   className?: string;
 }) {
   const share = max > 0 ? Math.min(value / max, 1) : 0;
@@ -38,7 +41,11 @@ export function ProgressRing({
       aria-valuemax={max}
       aria-valuenow={value}
       aria-valuetext={valueText}
-      className={cn("relative grid size-18 shrink-0 place-items-center", className)}
+      className={cn(
+        "relative grid shrink-0 place-items-center",
+        size === "md" ? "size-18" : "size-12",
+        className,
+      )}
     >
       <svg aria-hidden viewBox={`0 0 ${SIZE} ${SIZE}`} className="absolute inset-0 -rotate-90">
         <circle
@@ -65,7 +72,10 @@ export function ProgressRing({
           className={cn("stroke-primary motion-safe:animate-ring-fill", share === 0 && "hidden")}
         />
       </svg>
-      <span aria-hidden className="text-sm font-semibold tabular-nums">
+      <span
+        aria-hidden
+        className={cn("font-semibold tabular-nums", size === "md" ? "text-sm" : "text-xs")}
+      >
         {shown}%
       </span>
     </div>
