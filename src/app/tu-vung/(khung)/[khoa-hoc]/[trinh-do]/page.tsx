@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
 import type { CuratedDeckSummary } from "@/core";
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function BandPage({ params }: Props) {
   return (
-    <div className="flex w-full flex-col gap-6">
+    <div className="@container flex w-full flex-col gap-6">
       <Link
         href="/tu-vung"
         className={buttonVariants({
@@ -93,7 +94,6 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           value={learnedCount}
           max={Math.max(wordCount, 1)}
           aria-valuetext={`${learnedCount}/${wordCount} từ đã học`}
-          className="max-w-md"
         >
           <ProgressLabel>Đã học</ProgressLabel>
           <span className="ml-auto text-sm text-muted-foreground tabular-nums">
@@ -101,7 +101,9 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           </span>
         </Progress>
       </header>
-      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+      {/* Columns follow the room beside the sidebar, not the window, so a card stays wide enough for its title. */}
+      {/* Rows sit apart enough for the Đang học badge on a card's top edge. */}
+      <ul className="grid grid-cols-1 gap-x-3 gap-y-5 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4">
         {decks.map((deck) => (
           <li key={deck.slug}>
             <TopicCard
@@ -141,48 +143,50 @@ function TopicCard({
       href={done ? practicePath(deck) : learnPath(deck)}
       practice={done}
       listHref={deckPath(deck)}
-      className="group flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="group relative flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
+      {/* On the card's top edge, clear of the title. */}
+      {studying && <Badge className="absolute -top-2.5 right-4">Đang học</Badge>}
       <span className="flex items-start gap-3">
         <span
           aria-hidden
-          className="grid size-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground"
+          // A topic under way has its icon filled, to be found at a glance.
+          className={cn(
+            "grid size-10 shrink-0 place-items-center rounded-xl transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground",
+            studying ? "bg-primary text-primary-foreground" : "bg-primary/10 text-primary",
+          )}
         >
           <Icon className="size-5" />
         </span>
         <span className="flex min-w-0 flex-1 flex-col">
-          <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span className="font-semibold tracking-tight text-balance">
-              {deck.topic.name}
+          <span className="font-semibold tracking-tight text-balance">{deck.topic.name}</span>
+          {/* Where the Learner stands sits by the word count, so every bar spans the card. */}
+          {done ? (
+            // One phrase, like "Đã học 12/35 từ", so a narrow card wraps it as text.
+            <span className="text-sm font-medium text-primary tabular-nums">
+              <CircleCheck aria-hidden className="mr-1 inline size-3.5 align-[-0.15em]" />
+              Đã học hết <span className="whitespace-nowrap">{deck.wordCount} từ</span>
             </span>
-            {studying && <Badge variant="secondary">Đang học</Badge>}
-          </span>
-          <span className="text-sm text-muted-foreground tabular-nums">
-            {deck.wordCount} từ
-          </span>
+          ) : (
+            <span className="text-sm text-muted-foreground tabular-nums">
+              {/* An empty bar says not started; the count is all that needs saying. */}
+              {learned > 0 && "Đã học "}
+              <span className="whitespace-nowrap">
+                {learned > 0 ? `${learned}/${deck.wordCount}` : deck.wordCount} từ
+              </span>
+            </span>
+          )}
         </span>
         <ChevronRight
           aria-hidden
           className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
         />
       </span>
-      <span className="mt-auto flex items-center gap-3">
-        <span aria-hidden className="h-1.5 flex-1 overflow-hidden rounded-full bg-muted">
-          <span
-            className="block h-full rounded-full bg-primary"
-            style={{ width: `${Math.round(share * 100)}%` }}
-          />
-        </span>
-        {done ? (
-          <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
-            <CircleCheck aria-hidden className="size-3.5" />
-            Đã học hết
-          </span>
-        ) : (
-          <span className="text-xs text-muted-foreground tabular-nums">
-            {learned > 0 ? `Đã học ${learned}/${deck.wordCount}` : "Chưa học"}
-          </span>
-        )}
+      <span aria-hidden className="mt-auto block h-1.5 w-full overflow-hidden rounded-full bg-muted">
+        <span
+          className="block h-full rounded-full bg-primary"
+          style={{ width: `${Math.round(share * 100)}%` }}
+        />
       </span>
     </LearnModeDialog>
   );
