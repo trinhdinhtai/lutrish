@@ -54,15 +54,24 @@ export function LearnModeDialog({
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
+  /** Bumped as the page is hidden, to start the dialog over. */
+  const [instance, setInstance] = useState(0);
   // Next keeps a page's state when the Learner leaves it, so a dialog left
   // open by choosing a way to learn would be open again on Back. Closing
-  // it as the page is hidden avoids that.
-  useLayoutEffect(() => () => setOpen(false), []);
+  // it as the page is hidden avoids that; a fresh dialog, rather than a
+  // closed one, has no closing animation left to play once the page shows.
+  useLayoutEffect(
+    () => () => {
+      setOpen(false);
+      setInstance((i) => i + 1);
+    },
+    [],
+  );
 
   const name = (mode: LessonMode) => (practice ? MODES[mode].practiceName : MODES[mode].learnName);
 
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog key={instance} open={open} onOpenChange={setOpen}>
       <DialogTrigger className={className}>{children}</DialogTrigger>
       <DialogContent>
         <DialogHeader>
