@@ -11,6 +11,7 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { MODES, type LessonMode } from "@/lib/lesson";
 
 const option =
   "group flex items-start gap-3 rounded-xl p-4 outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50";
@@ -19,19 +20,29 @@ const option =
 const defaultOption = `${option} bg-primary/5 ring-2 ring-primary/50 hover:bg-primary/10`;
 const otherOption = `${option} ring-1 ring-foreground/10 hover:bg-muted/60 hover:ring-primary/30`;
 
+/** What the dialog says above its choices, when learning or practicing. */
+const DESCRIPTIONS = {
+  learn: "Chọn kiểu học từ mới cho chủ đề này.",
+  practice: "Bạn đã học hết chủ đề này. Luyện lại để nhớ chắc hơn; lịch ôn tập không đổi.",
+};
+
 /**
  * A Curated Deck as something to click: it opens a dialog to choose how to
- * learn its new Words, Nạp sâu ghi nhớ or Nạp nhanh với Flashcard.
+ * learn its new Words, Nạp sâu ghi nhớ or Nạp nhanh với Flashcard, or, once
+ * every Word is learned, how to practice them (Luyện lại).
  */
 export function LearnModeDialog({
   topicName,
-  learnHref,
+  href,
+  practice = false,
   className,
   children,
 }: {
   topicName: string;
-  /** The Deck's Learn Session page. */
-  learnHref: string;
+  /** The Deck's Learn Session page, or with `practice` its Luyện lại page. */
+  href: string;
+  /** Whether the Learner has learned every Word, so the Deck is practiced. */
+  practice?: boolean;
   /** Classes of the clickable Deck. */
   className?: string;
   /** What the Deck shows before it is clicked. */
@@ -43,17 +54,19 @@ export function LearnModeDialog({
   // it as the page is hidden avoids that.
   useLayoutEffect(() => () => setOpen(false), []);
 
+  const name = (mode: LessonMode) => (practice ? MODES[mode].practiceName : MODES[mode].learnName);
+
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger className={className}>{children}</DialogTrigger>
       <DialogContent>
         <DialogHeader>
           <DialogTitle>{topicName}</DialogTitle>
-          <DialogDescription>Chọn kiểu học từ mới cho chủ đề này.</DialogDescription>
+          <DialogDescription>{DESCRIPTIONS[practice ? "practice" : "learn"]}</DialogDescription>
         </DialogHeader>
         <ul className="flex flex-col gap-3">
           <li>
-            <Link href={learnHref} className={defaultOption}>
+            <Link href={href} className={defaultOption}>
               <span
                 aria-hidden
                 className="grid size-8 shrink-0 place-items-center rounded-lg bg-primary text-primary-foreground"
@@ -61,16 +74,14 @@ export function LearnModeDialog({
                 <GraduationCap className="size-4" />
               </span>
               <span className="flex flex-1 flex-col gap-1">
-                <span className="font-medium">Nạp sâu ghi nhớ</span>
-                <span className="text-sm text-muted-foreground">
-                  Học kỹ từng từ qua làm quen, quiz, quiz ngược và viết lại.
-                </span>
+                <span className="font-medium">{name("sau")}</span>
+                <span className="text-sm text-muted-foreground">{MODES.sau.detail}</span>
               </span>
               <ChevronRight aria-hidden className="mt-2 size-4 shrink-0 text-muted-foreground" />
             </Link>
           </li>
           <li>
-            <Link href={`${learnHref}?mode=nhanh`} className={otherOption}>
+            <Link href={`${href}?mode=nhanh`} className={otherOption}>
               <span
                 aria-hidden
                 className="grid size-8 shrink-0 place-items-center rounded-lg bg-primary/10 text-primary"
@@ -78,10 +89,8 @@ export function LearnModeDialog({
                 <Zap className="size-4" />
               </span>
               <span className="flex flex-1 flex-col gap-1">
-                <span className="font-medium">Nạp nhanh với Flashcard</span>
-                <span className="text-sm text-muted-foreground">
-                  Chỉ lật thẻ và tự chấm, đi qua nhiều từ nhanh hơn.
-                </span>
+                <span className="font-medium">{name("nhanh")}</span>
+                <span className="text-sm text-muted-foreground">{MODES.nhanh.detail}</span>
               </span>
               <ChevronRight aria-hidden className="mt-2 size-4 shrink-0 text-muted-foreground" />
             </Link>
