@@ -182,8 +182,8 @@ function Burst() {
 
 /** The accents a Word is given in, as Learners read their names. */
 const ACCENTS: { accent: Accent; label: string }[] = [
-  { accent: "uk", label: "Anh" },
-  { accent: "us", label: "Mỹ" },
+  { accent: "uk", label: "Anh-Anh" },
+  { accent: "us", label: "Anh-Mỹ" },
 ];
 
 /** The Word as the front of its Card shows it. */
@@ -197,19 +197,21 @@ export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPl
       <h1 lang="en" className="font-term text-4xl font-bold break-words sm:text-5xl">
         {word.term}
       </h1>
-      {/* Both accents, as dictionaries give them; the Learner's own plays first. */}
-      <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+      {/* Both accents as dictionary rows: label, IPA, then the speaker; the Learner's own plays as the card shows. */}
+      <div className="mx-auto grid w-fit grid-cols-[auto_auto_auto] items-center gap-x-3 gap-y-1">
         {ACCENTS.map(({ accent: shown, label }) => (
-          <div key={shown} className="flex items-center gap-2">
-            <span className="text-sm font-medium text-muted-foreground">{label}</span>
-            <span className="text-lg text-muted-foreground">
+          <div key={shown} className="contents">
+            <Badge variant="outline" className="h-6 justify-self-start px-2 text-xs text-muted-foreground">
+              {label}
+            </Badge>
+            <span className="text-left text-lg text-muted-foreground">
               <Ipa word={word} accent={shown} />
             </span>
             <WordAudioButton
               word={word}
               accent={shown}
               autoPlay={autoPlay && shown === accent}
-              className="rounded-full bg-muted hover:bg-muted-foreground/15 [&_svg:not([class*='size-'])]:size-5"
+              className="rounded-full bg-muted hover:bg-muted-foreground/15"
             />
           </div>
         ))}
