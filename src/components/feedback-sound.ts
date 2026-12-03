@@ -1,8 +1,8 @@
 import { useSyncExternalStore } from "react";
 
 // Short tones for how an answer went, made with Web Audio so there is no
-// file to load. The Learner can turn them off; the choice stays in this
-// browser.
+// file to load. The Learner can turn them off in Cài đặt; the choice stays
+// in this browser.
 
 export type FeedbackSound = "right" | "wrong" | "done";
 
