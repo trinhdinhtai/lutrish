@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronRight, CircleCheck } from "lucide-react";
+import { ChevronRight, CircleCheck, GraduationCap, Library } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import {
@@ -80,11 +80,22 @@ async function BandTopics({ params }: { params: Props["params"] }) {
         <Breadcrumb aria-label="Đường dẫn">
           <BreadcrumbList>
             <BreadcrumbItem>
-              <BreadcrumbLink render={<Link href="/tu-vung" />}>Từ vựng</BreadcrumbLink>
+              {/* The same icon as Từ vựng in the navigation. */}
+              <BreadcrumbLink
+                render={<Link href="/tu-vung" />}
+                className="inline-flex items-center gap-1.5"
+              >
+                <Library aria-hidden className="size-4" />
+                Từ vựng
+              </BreadcrumbLink>
             </BreadcrumbItem>
             <BreadcrumbSeparator />
             <BreadcrumbItem>
-              <BreadcrumbLink render={<Link href={`/tu-vung/${course.slug}`} />}>
+              <BreadcrumbLink
+                render={<Link href={`/tu-vung/${course.slug}`} />}
+                className="inline-flex items-center gap-1.5"
+              >
+                <GraduationCap aria-hidden className="size-4" />
                 {course.title}
               </BreadcrumbLink>
             </BreadcrumbItem>
