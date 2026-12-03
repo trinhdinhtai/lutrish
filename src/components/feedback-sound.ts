@@ -1,8 +1,7 @@
-import { useSyncExternalStore } from "react";
+import { soundOn } from "@/components/sound-setting";
 
 // Short tones for how an answer went, made with Web Audio so there is no
-// file to load. The Learner can turn them off; the choice stays in this
-// browser.
+// file to load. They follow the sound setting in Cài đặt.
 
 export type FeedbackSound = "right" | "wrong" | "done";
 
@@ -23,45 +22,6 @@ const NOTES: Record<FeedbackSound, [number, number, number][]> = {
     [1046.5, 0.33, 0.4],
   ],
 };
-
-const STORAGE_KEY = "lutrish:feedback-sound";
-const listeners = new Set<() => void>();
-
-function soundOn(): boolean {
-  try {
-    return localStorage.getItem(STORAGE_KEY) !== "off";
-  } catch {
-    return true;
-  }
-}
-
-function subscribe(listener: () => void) {
-  listeners.add(listener);
-  // Another tab may change it too.
-  const onStorage = (event: StorageEvent) => {
-    if (event.key === STORAGE_KEY) listener();
-  };
-  window.addEventListener("storage", onStorage);
-  return () => {
-    listeners.delete(listener);
-    window.removeEventListener("storage", onStorage);
-  };
-}
-
-/** Whether feedback sounds are on, as the Learner last set them. */
-export function useFeedbackSoundOn(): boolean {
-  return useSyncExternalStore(subscribe, soundOn, () => true);
-}
-
-export function setFeedbackSoundOn(on: boolean) {
-  try {
-    if (on) localStorage.removeItem(STORAGE_KEY);
-    else localStorage.setItem(STORAGE_KEY, "off");
-  } catch {
-    // Without storage the choice cannot be kept.
-  }
-  listeners.forEach((listener) => listener());
-}
 
 /** The one audio context every sound shares, made on first use. */
 let context: AudioContext | undefined;
