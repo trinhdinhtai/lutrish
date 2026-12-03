@@ -1,0 +1,2357 @@
+{
+  "slug": "toeic-c1-xa-hoi",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "xa-hoi",
+  "words": [
+    {
+      "term": "consent",
+      "partOfSpeech": "n",
+      "meaning": "sự đồng ý, sự cho phép",
+      "ipaUk": "/kənˈsent/",
+      "ipaUs": "/kənˈsent/",
+      "example": "You must obtain consent from the parents before the trip.",
+      "exampleTranslation": "Bạn phải có được sự đồng ý của phụ huynh trước chuyến đi."
+    },
+    {
+      "term": "regime",
+      "partOfSpeech": "n",
+      "meaning": "chế độ",
+      "ipaUk": "/reɪˈʒiːm/",
+      "ipaUs": "/reɪˈʒiːm/",
+      "example": "The old regime was overthrown by the revolution.",
+      "exampleTranslation": "Chế độ cũ đã bị lật đổ bởi cuộc cách mạng."
+    },
+    {
+      "term": "abolish",
+      "partOfSpeech": "v",
+      "meaning": "bãi bỏ, huỷ bỏ",
+      "ipaUk": "/əˈbɒlɪʃ/",
+      "ipaUs": "/əˈbɑːlɪʃ/",
+      "example": "The government decided to abolish the old law.",
+      "exampleTranslation": "Chính phủ quyết định bãi bỏ luật cũ."
+    },
+    {
+      "term": "amend",
+      "partOfSpeech": "v",
+      "meaning": "sửa đổi",
+      "ipaUk": "/əˈmend/",
+      "ipaUs": "/əˈmend/",
+      "example": "The contract was amended to include new terms.",
+      "exampleTranslation": "Hợp đồng đã được sửa đổi để bao gồm các điều khoản mới."
+    },
+    {
+      "term": "enforce",
+      "partOfSpeech": "v",
+      "meaning": "thi hành, áp dụng",
+      "ipaUk": "/ɪnˈfɔːs/",
+      "ipaUs": "/ɪnˈfɔːrs/",
+      "example": "The police must enforce the law fairly.",
+      "exampleTranslation": "Cảnh sát phải thi hành luật một cách công bằng."
+    },
+    {
+      "term": "cooperate",
+      "partOfSpeech": "v",
+      "meaning": "hợp tác",
+      "ipaUk": "/kəʊˈɒpəreɪt/",
+      "ipaUs": "/koʊˈɑːpəreɪt/",
+      "example": "The two companies decided to cooperate on the project.",
+      "exampleTranslation": "Hai công ty đã quyết định hợp tác trong dự án."
+    },
+    {
+      "term": "initiate",
+      "partOfSpeech": "v",
+      "meaning": "khởi xướng",
+      "ipaUk": "/ɪˈnɪʃieɪt/",
+      "ipaUs": "/ɪˈnɪʃieɪt/",
+      "example": "The company plans to initiate a new project.",
+      "exampleTranslation": "Công ty dự định khởi xướng một dự án mới."
+    },
+    {
+      "term": "ministry",
+      "partOfSpeech": "n",
+      "meaning": "bộ",
+      "ipaUk": "/ˈmɪnɪstri/",
+      "ipaUs": "/ˈmɪnɪstri/",
+      "example": "She works at the Ministry of Education.",
+      "exampleTranslation": "Cô ấy làm việc tại Bộ Giáo dục."
+    },
+    {
+      "term": "advocate",
+      "partOfSpeech": "n",
+      "meaning": "người ủng hộ",
+      "ipaUk": "/ˈædvəkət/",
+      "ipaUs": "/ˈædvəkət/",
+      "example": "She is a strong advocate for human rights.",
+      "exampleTranslation": "Cô ấy là một người ủng hộ mạnh mẽ cho nhân quyền."
+    },
+    {
+      "term": "ideology",
+      "partOfSpeech": "n",
+      "meaning": "hệ tư tưởng",
+      "ipaUk": "/ˌaɪdiˈɒlədʒi/",
+      "ipaUs": "/ˌaɪdiˈɑːlədʒi/",
+      "example": "His ideology was shaped by his early experiences.",
+      "exampleTranslation": "Hệ tư tưởng của ông ấy được hình thành từ những trải nghiệm ban đầu."
+    },
+    {
+      "term": "intervene",
+      "partOfSpeech": "v",
+      "meaning": "can thiệp",
+      "ipaUk": "/ˌɪntəˈviːn/",
+      "ipaUs": "/ˌɪntərˈviːn/",
+      "example": "The teacher had to intervene to stop the fight.",
+      "exampleTranslation": "Giáo viên phải can thiệp để dừng cuộc đánh nhau."
+    },
+    {
+      "term": "behalf",
+      "partOfSpeech": "n",
+      "meaning": "đại diện",
+      "ipaUk": "/bɪˈhɑːf/",
+      "ipaUs": "/bɪˈhæf/",
+      "example": "I spoke on behalf of my team.",
+      "exampleTranslation": "Tôi đã phát biểu đại diện cho nhóm của mình."
+    },
+    {
+      "term": "unify",
+      "partOfSpeech": "v",
+      "meaning": "thống nhất",
+      "ipaUk": "/ˈjuːnɪfaɪ/",
+      "ipaUs": "/ˈjuːnɪfaɪ/",
+      "example": "The leader aimed to unify the divided nation.",
+      "exampleTranslation": "Nhà lãnh đạo nhằm mục đích thống nhất quốc gia bị chia rẽ."
+    },
+    {
+      "term": "violate",
+      "partOfSpeech": "v",
+      "meaning": "vi phạm",
+      "ipaUk": "/ˈvaɪəleɪt/",
+      "ipaUs": "/ˈvaɪəleɪt/",
+      "example": "He was fined for violating the traffic laws.",
+      "exampleTranslation": "Anh ta bị phạt vì vi phạm luật giao thông."
+    },
+    {
+      "term": "invoke",
+      "partOfSpeech": "v",
+      "meaning": "viện dẫn",
+      "ipaUk": "/ɪnˈvəʊk/",
+      "ipaUs": "/ɪnˈvoʊk/",
+      "example": "They invoked a rarely used law to stop the construction.",
+      "exampleTranslation": "Họ viện dẫn một luật hiếm khi được sử dụng để ngăn chặn việc xây dựng."
+    },
+    {
+      "term": "abuse",
+      "partOfSpeech": "n",
+      "meaning": "sự lạm dụng",
+      "ipaUk": "/əˈbjuːs/",
+      "ipaUs": "/əˈbjuːs/",
+      "example": "Drug abuse is a serious problem.",
+      "exampleTranslation": "Lạm dụng ma tuý là một vấn đề nghiêm trọng."
+    },
+    {
+      "term": "accountability",
+      "partOfSpeech": "n",
+      "meaning": "trách nhiệm giải trình",
+      "ipaUk": "/əˌkaʊntəˈbɪləti/",
+      "ipaUs": "/əˌkaʊntəˈbɪləti/",
+      "example": "The new policy increases the accountability of managers for their team's performance.",
+      "exampleTranslation": "Chính sách mới tăng cường trách nhiệm giải trình của các quản lý đối với hiệu suất của nhóm họ."
+    },
+    {
+      "term": "accountable",
+      "partOfSpeech": "adj",
+      "meaning": "có trách nhiệm",
+      "ipaUk": "/əˈkaʊntəbl/",
+      "ipaUs": "/əˈkaʊntəbl/",
+      "example": "The CEO is accountable to the board for the company's financial results.",
+      "exampleTranslation": "Giám đốc điều hành phải chịu trách nhiệm trước hội đồng quản trị về kết quả tài chính của công ty."
+    },
+    {
+      "term": "accusation",
+      "partOfSpeech": "n",
+      "meaning": "sự buộc tội",
+      "ipaUk": "/ˌækjuˈzeɪʃn/",
+      "ipaUs": "/ˌækjuˈzeɪʃn/",
+      "example": "The accusation of theft was completely false.",
+      "exampleTranslation": "Sự buộc tội trộm cắp là hoàn toàn sai."
+    },
+    {
+      "term": "accused",
+      "partOfSpeech": "n",
+      "meaning": "bị cáo",
+      "ipaUk": "/əˈkjuːzd/",
+      "ipaUs": "/əˈkjuːzd/",
+      "example": "The accused stood silently as the verdict was read.",
+      "exampleTranslation": "Bị cáo đứng im lặng khi bản án được đọc."
+    },
+    {
+      "term": "activist",
+      "partOfSpeech": "n",
+      "meaning": "nhà hoạt động",
+      "ipaUk": "/ˈæktɪvɪst/",
+      "ipaUs": "/ˈæktɪvɪst/",
+      "example": "The activist organised a protest for climate change.",
+      "exampleTranslation": "Nhà hoạt động đã tổ chức một cuộc biểu tình vì biến đổi khí hậu."
+    },
+    {
+      "term": "aggression",
+      "partOfSpeech": "n",
+      "meaning": "sự xâm lược",
+      "ipaUk": "/əˈɡreʃn/",
+      "ipaUs": "/əˈɡreʃn/",
+      "example": "The country's aggression led to war.",
+      "exampleTranslation": "Sự xâm lược của quốc gia đó đã dẫn đến chiến tranh."
+    },
+    {
+      "term": "allegation",
+      "partOfSpeech": "n",
+      "meaning": "lời cáo buộc",
+      "ipaUk": "/ˌæləˈɡeɪʃn/",
+      "ipaUs": "/ˌæləˈɡeɪʃn/",
+      "example": "The allegation was proven false.",
+      "exampleTranslation": "Lời cáo buộc đã được chứng minh là sai."
+    },
+    {
+      "term": "allege",
+      "partOfSpeech": "v",
+      "meaning": "cáo buộc, cho rằng",
+      "ipaUk": "/əˈledʒ/",
+      "ipaUs": "/əˈledʒ/",
+      "example": "They allege that he stole the money.",
+      "exampleTranslation": "Họ cáo buộc rằng anh ta đã lấy trộm tiền."
+    },
+    {
+      "term": "allegedly",
+      "partOfSpeech": "adv",
+      "meaning": "theo như lời đồn",
+      "ipaUk": "/əˈledʒɪdli/",
+      "ipaUs": "/əˈledʒɪdli/",
+      "example": "He allegedly committed the crime.",
+      "exampleTranslation": "Anh ta bị cáo buộc là đã phạm tội."
+    },
+    {
+      "term": "alliance",
+      "partOfSpeech": "n",
+      "meaning": "liên minh",
+      "ipaUk": "/əˈlaɪəns/",
+      "ipaUs": "/əˈlaɪəns/",
+      "example": "The two countries formed an alliance.",
+      "exampleTranslation": "Hai quốc gia đã thành lập một liên minh."
+    },
+    {
+      "term": "ally",
+      "partOfSpeech": "n",
+      "meaning": "đồng minh",
+      "ipaUk": "/ˈælaɪ/",
+      "ipaUs": "/ˈælaɪ/",
+      "example": "The US is a close ally of the UK.",
+      "exampleTranslation": "Mỹ là đồng minh thân cận của Anh."
+    },
+    {
+      "term": "ambassador",
+      "partOfSpeech": "n",
+      "meaning": "đại sứ",
+      "ipaUk": "/æmˈbæsədə(r)/",
+      "ipaUs": "/æmˈbæsədər/",
+      "example": "The ambassador met with the president.",
+      "exampleTranslation": "Đại sứ đã gặp tổng thống."
+    },
+    {
+      "term": "amendment",
+      "partOfSpeech": "n",
+      "meaning": "sự sửa đổi",
+      "ipaUk": "/əˈmendmənt/",
+      "ipaUs": "/əˈmendmənt/",
+      "example": "The amendment was passed by Parliament.",
+      "exampleTranslation": "Bản sửa đổi đã được Quốc hội thông qua."
+    },
+    {
+      "term": "assassination",
+      "partOfSpeech": "n",
+      "meaning": "vụ ám sát",
+      "ipaUk": "/əˌsæsɪˈneɪʃn/",
+      "ipaUs": "/əˌsæsɪˈneɪʃn/",
+      "example": "The assassination shocked the nation.",
+      "exampleTranslation": "Vụ ám sát đã gây chấn động cả nước."
+    },
+    {
+      "term": "assault",
+      "partOfSpeech": "n",
+      "meaning": "cuộc tấn công",
+      "ipaUk": "/əˈsɔːlt/",
+      "ipaUs": "/əˈsɔːlt/",
+      "example": "He was charged with assault.",
+      "exampleTranslation": "Anh ta bị buộc tội tấn công."
+    },
+    {
+      "term": "assembly",
+      "partOfSpeech": "n",
+      "meaning": "hội đồng, nghị viện",
+      "ipaUk": "/əˈsembli/",
+      "ipaUs": "/əˈsembli/",
+      "example": "The regional assembly meets every month.",
+      "exampleTranslation": "Hội đồng khu vực họp mỗi tháng."
+    },
+    {
+      "term": "asylum",
+      "partOfSpeech": "n",
+      "meaning": "sự tị nạn",
+      "ipaUk": "/əˈsaɪləm/",
+      "ipaUs": "/əˈsaɪləm/",
+      "example": "He applied for asylum after fleeing his country.",
+      "exampleTranslation": "Anh ấy xin tị nạn sau khi chạy khỏi đất nước."
+    },
+    {
+      "term": "atrocity",
+      "partOfSpeech": "n",
+      "meaning": "hành động tàn bạo",
+      "ipaUk": "/əˈtrɒsəti/",
+      "ipaUs": "/əˈtrɑːsəti/",
+      "example": "The war was marked by numerous atrocities.",
+      "exampleTranslation": "Cuộc chiến ấy đầy rẫy những hành động tàn bạo."
+    },
+    {
+      "term": "attorney",
+      "partOfSpeech": "n",
+      "meaning": "luật sư",
+      "ipaUk": "/əˈtɜːni/",
+      "ipaUs": "/əˈtɜːrni/",
+      "example": "The attorney presented a strong case in court.",
+      "exampleTranslation": "Luật sư đã trình bày một vụ kiện mạnh mẽ trước toà."
+    },
+    {
+      "term": "authorise",
+      "partOfSpeech": "v",
+      "meaning": "cho phép",
+      "ipaUk": "/ˈɔːθəraɪz/",
+      "ipaUs": "/ˈɔːθəraɪz/",
+      "example": "The manager authorised the payment.",
+      "exampleTranslation": "Người quản lý đã cho phép thanh toán."
+    },
+    {
+      "term": "autonomy",
+      "partOfSpeech": "n",
+      "meaning": "quyền tự trị",
+      "ipaUk": "/ɔːˈtɒnəmi/",
+      "ipaUs": "/ɔːˈtɑːnəmi/",
+      "example": "The region was granted full autonomy by the central government.",
+      "exampleTranslation": "Khu vực đó đã được chính quyền trung ương trao quyền tự trị hoàn toàn."
+    },
+    {
+      "term": "backing",
+      "partOfSpeech": "n",
+      "meaning": "sự ủng hộ, hỗ trợ",
+      "ipaUk": "/ˈbækɪŋ/",
+      "ipaUs": "/ˈbækɪŋ/",
+      "example": "The project received financial backing from several investors.",
+      "exampleTranslation": "Dự án đã nhận được sự hỗ trợ tài chính từ một số nhà đầu tư."
+    },
+    {
+      "term": "bail",
+      "partOfSpeech": "n",
+      "meaning": "tiền bảo lãnh",
+      "ipaUk": "/beɪl/",
+      "ipaUs": "/beɪl/",
+      "example": "The judge set bail at £10,000.",
+      "exampleTranslation": "Thẩm phán đặt mức tiền bảo lãnh là 10.000 bảng."
+    },
+    {
+      "term": "ballot",
+      "partOfSpeech": "n",
+      "meaning": "cuộc bỏ phiếu",
+      "ipaUk": "/ˈbælət/",
+      "ipaUs": "/ˈbælət/",
+      "example": "The union held a ballot of its members on strike action.",
+      "exampleTranslation": "Công đoàn đã tổ chức cho các thành viên bỏ phiếu về việc đình công."
+    },
+    {
+      "term": "battlefield",
+      "partOfSpeech": "n",
+      "meaning": "chiến trường",
+      "ipaUk": "/ˈbætlfiːld/",
+      "ipaUs": "/ˈbætlfiːld/",
+      "example": "The battlefield was covered in fog after the fight.",
+      "exampleTranslation": "Chiến trường bị bao phủ bởi sương mù sau trận đánh."
+    },
+    {
+      "term": "breach",
+      "partOfSpeech": "n",
+      "meaning": "vi phạm",
+      "ipaUk": "/briːtʃ/",
+      "ipaUs": "/briːtʃ/",
+      "example": "The company was sued for breach of contract.",
+      "exampleTranslation": "Công ty bị kiện vì vi phạm hợp đồng."
+    },
+    {
+      "term": "brutal",
+      "partOfSpeech": "adj",
+      "meaning": "tàn bạo",
+      "ipaUk": "/ˈbruːtl/",
+      "ipaUs": "/ˈbruːtl/",
+      "example": "The brutal attack shocked the entire community.",
+      "exampleTranslation": "Cuộc tấn công tàn bạo đã gây sốc cho toàn bộ cộng đồng."
+    },
+    {
+      "term": "bureaucracy",
+      "partOfSpeech": "n",
+      "meaning": "bộ máy quan liêu",
+      "ipaUk": "/bjʊəˈrɒkrəsi/",
+      "ipaUs": "/bjʊˈrɑːkrəsi/",
+      "example": "The bureaucracy slowed down the approval process.",
+      "exampleTranslation": "Bộ máy quan liêu làm chậm quá trình phê duyệt."
+    },
+    {
+      "term": "cabinet",
+      "partOfSpeech": "n",
+      "meaning": "nội các",
+      "ipaUk": "/ˈkæbɪnət/",
+      "ipaUs": "/ˈkæbɪnət/",
+      "example": "The cabinet met to discuss the crisis.",
+      "exampleTranslation": "Nội các đã họp để thảo luận về cuộc khủng hoảng."
+    },
+    {
+      "term": "casualty",
+      "partOfSpeech": "n",
+      "meaning": "người thương vong",
+      "ipaUk": "/ˈkæʒuəlti/",
+      "ipaUs": "/ˈkæʒuəlti/",
+      "example": "The explosion caused many casualties.",
+      "exampleTranslation": "Vụ nổ đã gây ra nhiều thương vong."
+    },
+    {
+      "term": "cemetery",
+      "partOfSpeech": "n",
+      "meaning": "nghĩa trang",
+      "ipaUk": "/ˈsemətri/",
+      "ipaUs": "/ˈseməteri/",
+      "example": "They visited the cemetery to pay respects to their ancestors.",
+      "exampleTranslation": "Họ đến thăm nghĩa trang để tỏ lòng kính trọng tổ tiên."
+    },
+    {
+      "term": "chaos",
+      "partOfSpeech": "n",
+      "meaning": "hỗn loạn",
+      "ipaUk": "/ˈkeɪɒs/",
+      "ipaUs": "/ˈkeɪɑːs/",
+      "example": "The room was in chaos after the party.",
+      "exampleTranslation": "Căn phòng hỗn loạn sau bữa tiệc."
+    },
+    {
+      "term": "charter",
+      "partOfSpeech": "n",
+      "meaning": "hiến chương, điều lệ",
+      "ipaUk": "/ˈtʃɑːtə(r)/",
+      "ipaUs": "/ˈtʃɑːrtər/",
+      "example": "The new charter protects the rights of patients.",
+      "exampleTranslation": "Bản hiến chương mới bảo vệ quyền lợi của bệnh nhân."
+    },
+    {
+      "term": "citizenship",
+      "partOfSpeech": "n",
+      "meaning": "quyền công dân",
+      "ipaUk": "/ˈsɪtɪzənʃɪp/",
+      "ipaUs": "/ˈsɪtɪzənʃɪp/",
+      "example": "He applied for Canadian citizenship.",
+      "exampleTranslation": "Anh ấy đã nộp đơn xin quyền công dân Canada."
+    },
+    {
+      "term": "civic",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về công dân",
+      "ipaUk": "/ˈsɪvɪk/",
+      "ipaUs": "/ˈsɪvɪk/",
+      "example": "Voting is a civic duty.",
+      "exampleTranslation": "Bầu cử là một nghĩa vụ công dân."
+    },
+    {
+      "term": "civilian",
+      "partOfSpeech": "n",
+      "meaning": "thường dân",
+      "ipaUk": "/səˈvɪliən/",
+      "ipaUs": "/səˈvɪliən/",
+      "example": "The army tried to protect civilians during the conflict.",
+      "exampleTranslation": "Quân đội cố gắng bảo vệ thường dân trong cuộc xung đột."
+    },
+    {
+      "term": "clash",
+      "partOfSpeech": "n",
+      "meaning": "cuộc đụng độ",
+      "ipaUk": "/klæʃ/",
+      "ipaUs": "/klæʃ/",
+      "example": "There were violent clashes between police and protesters.",
+      "exampleTranslation": "Đã có những cuộc đụng độ bạo lực giữa cảnh sát và người biểu tình."
+    },
+    {
+      "term": "coalition",
+      "partOfSpeech": "n",
+      "meaning": "liên minh",
+      "ipaUk": "/ˌkəʊəˈlɪʃn/",
+      "ipaUs": "/ˌkoʊəˈlɪʃn/",
+      "example": "After the election, the two parties formed a coalition.",
+      "exampleTranslation": "Sau cuộc bầu cử, hai đảng đã thành lập chính phủ liên minh."
+    },
+    {
+      "term": "collective",
+      "partOfSpeech": "adj",
+      "meaning": "tập thể, chung",
+      "ipaUk": "/kəˈlektɪv/",
+      "ipaUs": "/kəˈlektɪv/",
+      "example": "The team made a collective decision to proceed.",
+      "exampleTranslation": "Nhóm đã đưa ra một quyết định tập thể để tiến hành."
+    },
+    {
+      "term": "colonial",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc địa",
+      "ipaUk": "/kəˈləʊniəl/",
+      "ipaUs": "/kəˈloʊniəl/",
+      "example": "The country gained independence from colonial rule.",
+      "exampleTranslation": "Đất nước giành được độc lập khỏi ách thống trị thuộc địa."
+    },
+    {
+      "term": "combat",
+      "partOfSpeech": "n",
+      "meaning": "trận chiến, chiến đấu",
+      "ipaUk": "/ˈkɒmbæt/",
+      "ipaUs": "/ˈkɑːmbæt/",
+      "example": "The soldiers were trained for hand-to-hand combat.",
+      "exampleTranslation": "Những người lính được huấn luyện để chiến đấu tay không."
+    },
+    {
+      "term": "commissioner",
+      "partOfSpeech": "n",
+      "meaning": "uỷ viên",
+      "ipaUk": "/kəˈmɪʃənə(r)/",
+      "ipaUs": "/kəˈmɪʃənər/",
+      "example": "The commissioner attended the meeting.",
+      "exampleTranslation": "Uỷ viên đã tham dự cuộc họp."
+    },
+    {
+      "term": "communist",
+      "partOfSpeech": "adj",
+      "meaning": "cộng sản",
+      "ipaUk": "/ˈkɒmjənɪst/",
+      "ipaUs": "/ˈkɑːmjənɪst/",
+      "example": "The country was governed by a communist party for decades.",
+      "exampleTranslation": "Đất nước bị cai trị bởi một đảng cộng sản trong nhiều thập kỷ."
+    },
+    {
+      "term": "compliance",
+      "partOfSpeech": "n",
+      "meaning": "sự tuân thủ",
+      "ipaUk": "/kəmˈplaɪəns/",
+      "ipaUs": "/kəmˈplaɪəns/",
+      "example": "The company's compliance with safety regulations is regularly checked.",
+      "exampleTranslation": "Sự tuân thủ các quy định an toàn của công ty được kiểm tra thường xuyên."
+    },
+    {
+      "term": "comply",
+      "partOfSpeech": "v",
+      "meaning": "tuân thủ",
+      "ipaUk": "/kəmˈplaɪ/",
+      "ipaUs": "/kəmˈplaɪ/",
+      "example": "All visitors must comply with the museum's rules.",
+      "exampleTranslation": "Tất cả du khách phải tuân thủ các quy định của bảo tàng."
+    },
+    {
+      "term": "compromise",
+      "partOfSpeech": "n",
+      "meaning": "sự thoả hiệp",
+      "ipaUk": "/ˈkɒmprəmaɪz/",
+      "ipaUs": "/ˈkɑːmprəmaɪz/",
+      "example": "They reached a compromise after long negotiations.",
+      "exampleTranslation": "Họ đã đạt được một sự thoả hiệp sau những cuộc đàm phán dài."
+    },
+    {
+      "term": "concession",
+      "partOfSpeech": "n",
+      "meaning": "sự nhượng bộ",
+      "ipaUk": "/kənˈseʃn/",
+      "ipaUs": "/kənˈseʃn/",
+      "example": "The company made several concessions to the workers' demands.",
+      "exampleTranslation": "Công ty đã đưa ra một số nhượng bộ trước yêu cầu của công nhân."
+    },
+    {
+      "term": "condemn",
+      "partOfSpeech": "v",
+      "meaning": "lên án",
+      "ipaUk": "/kənˈdem/",
+      "ipaUs": "/kənˈdem/",
+      "example": "The government condemned the violent protests.",
+      "exampleTranslation": "Chính phủ lên án các cuộc biểu tình bạo lực."
+    },
+    {
+      "term": "confession",
+      "partOfSpeech": "n",
+      "meaning": "sự thú nhận",
+      "ipaUk": "/kənˈfeʃn/",
+      "ipaUs": "/kənˈfeʃn/",
+      "example": "Her confession surprised everyone in the room.",
+      "exampleTranslation": "Lời thú nhận của cô ấy khiến mọi người trong phòng ngạc nhiên."
+    },
+    {
+      "term": "confrontation",
+      "partOfSpeech": "n",
+      "meaning": "sự đối đầu",
+      "ipaUk": "/ˌkɒnfrʌnˈteɪʃn/",
+      "ipaUs": "/ˌkɑːnfrənˈteɪʃn/",
+      "example": "The confrontation between the two leaders was tense.",
+      "exampleTranslation": "Cuộc đối đầu giữa hai nhà lãnh đạo rất căng thẳng."
+    },
+    {
+      "term": "congressional",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc quốc hội",
+      "ipaUk": "/kənˈɡreʃənl/",
+      "ipaUs": "/kənˈɡreʃənl/",
+      "example": "The congressional hearing was broadcast live.",
+      "exampleTranslation": "Phiên điều trần của quốc hội được phát trực tiếp."
+    },
+    {
+      "term": "conquer",
+      "partOfSpeech": "v",
+      "meaning": "chinh phục, đánh bại",
+      "ipaUk": "/ˈkɒŋkə(r)/",
+      "ipaUs": "/ˈkɑːŋkər/",
+      "example": "The army managed to conquer the enemy after a long battle.",
+      "exampleTranslation": "Quân đội đã chinh phục được kẻ thù sau một trận chiến dài."
+    },
+    {
+      "term": "consensus",
+      "partOfSpeech": "n",
+      "meaning": "sự đồng thuận",
+      "ipaUk": "/kənˈsensəs/",
+      "ipaUs": "/kənˈsensəs/",
+      "example": "The committee reached a consensus on the new policy.",
+      "exampleTranslation": "Uỷ ban đã đạt được sự đồng thuận về chính sách mới."
+    },
+    {
+      "term": "constituency",
+      "partOfSpeech": "n",
+      "meaning": "khu vực bầu cử",
+      "ipaUk": "/kənˈstɪtʃuənsi/",
+      "ipaUs": "/kənˈstɪtʃuənsi/",
+      "example": "The MP visited her constituency last weekend.",
+      "exampleTranslation": "Nghị sĩ đã thăm khu vực bầu cử của bà ấy cuối tuần trước."
+    },
+    {
+      "term": "constitution",
+      "partOfSpeech": "n",
+      "meaning": "hiến pháp",
+      "ipaUk": "/ˌkɒnstɪˈtjuːʃn/",
+      "ipaUs": "/ˌkɑːnstɪˈtuːʃn/",
+      "example": "The country adopted a new constitution in 1992.",
+      "exampleTranslation": "Quốc gia đã thông qua hiến pháp mới vào năm 1992."
+    },
+    {
+      "term": "constitutional",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về hiến pháp",
+      "ipaUk": "/ˌkɒnstɪˈtjuːʃənl/",
+      "ipaUs": "/ˌkɑːnstɪˈtuːʃənl/",
+      "example": "The court ruled that the law was constitutional.",
+      "exampleTranslation": "Toà án phán quyết rằng luật đó hợp hiến."
+    },
+    {
+      "term": "contention",
+      "partOfSpeech": "n",
+      "meaning": "sự tranh luận",
+      "ipaUk": "/kənˈtenʃn/",
+      "ipaUs": "/kənˈtenʃn/",
+      "example": "The issue has been a source of contention for years.",
+      "exampleTranslation": "Vấn đề này là nguồn gốc gây tranh cãi suốt nhiều năm."
+    },
+    {
+      "term": "convict",
+      "partOfSpeech": "v",
+      "meaning": "kết án",
+      "ipaUk": "/kənˈvɪkt/",
+      "ipaUs": "/kənˈvɪkt/",
+      "example": "The jury convicted him of fraud.",
+      "exampleTranslation": "Bồi thẩm đoàn đã kết án anh ta tội lừa đảo."
+    },
+    {
+      "term": "conviction",
+      "partOfSpeech": "n",
+      "meaning": "sự kết án",
+      "ipaUk": "/kənˈvɪkʃn/",
+      "ipaUs": "/kənˈvɪkʃn/",
+      "example": "He has two previous convictions for theft.",
+      "exampleTranslation": "Anh ta đã hai lần bị kết án vì tội trộm cắp."
+    },
+    {
+      "term": "cop",
+      "partOfSpeech": "n",
+      "meaning": "cảnh sát",
+      "ipaUk": "/kɒp/",
+      "ipaUs": "/kɑːp/",
+      "example": "The cop arrested the thief.",
+      "exampleTranslation": "Viên cảnh sát đã bắt tên trộm."
+    },
+    {
+      "term": "copyright",
+      "partOfSpeech": "n",
+      "meaning": "bản quyền",
+      "ipaUk": "/ˈkɒpiraɪt/",
+      "ipaUs": "/ˈkɑːpiraɪt/",
+      "example": "The author holds the copyright to the book.",
+      "exampleTranslation": "Tác giả nắm giữ bản quyền của cuốn sách."
+    },
+    {
+      "term": "corrupt",
+      "partOfSpeech": "adj",
+      "meaning": "tham nhũng",
+      "ipaUk": "/kəˈrʌpt/",
+      "ipaUs": "/kəˈrʌpt/",
+      "example": "The corrupt official was arrested for taking bribes.",
+      "exampleTranslation": "Viên chức tham nhũng đã bị bắt vì nhận hối lộ."
+    },
+    {
+      "term": "corruption",
+      "partOfSpeech": "n",
+      "meaning": "sự tham nhũng",
+      "ipaUk": "/kəˈrʌpʃn/",
+      "ipaUs": "/kəˈrʌpʃn/",
+      "example": "The government is fighting against corruption.",
+      "exampleTranslation": "Chính phủ đang đấu tranh chống lại sự tham nhũng."
+    },
+    {
+      "term": "councillor",
+      "partOfSpeech": "n",
+      "meaning": "uỷ viên hội đồng",
+      "ipaUk": "/ˈkaʊnsələ(r)/",
+      "ipaUs": "/ˈkaʊnsələr/",
+      "example": "The councillor proposed a new recycling programme.",
+      "exampleTranslation": "Uỷ viên hội đồng đã đề xuất một chương trình tái chế mới."
+    },
+    {
+      "term": "coup",
+      "partOfSpeech": "n",
+      "meaning": "cuộc đảo chính",
+      "ipaUk": "/kuː/",
+      "ipaUs": "/kuː/",
+      "example": "The coup overthrew the government.",
+      "exampleTranslation": "Cuộc đảo chính lật đổ chính phủ."
+    },
+    {
+      "term": "custody",
+      "partOfSpeech": "n",
+      "meaning": "quyền nuôi dưỡng",
+      "ipaUk": "/ˈkʌstədi/",
+      "ipaUs": "/ˈkʌstədi/",
+      "example": "The parents are fighting for custody of their children.",
+      "exampleTranslation": "Cha mẹ đang tranh giành quyền nuôi con."
+    },
+    {
+      "term": "declaration",
+      "partOfSpeech": "n",
+      "meaning": "tuyên bố",
+      "ipaUk": "/ˌdekləˈreɪʃn/",
+      "ipaUs": "/ˌdekləˈreɪʃn/",
+      "example": "The declaration of independence was signed in 1776.",
+      "exampleTranslation": "Bản tuyên ngôn độc lập được ký vào năm 1776."
+    },
+    {
+      "term": "deed",
+      "partOfSpeech": "n",
+      "meaning": "hành động",
+      "ipaUk": "/diːd/",
+      "ipaUs": "/diːd/",
+      "example": "Helping the old man was a kind deed.",
+      "exampleTranslation": "Giúp đỡ ông lão là một hành động tử tế."
+    },
+    {
+      "term": "delegate",
+      "partOfSpeech": "n",
+      "meaning": "đại biểu",
+      "ipaUk": "/ˈdelɪɡət/",
+      "ipaUs": "/ˈdelɪɡət/",
+      "example": "Each country sent a delegate to the conference.",
+      "exampleTranslation": "Mỗi quốc gia cử một đại biểu đến hội nghị."
+    },
+    {
+      "term": "delegation",
+      "partOfSpeech": "n",
+      "meaning": "phái đoàn",
+      "ipaUk": "/ˌdelɪˈɡeɪʃn/",
+      "ipaUs": "/ˌdelɪˈɡeɪʃn/",
+      "example": "The delegation from Japan arrived this morning.",
+      "exampleTranslation": "Phái đoàn từ Nhật Bản đã đến sáng nay."
+    },
+    {
+      "term": "denounce",
+      "partOfSpeech": "v",
+      "meaning": "lên án",
+      "ipaUk": "/dɪˈnaʊns/",
+      "ipaUs": "/dɪˈnaʊns/",
+      "example": "The politician denounced the corruption scandal.",
+      "exampleTranslation": "Chính trị gia đã lên án vụ bê bối tham nhũng."
+    },
+    {
+      "term": "deprive",
+      "partOfSpeech": "v",
+      "meaning": "tước đoạt",
+      "ipaUk": "/dɪˈpraɪv/",
+      "ipaUs": "/dɪˈpraɪv/",
+      "example": "The court deprived him of his parental rights.",
+      "exampleTranslation": "Toà án đã tước đoạt quyền làm cha mẹ của anh ta."
+    },
+    {
+      "term": "destructive",
+      "partOfSpeech": "adj",
+      "meaning": "có tính phá hoại",
+      "ipaUk": "/dɪˈstrʌktɪv/",
+      "ipaUs": "/dɪˈstrʌktɪv/",
+      "example": "The destructive storm damaged many homes.",
+      "exampleTranslation": "Cơn bão có sức tàn phá đã làm hư hại nhiều ngôi nhà."
+    },
+    {
+      "term": "detain",
+      "partOfSpeech": "v",
+      "meaning": "giam giữ",
+      "ipaUk": "/dɪˈteɪn/",
+      "ipaUs": "/dɪˈteɪn/",
+      "example": "The police detained the suspect for questioning.",
+      "exampleTranslation": "Cảnh sát đã tạm giữ nghi phạm để thẩm vấn."
+    },
+    {
+      "term": "detention",
+      "partOfSpeech": "n",
+      "meaning": "sự giam giữ",
+      "ipaUk": "/dɪˈtenʃn/",
+      "ipaUs": "/dɪˈtenʃn/",
+      "example": "He was held in detention for two days.",
+      "exampleTranslation": "Anh ta bị giam giữ trong hai ngày."
+    },
+    {
+      "term": "devastate",
+      "partOfSpeech": "v",
+      "meaning": "tàn phá",
+      "ipaUk": "/ˈdevəsteɪt/",
+      "ipaUs": "/ˈdevəsteɪt/",
+      "example": "The hurricane devastated the coastal town.",
+      "exampleTranslation": "Cơn bão đã tàn phá thị trấn ven biển."
+    },
+    {
+      "term": "dictate",
+      "partOfSpeech": "v",
+      "meaning": "sai khiến, ra lệnh",
+      "ipaUk": "/dɪkˈteɪt/",
+      "ipaUs": "/ˈdɪkteɪt/",
+      "example": "The manager dictated what everyone should do.",
+      "exampleTranslation": "Người quản lý sai khiến mọi người phải làm gì."
+    },
+    {
+      "term": "dictator",
+      "partOfSpeech": "n",
+      "meaning": "nhà độc tài",
+      "ipaUk": "/dɪkˈteɪtə(r)/",
+      "ipaUs": "/ˈdɪkteɪtər/",
+      "example": "The dictator ruled the country with an iron fist.",
+      "exampleTranslation": "Nhà độc tài cai trị đất nước bằng bàn tay sắt."
+    },
+    {
+      "term": "diplomat",
+      "partOfSpeech": "n",
+      "meaning": "nhà ngoại giao",
+      "ipaUk": "/ˈdɪpləmæt/",
+      "ipaUs": "/ˈdɪpləmæt/",
+      "example": "The diplomat negotiated a peace agreement.",
+      "exampleTranslation": "Nhà ngoại giao đã đàm phán một thoả thuận hoà bình."
+    },
+    {
+      "term": "diplomatic",
+      "partOfSpeech": "adj",
+      "meaning": "ngoại giao",
+      "ipaUk": "/ˌdɪpləˈmætɪk/",
+      "ipaUs": "/ˌdɪpləˈmætɪk/",
+      "example": "They are trying to find a diplomatic solution to the crisis.",
+      "exampleTranslation": "Họ đang cố gắng tìm một giải pháp ngoại giao cho cuộc khủng hoảng."
+    },
+    {
+      "term": "discretion",
+      "partOfSpeech": "n",
+      "meaning": "quyền tự quyết",
+      "ipaUk": "/dɪˈskreʃn/",
+      "ipaUs": "/dɪˈskreʃn/",
+      "example": "The manager has full discretion to hire new staff.",
+      "exampleTranslation": "Người quản lý có toàn quyền tự quyết trong việc thuê nhân viên mới."
+    },
+    {
+      "term": "discrimination",
+      "partOfSpeech": "n",
+      "meaning": "sự phân biệt đối xử",
+      "ipaUk": "/dɪˌskrɪmɪˈneɪʃn/",
+      "ipaUs": "/dɪˌskrɪmɪˈneɪʃn/",
+      "example": "Discrimination based on gender is illegal.",
+      "exampleTranslation": "Phân biệt đối xử dựa trên giới tính là bất hợp pháp."
+    },
+    {
+      "term": "dispute",
+      "partOfSpeech": "n",
+      "meaning": "tranh chấp",
+      "ipaUk": "/dɪˈspjuːt/",
+      "ipaUs": "/dɪˈspjuːt/",
+      "example": "The two countries had a border dispute.",
+      "exampleTranslation": "Hai quốc gia đã có tranh chấp biên giới."
+    },
+    {
+      "term": "dominance",
+      "partOfSpeech": "n",
+      "meaning": "sự thống trị",
+      "ipaUk": "/ˈdɒmɪnəns/",
+      "ipaUs": "/ˈdɑːmɪnəns/",
+      "example": "The company's dominance in the market is unchallenged.",
+      "exampleTranslation": "Sự thống trị của công ty trên thị trường là không thể thách thức."
+    },
+    {
+      "term": "electoral",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về bầu cử",
+      "ipaUk": "/ɪˈlektərəl/",
+      "ipaUs": "/ɪˈlektərəl/",
+      "example": "The electoral system needs to be fair and transparent.",
+      "exampleTranslation": "Hệ thống bầu cử cần công bằng và minh bạch."
+    },
+    {
+      "term": "elite",
+      "partOfSpeech": "n",
+      "meaning": "tinh hoa",
+      "ipaUk": "/eɪˈliːt/",
+      "ipaUs": "/eɪˈliːt/",
+      "example": "He belongs to the political elite.",
+      "exampleTranslation": "Ông ấy thuộc giới tinh hoa chính trị."
+    },
+    {
+      "term": "embassy",
+      "partOfSpeech": "n",
+      "meaning": "đại sứ quán",
+      "ipaUk": "/ˈembəsi/",
+      "ipaUs": "/ˈembəsi/",
+      "example": "She works at the French embassy.",
+      "exampleTranslation": "Cô ấy làm việc tại đại sứ quán Pháp."
+    },
+    {
+      "term": "empower",
+      "partOfSpeech": "v",
+      "meaning": "trao quyền",
+      "ipaUk": "/ɪmˈpaʊə(r)/",
+      "ipaUs": "/ɪmˈpaʊər/",
+      "example": "The new law empowers the police to search private property.",
+      "exampleTranslation": "Luật mới trao quyền cho cảnh sát khám xét tài sản cá nhân."
+    },
+    {
+      "term": "enact",
+      "partOfSpeech": "v",
+      "meaning": "ban hành (luật)",
+      "ipaUk": "/ɪˈnækt/",
+      "ipaUs": "/ɪˈnækt/",
+      "example": "The government enacted a new tax law.",
+      "exampleTranslation": "Chính phủ đã ban hành một luật thuế mới."
+    },
+    {
+      "term": "endorse",
+      "partOfSpeech": "v",
+      "meaning": "tán thành, ủng hộ",
+      "ipaUk": "/ɪnˈdɔːs/",
+      "ipaUs": "/ɪnˈdɔːrs/",
+      "example": "The committee decided to endorse the new policy.",
+      "exampleTranslation": "Uỷ ban đã quyết định tán thành chính sách mới."
+    },
+    {
+      "term": "endorsement",
+      "partOfSpeech": "n",
+      "meaning": "sự tán thành, ủng hộ",
+      "ipaUk": "/ɪnˈdɔːsmənt/",
+      "ipaUs": "/ɪnˈdɔːrsmənt/",
+      "example": "The candidate received a strong endorsement from the union.",
+      "exampleTranslation": "Ứng cử viên đã nhận được sự ủng hộ mạnh mẽ từ công đoàn."
+    },
+    {
+      "term": "enforcement",
+      "partOfSpeech": "n",
+      "meaning": "sự thi hành",
+      "ipaUk": "/ɪnˈfɔːsmənt/",
+      "ipaUs": "/ɪnˈfɔːrsmənt/",
+      "example": "Strict enforcement of the rules is necessary.",
+      "exampleTranslation": "Việc thi hành nghiêm ngặt các quy tắc là cần thiết."
+    },
+    {
+      "term": "entitle",
+      "partOfSpeech": "v",
+      "meaning": "cho quyền",
+      "ipaUk": "/ɪnˈtaɪtl/",
+      "ipaUs": "/ɪnˈtaɪtl/",
+      "example": "This ticket entitles you to a free drink.",
+      "exampleTranslation": "Vé này cho bạn quyền được một đồ uống miễn phí."
+    },
+    {
+      "term": "equality",
+      "partOfSpeech": "n",
+      "meaning": "sự bình đẳng",
+      "ipaUk": "/iˈkwɒləti/",
+      "ipaUs": "/iˈkwɑːləti/",
+      "example": "Equality is a fundamental principle of democracy.",
+      "exampleTranslation": "Bình đẳng là một nguyên tắc cơ bản của nền dân chủ."
+    },
+    {
+      "term": "escalate",
+      "partOfSpeech": "v",
+      "meaning": "leo thang",
+      "ipaUk": "/ˈeskəleɪt/",
+      "ipaUs": "/ˈeskəleɪt/",
+      "example": "The conflict escalated into a full-scale war.",
+      "exampleTranslation": "Cuộc xung đột leo thang thành một cuộc chiến toàn diện."
+    },
+    {
+      "term": "evacuate",
+      "partOfSpeech": "v",
+      "meaning": "sơ tán, rút lui",
+      "ipaUk": "/ɪˈvækjueɪt/",
+      "ipaUs": "/ɪˈvækjueɪt/",
+      "example": "The residents had to evacuate the building due to the fire.",
+      "exampleTranslation": "Cư dân phải sơ tán khỏi toà nhà vì hoả hoạn."
+    },
+    {
+      "term": "exclusion",
+      "partOfSpeech": "n",
+      "meaning": "sự loại trừ",
+      "ipaUk": "/ɪkˈskluːʒn/",
+      "ipaUs": "/ɪkˈskluːʒn/",
+      "example": "His exclusion from the team was unfair.",
+      "exampleTranslation": "Việc anh ấy bị loại khỏi đội là không công bằng."
+    },
+    {
+      "term": "execute",
+      "partOfSpeech": "v",
+      "meaning": "hành quyết",
+      "ipaUk": "/ˈeksɪkjuːt/",
+      "ipaUs": "/ˈeksɪkjuːt/",
+      "example": "The king ordered to execute the traitor.",
+      "exampleTranslation": "Nhà vua ra lệnh hành quyết kẻ phản bội."
+    },
+    {
+      "term": "execution",
+      "partOfSpeech": "n",
+      "meaning": "sự hành quyết",
+      "ipaUk": "/ˌeksɪˈkjuːʃn/",
+      "ipaUs": "/ˌeksɪˈkjuːʃn/",
+      "example": "The execution of the prisoner was scheduled for dawn.",
+      "exampleTranslation": "Cuộc hành quyết tù nhân được lên lịch vào lúc bình minh."
+    },
+    {
+      "term": "exile",
+      "partOfSpeech": "n",
+      "meaning": "lưu đày",
+      "ipaUk": "/ˈeksaɪl/",
+      "ipaUs": "/ˈeksaɪl/",
+      "example": "He lived in exile for many years.",
+      "exampleTranslation": "Ông ấy sống lưu vong nhiều năm."
+    },
+    {
+      "term": "exploitation",
+      "partOfSpeech": "n",
+      "meaning": "sự bóc lột",
+      "ipaUk": "/ˌeksplɔɪˈteɪʃn/",
+      "ipaUs": "/ˌeksplɔɪˈteɪʃn/",
+      "example": "The workers suffered years of exploitation.",
+      "exampleTranslation": "Những người công nhân đã phải chịu đựng nhiều năm bị bóc lột."
+    },
+    {
+      "term": "extremist",
+      "partOfSpeech": "n",
+      "meaning": "người cực đoan",
+      "ipaUk": "/ɪkˈstriːmɪst/",
+      "ipaUs": "/ɪkˈstriːmɪst/",
+      "example": "The government is taking measures against extremists.",
+      "exampleTranslation": "Chính phủ đang thực hiện các biện pháp chống lại những kẻ cực đoan."
+    },
+    {
+      "term": "faction",
+      "partOfSpeech": "n",
+      "meaning": "phe phái",
+      "ipaUk": "/ˈfækʃn/",
+      "ipaUs": "/ˈfækʃn/",
+      "example": "The party split into two factions.",
+      "exampleTranslation": "Đảng đã chia thành hai phe phái."
+    },
+    {
+      "term": "fairness",
+      "partOfSpeech": "n",
+      "meaning": "sự công bằng",
+      "ipaUk": "/ˈfeənəs/",
+      "ipaUs": "/ˈfernəs/",
+      "example": "The fairness of the judge was never questioned.",
+      "exampleTranslation": "Sự công bằng của vị thẩm phán không bao giờ bị nghi ngờ."
+    },
+    {
+      "term": "feminist",
+      "partOfSpeech": "n",
+      "meaning": "người ủng hộ nữ quyền",
+      "ipaUk": "/ˈfemənɪst/",
+      "ipaUs": "/ˈfemənɪst/",
+      "example": "She is a well-known feminist who fights for equal pay.",
+      "exampleTranslation": "Cô ấy là một nhà nữ quyền nổi tiếng đấu tranh cho trả lương bình đẳng."
+    },
+    {
+      "term": "firearm",
+      "partOfSpeech": "n",
+      "meaning": "súng",
+      "ipaUk": "/ˈfaɪərɑːm/",
+      "ipaUs": "/ˈfaɪərɑːrm/",
+      "example": "He owns a firearm for protection.",
+      "exampleTranslation": "Anh ấy sở hữu một khẩu súng để bảo vệ."
+    },
+    {
+      "term": "flee",
+      "partOfSpeech": "v",
+      "meaning": "chạy trốn",
+      "ipaUk": "/fliː/",
+      "ipaUs": "/fliː/",
+      "example": "They had to flee the burning building.",
+      "exampleTranslation": "Họ phải chạy trốn khỏi toà nhà đang cháy."
+    },
+    {
+      "term": "gathering",
+      "partOfSpeech": "n",
+      "meaning": "buổi tụ họp",
+      "ipaUk": "/ˈɡæðərɪŋ/",
+      "ipaUs": "/ˈɡæðərɪŋ/",
+      "example": "We had a family gathering last Sunday.",
+      "exampleTranslation": "Chúng tôi đã có một buổi tụ họp gia đình vào Chủ nhật tuần trước."
+    },
+    {
+      "term": "genocide",
+      "partOfSpeech": "n",
+      "meaning": "diệt chủng",
+      "ipaUk": "/ˈdʒenəsaɪd/",
+      "ipaUs": "/ˈdʒenəsaɪd/",
+      "example": "The international community condemned the genocide in the region.",
+      "exampleTranslation": "Cộng đồng quốc tế lên án tội diệt chủng ở khu vực này."
+    },
+    {
+      "term": "governance",
+      "partOfSpeech": "n",
+      "meaning": "sự quản trị, quản lý",
+      "ipaUk": "/ˈɡʌvənəns/",
+      "ipaUs": "/ˈɡʌvərnəns/",
+      "example": "Good governance is essential for development.",
+      "exampleTranslation": "Quản trị tốt là điều cần thiết cho sự phát triển."
+    },
+    {
+      "term": "grave",
+      "partOfSpeech": "n",
+      "meaning": "mộ",
+      "ipaUk": "/ɡreɪv/",
+      "ipaUs": "/ɡreɪv/",
+      "example": "They visited their grandmother's grave.",
+      "exampleTranslation": "Họ đã đến thăm mộ của bà."
+    },
+    {
+      "term": "guerrilla",
+      "partOfSpeech": "n",
+      "meaning": "du kích",
+      "ipaUk": "/ɡəˈrɪlə/",
+      "ipaUs": "/ɡəˈrɪlə/",
+      "example": "The guerrillas launched a surprise attack on the military base.",
+      "exampleTranslation": "Quân du kích đã phát động một cuộc tấn công bất ngờ vào căn cứ quân sự."
+    },
+    {
+      "term": "harassment",
+      "partOfSpeech": "n",
+      "meaning": "sự quấy rối",
+      "ipaUk": "/ˈhærəsmənt/",
+      "ipaUs": "/həˈræsmənt/",
+      "example": "Harassment in the workplace is unacceptable.",
+      "exampleTranslation": "Sự quấy rối ở nơi làm việc là không thể chấp nhận được."
+    },
+    {
+      "term": "harmony",
+      "partOfSpeech": "n",
+      "meaning": "sự hài hoà, hoà hợp",
+      "ipaUk": "/ˈhɑːməni/",
+      "ipaUs": "/ˈhɑːrməni/",
+      "example": "They lived together in perfect harmony.",
+      "exampleTranslation": "Họ sống cùng nhau trong sự hoà hợp hoàn hảo."
+    },
+    {
+      "term": "hostage",
+      "partOfSpeech": "n",
+      "meaning": "con tin",
+      "ipaUk": "/ˈhɒstɪdʒ/",
+      "ipaUs": "/ˈhɑːstɪdʒ/",
+      "example": "The terrorists took several hostages during the attack.",
+      "exampleTranslation": "Những kẻ khủng bố đã bắt giữ một số con tin trong cuộc tấn công."
+    },
+    {
+      "term": "humanitarian",
+      "partOfSpeech": "adj",
+      "meaning": "nhân đạo",
+      "ipaUk": "/hjuːˌmænɪˈteəriən/",
+      "ipaUs": "/hjuːˌmænɪˈteriən/",
+      "example": "They provided humanitarian aid to the refugees.",
+      "exampleTranslation": "Họ đã cung cấp viện trợ nhân đạo cho người tị nạn."
+    },
+    {
+      "term": "identification",
+      "partOfSpeech": "n",
+      "meaning": "sự nhận dạng",
+      "ipaUk": "/aɪˌdentɪfɪˈkeɪʃn/",
+      "ipaUs": "/aɪˌdentɪfɪˈkeɪʃn/",
+      "example": "The identification of the suspect took several hours.",
+      "exampleTranslation": "Việc nhận dạng nghi phạm mất vài giờ."
+    },
+    {
+      "term": "ideological",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc hệ tư tưởng",
+      "ipaUk": "/ˌaɪdiəˈlɒdʒɪkl/",
+      "ipaUs": "/ˌaɪdiəˈlɑːdʒɪkl/",
+      "example": "The party's ideological stance has shifted over the years.",
+      "exampleTranslation": "Lập trường thuộc hệ tư tưởng của đảng đã thay đổi qua nhiều năm."
+    },
+    {
+      "term": "imprison",
+      "partOfSpeech": "v",
+      "meaning": "bỏ tù",
+      "ipaUk": "/ɪmˈprɪzn/",
+      "ipaUs": "/ɪmˈprɪzn/",
+      "example": "The dictator imprisoned his political opponents.",
+      "exampleTranslation": "Nhà độc tài đã bỏ tù các đối thủ chính trị của mình."
+    },
+    {
+      "term": "imprisonment",
+      "partOfSpeech": "n",
+      "meaning": "sự bỏ tù",
+      "ipaUk": "/ɪmˈprɪznmənt/",
+      "ipaUs": "/ɪmˈprɪznmənt/",
+      "example": "He was sentenced to five years' imprisonment.",
+      "exampleTranslation": "Anh ta bị kết án năm năm tù."
+    },
+    {
+      "term": "indictment",
+      "partOfSpeech": "n",
+      "meaning": "bản cáo trạng",
+      "ipaUk": "/ɪnˈdaɪtmənt/",
+      "ipaUs": "/ɪnˈdaɪtmənt/",
+      "example": "He faces an indictment for murder.",
+      "exampleTranslation": "Anh ta phải đối mặt với bản cáo trạng về tội giết người."
+    },
+    {
+      "term": "inequality",
+      "partOfSpeech": "n",
+      "meaning": "bất bình đẳng",
+      "ipaUk": "/ˌɪnɪˈkwɒləti/",
+      "ipaUs": "/ˌɪnɪˈkwɑːləti/",
+      "example": "Income inequality is a major issue in many countries.",
+      "exampleTranslation": "Bất bình đẳng thu nhập là một vấn đề lớn ở nhiều quốc gia."
+    },
+    {
+      "term": "injustice",
+      "partOfSpeech": "n",
+      "meaning": "sự bất công",
+      "ipaUk": "/ɪnˈdʒʌstɪs/",
+      "ipaUs": "/ɪnˈdʒʌstɪs/",
+      "example": "The court's decision was an injustice to the victim.",
+      "exampleTranslation": "Quyết định của toà án là một sự bất công đối với nạn nhân."
+    },
+    {
+      "term": "inmate",
+      "partOfSpeech": "n",
+      "meaning": "tù nhân, bệnh nhân nội trú",
+      "ipaUk": "/ˈɪnmeɪt/",
+      "ipaUs": "/ˈɪnmeɪt/",
+      "example": "The inmate was released after ten years.",
+      "exampleTranslation": "Tù nhân đã được thả sau mười năm."
+    },
+    {
+      "term": "insider",
+      "partOfSpeech": "n",
+      "meaning": "người trong cuộc",
+      "ipaUk": "/ɪnˈsaɪdə(r)/",
+      "ipaUs": "/ɪnˈsaɪdər/",
+      "example": "Only an insider knows the truth.",
+      "exampleTranslation": "Chỉ người trong cuộc mới biết sự thật."
+    },
+    {
+      "term": "institutional",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc thể chế",
+      "ipaUk": "/ˌɪnstɪˈtjuːʃənl/",
+      "ipaUs": "/ˌɪnstɪˈtuːʃənl/",
+      "example": "The report highlights institutional barriers to change.",
+      "exampleTranslation": "Báo cáo nhấn mạnh những rào cản thể chế đối với sự thay đổi."
+    },
+    {
+      "term": "integrated",
+      "partOfSpeech": "adj",
+      "meaning": "tích hợp",
+      "ipaUk": "/ˈɪntɪɡreɪtɪd/",
+      "ipaUs": "/ˈɪntɪɡreɪtɪd/",
+      "example": "We need an integrated transport system.",
+      "exampleTranslation": "Chúng ta cần một hệ thống giao thông liên kết đồng bộ."
+    },
+    {
+      "term": "integration",
+      "partOfSpeech": "n",
+      "meaning": "sự hợp nhất",
+      "ipaUk": "/ˌɪntɪˈɡreɪʃn/",
+      "ipaUs": "/ˌɪntɪˈɡreɪʃn/",
+      "example": "The integration of new employees into the team was smooth.",
+      "exampleTranslation": "Sự hợp nhất nhân viên mới vào nhóm diễn ra suôn sẻ."
+    },
+    {
+      "term": "interfere",
+      "partOfSpeech": "v",
+      "meaning": "can thiệp, xen vào",
+      "ipaUk": "/ˌɪntəˈfɪə(r)/",
+      "ipaUs": "/ˌɪntərˈfɪr/",
+      "example": "Please don't interfere with my work.",
+      "exampleTranslation": "Xin đừng can thiệp vào công việc của tôi."
+    },
+    {
+      "term": "interference",
+      "partOfSpeech": "n",
+      "meaning": "sự can thiệp",
+      "ipaUk": "/ˌɪntəˈfɪərəns/",
+      "ipaUs": "/ˌɪntərˈfɪrəns/",
+      "example": "She resented his interference in her private life.",
+      "exampleTranslation": "Cô ấy bực bội vì anh ta can thiệp vào đời tư của mình."
+    },
+    {
+      "term": "intervention",
+      "partOfSpeech": "n",
+      "meaning": "sự can thiệp",
+      "ipaUk": "/ˌɪntəˈvenʃn/",
+      "ipaUs": "/ˌɪntərˈvenʃn/",
+      "example": "The government's intervention helped the economy.",
+      "exampleTranslation": "Sự can thiệp của chính phủ đã giúp ích cho nền kinh tế."
+    },
+    {
+      "term": "investigator",
+      "partOfSpeech": "n",
+      "meaning": "điều tra viên",
+      "ipaUk": "/ɪnˈvestɪɡeɪtə(r)/",
+      "ipaUs": "/ɪnˈvestɪɡeɪtər/",
+      "example": "The investigator gathered evidence at the scene.",
+      "exampleTranslation": "Điều tra viên thu thập bằng chứng tại hiện trường."
+    },
+    {
+      "term": "isolation",
+      "partOfSpeech": "n",
+      "meaning": "sự cô lập",
+      "ipaUk": "/ˌaɪsəˈleɪʃn/",
+      "ipaUs": "/ˌaɪsəˈleɪʃn/",
+      "example": "The patient was kept in isolation to prevent the spread of the disease.",
+      "exampleTranslation": "Bệnh nhân được giữ trong sự cách ly để ngăn chặn sự lây lan của bệnh."
+    },
+    {
+      "term": "judicial",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tư pháp",
+      "ipaUk": "/dʒuˈdɪʃl/",
+      "ipaUs": "/dʒuˈdɪʃl/",
+      "example": "The judicial system ensures fair trials for all citizens.",
+      "exampleTranslation": "Hệ thống tư pháp đảm bảo các phiên toà công bằng cho mọi công dân."
+    },
+    {
+      "term": "jurisdiction",
+      "partOfSpeech": "n",
+      "meaning": "quyền tài phán",
+      "ipaUk": "/ˌdʒʊərɪsˈdɪkʃn/",
+      "ipaUs": "/ˌdʒʊrɪsˈdɪkʃn/",
+      "example": "This case falls under federal jurisdiction.",
+      "exampleTranslation": "Vụ án này thuộc quyền tài phán liên bang."
+    },
+    {
+      "term": "kidnap",
+      "partOfSpeech": "v",
+      "meaning": "bắt cóc",
+      "ipaUk": "/ˈkɪdnæp/",
+      "ipaUs": "/ˈkɪdnæp/",
+      "example": "The criminals planned to kidnap the businessman.",
+      "exampleTranslation": "Những tên tội phạm đã lên kế hoạch bắt cóc doanh nhân."
+    },
+    {
+      "term": "kingdom",
+      "partOfSpeech": "n",
+      "meaning": "vương quốc",
+      "ipaUk": "/ˈkɪŋdəm/",
+      "ipaUs": "/ˈkɪŋdəm/",
+      "example": "The United Kingdom is a kingdom in Europe.",
+      "exampleTranslation": "Vương quốc Anh là một vương quốc ở châu Âu."
+    },
+    {
+      "term": "lawsuit",
+      "partOfSpeech": "n",
+      "meaning": "vụ kiện",
+      "ipaUk": "/ˈlɔːsuːt/",
+      "ipaUs": "/ˈlɔːsuːt/",
+      "example": "They filed a lawsuit against the company.",
+      "exampleTranslation": "Họ đã đệ đơn kiện công ty."
+    },
+    {
+      "term": "legislation",
+      "partOfSpeech": "n",
+      "meaning": "luật pháp",
+      "ipaUk": "/ˌledʒɪsˈleɪʃn/",
+      "ipaUs": "/ˌledʒɪsˈleɪʃn/",
+      "example": "New legislation on data protection will come into effect next year.",
+      "exampleTranslation": "Luật mới về bảo vệ dữ liệu sẽ có hiệu lực vào năm tới."
+    },
+    {
+      "term": "legislative",
+      "partOfSpeech": "adj",
+      "meaning": "lập pháp",
+      "ipaUk": "/ˈledʒɪslətɪv/",
+      "ipaUs": "/ˈledʒɪsleɪtɪv/",
+      "example": "The legislative process can be slow and complex.",
+      "exampleTranslation": "Quá trình lập pháp có thể chậm và phức tạp."
+    },
+    {
+      "term": "legislature",
+      "partOfSpeech": "n",
+      "meaning": "cơ quan lập pháp",
+      "ipaUk": "/ˈledʒɪslətʃə(r)/",
+      "ipaUs": "/ˈledʒɪsleɪtʃər/",
+      "example": "The legislature passed a new education bill yesterday.",
+      "exampleTranslation": "Cơ quan lập pháp đã thông qua một dự luật giáo dục mới ngày hôm qua."
+    },
+    {
+      "term": "lesbian",
+      "partOfSpeech": "adj",
+      "meaning": "đồng tính nữ",
+      "ipaUk": "/ˈlezbiən/",
+      "ipaUs": "/ˈlezbiən/",
+      "example": "The film tells the story of a lesbian couple.",
+      "exampleTranslation": "Bộ phim kể câu chuyện về một cặp đôi đồng tính nữ."
+    },
+    {
+      "term": "liable",
+      "partOfSpeech": "adj",
+      "meaning": "chịu trách nhiệm",
+      "ipaUk": "/ˈlaɪəbl/",
+      "ipaUs": "/ˈlaɪəbl/",
+      "example": "The company is liable for any damage caused by its products.",
+      "exampleTranslation": "Công ty chịu trách nhiệm cho bất kỳ thiệt hại nào do sản phẩm của mình gây ra."
+    },
+    {
+      "term": "liberation",
+      "partOfSpeech": "n",
+      "meaning": "sự giải phóng",
+      "ipaUk": "/ˌlɪbəˈreɪʃn/",
+      "ipaUs": "/ˌlɪbəˈreɪʃn/",
+      "example": "The liberation of the prisoners was a moment of great joy.",
+      "exampleTranslation": "Sự giải phóng các tù nhân là một khoảnh khắc vui mừng lớn."
+    },
+    {
+      "term": "liberty",
+      "partOfSpeech": "n",
+      "meaning": "tự do",
+      "ipaUk": "/ˈlɪbəti/",
+      "ipaUs": "/ˈlɪbərti/",
+      "example": "They fought for liberty and justice.",
+      "exampleTranslation": "Họ đấu tranh cho tự do và công lý."
+    },
+    {
+      "term": "license",
+      "partOfSpeech": "v",
+      "meaning": "cấp phép",
+      "ipaUk": "/ˈlaɪsns/",
+      "ipaUs": "/ˈlaɪsns/",
+      "example": "The city licenses new restaurants every year.",
+      "exampleTranslation": "Thành phố cấp phép cho các nhà hàng mới mỗi năm."
+    },
+    {
+      "term": "magistrate",
+      "partOfSpeech": "n",
+      "meaning": "thẩm phán",
+      "ipaUk": "/ˈmædʒɪstreɪt/",
+      "ipaUs": "/ˈmædʒɪstreɪt/",
+      "example": "The magistrate heard the case and gave a verdict.",
+      "exampleTranslation": "Vị thẩm phán đã nghe vụ án và đưa ra phán quyết."
+    },
+    {
+      "term": "mainstream",
+      "partOfSpeech": "n",
+      "meaning": "chính thống",
+      "ipaUk": "/ˈmeɪnstriːm/",
+      "ipaUs": "/ˈmeɪnstriːm/",
+      "example": "His views are now part of the mainstream.",
+      "exampleTranslation": "Quan điểm của ông ấy giờ đã trở thành một phần của dòng chính thống."
+    },
+    {
+      "term": "mandate",
+      "partOfSpeech": "n",
+      "meaning": "sự uỷ nhiệm (của cử tri)",
+      "ipaUk": "/ˈmændeɪt/",
+      "ipaUs": "/ˈmændeɪt/",
+      "example": "The government has a mandate to increase taxes.",
+      "exampleTranslation": "Chính phủ được cử tri uỷ nhiệm để tăng thuế."
+    },
+    {
+      "term": "massacre",
+      "partOfSpeech": "n",
+      "meaning": "cuộc thảm sát",
+      "ipaUk": "/ˈmæsəkə(r)/",
+      "ipaUs": "/ˈmæsəkər/",
+      "example": "The massacre of innocent civilians shocked the world.",
+      "exampleTranslation": "Cuộc thảm sát thường dân vô tội đã gây chấn động thế giới."
+    },
+    {
+      "term": "migration",
+      "partOfSpeech": "n",
+      "meaning": "sự di cư",
+      "ipaUk": "/maɪˈɡreɪʃn/",
+      "ipaUs": "/maɪˈɡreɪʃn/",
+      "example": "Scientists are studying the migration of birds.",
+      "exampleTranslation": "Các nhà khoa học đang nghiên cứu sự di cư của loài chim."
+    },
+    {
+      "term": "militant",
+      "partOfSpeech": "adj",
+      "meaning": "đấu tranh quyết liệt, hiếu chiến",
+      "ipaUk": "/ˈmɪlɪtənt/",
+      "ipaUs": "/ˈmɪlɪtənt/",
+      "example": "The union has become more militant in recent years.",
+      "exampleTranslation": "Những năm gần đây, công đoàn ngày càng đấu tranh quyết liệt hơn."
+    },
+    {
+      "term": "militia",
+      "partOfSpeech": "n",
+      "meaning": "dân quân",
+      "ipaUk": "/məˈlɪʃə/",
+      "ipaUs": "/məˈlɪʃə/",
+      "example": "The militia was called up during the emergency.",
+      "exampleTranslation": "Dân quân đã được triệu tập trong tình trạng khẩn cấp."
+    },
+    {
+      "term": "missile",
+      "partOfSpeech": "n",
+      "meaning": "tên lửa",
+      "ipaUk": "/ˈmɪsaɪl/",
+      "ipaUs": "/ˈmɪsl/",
+      "example": "The country tested a new missile capable of reaching distant targets.",
+      "exampleTranslation": "Quốc gia đó đã thử nghiệm một loại tên lửa mới có khả năng vươn tới các mục tiêu xa."
+    },
+    {
+      "term": "mob",
+      "partOfSpeech": "n",
+      "meaning": "đám đông hỗn loạn",
+      "ipaUk": "/mɒb/",
+      "ipaUs": "/mɑːb/",
+      "example": "The mob gathered outside the courthouse, demanding justice.",
+      "exampleTranslation": "Đám đông hỗn loạn tụ tập bên ngoài toà án, đòi công lý."
+    },
+    {
+      "term": "mobilise",
+      "partOfSpeech": "v",
+      "meaning": "huy động",
+      "ipaUk": "/ˈməʊbəlaɪz/",
+      "ipaUs": "/ˈmoʊbəlaɪz/",
+      "example": "The union mobilised thousands of workers to protest against the cuts.",
+      "exampleTranslation": "Công đoàn đã huy động hàng nghìn công nhân phản đối việc cắt giảm."
+    },
+    {
+      "term": "morality",
+      "partOfSpeech": "n",
+      "meaning": "đạo đức",
+      "ipaUk": "/məˈræləti/",
+      "ipaUs": "/məˈræləti/",
+      "example": "The debate focused on the morality of capital punishment.",
+      "exampleTranslation": "Cuộc tranh luận tập trung vào tính đạo đức của án tử hình."
+    },
+    {
+      "term": "nationwide",
+      "partOfSpeech": "adj",
+      "meaning": "toàn quốc",
+      "ipaUk": "/ˌneɪʃnˈwaɪd/",
+      "ipaUs": "/ˌneɪʃnˈwaɪd/",
+      "example": "The company launched a nationwide advertising campaign.",
+      "exampleTranslation": "Công ty đã phát động một chiến dịch quảng cáo toàn quốc."
+    },
+    {
+      "term": "naval",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc hải quân",
+      "ipaUk": "/ˈneɪvl/",
+      "ipaUs": "/ˈneɪvl/",
+      "example": "The country has a strong naval force.",
+      "exampleTranslation": "Quốc gia này có một lực lượng hải quân mạnh."
+    },
+    {
+      "term": "neglect",
+      "partOfSpeech": "v",
+      "meaning": "bỏ bê, sao lãng",
+      "ipaUk": "/nɪˈɡlekt/",
+      "ipaUs": "/nɪˈɡlekt/",
+      "example": "He neglected his duties.",
+      "exampleTranslation": "Anh ấy đã bỏ bê nhiệm vụ của mình."
+    },
+    {
+      "term": "nominate",
+      "partOfSpeech": "v",
+      "meaning": "đề cử",
+      "ipaUk": "/ˈnɒmɪneɪt/",
+      "ipaUs": "/ˈnɑːmɪneɪt/",
+      "example": "The committee decided to nominate her for the award.",
+      "exampleTranslation": "Uỷ ban quyết định đề cử cô ấy cho giải thưởng."
+    },
+    {
+      "term": "nomination",
+      "partOfSpeech": "n",
+      "meaning": "sự đề cử",
+      "ipaUk": "/ˌnɒmɪˈneɪʃn/",
+      "ipaUs": "/ˌnɑːmɪˈneɪʃn/",
+      "example": "His nomination for the position was unexpected.",
+      "exampleTranslation": "Việc anh ấy được đề cử vào vị trí đó thật bất ngờ."
+    },
+    {
+      "term": "nominee",
+      "partOfSpeech": "n",
+      "meaning": "ứng cử viên",
+      "ipaUk": "/ˌnɒmɪˈniː/",
+      "ipaUs": "/ˌnɑːmɪˈniː/",
+      "example": "The nominee for the presidency gave a speech.",
+      "exampleTranslation": "Ứng cử viên cho chức tổng thống đã có bài phát biểu."
+    },
+    {
+      "term": "notorious",
+      "partOfSpeech": "adj",
+      "meaning": "khét tiếng (xấu)",
+      "ipaUk": "/nəʊˈtɔːriəs/",
+      "ipaUs": "/noʊˈtɔːriəs/",
+      "example": "That area is notorious for crime.",
+      "exampleTranslation": "Khu vực đó khét tiếng về tội phạm."
+    },
+    {
+      "term": "oblige",
+      "partOfSpeech": "v",
+      "meaning": "bắt buộc",
+      "ipaUk": "/əˈblaɪdʒ/",
+      "ipaUs": "/əˈblaɪdʒ/",
+      "example": "The law obliges companies to pay taxes.",
+      "exampleTranslation": "Luật pháp bắt buộc các công ty phải nộp thuế."
+    },
+    {
+      "term": "outsider",
+      "partOfSpeech": "n",
+      "meaning": "người ngoài cuộc",
+      "ipaUk": "/ˌaʊtˈsaɪdə(r)/",
+      "ipaUs": "/ˌaʊtˈsaɪdər/",
+      "example": "As an outsider, he found it hard to fit in.",
+      "exampleTranslation": "Là một người ngoài cuộc, anh ấy thấy khó hoà nhập."
+    },
+    {
+      "term": "parliamentary",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) nghị viện, quốc hội",
+      "ipaUk": "/ˌpɑːləˈmentri/",
+      "ipaUs": "/ˌpɑːrləˈmentri/",
+      "example": "The country has a parliamentary system.",
+      "exampleTranslation": "Đất nước này theo chế độ nghị viện."
+    },
+    {
+      "term": "patrol",
+      "partOfSpeech": "n",
+      "meaning": "tuần tra",
+      "ipaUk": "/pəˈtrəʊl/",
+      "ipaUs": "/pəˈtroʊl/",
+      "example": "The soldiers went on a patrol around the camp.",
+      "exampleTranslation": "Những người lính đi tuần tra quanh doanh trại."
+    },
+    {
+      "term": "patron",
+      "partOfSpeech": "n",
+      "meaning": "người bảo trợ",
+      "ipaUk": "/ˈpeɪtrən/",
+      "ipaUs": "/ˈpeɪtrən/",
+      "example": "She is a generous patron of the arts.",
+      "exampleTranslation": "Bà ấy là một người bảo trợ hào phóng cho nghệ thuật."
+    },
+    {
+      "term": "petition",
+      "partOfSpeech": "n",
+      "meaning": "đơn thỉnh nguyện",
+      "ipaUk": "/pəˈtɪʃn/",
+      "ipaUs": "/pəˈtɪʃn/",
+      "example": "They signed a petition to save the park.",
+      "exampleTranslation": "Họ đã ký một đơn thỉnh nguyện để cứu công viên."
+    },
+    {
+      "term": "pioneer",
+      "partOfSpeech": "n",
+      "meaning": "người tiên phong",
+      "ipaUk": "/ˌpaɪəˈnɪə(r)/",
+      "ipaUs": "/ˌpaɪəˈnɪr/",
+      "example": "She was a pioneer in the field of computer science.",
+      "exampleTranslation": "Bà ấy là người tiên phong trong lĩnh vực khoa học máy tính."
+    },
+    {
+      "term": "pirate",
+      "partOfSpeech": "n",
+      "meaning": "cướp biển",
+      "ipaUk": "/ˈpaɪrət/",
+      "ipaUs": "/ˈpaɪrət/",
+      "example": "The pirate sailed the seas looking for treasure.",
+      "exampleTranslation": "Tên cướp biển lênh đênh trên biển tìm kho báu."
+    },
+    {
+      "term": "poll",
+      "partOfSpeech": "n",
+      "meaning": "cuộc thăm dò ý kiến",
+      "ipaUk": "/pəʊl/",
+      "ipaUs": "/poʊl/",
+      "example": "The latest poll shows the candidate leading by 10 points.",
+      "exampleTranslation": "Cuộc thăm dò mới nhất cho thấy ứng cử viên dẫn trước 10 điểm."
+    },
+    {
+      "term": "post-war",
+      "partOfSpeech": "adj",
+      "meaning": "hậu chiến",
+      "ipaUk": "/ˌpəʊst ˈwɔː(r)/",
+      "ipaUs": "/ˌpoʊst ˈwɔːr/",
+      "example": "The country experienced rapid growth in the post-war period.",
+      "exampleTranslation": "Đất nước đã trải qua sự tăng trưởng nhanh chóng trong thời kỳ hậu chiến."
+    },
+    {
+      "term": "precedent",
+      "partOfSpeech": "n",
+      "meaning": "tiền lệ",
+      "ipaUk": "/ˈpresɪdənt/",
+      "ipaUs": "/ˈpresɪdənt/",
+      "example": "The court's decision set a legal precedent.",
+      "exampleTranslation": "Quyết định của toà án đã tạo ra một tiền lệ pháp lý."
+    },
+    {
+      "term": "prejudice",
+      "partOfSpeech": "n",
+      "meaning": "định kiến",
+      "ipaUk": "/ˈpredʒədɪs/",
+      "ipaUs": "/ˈpredʒədɪs/",
+      "example": "We need to fight against racial prejudice.",
+      "exampleTranslation": "Chúng ta cần đấu tranh chống lại định kiến chủng tộc."
+    },
+    {
+      "term": "preside",
+      "partOfSpeech": "v",
+      "meaning": "chủ trì",
+      "ipaUk": "/prɪˈzaɪd/",
+      "ipaUs": "/prɪˈzaɪd/",
+      "example": "The judge will preside over the trial.",
+      "exampleTranslation": "Thẩm phán sẽ chủ trì phiên toà."
+    },
+    {
+      "term": "presidency",
+      "partOfSpeech": "n",
+      "meaning": "chức vụ tổng thống",
+      "ipaUk": "/ˈprezɪdənsi/",
+      "ipaUs": "/ˈprezɪdənsi/",
+      "example": "His presidency was marked by significant economic reforms.",
+      "exampleTranslation": "Nhiệm kỳ tổng thống của ông được đánh dấu bằng những cải cách kinh tế quan trọng."
+    },
+    {
+      "term": "presidential",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tổng thống",
+      "ipaUk": "/ˌprezɪˈdenʃl/",
+      "ipaUs": "/ˌprezɪˈdenʃl/",
+      "example": "The presidential election will take place next year.",
+      "exampleTranslation": "Cuộc bầu cử tổng thống sẽ diễn ra vào năm tới."
+    },
+    {
+      "term": "privilege",
+      "partOfSpeech": "n",
+      "meaning": "đặc quyền",
+      "ipaUk": "/ˈprɪvəlɪdʒ/",
+      "ipaUs": "/ˈprɪvəlɪdʒ/",
+      "example": "Access to education is a privilege, not a right everywhere.",
+      "exampleTranslation": "Tiếp cận giáo dục là một đặc quyền, không phải là quyền ở mọi nơi."
+    },
+    {
+      "term": "probe",
+      "partOfSpeech": "n",
+      "meaning": "cuộc điều tra",
+      "ipaUk": "/prəʊb/",
+      "ipaUs": "/proʊb/",
+      "example": "The police launched a probe into the corruption scandal.",
+      "exampleTranslation": "Cảnh sát đã mở một cuộc điều tra về vụ bê bối tham nhũng."
+    },
+    {
+      "term": "proceeding",
+      "partOfSpeech": "n",
+      "meaning": "quá trình tố tụng",
+      "ipaUk": "/prəˈsiːdɪŋ/",
+      "ipaUs": "/prəˈsiːdɪŋ/",
+      "example": "The court proceedings lasted several hours.",
+      "exampleTranslation": "Quá trình tố tụng tại toà kéo dài vài giờ."
+    },
+    {
+      "term": "propaganda",
+      "partOfSpeech": "n",
+      "meaning": "tuyên truyền",
+      "ipaUk": "/ˌprɒpəˈɡændə/",
+      "ipaUs": "/ˌprɑːpəˈɡændə/",
+      "example": "The government used propaganda to gain support for the war.",
+      "exampleTranslation": "Chính phủ đã sử dụng tuyên truyền để giành sự ủng hộ cho cuộc chiến."
+    },
+    {
+      "term": "prosecute",
+      "partOfSpeech": "v",
+      "meaning": "truy tố, khởi tố",
+      "ipaUk": "/ˈprɒsɪkjuːt/",
+      "ipaUs": "/ˈprɑːsɪkjuːt/",
+      "example": "The company decided to prosecute the former employee for fraud.",
+      "exampleTranslation": "Công ty quyết định truy tố nhân viên cũ vì tội lừa đảo."
+    },
+    {
+      "term": "prosecution",
+      "partOfSpeech": "n",
+      "meaning": "sự truy tố, khởi tố",
+      "ipaUk": "/ˌprɒsɪˈkjuːʃn/",
+      "ipaUs": "/ˌprɑːsɪˈkjuːʃn/",
+      "example": "The prosecution of the case took several months.",
+      "exampleTranslation": "Việc truy tố vụ án mất vài tháng."
+    },
+    {
+      "term": "prosecutor",
+      "partOfSpeech": "n",
+      "meaning": "công tố viên",
+      "ipaUk": "/ˈprɒsɪkjuːtə(r)/",
+      "ipaUs": "/ˈprɑːsɪkjuːtər/",
+      "example": "The prosecutor presented strong evidence in court.",
+      "exampleTranslation": "Công tố viên đã trình bày bằng chứng mạnh mẽ trước toà."
+    },
+    {
+      "term": "raid",
+      "partOfSpeech": "n",
+      "meaning": "cuộc đột kích",
+      "ipaUk": "/reɪd/",
+      "ipaUs": "/reɪd/",
+      "example": "The troops carried out a night raid on the enemy camp.",
+      "exampleTranslation": "Quân lính đã tiến hành một cuộc đột kích ban đêm vào trại địch."
+    },
+    {
+      "term": "rally",
+      "partOfSpeech": "n",
+      "meaning": "cuộc mít tinh",
+      "ipaUk": "/ˈræli/",
+      "ipaUs": "/ˈræli/",
+      "example": "Thousands attended the political rally.",
+      "exampleTranslation": "Hàng ngàn người đã tham dự cuộc mít tinh chính trị."
+    },
+    {
+      "term": "rape",
+      "partOfSpeech": "n",
+      "meaning": "hiếp dâm",
+      "ipaUk": "/reɪp/",
+      "ipaUs": "/reɪp/",
+      "example": "Rape is a serious crime.",
+      "exampleTranslation": "Hiếp dâm là một tội ác nghiêm trọng."
+    },
+    {
+      "term": "rebel",
+      "partOfSpeech": "n",
+      "meaning": "kẻ nổi loạn",
+      "ipaUk": "/ˈrebl/",
+      "ipaUs": "/ˈrebl/",
+      "example": "The rebels took control of the city.",
+      "exampleTranslation": "Những kẻ nổi loạn đã kiểm soát thành phố."
+    },
+    {
+      "term": "rebellion",
+      "partOfSpeech": "n",
+      "meaning": "cuộc nổi loạn",
+      "ipaUk": "/rɪˈbeljən/",
+      "ipaUs": "/rɪˈbeljən/",
+      "example": "The rebellion was quickly suppressed.",
+      "exampleTranslation": "Cuộc nổi loạn nhanh chóng bị đàn áp."
+    },
+    {
+      "term": "referendum",
+      "partOfSpeech": "n",
+      "meaning": "trưng cầu dân ý",
+      "ipaUk": "/ˌrefəˈrendəm/",
+      "ipaUs": "/ˌrefəˈrendəm/",
+      "example": "The government held a referendum on the new constitution.",
+      "exampleTranslation": "Chính phủ đã tổ chức trưng cầu dân ý về hiến pháp mới."
+    },
+    {
+      "term": "reform",
+      "partOfSpeech": "n",
+      "meaning": "cải cách, sửa đổi",
+      "ipaUk": "/rɪˈfɔːm/",
+      "ipaUs": "/rɪˈfɔːrm/",
+      "example": "The government introduced a reform to improve the healthcare system.",
+      "exampleTranslation": "Chính phủ đã đưa ra một cuộc cải cách để cải thiện hệ thống chăm sóc sức khoẻ."
+    },
+    {
+      "term": "refuge",
+      "partOfSpeech": "n",
+      "meaning": "nơi trú ẩn, sự tị nạn",
+      "ipaUk": "/ˈrefjuːdʒ/",
+      "ipaUs": "/ˈrefjuːdʒ/",
+      "example": "They sought refuge in a nearby shelter during the storm.",
+      "exampleTranslation": "Họ tìm nơi trú ẩn trong một nhà tạm trú gần đó trong cơn bão."
+    },
+    {
+      "term": "regulator",
+      "partOfSpeech": "n",
+      "meaning": "cơ quan quản lý",
+      "ipaUk": "/ˈreɡjuleɪtə(r)/",
+      "ipaUs": "/ˈreɡjuleɪtər/",
+      "example": "The regulator approved the new safety standards.",
+      "exampleTranslation": "Cơ quan quản lý đã phê duyệt các tiêu chuẩn an toàn mới."
+    },
+    {
+      "term": "regulatory",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc quy định",
+      "ipaUk": "/ˈreɡjələtəri/",
+      "ipaUs": "/ˈreɡjələtɔːri/",
+      "example": "The company must comply with regulatory standards.",
+      "exampleTranslation": "Công ty phải tuân thủ các tiêu chuẩn thuộc quy định."
+    },
+    {
+      "term": "reign",
+      "partOfSpeech": "n",
+      "meaning": "triều đại",
+      "ipaUk": "/reɪn/",
+      "ipaUs": "/reɪn/",
+      "example": "The reign of Queen Victoria lasted over 63 years.",
+      "exampleTranslation": "Triều đại của Nữ hoàng Victoria kéo dài hơn 63 năm."
+    },
+    {
+      "term": "representation",
+      "partOfSpeech": "n",
+      "meaning": "sự đại diện, hình ảnh",
+      "ipaUk": "/ˌreprɪzenˈteɪʃn/",
+      "ipaUs": "/ˌreprɪzenˈteɪʃn/",
+      "example": "The map is a representation of the area.",
+      "exampleTranslation": "Bản đồ là hình ảnh đại diện của khu vực."
+    },
+    {
+      "term": "republic",
+      "partOfSpeech": "n",
+      "meaning": "nước cộng hoà",
+      "ipaUk": "/rɪˈpʌblɪk/",
+      "ipaUs": "/rɪˈpʌblɪk/",
+      "example": "France is a republic with an elected president.",
+      "exampleTranslation": "Pháp là một nước cộng hoà với tổng thống được bầu."
+    },
+    {
+      "term": "resistance",
+      "partOfSpeech": "n",
+      "meaning": "sự kháng cự",
+      "ipaUk": "/rɪˈzɪstəns/",
+      "ipaUs": "/rɪˈzɪstəns/",
+      "example": "There was strong resistance to the new plan.",
+      "exampleTranslation": "Kế hoạch mới vấp phải sự phản đối mạnh mẽ."
+    },
+    {
+      "term": "restraint",
+      "partOfSpeech": "n",
+      "meaning": "sự hạn chế",
+      "ipaUk": "/rɪˈstreɪnt/",
+      "ipaUs": "/rɪˈstreɪnt/",
+      "example": "The government has imposed restraints on spending.",
+      "exampleTranslation": "Chính phủ đã áp đặt những hạn chế đối với chi tiêu."
+    },
+    {
+      "term": "retreat",
+      "partOfSpeech": "v",
+      "meaning": "rút lui",
+      "ipaUk": "/rɪˈtriːt/",
+      "ipaUs": "/rɪˈtriːt/",
+      "example": "The army retreated after the battle.",
+      "exampleTranslation": "Quân đội đã rút lui sau trận chiến."
+    },
+    {
+      "term": "revolutionary",
+      "partOfSpeech": "adj",
+      "meaning": "mang tính cách mạng",
+      "ipaUk": "/ˌrevəˈluːʃənəri/",
+      "ipaUs": "/ˌrevəˈluːʃəneri/",
+      "example": "The revolutionary ideas spread quickly among the population.",
+      "exampleTranslation": "Những ý tưởng mang tính cách mạng lan truyền nhanh chóng trong dân chúng."
+    },
+    {
+      "term": "rifle",
+      "partOfSpeech": "n",
+      "meaning": "súng trường",
+      "ipaUk": "/ˈraɪfl/",
+      "ipaUs": "/ˈraɪfl/",
+      "example": "The soldier cleaned his rifle carefully.",
+      "exampleTranslation": "Người lính lau súng trường của mình một cách cẩn thận."
+    },
+    {
+      "term": "riot",
+      "partOfSpeech": "n",
+      "meaning": "cuộc bạo loạn",
+      "ipaUk": "/ˈraɪət/",
+      "ipaUs": "/ˈraɪət/",
+      "example": "The riot caused extensive damage to the city centre.",
+      "exampleTranslation": "Cuộc bạo loạn đã gây thiệt hại nặng nề cho trung tâm thành phố."
+    },
+    {
+      "term": "ruling",
+      "partOfSpeech": "n",
+      "meaning": "phán quyết",
+      "ipaUk": "/ˈruːlɪŋ/",
+      "ipaUs": "/ˈruːlɪŋ/",
+      "example": "The court's ruling was in her favour.",
+      "exampleTranslation": "Phán quyết của toà có lợi cho cô ấy."
+    },
+    {
+      "term": "sanction",
+      "partOfSpeech": "n",
+      "meaning": "lệnh trừng phạt",
+      "ipaUk": "/ˈsæŋkʃn/",
+      "ipaUs": "/ˈsæŋkʃn/",
+      "example": "The UN imposed sanctions on the country.",
+      "exampleTranslation": "Liên Hợp Quốc áp đặt lệnh trừng phạt lên quốc gia đó."
+    },
+    {
+      "term": "scrutiny",
+      "partOfSpeech": "n",
+      "meaning": "sự xem xét kỹ",
+      "ipaUk": "/ˈskruːtəni/",
+      "ipaUs": "/ˈskruːtəni/",
+      "example": "The company's finances came under close scrutiny from the auditors.",
+      "exampleTranslation": "Tài chính của công ty bị các kiểm toán viên xem xét kỹ lưỡng."
+    },
+    {
+      "term": "senator",
+      "partOfSpeech": "n",
+      "meaning": "thượng nghị sĩ",
+      "ipaUk": "/ˈsenətə(r)/",
+      "ipaUs": "/ˈsenətər/",
+      "example": "The senator proposed a new law.",
+      "exampleTranslation": "Thượng nghị sĩ đã đề xuất một luật mới."
+    },
+    {
+      "term": "settlement",
+      "partOfSpeech": "n",
+      "meaning": "sự dàn xếp, thoả thuận",
+      "ipaUk": "/ˈsetlmənt/",
+      "ipaUs": "/ˈsetlmənt/",
+      "example": "The two sides finally reached a settlement.",
+      "exampleTranslation": "Cuối cùng hai bên đã đạt được thoả thuận dàn xếp."
+    },
+    {
+      "term": "sin",
+      "partOfSpeech": "n",
+      "meaning": "tội lỗi",
+      "ipaUk": "/sɪn/",
+      "ipaUs": "/sɪn/",
+      "example": "He confessed his sins to the priest.",
+      "exampleTranslation": "Anh ấy thú nhận tội lỗi của mình với linh mục."
+    },
+    {
+      "term": "slavery",
+      "partOfSpeech": "n",
+      "meaning": "chế độ nô lệ",
+      "ipaUk": "/ˈsleɪvəri/",
+      "ipaUs": "/ˈsleɪvəri/",
+      "example": "Slavery was abolished in the 19th century.",
+      "exampleTranslation": "Chế độ nô lệ đã bị bãi bỏ vào thế kỷ 19."
+    },
+    {
+      "term": "socialist",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc chủ nghĩa xã hội",
+      "ipaUk": "/ˈsəʊʃəlɪst/",
+      "ipaUs": "/ˈsoʊʃəlɪst/",
+      "example": "She supports socialist policies.",
+      "exampleTranslation": "Cô ấy ủng hộ các chính sách xã hội chủ nghĩa."
+    },
+    {
+      "term": "solicitor",
+      "partOfSpeech": "n",
+      "meaning": "luật sư tư vấn",
+      "ipaUk": "/səˈlɪsɪtə(r)/",
+      "ipaUs": "/səˈlɪsɪtər/",
+      "example": "The solicitor gave me legal advice.",
+      "exampleTranslation": "Luật sư tư vấn đã cho tôi lời khuyên pháp lý."
+    },
+    {
+      "term": "solidarity",
+      "partOfSpeech": "n",
+      "meaning": "tình đoàn kết",
+      "ipaUk": "/ˌsɒlɪˈdærəti/",
+      "ipaUs": "/ˌsɑːlɪˈdærəti/",
+      "example": "The workers showed solidarity during the strike.",
+      "exampleTranslation": "Các công nhân đã thể hiện tình đoàn kết trong cuộc đình công."
+    },
+    {
+      "term": "sovereignty",
+      "partOfSpeech": "n",
+      "meaning": "chủ quyền",
+      "ipaUk": "/ˈsɒvrənti/",
+      "ipaUs": "/ˈsɑːvrənti/",
+      "example": "The country fought to protect its sovereignty.",
+      "exampleTranslation": "Đất nước đã chiến đấu để bảo vệ chủ quyền của mình."
+    },
+    {
+      "term": "spy",
+      "partOfSpeech": "n",
+      "meaning": "gián điệp",
+      "ipaUk": "/spaɪ/",
+      "ipaUs": "/spaɪ/",
+      "example": "The spy gathered classified documents from the embassy.",
+      "exampleTranslation": "Tên gián điệp đã thu thập tài liệu mật từ đại sứ quán."
+    },
+    {
+      "term": "squad",
+      "partOfSpeech": "n",
+      "meaning": "đội (cảnh sát chuyên trách)",
+      "ipaUk": "/skwɒd/",
+      "ipaUs": "/skwɑːd/",
+      "example": "The fraud squad is investigating the company.",
+      "exampleTranslation": "Đội cảnh sát chuyên trách tội phạm lừa đảo đang điều tra công ty đó."
+    },
+    {
+      "term": "stereotype",
+      "partOfSpeech": "n",
+      "meaning": "khuôn mẫu",
+      "ipaUk": "/ˈsteriətaɪp/",
+      "ipaUs": "/ˈsteriətaɪp/",
+      "example": "The film reinforces negative stereotypes about teenagers.",
+      "exampleTranslation": "Bộ phim củng cố những khuôn mẫu tiêu cực về thanh thiếu niên."
+    },
+    {
+      "term": "submission",
+      "partOfSpeech": "n",
+      "meaning": "sự khuất phục",
+      "ipaUk": "/səbˈmɪʃn/",
+      "ipaUs": "/səbˈmɪʃn/",
+      "example": "The rebels were forced into submission.",
+      "exampleTranslation": "Quân nổi dậy buộc phải khuất phục."
+    },
+    {
+      "term": "sue",
+      "partOfSpeech": "v",
+      "meaning": "kiện",
+      "ipaUk": "/suː/",
+      "ipaUs": "/suː/",
+      "example": "They decided to sue the company for damages.",
+      "exampleTranslation": "Họ quyết định kiện công ty đòi bồi thường thiệt hại."
+    },
+    {
+      "term": "suicide",
+      "partOfSpeech": "n",
+      "meaning": "tự tử",
+      "ipaUk": "/ˈsuːɪsaɪd/",
+      "ipaUs": "/ˈsuːɪsaɪd/",
+      "example": "The novel explores the theme of suicide.",
+      "exampleTranslation": "Cuốn tiểu thuyết khám phá chủ đề tự tử."
+    },
+    {
+      "term": "suppress",
+      "partOfSpeech": "v",
+      "meaning": "đàn áp, kìm nén",
+      "ipaUk": "/səˈpres/",
+      "ipaUs": "/səˈpres/",
+      "example": "The government tried to suppress the protest.",
+      "exampleTranslation": "Chính phủ đã cố gắng đàn áp cuộc biểu tình."
+    },
+    {
+      "term": "supreme",
+      "partOfSpeech": "adj",
+      "meaning": "tối cao",
+      "ipaUk": "/suˈpriːm/",
+      "ipaUs": "/suˈpriːm/",
+      "example": "The Supreme Court made the final decision.",
+      "exampleTranslation": "Toà án Tối cao đã đưa ra quyết định cuối cùng."
+    },
+    {
+      "term": "surrender",
+      "partOfSpeech": "v",
+      "meaning": "đầu hàng",
+      "ipaUk": "/səˈrendə(r)/",
+      "ipaUs": "/səˈrendər/",
+      "example": "The army was forced to surrender.",
+      "exampleTranslation": "Quân đội buộc phải đầu hàng."
+    },
+    {
+      "term": "surveillance",
+      "partOfSpeech": "n",
+      "meaning": "sự giám sát",
+      "ipaUk": "/sɜːˈveɪləns/",
+      "ipaUs": "/sɜːrˈveɪləns/",
+      "example": "The police kept the suspect under surveillance.",
+      "exampleTranslation": "Cảnh sát đã giám sát nghi phạm."
+    },
+    {
+      "term": "testify",
+      "partOfSpeech": "v",
+      "meaning": "làm chứng",
+      "ipaUk": "/ˈtestɪfaɪ/",
+      "ipaUs": "/ˈtestɪfaɪ/",
+      "example": "The witness will testify in court tomorrow.",
+      "exampleTranslation": "Nhân chứng sẽ làm chứng tại toà vào ngày mai."
+    },
+    {
+      "term": "testimony",
+      "partOfSpeech": "n",
+      "meaning": "lời khai",
+      "ipaUk": "/ˈtestɪməni/",
+      "ipaUs": "/ˈtestɪmoʊni/",
+      "example": "The jury listened carefully to her testimony.",
+      "exampleTranslation": "Bồi thẩm đoàn đã lắng nghe cẩn thận lời khai của cô ấy."
+    },
+    {
+      "term": "torture",
+      "partOfSpeech": "n",
+      "meaning": "sự tra tấn",
+      "ipaUk": "/ˈtɔːtʃə(r)/",
+      "ipaUs": "/ˈtɔːrtʃər/",
+      "example": "The prisoner endured torture during the interrogation.",
+      "exampleTranslation": "Tù nhân chịu đựng sự tra tấn trong lúc thẩm vấn."
+    },
+    {
+      "term": "transparency",
+      "partOfSpeech": "n",
+      "meaning": "tính rõ ràng",
+      "ipaUk": "/trænsˈpærənsi/",
+      "ipaUs": "/trænsˈpærənsi/",
+      "example": "The company values transparency.",
+      "exampleTranslation": "Công ty coi trọng tính rõ ràng."
+    },
+    {
+      "term": "treaty",
+      "partOfSpeech": "n",
+      "meaning": "hiệp ước",
+      "ipaUk": "/ˈtriːti/",
+      "ipaUs": "/ˈtriːti/",
+      "example": "The two countries signed a peace treaty.",
+      "exampleTranslation": "Hai quốc gia đã ký một hiệp ước hoà bình."
+    },
+    {
+      "term": "tribunal",
+      "partOfSpeech": "n",
+      "meaning": "toà án",
+      "ipaUk": "/traɪˈbjuːnl/",
+      "ipaUs": "/traɪˈbjuːnl/",
+      "example": "The case was heard by an international tribunal.",
+      "exampleTranslation": "Vụ án đã được xét xử bởi một toà án quốc tế."
+    },
+    {
+      "term": "turnout",
+      "partOfSpeech": "n",
+      "meaning": "số người tham dự",
+      "ipaUk": "/ˈtɜːnaʊt/",
+      "ipaUs": "/ˈtɜːrnaʊt/",
+      "example": "The turnout for the concert was impressive.",
+      "exampleTranslation": "Số người tham dự buổi hoà nhạc thật ấn tượng."
+    },
+    {
+      "term": "undermine",
+      "partOfSpeech": "v",
+      "meaning": "làm suy yếu",
+      "ipaUk": "/ˌʌndəˈmaɪn/",
+      "ipaUs": "/ˌʌndərˈmaɪn/",
+      "example": "Constant criticism can undermine a person's confidence.",
+      "exampleTranslation": "Sự chỉ trích liên tục có thể làm suy yếu sự tự tin của một người."
+    },
+    {
+      "term": "utility",
+      "partOfSpeech": "n",
+      "meaning": "dịch vụ công cộng",
+      "ipaUk": "/juːˈtɪləti/",
+      "ipaUs": "/juːˈtɪləti/",
+      "example": "The utility company restored power after the storm.",
+      "exampleTranslation": "Công ty dịch vụ công cộng đã khôi phục điện sau cơn bão."
+    },
+    {
+      "term": "verdict",
+      "partOfSpeech": "n",
+      "meaning": "phán quyết",
+      "ipaUk": "/ˈvɜːdɪkt/",
+      "ipaUs": "/ˈvɜːrdɪkt/",
+      "example": "The jury reached a verdict after two hours.",
+      "exampleTranslation": "Bồi thẩm đoàn đã đưa ra phán quyết sau hai giờ."
+    },
+    {
+      "term": "vice",
+      "partOfSpeech": "n",
+      "meaning": "tệ nạn",
+      "ipaUk": "/vaɪs/",
+      "ipaUs": "/vaɪs/",
+      "example": "The city has a special unit to combat vice and drug trafficking.",
+      "exampleTranslation": "Thành phố có một đơn vị đặc biệt để chống tệ nạn và buôn bán ma tuý."
+    },
+    {
+      "term": "villager",
+      "partOfSpeech": "n",
+      "meaning": "dân làng",
+      "ipaUk": "/ˈvɪlɪdʒə(r)/",
+      "ipaUs": "/ˈvɪlɪdʒər/",
+      "example": "The villagers gathered in the square for the festival.",
+      "exampleTranslation": "Dân làng tụ tập ở quảng trường cho lễ hội."
+    },
+    {
+      "term": "violation",
+      "partOfSpeech": "n",
+      "meaning": "sự vi phạm",
+      "ipaUk": "/ˌvaɪəˈleɪʃn/",
+      "ipaUs": "/ˌvaɪəˈleɪʃn/",
+      "example": "The company was sued for violation of the contract.",
+      "exampleTranslation": "Công ty bị kiện vì vi phạm hợp đồng."
+    },
+    {
+      "term": "vulnerability",
+      "partOfSpeech": "n",
+      "meaning": "tính dễ bị tổn thương",
+      "ipaUk": "/ˌvʌlnərəˈbɪləti/",
+      "ipaUs": "/ˌvʌlnərəˈbɪləti/",
+      "example": "Old age often brings a feeling of vulnerability.",
+      "exampleTranslation": "Tuổi già thường mang lại cảm giác dễ bị tổn thương."
+    },
+    {
+      "term": "vulnerable",
+      "partOfSpeech": "adj",
+      "meaning": "dễ bị tổn thương",
+      "ipaUk": "/ˈvʌlnərəbl/",
+      "ipaUs": "/ˈvʌlnərəbl/",
+      "example": "Young children are vulnerable to infections.",
+      "exampleTranslation": "Trẻ nhỏ dễ bị tổn thương trước các bệnh nhiễm trùng."
+    },
+    {
+      "term": "warfare",
+      "partOfSpeech": "n",
+      "meaning": "chiến tranh",
+      "ipaUk": "/ˈwɔːfeə(r)/",
+      "ipaUs": "/ˈwɔːrfer/",
+      "example": "Modern warfare often involves advanced technology and cyber attacks.",
+      "exampleTranslation": "Chiến tranh hiện đại thường liên quan đến công nghệ tiên tiến và tấn công mạng."
+    },
+    {
+      "term": "warrant",
+      "partOfSpeech": "n",
+      "meaning": "lệnh khám xét",
+      "ipaUk": "/ˈwɒrənt/",
+      "ipaUs": "/ˈwɔːrənt/",
+      "example": "The police have a warrant to search the house.",
+      "exampleTranslation": "Cảnh sát có lệnh khám xét ngôi nhà."
+    },
+    {
+      "term": "warrior",
+      "partOfSpeech": "n",
+      "meaning": "chiến binh",
+      "ipaUk": "/ˈwɒriə(r)/",
+      "ipaUs": "/ˈwɔːriər/",
+      "example": "The ancient warriors fought bravely to defend their land.",
+      "exampleTranslation": "Những chiến binh cổ đại đã chiến đấu dũng cảm để bảo vệ vùng đất của họ."
+    },
+    {
+      "term": "whip",
+      "partOfSpeech": "v",
+      "meaning": "đánh bằng roi",
+      "ipaUk": "/wɪp/",
+      "ipaUs": "/wɪp/",
+      "example": "The rider whipped the horse to go faster.",
+      "exampleTranslation": "Người cưỡi ngựa quất roi cho ngựa chạy nhanh hơn."
+    }
+  ]
+}

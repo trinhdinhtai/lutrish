@@ -1,0 +1,521 @@
+{
+  "slug": "toeic-c1-khoa-hoc",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "khoa-hoc",
+  "words": [
+    {
+      "term": "formula",
+      "partOfSpeech": "n",
+      "meaning": "công thức",
+      "ipaUk": "/ˈfɔːmjələ/",
+      "ipaUs": "/ˈfɔːrmjələ/",
+      "example": "The formula for the area of a circle is πr².",
+      "exampleTranslation": "Công thức tính diện tích hình tròn là πr²."
+    },
+    {
+      "term": "compute",
+      "partOfSpeech": "v",
+      "meaning": "tính toán",
+      "ipaUk": "/kəmˈpjuːt/",
+      "ipaUs": "/kəmˈpjuːt/",
+      "example": "The program can compute complex equations quickly.",
+      "exampleTranslation": "Chương trình có thể tính toán các phương trình phức tạp một cách nhanh chóng."
+    },
+    {
+      "term": "parameter",
+      "partOfSpeech": "n",
+      "meaning": "tham số",
+      "ipaUk": "/pəˈræmɪtə(r)/",
+      "ipaUs": "/pəˈræmɪtər/",
+      "example": "We need to set the parameters for the experiment.",
+      "exampleTranslation": "Chúng ta cần thiết lập các tham số cho thí nghiệm."
+    },
+    {
+      "term": "empirical",
+      "partOfSpeech": "adj",
+      "meaning": "thực nghiệm, dựa trên kinh nghiệm",
+      "ipaUk": "/ɪmˈpɪrɪkl/",
+      "ipaUs": "/ɪmˈpɪrɪkl/",
+      "example": "We need empirical evidence to support the claim.",
+      "exampleTranslation": "Chúng ta cần bằng chứng thực nghiệm để hỗ trợ cho tuyên bố."
+    },
+    {
+      "term": "simulate",
+      "partOfSpeech": "v",
+      "meaning": "mô phỏng",
+      "ipaUk": "/ˈsɪmjuleɪt/",
+      "ipaUs": "/ˈsɪmjuleɪt/",
+      "example": "The software can simulate real-world conditions.",
+      "exampleTranslation": "Phần mềm có thể mô phỏng các điều kiện thực tế."
+    },
+    {
+      "term": "activation",
+      "partOfSpeech": "n",
+      "meaning": "sự kích hoạt",
+      "ipaUk": "/ˌæktɪˈveɪʃn/",
+      "ipaUs": "/ˌæktɪˈveɪʃn/",
+      "example": "The activation of the alarm system alerted the guards.",
+      "exampleTranslation": "Sự kích hoạt hệ thống báo động đã cảnh báo các nhân viên bảo vệ."
+    },
+    {
+      "term": "apparatus",
+      "partOfSpeech": "n",
+      "meaning": "thiết bị",
+      "ipaUk": "/ˌæpəˈreɪtəs/",
+      "ipaUs": "/ˌæpəˈrætəs/",
+      "example": "The laboratory is equipped with modern apparatus.",
+      "exampleTranslation": "Phòng thí nghiệm được trang bị thiết bị hiện đại."
+    },
+    {
+      "term": "backup",
+      "partOfSpeech": "n",
+      "meaning": "bản dự phòng",
+      "ipaUk": "/ˈbækʌp/",
+      "ipaUs": "/ˈbækʌp/",
+      "example": "We always keep a backup of important files on an external drive.",
+      "exampleTranslation": "Chúng tôi luôn giữ một bản dự phòng các tệp quan trọng trên ổ đĩa ngoài."
+    },
+    {
+      "term": "breakthrough",
+      "partOfSpeech": "n",
+      "meaning": "bước đột phá",
+      "ipaUk": "/ˈbreɪkθruː/",
+      "ipaUs": "/ˈbreɪkθruː/",
+      "example": "The scientists made a breakthrough in cancer research.",
+      "exampleTranslation": "Các nhà khoa học đã đạt được bước đột phá trong nghiên cứu ung thư."
+    },
+    {
+      "term": "broadband",
+      "partOfSpeech": "n",
+      "meaning": "băng thông rộng",
+      "ipaUk": "/ˈbrɔːdbænd/",
+      "ipaUs": "/ˈbrɔːdbænd/",
+      "example": "We need broadband to stream videos smoothly.",
+      "exampleTranslation": "Chúng tôi cần băng thông rộng để phát video mượt mà."
+    },
+    {
+      "term": "browser",
+      "partOfSpeech": "n",
+      "meaning": "trình duyệt",
+      "ipaUk": "/ˈbraʊzə(r)/",
+      "ipaUs": "/ˈbraʊzər/",
+      "example": "I use a browser to surf the internet.",
+      "exampleTranslation": "Tôi sử dụng trình duyệt để lướt internet."
+    },
+    {
+      "term": "classification",
+      "partOfSpeech": "n",
+      "meaning": "sự phân loại",
+      "ipaUk": "/ˌklæsɪfɪˈkeɪʃn/",
+      "ipaUs": "/ˌklæsɪfɪˈkeɪʃn/",
+      "example": "The classification of animals is based on their characteristics.",
+      "exampleTranslation": "Việc phân loại động vật dựa trên đặc điểm của chúng."
+    },
+    {
+      "term": "cognitive",
+      "partOfSpeech": "adj",
+      "meaning": "nhận thức",
+      "ipaUk": "/ˈkɒɡnətɪv/",
+      "ipaUs": "/ˈkɑːɡnətɪv/",
+      "example": "Cognitive skills are important for problem-solving.",
+      "exampleTranslation": "Kỹ năng nhận thức rất quan trọng để giải quyết vấn đề."
+    },
+    {
+      "term": "configuration",
+      "partOfSpeech": "n",
+      "meaning": "cấu hình",
+      "ipaUk": "/kənˌfɪɡəˈreɪʃn/",
+      "ipaUs": "/kənˌfɪɡjəˈreɪʃn/",
+      "example": "The configuration of the new computer is impressive.",
+      "exampleTranslation": "Cấu hình của máy tính mới thật ấn tượng."
+    },
+    {
+      "term": "correlate",
+      "partOfSpeech": "v",
+      "meaning": "tương quan",
+      "ipaUk": "/ˈkɒrəleɪt/",
+      "ipaUs": "/ˈkɔːrəleɪt/",
+      "example": "Poor housing correlates with poor health.",
+      "exampleTranslation": "Nhà ở tồi tàn có tương quan với sức khoẻ kém."
+    },
+    {
+      "term": "correlation",
+      "partOfSpeech": "n",
+      "meaning": "mối tương quan",
+      "ipaUk": "/ˌkɒrəˈleɪʃn/",
+      "ipaUs": "/ˌkɔːrəˈleɪʃn/",
+      "example": "There is a strong correlation between smoking and lung cancer.",
+      "exampleTranslation": "Có một mối tương quan mạnh mẽ giữa hút thuốc và ung thư phổi."
+    },
+    {
+      "term": "crystal",
+      "partOfSpeech": "n",
+      "meaning": "tinh thể",
+      "ipaUk": "/ˈkrɪstl/",
+      "ipaUs": "/ˈkrɪstl/",
+      "example": "Salt forms small crystals when the water evaporates.",
+      "exampleTranslation": "Muối tạo thành những tinh thể nhỏ khi nước bay hơi."
+    },
+    {
+      "term": "default",
+      "partOfSpeech": "n",
+      "meaning": "mặc định",
+      "ipaUk": "/dɪˈfɔːlt/",
+      "ipaUs": "/dɪˈfɔːlt/",
+      "example": "The default setting is to save files automatically.",
+      "exampleTranslation": "Cài đặt mặc định là tự động lưu tệp."
+    },
+    {
+      "term": "desktop",
+      "partOfSpeech": "n",
+      "meaning": "màn hình máy tính",
+      "ipaUk": "/ˈdesktɒp/",
+      "ipaUs": "/ˈdesktɑːp/",
+      "example": "She saved the file to her desktop.",
+      "exampleTranslation": "Cô ấy lưu tệp vào màn hình máy tính."
+    },
+    {
+      "term": "detection",
+      "partOfSpeech": "n",
+      "meaning": "sự phát hiện",
+      "ipaUk": "/dɪˈtekʃn/",
+      "ipaUs": "/dɪˈtekʃn/",
+      "example": "Early detection of the disease improves survival rates.",
+      "exampleTranslation": "Phát hiện sớm căn bệnh giúp cải thiện tỷ lệ sống sót."
+    },
+    {
+      "term": "devise",
+      "partOfSpeech": "v",
+      "meaning": "nghĩ ra, sáng chế",
+      "ipaUk": "/dɪˈvaɪz/",
+      "ipaUs": "/dɪˈvaɪz/",
+      "example": "She devised a clever plan to solve the problem.",
+      "exampleTranslation": "Cô ấy đã nghĩ ra một kế hoạch thông minh để giải quyết vấn đề."
+    },
+    {
+      "term": "dissolve",
+      "partOfSpeech": "v",
+      "meaning": "hoà tan",
+      "ipaUk": "/dɪˈzɒlv/",
+      "ipaUs": "/dɪˈzɑːlv/",
+      "example": "Sugar dissolves in water.",
+      "exampleTranslation": "Đường hoà tan trong nước."
+    },
+    {
+      "term": "embed",
+      "partOfSpeech": "v",
+      "meaning": "gắn vào, nhúng",
+      "ipaUk": "/ɪmˈbed/",
+      "ipaUs": "/ɪmˈbed/",
+      "example": "The fossil was embedded in the rock.",
+      "exampleTranslation": "Hoá thạch được gắn trong đá."
+    },
+    {
+      "term": "equation",
+      "partOfSpeech": "n",
+      "meaning": "phương trình",
+      "ipaUk": "/ɪˈkweɪʒn/",
+      "ipaUs": "/ɪˈkweɪʒn/",
+      "example": "The equation 2x + 3 = 7 is easy to solve.",
+      "exampleTranslation": "Phương trình 2x + 3 = 7 thì dễ giải."
+    },
+    {
+      "term": "evolutionary",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về tiến hoá",
+      "ipaUk": "/ˌiːvəˈluːʃənri/",
+      "ipaUs": "/ˌevəˈluːʃəneri/",
+      "example": "Evolutionary biology helps us understand the diversity of life.",
+      "exampleTranslation": "Sinh học tiến hoá giúp chúng ta hiểu về sự đa dạng của sự sống."
+    },
+    {
+      "term": "experimental",
+      "partOfSpeech": "adj",
+      "meaning": "mang tính thử nghiệm",
+      "ipaUk": "/ɪkˌsperɪˈmentl/",
+      "ipaUs": "/ɪkˌsperɪˈmentl/",
+      "example": "The band's new album is very experimental.",
+      "exampleTranslation": "Album mới của ban nhạc mang tính thử nghiệm cao."
+    },
+    {
+      "term": "explosive",
+      "partOfSpeech": "n",
+      "meaning": "chất nổ",
+      "ipaUk": "/ɪkˈspləʊsɪv/",
+      "ipaUs": "/ɪkˈsploʊsɪv/",
+      "example": "The bomb contained a large amount of explosive.",
+      "exampleTranslation": "Quả bom chứa một lượng lớn chất nổ."
+    },
+    {
+      "term": "filter",
+      "partOfSpeech": "n",
+      "meaning": "bộ lọc",
+      "ipaUk": "/ˈfɪltə(r)/",
+      "ipaUs": "/ˈfɪltər/",
+      "example": "You need to change the water filter every month.",
+      "exampleTranslation": "Bạn cần thay bộ lọc nước mỗi tháng."
+    },
+    {
+      "term": "fluid",
+      "partOfSpeech": "n",
+      "meaning": "chất lỏng",
+      "ipaUk": "/ˈfluːɪd/",
+      "ipaUs": "/ˈfluːɪd/",
+      "example": "Water is a clear fluid.",
+      "exampleTranslation": "Nước là một chất lỏng trong suốt."
+    },
+    {
+      "term": "gravity",
+      "partOfSpeech": "n",
+      "meaning": "trọng lực",
+      "ipaUk": "/ˈɡrævəti/",
+      "ipaUs": "/ˈɡrævəti/",
+      "example": "Gravity keeps us on the ground.",
+      "exampleTranslation": "Trọng lực giữ chúng ta trên mặt đất."
+    },
+    {
+      "term": "hardware",
+      "partOfSpeech": "n",
+      "meaning": "phần cứng (máy tính)",
+      "ipaUk": "/ˈhɑːdweə(r)/",
+      "ipaUs": "/ˈhɑːrdwer/",
+      "example": "We need to upgrade our computer hardware.",
+      "exampleTranslation": "Chúng ta cần nâng cấp phần cứng máy tính."
+    },
+    {
+      "term": "hydrogen",
+      "partOfSpeech": "n",
+      "meaning": "khí hydro",
+      "ipaUk": "/ˈhaɪdrədʒən/",
+      "ipaUs": "/ˈhaɪdrədʒən/",
+      "example": "Hydrogen is the most abundant element in the universe.",
+      "exampleTranslation": "Hydro là nguyên tố phổ biến nhất trong vũ trụ."
+    },
+    {
+      "term": "interactive",
+      "partOfSpeech": "adj",
+      "meaning": "tương tác",
+      "ipaUk": "/ˌɪntərˈæktɪv/",
+      "ipaUs": "/ˌɪntərˈæktɪv/",
+      "example": "The museum has many interactive exhibits for children.",
+      "exampleTranslation": "Bảo tàng có nhiều triển lãm tương tác cho trẻ em."
+    },
+    {
+      "term": "interface",
+      "partOfSpeech": "n",
+      "meaning": "giao diện, điểm kết nối",
+      "ipaUk": "/ˈɪntəfeɪs/",
+      "ipaUs": "/ˈɪntərfeɪs/",
+      "example": "The user interface of the app is easy to use.",
+      "exampleTranslation": "Giao diện người dùng của ứng dụng rất dễ sử dụng."
+    },
+    {
+      "term": "laser",
+      "partOfSpeech": "n",
+      "meaning": "tia la-de",
+      "ipaUk": "/ˈleɪzə(r)/",
+      "ipaUs": "/ˈleɪzər/",
+      "example": "The surgeon used a laser to perform the operation.",
+      "exampleTranslation": "Bác sĩ phẫu thuật đã sử dụng tia la-de để thực hiện ca mổ."
+    },
+    {
+      "term": "machinery",
+      "partOfSpeech": "n",
+      "meaning": "máy móc",
+      "ipaUk": "/məˈʃiːnəri/",
+      "ipaUs": "/məˈʃiːnəri/",
+      "example": "The factory invested in new machinery to increase production.",
+      "exampleTranslation": "Nhà máy đã đầu tư vào máy móc mới để tăng sản lượng."
+    },
+    {
+      "term": "magnetic",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) từ, từ tính",
+      "ipaUk": "/mæɡˈnetɪk/",
+      "ipaUs": "/mæɡˈnetɪk/",
+      "example": "The magnetic field of the Earth protects us from solar wind.",
+      "exampleTranslation": "Từ trường của Trái Đất bảo vệ chúng ta khỏi gió mặt trời."
+    },
+    {
+      "term": "methodology",
+      "partOfSpeech": "n",
+      "meaning": "phương pháp luận",
+      "ipaUk": "/ˌmeθəˈdɒlədʒi/",
+      "ipaUs": "/ˌmeθəˈdɑːlədʒi/",
+      "example": "The researcher explained the methodology used in the study.",
+      "exampleTranslation": "Nhà nghiên cứu đã giải thích phương pháp luận được sử dụng trong nghiên cứu."
+    },
+    {
+      "term": "momentum",
+      "partOfSpeech": "n",
+      "meaning": "đà, động lượng",
+      "ipaUk": "/məˈmentəm/",
+      "ipaUs": "/moʊˈmentəm/",
+      "example": "The campaign is gaining momentum.",
+      "exampleTranslation": "Chiến dịch đang có đà phát triển."
+    },
+    {
+      "term": "patent",
+      "partOfSpeech": "n",
+      "meaning": "bằng sáng chế",
+      "ipaUk": "/ˈpætnt/",
+      "ipaUs": "/ˈpætnt/",
+      "example": "He filed a patent for his invention.",
+      "exampleTranslation": "Anh ấy đã nộp đơn xin cấp bằng sáng chế cho phát minh của mình."
+    },
+    {
+      "term": "processor",
+      "partOfSpeech": "n",
+      "meaning": "bộ xử lý",
+      "ipaUk": "/ˈprəʊsesə(r)/",
+      "ipaUs": "/ˈprɑːsesər/",
+      "example": "The computer's processor is very fast.",
+      "exampleTranslation": "Bộ xử lý của máy tính rất nhanh."
+    },
+    {
+      "term": "pump",
+      "partOfSpeech": "n",
+      "meaning": "máy bơm",
+      "ipaUk": "/pʌmp/",
+      "ipaUs": "/pʌmp/",
+      "example": "They used a pump to remove water from the flooded basement.",
+      "exampleTranslation": "Họ dùng máy bơm để hút nước ra khỏi tầng hầm bị ngập."
+    },
+    {
+      "term": "radar",
+      "partOfSpeech": "n",
+      "meaning": "ra-đa",
+      "ipaUk": "/ˈreɪdɑː(r)/",
+      "ipaUs": "/ˈreɪdɑːr/",
+      "example": "The ship's radar detected an iceberg ahead.",
+      "exampleTranslation": "Ra-đa của tàu đã phát hiện một tảng băng trôi phía trước."
+    },
+    {
+      "term": "reliability",
+      "partOfSpeech": "n",
+      "meaning": "độ tin cậy",
+      "ipaUk": "/rɪˌlaɪəˈbɪləti/",
+      "ipaUs": "/rɪˌlaɪəˈbɪləti/",
+      "example": "The reliability of the data is crucial.",
+      "exampleTranslation": "Độ tin cậy của dữ liệu là rất quan trọng."
+    },
+    {
+      "term": "simulation",
+      "partOfSpeech": "n",
+      "meaning": "sự mô phỏng",
+      "ipaUk": "/ˌsɪmjuˈleɪʃn/",
+      "ipaUs": "/ˌsɪmjuˈleɪʃn/",
+      "example": "The pilot trained using a flight simulation.",
+      "exampleTranslation": "Phi công đã huấn luyện bằng cách sử dụng một mô phỏng bay."
+    },
+    {
+      "term": "spam",
+      "partOfSpeech": "n",
+      "meaning": "thư rác",
+      "ipaUk": "/spæm/",
+      "ipaUs": "/spæm/",
+      "example": "I receive a lot of spam emails every day.",
+      "exampleTranslation": "Tôi nhận được rất nhiều thư rác mỗi ngày."
+    },
+    {
+      "term": "specification",
+      "partOfSpeech": "n",
+      "meaning": "thông số kỹ thuật",
+      "ipaUk": "/ˌspesɪfɪˈkeɪʃn/",
+      "ipaUs": "/ˌspesɪfɪˈkeɪʃn/",
+      "example": "The engineer checked the specification before starting the project.",
+      "exampleTranslation": "Kỹ sư đã kiểm tra thông số kỹ thuật trước khi bắt đầu dự án."
+    },
+    {
+      "term": "specimen",
+      "partOfSpeech": "n",
+      "meaning": "mẫu vật",
+      "ipaUk": "/ˈspesɪmən/",
+      "ipaUs": "/ˈspesɪmən/",
+      "example": "The museum has a rare specimen of a butterfly from the Amazon.",
+      "exampleTranslation": "Bảo tàng có một mẫu vật hiếm của một loài bướm từ Amazon."
+    },
+    {
+      "term": "spectrum",
+      "partOfSpeech": "n",
+      "meaning": "phổ",
+      "ipaUk": "/ˈspektrəm/",
+      "ipaUs": "/ˈspektrəm/",
+      "example": "A rainbow shows the colours of the spectrum.",
+      "exampleTranslation": "Cầu vồng thể hiện các màu của quang phổ."
+    },
+    {
+      "term": "statistical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc thống kê",
+      "ipaUk": "/stəˈtɪstɪkl/",
+      "ipaUs": "/stəˈtɪstɪkl/",
+      "example": "We need statistical evidence to support the claim.",
+      "exampleTranslation": "Chúng ta cần bằng chứng thống kê để hỗ trợ tuyên bố."
+    },
+    {
+      "term": "storage",
+      "partOfSpeech": "n",
+      "meaning": "sự lưu trữ",
+      "ipaUk": "/ˈstɔːrɪdʒ/",
+      "ipaUs": "/ˈstɔːrɪdʒ/",
+      "example": "We need more storage space for our files.",
+      "exampleTranslation": "Chúng tôi cần thêm không gian lưu trữ cho các tập tin."
+    },
+    {
+      "term": "synthesis",
+      "partOfSpeech": "n",
+      "meaning": "sự tổng hợp",
+      "ipaUk": "/ˈsɪnθəsɪs/",
+      "ipaUs": "/ˈsɪnθəsɪs/",
+      "example": "The synthesis of data led to new insights.",
+      "exampleTranslation": "Sự tổng hợp dữ liệu dẫn đến hiểu biết mới."
+    },
+    {
+      "term": "systematic",
+      "partOfSpeech": "adj",
+      "meaning": "có hệ thống",
+      "ipaUk": "/ˌsɪstəˈmætɪk/",
+      "ipaUs": "/ˌsɪstəˈmætɪk/",
+      "example": "We need a systematic approach to solve this.",
+      "exampleTranslation": "Chúng ta cần một cách tiếp cận có hệ thống để giải quyết việc này."
+    },
+    {
+      "term": "theoretical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc lý thuyết",
+      "ipaUk": "/ˌθɪəˈretɪkl/",
+      "ipaUs": "/ˌθiːəˈretɪkl/",
+      "example": "This is a theoretical concept.",
+      "exampleTranslation": "Đây là một khái niệm thuộc lý thuyết."
+    },
+    {
+      "term": "upgrade",
+      "partOfSpeech": "v",
+      "meaning": "nâng cấp",
+      "ipaUk": "/ʌpˈɡreɪd/",
+      "ipaUs": "/ʌpˈɡreɪd/",
+      "example": "We upgraded our computer system to improve performance.",
+      "exampleTranslation": "Chúng tôi đã nâng cấp hệ thống máy tính để cải thiện hiệu suất."
+    },
+    {
+      "term": "vacuum",
+      "partOfSpeech": "n",
+      "meaning": "chân không",
+      "ipaUk": "/ˈvækjuːm/",
+      "ipaUs": "/ˈvækjuːm/",
+      "example": "The experiment was conducted in a vacuum.",
+      "exampleTranslation": "Thí nghiệm được tiến hành trong chân không."
+    },
+    {
+      "term": "variable",
+      "partOfSpeech": "n",
+      "meaning": "biến số",
+      "ipaUk": "/ˈveəriəbl/",
+      "ipaUs": "/ˈveriəbl/",
+      "example": "The temperature is a variable in this experiment.",
+      "exampleTranslation": "Nhiệt độ là một biến số trong thí nghiệm này."
+    }
+  ]
+}

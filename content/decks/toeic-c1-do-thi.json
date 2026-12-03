@@ -1,0 +1,125 @@
+{
+  "slug": "toeic-c1-do-thi",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "do-thi",
+  "words": [
+    {
+      "term": "reside",
+      "partOfSpeech": "v",
+      "meaning": "cư trú",
+      "ipaUk": "/rɪˈzaɪd/",
+      "ipaUs": "/rɪˈzaɪd/",
+      "example": "They reside in a small village in the countryside.",
+      "exampleTranslation": "Họ cư trú tại một ngôi làng nhỏ ở vùng quê."
+    },
+    {
+      "term": "erect",
+      "partOfSpeech": "v",
+      "meaning": "dựng lên, xây dựng",
+      "ipaUk": "/ɪˈrekt/",
+      "ipaUs": "/ɪˈrekt/",
+      "example": "They plan to erect a new building in the town centre.",
+      "exampleTranslation": "Họ dự định dựng một toà nhà mới ở trung tâm thành phố."
+    },
+    {
+      "term": "homeland",
+      "partOfSpeech": "n",
+      "meaning": "quê hương, tổ quốc",
+      "ipaUk": "/ˈhəʊmlænd/",
+      "ipaUs": "/ˈhoʊmlænd/",
+      "example": "He missed his homeland after years abroad.",
+      "exampleTranslation": "Anh ấy nhớ quê hương sau nhiều năm ở nước ngoài."
+    },
+    {
+      "term": "mainland",
+      "partOfSpeech": "n",
+      "meaning": "đất liền",
+      "ipaUk": "/ˈmeɪnlænd/",
+      "ipaUs": "/ˈmeɪnlænd/",
+      "example": "They took a ferry from the island to the mainland.",
+      "exampleTranslation": "Họ đi phà từ đảo vào đất liền."
+    },
+    {
+      "term": "municipal",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc đô thị",
+      "ipaUk": "/mjuːˈnɪsɪpl/",
+      "ipaUs": "/mjuːˈnɪsɪpl/",
+      "example": "The municipal government is responsible for local parks.",
+      "exampleTranslation": "Chính quyền đô thị chịu trách nhiệm về các công viên địa phương."
+    },
+    {
+      "term": "neighbouring",
+      "partOfSpeech": "adj",
+      "meaning": "lân cận, kế bên",
+      "ipaUk": "/ˈneɪbərɪŋ/",
+      "ipaUs": "/ˈneɪbərɪŋ/",
+      "example": "They visited the neighbouring towns during their trip.",
+      "exampleTranslation": "Họ đã thăm các thị trấn lân cận trong chuyến đi."
+    },
+    {
+      "term": "pathway",
+      "partOfSpeech": "n",
+      "meaning": "lối đi",
+      "ipaUk": "/ˈpɑːθweɪ/",
+      "ipaUs": "/ˈpæθweɪ/",
+      "example": "The pathway leads to the garden.",
+      "exampleTranslation": "Lối đi dẫn đến khu vườn."
+    },
+    {
+      "term": "province",
+      "partOfSpeech": "n",
+      "meaning": "tỉnh",
+      "ipaUk": "/ˈprɒvɪns/",
+      "ipaUs": "/ˈprɑːvɪns/",
+      "example": "She lives in a small province in the north.",
+      "exampleTranslation": "Cô ấy sống ở một tỉnh nhỏ ở phía bắc."
+    },
+    {
+      "term": "provincial",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tỉnh",
+      "ipaUk": "/prəˈvɪnʃl/",
+      "ipaUs": "/prəˈvɪnʃl/",
+      "example": "The provincial government announced new policies.",
+      "exampleTranslation": "Chính quyền tỉnh đã công bố các chính sách mới."
+    },
+    {
+      "term": "reconstruction",
+      "partOfSpeech": "n",
+      "meaning": "sự tái thiết",
+      "ipaUk": "/ˌriːkənˈstrʌkʃn/",
+      "ipaUs": "/ˌriːkənˈstrʌkʃn/",
+      "example": "The reconstruction of the bridge took two years.",
+      "exampleTranslation": "Việc tái thiết cây cầu mất hai năm."
+    },
+    {
+      "term": "residence",
+      "partOfSpeech": "n",
+      "meaning": "nơi cư trú",
+      "ipaUk": "/ˈrezɪdəns/",
+      "ipaUs": "/ˈrezɪdəns/",
+      "example": "Please write your place of residence on the form.",
+      "exampleTranslation": "Vui lòng ghi nơi cư trú của bạn vào mẫu đơn."
+    },
+    {
+      "term": "situated",
+      "partOfSpeech": "adj",
+      "meaning": "toạ lạc",
+      "ipaUk": "/ˈsɪtʃueɪtɪd/",
+      "ipaUs": "/ˈsɪtʃueɪtɪd/",
+      "example": "The hotel is situated near the beach.",
+      "exampleTranslation": "Khách sạn toạ lạc gần bãi biển."
+    },
+    {
+      "term": "suburban",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc ngoại ô",
+      "ipaUk": "/səˈbɜːbən/",
+      "ipaUs": "/səˈbɜːrbən/",
+      "example": "Suburban life is often quieter than city life.",
+      "exampleTranslation": "Cuộc sống ngoại ô thường yên tĩnh hơn cuộc sống thành phố."
+    }
+  ]
+}

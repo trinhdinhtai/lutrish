@@ -1,0 +1,53 @@
+{
+  "slug": "toeic-c1-khac",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "khac",
+  "words": [
+    {
+      "term": "albeit",
+      "partOfSpeech": "conj",
+      "meaning": "mặc dù",
+      "ipaUk": "/ˌɔːlˈbiːɪt/",
+      "ipaUs": "/ˌɔːlˈbiːɪt/",
+      "example": "He was making progress, albeit slowly.",
+      "exampleTranslation": "Anh ấy đang tiến bộ, mặc dù chậm."
+    },
+    {
+      "term": "amid",
+      "partOfSpeech": "prep",
+      "meaning": "giữa",
+      "ipaUk": "/əˈmɪd/",
+      "ipaUs": "/əˈmɪd/",
+      "example": "Amid the chaos, she remained calm.",
+      "exampleTranslation": "Giữa sự hỗn loạn, cô ấy vẫn bình tĩnh."
+    },
+    {
+      "term": "beneath",
+      "partOfSpeech": "prep",
+      "meaning": "ở dưới",
+      "ipaUk": "/bɪˈniːθ/",
+      "ipaUs": "/bɪˈniːθ/",
+      "example": "The treasure was buried beneath the old tree.",
+      "exampleTranslation": "Kho báu được chôn dưới gốc cây cổ thụ."
+    },
+    {
+      "term": "versus",
+      "partOfSpeech": "prep",
+      "meaning": "đấu với",
+      "ipaUk": "/ˈvɜːsəs/",
+      "ipaUs": "/ˈvɜːrsəs/",
+      "example": "The final match is Brazil versus Argentina.",
+      "exampleTranslation": "Trận chung kết là Brazil đấu với Argentina."
+    },
+    {
+      "term": "whilst",
+      "partOfSpeech": "conj",
+      "meaning": "trong khi",
+      "ipaUk": "/waɪlst/",
+      "ipaUs": "/waɪlst/",
+      "example": "She read a book whilst waiting for the train.",
+      "exampleTranslation": "Cô ấy đọc sách trong khi chờ tàu."
+    }
+  ]
+}
