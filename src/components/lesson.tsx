@@ -53,7 +53,7 @@ export const AccentContext = createContext<Accent>("uk");
 
 /** The card a Word, a question or a message sits on. */
 export const card =
-  "flex flex-col items-center justify-center gap-6 rounded-3xl bg-card px-5 py-8 text-center shadow-sm ring-1 ring-foreground/10 sm:px-8 sm:py-10";
+  "flex flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 sm:px-8 sm:py-10";
 
 /** The top of the session: the way out, what is being learned, and how far along. */
 export function SessionHeader({
@@ -81,8 +81,8 @@ export function SessionHeader({
           <X />
         </Link>
         <div className="flex min-w-0 flex-col">
-          <span className="truncate text-xs font-medium text-primary">{modeName}</span>
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
+          <span className="truncate text-sm text-muted-foreground">{modeName}</span>
         </div>
       </div>
       {children}
