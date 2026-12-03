@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
+import { Separator } from "@/components/ui/separator";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
@@ -73,31 +74,36 @@ async function BandTopics({ params }: { params: Props["params"] }) {
 
   const wordCount = decks.reduce((sum, d) => sum + d.wordCount, 0);
   const learnedCount = decks.reduce((sum, d) => sum + (learned[d.slug] ?? 0), 0);
+  const doneCount = decks.filter(
+    (d) => d.wordCount > 0 && (learned[d.slug] ?? 0) >= d.wordCount,
+  ).length;
+  // Rounded down, so 100% means every Word; a start shows as under 1%.
+  const percent = wordCount > 0 ? Math.floor((learnedCount / wordCount) * 100) : 0;
 
   return (
     <>
-      <header className="flex flex-col gap-4">
-        <div className="flex flex-col gap-1">
-          <h1 className="text-2xl font-semibold tracking-tight text-balance">
-            {course.title}{" "}
-            <span className="font-normal text-muted-foreground">
-              · {levelLabel(course.levelScale, level)}
-            </span>
-          </h1>
-          <p className="text-muted-foreground">
-            <span className="tabular-nums">{decks.length}</span> chủ đề,{" "}
-            <span className="tabular-nums">{wordCount}</span> từ. Chọn một chủ đề
-            để học từ mới.
-          </p>
-        </div>
+      <header className="flex flex-col gap-3">
+        <h1 className="text-2xl font-semibold tracking-tight text-balance">
+          {course.title}{" "}
+          <span className="font-normal text-muted-foreground">
+            · {levelLabel(course.levelScale, level)}
+          </span>
+        </h1>
+        {/* Where the Learner stands in the level, in figures rather than a sliver of bar. */}
         <Progress
           value={learnedCount}
           max={Math.max(wordCount, 1)}
-          aria-valuetext={`${learnedCount}/${wordCount} từ đã học`}
+          aria-valuetext={`${learnedCount}/${wordCount} từ đã học, ${doneCount}/${decks.length} chủ đề đã xong`}
+          className="gap-x-4 gap-y-3"
         >
-          <ProgressLabel>Đã học</ProgressLabel>
-          <span className="ml-auto text-sm text-muted-foreground tabular-nums">
-            {learnedCount}/{wordCount} từ
+          <ProgressLabel className="sr-only">Tiến độ của trình độ</ProgressLabel>
+          <div className="flex gap-4">
+            <LevelFigure done={learnedCount} total={wordCount} label="Từ đã học" />
+            <Separator orientation="vertical" />
+            <LevelFigure done={doneCount} total={decks.length} label="Chủ đề đã xong" />
+          </div>
+          <span className="ml-auto self-end text-lg font-semibold text-primary tabular-nums">
+            {learnedCount > 0 && percent === 0 ? "<1" : percent}%
           </span>
         </Progress>
       </header>
@@ -115,6 +121,19 @@ async function BandTopics({ params }: { params: Props["params"] }) {
         ))}
       </ul>
     </>
+  );
+}
+
+/** One figure of a level: how many of how many, over what it counts. */
+function LevelFigure({ done, total, label }: { done: number; total: number; label: string }) {
+  return (
+    <p className="flex flex-col">
+      <span className="text-xl font-semibold tabular-nums">
+        {done}
+        <span className="text-sm font-normal text-muted-foreground">/{total}</span>
+      </span>
+      <span className="text-sm text-muted-foreground">{label}</span>
+    </p>
   );
 }
 
