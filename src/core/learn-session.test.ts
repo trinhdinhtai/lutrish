@@ -184,6 +184,22 @@ describe("Learn Session", () => {
     expect(await termsLeft("cong-so")).toEqual(["office"]);
   });
 
+  describe("Luyện lại", () => {
+    it("practices the Words of a Deck that are the Learner's Cards, in Deck order", async () => {
+      const { core, learner, wordId } = await setup();
+      const [agenda, memo] = await Promise.all(["agenda", "memo"].map((t) => wordId(t)));
+      await core.finishLesson(learner.id, [
+        { wordId: memo, missed: false },
+        { wordId: agenda, missed: true },
+      ]);
+
+      const words = await core.practiceWords(learner.id, "hop-hanh");
+
+      expect(words?.map((w) => w.term)).toEqual(["agenda", "memo"]);
+      expect(await core.practiceWords(learner.id, "khong-co")).toBeNull();
+    });
+  });
+
   describe("Decks in progress", () => {
     it("are the Decks the Learner has started and not learned every Word of, latest first", async () => {
       const { core, clock, learner, wordId } = await setup([

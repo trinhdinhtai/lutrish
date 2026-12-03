@@ -127,6 +127,35 @@ export function learnSessions(deps: CoreDeps) {
     },
 
     /**
+     * Luyện lại (Practice) on the published Curated Deck `slug`: the Words
+     * of it that are the Learner's Cards, in Deck order, or null when there
+     * is no such Deck. Practice changes no Card, so nothing records it.
+     */
+    async practiceWords(learnerId: string, slug: string): Promise<LibraryWord[] | null> {
+      const [deck] = await db
+        .select({ id: schema.deck.id })
+        .from(schema.deck)
+        .where(
+          and(
+            eq(schema.deck.kind, "curated"),
+            eq(schema.deck.slug, slug),
+            eq(schema.deck.state, "published"),
+          ),
+        );
+      if (!deck) return null;
+      return db
+        .select(libraryWordFields)
+        .from(schema.deckWord)
+        .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
+        .innerJoin(
+          schema.card,
+          and(eq(schema.card.wordId, schema.word.id), eq(schema.card.learnerId, learnerId)),
+        )
+        .where(eq(schema.deckWord.deckId, deck.id))
+        .orderBy(asc(schema.deckWord.position));
+    },
+
+    /**
      * Để sau: the Learner's Learn Sessions offer the Word after every
      * unsorted one, and after Words put off before it. Putting it off again
      * moves it to the end.
