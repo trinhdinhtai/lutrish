@@ -1,0 +1,161 @@
+{
+  "slug": "toeic-b1-an-uong",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "an-uong",
+  "words": [
+    {
+      "term": "alcohol",
+      "partOfSpeech": "n",
+      "meaning": "rượu",
+      "ipaUk": "/ˈælkəhɒl/",
+      "ipaUs": "/ˈælkəhɔːl/",
+      "example": "This drink contains alcohol.",
+      "exampleTranslation": "Đồ uống này có chứa rượu."
+    },
+    {
+      "term": "alcoholic",
+      "partOfSpeech": "adj",
+      "meaning": "có cồn",
+      "ipaUk": "/ˌælkəˈhɒlɪk/",
+      "ipaUs": "/ˌælkəˈhɑːlɪk/",
+      "example": "This drink is non-alcoholic.",
+      "exampleTranslation": "Đồ uống này không có cồn."
+    },
+    {
+      "term": "bake",
+      "partOfSpeech": "v",
+      "meaning": "nướng",
+      "ipaUk": "/beɪk/",
+      "ipaUs": "/beɪk/",
+      "example": "I will bake a cake for your birthday.",
+      "exampleTranslation": "Tôi sẽ nướng một cái bánh cho sinh nhật của bạn."
+    },
+    {
+      "term": "bite",
+      "partOfSpeech": "v",
+      "meaning": "cắn",
+      "ipaUk": "/baɪt/",
+      "ipaUs": "/baɪt/",
+      "example": "The dog bit the postman's leg.",
+      "exampleTranslation": "Con chó cắn vào chân người đưa thư."
+    },
+    {
+      "term": "flour",
+      "partOfSpeech": "n",
+      "meaning": "bột mì",
+      "ipaUk": "/ˈflaʊə(r)/",
+      "ipaUs": "/ˈflaʊər/",
+      "example": "She bought some flour to bake a cake.",
+      "exampleTranslation": "Cô ấy đã mua một ít bột mì để nướng bánh."
+    },
+    {
+      "term": "frozen",
+      "partOfSpeech": "adj",
+      "meaning": "đông lạnh",
+      "ipaUk": "/ˈfrəʊzn/",
+      "ipaUs": "/ˈfroʊzn/",
+      "example": "I bought some frozen vegetables.",
+      "exampleTranslation": "Tôi mua một ít rau củ đông lạnh."
+    },
+    {
+      "term": "fry",
+      "partOfSpeech": "v",
+      "meaning": "rán, chiên",
+      "ipaUk": "/fraɪ/",
+      "ipaUs": "/fraɪ/",
+      "example": "I will fry some eggs for breakfast.",
+      "exampleTranslation": "Tôi sẽ rán vài quả trứng cho bữa sáng."
+    },
+    {
+      "term": "grain",
+      "partOfSpeech": "n",
+      "meaning": "ngũ cốc, hạt",
+      "ipaUk": "/ɡreɪn/",
+      "ipaUs": "/ɡreɪn/",
+      "example": "Farmers store grain in large silos.",
+      "exampleTranslation": "Nông dân trữ ngũ cốc trong các silo lớn."
+    },
+    {
+      "term": "ingredient",
+      "partOfSpeech": "n",
+      "meaning": "thành phần",
+      "ipaUk": "/ɪnˈɡriːdiənt/",
+      "ipaUs": "/ɪnˈɡriːdiənt/",
+      "example": "Flour is a basic ingredient in bread.",
+      "exampleTranslation": "Bột mì là một thành phần cơ bản trong bánh mì."
+    },
+    {
+      "term": "mix",
+      "partOfSpeech": "v",
+      "meaning": "trộn, pha",
+      "ipaUk": "/mɪks/",
+      "ipaUs": "/mɪks/",
+      "example": "Mix the flour and water together.",
+      "exampleTranslation": "Trộn bột mì và nước với nhau."
+    },
+    {
+      "term": "pan",
+      "partOfSpeech": "n",
+      "meaning": "cái chảo, cái nồi",
+      "ipaUk": "/pæn/",
+      "ipaUs": "/pæn/",
+      "example": "I cook eggs in a pan.",
+      "exampleTranslation": "Tôi nấu trứng trong một cái chảo."
+    },
+    {
+      "term": "pot",
+      "partOfSpeech": "n",
+      "meaning": "nồi",
+      "ipaUk": "/pɒt/",
+      "ipaUs": "/pɑːt/",
+      "example": "She put the pot on the stove to boil water.",
+      "exampleTranslation": "Cô ấy đặt cái nồi lên bếp để đun nước."
+    },
+    {
+      "term": "pour",
+      "partOfSpeech": "v",
+      "meaning": "rót, đổ",
+      "ipaUk": "/pɔː(r)/",
+      "ipaUs": "/pɔːr/",
+      "example": "She poured milk into the glass.",
+      "exampleTranslation": "Cô ấy rót sữa vào ly."
+    },
+    {
+      "term": "powder",
+      "partOfSpeech": "n",
+      "meaning": "bột",
+      "ipaUk": "/ˈpaʊdə(r)/",
+      "ipaUs": "/ˈpaʊdər/",
+      "example": "She added powder to the mixture.",
+      "exampleTranslation": "Cô ấy thêm bột vào hỗn hợp."
+    },
+    {
+      "term": "slice",
+      "partOfSpeech": "n",
+      "meaning": "lát mỏng",
+      "ipaUk": "/slaɪs/",
+      "ipaUs": "/slaɪs/",
+      "example": "Can I have a slice of bread?",
+      "exampleTranslation": "Cho tôi xin một lát bánh mì được không?"
+    },
+    {
+      "term": "spicy",
+      "partOfSpeech": "adj",
+      "meaning": "cay, có gia vị",
+      "ipaUk": "/ˈspaɪsi/",
+      "ipaUs": "/ˈspaɪsi/",
+      "example": "I love spicy food, especially Thai curry.",
+      "exampleTranslation": "Tôi thích đồ ăn cay, đặc biệt là cà ri Thái."
+    },
+    {
+      "term": "tin",
+      "partOfSpeech": "n",
+      "meaning": "hộp thiếc, lon",
+      "ipaUk": "/tɪn/",
+      "ipaUs": "/tɪn/",
+      "example": "She opened a tin of beans.",
+      "exampleTranslation": "Cô ấy mở một hộp đậu."
+    }
+  ]
+}

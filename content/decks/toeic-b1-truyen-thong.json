@@ -1,0 +1,359 @@
+{
+  "slug": "toeic-b1-truyen-thong",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "truyen-thong",
+  "words": [
+    {
+      "term": "define",
+      "partOfSpeech": "v",
+      "meaning": "định nghĩa",
+      "ipaUk": "/dɪˈfaɪn/",
+      "ipaUs": "/dɪˈfaɪn/",
+      "example": "Can you define this word for me?",
+      "exampleTranslation": "Bạn có thể định nghĩa từ này cho tôi không?"
+    },
+    {
+      "term": "journal",
+      "partOfSpeech": "n",
+      "meaning": "tạp chí (chuyên ngành)",
+      "ipaUk": "/ˈdʒɜːnl/",
+      "ipaUs": "/ˈdʒɜːrnl/",
+      "example": "She writes for a medical journal.",
+      "exampleTranslation": "Cô ấy viết cho một tạp chí y khoa."
+    },
+    {
+      "term": "label",
+      "partOfSpeech": "n",
+      "meaning": "nhãn",
+      "ipaUk": "/ˈleɪbl/",
+      "ipaUs": "/ˈleɪbl/",
+      "example": "Read the label on the bottle before taking the medicine.",
+      "exampleTranslation": "Đọc nhãn trên chai trước khi uống thuốc."
+    },
+    {
+      "term": "summary",
+      "partOfSpeech": "n",
+      "meaning": "bản tóm tắt",
+      "ipaUk": "/ˈsʌməri/",
+      "ipaUs": "/ˈsʌməri/",
+      "example": "Please give me a summary of the report.",
+      "exampleTranslation": "Làm ơn cho tôi bản tóm tắt của báo cáo."
+    },
+    {
+      "term": "clause",
+      "partOfSpeech": "n",
+      "meaning": "mệnh đề",
+      "ipaUk": "/klɔːz/",
+      "ipaUs": "/klɔːz/",
+      "example": "A clause must have a subject and a verb.",
+      "exampleTranslation": "Một mệnh đề phải có chủ ngữ và động từ."
+    },
+    {
+      "term": "contact",
+      "partOfSpeech": "n",
+      "meaning": "sự liên lạc",
+      "ipaUk": "/ˈkɒntækt/",
+      "ipaUs": "/ˈkɑːntækt/",
+      "example": "We stay in contact by email.",
+      "exampleTranslation": "Chúng tôi giữ liên lạc qua email."
+    },
+    {
+      "term": "channel",
+      "partOfSpeech": "n",
+      "meaning": "kênh truyền hình",
+      "ipaUk": "/ˈtʃænl/",
+      "ipaUs": "/ˈtʃænl/",
+      "example": "What's on the other channel?",
+      "exampleTranslation": "Có gì trên kênh kia vậy?"
+    },
+    {
+      "term": "quote",
+      "partOfSpeech": "n",
+      "meaning": "trích dẫn",
+      "ipaUk": "/kwəʊt/",
+      "ipaUs": "/kwoʊt/",
+      "example": "The book begins with a quote from Shakespeare.",
+      "exampleTranslation": "Cuốn sách mở đầu bằng một câu trích dẫn của Shakespeare."
+    },
+    {
+      "term": "highlight",
+      "partOfSpeech": "v",
+      "meaning": "làm nổi bật",
+      "ipaUk": "/ˈhaɪlaɪt/",
+      "ipaUs": "/ˈhaɪlaɪt/",
+      "example": "The report highlights the need for better training.",
+      "exampleTranslation": "Báo cáo làm nổi bật nhu cầu đào tạo tốt hơn."
+    },
+    {
+      "term": "advise",
+      "partOfSpeech": "v",
+      "meaning": "khuyên bảo",
+      "ipaUk": "/ədˈvaɪz/",
+      "ipaUs": "/ədˈvaɪz/",
+      "example": "I would advise you to check the weather before travelling.",
+      "exampleTranslation": "Tôi khuyên bạn nên kiểm tra thời tiết trước khi đi du lịch."
+    },
+    {
+      "term": "album",
+      "partOfSpeech": "n",
+      "meaning": "album ảnh, tập lưu trữ",
+      "ipaUk": "/ˈælbəm/",
+      "ipaUs": "/ˈælbəm/",
+      "example": "She keeps her wedding photos in an album.",
+      "exampleTranslation": "Cô ấy giữ ảnh cưới trong một cuốn tập ảnh."
+    },
+    {
+      "term": "announce",
+      "partOfSpeech": "v",
+      "meaning": "thông báo",
+      "ipaUk": "/əˈnaʊns/",
+      "ipaUs": "/əˈnaʊns/",
+      "example": "The principal will announce the winner tomorrow.",
+      "exampleTranslation": "Hiệu trưởng sẽ thông báo người chiến thắng vào ngày mai."
+    },
+    {
+      "term": "announcement",
+      "partOfSpeech": "n",
+      "meaning": "thông báo",
+      "ipaUk": "/əˈnaʊnsmənt/",
+      "ipaUs": "/əˈnaʊnsmənt/",
+      "example": "The company made an important announcement about the new product.",
+      "exampleTranslation": "Công ty đã đưa ra một thông báo quan trọng về sản phẩm mới."
+    },
+    {
+      "term": "apologise",
+      "partOfSpeech": "v",
+      "meaning": "xin lỗi",
+      "ipaUk": "/əˈpɒlədʒaɪz/",
+      "ipaUs": "/əˈpɑːlədʒaɪz/",
+      "example": "He apologised for being late to the meeting.",
+      "exampleTranslation": "Anh ấy đã xin lỗi vì đến trễ cuộc họp."
+    },
+    {
+      "term": "claim",
+      "partOfSpeech": "v",
+      "meaning": "khẳng định",
+      "ipaUk": "/kleɪm/",
+      "ipaUs": "/kleɪm/",
+      "example": "She claims that she saw a ghost in the old house.",
+      "exampleTranslation": "Cô ấy khẳng định rằng cô đã nhìn thấy ma trong ngôi nhà cũ."
+    },
+    {
+      "term": "communication",
+      "partOfSpeech": "n",
+      "meaning": "sự giao tiếp",
+      "ipaUk": "/kəˌmjuːnɪˈkeɪʃn/",
+      "ipaUs": "/kəˌmjuːnɪˈkeɪʃn/",
+      "example": "Effective communication is essential in the workplace.",
+      "exampleTranslation": "Giao tiếp hiệu quả là điều cần thiết ở nơi làm việc."
+    },
+    {
+      "term": "content",
+      "partOfSpeech": "n",
+      "meaning": "nội dung",
+      "ipaUk": "/ˈkɒntent/",
+      "ipaUs": "/ˈkɑːntent/",
+      "example": "The content of the book is very interesting.",
+      "exampleTranslation": "Nội dung của cuốn sách rất thú vị."
+    },
+    {
+      "term": "definition",
+      "partOfSpeech": "n",
+      "meaning": "định nghĩa",
+      "ipaUk": "/ˌdefɪˈnɪʃn/",
+      "ipaUs": "/ˌdefɪˈnɪʃn/",
+      "example": "Can you give me the definition of this word?",
+      "exampleTranslation": "Bạn có thể cho tôi định nghĩa của từ này không?"
+    },
+    {
+      "term": "editor",
+      "partOfSpeech": "n",
+      "meaning": "biên tập viên",
+      "ipaUk": "/ˈedɪtə(r)/",
+      "ipaUs": "/ˈedɪtər/",
+      "example": "She is the editor of a fashion magazine.",
+      "exampleTranslation": "Cô ấy là tổng biên tập một tạp chí thời trang."
+    },
+    {
+      "term": "episode",
+      "partOfSpeech": "n",
+      "meaning": "tập (phim, chương trình)",
+      "ipaUk": "/ˈepɪsəʊd/",
+      "ipaUs": "/ˈepɪsoʊd/",
+      "example": "I watched the latest episode of my favourite show.",
+      "exampleTranslation": "Tôi đã xem tập mới nhất của chương trình yêu thích."
+    },
+    {
+      "term": "headline",
+      "partOfSpeech": "n",
+      "meaning": "tiêu đề báo",
+      "ipaUk": "/ˈhedlaɪn/",
+      "ipaUs": "/ˈhedlaɪn/",
+      "example": "The headline on the front page was very shocking.",
+      "exampleTranslation": "Tiêu đề trên trang nhất rất gây sốc."
+    },
+    {
+      "term": "narrative",
+      "partOfSpeech": "n",
+      "meaning": "câu chuyện, bài tường thuật",
+      "ipaUk": "/ˈnærətɪv/",
+      "ipaUs": "/ˈnærətɪv/",
+      "example": "The book is a narrative of his travels.",
+      "exampleTranslation": "Cuốn sách là một bài tường thuật về những chuyến đi của anh ấy."
+    },
+    {
+      "term": "persuade",
+      "partOfSpeech": "v",
+      "meaning": "thuyết phục",
+      "ipaUk": "/pəˈsweɪd/",
+      "ipaUs": "/pərˈsweɪd/",
+      "example": "I persuaded him to come with us.",
+      "exampleTranslation": "Tôi đã thuyết phục anh ấy đi cùng chúng tôi."
+    },
+    {
+      "term": "press",
+      "partOfSpeech": "n",
+      "meaning": "báo chí",
+      "ipaUk": "/pres/",
+      "ipaUs": "/pres/",
+      "example": "The press covered the event extensively.",
+      "exampleTranslation": "Báo chí đưa tin rộng rãi về sự kiện."
+    },
+    {
+      "term": "printing",
+      "partOfSpeech": "n",
+      "meaning": "việc in ấn",
+      "ipaUk": "/ˈprɪntɪŋ/",
+      "ipaUs": "/ˈprɪntɪŋ/",
+      "example": "Printing has evolved with digital technology.",
+      "exampleTranslation": "Việc in ấn đã phát triển cùng công nghệ số."
+    },
+    {
+      "term": "quotation",
+      "partOfSpeech": "n",
+      "meaning": "đoạn trích dẫn",
+      "ipaUk": "/kwəʊˈteɪʃn/",
+      "ipaUs": "/kwoʊˈteɪʃn/",
+      "example": "She began her speech with a quotation from Shakespeare.",
+      "exampleTranslation": "Cô ấy bắt đầu bài phát biểu bằng một đoạn trích dẫn từ Shakespeare."
+    },
+    {
+      "term": "remind",
+      "partOfSpeech": "v",
+      "meaning": "nhắc nhở",
+      "ipaUk": "/rɪˈmaɪnd/",
+      "ipaUs": "/rɪˈmaɪnd/",
+      "example": "Please remind me to call her.",
+      "exampleTranslation": "Làm ơn nhắc tôi gọi cho cô ấy."
+    },
+    {
+      "term": "scan",
+      "partOfSpeech": "v",
+      "meaning": "đọc lướt",
+      "ipaUk": "/skæn/",
+      "ipaUs": "/skæn/",
+      "example": "I scanned the newspaper for any interesting news.",
+      "exampleTranslation": "Tôi đọc lướt tờ báo để tìm tin tức thú vị."
+    },
+    {
+      "term": "signal",
+      "partOfSpeech": "n",
+      "meaning": "tín hiệu",
+      "ipaUk": "/ˈsɪɡnəl/",
+      "ipaUs": "/ˈsɪɡnəl/",
+      "example": "The guide raised her hand as a signal for us to stop.",
+      "exampleTranslation": "Hướng dẫn viên giơ tay lên ra hiệu cho chúng tôi dừng lại."
+    },
+    {
+      "term": "silent",
+      "partOfSpeech": "adj",
+      "meaning": "im lặng",
+      "ipaUk": "/ˈsaɪlənt/",
+      "ipaUs": "/ˈsaɪlənt/",
+      "example": "The room was silent after the announcement.",
+      "exampleTranslation": "Căn phòng im lặng sau thông báo."
+    },
+    {
+      "term": "spoken",
+      "partOfSpeech": "adj",
+      "meaning": "được nói ra",
+      "ipaUk": "/ˈspəʊkən/",
+      "ipaUs": "/ˈspoʊkən/",
+      "example": "Her spoken English has improved a lot this year.",
+      "exampleTranslation": "Tiếng Anh nói của cô ấy đã cải thiện rất nhiều trong năm nay."
+    },
+    {
+      "term": "summarise",
+      "partOfSpeech": "v",
+      "meaning": "tóm tắt",
+      "ipaUk": "/ˈsʌməraɪz/",
+      "ipaUs": "/ˈsʌməraɪz/",
+      "example": "Can you summarise the article for me?",
+      "exampleTranslation": "Bạn có thể tóm tắt bài báo cho tôi được không?"
+    },
+    {
+      "term": "translate",
+      "partOfSpeech": "v",
+      "meaning": "dịch",
+      "ipaUk": "/trænzˈleɪt/",
+      "ipaUs": "/trænzˈleɪt/",
+      "example": "She translates English novels into Vietnamese.",
+      "exampleTranslation": "Cô ấy dịch tiểu thuyết tiếng Anh sang tiếng Việt."
+    },
+    {
+      "term": "translation",
+      "partOfSpeech": "n",
+      "meaning": "sự dịch thuật",
+      "ipaUk": "/trænzˈleɪʃn/",
+      "ipaUs": "/trænzˈleɪʃn/",
+      "example": "Translation is a complex skill.",
+      "exampleTranslation": "Dịch thuật là một kỹ năng phức tạp."
+    },
+    {
+      "term": "viewer",
+      "partOfSpeech": "n",
+      "meaning": "người xem",
+      "ipaUk": "/ˈvjuːə(r)/",
+      "ipaUs": "/ˈvjuːər/",
+      "example": "The TV show has millions of viewers every week.",
+      "exampleTranslation": "Chương trình TV có hàng triệu người xem mỗi tuần."
+    },
+    {
+      "term": "warn",
+      "partOfSpeech": "v",
+      "meaning": "cảnh báo",
+      "ipaUk": "/wɔːn/",
+      "ipaUs": "/wɔːrn/",
+      "example": "The teacher warned the students about the difficult exam.",
+      "exampleTranslation": "Giáo viên đã cảnh báo học sinh về bài kiểm tra khó."
+    },
+    {
+      "term": "warning",
+      "partOfSpeech": "n",
+      "meaning": "lời cảnh báo",
+      "ipaUk": "/ˈwɔːnɪŋ/",
+      "ipaUs": "/ˈwɔːrnɪŋ/",
+      "example": "There was a warning sign on the wet floor.",
+      "exampleTranslation": "Có một biển cảnh báo trên sàn ướt."
+    },
+    {
+      "term": "written",
+      "partOfSpeech": "adj",
+      "meaning": "được viết",
+      "ipaUk": "/ˈrɪtn/",
+      "ipaUs": "/ˈrɪtn/",
+      "example": "She gave me a written note.",
+      "exampleTranslation": "Cô ấy đưa cho tôi một tờ ghi chú viết tay."
+    },
+    {
+      "term": "brochure",
+      "partOfSpeech": "n",
+      "meaning": "sách giới thiệu, tập quảng cáo",
+      "ipaUk": "/ˈbrəʊʃə(r)/",
+      "ipaUs": "/broʊˈʃʊr/",
+      "example": "Our new brochure contains details of all our services.",
+      "exampleTranslation": "Cuốn sách giới thiệu mới của chúng tôi có thông tin chi tiết về tất cả các dịch vụ."
+    }
+  ]
+}

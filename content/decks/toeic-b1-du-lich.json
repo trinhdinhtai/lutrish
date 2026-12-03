@@ -1,0 +1,152 @@
+{
+  "slug": "toeic-b1-du-lich",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "du-lich",
+  "words": [
+    {
+      "term": "accommodation",
+      "partOfSpeech": "n",
+      "meaning": "chỗ ở",
+      "ipaUk": "/əˌkɒməˈdeɪʃn/",
+      "ipaUs": "/əˌkɑːməˈdeɪʃn/",
+      "example": "We need to find accommodation for our trip.",
+      "exampleTranslation": "Chúng tôi cần tìm chỗ ở cho chuyến đi."
+    },
+    {
+      "term": "arrival",
+      "partOfSpeech": "n",
+      "meaning": "sự đến",
+      "ipaUk": "/əˈraɪvl/",
+      "ipaUs": "/əˈraɪvl/",
+      "example": "We waited for the arrival of the train.",
+      "exampleTranslation": "Chúng tôi chờ sự đến của tàu."
+    },
+    {
+      "term": "attraction",
+      "partOfSpeech": "n",
+      "meaning": "điểm thu hút",
+      "ipaUk": "/əˈtrækʃn/",
+      "ipaUs": "/əˈtrækʃn/",
+      "example": "The Eiffel Tower is a famous tourist attraction.",
+      "exampleTranslation": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng."
+    },
+    {
+      "term": "border",
+      "partOfSpeech": "n",
+      "meaning": "biên giới",
+      "ipaUk": "/ˈbɔːdə(r)/",
+      "ipaUs": "/ˈbɔːrdər/",
+      "example": "They crossed the border into France.",
+      "exampleTranslation": "Họ đã vượt biên giới vào Pháp."
+    },
+    {
+      "term": "captain",
+      "partOfSpeech": "n",
+      "meaning": "thuyền trưởng, cơ trưởng",
+      "ipaUk": "/ˈkæptɪn/",
+      "ipaUs": "/ˈkæptɪn/",
+      "example": "The captain welcomed everyone on board.",
+      "exampleTranslation": "Thuyền trưởng chào đón mọi người lên tàu."
+    },
+    {
+      "term": "departure",
+      "partOfSpeech": "n",
+      "meaning": "sự khởi hành",
+      "ipaUk": "/dɪˈpɑːtʃə(r)/",
+      "ipaUs": "/dɪˈpɑːrtʃər/",
+      "example": "The departure of the flight was delayed by two hours.",
+      "exampleTranslation": "Sự khởi hành của chuyến bay bị hoãn hai giờ."
+    },
+    {
+      "term": "destination",
+      "partOfSpeech": "n",
+      "meaning": "điểm đến",
+      "ipaUk": "/ˌdestɪˈneɪʃn/",
+      "ipaUs": "/ˌdestɪˈneɪʃn/",
+      "example": "Our destination is Paris.",
+      "exampleTranslation": "Điểm đến của chúng tôi là Paris."
+    },
+    {
+      "term": "expedition",
+      "partOfSpeech": "n",
+      "meaning": "cuộc thám hiểm",
+      "ipaUk": "/ˌekspəˈdɪʃn/",
+      "ipaUs": "/ˌekspəˈdɪʃn/",
+      "example": "The expedition set out to explore the unknown territory.",
+      "exampleTranslation": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết."
+    },
+    {
+      "term": "explore",
+      "partOfSpeech": "v",
+      "meaning": "khám phá",
+      "ipaUk": "/ɪkˈsplɔː(r)/",
+      "ipaUs": "/ɪkˈsplɔːr/",
+      "example": "We explored the forest and found a hidden waterfall.",
+      "exampleTranslation": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn."
+    },
+    {
+      "term": "helicopter",
+      "partOfSpeech": "n",
+      "meaning": "máy bay trực thăng",
+      "ipaUk": "/ˈhelɪkɒptə(r)/",
+      "ipaUs": "/ˈhelɪkɑːptər/",
+      "example": "A helicopter landed on the roof.",
+      "exampleTranslation": "Một chiếc trực thăng đã hạ cánh trên mái nhà."
+    },
+    {
+      "term": "hire",
+      "partOfSpeech": "v",
+      "meaning": "thuê, mướn",
+      "ipaUk": "/ˈhaɪə(r)/",
+      "ipaUs": "/ˈhaɪər/",
+      "example": "We hired a car for the trip.",
+      "exampleTranslation": "Chúng tôi đã thuê một chiếc xe cho chuyến đi."
+    },
+    {
+      "term": "port",
+      "partOfSpeech": "n",
+      "meaning": "cảng",
+      "ipaUk": "/pɔːt/",
+      "ipaUs": "/pɔːrt/",
+      "example": "The ship arrived at the port early in the morning.",
+      "exampleTranslation": "Con tàu cập cảng vào sáng sớm."
+    },
+    {
+      "term": "reservation",
+      "partOfSpeech": "n",
+      "meaning": "sự đặt chỗ trước",
+      "ipaUk": "/ˌrezəˈveɪʃn/",
+      "ipaUs": "/ˌrezərˈveɪʃn/",
+      "example": "I made a reservation at the restaurant.",
+      "exampleTranslation": "Tôi đã đặt bàn trước ở nhà hàng."
+    },
+    {
+      "term": "sailor",
+      "partOfSpeech": "n",
+      "meaning": "thuỷ thủ",
+      "ipaUk": "/ˈseɪlə(r)/",
+      "ipaUs": "/ˈseɪlər/",
+      "example": "My uncle is a sailor and he travels all over the world.",
+      "exampleTranslation": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới."
+    },
+    {
+      "term": "tent",
+      "partOfSpeech": "n",
+      "meaning": "lều",
+      "ipaUk": "/tent/",
+      "ipaUs": "/tent/",
+      "example": "We slept in a tent during our camping trip.",
+      "exampleTranslation": "Chúng tôi ngủ trong lều trong chuyến cắm trại."
+    },
+    {
+      "term": "tyre",
+      "partOfSpeech": "n",
+      "meaning": "lốp xe",
+      "ipaUk": "/ˈtaɪə(r)/",
+      "ipaUs": "/ˈtaɪər/",
+      "example": "The car needs new tyres.",
+      "exampleTranslation": "Chiếc xe cần lốp mới."
+    }
+  ]
+}

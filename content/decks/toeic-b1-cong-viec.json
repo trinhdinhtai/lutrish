@@ -1,0 +1,512 @@
+{
+  "slug": "toeic-b1-cong-viec",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "cong-viec",
+  "words": [
+    {
+      "term": "economy",
+      "partOfSpeech": "n",
+      "meaning": "nền kinh tế",
+      "ipaUk": "/ɪˈkɒnəmi/",
+      "ipaUs": "/ɪˈkɑːnəmi/",
+      "example": "The economy is growing slowly this year.",
+      "exampleTranslation": "Nền kinh tế đang tăng trưởng chậm trong năm nay."
+    },
+    {
+      "term": "export",
+      "partOfSpeech": "n",
+      "meaning": "xuất khẩu",
+      "ipaUk": "/ˈekspɔːt/",
+      "ipaUs": "/ˈekspɔːrt/",
+      "example": "The export of rice is important to Vietnam's economy.",
+      "exampleTranslation": "Việc xuất khẩu gạo rất quan trọng đối với nền kinh tế Việt Nam."
+    },
+    {
+      "term": "invest",
+      "partOfSpeech": "v",
+      "meaning": "đầu tư",
+      "ipaUk": "/ɪnˈvest/",
+      "ipaUs": "/ɪnˈvest/",
+      "example": "She decided to invest in the stock market.",
+      "exampleTranslation": "Cô ấy quyết định đầu tư vào thị trường chứng khoán."
+    },
+    {
+      "term": "promote",
+      "partOfSpeech": "v",
+      "meaning": "quảng bá",
+      "ipaUk": "/prəˈməʊt/",
+      "ipaUs": "/prəˈmoʊt/",
+      "example": "The company is promoting its new product on social media.",
+      "exampleTranslation": "Công ty đang quảng bá sản phẩm mới trên mạng xã hội."
+    },
+    {
+      "term": "expand",
+      "partOfSpeech": "v",
+      "meaning": "mở rộng, nở ra",
+      "ipaUk": "/ɪkˈspænd/",
+      "ipaUs": "/ɪkˈspænd/",
+      "example": "The company plans to expand its business overseas.",
+      "exampleTranslation": "Công ty dự định mở rộng kinh doanh ra nước ngoài."
+    },
+    {
+      "term": "account",
+      "partOfSpeech": "n",
+      "meaning": "tài khoản",
+      "ipaUk": "/əˈkaʊnt/",
+      "ipaUs": "/əˈkaʊnt/",
+      "example": "I need to check my bank account before making the payment.",
+      "exampleTranslation": "Tôi cần kiểm tra tài khoản ngân hàng trước khi thanh toán."
+    },
+    {
+      "term": "ad",
+      "partOfSpeech": "n",
+      "meaning": "quảng cáo",
+      "ipaUk": "/æd/",
+      "ipaUs": "/æd/",
+      "example": "I saw an ad for a new smartphone online.",
+      "exampleTranslation": "Tôi đã thấy một quảng cáo cho điện thoại thông minh mới trên mạng."
+    },
+    {
+      "term": "agent",
+      "partOfSpeech": "n",
+      "meaning": "người đại diện, đại lý",
+      "ipaUk": "/ˈeɪdʒənt/",
+      "ipaUs": "/ˈeɪdʒənt/",
+      "example": "The travel agent booked our flights.",
+      "exampleTranslation": "Đại lý du lịch đã đặt vé máy bay cho chúng tôi."
+    },
+    {
+      "term": "agreement",
+      "partOfSpeech": "n",
+      "meaning": "thoả thuận",
+      "ipaUk": "/əˈɡriːmənt/",
+      "ipaUs": "/əˈɡriːmənt/",
+      "example": "They signed an agreement to work together.",
+      "exampleTranslation": "Họ đã ký một thoả thuận để làm việc cùng nhau."
+    },
+    {
+      "term": "application",
+      "partOfSpeech": "n",
+      "meaning": "đơn xin, sự nộp đơn",
+      "ipaUk": "/ˌæplɪˈkeɪʃn/",
+      "ipaUs": "/ˌæplɪˈkeɪʃn/",
+      "example": "She sent her application to the university.",
+      "exampleTranslation": "Cô ấy đã gửi đơn xin nhập học đến trường đại học."
+    },
+    {
+      "term": "brand",
+      "partOfSpeech": "n",
+      "meaning": "thương hiệu",
+      "ipaUk": "/brænd/",
+      "ipaUs": "/brænd/",
+      "example": "What brand of coffee do you like?",
+      "exampleTranslation": "Bạn thích thương hiệu cà phê nào?"
+    },
+    {
+      "term": "campaign",
+      "partOfSpeech": "n",
+      "meaning": "chiến dịch",
+      "ipaUk": "/kæmˈpeɪn/",
+      "ipaUs": "/kæmˈpeɪn/",
+      "example": "The election campaign lasted for months.",
+      "exampleTranslation": "Chiến dịch tranh cử kéo dài nhiều tháng."
+    },
+    {
+      "term": "candidate",
+      "partOfSpeech": "n",
+      "meaning": "ứng cử viên",
+      "ipaUk": "/ˈkændɪdət/",
+      "ipaUs": "/ˈkændɪdət/",
+      "example": "She is the best candidate for the job.",
+      "exampleTranslation": "Cô ấy là ứng cử viên tốt nhất cho công việc."
+    },
+    {
+      "term": "charge",
+      "partOfSpeech": "n",
+      "meaning": "phí",
+      "ipaUk": "/tʃɑːdʒ/",
+      "ipaUs": "/tʃɑːrdʒ/",
+      "example": "There is a small charge for delivery.",
+      "exampleTranslation": "Có một khoản phí nhỏ cho việc giao hàng."
+    },
+    {
+      "term": "client",
+      "partOfSpeech": "n",
+      "meaning": "khách hàng",
+      "ipaUk": "/ˈklaɪənt/",
+      "ipaUs": "/ˈklaɪənt/",
+      "example": "The lawyer met with her client.",
+      "exampleTranslation": "Luật sư đã gặp khách hàng của cô ấy."
+    },
+    {
+      "term": "commercial",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc thương mại",
+      "ipaUk": "/kəˈmɜːʃl/",
+      "ipaUs": "/kəˈmɜːrʃl/",
+      "example": "The commercial district is full of shops.",
+      "exampleTranslation": "Khu thương mại đầy các cửa hàng."
+    },
+    {
+      "term": "competitive",
+      "partOfSpeech": "adj",
+      "meaning": "có tính cạnh tranh",
+      "ipaUk": "/kəmˈpetətɪv/",
+      "ipaUs": "/kəmˈpetətɪv/",
+      "example": "The smartphone market is very competitive.",
+      "exampleTranslation": "Thị trường điện thoại thông minh rất cạnh tranh."
+    },
+    {
+      "term": "consumer",
+      "partOfSpeech": "n",
+      "meaning": "người tiêu dùng",
+      "ipaUk": "/kənˈsjuːmə(r)/",
+      "ipaUs": "/kənˈsuːmər/",
+      "example": "Consumers are looking for eco-friendly products.",
+      "exampleTranslation": "Người tiêu dùng đang tìm kiếm các sản phẩm thân thiện với môi trường."
+    },
+    {
+      "term": "deliver",
+      "partOfSpeech": "v",
+      "meaning": "giao hàng",
+      "ipaUk": "/dɪˈlɪvə(r)/",
+      "ipaUs": "/dɪˈlɪvər/",
+      "example": "The courier delivers packages every morning.",
+      "exampleTranslation": "Người chuyển phát giao hàng mỗi sáng."
+    },
+    {
+      "term": "discount",
+      "partOfSpeech": "n",
+      "meaning": "giảm giá",
+      "ipaUk": "/ˈdɪskaʊnt/",
+      "ipaUs": "/ˈdɪskaʊnt/",
+      "example": "Students get a 10% discount on tickets.",
+      "exampleTranslation": "Sinh viên được giảm giá 10% khi mua vé."
+    },
+    {
+      "term": "economic",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc kinh tế",
+      "ipaUk": "/ˌiːkəˈnɒmɪk/",
+      "ipaUs": "/ˌiːkəˈnɑːmɪk/",
+      "example": "The country is facing economic challenges.",
+      "exampleTranslation": "Đất nước đang đối mặt với những thách thức kinh tế."
+    },
+    {
+      "term": "employment",
+      "partOfSpeech": "n",
+      "meaning": "việc làm",
+      "ipaUk": "/ɪmˈplɔɪmənt/",
+      "ipaUs": "/ɪmˈplɔɪmənt/",
+      "example": "She found employment at a local shop.",
+      "exampleTranslation": "Cô ấy tìm được việc làm tại một cửa hàng địa phương."
+    },
+    {
+      "term": "experienced",
+      "partOfSpeech": "adj",
+      "meaning": "có kinh nghiệm",
+      "ipaUk": "/ɪkˈspɪəriənst/",
+      "ipaUs": "/ɪkˈspɪriənst/",
+      "example": "He is an experienced teacher who has worked in many schools.",
+      "exampleTranslation": "Ông ấy là một giáo viên có kinh nghiệm đã làm việc ở nhiều trường học."
+    },
+    {
+      "term": "financial",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tài chính",
+      "ipaUk": "/faɪˈnænʃl/",
+      "ipaUs": "/faɪˈnænʃl/",
+      "example": "The company is facing financial difficulties.",
+      "exampleTranslation": "Công ty đang đối mặt với khó khăn tài chính."
+    },
+    {
+      "term": "goods",
+      "partOfSpeech": "n",
+      "meaning": "hàng hoá",
+      "ipaUk": "/ɡʊdz/",
+      "ipaUs": "/ɡʊdz/",
+      "example": "The store sells a variety of goods.",
+      "exampleTranslation": "Cửa hàng bán nhiều loại hàng hoá."
+    },
+    {
+      "term": "growth",
+      "partOfSpeech": "n",
+      "meaning": "sự tăng trưởng",
+      "ipaUk": "/ɡrəʊθ/",
+      "ipaUs": "/ɡroʊθ/",
+      "example": "The company has seen steady growth in sales this year.",
+      "exampleTranslation": "Công ty đã chứng kiến sự tăng trưởng ổn định về doanh số trong năm nay."
+    },
+    {
+      "term": "guard",
+      "partOfSpeech": "n",
+      "meaning": "người bảo vệ",
+      "ipaUk": "/ɡɑːd/",
+      "ipaUs": "/ɡɑːrd/",
+      "example": "The security guard checked our bags at the entrance.",
+      "exampleTranslation": "Người bảo vệ đã kiểm tra túi của chúng tôi ở lối vào."
+    },
+    {
+      "term": "import",
+      "partOfSpeech": "v",
+      "meaning": "nhập khẩu",
+      "ipaUk": "/ɪmˈpɔːt/",
+      "ipaUs": "/ɪmˈpɔːrt/",
+      "example": "The country imports oil from the Middle East.",
+      "exampleTranslation": "Đất nước này nhập khẩu dầu từ Trung Đông."
+    },
+    {
+      "term": "leading",
+      "partOfSpeech": "adj",
+      "meaning": "dẫn đầu",
+      "ipaUk": "/ˈliːdɪŋ/",
+      "ipaUs": "/ˈliːdɪŋ/",
+      "example": "He is a leading expert in his field.",
+      "exampleTranslation": "Ông ấy là chuyên gia hàng đầu trong lĩnh vực của mình."
+    },
+    {
+      "term": "management",
+      "partOfSpeech": "n",
+      "meaning": "sự quản lý",
+      "ipaUk": "/ˈmænɪdʒmənt/",
+      "ipaUs": "/ˈmænɪdʒmənt/",
+      "example": "Good management is essential for a successful company.",
+      "exampleTranslation": "Quản lý tốt là điều cần thiết cho một công ty thành công."
+    },
+    {
+      "term": "marketing",
+      "partOfSpeech": "n",
+      "meaning": "tiếp thị",
+      "ipaUk": "/ˈmɑːkɪtɪŋ/",
+      "ipaUs": "/ˈmɑːrkɪtɪŋ/",
+      "example": "She works in marketing for a tech company.",
+      "exampleTranslation": "Cô ấy làm tiếp thị cho một công ty công nghệ."
+    },
+    {
+      "term": "organiser",
+      "partOfSpeech": "n",
+      "meaning": "người tổ chức",
+      "ipaUk": "/ˈɔːɡənaɪzə(r)/",
+      "ipaUs": "/ˈɔːrɡənaɪzər/",
+      "example": "The organiser of the concert did a great job.",
+      "exampleTranslation": "Người tổ chức buổi hoà nhạc đã làm rất tốt."
+    },
+    {
+      "term": "package",
+      "partOfSpeech": "n",
+      "meaning": "gói hàng",
+      "ipaUk": "/ˈpækɪdʒ/",
+      "ipaUs": "/ˈpækɪdʒ/",
+      "example": "I received a package in the post today.",
+      "exampleTranslation": "Hôm nay tôi nhận được một gói hàng qua bưu điện."
+    },
+    {
+      "term": "payment",
+      "partOfSpeech": "n",
+      "meaning": "sự thanh toán",
+      "ipaUk": "/ˈpeɪmənt/",
+      "ipaUs": "/ˈpeɪmənt/",
+      "example": "The payment is due by the end of the month.",
+      "exampleTranslation": "Khoản thanh toán đến hạn vào cuối tháng."
+    },
+    {
+      "term": "photographer",
+      "partOfSpeech": "n",
+      "meaning": "nhiếp ảnh gia",
+      "ipaUk": "/fəˈtɒɡrəfə(r)/",
+      "ipaUs": "/fəˈtɑːɡrəfər/",
+      "example": "The photographer took pictures at the wedding.",
+      "exampleTranslation": "Nhiếp ảnh gia chụp ảnh tại đám cưới."
+    },
+    {
+      "term": "planning",
+      "partOfSpeech": "n",
+      "meaning": "sự lập kế hoạch",
+      "ipaUk": "/ˈplænɪŋ/",
+      "ipaUs": "/ˈplænɪŋ/",
+      "example": "Good planning is essential for a successful project.",
+      "exampleTranslation": "Lập kế hoạch tốt là điều cần thiết cho một dự án thành công."
+    },
+    {
+      "term": "presentation",
+      "partOfSpeech": "n",
+      "meaning": "bài thuyết trình",
+      "ipaUk": "/ˌpreznˈteɪʃn/",
+      "ipaUs": "/ˌpriːznˈteɪʃn/",
+      "example": "She gave a presentation about her research.",
+      "exampleTranslation": "Cô ấy đã thuyết trình về nghiên cứu của mình."
+    },
+    {
+      "term": "production",
+      "partOfSpeech": "n",
+      "meaning": "sự sản xuất",
+      "ipaUk": "/prəˈdʌkʃn/",
+      "ipaUs": "/prəˈdʌkʃn/",
+      "example": "The production of cars has increased this year.",
+      "exampleTranslation": "Sản lượng sản xuất ô tô đã tăng trong năm nay."
+    },
+    {
+      "term": "profession",
+      "partOfSpeech": "n",
+      "meaning": "nghề nghiệp",
+      "ipaUk": "/prəˈfeʃn/",
+      "ipaUs": "/prəˈfeʃn/",
+      "example": "Teaching is a noble profession.",
+      "exampleTranslation": "Dạy học là một nghề nghiệp cao quý."
+    },
+    {
+      "term": "profit",
+      "partOfSpeech": "n",
+      "meaning": "lợi nhuận",
+      "ipaUk": "/ˈprɒfɪt/",
+      "ipaUs": "/ˈprɑːfɪt/",
+      "example": "The company made a large profit last year.",
+      "exampleTranslation": "Công ty đã thu được lợi nhuận lớn vào năm ngoái."
+    },
+    {
+      "term": "quit",
+      "partOfSpeech": "v",
+      "meaning": "bỏ, nghỉ (việc, học)",
+      "ipaUk": "/kwɪt/",
+      "ipaUs": "/kwɪt/",
+      "example": "He decided to quit his job.",
+      "exampleTranslation": "Anh ấy quyết định nghỉ việc."
+    },
+    {
+      "term": "receipt",
+      "partOfSpeech": "n",
+      "meaning": "biên lai, hoá đơn",
+      "ipaUk": "/rɪˈsiːt/",
+      "ipaUs": "/rɪˈsiːt/",
+      "example": "Please keep your receipt as proof of purchase.",
+      "exampleTranslation": "Vui lòng giữ biên lai làm bằng chứng mua hàng."
+    },
+    {
+      "term": "retire",
+      "partOfSpeech": "v",
+      "meaning": "nghỉ hưu",
+      "ipaUk": "/rɪˈtaɪə(r)/",
+      "ipaUs": "/rɪˈtaɪər/",
+      "example": "My father plans to retire next year.",
+      "exampleTranslation": "Bố tôi dự định nghỉ hưu vào năm tới."
+    },
+    {
+      "term": "retired",
+      "partOfSpeech": "adj",
+      "meaning": "đã nghỉ hưu",
+      "ipaUk": "/rɪˈtaɪəd/",
+      "ipaUs": "/rɪˈtaɪərd/",
+      "example": "He is a retired teacher who now enjoys gardening.",
+      "exampleTranslation": "Ông ấy là một giáo viên đã nghỉ hưu, hiện thích làm vườn."
+    },
+    {
+      "term": "servant",
+      "partOfSpeech": "n",
+      "meaning": "người hầu, đầy tớ",
+      "ipaUk": "/ˈsɜːvənt/",
+      "ipaUs": "/ˈsɜːrvənt/",
+      "example": "The servant cleaned the entire house.",
+      "exampleTranslation": "Người hầu đã dọn dẹp toàn bộ ngôi nhà."
+    },
+    {
+      "term": "staff",
+      "partOfSpeech": "n",
+      "meaning": "nhân viên",
+      "ipaUk": "/stɑːf/",
+      "ipaUs": "/stæf/",
+      "example": "The staff are working hard.",
+      "exampleTranslation": "Các nhân viên đang làm việc chăm chỉ."
+    },
+    {
+      "term": "supply",
+      "partOfSpeech": "v",
+      "meaning": "cung cấp",
+      "ipaUk": "/səˈplaɪ/",
+      "ipaUs": "/səˈplaɪ/",
+      "example": "The company supplies computers to schools.",
+      "exampleTranslation": "Công ty cung cấp máy tính cho các trường học."
+    },
+    {
+      "term": "tax",
+      "partOfSpeech": "n",
+      "meaning": "thuế",
+      "ipaUk": "/tæks/",
+      "ipaUs": "/tæks/",
+      "example": "We have to pay tax on our income.",
+      "exampleTranslation": "Chúng tôi phải trả thuế thu nhập."
+    },
+    {
+      "term": "trade",
+      "partOfSpeech": "n",
+      "meaning": "thương mại",
+      "ipaUk": "/treɪd/",
+      "ipaUs": "/treɪd/",
+      "example": "International trade has increased in recent years.",
+      "exampleTranslation": "Thương mại quốc tế đã tăng lên trong những năm gần đây."
+    },
+    {
+      "term": "unemployed",
+      "partOfSpeech": "adj",
+      "meaning": "thất nghiệp",
+      "ipaUk": "/ˌʌnɪmˈplɔɪd/",
+      "ipaUs": "/ˌʌnɪmˈplɔɪd/",
+      "example": "Many people became unemployed during the recession.",
+      "exampleTranslation": "Nhiều người đã trở nên thất nghiệp trong thời kỳ suy thoái."
+    },
+    {
+      "term": "unemployment",
+      "partOfSpeech": "n",
+      "meaning": "sự thất nghiệp",
+      "ipaUk": "/ˌʌnɪmˈplɔɪmənt/",
+      "ipaUs": "/ˌʌnɪmˈplɔɪmənt/",
+      "example": "Unemployment rates have risen this year.",
+      "exampleTranslation": "Tỷ lệ thất nghiệp đã tăng trong năm nay."
+    },
+    {
+      "term": "union",
+      "partOfSpeech": "n",
+      "meaning": "công đoàn",
+      "ipaUk": "/ˈjuːniən/",
+      "ipaUs": "/ˈjuːniən/",
+      "example": "The union negotiated better wages for the workers.",
+      "exampleTranslation": "Công đoàn đã thương lượng mức lương tốt hơn cho công nhân."
+    },
+    {
+      "term": "CV",
+      "partOfSpeech": "n",
+      "meaning": "sơ yếu lý lịch",
+      "ipaUk": "/ˌsiː ˈviː/",
+      "ipaUs": "/ˌsiː ˈviː/",
+      "example": "Please send your CV and a covering letter to the address below.",
+      "exampleTranslation": "Vui lòng gửi sơ yếu lý lịch và thư xin việc đến địa chỉ dưới đây."
+    },
+    {
+      "term": "photocopier",
+      "partOfSpeech": "n",
+      "meaning": "máy phô-tô",
+      "ipaUk": "/ˈfəʊtəʊkɒpiə(r)/",
+      "ipaUs": "/ˈfoʊtoʊkɑːpiər/",
+      "example": "The photocopier on the second floor is out of order again.",
+      "exampleTranslation": "Máy phô-tô ở tầng hai lại bị hỏng rồi."
+    },
+    {
+      "term": "refund",
+      "partOfSpeech": "n",
+      "meaning": "tiền hoàn lại",
+      "ipaUk": "/ˈriːfʌnd/",
+      "ipaUs": "/ˈriːfʌnd/",
+      "example": "If you are not satisfied, you can return the goods for a full refund.",
+      "exampleTranslation": "Nếu không hài lòng, quý khách có thể trả lại hàng và được hoàn tiền đầy đủ."
+    },
+    {
+      "term": "sales",
+      "partOfSpeech": "n",
+      "meaning": "doanh số",
+      "ipaUk": "/seɪlz/",
+      "ipaUs": "/seɪlz/",
+      "example": "Sales rose by ten per cent last year.",
+      "exampleTranslation": "Doanh số đã tăng mười phần trăm trong năm ngoái."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "toeic-b1-ngu-phap",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "ngu-phap",
+  "words": [
+    {
+      "term": "despite",
+      "partOfSpeech": "prep",
+      "meaning": "mặc dù",
+      "ipaUk": "/dɪˈspaɪt/",
+      "ipaUs": "/dɪˈspaɪt/",
+      "example": "Despite the rain, we went out.",
+      "exampleTranslation": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+    },
+    {
+      "term": "plus",
+      "partOfSpeech": "prep",
+      "meaning": "cộng",
+      "ipaUk": "/plʌs/",
+      "ipaUs": "/plʌs/",
+      "example": "Two plus three equals five.",
+      "exampleTranslation": "Hai cộng ba bằng năm."
+    },
+    {
+      "term": "nor",
+      "partOfSpeech": "conj",
+      "meaning": "cũng không",
+      "ipaUk": "/nɔː(r)/",
+      "ipaUs": "/nɔːr/",
+      "example": "He doesn't like tea, nor does he like coffee.",
+      "exampleTranslation": "Anh ấy không thích trà, cũng không thích cà phê."
+    },
+    {
+      "term": "ours",
+      "partOfSpeech": "pron",
+      "meaning": "của chúng tôi",
+      "ipaUk": "/ˈaʊəz/",
+      "ipaUs": "/ˈaʊərz/",
+      "example": "That car is ours.",
+      "exampleTranslation": "Chiếc xe đó là của chúng tôi."
+    },
+    {
+      "term": "plenty",
+      "partOfSpeech": "pron",
+      "meaning": "nhiều",
+      "ipaUk": "/ˈplenti/",
+      "ipaUs": "/ˈplenti/",
+      "example": "There is plenty of food for everyone.",
+      "exampleTranslation": "Có nhiều thức ăn cho mọi người."
+    },
+    {
+      "term": "theirs",
+      "partOfSpeech": "pron",
+      "meaning": "của họ",
+      "ipaUk": "/ðeəz/",
+      "ipaUs": "/ðerz/",
+      "example": "That car is theirs.",
+      "exampleTranslation": "Chiếc xe đó là của họ."
+    },
+    {
+      "term": "though",
+      "partOfSpeech": "conj",
+      "meaning": "mặc dù",
+      "ipaUk": "/ðəʊ/",
+      "ipaUs": "/ðoʊ/",
+      "example": "Though it was raining, we went out.",
+      "exampleTranslation": "Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài."
+    },
+    {
+      "term": "throughout",
+      "partOfSpeech": "prep",
+      "meaning": "khắp, suốt",
+      "ipaUk": "/θruːˈaʊt/",
+      "ipaUs": "/θruːˈaʊt/",
+      "example": "The news spread throughout the country.",
+      "exampleTranslation": "Tin tức lan truyền khắp cả nước."
+    },
+    {
+      "term": "till",
+      "partOfSpeech": "prep",
+      "meaning": "cho đến khi",
+      "ipaUk": "/tɪl/",
+      "ipaUs": "/tɪl/",
+      "example": "Wait till I come back.",
+      "exampleTranslation": "Đợi cho đến khi tôi quay lại."
+    },
+    {
+      "term": "unless",
+      "partOfSpeech": "conj",
+      "meaning": "trừ khi",
+      "ipaUk": "/ənˈles/",
+      "ipaUs": "/ənˈles/",
+      "example": "You won't pass the exam unless you study harder.",
+      "exampleTranslation": "Bạn sẽ không qua được kỳ thi trừ khi bạn học chăm chỉ hơn."
+    },
+    {
+      "term": "unlike",
+      "partOfSpeech": "prep",
+      "meaning": "không giống",
+      "ipaUk": "/ˌʌnˈlaɪk/",
+      "ipaUs": "/ˌʌnˈlaɪk/",
+      "example": "Unlike his brother, he is very outgoing.",
+      "exampleTranslation": "Không giống anh trai mình, anh ấy rất hướng ngoại."
+    },
+    {
+      "term": "upon",
+      "partOfSpeech": "prep",
+      "meaning": "trên, vào lúc",
+      "ipaUk": "/əˈpɒn/",
+      "ipaUs": "/əˈpɑːn/",
+      "example": "Upon arrival, please check in at the front desk.",
+      "exampleTranslation": "Khi đến nơi, vui lòng làm thủ tục tại quầy lễ tân."
+    },
+    {
+      "term": "whatever",
+      "partOfSpeech": "det",
+      "meaning": "bất cứ cái gì",
+      "ipaUk": "/wɒtˈevə(r)/",
+      "ipaUs": "/wətˈevər/",
+      "example": "You can choose whatever you like.",
+      "exampleTranslation": "Bạn có thể chọn bất cứ cái gì bạn thích."
+    },
+    {
+      "term": "whenever",
+      "partOfSpeech": "conj",
+      "meaning": "bất cứ khi nào",
+      "ipaUk": "/wenˈevə(r)/",
+      "ipaUs": "/wenˈevər/",
+      "example": "You can call me whenever you need help.",
+      "exampleTranslation": "Bạn có thể gọi tôi bất cứ khi nào bạn cần giúp đỡ."
+    },
+    {
+      "term": "whether",
+      "partOfSpeech": "conj",
+      "meaning": "liệu, có... không",
+      "ipaUk": "/ˈweðə(r)/",
+      "ipaUs": "/ˈweðər/",
+      "example": "I don't know whether she will come.",
+      "exampleTranslation": "Tôi không biết liệu cô ấy có đến không."
+    },
+    {
+      "term": "within",
+      "partOfSpeech": "prep",
+      "meaning": "trong vòng (thời gian)",
+      "ipaUk": "/wɪˈðɪn/",
+      "ipaUs": "/wɪˈðɪn/",
+      "example": "You should receive a reply within a week.",
+      "exampleTranslation": "Bạn sẽ nhận được phản hồi trong vòng một tuần."
+    }
+  ]
+}

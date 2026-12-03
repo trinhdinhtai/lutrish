@@ -1,0 +1,341 @@
+{
+  "slug": "toeic-b1-van-hoa",
+  "course": "toeic",
+  "level": "550-784",
+  "topic": "van-hoa",
+  "words": [
+    {
+      "term": "chapter",
+      "partOfSpeech": "n",
+      "meaning": "chương",
+      "ipaUk": "/ˈtʃæptə(r)/",
+      "ipaUs": "/ˈtʃæptər/",
+      "example": "I read the first chapter of the book.",
+      "exampleTranslation": "Tôi đã đọc chương đầu tiên của cuốn sách."
+    },
+    {
+      "term": "theme",
+      "partOfSpeech": "n",
+      "meaning": "chủ đề",
+      "ipaUk": "/θiːm/",
+      "ipaUs": "/θiːm/",
+      "example": "The theme of the story is love.",
+      "exampleTranslation": "Chủ đề của câu chuyện là tình yêu."
+    },
+    {
+      "term": "bury",
+      "partOfSpeech": "v",
+      "meaning": "chôn",
+      "ipaUk": "/ˈberi/",
+      "ipaUs": "/ˈberi/",
+      "example": "My grandfather was buried in the village cemetery.",
+      "exampleTranslation": "Ông tôi được chôn cất ở nghĩa trang làng."
+    },
+    {
+      "term": "celebration",
+      "partOfSpeech": "n",
+      "meaning": "lễ kỷ niệm",
+      "ipaUk": "/ˌselɪˈbreɪʃn/",
+      "ipaUs": "/ˌselɪˈbreɪʃn/",
+      "example": "The wedding celebration lasted all night.",
+      "exampleTranslation": "Lễ kỷ niệm đám cưới kéo dài suốt đêm."
+    },
+    {
+      "term": "ceremony",
+      "partOfSpeech": "n",
+      "meaning": "nghi lễ",
+      "ipaUk": "/ˈserəməni/",
+      "ipaUs": "/ˈserəmoʊni/",
+      "example": "The wedding ceremony was held in a beautiful garden.",
+      "exampleTranslation": "Lễ cưới được tổ chức trong một khu vườn xinh đẹp."
+    },
+    {
+      "term": "collection",
+      "partOfSpeech": "n",
+      "meaning": "bộ sưu tập",
+      "ipaUk": "/kəˈlekʃn/",
+      "ipaUs": "/kəˈlekʃn/",
+      "example": "He has a large collection of old coins.",
+      "exampleTranslation": "Anh ấy có một bộ sưu tập lớn tiền xu cũ."
+    },
+    {
+      "term": "costume",
+      "partOfSpeech": "n",
+      "meaning": "trang phục",
+      "ipaUk": "/ˈkɒstjuːm/",
+      "ipaUs": "/ˈkɑːstuːm/",
+      "example": "She wore a traditional costume for the festival.",
+      "exampleTranslation": "Cô ấy mặc một bộ trang phục truyền thống cho lễ hội."
+    },
+    {
+      "term": "cultural",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc văn hoá",
+      "ipaUk": "/ˈkʌltʃərəl/",
+      "ipaUs": "/ˈkʌltʃərəl/",
+      "example": "We visited a cultural festival last weekend.",
+      "exampleTranslation": "Cuối tuần trước chúng tôi đã tham dự một lễ hội văn hoá."
+    },
+    {
+      "term": "custom",
+      "partOfSpeech": "n",
+      "meaning": "phong tục",
+      "ipaUk": "/ˈkʌstəm/",
+      "ipaUs": "/ˈkʌstəm/",
+      "example": "It is a custom to give gifts on birthdays.",
+      "exampleTranslation": "Tặng quà vào ngày sinh nhật là một phong tục."
+    },
+    {
+      "term": "documentary",
+      "partOfSpeech": "n",
+      "meaning": "phim tài liệu",
+      "ipaUk": "/ˌdɒkjuˈmentri/",
+      "ipaUs": "/ˌdɑːkjuˈmentri/",
+      "example": "We watched a documentary about climate change.",
+      "exampleTranslation": "Chúng tôi đã xem một bộ phim tài liệu về biến đổi khí hậu."
+    },
+    {
+      "term": "drum",
+      "partOfSpeech": "n",
+      "meaning": "trống",
+      "ipaUk": "/drʌm/",
+      "ipaUs": "/drʌm/",
+      "example": "He plays the drums in a band.",
+      "exampleTranslation": "Anh ấy chơi trống trong một ban nhạc."
+    },
+    {
+      "term": "exhibition",
+      "partOfSpeech": "n",
+      "meaning": "cuộc triển lãm",
+      "ipaUk": "/ˌeksɪˈbɪʃn/",
+      "ipaUs": "/ˌeksɪˈbɪʃn/",
+      "example": "We visited an art exhibition last weekend.",
+      "exampleTranslation": "Cuối tuần trước chúng tôi đã thăm một triển lãm nghệ thuật."
+    },
+    {
+      "term": "flag",
+      "partOfSpeech": "n",
+      "meaning": "lá cờ",
+      "ipaUk": "/flæɡ/",
+      "ipaUs": "/flæɡ/",
+      "example": "The flag of Vietnam is red with a yellow star.",
+      "exampleTranslation": "Lá cờ Việt Nam màu đỏ với ngôi sao vàng."
+    },
+    {
+      "term": "ghost",
+      "partOfSpeech": "n",
+      "meaning": "ma",
+      "ipaUk": "/ɡəʊst/",
+      "ipaUs": "/ɡoʊst/",
+      "example": "The old house is said to have a ghost.",
+      "exampleTranslation": "Ngôi nhà cũ được cho là có ma."
+    },
+    {
+      "term": "historic",
+      "partOfSpeech": "adj",
+      "meaning": "có tính lịch sử",
+      "ipaUk": "/hɪˈstɒrɪk/",
+      "ipaUs": "/hɪˈstɔːrɪk/",
+      "example": "The signing of the peace treaty was a historic event.",
+      "exampleTranslation": "Việc ký kết hiệp ước hoà bình là một sự kiện có tính lịch sử."
+    },
+    {
+      "term": "historical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về lịch sử",
+      "ipaUk": "/hɪˈstɒrɪkl/",
+      "ipaUs": "/hɪˈstɔːrɪkl/",
+      "example": "The museum has a large collection of historical artefacts.",
+      "exampleTranslation": "Bảo tàng có một bộ sưu tập lớn các hiện vật thuộc về lịch sử."
+    },
+    {
+      "term": "magic",
+      "partOfSpeech": "n",
+      "meaning": "phép thuật",
+      "ipaUk": "/ˈmædʒɪk/",
+      "ipaUs": "/ˈmædʒɪk/",
+      "example": "The witch used magic to turn him into a frog.",
+      "exampleTranslation": "Mụ phù thuỷ dùng phép thuật biến anh ta thành con ếch."
+    },
+    {
+      "term": "performance",
+      "partOfSpeech": "n",
+      "meaning": "buổi biểu diễn",
+      "ipaUk": "/pəˈfɔːməns/",
+      "ipaUs": "/pərˈfɔːrməns/",
+      "example": "The performance received a standing ovation.",
+      "exampleTranslation": "Buổi biểu diễn nhận được sự hoan nghênh nhiệt liệt."
+    },
+    {
+      "term": "photography",
+      "partOfSpeech": "n",
+      "meaning": "nhiếp ảnh",
+      "ipaUk": "/fəˈtɒɡrəfi/",
+      "ipaUs": "/fəˈtɑːɡrəfi/",
+      "example": "She studies photography at college.",
+      "exampleTranslation": "Cô ấy học nhiếp ảnh ở trường cao đẳng."
+    },
+    {
+      "term": "plot",
+      "partOfSpeech": "n",
+      "meaning": "cốt truyện",
+      "ipaUk": "/plɒt/",
+      "ipaUs": "/plɑːt/",
+      "example": "The plot of the film was very exciting.",
+      "exampleTranslation": "Cốt truyện của bộ phim rất hấp dẫn."
+    },
+    {
+      "term": "poem",
+      "partOfSpeech": "n",
+      "meaning": "bài thơ",
+      "ipaUk": "/ˈpəʊɪm/",
+      "ipaUs": "/ˈpoʊəm/",
+      "example": "She wrote a beautiful poem about nature.",
+      "exampleTranslation": "Cô ấy đã viết một bài thơ hay về thiên nhiên."
+    },
+    {
+      "term": "poet",
+      "partOfSpeech": "n",
+      "meaning": "nhà thơ",
+      "ipaUk": "/ˈpəʊɪt/",
+      "ipaUs": "/ˈpoʊət/",
+      "example": "He is a famous poet from the 19th century.",
+      "exampleTranslation": "Ông ấy là một nhà thơ nổi tiếng từ thế kỷ 19."
+    },
+    {
+      "term": "poetry",
+      "partOfSpeech": "n",
+      "meaning": "thơ ca",
+      "ipaUk": "/ˈpəʊətri/",
+      "ipaUs": "/ˈpoʊətri/",
+      "example": "Her poetry is full of emotion and imagery.",
+      "exampleTranslation": "Thơ của cô ấy đầy cảm xúc và hình ảnh."
+    },
+    {
+      "term": "portrait",
+      "partOfSpeech": "n",
+      "meaning": "chân dung",
+      "ipaUk": "/ˈpɔːtreɪt/",
+      "ipaUs": "/ˈpɔːrtrət/",
+      "example": "The artist painted a beautiful portrait of the queen.",
+      "exampleTranslation": "Hoạ sĩ đã vẽ một bức chân dung tuyệt đẹp của nữ hoàng."
+    },
+    {
+      "term": "pray",
+      "partOfSpeech": "v",
+      "meaning": "cầu nguyện",
+      "ipaUk": "/preɪ/",
+      "ipaUs": "/preɪ/",
+      "example": "They pray before meals.",
+      "exampleTranslation": "Họ cầu nguyện trước bữa ăn."
+    },
+    {
+      "term": "prayer",
+      "partOfSpeech": "n",
+      "meaning": "lời cầu nguyện",
+      "ipaUk": "/preə(r)/",
+      "ipaUs": "/prer/",
+      "example": "She said a prayer for peace.",
+      "exampleTranslation": "Cô ấy đọc một lời cầu nguyện cho hoà bình."
+    },
+    {
+      "term": "priest",
+      "partOfSpeech": "n",
+      "meaning": "linh mục",
+      "ipaUk": "/priːst/",
+      "ipaUs": "/priːst/",
+      "example": "The priest led the Sunday service.",
+      "exampleTranslation": "Vị linh mục chủ trì buổi lễ Chủ nhật."
+    },
+    {
+      "term": "prince",
+      "partOfSpeech": "n",
+      "meaning": "hoàng tử",
+      "ipaUk": "/prɪns/",
+      "ipaUs": "/prɪns/",
+      "example": "The prince waved to the crowd.",
+      "exampleTranslation": "Hoàng tử vẫy tay chào đám đông."
+    },
+    {
+      "term": "princess",
+      "partOfSpeech": "n",
+      "meaning": "công chúa",
+      "ipaUk": "/ˌprɪnˈses/",
+      "ipaUs": "/ˈprɪnses/",
+      "example": "The princess waved to the crowd.",
+      "exampleTranslation": "Công chúa vẫy tay chào đám đông."
+    },
+    {
+      "term": "religion",
+      "partOfSpeech": "n",
+      "meaning": "tôn giáo",
+      "ipaUk": "/rɪˈlɪdʒən/",
+      "ipaUs": "/rɪˈlɪdʒən/",
+      "example": "Freedom of religion is a basic human right.",
+      "exampleTranslation": "Tự do tôn giáo là một quyền cơ bản của con người."
+    },
+    {
+      "term": "religious",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tôn giáo",
+      "ipaUk": "/rɪˈlɪdʒəs/",
+      "ipaUs": "/rɪˈlɪdʒəs/",
+      "example": "Christmas is an important religious festival.",
+      "exampleTranslation": "Giáng sinh là một ngày lễ tôn giáo quan trọng."
+    },
+    {
+      "term": "script",
+      "partOfSpeech": "n",
+      "meaning": "kịch bản",
+      "ipaUk": "/skrɪpt/",
+      "ipaUs": "/skrɪpt/",
+      "example": "The actor read the script before the audition.",
+      "exampleTranslation": "Diễn viên đã đọc kịch bản trước buổi thử vai."
+    },
+    {
+      "term": "sculpture",
+      "partOfSpeech": "n",
+      "meaning": "tác phẩm điêu khắc",
+      "ipaUk": "/ˈskʌlptʃə(r)/",
+      "ipaUs": "/ˈskʌlptʃər/",
+      "example": "The museum has a beautiful sculpture made of marble.",
+      "exampleTranslation": "Bảo tàng có một tác phẩm điêu khắc đẹp làm bằng đá cẩm thạch."
+    },
+    {
+      "term": "setting",
+      "partOfSpeech": "n",
+      "meaning": "bối cảnh",
+      "ipaUk": "/ˈsetɪŋ/",
+      "ipaUs": "/ˈsetɪŋ/",
+      "example": "The setting of the novel is a small village in Italy.",
+      "exampleTranslation": "Bối cảnh của cuốn tiểu thuyết là một ngôi làng nhỏ ở Ý."
+    },
+    {
+      "term": "spirit",
+      "partOfSpeech": "n",
+      "meaning": "linh hồn",
+      "ipaUk": "/ˈspɪrɪt/",
+      "ipaUs": "/ˈspɪrɪt/",
+      "example": "They believe that the spirit lives on after death.",
+      "exampleTranslation": "Họ tin rằng linh hồn vẫn tồn tại sau khi chết."
+    },
+    {
+      "term": "statue",
+      "partOfSpeech": "n",
+      "meaning": "tượng",
+      "ipaUk": "/ˈstætʃuː/",
+      "ipaUs": "/ˈstætʃuː/",
+      "example": "There is a statue of a lion in the park.",
+      "exampleTranslation": "Có một bức tượng sư tử trong công viên."
+    },
+    {
+      "term": "studio",
+      "partOfSpeech": "n",
+      "meaning": "xưởng (vẽ, chụp ảnh)",
+      "ipaUk": "/ˈstjuːdiəʊ/",
+      "ipaUs": "/ˈstuːdioʊ/",
+      "example": "The artist painted in her studio all day.",
+      "exampleTranslation": "Nữ nghệ sĩ vẽ trong xưởng của mình cả ngày."
+    }
+  ]
+}
