@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress, ProgressLabel } from "@/components/ui/progress";
 import type { CuratedDeckSummary } from "@/core";
@@ -146,7 +147,11 @@ function TopicCard({
       <span className="flex items-start gap-3">
         <span
           aria-hidden
-          className="grid size-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground"
+          // A topic under way has its icon filled, to be found at a glance.
+          className={cn(
+            "grid size-10 shrink-0 place-items-center rounded-xl transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground",
+            studying ? "bg-primary text-primary-foreground" : "bg-primary/10 text-primary",
+          )}
         >
           <Icon className="size-5" />
         </span>
