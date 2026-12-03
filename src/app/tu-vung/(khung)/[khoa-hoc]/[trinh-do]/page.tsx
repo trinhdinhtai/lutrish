@@ -157,32 +157,32 @@ function TopicCard({
             </span>
             {studying && <Badge variant="secondary">Đang học</Badge>}
           </span>
-          <span className="text-sm text-muted-foreground tabular-nums">
-            {deck.wordCount} từ
-          </span>
+          {/* Where the Learner stands sits by the word count, so every bar spans the card. */}
+          {done ? (
+            <span className="inline-flex items-center gap-1 text-sm text-muted-foreground tabular-nums">
+              {deck.wordCount} từ ·
+              <span className="inline-flex items-center gap-1 font-medium text-primary">
+                <CircleCheck aria-hidden className="size-3.5" />
+                Đã học hết
+              </span>
+            </span>
+          ) : (
+            <span className="text-sm text-muted-foreground tabular-nums">
+              {/* An empty bar says not started; the count is all that needs saying. */}
+              {learned > 0 ? `Đã học ${learned}/${deck.wordCount} từ` : `${deck.wordCount} từ`}
+            </span>
+          )}
         </span>
         <ChevronRight
           aria-hidden
           className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
         />
       </span>
-      <span className="mt-auto flex items-center gap-3">
-        <span aria-hidden className="h-1.5 flex-1 overflow-hidden rounded-full bg-muted">
-          <span
-            className="block h-full rounded-full bg-primary"
-            style={{ width: `${Math.round(share * 100)}%` }}
-          />
-        </span>
-        {done ? (
-          <span className="inline-flex items-center gap-1 text-xs font-medium text-primary">
-            <CircleCheck aria-hidden className="size-3.5" />
-            Đã học hết
-          </span>
-        ) : (
-          <span className="text-xs text-muted-foreground tabular-nums">
-            {learned > 0 ? `Đã học ${learned}/${deck.wordCount}` : "Chưa học"}
-          </span>
-        )}
+      <span aria-hidden className="mt-auto block h-1.5 w-full overflow-hidden rounded-full bg-muted">
+        <span
+          className="block h-full rounded-full bg-primary"
+          style={{ width: `${Math.round(share * 100)}%` }}
+        />
       </span>
     </LearnModeDialog>
   );
