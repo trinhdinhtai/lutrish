@@ -1,0 +1,152 @@
+{
+  "slug": "toeic-a2-con-nguoi",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "con-nguoi",
+  "words": [
+    {
+      "term": "individual",
+      "partOfSpeech": "n",
+      "meaning": "cá nhân",
+      "ipaUk": "/ˌɪndɪˈvɪdʒuəl/",
+      "ipaUs": "/ˌɪndɪˈvɪdʒuəl/",
+      "example": "Each individual has their own opinion.",
+      "exampleTranslation": "Mỗi cá nhân có ý kiến riêng của họ."
+    },
+    {
+      "term": "appearance",
+      "partOfSpeech": "n",
+      "meaning": "sự xuất hiện",
+      "ipaUk": "/əˈpɪərəns/",
+      "ipaUs": "/əˈpɪrəns/",
+      "example": "His sudden appearance surprised everyone.",
+      "exampleTranslation": "Sự xuất hiện đột ngột của anh ấy khiến mọi người ngạc nhiên."
+    },
+    {
+      "term": "background",
+      "partOfSpeech": "n",
+      "meaning": "lý lịch, xuất thân",
+      "ipaUk": "/ˈbækɡraʊnd/",
+      "ipaUs": "/ˈbækɡraʊnd/",
+      "example": "She comes from a poor background.",
+      "exampleTranslation": "Cô ấy xuất thân từ một gia đình nghèo."
+    },
+    {
+      "term": "birth",
+      "partOfSpeech": "n",
+      "meaning": "sự sinh ra",
+      "ipaUk": "/bɜːθ/",
+      "ipaUs": "/bɜːrθ/",
+      "example": "The birth of the baby made everyone happy.",
+      "exampleTranslation": "Sự ra đời của em bé khiến mọi người vui mừng."
+    },
+    {
+      "term": "curly",
+      "partOfSpeech": "adj",
+      "meaning": "xoăn, quăn",
+      "ipaUk": "/ˈkɜːli/",
+      "ipaUs": "/ˈkɜːrli/",
+      "example": "She has long curly hair.",
+      "exampleTranslation": "Cô ấy có mái tóc dài xoăn."
+    },
+    {
+      "term": "female",
+      "partOfSpeech": "adj",
+      "meaning": "nữ, cái",
+      "ipaUk": "/ˈfiːmeɪl/",
+      "ipaUs": "/ˈfiːmeɪl/",
+      "example": "She is a female doctor.",
+      "exampleTranslation": "Cô ấy là một bác sĩ nữ."
+    },
+    {
+      "term": "guest",
+      "partOfSpeech": "n",
+      "meaning": "khách",
+      "ipaUk": "/ɡest/",
+      "ipaUs": "/ɡest/",
+      "example": "We have a guest staying with us this weekend.",
+      "exampleTranslation": "Chúng tôi có một vị khách ở lại vào cuối tuần này."
+    },
+    {
+      "term": "guy",
+      "partOfSpeech": "n",
+      "meaning": "anh chàng, gã",
+      "ipaUk": "/ɡaɪ/",
+      "ipaUs": "/ɡaɪ/",
+      "example": "That guy over there is my brother.",
+      "exampleTranslation": "Anh chàng đằng kia là anh trai tôi."
+    },
+    {
+      "term": "human",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) con người",
+      "ipaUk": "/ˈhjuːmən/",
+      "ipaUs": "/ˈhjuːmən/",
+      "example": "The human body is complex.",
+      "exampleTranslation": "Cơ thể con người rất phức tạp."
+    },
+    {
+      "term": "kid",
+      "partOfSpeech": "n",
+      "meaning": "đứa trẻ",
+      "ipaUk": "/kɪd/",
+      "ipaUs": "/kɪd/",
+      "example": "The kids are playing in the park.",
+      "exampleTranslation": "Những đứa trẻ đang chơi trong công viên."
+    },
+    {
+      "term": "lady",
+      "partOfSpeech": "n",
+      "meaning": "người phụ nữ (cách gọi lịch sự)",
+      "ipaUk": "/ˈleɪdi/",
+      "ipaUs": "/ˈleɪdi/",
+      "example": "The lady greeted us warmly.",
+      "exampleTranslation": "Người phụ nữ chào đón chúng tôi nồng nhiệt."
+    },
+    {
+      "term": "lifestyle",
+      "partOfSpeech": "n",
+      "meaning": "lối sống",
+      "ipaUk": "/ˈlaɪfstaɪl/",
+      "ipaUs": "/ˈlaɪfstaɪl/",
+      "example": "She has a healthy lifestyle.",
+      "exampleTranslation": "Cô ấy có lối sống lành mạnh."
+    },
+    {
+      "term": "male",
+      "partOfSpeech": "adj",
+      "meaning": "nam, thuộc về nam giới",
+      "ipaUk": "/meɪl/",
+      "ipaUs": "/meɪl/",
+      "example": "He is a male student.",
+      "exampleTranslation": "Anh ấy là một học sinh nam."
+    },
+    {
+      "term": "relationship",
+      "partOfSpeech": "n",
+      "meaning": "mối quan hệ",
+      "ipaUk": "/rɪˈleɪʃnʃɪp/",
+      "ipaUs": "/rɪˈleɪʃnʃɪp/",
+      "example": "She has a good relationship with her parents.",
+      "exampleTranslation": "Cô ấy có một mối quan hệ tốt với bố mẹ."
+    },
+    {
+      "term": "sir",
+      "partOfSpeech": "n",
+      "meaning": "ngài",
+      "ipaUk": "/sɜː(r)/",
+      "ipaUs": "/sɜːr/",
+      "example": "Excuse me, sir, can I help you?",
+      "exampleTranslation": "Xin lỗi, thưa ngài, tôi có thể giúp gì cho ngài?"
+    },
+    {
+      "term": "teenage",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) tuổi thiếu niên",
+      "ipaUk": "/ˈtiːneɪdʒ/",
+      "ipaUs": "/ˈtiːneɪdʒ/",
+      "example": "She has a teenage daughter.",
+      "exampleTranslation": "Cô ấy có một cô con gái tuổi thiếu niên."
+    }
+  ]
+}

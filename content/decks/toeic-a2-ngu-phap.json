@@ -1,0 +1,314 @@
+{
+  "slug": "toeic-a2-ngu-phap",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "ngu-phap",
+  "words": [
+    {
+      "term": "against",
+      "partOfSpeech": "prep",
+      "meaning": "chống lại, ngược với",
+      "ipaUk": "/əˈɡenst/",
+      "ipaUs": "/əˈɡenst/",
+      "example": "Most people are against the new law.",
+      "exampleTranslation": "Hầu hết mọi người phản đối luật mới."
+    },
+    {
+      "term": "ah",
+      "partOfSpeech": "interj",
+      "meaning": "à, ồ",
+      "ipaUk": "/ɑː/",
+      "ipaUs": "/ɑː/",
+      "example": "Ah, there you are! I've been looking for you.",
+      "exampleTranslation": "À, cậu đây rồi! Tớ tìm cậu mãi."
+    },
+    {
+      "term": "along",
+      "partOfSpeech": "prep",
+      "meaning": "dọc theo",
+      "ipaUk": "/əˈlɒŋ/",
+      "ipaUs": "/əˈlɔːŋ/",
+      "example": "We walked along the river.",
+      "exampleTranslation": "Chúng tôi đi bộ dọc theo con sông."
+    },
+    {
+      "term": "although",
+      "partOfSpeech": "conj",
+      "meaning": "mặc dù",
+      "ipaUk": "/ɔːlˈðəʊ/",
+      "ipaUs": "/ɔːlˈðoʊ/",
+      "example": "Although it rained, we went out.",
+      "exampleTranslation": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+    },
+    {
+      "term": "among",
+      "partOfSpeech": "prep",
+      "meaning": "ở giữa, trong số",
+      "ipaUk": "/əˈmʌŋ/",
+      "ipaUs": "/əˈmʌŋ/",
+      "example": "She found her keys among the books on the table.",
+      "exampleTranslation": "Cô ấy tìm thấy chìa khoá của mình ở giữa những cuốn sách trên bàn."
+    },
+    {
+      "term": "anybody",
+      "partOfSpeech": "pron",
+      "meaning": "bất kỳ ai",
+      "ipaUk": "/ˈenibɒdi/",
+      "ipaUs": "/ˈenibɑːdi/",
+      "example": "Is anybody home?",
+      "exampleTranslation": "Có ai ở nhà không?"
+    },
+    {
+      "term": "billion",
+      "partOfSpeech": "num",
+      "meaning": "tỷ",
+      "ipaUk": "/ˈbɪljən/",
+      "ipaUs": "/ˈbɪljən/",
+      "example": "The company earned over a billion dollars last year.",
+      "exampleTranslation": "Công ty đã kiếm được hơn một tỷ đô la năm ngoái."
+    },
+    {
+      "term": "either",
+      "partOfSpeech": "det",
+      "meaning": "hoặc cái này hoặc cái kia",
+      "ipaUk": "/ˈaɪðə(r)/",
+      "ipaUs": "/ˈiːðər/",
+      "example": "You can choose either option.",
+      "exampleTranslation": "Bạn có thể chọn một trong hai lựa chọn."
+    },
+    {
+      "term": "except",
+      "partOfSpeech": "prep",
+      "meaning": "ngoại trừ",
+      "ipaUk": "/ɪkˈsept/",
+      "ipaUs": "/ɪkˈsept/",
+      "example": "Everyone came to the party except John.",
+      "exampleTranslation": "Mọi người đều đến bữa tiệc ngoại trừ John."
+    },
+    {
+      "term": "hers",
+      "partOfSpeech": "pron",
+      "meaning": "của cô ấy",
+      "ipaUk": "/hɜːz/",
+      "ipaUs": "/hɜːrz/",
+      "example": "This book is hers.",
+      "exampleTranslation": "Cuốn sách này là của cô ấy."
+    },
+    {
+      "term": "herself",
+      "partOfSpeech": "pron",
+      "meaning": "chính cô ấy, tự cô ấy",
+      "ipaUk": "/hɜːˈself/",
+      "ipaUs": "/hɜːrˈself/",
+      "example": "She looked at herself in the mirror.",
+      "exampleTranslation": "Cô ấy nhìn mình trong gương."
+    },
+    {
+      "term": "himself",
+      "partOfSpeech": "pron",
+      "meaning": "chính anh ấy, tự anh ấy",
+      "ipaUk": "/hɪmˈself/",
+      "ipaUs": "/hɪmˈself/",
+      "example": "He made the cake himself.",
+      "exampleTranslation": "Anh ấy tự làm chiếc bánh."
+    },
+    {
+      "term": "including",
+      "partOfSpeech": "prep",
+      "meaning": "bao gồm",
+      "ipaUk": "/ɪnˈkluːdɪŋ/",
+      "ipaUs": "/ɪnˈkluːdɪŋ/",
+      "example": "I like many fruits, including apples and bananas.",
+      "exampleTranslation": "Tôi thích nhiều loại trái cây, bao gồm táo và chuối."
+    },
+    {
+      "term": "inside",
+      "partOfSpeech": "prep",
+      "meaning": "bên trong",
+      "ipaUk": "/ˈɪnsaɪd/",
+      "ipaUs": "/ˈɪnsaɪd/",
+      "example": "The keys are inside the drawer.",
+      "exampleTranslation": "Chìa khoá ở bên trong ngăn kéo."
+    },
+    {
+      "term": "itself",
+      "partOfSpeech": "pron",
+      "meaning": "chính nó",
+      "ipaUk": "/ɪtˈself/",
+      "ipaUs": "/ɪtˈself/",
+      "example": "The machine can turn itself off automatically.",
+      "exampleTranslation": "Cái máy có thể tự tắt."
+    },
+    {
+      "term": "least",
+      "partOfSpeech": "det",
+      "meaning": "ít nhất",
+      "ipaUk": "/liːst/",
+      "ipaUs": "/liːst/",
+      "example": "He has the least money of all of us.",
+      "exampleTranslation": "Anh ấy có ít tiền nhất trong tất cả chúng tôi."
+    },
+    {
+      "term": "less",
+      "partOfSpeech": "det",
+      "meaning": "ít hơn",
+      "ipaUk": "/les/",
+      "ipaUs": "/les/",
+      "example": "I drink less coffee than before.",
+      "exampleTranslation": "Tôi uống ít cà phê hơn trước."
+    },
+    {
+      "term": "mine",
+      "partOfSpeech": "pron",
+      "meaning": "của tôi",
+      "ipaUk": "/maɪn/",
+      "ipaUs": "/maɪn/",
+      "example": "This book is mine, not yours.",
+      "exampleTranslation": "Cuốn sách này là của tôi, không phải của bạn."
+    },
+    {
+      "term": "myself",
+      "partOfSpeech": "pron",
+      "meaning": "chính tôi",
+      "ipaUk": "/maɪˈself/",
+      "ipaUs": "/maɪˈself/",
+      "example": "I made this cake myself.",
+      "exampleTranslation": "Tôi tự làm chiếc bánh này."
+    },
+    {
+      "term": "neither",
+      "partOfSpeech": "det",
+      "meaning": "không cái nào (trong hai)",
+      "ipaUk": "/ˈnaɪðə(r)/",
+      "ipaUs": "/ˈniːðər/",
+      "example": "Neither answer is correct.",
+      "exampleTranslation": "Cả hai câu trả lời đều không đúng."
+    },
+    {
+      "term": "none",
+      "partOfSpeech": "pron",
+      "meaning": "không ai/không cái gì",
+      "ipaUk": "/nʌn/",
+      "ipaUs": "/nʌn/",
+      "example": "None of the students passed the test.",
+      "exampleTranslation": "Không ai trong số học sinh vượt qua bài kiểm tra."
+    },
+    {
+      "term": "onto",
+      "partOfSpeech": "prep",
+      "meaning": "lên, vào",
+      "ipaUk": "/ˈɒntə/",
+      "ipaUs": "/ˈɑːntə/",
+      "example": "She climbed onto the roof.",
+      "exampleTranslation": "Cô ấy trèo lên mái nhà."
+    },
+    {
+      "term": "ourselves",
+      "partOfSpeech": "pron",
+      "meaning": "chính chúng tôi",
+      "ipaUk": "/ˌaʊəˈselvz/",
+      "ipaUs": "/ˌaʊərˈselvz/",
+      "example": "We made this cake ourselves.",
+      "exampleTranslation": "Chúng tôi tự làm chiếc bánh này."
+    },
+    {
+      "term": "per",
+      "partOfSpeech": "prep",
+      "meaning": "mỗi",
+      "ipaUk": "/pɜː(r)/",
+      "ipaUs": "/pɜːr/",
+      "example": "The speed limit is 50 miles per hour.",
+      "exampleTranslation": "Giới hạn tốc độ là 50 dặm mỗi giờ."
+    },
+    {
+      "term": "several",
+      "partOfSpeech": "det",
+      "meaning": "một vài",
+      "ipaUk": "/ˈsevrəl/",
+      "ipaUs": "/ˈsevrəl/",
+      "example": "I have several books on this topic.",
+      "exampleTranslation": "Tôi có một vài cuốn sách về chủ đề này."
+    },
+    {
+      "term": "since",
+      "partOfSpeech": "prep",
+      "meaning": "từ khi, kể từ",
+      "ipaUk": "/sɪns/",
+      "ipaUs": "/sɪns/",
+      "example": "I have lived here since 2010.",
+      "exampleTranslation": "Tôi đã sống ở đây từ năm 2010."
+    },
+    {
+      "term": "such",
+      "partOfSpeech": "det",
+      "meaning": "như vậy, đến mức",
+      "ipaUk": "/sʌtʃ/",
+      "ipaUs": "/sʌtʃ/",
+      "example": "It was such a beautiful day that we went to the beach.",
+      "exampleTranslation": "Đó là một ngày đẹp đến mức chúng tôi đã đi biển."
+    },
+    {
+      "term": "themselves",
+      "partOfSpeech": "pron",
+      "meaning": "bản thân họ",
+      "ipaUk": "/ðəmˈselvz/",
+      "ipaUs": "/ðəmˈselvz/",
+      "example": "They made the cake themselves.",
+      "exampleTranslation": "Họ tự làm chiếc bánh."
+    },
+    {
+      "term": "towards",
+      "partOfSpeech": "prep",
+      "meaning": "về phía",
+      "ipaUk": "/təˈwɔːdz/",
+      "ipaUs": "/tɔːrdz/",
+      "example": "She walked towards the door.",
+      "exampleTranslation": "Cô ấy đi về phía cửa."
+    },
+    {
+      "term": "while",
+      "partOfSpeech": "conj",
+      "meaning": "trong khi",
+      "ipaUk": "/waɪl/",
+      "ipaUs": "/waɪl/",
+      "example": "I read a book while waiting.",
+      "exampleTranslation": "Tôi đọc sách trong khi chờ đợi."
+    },
+    {
+      "term": "whose",
+      "partOfSpeech": "det",
+      "meaning": "của ai",
+      "ipaUk": "/huːz/",
+      "ipaUs": "/huːz/",
+      "example": "Whose book is this?",
+      "exampleTranslation": "Cuốn sách này của ai?"
+    },
+    {
+      "term": "wow",
+      "partOfSpeech": "interj",
+      "meaning": "ôi, chà (thể hiện sự ngạc nhiên)",
+      "ipaUk": "/waʊ/",
+      "ipaUs": "/waʊ/",
+      "example": "Wow! That's amazing!",
+      "exampleTranslation": "Ôi! Thật tuyệt vời!"
+    },
+    {
+      "term": "yours",
+      "partOfSpeech": "pron",
+      "meaning": "của bạn (đại từ sở hữu)",
+      "ipaUk": "/jɔːz/",
+      "ipaUs": "/jʊrz/",
+      "example": "Is this pen yours?",
+      "exampleTranslation": "Cây bút này có phải của bạn không?"
+    },
+    {
+      "term": "zero",
+      "partOfSpeech": "num",
+      "meaning": "số không",
+      "ipaUk": "/ˈzɪərəʊ/",
+      "ipaUs": "/ˈzɪroʊ/",
+      "example": "The temperature is zero degrees.",
+      "exampleTranslation": "Nhiệt độ là không độ."
+    }
+  ]
+}

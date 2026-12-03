@@ -1,0 +1,368 @@
+{
+  "slug": "toeic-a2-cam-xuc",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "cam-xuc",
+  "words": [
+    {
+      "term": "react",
+      "partOfSpeech": "v",
+      "meaning": "phản ứng",
+      "ipaUk": "/riˈækt/",
+      "ipaUs": "/riˈækt/",
+      "example": "How did she react to the news?",
+      "exampleTranslation": "Cô ấy đã phản ứng thế nào trước tin tức đó?"
+    },
+    {
+      "term": "active",
+      "partOfSpeech": "adj",
+      "meaning": "năng động, chủ động",
+      "ipaUk": "/ˈæktɪv/",
+      "ipaUs": "/ˈæktɪv/",
+      "example": "She is an active member of the club.",
+      "exampleTranslation": "Cô ấy là một thành viên năng động của câu lạc bộ."
+    },
+    {
+      "term": "alone",
+      "partOfSpeech": "adj",
+      "meaning": "một mình",
+      "ipaUk": "/əˈləʊn/",
+      "ipaUs": "/əˈloʊn/",
+      "example": "She lives alone.",
+      "exampleTranslation": "Cô ấy sống một mình."
+    },
+    {
+      "term": "argue",
+      "partOfSpeech": "v",
+      "meaning": "cãi nhau, tranh cãi",
+      "ipaUk": "/ˈɑːɡjuː/",
+      "ipaUs": "/ˈɑːrɡjuː/",
+      "example": "They argued about where to eat dinner.",
+      "exampleTranslation": "Họ tranh luận về việc ăn tối ở đâu."
+    },
+    {
+      "term": "argument",
+      "partOfSpeech": "n",
+      "meaning": "cuộc cãi vã, cuộc tranh cãi",
+      "ipaUk": "/ˈɑːɡjumənt/",
+      "ipaUs": "/ˈɑːrɡjumənt/",
+      "example": "We had an argument about money.",
+      "exampleTranslation": "Chúng tôi đã có một cuộc tranh luận về tiền bạc."
+    },
+    {
+      "term": "awful",
+      "partOfSpeech": "adj",
+      "meaning": "tồi tệ",
+      "ipaUk": "/ˈɔːfl/",
+      "ipaUs": "/ˈɔːfl/",
+      "example": "The weather is awful today.",
+      "exampleTranslation": "Thời tiết hôm nay thật tồi tệ."
+    },
+    {
+      "term": "behave",
+      "partOfSpeech": "v",
+      "meaning": "cư xử",
+      "ipaUk": "/bɪˈheɪv/",
+      "ipaUs": "/bɪˈheɪv/",
+      "example": "The children behaved well at the party.",
+      "exampleTranslation": "Bọn trẻ cư xử tốt tại bữa tiệc."
+    },
+    {
+      "term": "behaviour",
+      "partOfSpeech": "n",
+      "meaning": "hành vi",
+      "ipaUk": "/bɪˈheɪvjə(r)/",
+      "ipaUs": "/bɪˈheɪvjər/",
+      "example": "His behaviour at school is very good.",
+      "exampleTranslation": "Hành vi của cậu ấy ở trường rất tốt."
+    },
+    {
+      "term": "careful",
+      "partOfSpeech": "adj",
+      "meaning": "cẩn thận",
+      "ipaUk": "/ˈkeəfl/",
+      "ipaUs": "/ˈkerfl/",
+      "example": "Be careful when you cross the street.",
+      "exampleTranslation": "Hãy cẩn thận khi bạn băng qua đường."
+    },
+    {
+      "term": "clever",
+      "partOfSpeech": "adj",
+      "meaning": "thông minh, lanh lợi",
+      "ipaUk": "/ˈklevə(r)/",
+      "ipaUs": "/ˈklevər/",
+      "example": "She's a clever girl who learns quickly.",
+      "exampleTranslation": "Cô bé rất thông minh, học gì cũng nhanh."
+    },
+    {
+      "term": "comfortable",
+      "partOfSpeech": "adj",
+      "meaning": "thoải mái, dễ chịu",
+      "ipaUk": "/ˈkʌmftəbl/",
+      "ipaUs": "/ˈkʌmftəbl/",
+      "example": "This sofa is very comfortable.",
+      "exampleTranslation": "Chiếc ghế sofa này rất thoải mái."
+    },
+    {
+      "term": "complain",
+      "partOfSpeech": "v",
+      "meaning": "phàn nàn",
+      "ipaUk": "/kəmˈpleɪn/",
+      "ipaUs": "/kəmˈpleɪn/",
+      "example": "He always complains about the weather.",
+      "exampleTranslation": "Anh ấy luôn phàn nàn về thời tiết."
+    },
+    {
+      "term": "crazy",
+      "partOfSpeech": "adj",
+      "meaning": "điên rồ",
+      "ipaUk": "/ˈkreɪzi/",
+      "ipaUs": "/ˈkreɪzi/",
+      "example": "That's a crazy idea!",
+      "exampleTranslation": "Đó là một ý tưởng điên rồ!"
+    },
+    {
+      "term": "cry",
+      "partOfSpeech": "v",
+      "meaning": "khóc",
+      "ipaUk": "/kraɪ/",
+      "ipaUs": "/kraɪ/",
+      "example": "The baby cried all night.",
+      "exampleTranslation": "Em bé khóc suốt đêm."
+    },
+    {
+      "term": "disagree",
+      "partOfSpeech": "v",
+      "meaning": "không đồng ý",
+      "ipaUk": "/ˌdɪsəˈɡriː/",
+      "ipaUs": "/ˌdɪsəˈɡriː/",
+      "example": "I disagree with your opinion.",
+      "exampleTranslation": "Tôi không đồng ý với ý kiến của bạn."
+    },
+    {
+      "term": "expect",
+      "partOfSpeech": "v",
+      "meaning": "mong đợi",
+      "ipaUk": "/ɪkˈspekt/",
+      "ipaUs": "/ɪkˈspekt/",
+      "example": "I expect to finish my homework soon.",
+      "exampleTranslation": "Tôi mong sẽ sớm hoàn thành bài tập về nhà."
+    },
+    {
+      "term": "fear",
+      "partOfSpeech": "n",
+      "meaning": "nỗi sợ",
+      "ipaUk": "/fɪə(r)/",
+      "ipaUs": "/fɪr/",
+      "example": "He has a fear of dogs.",
+      "exampleTranslation": "Anh ấy sợ chó."
+    },
+    {
+      "term": "fortunately",
+      "partOfSpeech": "adv",
+      "meaning": "may mắn thay",
+      "ipaUk": "/ˈfɔːtʃənətli/",
+      "ipaUs": "/ˈfɔːrtʃənətli/",
+      "example": "Fortunately, the rain stopped before the game.",
+      "exampleTranslation": "May mắn thay, mưa đã tạnh trước trận đấu."
+    },
+    {
+      "term": "happily",
+      "partOfSpeech": "adv",
+      "meaning": "một cách vui vẻ",
+      "ipaUk": "/ˈhæpɪli/",
+      "ipaUs": "/ˈhæpɪli/",
+      "example": "They lived happily ever after.",
+      "exampleTranslation": "Họ sống hạnh phúc mãi mãi về sau."
+    },
+    {
+      "term": "laughter",
+      "partOfSpeech": "n",
+      "meaning": "tiếng cười",
+      "ipaUk": "/ˈlɑːftə(r)/",
+      "ipaUs": "/ˈlæftər/",
+      "example": "We heard loud laughter from the next room.",
+      "exampleTranslation": "Chúng tôi nghe thấy tiếng cười lớn từ phòng bên cạnh."
+    },
+    {
+      "term": "lazy",
+      "partOfSpeech": "adj",
+      "meaning": "lười biếng",
+      "ipaUk": "/ˈleɪzi/",
+      "ipaUs": "/ˈleɪzi/",
+      "example": "He is too lazy to clean his room.",
+      "exampleTranslation": "Anh ấy quá lười để dọn phòng."
+    },
+    {
+      "term": "lovely",
+      "partOfSpeech": "adj",
+      "meaning": "đáng yêu",
+      "ipaUk": "/ˈlʌvli/",
+      "ipaUs": "/ˈlʌvli/",
+      "example": "What a lovely dress!",
+      "exampleTranslation": "Thật là một chiếc váy đáng yêu!"
+    },
+    {
+      "term": "nervous",
+      "partOfSpeech": "adj",
+      "meaning": "lo lắng, hồi hộp",
+      "ipaUk": "/ˈnɜːvəs/",
+      "ipaUs": "/ˈnɜːrvəs/",
+      "example": "She felt nervous before the exam.",
+      "exampleTranslation": "Cô ấy cảm thấy lo lắng trước kỳ thi."
+    },
+    {
+      "term": "personality",
+      "partOfSpeech": "n",
+      "meaning": "tính cách",
+      "ipaUk": "/ˌpɜːsəˈnæləti/",
+      "ipaUs": "/ˌpɜːrsəˈnæləti/",
+      "example": "She has a friendly personality.",
+      "exampleTranslation": "Cô ấy có tính cách thân thiện."
+    },
+    {
+      "term": "pleased",
+      "partOfSpeech": "adj",
+      "meaning": "hài lòng, vui vẻ",
+      "ipaUk": "/pliːzd/",
+      "ipaUs": "/pliːzd/",
+      "example": "I am pleased with the results.",
+      "exampleTranslation": "Tôi hài lòng với kết quả."
+    },
+    {
+      "term": "realise",
+      "partOfSpeech": "v",
+      "meaning": "nhận ra",
+      "ipaUk": "/ˈriːəlaɪz/",
+      "ipaUs": "/ˈriːəlaɪz/",
+      "example": "I didn't realise you were so unhappy.",
+      "exampleTranslation": "Tôi đã không nhận ra bạn không vui đến vậy."
+    },
+    {
+      "term": "rude",
+      "partOfSpeech": "adj",
+      "meaning": "thô lỗ",
+      "ipaUk": "/ruːd/",
+      "ipaUs": "/ruːd/",
+      "example": "It is rude to interrupt people.",
+      "exampleTranslation": "Thật thô lỗ khi ngắt lời người khác."
+    },
+    {
+      "term": "sadly",
+      "partOfSpeech": "adv",
+      "meaning": "một cách buồn bã",
+      "ipaUk": "/ˈsædli/",
+      "ipaUs": "/ˈsædli/",
+      "example": "He sadly said goodbye to his family at the airport.",
+      "exampleTranslation": "Anh ấy buồn bã nói lời tạm biệt gia đình tại sân bay."
+    },
+    {
+      "term": "scared",
+      "partOfSpeech": "adj",
+      "meaning": "sợ hãi",
+      "ipaUk": "/skeəd/",
+      "ipaUs": "/skerd/",
+      "example": "She is scared of the dark.",
+      "exampleTranslation": "Cô ấy sợ bóng tối."
+    },
+    {
+      "term": "scary",
+      "partOfSpeech": "adj",
+      "meaning": "đáng sợ",
+      "ipaUk": "/ˈskeəri/",
+      "ipaUs": "/ˈskeri/",
+      "example": "That film was really scary.",
+      "exampleTranslation": "Bộ phim đó thực sự đáng sợ."
+    },
+    {
+      "term": "sense",
+      "partOfSpeech": "n",
+      "meaning": "ý thức, cảm nhận",
+      "ipaUk": "/sens/",
+      "ipaUs": "/sens/",
+      "example": "He has a strong sense of duty.",
+      "exampleTranslation": "Anh ấy có ý thức trách nhiệm cao."
+    },
+    {
+      "term": "smile",
+      "partOfSpeech": "n",
+      "meaning": "nụ cười",
+      "ipaUk": "/smaɪl/",
+      "ipaUs": "/smaɪl/",
+      "example": "She gave me a big smile.",
+      "exampleTranslation": "Cô ấy nở một nụ cười tươi với tôi."
+    },
+    {
+      "term": "stupid",
+      "partOfSpeech": "adj",
+      "meaning": "ngu ngốc",
+      "ipaUk": "/ˈstjuːpɪd/",
+      "ipaUs": "/ˈstuːpɪd/",
+      "example": "That was a stupid mistake.",
+      "exampleTranslation": "Đó là một sai lầm ngớ ngẩn."
+    },
+    {
+      "term": "surprise",
+      "partOfSpeech": "n",
+      "meaning": "điều bất ngờ",
+      "ipaUk": "/səˈpraɪz/",
+      "ipaUs": "/sərˈpraɪz/",
+      "example": "The party was a big surprise.",
+      "exampleTranslation": "Bữa tiệc là một bất ngờ lớn."
+    },
+    {
+      "term": "surprised",
+      "partOfSpeech": "adj",
+      "meaning": "ngạc nhiên",
+      "ipaUk": "/səˈpraɪzd/",
+      "ipaUs": "/sərˈpraɪzd/",
+      "example": "She was surprised by the gift.",
+      "exampleTranslation": "Cô ấy ngạc nhiên vì món quà."
+    },
+    {
+      "term": "surprising",
+      "partOfSpeech": "adj",
+      "meaning": "đáng ngạc nhiên",
+      "ipaUk": "/səˈpraɪzɪŋ/",
+      "ipaUs": "/sərˈpraɪzɪŋ/",
+      "example": "The news was surprising.",
+      "exampleTranslation": "Tin tức thật đáng ngạc nhiên."
+    },
+    {
+      "term": "unhappy",
+      "partOfSpeech": "adj",
+      "meaning": "buồn",
+      "ipaUk": "/ʌnˈhæpi/",
+      "ipaUs": "/ʌnˈhæpi/",
+      "example": "She felt unhappy after the argument.",
+      "exampleTranslation": "Cô ấy cảm thấy buồn sau cuộc tranh cãi."
+    },
+    {
+      "term": "wish",
+      "partOfSpeech": "v",
+      "meaning": "ước, mong",
+      "ipaUk": "/wɪʃ/",
+      "ipaUs": "/wɪʃ/",
+      "example": "I wish I had a car.",
+      "exampleTranslation": "Tôi ước tôi có một chiếc ô tô."
+    },
+    {
+      "term": "worried",
+      "partOfSpeech": "adj",
+      "meaning": "lo lắng",
+      "ipaUk": "/ˈwʌrid/",
+      "ipaUs": "/ˈwɜːrid/",
+      "example": "She is worried about her exam results.",
+      "exampleTranslation": "Cô ấy lo lắng về kết quả kỳ thi của mình."
+    },
+    {
+      "term": "worry",
+      "partOfSpeech": "v",
+      "meaning": "lo lắng",
+      "ipaUk": "/ˈwʌri/",
+      "ipaUs": "/ˈwɜːri/",
+      "example": "Don't worry about the test.",
+      "exampleTranslation": "Đừng lo lắng về bài kiểm tra."
+    }
+  ]
+}

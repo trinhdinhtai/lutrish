@@ -1,0 +1,341 @@
+{
+  "slug": "toeic-a2-du-lich",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "du-lich",
+  "words": [
+    {
+      "term": "cycle",
+      "partOfSpeech": "n",
+      "meaning": "xe đạp",
+      "ipaUk": "/ˈsaɪkl/",
+      "ipaUs": "/ˈsaɪkl/",
+      "example": "The shop sells cycles and cycling equipment.",
+      "exampleTranslation": "Cửa hàng bán xe đạp và đồ dùng đạp xe."
+    },
+    {
+      "term": "transport",
+      "partOfSpeech": "n",
+      "meaning": "giao thông",
+      "ipaUk": "/ˈtrænspɔːt/",
+      "ipaUs": "/ˈtrænspɔːrt/",
+      "example": "Public transport is convenient.",
+      "exampleTranslation": "Giao thông công cộng rất tiện lợi."
+    },
+    {
+      "term": "abroad",
+      "partOfSpeech": "adv",
+      "meaning": "ở nước ngoài",
+      "ipaUk": "/əˈbrɔːd/",
+      "ipaUs": "/əˈbrɔːd/",
+      "example": "She wants to study abroad.",
+      "exampleTranslation": "Cô ấy muốn đi du học."
+    },
+    {
+      "term": "vehicle",
+      "partOfSpeech": "n",
+      "meaning": "phương tiện",
+      "ipaUk": "/ˈviːəkl/",
+      "ipaUs": "/ˈviːəkl/",
+      "example": "The road is closed to all vehicles.",
+      "exampleTranslation": "Con đường cấm mọi phương tiện qua lại."
+    },
+    {
+      "term": "route",
+      "partOfSpeech": "n",
+      "meaning": "tuyến đường",
+      "ipaUk": "/ruːt/",
+      "ipaUs": "/ruːt/",
+      "example": "We took a different route to school.",
+      "exampleTranslation": "Chúng tôi đi một tuyến đường khác đến trường."
+    },
+    {
+      "term": "accident",
+      "partOfSpeech": "n",
+      "meaning": "tai nạn",
+      "ipaUk": "/ˈæksɪdənt/",
+      "ipaUs": "/ˈæksɪdənt/",
+      "example": "He had an accident on his way to work.",
+      "exampleTranslation": "Anh ấy gặp tai nạn trên đường đi làm."
+    },
+    {
+      "term": "adventure",
+      "partOfSpeech": "n",
+      "meaning": "cuộc phiêu lưu",
+      "ipaUk": "/ədˈventʃə(r)/",
+      "ipaUs": "/ədˈventʃər/",
+      "example": "They went on an adventure to explore the jungle.",
+      "exampleTranslation": "Họ đã tham gia một cuộc phiêu lưu để khám phá khu rừng."
+    },
+    {
+      "term": "airline",
+      "partOfSpeech": "n",
+      "meaning": "hãng hàng không",
+      "ipaUk": "/ˈeəlaɪn/",
+      "ipaUs": "/ˈerlaɪn/",
+      "example": "Which airline did you fly with?",
+      "exampleTranslation": "Bạn đã bay với hãng hàng không nào?"
+    },
+    {
+      "term": "bridge",
+      "partOfSpeech": "n",
+      "meaning": "cây cầu",
+      "ipaUk": "/brɪdʒ/",
+      "ipaUs": "/brɪdʒ/",
+      "example": "We walked across the bridge to the other side.",
+      "exampleTranslation": "Chúng tôi đi bộ qua cầu sang phía bên kia."
+    },
+    {
+      "term": "camp",
+      "partOfSpeech": "n",
+      "meaning": "trại",
+      "ipaUk": "/kæmp/",
+      "ipaUs": "/kæmp/",
+      "example": "We set up a camp near the lake.",
+      "exampleTranslation": "Chúng tôi dựng trại gần hồ."
+    },
+    {
+      "term": "camping",
+      "partOfSpeech": "n",
+      "meaning": "cắm trại",
+      "ipaUk": "/ˈkæmpɪŋ/",
+      "ipaUs": "/ˈkæmpɪŋ/",
+      "example": "We went camping in the mountains.",
+      "exampleTranslation": "Chúng tôi đã đi cắm trại trên núi."
+    },
+    {
+      "term": "castle",
+      "partOfSpeech": "n",
+      "meaning": "lâu đài",
+      "ipaUk": "/ˈkɑːsl/",
+      "ipaUs": "/ˈkæsl/",
+      "example": "The castle stands on a hill.",
+      "exampleTranslation": "Lâu đài nằm trên một ngọn đồi."
+    },
+    {
+      "term": "cross",
+      "partOfSpeech": "v",
+      "meaning": "băng qua",
+      "ipaUk": "/krɒs/",
+      "ipaUs": "/krɔːs/",
+      "example": "We crossed the street carefully.",
+      "exampleTranslation": "Chúng tôi băng qua đường một cách cẩn thận."
+    },
+    {
+      "term": "direct",
+      "partOfSpeech": "adj",
+      "meaning": "thẳng, trực tiếp",
+      "ipaUk": "/dəˈrekt/",
+      "ipaUs": "/dəˈrekt/",
+      "example": "We took a direct flight to Paris.",
+      "exampleTranslation": "Chúng tôi đã đi chuyến bay trực tiếp đến Paris."
+    },
+    {
+      "term": "direction",
+      "partOfSpeech": "n",
+      "meaning": "hướng",
+      "ipaUk": "/dəˈrekʃn/",
+      "ipaUs": "/dəˈrekʃn/",
+      "example": "Which direction is the station?",
+      "exampleTranslation": "Nhà ga ở hướng nào?"
+    },
+    {
+      "term": "driving",
+      "partOfSpeech": "n",
+      "meaning": "việc lái xe",
+      "ipaUk": "/ˈdraɪvɪŋ/",
+      "ipaUs": "/ˈdraɪvɪŋ/",
+      "example": "Driving in heavy traffic can be stressful.",
+      "exampleTranslation": "Việc lái xe trong giao thông đông đúc có thể gây căng thẳng."
+    },
+    {
+      "term": "foreign",
+      "partOfSpeech": "adj",
+      "meaning": "nước ngoài",
+      "ipaUk": "/ˈfɒrən/",
+      "ipaUs": "/ˈfɔːrən/",
+      "example": "She speaks two foreign languages.",
+      "exampleTranslation": "Cô ấy nói hai ngoại ngữ."
+    },
+    {
+      "term": "guide",
+      "partOfSpeech": "n",
+      "meaning": "hướng dẫn viên",
+      "ipaUk": "/ɡaɪd/",
+      "ipaUs": "/ɡaɪd/",
+      "example": "The tour guide showed us the ancient ruins.",
+      "exampleTranslation": "Hướng dẫn viên du lịch đã chỉ cho chúng tôi những tàn tích cổ."
+    },
+    {
+      "term": "lorry",
+      "partOfSpeech": "n",
+      "meaning": "xe tải",
+      "ipaUk": "/ˈlɒri/",
+      "ipaUs": "/ˈlɔːri/",
+      "example": "The lorry delivered fresh vegetables to the market.",
+      "exampleTranslation": "Chiếc xe tải đã giao rau tươi đến chợ."
+    },
+    {
+      "term": "lost",
+      "partOfSpeech": "adj",
+      "meaning": "lạc đường",
+      "ipaUk": "/lɒst/",
+      "ipaUs": "/lɔːst/",
+      "example": "The lost child was crying for his mother.",
+      "exampleTranslation": "Đứa trẻ bị lạc đang khóc đòi mẹ."
+    },
+    {
+      "term": "motorcycle",
+      "partOfSpeech": "n",
+      "meaning": "xe máy",
+      "ipaUk": "/ˈməʊtəsaɪkl/",
+      "ipaUs": "/ˈmoʊtərsaɪkl/",
+      "example": "He rides his motorcycle to work every day.",
+      "exampleTranslation": "Anh ấy đi xe máy đến nơi làm việc mỗi ngày."
+    },
+    {
+      "term": "pack",
+      "partOfSpeech": "v",
+      "meaning": "đóng gói, thu dọn",
+      "ipaUk": "/pæk/",
+      "ipaUs": "/pæk/",
+      "example": "I need to pack my suitcase for the trip.",
+      "exampleTranslation": "Tôi cần thu dọn va li cho chuyến đi."
+    },
+    {
+      "term": "parking",
+      "partOfSpeech": "n",
+      "meaning": "sự đỗ xe",
+      "ipaUk": "/ˈpɑːkɪŋ/",
+      "ipaUs": "/ˈpɑːrkɪŋ/",
+      "example": "Parking is free on Sundays.",
+      "exampleTranslation": "Đỗ xe miễn phí vào Chủ nhật."
+    },
+    {
+      "term": "passenger",
+      "partOfSpeech": "n",
+      "meaning": "hành khách",
+      "ipaUk": "/ˈpæsɪndʒə(r)/",
+      "ipaUs": "/ˈpæsɪndʒər/",
+      "example": "The passenger got on the bus.",
+      "exampleTranslation": "Hành khách đã lên xe buýt."
+    },
+    {
+      "term": "petrol",
+      "partOfSpeech": "n",
+      "meaning": "xăng",
+      "ipaUk": "/ˈpetrəl/",
+      "ipaUs": "/ˈpetrəl/",
+      "example": "The car needs petrol.",
+      "exampleTranslation": "Chiếc xe cần xăng."
+    },
+    {
+      "term": "pilot",
+      "partOfSpeech": "n",
+      "meaning": "phi công",
+      "ipaUk": "/ˈpaɪlət/",
+      "ipaUs": "/ˈpaɪlət/",
+      "example": "The pilot landed the plane safely.",
+      "exampleTranslation": "Phi công đã hạ cánh máy bay an toàn."
+    },
+    {
+      "term": "platform",
+      "partOfSpeech": "n",
+      "meaning": "sân ga",
+      "ipaUk": "/ˈplætfɔːm/",
+      "ipaUs": "/ˈplætfɔːrm/",
+      "example": "The train for London will depart from platform 3.",
+      "exampleTranslation": "Tàu đi London sẽ khởi hành từ sân ga số 3."
+    },
+    {
+      "term": "railway",
+      "partOfSpeech": "n",
+      "meaning": "đường sắt",
+      "ipaUk": "/ˈreɪlweɪ/",
+      "ipaUs": "/ˈreɪlweɪ/",
+      "example": "The railway connects the two cities.",
+      "exampleTranslation": "Đường sắt kết nối hai thành phố."
+    },
+    {
+      "term": "sail",
+      "partOfSpeech": "v",
+      "meaning": "đi thuyền",
+      "ipaUk": "/seɪl/",
+      "ipaUs": "/seɪl/",
+      "example": "They sailed across the ocean.",
+      "exampleTranslation": "Họ đã đi thuyền qua đại dương."
+    },
+    {
+      "term": "ship",
+      "partOfSpeech": "n",
+      "meaning": "tàu thuỷ",
+      "ipaUk": "/ʃɪp/",
+      "ipaUs": "/ʃɪp/",
+      "example": "The ship sailed across the ocean.",
+      "exampleTranslation": "Con tàu đã đi qua đại dương."
+    },
+    {
+      "term": "tour",
+      "partOfSpeech": "n",
+      "meaning": "chuyến du lịch (qua nhiều nơi)",
+      "ipaUk": "/tʊə(r)/",
+      "ipaUs": "/tʊr/",
+      "example": "Last summer we went on a tour of Italy, visiting Rome, Florence and Venice.",
+      "exampleTranslation": "Mùa hè năm ngoái chúng tôi đi du lịch một vòng nước Ý, ghé thăm Rome, Florence và Venice."
+    },
+    {
+      "term": "tourism",
+      "partOfSpeech": "n",
+      "meaning": "du lịch",
+      "ipaUk": "/ˈtʊərɪzəm/",
+      "ipaUs": "/ˈtʊrɪzəm/",
+      "example": "Tourism is important for the local economy.",
+      "exampleTranslation": "Du lịch rất quan trọng đối với nền kinh tế địa phương."
+    },
+    {
+      "term": "traveller",
+      "partOfSpeech": "n",
+      "meaning": "người đi du lịch",
+      "ipaUk": "/ˈtrævələ(r)/",
+      "ipaUs": "/ˈtrævələr/",
+      "example": "The traveller checked into a hotel.",
+      "exampleTranslation": "Người đi du lịch nhận phòng khách sạn."
+    },
+    {
+      "term": "truck",
+      "partOfSpeech": "n",
+      "meaning": "xe tải",
+      "ipaUk": "/trʌk/",
+      "ipaUs": "/trʌk/",
+      "example": "The truck delivered the furniture.",
+      "exampleTranslation": "Chiếc xe tải đã giao đồ nội thất."
+    },
+    {
+      "term": "van",
+      "partOfSpeech": "n",
+      "meaning": "xe tải nhỏ",
+      "ipaUk": "/væn/",
+      "ipaUs": "/væn/",
+      "example": "They rented a van to move the furniture.",
+      "exampleTranslation": "Họ thuê một chiếc xe tải nhỏ để chuyển đồ đạc."
+    },
+    {
+      "term": "view",
+      "partOfSpeech": "n",
+      "meaning": "quang cảnh, tầm nhìn",
+      "ipaUk": "/vjuː/",
+      "ipaUs": "/vjuː/",
+      "example": "The view from the top of the hill is beautiful.",
+      "exampleTranslation": "Quang cảnh từ đỉnh đồi rất đẹp."
+    },
+    {
+      "term": "wheel",
+      "partOfSpeech": "n",
+      "meaning": "bánh xe",
+      "ipaUk": "/wiːl/",
+      "ipaUs": "/wiːl/",
+      "example": "The car has four wheels.",
+      "exampleTranslation": "Chiếc xe có bốn bánh xe."
+    }
+  ]
+}

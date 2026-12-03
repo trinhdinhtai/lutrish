@@ -1,0 +1,386 @@
+{
+  "slug": "toeic-a2-truyen-thong",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "truyen-thong",
+  "words": [
+    {
+      "term": "respond",
+      "partOfSpeech": "v",
+      "meaning": "trả lời",
+      "ipaUk": "/rɪˈspɒnd/",
+      "ipaUs": "/rɪˈspɑːnd/",
+      "example": "She didn't respond to my message.",
+      "exampleTranslation": "Cô ấy đã không trả lời tin nhắn của tôi."
+    },
+    {
+      "term": "source",
+      "partOfSpeech": "n",
+      "meaning": "nguồn",
+      "ipaUk": "/sɔːs/",
+      "ipaUs": "/sɔːrs/",
+      "example": "The internet is a good source of information.",
+      "exampleTranslation": "Internet là một nguồn thông tin tốt."
+    },
+    {
+      "term": "comment",
+      "partOfSpeech": "n",
+      "meaning": "lời bình luận",
+      "ipaUk": "/ˈkɒment/",
+      "ipaUs": "/ˈkɑːment/",
+      "example": "She made a nice comment about my dress.",
+      "exampleTranslation": "Cô ấy đã đưa ra một lời khen về chiếc váy của tôi."
+    },
+    {
+      "term": "publish",
+      "partOfSpeech": "v",
+      "meaning": "xuất bản",
+      "ipaUk": "/ˈpʌblɪʃ/",
+      "ipaUs": "/ˈpʌblɪʃ/",
+      "example": "They publish a new magazine every month.",
+      "exampleTranslation": "Họ xuất bản một tạp chí mới mỗi tháng."
+    },
+    {
+      "term": "communicate",
+      "partOfSpeech": "v",
+      "meaning": "giao tiếp",
+      "ipaUk": "/kəˈmjuːnɪkeɪt/",
+      "ipaUs": "/kəˈmjuːnɪkeɪt/",
+      "example": "We communicate with our friends by phone.",
+      "exampleTranslation": "Chúng tôi giao tiếp với bạn bè qua điện thoại."
+    },
+    {
+      "term": "image",
+      "partOfSpeech": "n",
+      "meaning": "hình ảnh",
+      "ipaUk": "/ˈɪmɪdʒ/",
+      "ipaUs": "/ˈɪmɪdʒ/",
+      "example": "The website has many images of the old city.",
+      "exampleTranslation": "Trang web có nhiều hình ảnh về khu phố cổ."
+    },
+    {
+      "term": "symbol",
+      "partOfSpeech": "n",
+      "meaning": "biểu tượng",
+      "ipaUk": "/ˈsɪmbl/",
+      "ipaUs": "/ˈsɪmbl/",
+      "example": "The heart is a symbol of love.",
+      "exampleTranslation": "Trái tim là biểu tượng của tình yêu."
+    },
+    {
+      "term": "media",
+      "partOfSpeech": "n",
+      "meaning": "truyền thông",
+      "ipaUk": "/ˈmiːdiə/",
+      "ipaUs": "/ˈmiːdiə/",
+      "example": "The media plays a crucial role in shaping public opinion.",
+      "exampleTranslation": "Truyền thông đóng vai trò quan trọng trong việc định hình dư luận."
+    },
+    {
+      "term": "audience",
+      "partOfSpeech": "n",
+      "meaning": "khán giả",
+      "ipaUk": "/ˈɔːdiəns/",
+      "ipaUs": "/ˈɔːdiəns/",
+      "example": "The audience clapped loudly after the performance.",
+      "exampleTranslation": "Khán giả vỗ tay lớn sau buổi biểu diễn."
+    },
+    {
+      "term": "chat",
+      "partOfSpeech": "v",
+      "meaning": "trò chuyện",
+      "ipaUk": "/tʃæt/",
+      "ipaUs": "/tʃæt/",
+      "example": "We chatted about our weekend plans.",
+      "exampleTranslation": "Chúng tôi trò chuyện về kế hoạch cuối tuần của mình."
+    },
+    {
+      "term": "column",
+      "partOfSpeech": "n",
+      "meaning": "cột",
+      "ipaUk": "/ˈkɒləm/",
+      "ipaUs": "/ˈkɑːləm/",
+      "example": "The ancient temple has tall marble columns.",
+      "exampleTranslation": "Ngôi đền cổ có những cột đá cẩm thạch cao."
+    },
+    {
+      "term": "diary",
+      "partOfSpeech": "n",
+      "meaning": "nhật ký",
+      "ipaUk": "/ˈdaɪəri/",
+      "ipaUs": "/ˈdaɪəri/",
+      "example": "I write in my diary every night before bed.",
+      "exampleTranslation": "Tôi viết nhật ký mỗi tối trước khi đi ngủ."
+    },
+    {
+      "term": "discussion",
+      "partOfSpeech": "n",
+      "meaning": "cuộc thảo luận",
+      "ipaUk": "/dɪˈskʌʃn/",
+      "ipaUs": "/dɪˈskʌʃn/",
+      "example": "We had a discussion about the new project.",
+      "exampleTranslation": "Chúng tôi đã có một cuộc thảo luận về dự án mới."
+    },
+    {
+      "term": "explanation",
+      "partOfSpeech": "n",
+      "meaning": "lời giải thích",
+      "ipaUk": "/ˌekspləˈneɪʃn/",
+      "ipaUs": "/ˌekspləˈneɪʃn/",
+      "example": "The teacher gave a clear explanation of the lesson.",
+      "exampleTranslation": "Giáo viên đã đưa ra một lời giải thích rõ ràng về bài học."
+    },
+    {
+      "term": "express",
+      "partOfSpeech": "v",
+      "meaning": "bày tỏ, thể hiện",
+      "ipaUk": "/ɪkˈspres/",
+      "ipaUs": "/ɪkˈspres/",
+      "example": "She expressed her thanks for the gift.",
+      "exampleTranslation": "Cô ấy bày tỏ lời cảm ơn vì món quà."
+    },
+    {
+      "term": "expression",
+      "partOfSpeech": "n",
+      "meaning": "cụm từ, cách diễn đạt",
+      "ipaUk": "/ɪkˈspreʃn/",
+      "ipaUs": "/ɪkˈspreʃn/",
+      "example": "The expression 'break a leg' means good luck.",
+      "exampleTranslation": "Cụm từ 'break a leg' có nghĩa là chúc may mắn."
+    },
+    {
+      "term": "greet",
+      "partOfSpeech": "v",
+      "meaning": "chào hỏi",
+      "ipaUk": "/ɡriːt/",
+      "ipaUs": "/ɡriːt/",
+      "example": "She greeted me with a smile.",
+      "exampleTranslation": "Cô ấy chào tôi bằng một nụ cười."
+    },
+    {
+      "term": "informal",
+      "partOfSpeech": "adj",
+      "meaning": "không trang trọng",
+      "ipaUk": "/ɪnˈfɔːml/",
+      "ipaUs": "/ɪnˈfɔːrml/",
+      "example": "We had an informal meeting at a café.",
+      "exampleTranslation": "Chúng tôi đã có một cuộc họp không trang trọng ở quán cà phê."
+    },
+    {
+      "term": "introduction",
+      "partOfSpeech": "n",
+      "meaning": "phần giới thiệu, lời mở đầu",
+      "ipaUk": "/ˌɪntrəˈdʌkʃn/",
+      "ipaUs": "/ˌɪntrəˈdʌkʃn/",
+      "example": "The introduction of the book gives a summary of the chapters.",
+      "exampleTranslation": "Phần giới thiệu của cuốn sách tóm tắt các chương."
+    },
+    {
+      "term": "invitation",
+      "partOfSpeech": "n",
+      "meaning": "lời mời",
+      "ipaUk": "/ˌɪnvɪˈteɪʃn/",
+      "ipaUs": "/ˌɪnvɪˈteɪʃn/",
+      "example": "I received an invitation to her birthday party.",
+      "exampleTranslation": "Tôi nhận được lời mời đến bữa tiệc sinh nhật của cô ấy."
+    },
+    {
+      "term": "invite",
+      "partOfSpeech": "v",
+      "meaning": "mời",
+      "ipaUk": "/ɪnˈvaɪt/",
+      "ipaUs": "/ɪnˈvaɪt/",
+      "example": "She invited her friends to the party.",
+      "exampleTranslation": "Cô ấy mời bạn bè đến bữa tiệc."
+    },
+    {
+      "term": "journalist",
+      "partOfSpeech": "n",
+      "meaning": "nhà báo",
+      "ipaUk": "/ˈdʒɜːnəlɪst/",
+      "ipaUs": "/ˈdʒɜːrnəlɪst/",
+      "example": "The journalist wrote an article about the event.",
+      "exampleTranslation": "Nhà báo đã viết một bài báo về sự kiện."
+    },
+    {
+      "term": "listener",
+      "partOfSpeech": "n",
+      "meaning": "người nghe",
+      "ipaUk": "/ˈlɪsənə(r)/",
+      "ipaUs": "/ˈlɪsənər/",
+      "example": "The radio show has many listeners.",
+      "exampleTranslation": "Chương trình radio có nhiều người nghe."
+    },
+    {
+      "term": "mail",
+      "partOfSpeech": "n",
+      "meaning": "thư từ",
+      "ipaUk": "/meɪl/",
+      "ipaUs": "/meɪl/",
+      "example": "I received a lot of mail today.",
+      "exampleTranslation": "Hôm nay tôi nhận được nhiều thư từ."
+    },
+    {
+      "term": "mention",
+      "partOfSpeech": "v",
+      "meaning": "đề cập, nhắc đến",
+      "ipaUk": "/ˈmenʃn/",
+      "ipaUs": "/ˈmenʃn/",
+      "example": "She mentioned your name in the meeting.",
+      "exampleTranslation": "Cô ấy đã nhắc đến tên bạn trong cuộc họp."
+    },
+    {
+      "term": "poster",
+      "partOfSpeech": "n",
+      "meaning": "áp phích",
+      "ipaUk": "/ˈpəʊstə(r)/",
+      "ipaUs": "/ˈpoʊstər/",
+      "example": "She has a poster of her favourite singer on the wall.",
+      "exampleTranslation": "Cô ấy có một tấm áp phích của ca sĩ yêu thích trên tường."
+    },
+    {
+      "term": "promise",
+      "partOfSpeech": "n",
+      "meaning": "lời hứa",
+      "ipaUk": "/ˈprɒmɪs/",
+      "ipaUs": "/ˈprɑːmɪs/",
+      "example": "He made a promise to help me with my homework.",
+      "exampleTranslation": "Anh ấy đã hứa sẽ giúp tôi làm bài tập về nhà."
+    },
+    {
+      "term": "pronounce",
+      "partOfSpeech": "v",
+      "meaning": "phát âm",
+      "ipaUk": "/prəˈnaʊns/",
+      "ipaUs": "/prəˈnaʊns/",
+      "example": "How do you pronounce this word?",
+      "exampleTranslation": "Bạn phát âm từ này như thế nào?"
+    },
+    {
+      "term": "recording",
+      "partOfSpeech": "n",
+      "meaning": "sự ghi âm, bản ghi",
+      "ipaUk": "/rɪˈkɔːdɪŋ/",
+      "ipaUs": "/rɪˈkɔːrdɪŋ/",
+      "example": "The recording of the concert is now available online.",
+      "exampleTranslation": "Bản ghi âm buổi hoà nhạc hiện có sẵn trực tuyến."
+    },
+    {
+      "term": "refer",
+      "partOfSpeech": "v",
+      "meaning": "tham khảo, xem (để lấy thông tin)",
+      "ipaUk": "/rɪˈfɜː(r)/",
+      "ipaUs": "/rɪˈfɜːr/",
+      "example": "She often refers to her notes during the meeting.",
+      "exampleTranslation": "Cô ấy thường tham khảo ghi chú của mình trong cuộc họp."
+    },
+    {
+      "term": "reply",
+      "partOfSpeech": "v",
+      "meaning": "trả lời",
+      "ipaUk": "/rɪˈplaɪ/",
+      "ipaUs": "/rɪˈplaɪ/",
+      "example": "She replied to my email quickly.",
+      "exampleTranslation": "Cô ấy trả lời email của tôi nhanh chóng."
+    },
+    {
+      "term": "reporter",
+      "partOfSpeech": "n",
+      "meaning": "phóng viên",
+      "ipaUk": "/rɪˈpɔːtə(r)/",
+      "ipaUs": "/rɪˈpɔːrtər/",
+      "example": "The reporter asked many questions.",
+      "exampleTranslation": "Phóng viên đã hỏi nhiều câu hỏi."
+    },
+    {
+      "term": "request",
+      "partOfSpeech": "n",
+      "meaning": "yêu cầu",
+      "ipaUk": "/rɪˈkwest/",
+      "ipaUs": "/rɪˈkwest/",
+      "example": "They made a request for more time.",
+      "exampleTranslation": "Họ đã đề nghị được thêm thời gian."
+    },
+    {
+      "term": "response",
+      "partOfSpeech": "n",
+      "meaning": "câu trả lời",
+      "ipaUk": "/rɪˈspɒns/",
+      "ipaUs": "/rɪˈspɑːns/",
+      "example": "I'm waiting for a response from the company.",
+      "exampleTranslation": "Tôi đang chờ câu trả lời từ công ty."
+    },
+    {
+      "term": "review",
+      "partOfSpeech": "n",
+      "meaning": "bài đánh giá",
+      "ipaUk": "/rɪˈvjuː/",
+      "ipaUs": "/rɪˈvjuː/",
+      "example": "The film got a great review in the newspaper.",
+      "exampleTranslation": "Bộ phim nhận được bài đánh giá tuyệt vời trên báo."
+    },
+    {
+      "term": "shout",
+      "partOfSpeech": "v",
+      "meaning": "hét lên",
+      "ipaUk": "/ʃaʊt/",
+      "ipaUs": "/ʃaʊt/",
+      "example": "He shouted for help.",
+      "exampleTranslation": "Anh ấy đã hét lên cầu cứu."
+    },
+    {
+      "term": "speaker",
+      "partOfSpeech": "n",
+      "meaning": "diễn giả, người phát biểu",
+      "ipaUk": "/ˈspiːkə(r)/",
+      "ipaUs": "/ˈspiːkər/",
+      "example": "The speaker at the conference was very interesting.",
+      "exampleTranslation": "Diễn giả tại hội nghị rất thú vị."
+    },
+    {
+      "term": "speech",
+      "partOfSpeech": "n",
+      "meaning": "bài phát biểu, bài diễn văn",
+      "ipaUk": "/spiːtʃ/",
+      "ipaUs": "/spiːtʃ/",
+      "example": "The president gave a speech on television.",
+      "exampleTranslation": "Tổng thống đã có bài phát biểu trên truyền hình."
+    },
+    {
+      "term": "stamp",
+      "partOfSpeech": "n",
+      "meaning": "tem",
+      "ipaUk": "/stæmp/",
+      "ipaUs": "/stæmp/",
+      "example": "I need a stamp for this letter.",
+      "exampleTranslation": "Tôi cần một con tem cho lá thư này."
+    },
+    {
+      "term": "suggest",
+      "partOfSpeech": "v",
+      "meaning": "gợi ý, đề nghị",
+      "ipaUk": "/səˈdʒest/",
+      "ipaUs": "/səˈdʒest/",
+      "example": "I suggest we go to the park.",
+      "exampleTranslation": "Tôi đề nghị chúng ta đi công viên."
+    },
+    {
+      "term": "suggestion",
+      "partOfSpeech": "n",
+      "meaning": "lời gợi ý, đề nghị",
+      "ipaUk": "/səˈdʒestʃən/",
+      "ipaUs": "/səˈdʒestʃən/",
+      "example": "She made a suggestion for improving the process.",
+      "exampleTranslation": "Cô ấy đưa ra một gợi ý để cải thiện quy trình."
+    },
+    {
+      "term": "voice",
+      "partOfSpeech": "n",
+      "meaning": "giọng nói",
+      "ipaUk": "/vɔɪs/",
+      "ipaUs": "/vɔɪs/",
+      "example": "She has a beautiful voice.",
+      "exampleTranslation": "Cô ấy có một giọng nói hay."
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "toeic-a2-an-uong",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "an-uong",
+  "words": [
+    {
+      "term": "bar",
+      "partOfSpeech": "n",
+      "meaning": "quán rượu",
+      "ipaUk": "/bɑː(r)/",
+      "ipaUs": "/bɑːr/",
+      "example": "We met at a bar after work.",
+      "exampleTranslation": "Chúng tôi gặp nhau ở một quán rượu sau giờ làm."
+    },
+    {
+      "term": "bean",
+      "partOfSpeech": "n",
+      "meaning": "hạt đậu",
+      "ipaUk": "/biːn/",
+      "ipaUs": "/biːn/",
+      "example": "I like to eat green beans with my dinner.",
+      "exampleTranslation": "Tôi thích ăn đậu que vào bữa tối."
+    },
+    {
+      "term": "beef",
+      "partOfSpeech": "n",
+      "meaning": "thịt bò",
+      "ipaUk": "/biːf/",
+      "ipaUs": "/biːf/",
+      "example": "We had beef for dinner last night.",
+      "exampleTranslation": "Tối qua chúng tôi đã ăn thịt bò."
+    },
+    {
+      "term": "biscuit",
+      "partOfSpeech": "n",
+      "meaning": "bánh quy",
+      "ipaUk": "/ˈbɪskɪt/",
+      "ipaUs": "/ˈbɪskɪt/",
+      "example": "I ate a biscuit with my tea.",
+      "exampleTranslation": "Tôi đã ăn một chiếc bánh quy với trà."
+    },
+    {
+      "term": "boil",
+      "partOfSpeech": "v",
+      "meaning": "sôi",
+      "ipaUk": "/bɔɪl/",
+      "ipaUs": "/bɔɪl/",
+      "example": "The water is boiling.",
+      "exampleTranslation": "Nước đang sôi."
+    },
+    {
+      "term": "chef",
+      "partOfSpeech": "n",
+      "meaning": "đầu bếp",
+      "ipaUk": "/ʃef/",
+      "ipaUs": "/ʃef/",
+      "example": "The chef prepared a delicious meal for the guests.",
+      "exampleTranslation": "Đầu bếp đã chuẩn bị một bữa ăn ngon cho khách."
+    },
+    {
+      "term": "chip",
+      "partOfSpeech": "n",
+      "meaning": "khoai tây chiên",
+      "ipaUk": "/tʃɪp/",
+      "ipaUs": "/tʃɪp/",
+      "example": "I'd like a portion of chips with my fish.",
+      "exampleTranslation": "Tôi muốn một phần khoai tây chiên với cá."
+    },
+    {
+      "term": "cooker",
+      "partOfSpeech": "n",
+      "meaning": "bếp nấu",
+      "ipaUk": "/ˈkʊkə(r)/",
+      "ipaUs": "/ˈkʊkər/",
+      "example": "We bought a new electric cooker for the kitchen.",
+      "exampleTranslation": "Chúng tôi đã mua một cái bếp điện mới cho nhà bếp."
+    },
+    {
+      "term": "farming",
+      "partOfSpeech": "n",
+      "meaning": "nghề nông",
+      "ipaUk": "/ˈfɑːmɪŋ/",
+      "ipaUs": "/ˈfɑːrmɪŋ/",
+      "example": "Farming is hard work.",
+      "exampleTranslation": "Nghề nông là công việc vất vả."
+    },
+    {
+      "term": "feed",
+      "partOfSpeech": "v",
+      "meaning": "cho ăn",
+      "ipaUk": "/fiːd/",
+      "ipaUs": "/fiːd/",
+      "example": "I feed my cat every morning.",
+      "exampleTranslation": "Tôi cho mèo ăn mỗi sáng."
+    },
+    {
+      "term": "fork",
+      "partOfSpeech": "n",
+      "meaning": "cái nĩa",
+      "ipaUk": "/fɔːk/",
+      "ipaUs": "/fɔːrk/",
+      "example": "Please use a fork to eat your salad.",
+      "exampleTranslation": "Làm ơn dùng nĩa để ăn salad."
+    },
+    {
+      "term": "fresh",
+      "partOfSpeech": "adj",
+      "meaning": "tươi mới",
+      "ipaUk": "/freʃ/",
+      "ipaUs": "/freʃ/",
+      "example": "I bought some fresh bread from the bakery.",
+      "exampleTranslation": "Tôi đã mua một ít bánh mì tươi từ tiệm bánh."
+    },
+    {
+      "term": "jam",
+      "partOfSpeech": "n",
+      "meaning": "mứt",
+      "ipaUk": "/dʒæm/",
+      "ipaUs": "/dʒæm/",
+      "example": "I like to spread jam on my toast for breakfast.",
+      "exampleTranslation": "Tôi thích phết mứt lên bánh mì nướng vào bữa sáng."
+    },
+    {
+      "term": "lemon",
+      "partOfSpeech": "n",
+      "meaning": "quả chanh vàng",
+      "ipaUk": "/ˈlemən/",
+      "ipaUs": "/ˈlemən/",
+      "example": "She added a slice of lemon to her tea.",
+      "exampleTranslation": "Cô ấy thêm một lát chanh vào trà."
+    },
+    {
+      "term": "nut",
+      "partOfSpeech": "n",
+      "meaning": "hạt, quả hạch",
+      "ipaUk": "/nʌt/",
+      "ipaUs": "/nʌt/",
+      "example": "I eat a handful of nuts every day.",
+      "exampleTranslation": "Mỗi ngày tôi ăn một nắm hạt."
+    },
+    {
+      "term": "oil",
+      "partOfSpeech": "n",
+      "meaning": "dầu",
+      "ipaUk": "/ɔɪl/",
+      "ipaUs": "/ɔɪl/",
+      "example": "We cook with vegetable oil.",
+      "exampleTranslation": "Chúng tôi nấu ăn bằng dầu thực vật."
+    },
+    {
+      "term": "oven",
+      "partOfSpeech": "n",
+      "meaning": "lò nướng",
+      "ipaUk": "/ˈʌvn/",
+      "ipaUs": "/ˈʌvn/",
+      "example": "She baked a cake in the oven.",
+      "exampleTranslation": "Cô ấy đã nướng một chiếc bánh trong lò nướng."
+    },
+    {
+      "term": "plate",
+      "partOfSpeech": "n",
+      "meaning": "đĩa",
+      "ipaUk": "/pleɪt/",
+      "ipaUs": "/pleɪt/",
+      "example": "She put the sandwich on a plate.",
+      "exampleTranslation": "Cô ấy đặt bánh sandwich lên một chiếc đĩa."
+    },
+    {
+      "term": "pub",
+      "partOfSpeech": "n",
+      "meaning": "quán rượu",
+      "ipaUk": "/pʌb/",
+      "ipaUs": "/pʌb/",
+      "example": "They went to the pub for a drink.",
+      "exampleTranslation": "Họ đã đến quán rượu để uống một ly."
+    },
+    {
+      "term": "recipe",
+      "partOfSpeech": "n",
+      "meaning": "công thức",
+      "ipaUk": "/ˈresəpi/",
+      "ipaUs": "/ˈresəpi/",
+      "example": "I followed a simple recipe to make a cake.",
+      "exampleTranslation": "Tôi đã làm theo một công thức đơn giản để làm bánh."
+    },
+    {
+      "term": "sauce",
+      "partOfSpeech": "n",
+      "meaning": "nước sốt",
+      "ipaUk": "/sɔːs/",
+      "ipaUs": "/sɔːs/",
+      "example": "I like pasta with tomato sauce.",
+      "exampleTranslation": "Tôi thích mì ống với nước sốt cà chua."
+    },
+    {
+      "term": "serve",
+      "partOfSpeech": "v",
+      "meaning": "phục vụ",
+      "ipaUk": "/sɜːv/",
+      "ipaUs": "/sɜːrv/",
+      "example": "The waiter served the food quickly.",
+      "exampleTranslation": "Người phục vụ mang đồ ăn ra nhanh chóng."
+    },
+    {
+      "term": "spoon",
+      "partOfSpeech": "n",
+      "meaning": "cái thìa",
+      "ipaUk": "/spuːn/",
+      "ipaUs": "/spuːn/",
+      "example": "Please put a spoon next to the plate.",
+      "exampleTranslation": "Làm ơn đặt một cái thìa bên cạnh đĩa."
+    },
+    {
+      "term": "sweet",
+      "partOfSpeech": "adj",
+      "meaning": "ngọt",
+      "ipaUk": "/swiːt/",
+      "ipaUs": "/swiːt/",
+      "example": "This cake is very sweet.",
+      "exampleTranslation": "Cái bánh này rất ngọt."
+    },
+    {
+      "term": "taste",
+      "partOfSpeech": "n",
+      "meaning": "vị",
+      "ipaUk": "/teɪst/",
+      "ipaUs": "/teɪst/",
+      "example": "The soup has a salty taste.",
+      "exampleTranslation": "Món súp có vị mặn."
+    }
+  ]
+}
