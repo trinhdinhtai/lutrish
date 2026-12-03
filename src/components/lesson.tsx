@@ -199,12 +199,20 @@ export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPl
   );
 }
 
-/** The meaning and example of the Word, as the back of its Card shows them. */
-export function WordBack({ word }: { word: LibraryWord }) {
+/**
+ * The meaning and example of the Word, as the back of its Card shows them.
+ * On a tinted background (`tinted`) the example sits in a white box.
+ */
+export function WordBack({ word, tinted = false }: { word: LibraryWord; tinted?: boolean }) {
   return (
     <div className="flex w-full flex-col items-center gap-4">
       <p className="text-2xl font-semibold text-balance sm:text-3xl">{word.meaning}</p>
-      <div className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left">
+      <div
+        className={cn(
+          "w-full rounded-2xl px-4 py-3 text-left",
+          tinted ? "bg-card ring-1 ring-foreground/5" : "bg-muted/60",
+        )}
+      >
         <p lang="en" className="font-medium">
           <WordExample word={word} />
         </p>

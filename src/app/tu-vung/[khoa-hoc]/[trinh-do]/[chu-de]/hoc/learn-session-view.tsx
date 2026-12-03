@@ -262,9 +262,18 @@ export function LearnSessionView({
         </Alert>
       )}
 
-      <section aria-live="polite" aria-label="Từ cần phân loại" className={cn(card, "flex-1")}>
-        <WordFace word={word} autoPlay />
-        <WordBack word={word} />
+      {/* Two halves, like the two sides of a card: the Word, then what it means. */}
+      <section
+        aria-live="polite"
+        aria-label="Từ cần phân loại"
+        className={cn(card, "flex-1 gap-0 overflow-hidden p-0 sm:p-0")}
+      >
+        <div className="flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
+          <WordFace word={word} autoPlay />
+        </div>
+        <div className="flex w-full flex-1 flex-col items-center justify-center border-t bg-muted/40 px-5 py-8 sm:px-8">
+          <WordBack word={word} tinted />
+        </div>
       </section>
 
       {!canPick && (
