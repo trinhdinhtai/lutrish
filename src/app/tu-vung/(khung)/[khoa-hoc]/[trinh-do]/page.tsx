@@ -26,7 +26,7 @@ import {
 } from "@/app/tu-vung-labels";
 import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
 import { TOPIC_ICONS } from "../../topic-icons";
-import { TopicsSkeleton } from "@/components/loading";
+import { TOPIC_GRID, TopicsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]">;
 
@@ -122,9 +122,7 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           </div>
         </div>
       </header>
-      {/* Columns follow the room beside the sidebar, not the window, so a card stays wide enough for its title. */}
-      {/* Rows sit apart enough for the Đang học badge on a card's top edge. */}
-      <ul className="grid grid-cols-1 gap-x-3 gap-y-5 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4">
+      <ul className={TOPIC_GRID}>
         {decks.map((deck) => (
           <li key={deck.slug}>
             <TopicCard

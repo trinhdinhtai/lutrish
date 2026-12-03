@@ -29,6 +29,14 @@ function HeadingSkeleton() {
 
 const GRID = "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4";
 
+/**
+ * A level's topics: columns follow the room beside the sidebar (an
+ * `@container` above), and rows sit apart enough for the Đang học badge
+ * on a card's top edge. Shared with the page, so loading lays out alike.
+ */
+export const TOPIC_GRID =
+  "grid grid-cols-1 gap-x-3 gap-y-5 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4";
+
 /** Any page: a heading and a list. */
 export function PageSkeleton() {
   return (
@@ -75,11 +83,18 @@ export function BandsSkeleton() {
 export function TopicsSkeleton() {
   return (
     <Loading>
+      {/* The level's header: breadcrumb, then the ring beside the title and figures. */}
       <div className="flex flex-col gap-4">
-        <HeadingSkeleton />
-        <Skeleton className="h-2 w-full max-w-md" />
+        <Skeleton className="h-5 w-36" />
+        <div className="flex items-center gap-4">
+          <Skeleton className="size-18 shrink-0 rounded-full" />
+          <div className="flex flex-1 flex-col gap-2">
+            <Skeleton className="h-8 w-56 max-w-full" />
+            <Skeleton className="h-12 w-64 max-w-full" />
+          </div>
+        </div>
       </div>
-      <div className={GRID}>
+      <div className={TOPIC_GRID}>
         {Array.from({ length: 8 }, (_, i) => (
           <div
             key={i}
