@@ -26,6 +26,7 @@ export const VOCABULARY_TOPICS = [
   { key: "hanh-dong", name: "Hành động chung" },
   { key: "tinh-chat", name: "Tính chất & Mô tả" },
   { key: "khai-niem", name: "Khái niệm chung" },
+  { key: "khac", name: "Chủ đề khác" },
 ] as const;
 
 export type VocabularyTopic = (typeof VOCABULARY_TOPICS)[number];

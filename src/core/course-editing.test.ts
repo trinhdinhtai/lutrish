@@ -185,7 +185,7 @@ describe("Operator editing Curated Decks", () => {
     await expect(operator.createDraftDeck("toefl", details)).rejects.toThrow(
       'No Course "toefl"',
     );
-    for (const topicKey of ["khac", "", passageTopic.id]) {
+    for (const topicKey of ["khong-co", "", passageTopic.id]) {
       await expect(
         operator.createDraftDeck("toeic", { ...details, topicKey }),
       ).rejects.toThrow(`No Vocabulary Topic "${topicKey}"`);
@@ -235,8 +235,8 @@ describe("Operator editing Curated Decks", () => {
       operator.editCuratedDeck(slug, { ...details, level: "6.0-6.5" }),
     ).rejects.toThrow(LevelNotOnScaleError);
     await expect(
-      operator.editCuratedDeck(slug, { ...details, topicKey: "khac" }),
-    ).rejects.toThrow('No Vocabulary Topic "khac"');
+      operator.editCuratedDeck(slug, { ...details, topicKey: "khong-co" }),
+    ).rejects.toThrow('No Vocabulary Topic "khong-co"');
     await expect(
       operator.editCuratedDeck(slug, { ...details, topicKey: "an-uong" }),
     ).rejects.toThrow(DeckTopicTakenError);
