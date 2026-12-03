@@ -19,6 +19,36 @@ export const DEEP_ROUNDS: readonly Round[] = ["intro", "choice", "reverse", "wri
 /** Nạp nhanh với Flashcard: Lật thẻ only. */
 export const QUICK_ROUNDS: readonly Round[] = ["flip"];
 
+/** The ways to run a lesson: the deep rounds, or Lật thẻ only (?mode=nhanh). */
+export type LessonMode = "sau" | "nhanh";
+
+/**
+ * Each way to run a lesson: its rounds, what it is called when learning new
+ * Words and when practicing learned ones (Luyện lại), and what it does.
+ */
+export const MODES: Record<
+  LessonMode,
+  { rounds: readonly Round[]; learnName: string; practiceName: string; detail: string }
+> = {
+  sau: {
+    rounds: DEEP_ROUNDS,
+    learnName: "Nạp sâu ghi nhớ",
+    practiceName: "Luyện lại kỹ",
+    detail: "Từng từ qua làm quen, quiz, quiz ngược và viết lại.",
+  },
+  nhanh: {
+    rounds: QUICK_ROUNDS,
+    learnName: "Nạp nhanh với Flashcard",
+    practiceName: "Luyện lại nhanh với Flashcard",
+    detail: "Chỉ lật thẻ và tự chấm, đi qua nhiều từ nhanh hơn.",
+  },
+};
+
+/** The `mode` search param as a LessonMode: deep unless it is "nhanh". */
+export function lessonMode(param: unknown): LessonMode {
+  return param === "nhanh" ? "nhanh" : "sau";
+}
+
 /** A lesson on some Words, as it runs in the browser. */
 export type Lesson = {
   wordIds: readonly string[];

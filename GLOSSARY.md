@@ -74,7 +74,7 @@ _Tránh_: Bỏ qua (tên cũ của Để sau, khi Word bị loại hẳn).
 
 ## Practice (Luyện lại)
 
-Luyện thêm các Word đã có Card trong một Word List. Practice không đổi lịch ôn của Card và không tính vào Studied Day.
+Luyện thêm các Word đã có Card trong một Word List, hoặc trong một Curated Deck đã học hết. Practice không đổi lịch ôn của Card và không tính vào Studied Day hay New Word Limit.
 
 _Tránh_: gọi Practice là ôn tập.
 
