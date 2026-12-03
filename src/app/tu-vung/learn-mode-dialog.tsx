@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useLayoutEffect, useState, type ReactNode } from "react";
-import { ChevronRight, GraduationCap, Zap } from "lucide-react";
+import { ChevronRight, GraduationCap, List, Zap } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
 import {
   Dialog,
   DialogContent,
@@ -29,12 +30,14 @@ const DESCRIPTIONS = {
 /**
  * A Curated Deck as something to click: it opens a dialog to choose how to
  * learn its new Words, Nạp sâu ghi nhớ or Nạp nhanh với Flashcard, or, once
- * every Word is learned, how to practice them (Luyện lại).
+ * every Word is learned, how to practice them (Luyện lại). With
+ * `listHref` it also leads to the Deck's list of Words.
  */
 export function LearnModeDialog({
   topicName,
   href,
   practice = false,
+  listHref,
   className,
   children,
 }: {
@@ -43,6 +46,8 @@ export function LearnModeDialog({
   href: string;
   /** Whether the Learner has learned every Word, so the Deck is practiced. */
   practice?: boolean;
+  /** The Deck's page listing its Words, when the dialog should lead there. */
+  listHref?: string;
   /** Classes of the clickable Deck. */
   className?: string;
   /** What the Deck shows before it is clicked. */
@@ -96,6 +101,15 @@ export function LearnModeDialog({
             </Link>
           </li>
         </ul>
+        {listHref && (
+          <Link
+            href={listHref}
+            className={buttonVariants({ variant: "link", className: "self-center" })}
+          >
+            <List aria-hidden />
+            Xem danh sách từ
+          </Link>
+        )}
       </DialogContent>
     </Dialog>
   );
