@@ -1,0 +1,548 @@
+{
+  "slug": "toeic-b2-suc-khoe",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "suc-khoe",
+  "words": [
+    {
+      "term": "recover",
+      "partOfSpeech": "v",
+      "meaning": "hồi phục, bình phục",
+      "ipaUk": "/rɪˈkʌvə(r)/",
+      "ipaUs": "/rɪˈkʌvər/",
+      "example": "She is recovering from a bad cold.",
+      "exampleTranslation": "Cô ấy đang hồi phục sau một trận cảm nặng."
+    },
+    {
+      "term": "vision",
+      "partOfSpeech": "n",
+      "meaning": "thị lực",
+      "ipaUk": "/ˈvɪʒn/",
+      "ipaUs": "/ˈvɪʒn/",
+      "example": "His vision is not very good without glasses.",
+      "exampleTranslation": "Thị lực của anh ấy không tốt lắm nếu không đeo kính."
+    },
+    {
+      "term": "addiction",
+      "partOfSpeech": "n",
+      "meaning": "nghiện",
+      "ipaUk": "/əˈdɪkʃn/",
+      "ipaUs": "/əˈdɪkʃn/",
+      "example": "His addiction to video games affected his studies.",
+      "exampleTranslation": "Việc nghiện trò chơi điện tử ảnh hưởng đến việc học của anh ấy."
+    },
+    {
+      "term": "aids",
+      "partOfSpeech": "n",
+      "meaning": "bệnh AIDS",
+      "ipaUk": "/eɪdz/",
+      "ipaUs": "/eɪdz/",
+      "example": "He has been living with AIDS for years.",
+      "exampleTranslation": "Anh ấy đã sống chung với bệnh AIDS nhiều năm."
+    },
+    {
+      "term": "ambulance",
+      "partOfSpeech": "n",
+      "meaning": "xe cứu thương",
+      "ipaUk": "/ˈæmbjələns/",
+      "ipaUs": "/ˈæmbjələns/",
+      "example": "Call an ambulance!",
+      "exampleTranslation": "Gọi xe cứu thương!"
+    },
+    {
+      "term": "bacteria",
+      "partOfSpeech": "n",
+      "meaning": "vi khuẩn",
+      "ipaUk": "/bækˈtɪəriə/",
+      "ipaUs": "/bækˈtɪriə/",
+      "example": "Some bacteria can cause serious infections.",
+      "exampleTranslation": "Một số vi khuẩn có thể gây nhiễm trùng nghiêm trọng."
+    },
+    {
+      "term": "anxiety",
+      "partOfSpeech": "n",
+      "meaning": "lo lắng",
+      "ipaUk": "/æŋˈzaɪəti/",
+      "ipaUs": "/æŋˈzaɪəti/",
+      "example": "He felt a lot of anxiety before the exam.",
+      "exampleTranslation": "Anh ấy cảm thấy rất lo lắng trước kỳ thi."
+    },
+    {
+      "term": "blind",
+      "partOfSpeech": "adj",
+      "meaning": "mù",
+      "ipaUk": "/blaɪnd/",
+      "ipaUs": "/blaɪnd/",
+      "example": "The blind man used a stick to walk.",
+      "exampleTranslation": "Người đàn ông mù dùng gậy để đi."
+    },
+    {
+      "term": "breast",
+      "partOfSpeech": "n",
+      "meaning": "ngực, vú",
+      "ipaUk": "/brest/",
+      "ipaUs": "/brest/",
+      "example": "She felt a lump in her breast and went to the doctor.",
+      "exampleTranslation": "Cô ấy cảm thấy một khối u ở ngực và đã đi khám bác sĩ."
+    },
+    {
+      "term": "cancer",
+      "partOfSpeech": "n",
+      "meaning": "ung thư",
+      "ipaUk": "/ˈkænsə(r)/",
+      "ipaUs": "/ˈkænsər/",
+      "example": "Lung cancer is often caused by smoking.",
+      "exampleTranslation": "Ung thư phổi thường do hút thuốc gây ra."
+    },
+    {
+      "term": "conscious",
+      "partOfSpeech": "adj",
+      "meaning": "tỉnh táo, có ý thức",
+      "ipaUk": "/ˈkɒnʃəs/",
+      "ipaUs": "/ˈkɑːnʃəs/",
+      "example": "The patient is now conscious and can talk to us.",
+      "exampleTranslation": "Bệnh nhân giờ đã tỉnh táo và có thể nói chuyện với chúng tôi."
+    },
+    {
+      "term": "cure",
+      "partOfSpeech": "v",
+      "meaning": "chữa khỏi",
+      "ipaUk": "/kjʊə(r)/",
+      "ipaUs": "/kjʊr/",
+      "example": "The doctor cured her illness.",
+      "exampleTranslation": "Bác sĩ đã chữa khỏi bệnh cho cô ấy."
+    },
+    {
+      "term": "cheek",
+      "partOfSpeech": "n",
+      "meaning": "má",
+      "ipaUk": "/tʃiːk/",
+      "ipaUs": "/tʃiːk/",
+      "example": "She kissed the baby on the cheek.",
+      "exampleTranslation": "Cô ấy hôn lên má em bé."
+    },
+    {
+      "term": "clinic",
+      "partOfSpeech": "n",
+      "meaning": "phòng khám",
+      "ipaUk": "/ˈklɪnɪk/",
+      "ipaUs": "/ˈklɪnɪk/",
+      "example": "She visited the clinic for a check-up.",
+      "exampleTranslation": "Cô ấy đến phòng khám để kiểm tra sức khoẻ."
+    },
+    {
+      "term": "deadly",
+      "partOfSpeech": "adj",
+      "meaning": "gây chết người",
+      "ipaUk": "/ˈdedli/",
+      "ipaUs": "/ˈdedli/",
+      "example": "Some snakes have a deadly bite.",
+      "exampleTranslation": "Một số loài rắn có vết cắn gây chết người."
+    },
+    {
+      "term": "depression",
+      "partOfSpeech": "n",
+      "meaning": "trầm cảm",
+      "ipaUk": "/dɪˈpreʃn/",
+      "ipaUs": "/dɪˈpreʃn/",
+      "example": "He has been suffering from depression for years.",
+      "exampleTranslation": "Anh ấy đã bị trầm cảm nhiều năm rồi."
+    },
+    {
+      "term": "hearing",
+      "partOfSpeech": "n",
+      "meaning": "thính giác",
+      "ipaUk": "/ˈhɪərɪŋ/",
+      "ipaUs": "/ˈhɪrɪŋ/",
+      "example": "His hearing is not very good.",
+      "exampleTranslation": "Thính giác của ông ấy không được tốt lắm."
+    },
+    {
+      "term": "heel",
+      "partOfSpeech": "n",
+      "meaning": "gót chân",
+      "ipaUk": "/hiːl/",
+      "ipaUs": "/hiːl/",
+      "example": "She hurt her heel while running.",
+      "exampleTranslation": "Cô ấy bị đau gót chân khi chạy."
+    },
+    {
+      "term": "disability",
+      "partOfSpeech": "n",
+      "meaning": "khuyết tật",
+      "ipaUk": "/ˌdɪsəˈbɪləti/",
+      "ipaUs": "/ˌdɪsəˈbɪləti/",
+      "example": "He has a physical disability.",
+      "exampleTranslation": "Anh ấy bị khuyết tật về thể chất."
+    },
+    {
+      "term": "disabled",
+      "partOfSpeech": "adj",
+      "meaning": "bị khuyết tật",
+      "ipaUk": "/dɪsˈeɪbld/",
+      "ipaUs": "/dɪsˈeɪbld/",
+      "example": "The accident left him disabled.",
+      "exampleTranslation": "Tai nạn khiến anh ấy bị khuyết tật."
+    },
+    {
+      "term": "disorder",
+      "partOfSpeech": "n",
+      "meaning": "rối loạn",
+      "ipaUk": "/dɪsˈɔːdə(r)/",
+      "ipaUs": "/dɪsˈɔːrdər/",
+      "example": "He was diagnosed with a sleep disorder.",
+      "exampleTranslation": "Anh ấy được chẩn đoán mắc chứng rối loạn giấc ngủ."
+    },
+    {
+      "term": "infection",
+      "partOfSpeech": "n",
+      "meaning": "sự nhiễm trùng",
+      "ipaUk": "/ɪnˈfekʃn/",
+      "ipaUs": "/ɪnˈfekʃn/",
+      "example": "He had a throat infection and needed antibiotics.",
+      "exampleTranslation": "Anh ấy bị nhiễm trùng cổ họng và cần dùng kháng sinh."
+    },
+    {
+      "term": "elbow",
+      "partOfSpeech": "n",
+      "meaning": "khuỷu tay",
+      "ipaUk": "/ˈelbəʊ/",
+      "ipaUs": "/ˈelboʊ/",
+      "example": "He hurt his elbow while playing tennis.",
+      "exampleTranslation": "Anh ấy bị đau khuỷu tay khi chơi quần vợt."
+    },
+    {
+      "term": "lung",
+      "partOfSpeech": "n",
+      "meaning": "phổi",
+      "ipaUk": "/lʌŋ/",
+      "ipaUs": "/lʌŋ/",
+      "example": "Smoking can damage your lungs.",
+      "exampleTranslation": "Hút thuốc có thể làm hỏng phổi của bạn."
+    },
+    {
+      "term": "exposure",
+      "partOfSpeech": "n",
+      "meaning": "sự phơi nhiễm",
+      "ipaUk": "/ɪkˈspəʊʒə(r)/",
+      "ipaUs": "/ɪkˈspoʊʒər/",
+      "example": "Long exposure to the sun can damage your skin.",
+      "exampleTranslation": "Tiếp xúc lâu với ánh nắng mặt trời có thể làm hại da bạn."
+    },
+    {
+      "term": "nerve",
+      "partOfSpeech": "n",
+      "meaning": "dây thần kinh",
+      "ipaUk": "/nɜːv/",
+      "ipaUs": "/nɜːrv/",
+      "example": "The dentist hit a nerve, and it was very painful.",
+      "exampleTranslation": "Nha sĩ chạm vào dây thần kinh, và nó rất đau."
+    },
+    {
+      "term": "fever",
+      "partOfSpeech": "n",
+      "meaning": "cơn sốt",
+      "ipaUk": "/ˈfiːvə(r)/",
+      "ipaUs": "/ˈfiːvər/",
+      "example": "She has a high fever and needs to see a doctor.",
+      "exampleTranslation": "Cô ấy bị sốt cao và cần đi khám bác sĩ."
+    },
+    {
+      "term": "organ",
+      "partOfSpeech": "n",
+      "meaning": "cơ quan",
+      "ipaUk": "/ˈɔːɡən/",
+      "ipaUs": "/ˈɔːrɡən/",
+      "example": "The heart is a vital organ.",
+      "exampleTranslation": "Tim là một cơ quan quan trọng."
+    },
+    {
+      "term": "pregnant",
+      "partOfSpeech": "adj",
+      "meaning": "mang thai",
+      "ipaUk": "/ˈpreɡnənt/",
+      "ipaUs": "/ˈpreɡnənt/",
+      "example": "She is pregnant with her first child.",
+      "exampleTranslation": "Cô ấy đang mang thai đứa con đầu lòng."
+    },
+    {
+      "term": "psychologist",
+      "partOfSpeech": "n",
+      "meaning": "nhà tâm lý học",
+      "ipaUk": "/saɪˈkɒlədʒɪst/",
+      "ipaUs": "/saɪˈkɑːlədʒɪst/",
+      "example": "The psychologist helped her overcome anxiety.",
+      "exampleTranslation": "Nhà tâm lý học đã giúp cô ấy vượt qua lo âu."
+    },
+    {
+      "term": "heal",
+      "partOfSpeech": "v",
+      "meaning": "chữa lành",
+      "ipaUk": "/hiːl/",
+      "ipaUs": "/hiːl/",
+      "example": "The doctor said the wound would heal quickly.",
+      "exampleTranslation": "Bác sĩ nói vết thương sẽ lành nhanh thôi."
+    },
+    {
+      "term": "healthcare",
+      "partOfSpeech": "n",
+      "meaning": "chăm sóc sức khoẻ",
+      "ipaUk": "/ˈhelθkeə(r)/",
+      "ipaUs": "/ˈhelθker/",
+      "example": "The government provides free healthcare for all citizens.",
+      "exampleTranslation": "Chính phủ cung cấp dịch vụ chăm sóc sức khoẻ miễn phí cho mọi công dân."
+    },
+    {
+      "term": "hip",
+      "partOfSpeech": "n",
+      "meaning": "hông",
+      "ipaUk": "/hɪp/",
+      "ipaUs": "/hɪp/",
+      "example": "She fell and broke her hip.",
+      "exampleTranslation": "Bà ấy ngã và gãy hông."
+    },
+    {
+      "term": "hunger",
+      "partOfSpeech": "n",
+      "meaning": "sự đói, tình trạng thiếu ăn",
+      "ipaUk": "/ˈhʌŋɡə(r)/",
+      "ipaUs": "/ˈhʌŋɡər/",
+      "example": "Many people in the world still suffer from hunger.",
+      "exampleTranslation": "Nhiều người trên thế giới vẫn phải chịu cảnh đói."
+    },
+    {
+      "term": "immune",
+      "partOfSpeech": "adj",
+      "meaning": "miễn dịch",
+      "ipaUk": "/ɪˈmjuːn/",
+      "ipaUs": "/ɪˈmjuːn/",
+      "example": "Most adults are immune to the disease.",
+      "exampleTranslation": "Hầu hết người lớn đều miễn dịch với căn bệnh này."
+    },
+    {
+      "term": "joint",
+      "partOfSpeech": "n",
+      "meaning": "khớp",
+      "ipaUk": "/dʒɔɪnt/",
+      "ipaUs": "/dʒɔɪnt/",
+      "example": "My knee joint hurts when I walk.",
+      "exampleTranslation": "Khớp gối của tôi đau khi tôi đi bộ."
+    },
+    {
+      "term": "specialist",
+      "partOfSpeech": "n",
+      "meaning": "chuyên gia",
+      "ipaUk": "/ˈspeʃəlɪst/",
+      "ipaUs": "/ˈspeʃəlɪst/",
+      "example": "She is a specialist in heart diseases.",
+      "exampleTranslation": "Bà ấy là chuyên gia về bệnh tim."
+    },
+    {
+      "term": "stretch",
+      "partOfSpeech": "v",
+      "meaning": "kéo dài, duỗi ra",
+      "ipaUk": "/stretʃ/",
+      "ipaUs": "/stretʃ/",
+      "example": "She stretched the rubber band until it broke.",
+      "exampleTranslation": "Cô ấy kéo căng sợi dây cao su cho đến khi nó đứt."
+    },
+    {
+      "term": "surgery",
+      "partOfSpeech": "n",
+      "meaning": "phẫu thuật",
+      "ipaUk": "/ˈsɜːdʒəri/",
+      "ipaUs": "/ˈsɜːrdʒəri/",
+      "example": "He needed surgery on his knee.",
+      "exampleTranslation": "Anh ấy cần phẫu thuật đầu gối."
+    },
+    {
+      "term": "therapy",
+      "partOfSpeech": "n",
+      "meaning": "liệu pháp",
+      "ipaUk": "/ˈθerəpi/",
+      "ipaUs": "/ˈθerəpi/",
+      "example": "She is having therapy for her back pain.",
+      "exampleTranslation": "Cô ấy đang được điều trị chứng đau lưng."
+    },
+    {
+      "term": "medication",
+      "partOfSpeech": "n",
+      "meaning": "thuốc",
+      "ipaUk": "/ˌmedɪˈkeɪʃn/",
+      "ipaUs": "/ˌmedɪˈkeɪʃn/",
+      "example": "The doctor prescribed medication for her condition.",
+      "exampleTranslation": "Bác sĩ đã kê đơn thuốc cho tình trạng của cô ấy."
+    },
+    {
+      "term": "unconscious",
+      "partOfSpeech": "adj",
+      "meaning": "bất tỉnh, vô thức",
+      "ipaUk": "/ʌnˈkɒnʃəs/",
+      "ipaUs": "/ʌnˈkɑːnʃəs/",
+      "example": "She was unconscious after the accident.",
+      "exampleTranslation": "Cô ấy bất tỉnh sau vụ tai nạn."
+    },
+    {
+      "term": "vitamin",
+      "partOfSpeech": "n",
+      "meaning": "sinh tố",
+      "ipaUk": "/ˈvɪtəmɪn/",
+      "ipaUs": "/ˈvaɪtəmɪn/",
+      "example": "Oranges contain a lot of vitamin C.",
+      "exampleTranslation": "Cam chứa nhiều sinh tố C."
+    },
+    {
+      "term": "weakness",
+      "partOfSpeech": "n",
+      "meaning": "sự yếu đuối",
+      "ipaUk": "/ˈwiːknəs/",
+      "ipaUs": "/ˈwiːknəs/",
+      "example": "She felt a sudden weakness in her legs.",
+      "exampleTranslation": "Cô ấy đột nhiên thấy chân mình yếu đi."
+    },
+    {
+      "term": "wound",
+      "partOfSpeech": "n",
+      "meaning": "vết thương",
+      "ipaUk": "/wuːnd/",
+      "ipaUs": "/wuːnd/",
+      "example": "The soldier had a deep wound on his leg.",
+      "exampleTranslation": "Người lính có một vết thương sâu ở chân."
+    },
+    {
+      "term": "nursing",
+      "partOfSpeech": "n",
+      "meaning": "điều dưỡng",
+      "ipaUk": "/ˈnɜːsɪŋ/",
+      "ipaUs": "/ˈnɜːrsɪŋ/",
+      "example": "She decided to study nursing at university.",
+      "exampleTranslation": "Cô ấy quyết định học điều dưỡng ở đại học."
+    },
+    {
+      "term": "nutrition",
+      "partOfSpeech": "n",
+      "meaning": "dinh dưỡng",
+      "ipaUk": "/njuˈtrɪʃn/",
+      "ipaUs": "/nuˈtrɪʃn/",
+      "example": "Good nutrition is important for health.",
+      "exampleTranslation": "Dinh dưỡng tốt rất quan trọng cho sức khoẻ."
+    },
+    {
+      "term": "obesity",
+      "partOfSpeech": "n",
+      "meaning": "béo phì",
+      "ipaUk": "/əʊˈbiːsəti/",
+      "ipaUs": "/oʊˈbiːsəti/",
+      "example": "Obesity can cause health problems.",
+      "exampleTranslation": "Béo phì có thể gây ra các vấn đề sức khoẻ."
+    },
+    {
+      "term": "palm",
+      "partOfSpeech": "n",
+      "meaning": "lòng bàn tay",
+      "ipaUk": "/pɑːm/",
+      "ipaUs": "/pɑːm/",
+      "example": "She held the coin in her palm.",
+      "exampleTranslation": "Cô ấy cầm đồng xu trong lòng bàn tay."
+    },
+    {
+      "term": "pill",
+      "partOfSpeech": "n",
+      "meaning": "viên thuốc",
+      "ipaUk": "/pɪl/",
+      "ipaUs": "/pɪl/",
+      "example": "The doctor gave me some pills for my headache.",
+      "exampleTranslation": "Bác sĩ đưa cho tôi vài viên thuốc trị đau đầu."
+    },
+    {
+      "term": "psychological",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tâm lý",
+      "ipaUk": "/ˌsaɪkəˈlɒdʒɪkl/",
+      "ipaUs": "/ˌsaɪkəˈlɑːdʒɪkl/",
+      "example": "The trauma had a deep psychological effect.",
+      "exampleTranslation": "Chấn thương đã có ảnh hưởng tâm lý sâu sắc."
+    },
+    {
+      "term": "recovery",
+      "partOfSpeech": "n",
+      "meaning": "sự hồi phục",
+      "ipaUk": "/rɪˈkʌvəri/",
+      "ipaUs": "/rɪˈkʌvəri/",
+      "example": "The patient's recovery after surgery was remarkably quick.",
+      "exampleTranslation": "Sự hồi phục của bệnh nhân sau phẫu thuật nhanh một cách đáng kể."
+    },
+    {
+      "term": "relieve",
+      "partOfSpeech": "v",
+      "meaning": "làm dịu",
+      "ipaUk": "/rɪˈliːv/",
+      "ipaUs": "/rɪˈliːv/",
+      "example": "A good laugh can relieve stress.",
+      "exampleTranslation": "Một trận cười sảng khoái có thể làm dịu căng thẳng."
+    },
+    {
+      "term": "scratch",
+      "partOfSpeech": "v",
+      "meaning": "gãi",
+      "ipaUk": "/skrætʃ/",
+      "ipaUs": "/skrætʃ/",
+      "example": "He scratched his arm because it was itchy.",
+      "exampleTranslation": "Anh ấy gãi cánh tay vì nó ngứa."
+    },
+    {
+      "term": "skull",
+      "partOfSpeech": "n",
+      "meaning": "hộp sọ",
+      "ipaUk": "/skʌl/",
+      "ipaUs": "/skʌl/",
+      "example": "The archaeologists discovered an ancient human skull.",
+      "exampleTranslation": "Các nhà khảo cổ đã phát hiện ra một hộp sọ người cổ đại."
+    },
+    {
+      "term": "starve",
+      "partOfSpeech": "v",
+      "meaning": "chết đói",
+      "ipaUk": "/stɑːv/",
+      "ipaUs": "/stɑːrv/",
+      "example": "Many people starved during the famine.",
+      "exampleTranslation": "Nhiều người đã chết đói trong nạn đói."
+    },
+    {
+      "term": "surgeon",
+      "partOfSpeech": "n",
+      "meaning": "bác sĩ phẫu thuật",
+      "ipaUk": "/ˈsɜːdʒən/",
+      "ipaUs": "/ˈsɜːrdʒən/",
+      "example": "The surgeon operated for three hours.",
+      "exampleTranslation": "Bác sĩ phẫu thuật đã mổ trong ba giờ."
+    },
+    {
+      "term": "therapist",
+      "partOfSpeech": "n",
+      "meaning": "nhà trị liệu",
+      "ipaUk": "/ˈθerəpɪst/",
+      "ipaUs": "/ˈθerəpɪst/",
+      "example": "My therapist helps me manage stress.",
+      "exampleTranslation": "Nhà trị liệu của tôi giúp tôi kiểm soát căng thẳng."
+    },
+    {
+      "term": "thumb",
+      "partOfSpeech": "n",
+      "meaning": "ngón tay cái",
+      "ipaUk": "/θʌm/",
+      "ipaUs": "/θʌm/",
+      "example": "He injured his thumb while playing basketball.",
+      "exampleTranslation": "Anh ấy bị thương ngón tay cái khi chơi bóng rổ."
+    },
+    {
+      "term": "wrist",
+      "partOfSpeech": "n",
+      "meaning": "cổ tay",
+      "ipaUk": "/rɪst/",
+      "ipaUs": "/rɪst/",
+      "example": "She wears a watch on her left wrist.",
+      "exampleTranslation": "Cô ấy đeo đồng hồ ở cổ tay trái."
+    }
+  ]
+}

@@ -268,6 +268,7 @@ describe("Curated Deck import", () => {
     expect(atLevel("120-224")).toEqual({ decks: 21, words: 878 });
     expect(atLevel("225-549")).toEqual({ decks: 20, words: 794 });
     expect(atLevel("550-784")).toEqual({ decks: 21, words: 695 });
+    expect(atLevel("785-944")).toEqual({ decks: 21, words: 1307 });
   });
 
   describe("validation", () => {

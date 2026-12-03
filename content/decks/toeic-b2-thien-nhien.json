@@ -1,0 +1,413 @@
+{
+  "slug": "toeic-b2-thien-nhien",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "thien-nhien",
+  "words": [
+    {
+      "term": "agriculture",
+      "partOfSpeech": "n",
+      "meaning": "nông nghiệp",
+      "ipaUk": "/ˈæɡrɪkʌltʃə(r)/",
+      "ipaUs": "/ˈæɡrɪkʌltʃər/",
+      "example": "Agriculture is vital for food production.",
+      "exampleTranslation": "Nông nghiệp rất quan trọng cho sản xuất lương thực."
+    },
+    {
+      "term": "bush",
+      "partOfSpeech": "n",
+      "meaning": "bụi cây",
+      "ipaUk": "/bʊʃ/",
+      "ipaUs": "/bʊʃ/",
+      "example": "A bird hid in the bush.",
+      "exampleTranslation": "Một con chim trốn trong bụi cây."
+    },
+    {
+      "term": "bug",
+      "partOfSpeech": "n",
+      "meaning": "con bọ",
+      "ipaUk": "/bʌɡ/",
+      "ipaUs": "/bʌɡ/",
+      "example": "A bug landed on the window sill.",
+      "exampleTranslation": "Một con bọ đậu trên bệ cửa sổ."
+    },
+    {
+      "term": "creature",
+      "partOfSpeech": "n",
+      "meaning": "sinh vật",
+      "ipaUk": "/ˈkriːtʃə(r)/",
+      "ipaUs": "/ˈkriːtʃər/",
+      "example": "The forest is full of strange creatures.",
+      "exampleTranslation": "Khu rừng đầy những sinh vật kỳ lạ."
+    },
+    {
+      "term": "carbon",
+      "partOfSpeech": "n",
+      "meaning": "cacbon",
+      "ipaUk": "/ˈkɑːbən/",
+      "ipaUs": "/ˈkɑːrbən/",
+      "example": "Diamond is a form of carbon.",
+      "exampleTranslation": "Kim cương là một dạng của cacbon."
+    },
+    {
+      "term": "crop",
+      "partOfSpeech": "n",
+      "meaning": "cây trồng",
+      "ipaUk": "/krɒp/",
+      "ipaUs": "/krɑːp/",
+      "example": "Rice is an important crop in many Asian countries.",
+      "exampleTranslation": "Lúa là một cây trồng quan trọng ở nhiều nước châu Á."
+    },
+    {
+      "term": "cave",
+      "partOfSpeech": "n",
+      "meaning": "hang động",
+      "ipaUk": "/keɪv/",
+      "ipaUs": "/keɪv/",
+      "example": "They explored a dark cave.",
+      "exampleTranslation": "Họ khám phá một hang động tối tăm."
+    },
+    {
+      "term": "cliff",
+      "partOfSpeech": "n",
+      "meaning": "vách đá",
+      "ipaUk": "/klɪf/",
+      "ipaUs": "/klɪf/",
+      "example": "They stood at the edge of the cliff.",
+      "exampleTranslation": "Họ đứng ở mép vách đá."
+    },
+    {
+      "term": "conservation",
+      "partOfSpeech": "n",
+      "meaning": "bảo tồn, giữ gìn",
+      "ipaUk": "/ˌkɒnsəˈveɪʃn/",
+      "ipaUs": "/ˌkɑːnsərˈveɪʃn/",
+      "example": "The group works for wildlife conservation.",
+      "exampleTranslation": "Nhóm này hoạt động vì việc bảo tồn động vật hoang dã."
+    },
+    {
+      "term": "feather",
+      "partOfSpeech": "n",
+      "meaning": "lông vũ",
+      "ipaUk": "/ˈfeðə(r)/",
+      "ipaUs": "/ˈfeðər/",
+      "example": "The bird has a blue feather.",
+      "exampleTranslation": "Con chim có một chiếc lông vũ màu xanh."
+    },
+    {
+      "term": "flame",
+      "partOfSpeech": "n",
+      "meaning": "ngọn lửa",
+      "ipaUk": "/fleɪm/",
+      "ipaUs": "/fleɪm/",
+      "example": "The flame of the candle flickered.",
+      "exampleTranslation": "Ngọn lửa nến lung linh."
+    },
+    {
+      "term": "flash",
+      "partOfSpeech": "n",
+      "meaning": "ánh chớp",
+      "ipaUk": "/flæʃ/",
+      "ipaUs": "/flæʃ/",
+      "example": "There was a bright flash of lightning.",
+      "exampleTranslation": "Có một ánh chớp sáng của tia sét."
+    },
+    {
+      "term": "darkness",
+      "partOfSpeech": "n",
+      "meaning": "bóng tối",
+      "ipaUk": "/ˈdɑːknəs/",
+      "ipaUs": "/ˈdɑːrknəs/",
+      "example": "The darkness of the cave was frightening.",
+      "exampleTranslation": "Bóng tối của hang động thật đáng sợ."
+    },
+    {
+      "term": "hunting",
+      "partOfSpeech": "n",
+      "meaning": "sự săn bắn",
+      "ipaUk": "/ˈhʌntɪŋ/",
+      "ipaUs": "/ˈhʌntɪŋ/",
+      "example": "Hunting is a popular activity in some rural areas.",
+      "exampleTranslation": "Săn bắn là một hoạt động phổ biến ở một số vùng nông thôn."
+    },
+    {
+      "term": "drought",
+      "partOfSpeech": "n",
+      "meaning": "hạn hán",
+      "ipaUk": "/draʊt/",
+      "ipaUs": "/draʊt/",
+      "example": "The drought caused crops to fail.",
+      "exampleTranslation": "Hạn hán khiến mùa màng thất bát."
+    },
+    {
+      "term": "landscape",
+      "partOfSpeech": "n",
+      "meaning": "phong cảnh",
+      "ipaUk": "/ˈlændskeɪp/",
+      "ipaUs": "/ˈlændskeɪp/",
+      "example": "The landscape was breathtaking.",
+      "exampleTranslation": "Phong cảnh thật ngoạn mục."
+    },
+    {
+      "term": "emission",
+      "partOfSpeech": "n",
+      "meaning": "khí thải",
+      "ipaUk": "/ɪˈmɪʃn/",
+      "ipaUs": "/ɪˈmɪʃn/",
+      "example": "The factory reduces its carbon emissions.",
+      "exampleTranslation": "Nhà máy giảm lượng khí thải carbon."
+    },
+    {
+      "term": "erupt",
+      "partOfSpeech": "v",
+      "meaning": "phun trào",
+      "ipaUk": "/ɪˈrʌpt/",
+      "ipaUs": "/ɪˈrʌpt/",
+      "example": "The volcano erupted and destroyed the village.",
+      "exampleTranslation": "Núi lửa phun trào và phá huỷ ngôi làng."
+    },
+    {
+      "term": "melt",
+      "partOfSpeech": "v",
+      "meaning": "tan chảy",
+      "ipaUk": "/melt/",
+      "ipaUs": "/melt/",
+      "example": "The ice cream started to melt in the sun.",
+      "exampleTranslation": "Kem bắt đầu tan chảy dưới nắng."
+    },
+    {
+      "term": "mineral",
+      "partOfSpeech": "n",
+      "meaning": "khoáng chất",
+      "ipaUk": "/ˈmɪnərəl/",
+      "ipaUs": "/ˈmɪnərəl/",
+      "example": "Calcium is an essential mineral for bone health.",
+      "exampleTranslation": "Canxi là một khoáng chất thiết yếu cho sức khoẻ xương."
+    },
+    {
+      "term": "forecast",
+      "partOfSpeech": "n",
+      "meaning": "dự báo",
+      "ipaUk": "/ˈfɔːkɑːst/",
+      "ipaUs": "/ˈfɔːrkæst/",
+      "example": "The weather forecast says it will rain tomorrow.",
+      "exampleTranslation": "Dự báo thời tiết nói ngày mai trời sẽ mưa."
+    },
+    {
+      "term": "fossil",
+      "partOfSpeech": "n",
+      "meaning": "hoá thạch",
+      "ipaUk": "/ˈfɒsl/",
+      "ipaUs": "/ˈfɑːsl/",
+      "example": "The museum has a large collection of dinosaur fossils.",
+      "exampleTranslation": "Bảo tàng có một bộ sưu tập lớn hoá thạch khủng long."
+    },
+    {
+      "term": "preserve",
+      "partOfSpeech": "v",
+      "meaning": "bảo tồn, giữ gìn",
+      "ipaUk": "/prɪˈzɜːv/",
+      "ipaUs": "/prɪˈzɜːrv/",
+      "example": "We must preserve our natural resources.",
+      "exampleTranslation": "Chúng ta phải bảo tồn tài nguyên thiên nhiên."
+    },
+    {
+      "term": "greenhouse",
+      "partOfSpeech": "n",
+      "meaning": "nhà kính",
+      "ipaUk": "/ˈɡriːnhaʊs/",
+      "ipaUs": "/ˈɡriːnhaʊs/",
+      "example": "Tomatoes grow well in a greenhouse.",
+      "exampleTranslation": "Cà chua phát triển tốt trong nhà kính."
+    },
+    {
+      "term": "habitat",
+      "partOfSpeech": "n",
+      "meaning": "môi trường sống",
+      "ipaUk": "/ˈhæbɪtæt/",
+      "ipaUs": "/ˈhæbɪtæt/",
+      "example": "The rainforest is the natural habitat of many species.",
+      "exampleTranslation": "Rừng mưa nhiệt đới là môi trường sống tự nhiên của nhiều loài."
+    },
+    {
+      "term": "root",
+      "partOfSpeech": "n",
+      "meaning": "rễ",
+      "ipaUk": "/ruːt/",
+      "ipaUs": "/ruːt/",
+      "example": "The roots of the tree spread deep into the soil.",
+      "exampleTranslation": "Rễ cây lan sâu vào lòng đất."
+    },
+    {
+      "term": "shade",
+      "partOfSpeech": "n",
+      "meaning": "bóng râm",
+      "ipaUk": "/ʃeɪd/",
+      "ipaUs": "/ʃeɪd/",
+      "example": "We sat in the shade of a large tree.",
+      "exampleTranslation": "Chúng tôi ngồi dưới bóng râm của một cái cây lớn."
+    },
+    {
+      "term": "shadow",
+      "partOfSpeech": "n",
+      "meaning": "cái bóng",
+      "ipaUk": "/ˈʃædəʊ/",
+      "ipaUs": "/ˈʃædoʊ/",
+      "example": "The child was afraid of his own shadow.",
+      "exampleTranslation": "Đứa trẻ sợ cái bóng của chính mình."
+    },
+    {
+      "term": "slope",
+      "partOfSpeech": "n",
+      "meaning": "dốc",
+      "ipaUk": "/sləʊp/",
+      "ipaUs": "/sloʊp/",
+      "example": "The house is built on a steep slope.",
+      "exampleTranslation": "Ngôi nhà được xây trên một con dốc đứng."
+    },
+    {
+      "term": "solar",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc mặt trời",
+      "ipaUk": "/ˈsəʊlə(r)/",
+      "ipaUs": "/ˈsoʊlər/",
+      "example": "Solar panels convert sunlight into electricity.",
+      "exampleTranslation": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng."
+    },
+    {
+      "term": "species",
+      "partOfSpeech": "n",
+      "meaning": "loài",
+      "ipaUk": "/ˈspiːʃiːz/",
+      "ipaUs": "/ˈspiːʃiːz/",
+      "example": "Many species are at risk of extinction.",
+      "exampleTranslation": "Nhiều loài đang có nguy cơ tuyệt chủng."
+    },
+    {
+      "term": "stream",
+      "partOfSpeech": "n",
+      "meaning": "dòng suối",
+      "ipaUk": "/striːm/",
+      "ipaUs": "/striːm/",
+      "example": "We crossed a shallow stream.",
+      "exampleTranslation": "Chúng tôi băng qua một dòng suối cạn."
+    },
+    {
+      "term": "litter",
+      "partOfSpeech": "n",
+      "meaning": "rác",
+      "ipaUk": "/ˈlɪtə(r)/",
+      "ipaUs": "/ˈlɪtər/",
+      "example": "Please do not drop litter in the park.",
+      "exampleTranslation": "Xin đừng vứt rác trong công viên."
+    },
+    {
+      "term": "tropical",
+      "partOfSpeech": "adj",
+      "meaning": "nhiệt đới",
+      "ipaUk": "/ˈtrɒpɪkl/",
+      "ipaUs": "/ˈtrɑːpɪkl/",
+      "example": "They went on holiday to a tropical island.",
+      "exampleTranslation": "Họ đi nghỉ ở một hòn đảo nhiệt đới."
+    },
+    {
+      "term": "wildlife",
+      "partOfSpeech": "n",
+      "meaning": "động vật hoang dã",
+      "ipaUk": "/ˈwaɪldlaɪf/",
+      "ipaUs": "/ˈwaɪldlaɪf/",
+      "example": "The national park is home to a rich variety of wildlife.",
+      "exampleTranslation": "Vườn quốc gia là nơi sinh sống của nhiều loài động vật hoang dã phong phú."
+    },
+    {
+      "term": "oxygen",
+      "partOfSpeech": "n",
+      "meaning": "ôxy",
+      "ipaUk": "/ˈɒksɪdʒən/",
+      "ipaUs": "/ˈɑːksɪdʒən/",
+      "example": "Plants produce oxygen during photosynthesis.",
+      "exampleTranslation": "Thực vật tạo ra ôxy trong quá trình quang hợp."
+    },
+    {
+      "term": "radiation",
+      "partOfSpeech": "n",
+      "meaning": "bức xạ",
+      "ipaUk": "/ˌreɪdiˈeɪʃn/",
+      "ipaUs": "/ˌreɪdiˈeɪʃn/",
+      "example": "The sun emits ultraviolet radiation.",
+      "exampleTranslation": "Mặt trời phát ra bức xạ cực tím."
+    },
+    {
+      "term": "rat",
+      "partOfSpeech": "n",
+      "meaning": "chuột",
+      "ipaUk": "/ræt/",
+      "ipaUs": "/ræt/",
+      "example": "A rat ran across the kitchen floor.",
+      "exampleTranslation": "Một con chuột chạy qua sàn bếp."
+    },
+    {
+      "term": "rose",
+      "partOfSpeech": "n",
+      "meaning": "hoa hồng",
+      "ipaUk": "/rəʊz/",
+      "ipaUs": "/roʊz/",
+      "example": "He gave her a red rose.",
+      "exampleTranslation": "Anh ấy tặng cô ấy một bông hồng đỏ."
+    },
+    {
+      "term": "shore",
+      "partOfSpeech": "n",
+      "meaning": "bờ",
+      "ipaUk": "/ʃɔː(r)/",
+      "ipaUs": "/ʃɔːr/",
+      "example": "We walked along the shore of the lake.",
+      "exampleTranslation": "Chúng tôi đi dạo dọc theo bờ hồ."
+    },
+    {
+      "term": "steam",
+      "partOfSpeech": "n",
+      "meaning": "hơi nước",
+      "ipaUk": "/stiːm/",
+      "ipaUs": "/stiːm/",
+      "example": "Steam rose from the hot cup of tea.",
+      "exampleTranslation": "Hơi nước bốc lên từ tách trà nóng."
+    },
+    {
+      "term": "sustainable",
+      "partOfSpeech": "adj",
+      "meaning": "bền vững",
+      "ipaUk": "/səˈsteɪnəbl/",
+      "ipaUs": "/səˈsteɪnəbl/",
+      "example": "We need to find a sustainable solution to this problem.",
+      "exampleTranslation": "Chúng ta cần tìm một giải pháp bền vững cho vấn đề này."
+    },
+    {
+      "term": "tsunami",
+      "partOfSpeech": "n",
+      "meaning": "sóng thần",
+      "ipaUk": "/tsuːˈnɑːmi/",
+      "ipaUs": "/tsuːˈnɑːmi/",
+      "example": "The tsunami destroyed many coastal villages.",
+      "exampleTranslation": "Sóng thần đã phá huỷ nhiều ngôi làng ven biển."
+    },
+    {
+      "term": "warming",
+      "partOfSpeech": "n",
+      "meaning": "sự ấm lên",
+      "ipaUk": "/ˈwɔːmɪŋ/",
+      "ipaUs": "/ˈwɔːrmɪŋ/",
+      "example": "Global warming is a serious environmental issue.",
+      "exampleTranslation": "Sự ấm lên toàn cầu là một vấn đề môi trường nghiêm trọng."
+    },
+    {
+      "term": "worm",
+      "partOfSpeech": "n",
+      "meaning": "con giun",
+      "ipaUk": "/wɜːm/",
+      "ipaUs": "/wɜːrm/",
+      "example": "The bird pulled a worm out of the ground.",
+      "exampleTranslation": "Con chim kéo một con giun ra khỏi mặt đất."
+    }
+  ]
+}

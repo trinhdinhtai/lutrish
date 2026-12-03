@@ -1,0 +1,530 @@
+{
+  "slug": "toeic-b2-truyen-thong",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "truyen-thong",
+  "words": [
+    {
+      "term": "interpret",
+      "partOfSpeech": "v",
+      "meaning": "diễn giải",
+      "ipaUk": "/ɪnˈtɜːprət/",
+      "ipaUs": "/ɪnˈtɜːrprət/",
+      "example": "We need to interpret the results carefully.",
+      "exampleTranslation": "Chúng ta cần diễn giải kết quả một cách cẩn thận."
+    },
+    {
+      "term": "emphasis",
+      "partOfSpeech": "n",
+      "meaning": "sự nhấn mạnh",
+      "ipaUk": "/ˈemfəsɪs/",
+      "ipaUs": "/ˈemfəsɪs/",
+      "example": "The teacher put emphasis on grammar.",
+      "exampleTranslation": "Giáo viên nhấn mạnh vào ngữ pháp."
+    },
+    {
+      "term": "illustrate",
+      "partOfSpeech": "v",
+      "meaning": "minh hoạ",
+      "ipaUk": "/ˈɪləstreɪt/",
+      "ipaUs": "/ˈɪləstreɪt/",
+      "example": "The teacher used a chart to illustrate the process.",
+      "exampleTranslation": "Giáo viên đã dùng biểu đồ để minh hoạ quy trình."
+    },
+    {
+      "term": "imply",
+      "partOfSpeech": "v",
+      "meaning": "ngụ ý, hàm ý",
+      "ipaUk": "/ɪmˈplaɪ/",
+      "ipaUs": "/ɪmˈplaɪ/",
+      "example": "His silence implied consent.",
+      "exampleTranslation": "Sự im lặng của anh ấy ngụ ý đồng ý."
+    },
+    {
+      "term": "interact",
+      "partOfSpeech": "v",
+      "meaning": "tương tác",
+      "ipaUk": "/ˌɪntərˈækt/",
+      "ipaUs": "/ˌɪntərˈækt/",
+      "example": "Children learn to interact with others at school.",
+      "exampleTranslation": "Trẻ em học cách tương tác với người khác ở trường."
+    },
+    {
+      "term": "draft",
+      "partOfSpeech": "n",
+      "meaning": "bản nháp",
+      "ipaUk": "/drɑːft/",
+      "ipaUs": "/dræft/",
+      "example": "She is working on the first draft of her essay.",
+      "exampleTranslation": "Cô ấy đang viết bản nháp đầu tiên của bài luận."
+    },
+    {
+      "term": "expose",
+      "partOfSpeech": "v",
+      "meaning": "phơi bày",
+      "ipaUk": "/ɪkˈspəʊz/",
+      "ipaUs": "/ɪkˈspoʊz/",
+      "example": "The report exposed the corruption in the government.",
+      "exampleTranslation": "Bản báo cáo đã phơi bày sự tham nhũng trong chính phủ."
+    },
+    {
+      "term": "margin",
+      "partOfSpeech": "n",
+      "meaning": "lề giấy",
+      "ipaUk": "/ˈmɑːdʒɪn/",
+      "ipaUs": "/ˈmɑːrdʒɪn/",
+      "example": "Please write your notes in the margin.",
+      "exampleTranslation": "Vui lòng viết ghi chú của bạn vào lề giấy."
+    },
+    {
+      "term": "edit",
+      "partOfSpeech": "v",
+      "meaning": "chỉnh sửa",
+      "ipaUk": "/ˈedɪt/",
+      "ipaUs": "/ˈedɪt/",
+      "example": "She edits articles for the school newspaper.",
+      "exampleTranslation": "Cô ấy chỉnh sửa các bài báo cho tờ báo của trường."
+    },
+    {
+      "term": "reveal",
+      "partOfSpeech": "v",
+      "meaning": "tiết lộ",
+      "ipaUk": "/rɪˈviːl/",
+      "ipaUs": "/rɪˈviːl/",
+      "example": "The report revealed some surprising facts.",
+      "exampleTranslation": "Báo cáo đã tiết lộ một số sự thật đáng ngạc nhiên."
+    },
+    {
+      "term": "extract",
+      "partOfSpeech": "n",
+      "meaning": "đoạn trích",
+      "ipaUk": "/ˈekstrækt/",
+      "ipaUs": "/ˈekstrækt/",
+      "example": "The teacher read an extract from the novel.",
+      "exampleTranslation": "Giáo viên đọc một đoạn trích từ cuốn tiểu thuyết."
+    },
+    {
+      "term": "publication",
+      "partOfSpeech": "n",
+      "meaning": "sự xuất bản",
+      "ipaUk": "/ˌpʌblɪˈkeɪʃn/",
+      "ipaUs": "/ˌpʌblɪˈkeɪʃn/",
+      "example": "The publication of the book was delayed.",
+      "exampleTranslation": "Việc xuất bản cuốn sách đã bị trì hoãn."
+    },
+    {
+      "term": "clarify",
+      "partOfSpeech": "v",
+      "meaning": "làm rõ",
+      "ipaUk": "/ˈklærəfaɪ/",
+      "ipaUs": "/ˈklærəfaɪ/",
+      "example": "Could you clarify your statement?",
+      "exampleTranslation": "Bạn có thể làm rõ tuyên bố của mình không?"
+    },
+    {
+      "term": "accent",
+      "partOfSpeech": "n",
+      "meaning": "giọng",
+      "ipaUk": "/ˈæksent/",
+      "ipaUs": "/ˈæksent/",
+      "example": "She speaks English with a French accent.",
+      "exampleTranslation": "Cô ấy nói tiếng Anh với giọng Pháp."
+    },
+    {
+      "term": "apology",
+      "partOfSpeech": "n",
+      "meaning": "lời xin lỗi",
+      "ipaUk": "/əˈpɒlədʒi/",
+      "ipaUs": "/əˈpɑːlədʒi/",
+      "example": "She wrote a letter of apology to her friend.",
+      "exampleTranslation": "Cô ấy đã viết một lá thư xin lỗi gửi cho bạn mình."
+    },
+    {
+      "term": "beg",
+      "partOfSpeech": "v",
+      "meaning": "van xin",
+      "ipaUk": "/beɡ/",
+      "ipaUs": "/beɡ/",
+      "example": "He had to beg for money on the street.",
+      "exampleTranslation": "Anh ấy phải van xin tiền trên phố."
+    },
+    {
+      "term": "broadcast",
+      "partOfSpeech": "v",
+      "meaning": "phát sóng",
+      "ipaUk": "/ˈbrɔːdkɑːst/",
+      "ipaUs": "/ˈbrɔːdkæst/",
+      "example": "The news is broadcast at 6 p.m.",
+      "exampleTranslation": "Tin tức được phát sóng lúc 6 giờ tối."
+    },
+    {
+      "term": "broadcaster",
+      "partOfSpeech": "n",
+      "meaning": "người dẫn chương trình",
+      "ipaUk": "/ˈbrɔːdkɑːstə(r)/",
+      "ipaUs": "/ˈbrɔːdkæstər/",
+      "example": "The broadcaster interviewed the prime minister.",
+      "exampleTranslation": "Người dẫn chương trình đã phỏng vấn thủ tướng."
+    },
+    {
+      "term": "critic",
+      "partOfSpeech": "n",
+      "meaning": "nhà phê bình",
+      "ipaUk": "/ˈkrɪtɪk/",
+      "ipaUs": "/ˈkrɪtɪk/",
+      "example": "The critic wrote a review of the new film.",
+      "exampleTranslation": "Nhà phê bình đã viết một bài đánh giá về bộ phim mới."
+    },
+    {
+      "term": "critical",
+      "partOfSpeech": "adj",
+      "meaning": "phê phán",
+      "ipaUk": "/ˈkrɪtɪkl/",
+      "ipaUs": "/ˈkrɪtɪkl/",
+      "example": "She is very critical of her own work.",
+      "exampleTranslation": "Cô ấy rất phê phán công việc của chính mình."
+    },
+    {
+      "term": "criticism",
+      "partOfSpeech": "n",
+      "meaning": "sự phê bình",
+      "ipaUk": "/ˈkrɪtɪsɪzəm/",
+      "ipaUs": "/ˈkrɪtɪsɪzəm/",
+      "example": "He received a lot of criticism for his decision.",
+      "exampleTranslation": "Anh ấy đã nhận được nhiều sự phê bình vì quyết định của mình."
+    },
+    {
+      "term": "criticise",
+      "partOfSpeech": "v",
+      "meaning": "chỉ trích",
+      "ipaUk": "/ˈkrɪtɪsaɪz/",
+      "ipaUs": "/ˈkrɪtɪsaɪz/",
+      "example": "She criticised the plan for being too expensive.",
+      "exampleTranslation": "Cô ấy chỉ trích kế hoạch vì quá tốn kém."
+    },
+    {
+      "term": "clip",
+      "partOfSpeech": "n",
+      "meaning": "đoạn phim ngắn",
+      "ipaUk": "/klɪp/",
+      "ipaUs": "/klɪp/",
+      "example": "They showed a clip from the new film.",
+      "exampleTranslation": "Họ chiếu một đoạn phim ngắn từ bộ phim mới."
+    },
+    {
+      "term": "edition",
+      "partOfSpeech": "n",
+      "meaning": "ấn bản",
+      "ipaUk": "/ɪˈdɪʃn/",
+      "ipaUs": "/ɪˈdɪʃn/",
+      "example": "I have the latest edition of that textbook.",
+      "exampleTranslation": "Tôi có ấn bản mới nhất của cuốn sách giáo khoa đó."
+    },
+    {
+      "term": "emphasise",
+      "partOfSpeech": "v",
+      "meaning": "nhấn mạnh",
+      "ipaUk": "/ˈemfəsaɪz/",
+      "ipaUs": "/ˈemfəsaɪz/",
+      "example": "I want to emphasise the importance of teamwork.",
+      "exampleTranslation": "Tôi muốn nhấn mạnh tầm quan trọng của làm việc nhóm."
+    },
+    {
+      "term": "excuse",
+      "partOfSpeech": "n",
+      "meaning": "lời bào chữa, cái cớ",
+      "ipaUk": "/ɪkˈskjuːs/",
+      "ipaUs": "/ɪkˈskjuːs/",
+      "example": "He made an excuse for being late.",
+      "exampleTranslation": "Anh ấy đưa ra lý do cho việc đến muộn."
+    },
+    {
+      "term": "convey",
+      "partOfSpeech": "v",
+      "meaning": "truyền đạt",
+      "ipaUk": "/kənˈveɪ/",
+      "ipaUs": "/kənˈveɪ/",
+      "example": "She tried to convey her feelings through the letter.",
+      "exampleTranslation": "Cô ấy cố gắng truyền đạt cảm xúc của mình qua lá thư."
+    },
+    {
+      "term": "coverage",
+      "partOfSpeech": "n",
+      "meaning": "sự đưa tin",
+      "ipaUk": "/ˈkʌvərɪdʒ/",
+      "ipaUs": "/ˈkʌvərɪdʒ/",
+      "example": "The media coverage of the event was extensive.",
+      "exampleTranslation": "Sự đưa tin của truyền thông về sự kiện rất rộng rãi."
+    },
+    {
+      "term": "critically",
+      "partOfSpeech": "adv",
+      "meaning": "một cách phê phán",
+      "ipaUk": "/ˈkrɪtɪkli/",
+      "ipaUs": "/ˈkrɪtɪkli/",
+      "example": "She looked at the painting critically.",
+      "exampleTranslation": "Cô ấy nhìn bức tranh một cách phê phán."
+    },
+    {
+      "term": "cue",
+      "partOfSpeech": "n",
+      "meaning": "tín hiệu",
+      "ipaUk": "/kjuː/",
+      "ipaUs": "/kjuː/",
+      "example": "The actor waited for his cue to enter the stage.",
+      "exampleTranslation": "Diễn viên chờ tín hiệu để bước vào sân khấu."
+    },
+    {
+      "term": "illustration",
+      "partOfSpeech": "n",
+      "meaning": "tranh minh hoạ",
+      "ipaUk": "/ˌɪləˈstreɪʃn/",
+      "ipaUs": "/ˌɪləˈstreɪʃn/",
+      "example": "The book has beautiful illustrations on every page.",
+      "exampleTranslation": "Cuốn sách có những bức tranh minh hoạ đẹp ở mỗi trang."
+    },
+    {
+      "term": "inform",
+      "partOfSpeech": "v",
+      "meaning": "thông báo",
+      "ipaUk": "/ɪnˈfɔːm/",
+      "ipaUs": "/ɪnˈfɔːrm/",
+      "example": "Please inform the team about the meeting time.",
+      "exampleTranslation": "Vui lòng thông báo cho nhóm về thời gian họp."
+    },
+    {
+      "term": "interrupt",
+      "partOfSpeech": "v",
+      "meaning": "làm gián đoạn",
+      "ipaUk": "/ˌɪntəˈrʌpt/",
+      "ipaUs": "/ˌɪntəˈrʌpt/",
+      "example": "Please don't interrupt me while I'm speaking.",
+      "exampleTranslation": "Xin đừng làm gián đoạn tôi khi tôi đang nói."
+    },
+    {
+      "term": "editorial",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc biên tập",
+      "ipaUk": "/ˌedɪˈtɔːriəl/",
+      "ipaUs": "/ˌedɪˈtɔːriəl/",
+      "example": "The editorial team worked late to finish the magazine.",
+      "exampleTranslation": "Nhóm biên tập đã làm việc muộn để hoàn thành tạp chí."
+    },
+    {
+      "term": "fame",
+      "partOfSpeech": "n",
+      "meaning": "danh tiếng",
+      "ipaUk": "/feɪm/",
+      "ipaUs": "/feɪm/",
+      "example": "She achieved fame as a singer.",
+      "exampleTranslation": "Cô ấy đạt được danh tiếng như một ca sĩ."
+    },
+    {
+      "term": "outline",
+      "partOfSpeech": "n",
+      "meaning": "phác thảo, đề cương",
+      "ipaUk": "/ˈaʊtlaɪn/",
+      "ipaUs": "/ˈaʊtlaɪn/",
+      "example": "She gave me a brief outline of the plan.",
+      "exampleTranslation": "Cô ấy đưa cho tôi một phác thảo ngắn gọn về kế hoạch."
+    },
+    {
+      "term": "forum",
+      "partOfSpeech": "n",
+      "meaning": "diễn đàn",
+      "ipaUk": "/ˈfɔːrəm/",
+      "ipaUs": "/ˈfɔːrəm/",
+      "example": "The online forum helped me solve the problem.",
+      "exampleTranslation": "Diễn đàn trực tuyến đã giúp tôi giải quyết vấn đề."
+    },
+    {
+      "term": "gesture",
+      "partOfSpeech": "n",
+      "meaning": "cử chỉ",
+      "ipaUk": "/ˈdʒestʃə(r)/",
+      "ipaUs": "/ˈdʒestʃər/",
+      "example": "He made a gesture of greeting with his hand.",
+      "exampleTranslation": "Anh ấy làm cử chỉ chào bằng tay."
+    },
+    {
+      "term": "remark",
+      "partOfSpeech": "n",
+      "meaning": "lời nhận xét",
+      "ipaUk": "/rɪˈmɑːk/",
+      "ipaUs": "/rɪˈmɑːrk/",
+      "example": "She made a rude remark about his clothes.",
+      "exampleTranslation": "Cô ấy đã đưa ra một lời nhận xét thô lỗ về quần áo của anh ấy."
+    },
+    {
+      "term": "info",
+      "partOfSpeech": "n",
+      "meaning": "thông tin",
+      "ipaUk": "/ˈɪnfəʊ/",
+      "ipaUs": "/ˈɪnfoʊ/",
+      "example": "Can you give me more info about the event?",
+      "exampleTranslation": "Bạn có thể cho tôi thêm thông tin về sự kiện không?"
+    },
+    {
+      "term": "ink",
+      "partOfSpeech": "n",
+      "meaning": "mực",
+      "ipaUk": "/ɪŋk/",
+      "ipaUs": "/ɪŋk/",
+      "example": "The printer is out of ink.",
+      "exampleTranslation": "Máy in hết mực rồi."
+    },
+    {
+      "term": "interaction",
+      "partOfSpeech": "n",
+      "meaning": "sự tương tác",
+      "ipaUk": "/ˌɪntərˈækʃn/",
+      "ipaUs": "/ˌɪntərˈækʃn/",
+      "example": "There is a lot of interaction between students in this class.",
+      "exampleTranslation": "Học sinh trong lớp này tương tác với nhau rất nhiều."
+    },
+    {
+      "term": "interpretation",
+      "partOfSpeech": "n",
+      "meaning": "sự diễn giải",
+      "ipaUk": "/ɪnˌtɜːprəˈteɪʃn/",
+      "ipaUs": "/ɪnˌtɜːrprəˈteɪʃn/",
+      "example": "His interpretation of the poem was unique.",
+      "exampleTranslation": "Sự diễn giải bài thơ của anh ấy rất độc đáo."
+    },
+    {
+      "term": "silence",
+      "partOfSpeech": "n",
+      "meaning": "sự im lặng",
+      "ipaUk": "/ˈsaɪləns/",
+      "ipaUs": "/ˈsaɪləns/",
+      "example": "The silence in the library was complete.",
+      "exampleTranslation": "Sự im lặng trong thư viện là hoàn toàn."
+    },
+    {
+      "term": "journalism",
+      "partOfSpeech": "n",
+      "meaning": "báo chí",
+      "ipaUk": "/ˈdʒɜːnəlɪzəm/",
+      "ipaUs": "/ˈdʒɜːrnəlɪzəm/",
+      "example": "He studied journalism to become a reporter.",
+      "exampleTranslation": "Anh ấy học báo chí để trở thành phóng viên."
+    },
+    {
+      "term": "literally",
+      "partOfSpeech": "adv",
+      "meaning": "theo nghĩa đen, thực sự",
+      "ipaUk": "/ˈlɪtərəli/",
+      "ipaUs": "/ˈlɪtərəli/",
+      "example": "I literally ran all the way to the station.",
+      "exampleTranslation": "Tôi thực sự đã chạy suốt quãng đường đến ga."
+    },
+    {
+      "term": "tone",
+      "partOfSpeech": "n",
+      "meaning": "giọng, giọng điệu",
+      "ipaUk": "/təʊn/",
+      "ipaUs": "/toʊn/",
+      "example": "I didn't like the tone of his voice.",
+      "exampleTranslation": "Tôi không thích giọng điệu của anh ta."
+    },
+    {
+      "term": "metaphor",
+      "partOfSpeech": "n",
+      "meaning": "ẩn dụ",
+      "ipaUk": "/ˈmetəfə(r)/",
+      "ipaUs": "/ˈmetəfər/",
+      "example": "Time is a thief is a common metaphor.",
+      "exampleTranslation": "Thời gian là kẻ trộm là một ẩn dụ phổ biến."
+    },
+    {
+      "term": "whisper",
+      "partOfSpeech": "v",
+      "meaning": "thì thầm",
+      "ipaUk": "/ˈwɪspə(r)/",
+      "ipaUs": "/ˈwɪspər/",
+      "example": "She whispered a secret in my ear.",
+      "exampleTranslation": "Cô ấy thì thầm một bí mật vào tai tôi."
+    },
+    {
+      "term": "publicity",
+      "partOfSpeech": "n",
+      "meaning": "sự chú ý của truyền thông",
+      "ipaUk": "/pʌbˈlɪsəti/",
+      "ipaUs": "/pʌbˈlɪsəti/",
+      "example": "The event received a lot of publicity.",
+      "exampleTranslation": "Sự kiện này được báo chí, truyền hình chú ý rất nhiều."
+    },
+    {
+      "term": "publishing",
+      "partOfSpeech": "n",
+      "meaning": "ngành xuất bản",
+      "ipaUk": "/ˈpʌblɪʃɪŋ/",
+      "ipaUs": "/ˈpʌblɪʃɪŋ/",
+      "example": "He works in publishing.",
+      "exampleTranslation": "Anh ấy làm việc trong ngành xuất bản."
+    },
+    {
+      "term": "reporting",
+      "partOfSpeech": "n",
+      "meaning": "việc đưa tin",
+      "ipaUk": "/rɪˈpɔːtɪŋ/",
+      "ipaUs": "/rɪˈpɔːrtɪŋ/",
+      "example": "The newspaper is famous for its accurate reporting.",
+      "exampleTranslation": "Tờ báo nổi tiếng vì đưa tin chính xác."
+    },
+    {
+      "term": "slogan",
+      "partOfSpeech": "n",
+      "meaning": "khẩu hiệu",
+      "ipaUk": "/ˈsləʊɡən/",
+      "ipaUs": "/ˈsloʊɡən/",
+      "example": "The company's slogan is 'Just Do It'.",
+      "exampleTranslation": "Khẩu hiệu của công ty là 'Just Do It'."
+    },
+    {
+      "term": "spokesman",
+      "partOfSpeech": "n",
+      "meaning": "người phát ngôn (nam)",
+      "ipaUk": "/ˈspəʊksmən/",
+      "ipaUs": "/ˈspoʊksmən/",
+      "example": "The company spokesman announced the new product launch.",
+      "exampleTranslation": "Người phát ngôn của công ty đã công bố việc ra mắt sản phẩm mới."
+    },
+    {
+      "term": "spokesperson",
+      "partOfSpeech": "n",
+      "meaning": "người phát ngôn",
+      "ipaUk": "/ˈspəʊkspɜːsn/",
+      "ipaUs": "/ˈspoʊkspɜːrsn/",
+      "example": "A spokesperson for the government gave a statement to the press.",
+      "exampleTranslation": "Một người phát ngôn của chính phủ đã đưa ra tuyên bố với báo chí."
+    },
+    {
+      "term": "spokeswoman",
+      "partOfSpeech": "n",
+      "meaning": "nữ phát ngôn viên",
+      "ipaUk": "/ˈspəʊkswʊmən/",
+      "ipaUs": "/ˈspoʊkswʊmən/",
+      "example": "The spokeswoman for the charity explained their mission clearly.",
+      "exampleTranslation": "Nữ phát ngôn viên của tổ chức từ thiện đã giải thích rõ ràng sứ mệnh của họ."
+    },
+    {
+      "term": "tap",
+      "partOfSpeech": "v",
+      "meaning": "gõ nhẹ",
+      "ipaUk": "/tæp/",
+      "ipaUs": "/tæp/",
+      "example": "She tapped me on the shoulder.",
+      "exampleTranslation": "Cô ấy gõ nhẹ vào vai tôi."
+    },
+    {
+      "term": "usage",
+      "partOfSpeech": "n",
+      "meaning": "cách dùng (từ ngữ)",
+      "ipaUk": "/ˈjuːsɪdʒ/",
+      "ipaUs": "/ˈjuːsɪdʒ/",
+      "example": "The usage of this word has changed over time.",
+      "exampleTranslation": "Cách dùng từ này đã thay đổi theo thời gian."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "toeic-b2-do-thi",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "do-thi",
+  "words": [
+    {
+      "term": "construct",
+      "partOfSpeech": "v",
+      "meaning": "xây dựng",
+      "ipaUk": "/kənˈstrʌkt/",
+      "ipaUs": "/kənˈstrʌkt/",
+      "example": "They constructed a new bridge.",
+      "exampleTranslation": "Họ đã xây dựng một cây cầu mới."
+    },
+    {
+      "term": "estate",
+      "partOfSpeech": "n",
+      "meaning": "khu nhà ở, khu công nghiệp",
+      "ipaUk": "/ɪˈsteɪt/",
+      "ipaUs": "/ɪˈsteɪt/",
+      "example": "They live on a housing estate.",
+      "exampleTranslation": "Họ sống trong một khu nhà ở."
+    },
+    {
+      "term": "foundation",
+      "partOfSpeech": "n",
+      "meaning": "nền tảng",
+      "ipaUk": "/faʊnˈdeɪʃn/",
+      "ipaUs": "/faʊnˈdeɪʃn/",
+      "example": "Trust is the foundation of a good relationship.",
+      "exampleTranslation": "Lòng tin là nền tảng của một mối quan hệ tốt đẹp."
+    },
+    {
+      "term": "globe",
+      "partOfSpeech": "n",
+      "meaning": "thế giới, trái đất",
+      "ipaUk": "/ɡləʊb/",
+      "ipaUs": "/ɡloʊb/",
+      "example": "Our company has offices all over the globe.",
+      "exampleTranslation": "Công ty chúng tôi có văn phòng ở khắp nơi trên thế giới."
+    },
+    {
+      "term": "infrastructure",
+      "partOfSpeech": "n",
+      "meaning": "cơ sở hạ tầng",
+      "ipaUk": "/ˈɪnfrəstrʌktʃə(r)/",
+      "ipaUs": "/ˈɪnfrəstrʌktʃər/",
+      "example": "The city needs better infrastructure for public transport.",
+      "exampleTranslation": "Thành phố cần cơ sở hạ tầng tốt hơn cho giao thông công cộng."
+    },
+    {
+      "term": "brick",
+      "partOfSpeech": "n",
+      "meaning": "gạch",
+      "ipaUk": "/brɪk/",
+      "ipaUs": "/brɪk/",
+      "example": "The house is made of red bricks.",
+      "exampleTranslation": "Ngôi nhà được làm bằng gạch đỏ."
+    },
+    {
+      "term": "construction",
+      "partOfSpeech": "n",
+      "meaning": "sự xây dựng",
+      "ipaUk": "/kənˈstrʌkʃn/",
+      "ipaUs": "/kənˈstrʌkʃn/",
+      "example": "The construction of the new hospital will take two years.",
+      "exampleTranslation": "Việc xây dựng bệnh viện mới sẽ mất hai năm."
+    },
+    {
+      "term": "county",
+      "partOfSpeech": "n",
+      "meaning": "hạt",
+      "ipaUk": "/ˈkaʊnti/",
+      "ipaUs": "/ˈkaʊnti/",
+      "example": "She lives in a small county in England.",
+      "exampleTranslation": "Cô ấy sống ở một hạt nhỏ ở Anh."
+    },
+    {
+      "term": "canal",
+      "partOfSpeech": "n",
+      "meaning": "kênh đào",
+      "ipaUk": "/kəˈnæl/",
+      "ipaUs": "/kəˈnæl/",
+      "example": "The boat travelled along the canal.",
+      "exampleTranslation": "Con thuyền đi dọc theo kênh đào."
+    },
+    {
+      "term": "district",
+      "partOfSpeech": "n",
+      "meaning": "khu, khu vực",
+      "ipaUk": "/ˈdɪstrɪkt/",
+      "ipaUs": "/ˈdɪstrɪkt/",
+      "example": "She lives in the business district of the city.",
+      "exampleTranslation": "Cô ấy sống ở khu thương mại của thành phố."
+    },
+    {
+      "term": "concrete",
+      "partOfSpeech": "n",
+      "meaning": "bê tông",
+      "ipaUk": "/ˈkɒŋkriːt/",
+      "ipaUs": "/ˈkɑːnkriːt/",
+      "example": "The pavement is made of concrete.",
+      "exampleTranslation": "Vỉa hè được làm bằng bê tông."
+    },
+    {
+      "term": "facility",
+      "partOfSpeech": "n",
+      "meaning": "cơ sở vật chất",
+      "ipaUk": "/fəˈsɪləti/",
+      "ipaUs": "/fəˈsɪləti/",
+      "example": "The hotel has excellent sports facilities.",
+      "exampleTranslation": "Khách sạn có cơ sở vật chất thể thao tuyệt vời."
+    },
+    {
+      "term": "downtown",
+      "partOfSpeech": "adv",
+      "meaning": "trung tâm thành phố",
+      "ipaUk": "/ˌdaʊnˈtaʊn/",
+      "ipaUs": "/ˌdaʊnˈtaʊn/",
+      "example": "Let's go downtown to do some shopping.",
+      "exampleTranslation": "Chúng ta hãy đi vào trung tâm thành phố để mua sắm."
+    },
+    {
+      "term": "exit",
+      "partOfSpeech": "n",
+      "meaning": "lối ra",
+      "ipaUk": "/ˈeksɪt/",
+      "ipaUs": "/ˈeksɪt/",
+      "example": "Please use the emergency exit in case of fire.",
+      "exampleTranslation": "Vui lòng sử dụng lối thoát hiểm khi có hoả hoạn."
+    },
+    {
+      "term": "regional",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc vùng",
+      "ipaUk": "/ˈriːdʒənl/",
+      "ipaUs": "/ˈriːdʒənl/",
+      "example": "The regional cuisine is very spicy.",
+      "exampleTranslation": "Ẩm thực vùng này rất cay."
+    },
+    {
+      "term": "resident",
+      "partOfSpeech": "n",
+      "meaning": "cư dân",
+      "ipaUk": "/ˈrezɪdənt/",
+      "ipaUs": "/ˈrezɪdənt/",
+      "example": "The residents of the building complained about the noise.",
+      "exampleTranslation": "Cư dân của toà nhà phàn nàn về tiếng ồn."
+    },
+    {
+      "term": "rural",
+      "partOfSpeech": "adj",
+      "meaning": "nông thôn",
+      "ipaUk": "/ˈrʊərəl/",
+      "ipaUs": "/ˈrʊrəl/",
+      "example": "They live in a rural area.",
+      "exampleTranslation": "Họ sống ở một vùng nông thôn."
+    },
+    {
+      "term": "inhabitant",
+      "partOfSpeech": "n",
+      "meaning": "cư dân",
+      "ipaUk": "/ɪnˈhæbɪtənt/",
+      "ipaUs": "/ɪnˈhæbɪtənt/",
+      "example": "The inhabitants of the island are very friendly.",
+      "exampleTranslation": "Cư dân trên đảo rất thân thiện."
+    },
+    {
+      "term": "shelter",
+      "partOfSpeech": "n",
+      "meaning": "sự trú ẩn, sự che chở",
+      "ipaUk": "/ˈʃeltə(r)/",
+      "ipaUs": "/ˈʃeltər/",
+      "example": "We found shelter from the rain under a tree.",
+      "exampleTranslation": "Chúng tôi tìm thấy nơi trú mưa dưới một gốc cây."
+    },
+    {
+      "term": "urban",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc đô thị",
+      "ipaUk": "/ˈɜːbən/",
+      "ipaUs": "/ˈɜːrbən/",
+      "example": "Urban areas often have more job opportunities.",
+      "exampleTranslation": "Các khu vực đô thị thường có nhiều cơ hội việc làm hơn."
+    },
+    {
+      "term": "venue",
+      "partOfSpeech": "n",
+      "meaning": "địa điểm",
+      "ipaUk": "/ˈvenjuː/",
+      "ipaUs": "/ˈvenjuː/",
+      "example": "The concert venue was packed with fans.",
+      "exampleTranslation": "Địa điểm hoà nhạc chật kín người hâm mộ."
+    },
+    {
+      "term": "zone",
+      "partOfSpeech": "n",
+      "meaning": "khu vực",
+      "ipaUk": "/zəʊn/",
+      "ipaUs": "/zoʊn/",
+      "example": "This is a no-parking zone.",
+      "exampleTranslation": "Đây là khu vực cấm đỗ xe."
+    },
+    {
+      "term": "rebuild",
+      "partOfSpeech": "v",
+      "meaning": "xây dựng lại",
+      "ipaUk": "/ˌriːˈbɪld/",
+      "ipaUs": "/ˌriːˈbɪld/",
+      "example": "They plan to rebuild the old bridge.",
+      "exampleTranslation": "Họ dự định xây dựng lại cây cầu cũ."
+    },
+    {
+      "term": "suburb",
+      "partOfSpeech": "n",
+      "meaning": "ngoại ô",
+      "ipaUk": "/ˈsʌbɜːb/",
+      "ipaUs": "/ˈsʌbɜːrb/",
+      "example": "They live in a quiet suburb.",
+      "exampleTranslation": "Họ sống ở một vùng ngoại ô yên tĩnh."
+    }
+  ]
+}

@@ -1,0 +1,863 @@
+{
+  "slug": "toeic-b2-khai-niem",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "khai-niem",
+  "words": [
+    {
+      "term": "approach",
+      "partOfSpeech": "n",
+      "meaning": "cách tiếp cận",
+      "ipaUk": "/əˈprəʊtʃ/",
+      "ipaUs": "/əˈproʊtʃ/",
+      "example": "We need a new approach to the problem.",
+      "exampleTranslation": "Chúng ta cần một cách tiếp cận mới đối với vấn đề này."
+    },
+    {
+      "term": "assume",
+      "partOfSpeech": "v",
+      "meaning": "cho rằng",
+      "ipaUk": "/əˈsjuːm/",
+      "ipaUs": "/əˈsuːm/",
+      "example": "I assume he will be late again.",
+      "exampleTranslation": "Tôi cho rằng anh ấy sẽ lại đến muộn."
+    },
+    {
+      "term": "concept",
+      "partOfSpeech": "n",
+      "meaning": "khái niệm",
+      "ipaUk": "/ˈkɒnsept/",
+      "ipaUs": "/ˈkɑːnsept/",
+      "example": "The concept of freedom is difficult to define.",
+      "exampleTranslation": "Khái niệm về tự do rất khó định nghĩa."
+    },
+    {
+      "term": "principle",
+      "partOfSpeech": "n",
+      "meaning": "nguyên tắc",
+      "ipaUk": "/ˈprɪnsəpl/",
+      "ipaUs": "/ˈprɪnsəpl/",
+      "example": "Honesty is a core principle of the company.",
+      "exampleTranslation": "Trung thực là một nguyên tắc cốt lõi của công ty."
+    },
+    {
+      "term": "aspect",
+      "partOfSpeech": "n",
+      "meaning": "khía cạnh",
+      "ipaUk": "/ˈæspekt/",
+      "ipaUs": "/ˈæspekt/",
+      "example": "We considered every aspect of the problem.",
+      "exampleTranslation": "Chúng tôi đã xem xét mọi khía cạnh của vấn đề."
+    },
+    {
+      "term": "relevant",
+      "partOfSpeech": "adj",
+      "meaning": "liên quan",
+      "ipaUk": "/ˈreləvənt/",
+      "ipaUs": "/ˈreləvənt/",
+      "example": "Please provide only relevant information.",
+      "exampleTranslation": "Vui lòng chỉ cung cấp thông tin liên quan."
+    },
+    {
+      "term": "circumstance",
+      "partOfSpeech": "n",
+      "meaning": "hoàn cảnh",
+      "ipaUk": "/ˈsɜːkəmstəns/",
+      "ipaUs": "/ˈsɜːrkəmstæns/",
+      "example": "Under no circumstances should you open this door.",
+      "exampleTranslation": "Trong bất kỳ hoàn cảnh nào bạn cũng không được mở cánh cửa này."
+    },
+    {
+      "term": "component",
+      "partOfSpeech": "n",
+      "meaning": "thành phần",
+      "ipaUk": "/kəmˈpəʊnənt/",
+      "ipaUs": "/kəmˈpoʊnənt/",
+      "example": "The engine is a vital component of the car.",
+      "exampleTranslation": "Động cơ là một thành phần quan trọng của chiếc xe."
+    },
+    {
+      "term": "core",
+      "partOfSpeech": "n",
+      "meaning": "lõi, phần cốt lõi",
+      "ipaUk": "/kɔː(r)/",
+      "ipaUs": "/kɔːr/",
+      "example": "The core of the problem is lack of communication.",
+      "exampleTranslation": "Cốt lõi của vấn đề là thiếu giao tiếp."
+    },
+    {
+      "term": "framework",
+      "partOfSpeech": "n",
+      "meaning": "khuôn khổ",
+      "ipaUk": "/ˈfreɪmwɜːk/",
+      "ipaUs": "/ˈfreɪmwɜːrk/",
+      "example": "The report provides a framework for future research.",
+      "exampleTranslation": "Báo cáo đưa ra một khuôn khổ cho các nghiên cứu sau này."
+    },
+    {
+      "term": "instance",
+      "partOfSpeech": "n",
+      "meaning": "trường hợp, ví dụ",
+      "ipaUk": "/ˈɪnstəns/",
+      "ipaUs": "/ˈɪnstəns/",
+      "example": "In this instance, the customer was not satisfied with the service.",
+      "exampleTranslation": "Trong trường hợp này, khách hàng không hài lòng với dịch vụ."
+    },
+    {
+      "term": "outcome",
+      "partOfSpeech": "n",
+      "meaning": "kết quả",
+      "ipaUk": "/ˈaʊtkʌm/",
+      "ipaUs": "/ˈaʊtkʌm/",
+      "example": "We are waiting for the outcome of the negotiations.",
+      "exampleTranslation": "Chúng tôi đang chờ đợi kết quả của các cuộc đàm phán."
+    },
+    {
+      "term": "register",
+      "partOfSpeech": "n",
+      "meaning": "sổ đăng ký",
+      "ipaUk": "/ˈredʒɪstə(r)/",
+      "ipaUs": "/ˈredʒɪstər/",
+      "example": "The hotel keeps a register of all guests.",
+      "exampleTranslation": "Khách sạn giữ một sổ đăng ký tất cả khách."
+    },
+    {
+      "term": "scheme",
+      "partOfSpeech": "n",
+      "meaning": "kế hoạch, chương trình",
+      "ipaUk": "/skiːm/",
+      "ipaUs": "/skiːm/",
+      "example": "They introduced a new scheme to reduce traffic.",
+      "exampleTranslation": "Họ đã đưa ra một kế hoạch mới để giảm giao thông."
+    },
+    {
+      "term": "hence",
+      "partOfSpeech": "adv",
+      "meaning": "do đó",
+      "ipaUk": "/hens/",
+      "ipaUs": "/hens/",
+      "example": "He was late, hence he missed the bus.",
+      "exampleTranslation": "Anh ấy đến muộn, do đó anh ấy lỡ xe buýt."
+    },
+    {
+      "term": "internal",
+      "partOfSpeech": "adj",
+      "meaning": "nội bộ, bên trong",
+      "ipaUk": "/ɪnˈtɜːnl/",
+      "ipaUs": "/ɪnˈtɜːrnl/",
+      "example": "The company is investigating internal fraud.",
+      "exampleTranslation": "Công ty đang điều tra gian lận nội bộ."
+    },
+    {
+      "term": "external",
+      "partOfSpeech": "adj",
+      "meaning": "bên ngoài",
+      "ipaUk": "/ɪkˈstɜːnl/",
+      "ipaUs": "/ɪkˈstɜːrnl/",
+      "example": "The external walls of the building need painting.",
+      "exampleTranslation": "Những bức tường bên ngoài của toà nhà cần được sơn."
+    },
+    {
+      "term": "notion",
+      "partOfSpeech": "n",
+      "meaning": "khái niệm, ý niệm",
+      "ipaUk": "/ˈnəʊʃn/",
+      "ipaUs": "/ˈnoʊʃn/",
+      "example": "She has a clear notion of what she wants.",
+      "exampleTranslation": "Cô ấy có một khái niệm rõ ràng về điều mình muốn."
+    },
+    {
+      "term": "objective",
+      "partOfSpeech": "n",
+      "meaning": "mục tiêu",
+      "ipaUk": "/əbˈdʒektɪv/",
+      "ipaUs": "/əbˈdʒektɪv/",
+      "example": "Our objective is to increase sales.",
+      "exampleTranslation": "Mục tiêu của chúng tôi là tăng doanh số."
+    },
+    {
+      "term": "abstract",
+      "partOfSpeech": "adj",
+      "meaning": "trừu tượng",
+      "ipaUk": "/ˈæbstrækt/",
+      "ipaUs": "/ˈæbstrækt/",
+      "example": "Love is an abstract concept.",
+      "exampleTranslation": "Tình yêu là một khái niệm trừu tượng."
+    },
+    {
+      "term": "furthermore",
+      "partOfSpeech": "adv",
+      "meaning": "hơn nữa",
+      "ipaUk": "/ˌfɜːðəˈmɔː(r)/",
+      "ipaUs": "/ˌfɜːrðərˈmɔːr/",
+      "example": "The plan is risky; furthermore, it is expensive.",
+      "exampleTranslation": "Kế hoạch này rủi ro; hơn nữa, nó còn tốn kém."
+    },
+    {
+      "term": "index",
+      "partOfSpeech": "n",
+      "meaning": "chỉ mục, chỉ số",
+      "ipaUk": "/ˈɪndeks/",
+      "ipaUs": "/ˈɪndeks/",
+      "example": "You can find the topic in the index at the back of the book.",
+      "exampleTranslation": "Bạn có thể tìm chủ đề trong chỉ mục ở cuối sách."
+    },
+    {
+      "term": "input",
+      "partOfSpeech": "n",
+      "meaning": "sự đóng góp (ý kiến, công sức)",
+      "ipaUk": "/ˈɪnpʊt/",
+      "ipaUs": "/ˈɪnpʊt/",
+      "example": "We need your input on this project.",
+      "exampleTranslation": "Chúng tôi cần ý kiến đóng góp của bạn cho dự án này."
+    },
+    {
+      "term": "comprise",
+      "partOfSpeech": "v",
+      "meaning": "bao gồm",
+      "ipaUk": "/kəmˈpraɪz/",
+      "ipaUs": "/kəmˈpraɪz/",
+      "example": "The committee comprises ten members.",
+      "exampleTranslation": "Uỷ ban bao gồm mười thành viên."
+    },
+    {
+      "term": "infer",
+      "partOfSpeech": "v",
+      "meaning": "suy ra",
+      "ipaUk": "/ɪnˈfɜː(r)/",
+      "ipaUs": "/ɪnˈfɜːr/",
+      "example": "From the evidence, we can infer that he was at the scene.",
+      "exampleTranslation": "Từ bằng chứng, chúng ta có thể suy ra rằng anh ta đã ở hiện trường."
+    },
+    {
+      "term": "mode",
+      "partOfSpeech": "n",
+      "meaning": "cách thức, phương thức",
+      "ipaUk": "/məʊd/",
+      "ipaUs": "/moʊd/",
+      "example": "The bicycle is a cheap mode of transport.",
+      "exampleTranslation": "Xe đạp là một phương tiện đi lại rẻ tiền."
+    },
+    {
+      "term": "priority",
+      "partOfSpeech": "n",
+      "meaning": "ưu tiên",
+      "ipaUk": "/praɪˈɒrəti/",
+      "ipaUs": "/praɪˈɔːrəti/",
+      "example": "Safety is our top priority.",
+      "exampleTranslation": "An toàn là ưu tiên hàng đầu của chúng tôi."
+    },
+    {
+      "term": "guideline",
+      "partOfSpeech": "n",
+      "meaning": "hướng dẫn, chỉ dẫn",
+      "ipaUk": "/ˈɡaɪdlaɪn/",
+      "ipaUs": "/ˈɡaɪdlaɪn/",
+      "example": "The company has issued new guidelines for remote work.",
+      "exampleTranslation": "Công ty đã ban hành các hướng dẫn mới cho làm việc từ xa."
+    },
+    {
+      "term": "prospect",
+      "partOfSpeech": "n",
+      "meaning": "viễn cảnh, triển vọng",
+      "ipaUk": "/ˈprɒspekt/",
+      "ipaUs": "/ˈprɑːspekt/",
+      "example": "The prospect of a new job excited her.",
+      "exampleTranslation": "Triển vọng có công việc mới khiến cô ấy phấn khích."
+    },
+    {
+      "term": "anticipate",
+      "partOfSpeech": "v",
+      "meaning": "dự đoán",
+      "ipaUk": "/ænˈtɪsɪpeɪt/",
+      "ipaUs": "/ænˈtɪsɪpeɪt/",
+      "example": "We anticipate that the project will be completed by June.",
+      "exampleTranslation": "Chúng tôi dự đoán rằng dự án sẽ hoàn thành vào tháng Sáu."
+    },
+    {
+      "term": "scenario",
+      "partOfSpeech": "n",
+      "meaning": "kịch bản, tình huống",
+      "ipaUk": "/səˈnɑːriəʊ/",
+      "ipaUs": "/səˈnærioʊ/",
+      "example": "In the worst-case scenario, we might lose all our data.",
+      "exampleTranslation": "Trong tình huống xấu nhất, chúng ta có thể mất toàn bộ dữ liệu."
+    },
+    {
+      "term": "likewise",
+      "partOfSpeech": "adv",
+      "meaning": "tương tự",
+      "ipaUk": "/ˈlaɪkwaɪz/",
+      "ipaUs": "/ˈlaɪkwaɪz/",
+      "example": "She left early, and I did likewise.",
+      "exampleTranslation": "Cô ấy về sớm, và tôi cũng làm vậy."
+    },
+    {
+      "term": "advance",
+      "partOfSpeech": "n",
+      "meaning": "sự tiến bộ",
+      "ipaUk": "/ədˈvɑːns/",
+      "ipaUs": "/ədˈvæns/",
+      "example": "This is a major advance in medical science.",
+      "exampleTranslation": "Đây là một tiến bộ lớn trong khoa học y tế."
+    },
+    {
+      "term": "affair",
+      "partOfSpeech": "n",
+      "meaning": "việc, sự vụ",
+      "ipaUk": "/əˈfeə(r)/",
+      "ipaUs": "/əˈfer/",
+      "example": "The manager handled the financial affair with great care.",
+      "exampleTranslation": "Người quản lý đã xử lý sự vụ tài chính một cách cẩn thận."
+    },
+    {
+      "term": "additionally",
+      "partOfSpeech": "adv",
+      "meaning": "ngoài ra, thêm vào đó",
+      "ipaUk": "/əˈdɪʃənəli/",
+      "ipaUs": "/əˈdɪʃənəli/",
+      "example": "The hotel has a pool; additionally, it offers free breakfast.",
+      "exampleTranslation": "Khách sạn có hồ bơi; ngoài ra, nó còn cung cấp bữa sáng miễn phí."
+    },
+    {
+      "term": "approval",
+      "partOfSpeech": "n",
+      "meaning": "sự chấp thuận",
+      "ipaUk": "/əˈpruːvl/",
+      "ipaUs": "/əˈpruːvl/",
+      "example": "The project cannot start without the manager's approval.",
+      "exampleTranslation": "Dự án không thể bắt đầu nếu không có sự chấp thuận của người quản lý."
+    },
+    {
+      "term": "assessment",
+      "partOfSpeech": "n",
+      "meaning": "sự đánh giá",
+      "ipaUk": "/əˈsesmənt/",
+      "ipaUs": "/əˈsesmənt/",
+      "example": "The assessment of the project took two weeks.",
+      "exampleTranslation": "Việc đánh giá dự án mất hai tuần."
+    },
+    {
+      "term": "associate",
+      "partOfSpeech": "v",
+      "meaning": "liên tưởng, gắn liền",
+      "ipaUk": "/əˈsəʊsieɪt/",
+      "ipaUs": "/əˈsoʊsieɪt/",
+      "example": "Most people associate Paris with romance.",
+      "exampleTranslation": "Hầu hết mọi người liên tưởng Paris với sự lãng mạn."
+    },
+    {
+      "term": "associated",
+      "partOfSpeech": "adj",
+      "meaning": "liên quan",
+      "ipaUk": "/əˈsəʊsieɪtɪd/",
+      "ipaUs": "/əˈsoʊsieɪtɪd/",
+      "example": "There are many risks associated with smoking.",
+      "exampleTranslation": "Có nhiều rủi ro liên quan đến hút thuốc."
+    },
+    {
+      "term": "barrier",
+      "partOfSpeech": "n",
+      "meaning": "rào chắn, rào cản",
+      "ipaUk": "/ˈbæriə(r)/",
+      "ipaUs": "/ˈbæriər/",
+      "example": "Police put up barriers to keep the crowd back.",
+      "exampleTranslation": "Cảnh sát dựng rào chắn để ngăn đám đông."
+    },
+    {
+      "term": "being",
+      "partOfSpeech": "n",
+      "meaning": "sự tồn tại",
+      "ipaUk": "/ˈbiːɪŋ/",
+      "ipaUs": "/ˈbiːɪŋ/",
+      "example": "The universe came into being billions of years ago.",
+      "exampleTranslation": "Vũ trụ đã hình thành cách đây hàng tỷ năm."
+    },
+    {
+      "term": "assistance",
+      "partOfSpeech": "n",
+      "meaning": "sự trợ giúp",
+      "ipaUk": "/əˈsɪstəns/",
+      "ipaUs": "/əˈsɪstəns/",
+      "example": "The company provided financial assistance to the victims.",
+      "exampleTranslation": "Công ty đã cung cấp hỗ trợ tài chính cho các nạn nhân."
+    },
+    {
+      "term": "assumption",
+      "partOfSpeech": "n",
+      "meaning": "giả định",
+      "ipaUk": "/əˈsʌmpʃn/",
+      "ipaUs": "/əˈsʌmpʃn/",
+      "example": "We made the assumption that prices would rise.",
+      "exampleTranslation": "Chúng tôi đã đưa ra giả định rằng giá cả sẽ tăng."
+    },
+    {
+      "term": "combination",
+      "partOfSpeech": "n",
+      "meaning": "sự kết hợp",
+      "ipaUk": "/ˌkɒmbɪˈneɪʃn/",
+      "ipaUs": "/ˌkɑːmbɪˈneɪʃn/",
+      "example": "A combination of hard work and talent led to her success.",
+      "exampleTranslation": "Sự kết hợp giữa làm việc chăm chỉ và tài năng đã dẫn đến thành công của cô ấy."
+    },
+    {
+      "term": "commitment",
+      "partOfSpeech": "n",
+      "meaning": "cam kết",
+      "ipaUk": "/kəˈmɪtmənt/",
+      "ipaUs": "/kəˈmɪtmənt/",
+      "example": "She has a strong commitment to her work.",
+      "exampleTranslation": "Cô ấy có một cam kết mạnh mẽ với công việc."
+    },
+    {
+      "term": "concentration",
+      "partOfSpeech": "n",
+      "meaning": "sự tập trung",
+      "ipaUk": "/ˌkɒnsnˈtreɪʃn/",
+      "ipaUs": "/ˌkɑːnsnˈtreɪʃn/",
+      "example": "The job requires great concentration.",
+      "exampleTranslation": "Công việc đòi hỏi sự tập trung cao độ."
+    },
+    {
+      "term": "consideration",
+      "partOfSpeech": "n",
+      "meaning": "sự cân nhắc",
+      "ipaUk": "/kənˌsɪdəˈreɪʃn/",
+      "ipaUs": "/kənˌsɪdəˈreɪʃn/",
+      "example": "After careful consideration, she decided to accept the job.",
+      "exampleTranslation": "Sau khi cân nhắc cẩn thận, cô ấy quyết định nhận công việc."
+    },
+    {
+      "term": "criterion",
+      "partOfSpeech": "n",
+      "meaning": "tiêu chí",
+      "ipaUk": "/kraɪˈtɪəriən/",
+      "ipaUs": "/kraɪˈtɪriən/",
+      "example": "The main criterion for success is customer satisfaction.",
+      "exampleTranslation": "Tiêu chí chính cho sự thành công là sự hài lòng của khách hàng."
+    },
+    {
+      "term": "certainty",
+      "partOfSpeech": "n",
+      "meaning": "sự chắc chắn",
+      "ipaUk": "/ˈsɜːtnti/",
+      "ipaUs": "/ˈsɜːrtnti/",
+      "example": "I can say with certainty that he is honest.",
+      "exampleTranslation": "Tôi có thể nói với sự chắc chắn rằng anh ấy trung thực."
+    },
+    {
+      "term": "division",
+      "partOfSpeech": "n",
+      "meaning": "sự phân chia",
+      "ipaUk": "/dɪˈvɪʒn/",
+      "ipaUs": "/dɪˈvɪʒn/",
+      "example": "The division of labour makes the work more efficient.",
+      "exampleTranslation": "Sự phân chia lao động làm cho công việc hiệu quả hơn."
+    },
+    {
+      "term": "elsewhere",
+      "partOfSpeech": "adv",
+      "meaning": "nơi khác",
+      "ipaUk": "/ˌelsˈweə(r)/",
+      "ipaUs": "/ˌelsˈwer/",
+      "example": "The product is not available here; try elsewhere.",
+      "exampleTranslation": "Sản phẩm không có ở đây; hãy thử nơi khác."
+    },
+    {
+      "term": "consequently",
+      "partOfSpeech": "adv",
+      "meaning": "do đó, vì vậy",
+      "ipaUk": "/ˈkɒnsɪkwəntli/",
+      "ipaUs": "/ˈkɑːnsɪkwentli/",
+      "example": "He didn't study; consequently, he failed the exam.",
+      "exampleTranslation": "Anh ấy không học; do đó, anh ấy đã trượt kỳ thi."
+    },
+    {
+      "term": "existence",
+      "partOfSpeech": "n",
+      "meaning": "sự tồn tại",
+      "ipaUk": "/ɪɡˈzɪstəns/",
+      "ipaUs": "/ɪɡˈzɪstəns/",
+      "example": "The existence of aliens is still unproven.",
+      "exampleTranslation": "Sự tồn tại của người ngoài hành tinh vẫn chưa được chứng minh."
+    },
+    {
+      "term": "failure",
+      "partOfSpeech": "n",
+      "meaning": "sự thất bại",
+      "ipaUk": "/ˈfeɪljə(r)/",
+      "ipaUs": "/ˈfeɪljər/",
+      "example": "The project ended in failure.",
+      "exampleTranslation": "Dự án đã kết thúc trong sự thất bại."
+    },
+    {
+      "term": "fault",
+      "partOfSpeech": "n",
+      "meaning": "lỗi",
+      "ipaUk": "/fɔːlt/",
+      "ipaUs": "/fɔːlt/",
+      "example": "It was my fault.",
+      "exampleTranslation": "Đó là lỗi của tôi."
+    },
+    {
+      "term": "crack",
+      "partOfSpeech": "n",
+      "meaning": "vết nứt",
+      "ipaUk": "/kræk/",
+      "ipaUs": "/kræk/",
+      "example": "There was a crack in the wall after the earthquake.",
+      "exampleTranslation": "Có một vết nứt trên tường sau trận động đất."
+    },
+    {
+      "term": "harm",
+      "partOfSpeech": "n",
+      "meaning": "tổn hại, thiệt hại",
+      "ipaUk": "/hɑːm/",
+      "ipaUs": "/hɑːrm/",
+      "example": "The storm caused serious harm to the crops.",
+      "exampleTranslation": "Cơn bão đã gây ra thiệt hại nghiêm trọng cho mùa màng."
+    },
+    {
+      "term": "differ",
+      "partOfSpeech": "v",
+      "meaning": "khác nhau",
+      "ipaUk": "/ˈdɪfə(r)/",
+      "ipaUs": "/ˈdɪfər/",
+      "example": "The two plans differ in many ways.",
+      "exampleTranslation": "Hai kế hoạch khác nhau ở nhiều điểm."
+    },
+    {
+      "term": "inner",
+      "partOfSpeech": "adj",
+      "meaning": "bên trong",
+      "ipaUk": "/ˈɪnə(r)/",
+      "ipaUs": "/ˈɪnər/",
+      "example": "The inner walls of the house are painted white.",
+      "exampleTranslation": "Các bức tường bên trong ngôi nhà được sơn trắng."
+    },
+    {
+      "term": "judgement",
+      "partOfSpeech": "n",
+      "meaning": "óc phán đoán",
+      "ipaUk": "/ˈdʒʌdʒmənt/",
+      "ipaUs": "/ˈdʒʌdʒmənt/",
+      "example": "You should trust your own judgement in this matter.",
+      "exampleTranslation": "Bạn nên tin vào sự phán xét của chính mình trong vấn đề này."
+    },
+    {
+      "term": "load",
+      "partOfSpeech": "n",
+      "meaning": "tải trọng, hàng chở",
+      "ipaUk": "/ləʊd/",
+      "ipaUs": "/loʊd/",
+      "example": "The lorry carried a heavy load of bricks.",
+      "exampleTranslation": "Chiếc xe tải chở một tải gạch nặng."
+    },
+    {
+      "term": "means",
+      "partOfSpeech": "n",
+      "meaning": "phương tiện",
+      "ipaUk": "/miːnz/",
+      "ipaUs": "/miːnz/",
+      "example": "Email is a quick means of communication.",
+      "exampleTranslation": "Email là một phương tiện liên lạc nhanh chóng."
+    },
+    {
+      "term": "exception",
+      "partOfSpeech": "n",
+      "meaning": "ngoại lệ",
+      "ipaUk": "/ɪkˈsepʃn/",
+      "ipaUs": "/ɪkˈsepʃn/",
+      "example": "There is an exception to every rule.",
+      "exampleTranslation": "Có một ngoại lệ cho mọi quy tắc."
+    },
+    {
+      "term": "opening",
+      "partOfSpeech": "n",
+      "meaning": "lỗ hổng, khe hở",
+      "ipaUk": "/ˈəʊpənɪŋ/",
+      "ipaUs": "/ˈoʊpənɪŋ/",
+      "example": "There was a small opening in the wall.",
+      "exampleTranslation": "Có một lỗ hổng nhỏ trên tường."
+    },
+    {
+      "term": "origin",
+      "partOfSpeech": "n",
+      "meaning": "nguồn gốc",
+      "ipaUk": "/ˈɒrɪdʒɪn/",
+      "ipaUs": "/ˈɔːrɪdʒɪn/",
+      "example": "The origin of the river is in the mountains.",
+      "exampleTranslation": "Nguồn gốc của con sông là ở trên núi."
+    },
+    {
+      "term": "otherwise",
+      "partOfSpeech": "adv",
+      "meaning": "nếu không thì",
+      "ipaUk": "/ˈʌðəwaɪz/",
+      "ipaUs": "/ˈʌðərwaɪz/",
+      "example": "You should study, otherwise you might fail the exam.",
+      "exampleTranslation": "Bạn nên học, nếu không thì bạn có thể trượt kỳ thi."
+    },
+    {
+      "term": "formation",
+      "partOfSpeech": "n",
+      "meaning": "sự hình thành",
+      "ipaUk": "/fɔːˈmeɪʃn/",
+      "ipaUs": "/fɔːrˈmeɪʃn/",
+      "example": "The formation of the new team took several weeks.",
+      "exampleTranslation": "Sự hình thành của đội mới mất vài tuần."
+    },
+    {
+      "term": "fragment",
+      "partOfSpeech": "n",
+      "meaning": "mảnh vỡ",
+      "ipaUk": "/ˈfræɡmənt/",
+      "ipaUs": "/ˈfræɡmənt/",
+      "example": "Archaeologists found fragments of ancient pottery.",
+      "exampleTranslation": "Các nhà khảo cổ đã tìm thấy những mảnh vỡ của đồ gốm cổ."
+    },
+    {
+      "term": "pile",
+      "partOfSpeech": "n",
+      "meaning": "đống",
+      "ipaUk": "/paɪl/",
+      "ipaUs": "/paɪl/",
+      "example": "There is a pile of books on the table.",
+      "exampleTranslation": "Có một đống sách trên bàn."
+    },
+    {
+      "term": "presence",
+      "partOfSpeech": "n",
+      "meaning": "sự hiện diện",
+      "ipaUk": "/ˈprezns/",
+      "ipaUs": "/ˈprezns/",
+      "example": "Her presence at the meeting was appreciated.",
+      "exampleTranslation": "Sự hiện diện của cô ấy tại cuộc họp được đánh giá cao."
+    },
+    {
+      "term": "procedure",
+      "partOfSpeech": "n",
+      "meaning": "thủ tục",
+      "ipaUk": "/prəˈsiːdʒə(r)/",
+      "ipaUs": "/prəˈsiːdʒər/",
+      "example": "Follow the safety procedure when using the machine.",
+      "exampleTranslation": "Hãy tuân theo thủ tục an toàn khi sử dụng máy."
+    },
+    {
+      "term": "protection",
+      "partOfSpeech": "n",
+      "meaning": "sự bảo vệ",
+      "ipaUk": "/prəˈtekʃn/",
+      "ipaUs": "/prəˈtekʃn/",
+      "example": "The vaccine offers protection against the virus.",
+      "exampleTranslation": "Vắc-xin cung cấp sự bảo vệ chống lại vi-rút."
+    },
+    {
+      "term": "reduction",
+      "partOfSpeech": "n",
+      "meaning": "sự giảm bớt",
+      "ipaUk": "/rɪˈdʌkʃn/",
+      "ipaUs": "/rɪˈdʌkʃn/",
+      "example": "The reduction in prices attracted many new customers.",
+      "exampleTranslation": "Việc giảm giá đã thu hút nhiều khách hàng mới."
+    },
+    {
+      "term": "requirement",
+      "partOfSpeech": "n",
+      "meaning": "yêu cầu, điều kiện",
+      "ipaUk": "/rɪˈkwaɪəmənt/",
+      "ipaUs": "/rɪˈkwaɪərmənt/",
+      "example": "Meeting the requirements is essential for graduation.",
+      "exampleTranslation": "Đáp ứng các yêu cầu là cần thiết để tốt nghiệp."
+    },
+    {
+      "term": "implication",
+      "partOfSpeech": "n",
+      "meaning": "hệ quả, tác động",
+      "ipaUk": "/ˌɪmplɪˈkeɪʃn/",
+      "ipaUs": "/ˌɪmplɪˈkeɪʃn/",
+      "example": "The new law has serious implications for small businesses.",
+      "exampleTranslation": "Luật mới có những hệ quả nghiêm trọng đối với doanh nghiệp nhỏ."
+    },
+    {
+      "term": "indication",
+      "partOfSpeech": "n",
+      "meaning": "dấu hiệu",
+      "ipaUk": "/ˌɪndɪˈkeɪʃn/",
+      "ipaUs": "/ˌɪndɪˈkeɪʃn/",
+      "example": "There is no indication that the situation will improve.",
+      "exampleTranslation": "Không có dấu hiệu nào cho thấy tình hình sẽ cải thiện."
+    },
+    {
+      "term": "selection",
+      "partOfSpeech": "n",
+      "meaning": "sự lựa chọn",
+      "ipaUk": "/sɪˈlekʃn/",
+      "ipaUs": "/sɪˈlekʃn/",
+      "example": "The selection of candidates was difficult.",
+      "exampleTranslation": "Việc lựa chọn ứng viên rất khó khăn."
+    },
+    {
+      "term": "session",
+      "partOfSpeech": "n",
+      "meaning": "buổi, phiên",
+      "ipaUk": "/ˈseʃn/",
+      "ipaUs": "/ˈseʃn/",
+      "example": "The training session lasted two hours.",
+      "exampleTranslation": "Buổi tập huấn kéo dài hai tiếng."
+    },
+    {
+      "term": "limitation",
+      "partOfSpeech": "n",
+      "meaning": "sự hạn chế",
+      "ipaUk": "/ˌlɪmɪˈteɪʃn/",
+      "ipaUs": "/ˌlɪmɪˈteɪʃn/",
+      "example": "The project has several limitations due to budget cuts.",
+      "exampleTranslation": "Dự án có một số hạn chế do cắt giảm ngân sách."
+    },
+    {
+      "term": "thus",
+      "partOfSpeech": "adv",
+      "meaning": "do đó, như vậy",
+      "ipaUk": "/ðʌs/",
+      "ipaUs": "/ðʌs/",
+      "example": "He studied hard and thus passed the exam.",
+      "exampleTranslation": "Anh ấy học hành chăm chỉ và do đó đã đỗ kỳ thi."
+    },
+    {
+      "term": "marker",
+      "partOfSpeech": "n",
+      "meaning": "vật đánh dấu, cột mốc",
+      "ipaUk": "/ˈmɑːkə(r)/",
+      "ipaUs": "/ˈmɑːrkər/",
+      "example": "The stone served as a marker for the boundary.",
+      "exampleTranslation": "Hòn đá dùng làm cột mốc ranh giới."
+    },
+    {
+      "term": "transition",
+      "partOfSpeech": "n",
+      "meaning": "sự chuyển tiếp",
+      "ipaUk": "/trænˈzɪʃn/",
+      "ipaUs": "/trænˈzɪʃn/",
+      "example": "The transition from school to university can be challenging.",
+      "exampleTranslation": "Sự chuyển tiếp từ trường học lên đại học có thể đầy thử thách."
+    },
+    {
+      "term": "moreover",
+      "partOfSpeech": "adv",
+      "meaning": "hơn nữa",
+      "ipaUk": "/mɔːrˈəʊvə(r)/",
+      "ipaUs": "/mɔːrˈoʊvər/",
+      "example": "The plan is risky; moreover, it is expensive.",
+      "exampleTranslation": "Kế hoạch này mạo hiểm; hơn nữa, nó còn đắt đỏ."
+    },
+    {
+      "term": "necessity",
+      "partOfSpeech": "n",
+      "meaning": "thứ cần thiết, nhu cầu thiết yếu",
+      "ipaUk": "/nəˈsesəti/",
+      "ipaUs": "/nəˈsesəti/",
+      "example": "Food is a basic necessity.",
+      "exampleTranslation": "Thức ăn là một nhu cầu cơ bản."
+    },
+    {
+      "term": "obstacle",
+      "partOfSpeech": "n",
+      "meaning": "chướng ngại vật",
+      "ipaUk": "/ˈɒbstəkl/",
+      "ipaUs": "/ˈɑːbstəkl/",
+      "example": "The fallen tree was an obstacle on the road.",
+      "exampleTranslation": "Cây đổ là một chướng ngại vật trên đường."
+    },
+    {
+      "term": "pursuit",
+      "partOfSpeech": "n",
+      "meaning": "sự theo đuổi",
+      "ipaUk": "/pəˈsjuːt/",
+      "ipaUs": "/pərˈsuːt/",
+      "example": "The pursuit of happiness is a fundamental human right.",
+      "exampleTranslation": "Việc theo đuổi hạnh phúc là một quyền cơ bản của con người."
+    },
+    {
+      "term": "reckon",
+      "partOfSpeech": "v",
+      "meaning": "cho là, nghĩ rằng",
+      "ipaUk": "/ˈrekən/",
+      "ipaUs": "/ˈrekən/",
+      "example": "I reckon it will take about an hour to finish.",
+      "exampleTranslation": "Tôi nghĩ là sẽ mất khoảng một giờ để làm xong."
+    },
+    {
+      "term": "recognition",
+      "partOfSpeech": "n",
+      "meaning": "sự nhận ra",
+      "ipaUk": "/ˌrekəɡˈnɪʃn/",
+      "ipaUs": "/ˌrekəɡˈnɪʃn/",
+      "example": "He showed no recognition when he saw his old friend.",
+      "exampleTranslation": "Anh ấy không có biểu hiện nhận ra khi gặp lại người bạn cũ."
+    },
+    {
+      "term": "registration",
+      "partOfSpeech": "n",
+      "meaning": "sự đăng ký",
+      "ipaUk": "/ˌredʒɪˈstreɪʃn/",
+      "ipaUs": "/ˌredʒɪˈstreɪʃn/",
+      "example": "Registration for the course is now open.",
+      "exampleTranslation": "Việc đăng ký khoá học hiện đã mở."
+    },
+    {
+      "term": "shortage",
+      "partOfSpeech": "n",
+      "meaning": "sự thiếu hụt",
+      "ipaUk": "/ˈʃɔːtɪdʒ/",
+      "ipaUs": "/ˈʃɔːrtɪdʒ/",
+      "example": "There is a shortage of water in the region.",
+      "exampleTranslation": "Có sự thiếu hụt nước trong khu vực."
+    },
+    {
+      "term": "significance",
+      "partOfSpeech": "n",
+      "meaning": "tầm quan trọng",
+      "ipaUk": "/sɪɡˈnɪfɪkəns/",
+      "ipaUs": "/sɪɡˈnɪfɪkəns/",
+      "example": "The discovery has great significance for science.",
+      "exampleTranslation": "Phát hiện này có tầm quan trọng lớn đối với khoa học."
+    },
+    {
+      "term": "speculate",
+      "partOfSpeech": "v",
+      "meaning": "suy đoán",
+      "ipaUk": "/ˈspekjuleɪt/",
+      "ipaUs": "/ˈspekjuleɪt/",
+      "example": "We can only speculate about what happened.",
+      "exampleTranslation": "Chúng ta chỉ có thể suy đoán về những gì đã xảy ra."
+    },
+    {
+      "term": "speculation",
+      "partOfSpeech": "n",
+      "meaning": "sự suy đoán",
+      "ipaUk": "/ˌspekjuˈleɪʃn/",
+      "ipaUs": "/ˌspekjuˈleɪʃn/",
+      "example": "There is much speculation about the cause of the accident.",
+      "exampleTranslation": "Có nhiều sự suy đoán về nguyên nhân của vụ tai nạn."
+    },
+    {
+      "term": "survival",
+      "partOfSpeech": "n",
+      "meaning": "sự sống sót",
+      "ipaUk": "/səˈvaɪvl/",
+      "ipaUs": "/sərˈvaɪvl/",
+      "example": "Survival in the desert is difficult.",
+      "exampleTranslation": "Sự sống sót trên sa mạc rất khó khăn."
+    },
+    {
+      "term": "variation",
+      "partOfSpeech": "n",
+      "meaning": "sự biến đổi",
+      "ipaUk": "/ˌveəriˈeɪʃn/",
+      "ipaUs": "/ˌveriˈeɪʃn/",
+      "example": "There is a slight variation in temperature today.",
+      "exampleTranslation": "Có một sự biến đổi nhỏ về nhiệt độ hôm nay."
+    }
+  ]
+}

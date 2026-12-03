@@ -1,0 +1,278 @@
+{
+  "slug": "toeic-b2-du-lich",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "du-lich",
+  "words": [
+    {
+      "term": "overseas",
+      "partOfSpeech": "adv",
+      "meaning": "ở nước ngoài",
+      "ipaUk": "/ˌəʊvəˈsiːz/",
+      "ipaUs": "/ˌoʊvərˈsiːz/",
+      "example": "She wants to work overseas after graduation.",
+      "exampleTranslation": "Cô ấy muốn làm việc ở nước ngoài sau khi tốt nghiệp."
+    },
+    {
+      "term": "aircraft",
+      "partOfSpeech": "n",
+      "meaning": "máy bay",
+      "ipaUk": "/ˈeəkrɑːft/",
+      "ipaUs": "/ˈerkræft/",
+      "example": "The aircraft landed safely.",
+      "exampleTranslation": "Chiếc máy bay đã hạ cánh an toàn."
+    },
+    {
+      "term": "booking",
+      "partOfSpeech": "n",
+      "meaning": "việc đặt trước",
+      "ipaUk": "/ˈbʊkɪŋ/",
+      "ipaUs": "/ˈbʊkɪŋ/",
+      "example": "I made a booking for a hotel room.",
+      "exampleTranslation": "Tôi đã đặt trước một phòng khách sạn."
+    },
+    {
+      "term": "cabin",
+      "partOfSpeech": "n",
+      "meaning": "buồng ngủ trên tàu",
+      "ipaUk": "/ˈkæbɪn/",
+      "ipaUs": "/ˈkæbɪn/",
+      "example": "We stayed in a small cabin on the ship.",
+      "exampleTranslation": "Chúng tôi ở trong một buồng nhỏ trên tàu."
+    },
+    {
+      "term": "crash",
+      "partOfSpeech": "n",
+      "meaning": "tai nạn xe",
+      "ipaUk": "/kræʃ/",
+      "ipaUs": "/kræʃ/",
+      "example": "He was injured in a car crash.",
+      "exampleTranslation": "Anh ấy bị thương trong một vụ tai nạn xe hơi."
+    },
+    {
+      "term": "crew",
+      "partOfSpeech": "n",
+      "meaning": "thuỷ thủ đoàn, phi hành đoàn",
+      "ipaUk": "/kruː/",
+      "ipaUs": "/kruː/",
+      "example": "The ship's crew prepared for departure.",
+      "exampleTranslation": "Thuỷ thủ đoàn chuẩn bị cho tàu khởi hành."
+    },
+    {
+      "term": "delay",
+      "partOfSpeech": "v",
+      "meaning": "trì hoãn",
+      "ipaUk": "/dɪˈleɪ/",
+      "ipaUs": "/dɪˈleɪ/",
+      "example": "The heavy rain delayed the train.",
+      "exampleTranslation": "Mưa lớn đã làm trì hoãn chuyến tàu."
+    },
+    {
+      "term": "exploration",
+      "partOfSpeech": "n",
+      "meaning": "sự thám hiểm",
+      "ipaUk": "/ˌekspləˈreɪʃn/",
+      "ipaUs": "/ˌekspləˈreɪʃn/",
+      "example": "Space exploration has led to many discoveries.",
+      "exampleTranslation": "Sự thám hiểm không gian đã dẫn đến nhiều khám phá."
+    },
+    {
+      "term": "cruise",
+      "partOfSpeech": "n",
+      "meaning": "chuyến du ngoạn trên biển",
+      "ipaUk": "/kruːz/",
+      "ipaUs": "/kruːz/",
+      "example": "They went on a cruise around the Caribbean islands.",
+      "exampleTranslation": "Họ đã đi một chuyến du ngoạn trên biển quanh các đảo Caribe."
+    },
+    {
+      "term": "deck",
+      "partOfSpeech": "n",
+      "meaning": "sàn tàu, boong",
+      "ipaUk": "/dek/",
+      "ipaUs": "/dek/",
+      "example": "We sat on the deck and watched the sunset.",
+      "exampleTranslation": "Chúng tôi ngồi trên boong tàu và ngắm hoàng hôn."
+    },
+    {
+      "term": "depart",
+      "partOfSpeech": "v",
+      "meaning": "khởi hành",
+      "ipaUk": "/dɪˈpɑːt/",
+      "ipaUs": "/dɪˈpɑːrt/",
+      "example": "The train will depart from platform 3 in ten minutes.",
+      "exampleTranslation": "Tàu sẽ khởi hành từ sân ga số 3 trong mười phút nữa."
+    },
+    {
+      "term": "fare",
+      "partOfSpeech": "n",
+      "meaning": "tiền vé",
+      "ipaUk": "/feə(r)/",
+      "ipaUs": "/fer/",
+      "example": "The bus fare is £2.",
+      "exampleTranslation": "Giá vé xe buýt là 2 bảng."
+    },
+    {
+      "term": "harbour",
+      "partOfSpeech": "n",
+      "meaning": "bến cảng",
+      "ipaUk": "/ˈhɑːbə(r)/",
+      "ipaUs": "/ˈhɑːrbər/",
+      "example": "The ship entered the harbour at dawn.",
+      "exampleTranslation": "Con tàu vào bến cảng lúc bình minh."
+    },
+    {
+      "term": "helmet",
+      "partOfSpeech": "n",
+      "meaning": "mũ bảo hiểm",
+      "ipaUk": "/ˈhelmɪt/",
+      "ipaUs": "/ˈhelmɪt/",
+      "example": "You must wear a helmet when riding a bike.",
+      "exampleTranslation": "Bạn phải đội mũ bảo hiểm khi đi xe đạp."
+    },
+    {
+      "term": "highway",
+      "partOfSpeech": "n",
+      "meaning": "xa lộ, quốc lộ",
+      "ipaUk": "/ˈhaɪweɪ/",
+      "ipaUs": "/ˈhaɪweɪ/",
+      "example": "We took the highway to get to the city faster.",
+      "exampleTranslation": "Chúng tôi đi xa lộ để đến thành phố nhanh hơn."
+    },
+    {
+      "term": "reserve",
+      "partOfSpeech": "v",
+      "meaning": "đặt trước",
+      "ipaUk": "/rɪˈzɜːv/",
+      "ipaUs": "/rɪˈzɜːrv/",
+      "example": "We reserved a table for two at the restaurant.",
+      "exampleTranslation": "Chúng tôi đã đặt trước một bàn cho hai người ở nhà hàng."
+    },
+    {
+      "term": "resort",
+      "partOfSpeech": "n",
+      "meaning": "khu nghỉ dưỡng",
+      "ipaUk": "/rɪˈzɔːt/",
+      "ipaUs": "/rɪˈzɔːrt/",
+      "example": "We spent our holiday at a beautiful beach resort.",
+      "exampleTranslation": "Chúng tôi đã dành kỳ nghỉ tại một khu nghỉ dưỡng bãi biển tuyệt đẹp."
+    },
+    {
+      "term": "jet",
+      "partOfSpeech": "n",
+      "meaning": "máy bay phản lực",
+      "ipaUk": "/dʒet/",
+      "ipaUs": "/dʒet/",
+      "example": "The jet flew across the ocean.",
+      "exampleTranslation": "Chiếc máy bay phản lực bay qua đại dương."
+    },
+    {
+      "term": "landing",
+      "partOfSpeech": "n",
+      "meaning": "sự hạ cánh",
+      "ipaUk": "/ˈlændɪŋ/",
+      "ipaUs": "/ˈlændɪŋ/",
+      "example": "The plane made a smooth landing.",
+      "exampleTranslation": "Máy bay đã hạ cánh êm ái."
+    },
+    {
+      "term": "lane",
+      "partOfSpeech": "n",
+      "meaning": "đường làng, ngõ nhỏ",
+      "ipaUk": "/leɪn/",
+      "ipaUs": "/leɪn/",
+      "example": "They walked down the narrow lane.",
+      "exampleTranslation": "Họ đi bộ dọc theo con đường nhỏ hẹp."
+    },
+    {
+      "term": "tunnel",
+      "partOfSpeech": "n",
+      "meaning": "đường hầm",
+      "ipaUk": "/ˈtʌnl/",
+      "ipaUs": "/ˈtʌnl/",
+      "example": "The train entered a long tunnel.",
+      "exampleTranslation": "Tàu hoả đi vào một đường hầm dài."
+    },
+    {
+      "term": "monument",
+      "partOfSpeech": "n",
+      "meaning": "tượng đài",
+      "ipaUk": "/ˈmɒnjumənt/",
+      "ipaUs": "/ˈmɑːnjumənt/",
+      "example": "The monument honours the soldiers who died in the war.",
+      "exampleTranslation": "Tượng đài tôn vinh những người lính đã hy sinh trong chiến tranh."
+    },
+    {
+      "term": "navigation",
+      "partOfSpeech": "n",
+      "meaning": "sự điều hướng, dẫn đường",
+      "ipaUk": "/ˌnævɪˈɡeɪʃn/",
+      "ipaUs": "/ˌnævɪˈɡeɪʃn/",
+      "example": "Good navigation is essential for sailing.",
+      "exampleTranslation": "Điều hướng tốt là cần thiết cho việc chèo thuyền."
+    },
+    {
+      "term": "overnight",
+      "partOfSpeech": "adv",
+      "meaning": "qua đêm",
+      "ipaUk": "/ˌəʊvəˈnaɪt/",
+      "ipaUs": "/ˌoʊvərˈnaɪt/",
+      "example": "They stayed overnight at a small hotel.",
+      "exampleTranslation": "Họ ở lại qua đêm tại một khách sạn nhỏ."
+    },
+    {
+      "term": "rail",
+      "partOfSpeech": "n",
+      "meaning": "thanh chắn",
+      "ipaUk": "/reɪl/",
+      "ipaUs": "/reɪl/",
+      "example": "Hold the rail while walking down the stairs.",
+      "exampleTranslation": "Hãy vịn thanh chắn khi đi xuống cầu thang."
+    },
+    {
+      "term": "terminal",
+      "partOfSpeech": "n",
+      "meaning": "nhà ga",
+      "ipaUk": "/ˈtɜːmɪnl/",
+      "ipaUs": "/ˈtɜːrmɪnl/",
+      "example": "We waited at the terminal for our flight.",
+      "exampleTranslation": "Chúng tôi chờ ở nhà ga cho chuyến bay."
+    },
+    {
+      "term": "transportation",
+      "partOfSpeech": "n",
+      "meaning": "(hệ thống) giao thông vận tải",
+      "ipaUk": "/ˌtrænspɔːˈteɪʃn/",
+      "ipaUs": "/ˌtrænspərˈteɪʃn/",
+      "example": "Public transportation is essential in big cities.",
+      "exampleTranslation": "Giao thông công cộng rất cần thiết ở các thành phố lớn."
+    },
+    {
+      "term": "visa",
+      "partOfSpeech": "n",
+      "meaning": "thị thực",
+      "ipaUk": "/ˈviːzə/",
+      "ipaUs": "/ˈviːzə/",
+      "example": "She applied for a visa to travel to the United States.",
+      "exampleTranslation": "Cô ấy đã nộp đơn xin thị thực để đi du lịch Hoa Kỳ."
+    },
+    {
+      "term": "wander",
+      "partOfSpeech": "v",
+      "meaning": "lang thang",
+      "ipaUk": "/ˈwɒndə(r)/",
+      "ipaUs": "/ˈwɑːndər/",
+      "example": "He likes to wander through the streets of the old town.",
+      "exampleTranslation": "Anh ấy thích lang thang qua các con phố của khu phố cổ."
+    },
+    {
+      "term": "commute",
+      "partOfSpeech": "v",
+      "meaning": "đi làm hằng ngày (đi lại từ nhà)",
+      "ipaUk": "/kəˈmjuːt/",
+      "ipaUs": "/kəˈmjuːt/",
+      "example": "She commutes from Oxford to London every day.",
+      "exampleTranslation": "Ngày nào cô ấy cũng đi làm từ Oxford lên London."
+    }
+  ]
+}

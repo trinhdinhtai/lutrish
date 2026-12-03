@@ -1,0 +1,116 @@
+{
+  "slug": "toeic-b2-an-uong",
+  "course": "toeic",
+  "level": "785-944",
+  "topic": "an-uong",
+  "words": [
+    {
+      "term": "bitter",
+      "partOfSpeech": "adj",
+      "meaning": "đắng",
+      "ipaUk": "/ˈbɪtə(r)/",
+      "ipaUs": "/ˈbɪtər/",
+      "example": "The medicine tastes bitter.",
+      "exampleTranslation": "Thuốc có vị đắng."
+    },
+    {
+      "term": "chop",
+      "partOfSpeech": "v",
+      "meaning": "chặt, băm",
+      "ipaUk": "/tʃɒp/",
+      "ipaUs": "/tʃɑːp/",
+      "example": "She chopped the onions finely.",
+      "exampleTranslation": "Cô ấy băm nhỏ hành tây."
+    },
+    {
+      "term": "dairy",
+      "partOfSpeech": "n",
+      "meaning": "sản phẩm từ sữa",
+      "ipaUk": "/ˈdeəri/",
+      "ipaUs": "/ˈderi/",
+      "example": "The store sells dairy products like milk and cheese.",
+      "exampleTranslation": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai."
+    },
+    {
+      "term": "flavour",
+      "partOfSpeech": "n",
+      "meaning": "hương vị",
+      "ipaUk": "/ˈfleɪvə(r)/",
+      "ipaUs": "/ˈfleɪvər/",
+      "example": "I love the flavour of chocolate ice cream.",
+      "exampleTranslation": "Tôi thích hương vị kem sô cô la."
+    },
+    {
+      "term": "grocery",
+      "partOfSpeech": "n",
+      "meaning": "hàng tạp hoá",
+      "ipaUk": "/ˈɡrəʊsəri/",
+      "ipaUs": "/ˈɡroʊsəri/",
+      "example": "I need to buy groceries for the week.",
+      "exampleTranslation": "Tôi cần mua hàng tạp hoá cho tuần này."
+    },
+    {
+      "term": "herb",
+      "partOfSpeech": "n",
+      "meaning": "thảo mộc",
+      "ipaUk": "/hɜːb/",
+      "ipaUs": "/ɜːrb/",
+      "example": "Basil is a common herb used in cooking.",
+      "exampleTranslation": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn."
+    },
+    {
+      "term": "raw",
+      "partOfSpeech": "adj",
+      "meaning": "sống, thô",
+      "ipaUk": "/rɔː/",
+      "ipaUs": "/rɔː/",
+      "example": "Sushi is made with raw fish.",
+      "exampleTranslation": "Sushi được làm từ cá sống."
+    },
+    {
+      "term": "organic",
+      "partOfSpeech": "adj",
+      "meaning": "hữu cơ",
+      "ipaUk": "/ɔːˈɡænɪk/",
+      "ipaUs": "/ɔːrˈɡænɪk/",
+      "example": "I prefer organic vegetables.",
+      "exampleTranslation": "Tôi thích rau hữu cơ hơn."
+    },
+    {
+      "term": "protein",
+      "partOfSpeech": "n",
+      "meaning": "chất đạm, protein",
+      "ipaUk": "/ˈprəʊtiːn/",
+      "ipaUs": "/ˈproʊtiːn/",
+      "example": "Eggs are a good source of protein.",
+      "exampleTranslation": "Trứng là nguồn protein tốt."
+    },
+    {
+      "term": "spice",
+      "partOfSpeech": "n",
+      "meaning": "gia vị",
+      "ipaUk": "/spaɪs/",
+      "ipaUs": "/spaɪs/",
+      "example": "She added some spice to the soup to give it more flavour.",
+      "exampleTranslation": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn."
+    },
+    {
+      "term": "swallow",
+      "partOfSpeech": "v",
+      "meaning": "nuốt",
+      "ipaUk": "/ˈswɒləʊ/",
+      "ipaUs": "/ˈswɑːloʊ/",
+      "example": "He swallowed the pill with a glass of water.",
+      "exampleTranslation": "Anh ấy nuốt viên thuốc với một cốc nước."
+    },
+    {
+      "term": "wheat",
+      "partOfSpeech": "n",
+      "meaning": "lúa mì",
+      "ipaUk": "/wiːt/",
+      "ipaUs": "/wiːt/",
+      "example": "Farmers harvest wheat in the summer.",
+      "exampleTranslation": "Nông dân thu hoạch lúa mì vào mùa hè."
+    }
+  ]
+}
