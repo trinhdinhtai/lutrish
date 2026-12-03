@@ -32,7 +32,6 @@ import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 /** What each round is called. */
 const ROUND_NAMES: Record<Round, string> = {
-  intro: "Làm quen",
   choice: "Quiz",
   reverse: "Quiz ngược",
   write: "Viết lại",
@@ -41,7 +40,6 @@ const ROUND_NAMES: Record<Round, string> = {
 
 /** What each round asks the Learner to do, above its question. */
 const ROUND_PROMPTS: Record<Round, string> = {
-  intro: "Nghe và làm quen với từ mới",
   choice: "Chọn nghĩa đúng của từ",
   reverse: "Chọn từ đúng với nghĩa",
   write: "Gõ từ có nghĩa này",
@@ -251,7 +249,6 @@ export function LessonStep({
   return (
     <div className="flex flex-1 flex-col gap-4">
       <p className="text-sm font-medium text-muted-foreground">{ROUND_PROMPTS[step.round]}</p>
-      {step.round === "intro" && <IntroStep {...props} />}
       {step.round === "choice" && <QuizStep {...props} words={words} reverse={false} />}
       {step.round === "reverse" && <QuizStep {...props} words={words} reverse />}
       {step.round === "write" && <WriteStep {...props} />}
@@ -337,21 +334,6 @@ function TermForm({
         </Button>
       </div>
     </form>
-  );
-}
-
-/** Làm quen: the whole Card, heard as it shows, then on. Not scored. */
-function IntroStep({ word, pending, onAnswer }: StepProps) {
-  return (
-    <>
-      <section className={cn(card, "flex-1")}>
-        <WordFace word={word} autoPlay />
-        <WordBack word={word} />
-      </section>
-      <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(true)}>
-        Tiếp tục
-      </Button>
-    </>
   );
 }
 
