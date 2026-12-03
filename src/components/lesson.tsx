@@ -223,12 +223,19 @@ export function WordBack({ word }: { word: LibraryWord }) {
   return (
     <div className="flex w-full flex-col items-center gap-4">
       <p className="text-2xl font-semibold text-balance sm:text-3xl">{word.meaning}</p>
-      <div className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left">
-        <p lang="en" className="font-medium">
-          <WordExample word={word} />
-        </p>
-        <p className="text-sm text-muted-foreground">{word.exampleTranslation}</p>
-      </div>
+      <ExampleBox word={word} />
+    </div>
+  );
+}
+
+/** The Word in its example sentence, with the sentence in Vietnamese. */
+function ExampleBox({ word }: { word: LibraryWord }) {
+  return (
+    <div className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left">
+      <p lang="en" className="font-medium">
+        <WordExample word={word} />
+      </p>
+      <p className="text-sm text-muted-foreground">{word.exampleTranslation}</p>
     </div>
   );
 }
@@ -341,7 +348,9 @@ const OPTION_KEYS = ["A", "B", "C", "D"];
 
 /**
  * Quiz: pick the meaning of the Word. Quiz ngược (`reverse`): pick the Word
- * for its meaning. A wrong pick shows the Word's Card again before moving on.
+ * for its meaning. After a wrong pick nothing is shown twice: the right
+ * option carries the answer, the wrong one says what it really is, and the
+ * question's card adds the one thing still unseen, the Word in its example.
  */
 function QuizStep({
   word,
@@ -355,11 +364,23 @@ function QuizStep({
   const [options] = useState(() => choices(word, words, label, Math.random));
   const [chosen, setChosen] = useState<string | null>(null);
   const correct = chosen === word.id;
+  const missed = chosen !== null && !correct;
 
   return (
     <>
-      <section className={card}>{reverse ? <MeaningFace word={word} /> : <WordFace word={word} />}</section>
-      <ul className="flex flex-col gap-2" aria-label={reverse ? "Chọn từ đúng" : "Chọn nghĩa đúng"}>
+      {/* Compact from sm, with the options two by two, so a missed question fits a desktop screen unscrolled. */}
+      <section className={cn(card, "sm:py-8")}>
+        {reverse ? <MeaningFace word={word} /> : <WordFace word={word} />}
+        {missed && (
+          <div className="w-full border-t pt-6 motion-safe:animate-in motion-safe:fade-in">
+            <ExampleBox word={word} />
+          </div>
+        )}
+      </section>
+      <ul
+        className="grid grid-cols-1 gap-2 sm:grid-cols-2"
+        aria-label={reverse ? "Chọn từ đúng" : "Chọn nghĩa đúng"}
+      >
         {options.map((option, i) => {
           const isAnswer = option.id === word.id;
           const showRight = chosen !== null && isAnswer;
@@ -374,10 +395,12 @@ function QuizStep({
                   playFeedback(isAnswer ? "right" : "wrong");
                 }}
                 className={cn(
-                  "h-auto min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
+                  // Full height, so two options on one row match.
+                  "h-full min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
-                  chosen !== null && !showRight && !showWrong && "opacity-60",
+                  // The rest step back, leaving the right and the wrong pick side by side.
+                  chosen !== null && !showRight && !showWrong && "disabled:opacity-50",
                 )}
               >
                 <span
@@ -390,8 +413,20 @@ function QuizStep({
                 >
                   {showRight ? <Check className="size-4" /> : showWrong ? <X className="size-4" /> : OPTION_KEYS[i]}
                 </span>
-                <span lang={reverse ? "en" : undefined} className="flex-1">
-                  {label(option)}
+                <span className="flex flex-1 flex-col gap-0.5">
+                  <span lang={reverse ? "en" : undefined}>{label(option)}</span>
+                  {/* What the wrong pick really is, so the two Words stay apart. */}
+                  {showWrong && (
+                    <span className="text-sm font-normal text-destructive/80">
+                      {reverse ? (
+                        <>nghĩa là {option.meaning}</>
+                      ) : (
+                        <>
+                          là nghĩa của <span lang="en" className="font-medium">{option.term}</span>
+                        </>
+                      )}
+                    </span>
+                  )}
                 </span>
                 {showRight && <span className="sr-only">Đúng</span>}
                 {showWrong && <span className="sr-only">Sai</span>}
@@ -402,17 +437,10 @@ function QuizStep({
       </ul>
       {chosen !== null && (
         <div className="flex flex-col gap-3">
-          {correct ? (
-            <Feedback correct>Chính xác!</Feedback>
-          ) : (
-            <>
-              <Feedback correct={false}>Chưa đúng. Xem lại từ này, nó sẽ được hỏi lại ở cuối bước.</Feedback>
-              <section className={card}>
-                <WordFace word={word} />
-                <WordBack word={word} />
-              </section>
-            </>
-          )}
+          {/* The marked options say it on screen; this says it to screen readers. */}
+          <p role="status" className="sr-only">
+            {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
+          </p>
           <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(correct)}>
             Tiếp tục
           </Button>
