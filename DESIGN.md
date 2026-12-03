@@ -235,3 +235,4 @@ The otter logo on a rounded teal tile, 32px, beside the word "Lutrish" in 600 we
 - **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned.
 - **Don't** use native `<select>` or other unstyled form controls.
 - **Don't** design against the current `.dark` or chart tokens; they are unbranded defaults.
+- **Don't** join facts with a middle dot "·" in on-screen text. Separate them by layout instead: a line of their own, a label under a figure, a vertical `Separator`, or a breadcrumb above a heading. Browser tab titles are the one exception.
