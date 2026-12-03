@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function BandPage({ params }: Props) {
   return (
-    <div className="flex w-full flex-col gap-6">
+    <div className="@container flex w-full flex-col gap-6">
       <Link
         href="/tu-vung"
         className={buttonVariants({
@@ -102,7 +102,8 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           </span>
         </Progress>
       </header>
-      <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+      {/* Columns follow the room beside the sidebar, not the window, so a card stays wide enough for its title. */}
+      <ul className="grid grid-cols-1 gap-3 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4">
         {decks.map((deck) => (
           <li key={deck.slug}>
             <TopicCard
@@ -161,17 +162,18 @@ function TopicCard({
           <span className="font-semibold tracking-tight text-balance">{deck.topic.name}</span>
           {/* Where the Learner stands sits by the word count, so every bar spans the card. */}
           {done ? (
-            <span className="inline-flex items-center gap-1 text-sm text-muted-foreground tabular-nums">
-              {deck.wordCount} từ ·
-              <span className="inline-flex items-center gap-1 font-medium text-primary">
-                <CircleCheck aria-hidden className="size-3.5" />
-                Đã học hết
-              </span>
+            // One phrase, like "Đã học 12/35 từ", so a narrow card wraps it as text.
+            <span className="text-sm font-medium text-primary tabular-nums">
+              <CircleCheck aria-hidden className="mr-1 inline size-3.5 align-[-0.15em]" />
+              Đã học hết <span className="whitespace-nowrap">{deck.wordCount} từ</span>
             </span>
           ) : (
             <span className="text-sm text-muted-foreground tabular-nums">
               {/* An empty bar says not started; the count is all that needs saying. */}
-              {learned > 0 ? `Đã học ${learned}/${deck.wordCount} từ` : `${deck.wordCount} từ`}
+              {learned > 0 && "Đã học "}
+              <span className="whitespace-nowrap">
+                {learned > 0 ? `${learned}/${deck.wordCount}` : deck.wordCount} từ
+              </span>
             </span>
           )}
         </span>
