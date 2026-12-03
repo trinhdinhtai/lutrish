@@ -53,7 +53,7 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
         className="flex flex-1 flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10"
       >
         <div className="flex items-center gap-1">
-          <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words">
+          <h1 lang="en" className="font-term text-4xl font-bold break-words">
             {word.term}
           </h1>
           <WordAudioButton word={word} accent={accent} />

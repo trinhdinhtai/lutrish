@@ -188,7 +188,7 @@ export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPl
       <Badge variant="secondary" className="h-7 px-3 text-sm">
         {partOfSpeechLabel(word.partOfSpeech)}
       </Badge>
-      <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words sm:text-5xl">
+      <h1 lang="en" className="font-term text-4xl font-bold break-words sm:text-5xl">
         {word.term}
       </h1>
       <div className="flex items-center gap-3">
