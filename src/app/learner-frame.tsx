@@ -42,7 +42,8 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
       </Sidebar>
 
       <SidebarInset className="pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0">
-        <header className="flex items-center justify-between px-4 pt-5 md:hidden">
+        {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
+        <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
           <Brand />
           <Suspense fallback={<Skeleton className="size-9 rounded-full" />}>
             <Account compact />
