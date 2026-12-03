@@ -355,8 +355,21 @@ function TermForm({
 
 const OPTION_KEYS = ["A", "B", "C", "D"];
 
-/** How long a right pick stays marked before the next question: the pop, then a beat to see it. */
+/** How long a right answer stays marked before the next question: the pop, then a beat to see it. */
 const RIGHT_PAUSE_MS = 700;
+
+/**
+ * Moves on by itself once the answer is right; only a miss waits for
+ * Tiếp tục, so what went wrong can be read.
+ */
+function useMoveOnWhenRight(right: boolean, onAnswer: (correct: boolean) => void) {
+  const moveOn = useEffectEvent(() => onAnswer(true));
+  useEffect(() => {
+    if (!right) return;
+    const timer = setTimeout(moveOn, RIGHT_PAUSE_MS);
+    return () => clearTimeout(timer);
+  }, [right]);
+}
 
 /**
  * Quiz: pick the meaning of the Word. Quiz ngược (`reverse`): pick the Word
@@ -378,13 +391,7 @@ function QuizStep({
   const correct = chosen === word.id;
   const missed = chosen !== null && !correct;
 
-  // A right pick moves on by itself; only a miss waits for Tiếp tục, to be read.
-  const moveOn = useEffectEvent(() => onAnswer(true));
-  useEffect(() => {
-    if (!correct) return;
-    const timer = setTimeout(moveOn, RIGHT_PAUSE_MS);
-    return () => clearTimeout(timer);
-  }, [correct]);
+  useMoveOnWhenRight(correct, onAnswer);
 
   return (
     <>
@@ -480,6 +487,7 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
   const [revealed, setRevealed] = useState(0);
   const [result, setResult] = useState<boolean | null>(null);
   const shown = hint(word.term, revealed);
+  useMoveOnWhenRight(result === true, onAnswer);
 
   return (
     <>
@@ -525,16 +533,19 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
             Gợi ý
           </Button>
         </TermForm>
+      ) : result ? (
+        // The Word popping up says it; this says it to screen readers.
+        <p role="status" className="sr-only">
+          Đúng
+        </p>
       ) : (
         <div className="flex flex-col gap-3">
-          <Feedback correct={result}>
-            {result
-              ? "Chính xác!"
-              : shown.revealedAll
-                ? "Bạn đã xem hết đáp án, lần này tính là sai. Từ này sẽ được hỏi lại ở cuối bước."
-                : "Chưa đúng. Từ này sẽ được hỏi lại ở cuối bước."}
+          <Feedback correct={false}>
+            {shown.revealedAll
+              ? "Bạn đã xem hết đáp án, lần này tính là sai. Từ này sẽ được hỏi lại ở cuối bước."
+              : "Chưa đúng. Từ này sẽ được hỏi lại ở cuối bước."}
           </Feedback>
-          <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(result)}>
+          <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(false)}>
             Tiếp tục
           </Button>
         </div>
