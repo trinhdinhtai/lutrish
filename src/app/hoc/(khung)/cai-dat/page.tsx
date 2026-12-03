@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { PageSkeleton } from "@/components/loading";
 import { requireLearner } from "@/server/session";
 import { AccentSetting } from "./accent-setting";
-import { FeedbackSoundSetting } from "./feedback-sound-setting";
+import { SoundSetting } from "./sound-setting";
 
 export const metadata: Metadata = { title: "Cài đặt · Lutrish" };
 
@@ -46,7 +46,7 @@ async function Settings() {
             Tiếng báo khi trả lời đúng, sai và khi xong bài. Chỉ áp dụng trên trình duyệt này.
           </p>
         </div>
-        <FeedbackSoundSetting />
+        <SoundSetting />
       </section>
     </div>
   );
