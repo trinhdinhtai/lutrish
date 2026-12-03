@@ -271,8 +271,8 @@ export function LearnSessionView({
         <div className="flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
           <WordFace word={word} autoPlay />
         </div>
-        <div className="flex w-full flex-1 flex-col items-center justify-center border-t bg-muted/40 px-5 py-8 sm:px-8">
-          <WordBack word={word} tinted />
+        <div className="flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-8 sm:px-8">
+          <WordBack word={word} />
         </div>
       </section>
 
