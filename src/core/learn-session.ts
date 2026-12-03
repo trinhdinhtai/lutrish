@@ -27,6 +27,15 @@ export type LearnSession = {
 };
 
 /**
+ * Where a Word of a Deck stands for a Learner: Chưa học (`new`), Để sau
+ * (`later`), or Đã học (`learned`), once it is their Card.
+ */
+export type DeckWordStatus = "new" | "later" | "learned";
+
+/** A Word of a Curated Deck, with where it stands for a Learner. */
+export type DeckWord = LibraryWord & { status: DeckWordStatus };
+
+/**
  * How one Word went in a lesson: whether the Learner missed it in any
  * round, or marked it Chưa nhớ.
  */
@@ -53,6 +62,21 @@ async function newWordsLeftToday(q: Db, learner: Learner, now: Date) {
   return Math.max(NEW_WORD_LIMIT - learned, 0);
 }
 
+/** The id of the published Curated Deck `slug`, if there is one. */
+async function publishedCuratedDeck(q: Db, slug: string) {
+  const [deck] = await q
+    .select({ id: schema.deck.id })
+    .from(schema.deck)
+    .where(
+      and(
+        eq(schema.deck.kind, "curated"),
+        eq(schema.deck.slug, slug),
+        eq(schema.deck.state, "published"),
+      ),
+    );
+  return deck;
+}
+
 /**
  * A published Curated Deck the Learner has started sorting in a Learn
  * Session and has Words left to sort in.
@@ -72,16 +96,7 @@ export function learnSessions(deps: CoreDeps) {
      * `slug`, or null when there is no such Deck.
      */
     async learnSession(learnerId: string, slug: string): Promise<LearnSession | null> {
-      const [deck] = await db
-        .select({ id: schema.deck.id })
-        .from(schema.deck)
-        .where(
-          and(
-            eq(schema.deck.kind, "curated"),
-            eq(schema.deck.slug, slug),
-            eq(schema.deck.state, "published"),
-          ),
-        );
+      const deck = await publishedCuratedDeck(db, slug);
       if (!deck) return null;
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
@@ -132,16 +147,7 @@ export function learnSessions(deps: CoreDeps) {
      * is no such Deck. Practice changes no Card, so nothing records it.
      */
     async practiceWords(learnerId: string, slug: string): Promise<LibraryWord[] | null> {
-      const [deck] = await db
-        .select({ id: schema.deck.id })
-        .from(schema.deck)
-        .where(
-          and(
-            eq(schema.deck.kind, "curated"),
-            eq(schema.deck.slug, slug),
-            eq(schema.deck.state, "published"),
-          ),
-        );
+      const deck = await publishedCuratedDeck(db, slug);
       if (!deck) return null;
       return db
         .select(libraryWordFields)
@@ -153,6 +159,41 @@ export function learnSessions(deps: CoreDeps) {
         )
         .where(eq(schema.deckWord.deckId, deck.id))
         .orderBy(asc(schema.deckWord.position));
+    },
+
+    /**
+     * Every Word of the published Curated Deck `slug`, in Deck order, with
+     * where it stands for the Learner, or null when there is no such Deck.
+     */
+    async deckWordsFor(learnerId: string, slug: string): Promise<DeckWord[] | null> {
+      const deck = await publishedCuratedDeck(db, slug);
+      if (!deck) return null;
+      const rows = await db
+        .select({
+          ...libraryWordFields,
+          card: schema.card.id,
+          putOff: schema.skippedWord.createdAt,
+        })
+        .from(schema.deckWord)
+        .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
+        .leftJoin(
+          schema.card,
+          and(eq(schema.card.wordId, schema.word.id), eq(schema.card.learnerId, learnerId)),
+        )
+        .leftJoin(
+          schema.skippedWord,
+          and(
+            eq(schema.skippedWord.wordId, schema.word.id),
+            eq(schema.skippedWord.learnerId, learnerId),
+          ),
+        )
+        .where(eq(schema.deckWord.deckId, deck.id))
+        .orderBy(asc(schema.deckWord.position));
+      return rows.map(({ card, putOff, ...word }) => ({
+        ...word,
+        // A Card outranks having been put off before.
+        status: card ? "learned" : putOff ? "later" : "new",
+      }));
     },
 
     /**
