@@ -66,9 +66,11 @@ Buổi Learner chủ động đưa Word mới vào học từ một Curated Deck
 
 - **Học** — đủ 5 Word thì vào bài, theo kiểu **Nạp nhanh** hoặc **Nạp sâu**. Card ra đời ở vòng Lật thẻ cuối bài.
 - **Biết rồi** — thành Card ngay, lượt đầu tính là Quá dễ.
-- **Bỏ qua** — Word không hiện lại trong Learn Session nào của Learner đó, cho tới khi được khôi phục.
+- **Để sau** — Word bị đẩy xuống cuối: Learn Session của Learner đó chỉ hỏi lại nó sau mọi Word chưa phân loại, Word để sau trước thì hỏi trước. Để sau lần nữa thì lại xuống cuối. Chủ đề còn Word để sau thì chưa học xong.
 
-Word chỉ trở thành Card qua Learn Session. Biết rồi và Bỏ qua không tính vào New Word Limit.
+Word chỉ trở thành Card qua Learn Session. Biết rồi và Để sau không tính vào New Word Limit.
+
+_Tránh_: Bỏ qua (tên cũ của Để sau, khi Word bị loại hẳn).
 
 ## Practice (Luyện lại)
 

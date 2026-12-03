@@ -269,8 +269,8 @@ export const card = pgTable(
 );
 
 /**
- * A Word a Learner chose Bỏ qua for in a Learn Session: no Learn Session
- * offers it to them again.
+ * A Word a Learner put off (Để sau) in a Learn Session, and when: their
+ * Learn Sessions offer it after every unsorted Word, earliest first.
  */
 export const skippedWord = pgTable(
   "skipped_word",
