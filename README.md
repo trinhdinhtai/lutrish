@@ -11,7 +11,7 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 3. Sao chép `.env.example` thành `.env` và điền:
    - `BETTER_AUTH_SECRET`: tạo bằng `openssl rand -base64 32`.
    - `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`: OAuth client trên Google Cloud, redirect URI `http://localhost:3000/api/auth/callback/google`. Chưa có thì vẫn đăng nhập được bằng magic link.
-   - `DATABASE_URL` và `MAILPIT_URL` đã trỏ sẵn vào Docker. `RESEND_API_KEY` để trống khi dev: email magic link sẽ vào Mailpit.
+   - `DATABASE_URL` và `MAILPIT_URL` đã trỏ sẵn vào Docker. `BREVO_API_KEY` để trống khi dev: email magic link sẽ vào Mailpit.
 4. `pnpm db:migrate` để tạo bảng, rồi `pnpm db:import-decks` để nạp Course và Curated Deck.
 5. `pnpm dev` rồi mở http://localhost:3000.
 
