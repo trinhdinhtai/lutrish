@@ -102,7 +102,8 @@ async function BandTopics({ params }: { params: Props["params"] }) {
         </Progress>
       </header>
       {/* Columns follow the room beside the sidebar, not the window, so a card stays wide enough for its title. */}
-      <ul className="grid grid-cols-1 gap-3 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4">
+      {/* Rows sit apart enough for the Đang học badge on a card's top edge. */}
+      <ul className="grid grid-cols-1 gap-x-3 gap-y-5 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4">
         {decks.map((deck) => (
           <li key={deck.slug}>
             <TopicCard
