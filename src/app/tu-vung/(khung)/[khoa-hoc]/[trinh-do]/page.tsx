@@ -175,7 +175,7 @@ function TopicCard({
       href={done ? practicePath(deck) : learnPath(deck)}
       practice={done}
       listHref={deckPath(deck)}
-      className="group relative flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="group relative flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       {/* On the card's top edge, clear of the title. */}
       {studying && <Badge className="absolute -top-2.5 right-4">Đang học</Badge>}
