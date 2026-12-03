@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function CoursePage({ params }: Props) {
   return (
-    <div className="flex w-full flex-col gap-6">
+    <div className="@container flex w-full flex-col gap-6">
       <Link
         href="/tu-vung"
         className={buttonVariants({
@@ -38,12 +38,15 @@ export default function CoursePage({ params }: Props) {
 
 /** The Course's levels that have published Decks. */
 async function Bands({ params }: { params: Props["params"] }) {
-  await requireLearner();
+  const { learner } = await requireLearner();
   const { "khoa-hoc": slug } = await params;
-  const [course, decks] = await Promise.all([
+  const [course, decks, learned, inProgress] = await Promise.all([
     core.getCourse(slug),
     core.listCuratedDecks({ course: slug }),
+    core.learnedWordCounts(learner.id, { course: slug }),
+    core.decksInProgress(learner.id),
   ]);
   if (!course || decks.length === 0) notFound();
-  return <CourseBands course={course} decks={decks} heading="h1" />;
+  const learnerDecks = { learned, studying: new Set(inProgress.map((d) => d.slug)) };
+  return <CourseBands course={course} decks={decks} learner={learnerDecks} heading="h1" />;
 }

@@ -27,8 +27,6 @@ function HeadingSkeleton() {
   );
 }
 
-const GRID = "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4";
-
 /**
  * A level's topics: columns follow the room beside the sidebar (an
  * `@container` above), and rows sit apart enough for the Đang học badge
@@ -61,16 +59,19 @@ export function PageSkeleton() {
 export function BandsSkeleton() {
   return (
     <Loading>
-      <div className="flex flex-col gap-3">
-        <Skeleton className="h-6 w-32" />
-        <div className={GRID}>
+      <div className="flex flex-col gap-4">
+        <Skeleton className="h-7 w-32" />
+        <div className={TOPIC_GRID}>
           {Array.from({ length: 5 }, (_, i) => (
             <div
               key={i}
-              className="flex flex-col gap-2 rounded-2xl bg-card px-5 py-4 ring-1 ring-foreground/10"
+              className="flex items-center gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10"
             >
-              <Skeleton className="h-5 w-40 max-w-full" />
-              <Skeleton className="h-4 w-28" />
+              <Skeleton className="size-12 shrink-0 rounded-full" />
+              <div className="flex flex-1 flex-col gap-2">
+                <Skeleton className="h-5 w-40 max-w-full" />
+                <Skeleton className="h-4 w-28" />
+              </div>
             </div>
           ))}
         </div>
