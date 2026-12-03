@@ -17,7 +17,7 @@ Stack: Next.js (App Router), Tailwind + shadcn/ui, Drizzle + Postgres (Neon), Be
 
 ## Deploy (Vercel)
 
-Database production là Neon, gắn vào project Vercel qua Storage, bật Preview branching để mỗi bản preview có một nhánh database riêng. Vercel build bằng `pnpm vercel-build`: chạy `pnpm db:migrate` rồi `next build`, nên mỗi lần deploy tự áp migration mới vào database của môi trường đó (bản preview vào nhánh của nó, production vào database thật). Migration đi qua kết nối direct `DATABASE_URL_UNPOOLED` nếu có.
+Database production là Neon, gắn vào project Vercel qua Storage, chỉ cho môi trường Production. Vercel build bằng `pnpm vercel-build`: với bản production, chạy `pnpm db:migrate` rồi `next build`, nên mỗi lần deploy production tự áp migration mới. Bản preview chỉ build, không có database. Migration đi qua kết nối direct `DATABASE_URL_UNPOOLED` nếu có.
 
 Migration chạy trước khi build xong, nên một migration chỉ nên thêm (bảng, cột); xóa hay đổi tên thì để một lần deploy sau, khi code không còn dùng chỗ đó. `pnpm db:import-decks` không chạy khi deploy: chạy tay khi nội dung bộ từ đổi.
 
