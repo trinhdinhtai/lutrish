@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronLeft } from "lucide-react";
-import { buttonVariants } from "@/components/ui/button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { CourseBands } from "../course-bands";
@@ -19,16 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default function CoursePage({ params }: Props) {
   return (
     <div className="@container flex w-full flex-col gap-6">
-      <Link
-        href="/tu-vung"
-        className={buttonVariants({
-          variant: "link",
-          className: "h-auto self-start px-0 text-muted-foreground",
-        })}
-      >
-        <ChevronLeft aria-hidden />
-        Từ vựng
-      </Link>
+      {/* The way back is the breadcrumb in the frame's bar (@thanh). */}
       <Suspense fallback={<BandsSkeleton />}>
         <Bands params={params} />
       </Suspense>

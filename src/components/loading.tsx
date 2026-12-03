@@ -84,9 +84,8 @@ export function BandsSkeleton() {
 export function TopicsSkeleton() {
   return (
     <Loading>
-      {/* The level's header: breadcrumb, then the ring beside the title and figures. */}
+      {/* The level's header: the ring beside the title and figures. */}
       <div className="flex flex-col gap-4">
-        <Skeleton className="h-5 w-36" />
         <div className="flex items-center gap-4">
           <Skeleton className="size-18 shrink-0 rounded-full" />
           <div className="flex flex-1 flex-col gap-2">

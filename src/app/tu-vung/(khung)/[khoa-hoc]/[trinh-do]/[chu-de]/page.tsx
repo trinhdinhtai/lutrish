@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
-import { ChevronLeft, CircleCheck, GraduationCap, Repeat } from "lucide-react";
+import { CircleCheck, GraduationCap, Repeat } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -11,9 +10,7 @@ import type { Accent, DeckWord, DeckWordStatus } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import {
-  bandPath,
   learnPath,
-  levelLabel,
   partOfSpeechLabel,
   practicePath,
 } from "@/app/tu-vung-labels";
@@ -69,7 +66,7 @@ async function DeckWords({ params }: { params: Props["params"] }) {
   const { learner } = await requireLearner();
   const found = await deckOf(params);
   if (!found) notFound();
-  const { course, deck } = found;
+  const { deck } = found;
   const words = await core.deckWordsFor(learner.id, deck.slug);
   if (!words) notFound();
 
@@ -79,21 +76,10 @@ async function DeckWords({ params }: { params: Props["params"] }) {
   const total = words.length;
   const done = total > 0 && counts.learned === total;
   const Icon = TOPIC_ICONS[deck.topic.key];
-  const level = levelLabel(course.levelScale, deck.level);
 
   return (
     <>
-      <Link
-        href={bandPath(course.slug, deck.level)}
-        className={buttonVariants({
-          variant: "link",
-          className: "h-auto self-start px-0 text-muted-foreground",
-        })}
-      >
-        <ChevronLeft aria-hidden />
-        {course.title} · {level}
-      </Link>
-
+      {/* Where the Deck sits, and the way back, is the breadcrumb in the frame's bar (@thanh). */}
       <header className="flex flex-col gap-4">
         <div className="flex items-start gap-3">
           <span
@@ -107,7 +93,7 @@ async function DeckWords({ params }: { params: Props["params"] }) {
               {deck.topic.name}
             </h1>
             <p className="text-muted-foreground">
-              {course.title} · {level} · <span className="tabular-nums">{total}</span> từ
+              <span className="tabular-nums">{total}</span> từ
             </p>
           </div>
         </div>

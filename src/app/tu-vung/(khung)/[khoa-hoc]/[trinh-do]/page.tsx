@@ -1,17 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronRight, CircleCheck, GraduationCap, Library } from "lucide-react";
+import { ChevronRight, CircleCheck } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import {
-  Breadcrumb,
-  BreadcrumbItem,
-  BreadcrumbLink,
-  BreadcrumbList,
-  BreadcrumbSeparator,
-} from "@/components/ui/breadcrumb";
 import { ProgressRing } from "@/components/progress-ring";
 import { Separator } from "@/components/ui/separator";
 import type { CuratedDeckSummary } from "@/core";
@@ -75,32 +67,8 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   ).length;
   return (
     <>
-      <header className="flex flex-col gap-4">
-        {/* Where the level sits, as links: one line for what a back link and the Course name said. */}
-        <Breadcrumb aria-label="Đường dẫn">
-          <BreadcrumbList>
-            <BreadcrumbItem>
-              {/* The same icon as Từ vựng in the navigation. */}
-              <BreadcrumbLink
-                render={<Link href="/tu-vung" />}
-                className="inline-flex items-center gap-1.5"
-              >
-                <Library aria-hidden className="size-4" />
-                Từ vựng
-              </BreadcrumbLink>
-            </BreadcrumbItem>
-            <BreadcrumbSeparator />
-            <BreadcrumbItem>
-              <BreadcrumbLink
-                render={<Link href={`/tu-vung/${course.slug}`} />}
-                className="inline-flex items-center gap-1.5"
-              >
-                <GraduationCap aria-hidden className="size-4" />
-                {course.title}
-              </BreadcrumbLink>
-            </BreadcrumbItem>
-          </BreadcrumbList>
-        </Breadcrumb>
+      {/* Where the level sits is in the frame's bar above (@thanh). */}
+      <header>
         {/* A ring stays compact where a bar would cross a wide page as a sliver. */}
         <div className="flex items-center gap-4">
           <ProgressRing

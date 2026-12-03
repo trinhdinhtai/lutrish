@@ -19,7 +19,14 @@ import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
  * wide screens and a tab bar on phones. Study sessions (Ôn tập, a Passage
  * being translated) stay outside it, full screen.
  */
-export function LearnerFrame({ children }: { children: ReactNode }) {
+export function LearnerFrame({
+  children,
+  bar,
+}: {
+  children: ReactNode;
+  /** What a page puts in the bar beside the sidebar button, such as where it sits. */
+  bar?: ReactNode;
+}) {
   return (
     <LearnerSidebarProvider>
       {/*
@@ -51,9 +58,15 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
             <Account compact />
           </Suspense>
         </header>
-        {/* The panel's own bar, so the button can bring a closed sidebar back. */}
-        <div className="hidden px-8 pt-5 md:flex">
-          <SidebarToggle />
+        {/*
+         * The panel's own bar: the button that brings a closed sidebar back,
+         * then whatever the page puts beside it. Phones have no button, so
+         * there the bar shows only when the page puts something in it.
+         */}
+        <div className="hidden min-w-0 items-center gap-3 px-4 pt-6 sm:px-6 has-data-thanh:flex md:flex md:px-8 md:pt-5">
+          <SidebarToggle className="hidden md:inline-flex" />
+          {/* A page's bar may wait on data; it streams in beside the button. */}
+          <Suspense>{bar}</Suspense>
         </div>
         <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pt-4 md:pb-10">
           {children}
