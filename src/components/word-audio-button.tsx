@@ -32,10 +32,12 @@ export function WordAudioButton({
   word,
   accent,
   autoPlay = false,
+  className,
 }: {
   word: { audioUk: string | null; audioUs: string | null };
   accent: Accent;
   autoPlay?: boolean;
+  className?: string;
 }) {
   const url = accent === "uk" ? word.audioUk : word.audioUs;
   useEffect(() => {
@@ -47,6 +49,7 @@ export function WordAudioButton({
       type="button"
       variant="ghost"
       size="icon-lg"
+      className={className}
       aria-label={accent === "uk" ? "Nghe giọng Anh-Anh" : "Nghe giọng Anh-Mỹ"}
       onClick={() => play(url)}
     >

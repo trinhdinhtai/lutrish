@@ -189,11 +189,16 @@ export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPl
       <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words sm:text-5xl">
         {word.term}
       </h1>
-      <div className="flex items-center gap-1">
+      <div className="flex items-center gap-3">
         <p className="text-lg text-muted-foreground">
           <Ipa word={word} accent={accent} />
         </p>
-        <WordAudioButton word={word} accent={accent} autoPlay={autoPlay} />
+        <WordAudioButton
+          word={word}
+          accent={accent}
+          autoPlay={autoPlay}
+          className="rounded-full bg-muted hover:bg-muted-foreground/15 [&_svg:not([class*='size-'])]:size-5"
+        />
       </div>
     </div>
   );
