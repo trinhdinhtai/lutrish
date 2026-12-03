@@ -2,11 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
+import { ChevronRight, CircleCheck, GraduationCap, Library } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { buttonVariants } from "@/components/ui/button";
-import { Progress, ProgressLabel } from "@/components/ui/progress";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
+import { ProgressRing } from "@/components/progress-ring";
+import { Separator } from "@/components/ui/separator";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
@@ -19,7 +26,7 @@ import {
 } from "@/app/tu-vung-labels";
 import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
 import { TOPIC_ICONS } from "../../topic-icons";
-import { TopicsSkeleton } from "@/components/loading";
+import { TOPIC_GRID, TopicsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]">;
 
@@ -37,16 +44,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default function BandPage({ params }: Props) {
   return (
     <div className="@container flex w-full flex-col gap-6">
-      <Link
-        href="/tu-vung"
-        className={buttonVariants({
-          variant: "link",
-          className: "h-auto self-start px-0 text-muted-foreground",
-        })}
-      >
-        <ChevronLeft aria-hidden />
-        Từ vựng
-      </Link>
       <Suspense fallback={<TopicsSkeleton />}>
         <BandTopics params={params} />
       </Suspense>
@@ -73,37 +70,59 @@ async function BandTopics({ params }: { params: Props["params"] }) {
 
   const wordCount = decks.reduce((sum, d) => sum + d.wordCount, 0);
   const learnedCount = decks.reduce((sum, d) => sum + (learned[d.slug] ?? 0), 0);
-
+  const doneCount = decks.filter(
+    (d) => d.wordCount > 0 && (learned[d.slug] ?? 0) >= d.wordCount,
+  ).length;
   return (
     <>
       <header className="flex flex-col gap-4">
-        <div className="flex flex-col gap-1">
-          <h1 className="text-2xl font-semibold tracking-tight text-balance">
-            {course.title}{" "}
-            <span className="font-normal text-muted-foreground">
-              · {levelLabel(course.levelScale, level)}
-            </span>
-          </h1>
-          <p className="text-muted-foreground">
-            <span className="tabular-nums">{decks.length}</span> chủ đề,{" "}
-            <span className="tabular-nums">{wordCount}</span> từ. Chọn một chủ đề
-            để học từ mới.
-          </p>
+        {/* Where the level sits, as links: one line for what a back link and the Course name said. */}
+        <Breadcrumb aria-label="Đường dẫn">
+          <BreadcrumbList>
+            <BreadcrumbItem>
+              {/* The same icon as Từ vựng in the navigation. */}
+              <BreadcrumbLink
+                render={<Link href="/tu-vung" />}
+                className="inline-flex items-center gap-1.5"
+              >
+                <Library aria-hidden className="size-4" />
+                Từ vựng
+              </BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbLink
+                render={<Link href={`/tu-vung/${course.slug}`} />}
+                className="inline-flex items-center gap-1.5"
+              >
+                <GraduationCap aria-hidden className="size-4" />
+                {course.title}
+              </BreadcrumbLink>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+        {/* A ring stays compact where a bar would cross a wide page as a sliver. */}
+        <div className="flex items-center gap-4">
+          <ProgressRing
+            value={learnedCount}
+            max={wordCount}
+            label="Tiến độ của trình độ"
+            valueText={`${learnedCount}/${wordCount} từ đã học, ${doneCount}/${decks.length} chủ đề đã xong`}
+          />
+          <div className="flex min-w-0 flex-col gap-2">
+            <h1 className="text-2xl font-semibold tracking-tight text-balance">
+              <span className="sr-only">{course.title} </span>
+              {levelLabel(course.levelScale, level)}
+            </h1>
+            <div className="flex gap-4">
+              <LevelFigure done={learnedCount} total={wordCount} label="Từ đã học" />
+              <Separator orientation="vertical" />
+              <LevelFigure done={doneCount} total={decks.length} label="Chủ đề đã xong" />
+            </div>
+          </div>
         </div>
-        <Progress
-          value={learnedCount}
-          max={Math.max(wordCount, 1)}
-          aria-valuetext={`${learnedCount}/${wordCount} từ đã học`}
-        >
-          <ProgressLabel>Đã học</ProgressLabel>
-          <span className="ml-auto text-sm text-muted-foreground tabular-nums">
-            {learnedCount}/{wordCount} từ
-          </span>
-        </Progress>
       </header>
-      {/* Columns follow the room beside the sidebar, not the window, so a card stays wide enough for its title. */}
-      {/* Rows sit apart enough for the Đang học badge on a card's top edge. */}
-      <ul className="grid grid-cols-1 gap-x-3 gap-y-5 @xl:grid-cols-2 @4xl:grid-cols-3 @6xl:grid-cols-4">
+      <ul className={TOPIC_GRID}>
         {decks.map((deck) => (
           <li key={deck.slug}>
             <TopicCard
@@ -115,6 +134,19 @@ async function BandTopics({ params }: { params: Props["params"] }) {
         ))}
       </ul>
     </>
+  );
+}
+
+/** One figure of a level: how many of how many, over what it counts. */
+function LevelFigure({ done, total, label }: { done: number; total: number; label: string }) {
+  return (
+    <p className="flex flex-col">
+      <span className="text-xl font-semibold tabular-nums">
+        {done}
+        <span className="text-sm font-normal text-muted-foreground">/{total}</span>
+      </span>
+      <span className="text-sm text-muted-foreground">{label}</span>
+    </p>
   );
 }
 
@@ -143,17 +175,18 @@ function TopicCard({
       href={done ? practicePath(deck) : learnPath(deck)}
       practice={done}
       listHref={deckPath(deck)}
-      className="group relative flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="group relative flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:ring-primary/40 focus-visible:ring-3 focus-visible:ring-ring/50 motion-safe:transition-[box-shadow,background-color,scale] motion-safe:active:scale-[0.99]"
     >
       {/* On the card's top edge, clear of the title. */}
       {studying && <Badge className="absolute -top-2.5 right-4">Đang học</Badge>}
       <span className="flex items-start gap-3">
         <span
           aria-hidden
-          // A topic under way has its icon filled, to be found at a glance.
+          // Teal marks selection, not decoration (DESIGN.md): icons rest neutral,
+          // so the topic under way, filled, is the one found at a glance.
           className={cn(
             "grid size-10 shrink-0 place-items-center rounded-xl transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground",
-            studying ? "bg-primary text-primary-foreground" : "bg-primary/10 text-primary",
+            studying ? "bg-primary text-primary-foreground" : "bg-muted text-foreground/70",
           )}
         >
           <Icon className="size-5" />
@@ -163,8 +196,11 @@ function TopicCard({
           {/* Where the Learner stands sits by the word count, so every bar spans the card. */}
           {done ? (
             // One phrase, like "Đã học 12/35 từ", so a narrow card wraps it as text.
-            <span className="text-sm font-medium text-primary tabular-nums">
-              <CircleCheck aria-hidden className="mr-1 inline size-3.5 align-[-0.15em]" />
+            <span className="text-sm font-medium tabular-nums">
+              <CircleCheck
+                aria-hidden
+                className="mr-1 inline size-3.5 align-[-0.15em] text-primary"
+              />
               Đã học hết <span className="whitespace-nowrap">{deck.wordCount} từ</span>
             </span>
           ) : (
