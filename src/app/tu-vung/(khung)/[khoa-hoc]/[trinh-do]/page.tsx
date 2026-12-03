@@ -83,12 +83,14 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   return (
     <>
       <header className="flex flex-col gap-3">
-        <h1 className="text-2xl font-semibold tracking-tight text-balance">
-          {course.title}{" "}
-          <span className="font-normal text-muted-foreground">
-            · {levelLabel(course.levelScale, level)}
-          </span>
-        </h1>
+        {/* The Course above, the level as the title: two tiers need no separator. */}
+        <div className="flex flex-col gap-0.5">
+          <p className="text-sm font-medium text-muted-foreground">{course.title}</p>
+          <h1 className="text-2xl font-semibold tracking-tight text-balance">
+            <span className="sr-only">{course.title} </span>
+            {levelLabel(course.levelScale, level)}
+          </h1>
+        </div>
         {/* Where the Learner stands in the level, in figures rather than a sliver of bar. */}
         <Progress
           value={learnedCount}
