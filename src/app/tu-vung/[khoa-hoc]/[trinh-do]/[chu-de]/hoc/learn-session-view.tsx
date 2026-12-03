@@ -92,7 +92,7 @@ export function LearnSessionView({
   }
 
   function pick() {
-    if (!word || !canPick || pending) return;
+    if (!word || !canPick || !revealed || pending) return;
     const next = [...picked, word];
     setQueue((q) => q.slice(1));
     if (next.length >= LESSON_SIZE) start(next);
@@ -275,7 +275,11 @@ export function LearnSessionView({
         <div className="flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
           <WordFace word={word} autoPlay />
         </div>
-        {/* The meaning stays covered until asked for, so Biết rồi is the Learner's own recall. */}
+        {/*
+         * The meaning stays covered until asked for, so Biết rồi is the
+         * Learner's own recall; Học waits for it too, as no lesson round
+         * shows the Card before asking.
+         */}
         <div className="relative flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-8 sm:px-8">
           {/* Keyed by Word, so the next Word starts covered rather than fading into it. */}
           <div
@@ -330,7 +334,12 @@ export function LearnSessionView({
             <Check aria-hidden />
             Biết rồi
           </Button>
-          <Button className="h-14 text-base" disabled={pending || !canPick} onClick={pick}>
+          <Button
+            className="h-14 text-base"
+            disabled={pending || !canPick || !revealed}
+            title={revealed ? undefined : "Xem nghĩa trước khi chọn học từ này"}
+            onClick={pick}
+          >
             <Plus aria-hidden />
             Học
           </Button>
