@@ -1,0 +1,620 @@
+{
+  "slug": "toeic-a2-khai-niem",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "khai-niem",
+  "words": [
+    {
+      "term": "context",
+      "partOfSpeech": "n",
+      "meaning": "bối cảnh",
+      "ipaUk": "/ˈkɒntekst/",
+      "ipaUs": "/ˈkɑːntekst/",
+      "example": "You need to understand the context of the story.",
+      "exampleTranslation": "Bạn cần hiểu bối cảnh của câu chuyện."
+    },
+    {
+      "term": "factor",
+      "partOfSpeech": "n",
+      "meaning": "yếu tố",
+      "ipaUk": "/ˈfæktə(r)/",
+      "ipaUs": "/ˈfæktər/",
+      "example": "Price is an important factor when buying a car.",
+      "exampleTranslation": "Giá cả là một yếu tố quan trọng khi mua xe."
+    },
+    {
+      "term": "process",
+      "partOfSpeech": "n",
+      "meaning": "quá trình",
+      "ipaUk": "/ˈprəʊses/",
+      "ipaUs": "/ˈprɑːses/",
+      "example": "Learning a language is a slow process.",
+      "exampleTranslation": "Học một ngôn ngữ là một quá trình chậm."
+    },
+    {
+      "term": "structure",
+      "partOfSpeech": "n",
+      "meaning": "cấu trúc",
+      "ipaUk": "/ˈstrʌktʃə(r)/",
+      "ipaUs": "/ˈstrʌktʃər/",
+      "example": "The structure of the bridge is very strong.",
+      "exampleTranslation": "Cấu trúc của cây cầu rất vững chắc."
+    },
+    {
+      "term": "feature",
+      "partOfSpeech": "n",
+      "meaning": "đặc điểm",
+      "ipaUk": "/ˈfiːtʃə(r)/",
+      "ipaUs": "/ˈfiːtʃər/",
+      "example": "The phone has a new feature.",
+      "exampleTranslation": "Chiếc điện thoại có một đặc điểm mới."
+    },
+    {
+      "term": "focus",
+      "partOfSpeech": "n",
+      "meaning": "trọng tâm, sự tập trung",
+      "ipaUk": "/ˈfəʊkəs/",
+      "ipaUs": "/ˈfoʊkəs/",
+      "example": "The focus of the meeting was the new budget.",
+      "exampleTranslation": "Trọng tâm của cuộc họp là ngân sách mới."
+    },
+    {
+      "term": "item",
+      "partOfSpeech": "n",
+      "meaning": "mục, món (trong danh sách)",
+      "ipaUk": "/ˈaɪtəm/",
+      "ipaUs": "/ˈaɪtəm/",
+      "example": "The first item on the list is milk.",
+      "exampleTranslation": "Món đầu tiên trong danh sách là sữa."
+    },
+    {
+      "term": "ability",
+      "partOfSpeech": "n",
+      "meaning": "khả năng",
+      "ipaUk": "/əˈbɪləti/",
+      "ipaUs": "/əˈbɪləti/",
+      "example": "She has the ability to learn quickly.",
+      "exampleTranslation": "Cô ấy có khả năng học nhanh."
+    },
+    {
+      "term": "alternative",
+      "partOfSpeech": "n",
+      "meaning": "sự lựa chọn thay thế",
+      "ipaUk": "/ɔːlˈtɜːnətɪv/",
+      "ipaUs": "/ɔːlˈtɜːrnətɪv/",
+      "example": "We have no alternative but to wait.",
+      "exampleTranslation": "Chúng tôi không có lựa chọn nào khác ngoài việc chờ đợi."
+    },
+    {
+      "term": "link",
+      "partOfSpeech": "n",
+      "meaning": "mối liên kết",
+      "ipaUk": "/lɪŋk/",
+      "ipaUs": "/lɪŋk/",
+      "example": "There is a strong link between diet and health.",
+      "exampleTranslation": "Có một mối liên kết mạnh mẽ giữa chế độ ăn uống và sức khoẻ."
+    },
+    {
+      "term": "able",
+      "partOfSpeech": "adj",
+      "meaning": "có thể, có khả năng",
+      "ipaUk": "/ˈeɪbl/",
+      "ipaUs": "/ˈeɪbl/",
+      "example": "He is able to speak three languages.",
+      "exampleTranslation": "Anh ấy có thể nói ba ngôn ngữ."
+    },
+    {
+      "term": "error",
+      "partOfSpeech": "n",
+      "meaning": "lỗi",
+      "ipaUk": "/ˈerə(r)/",
+      "ipaUs": "/ˈerər/",
+      "example": "I made an error in my calculation.",
+      "exampleTranslation": "Tôi đã mắc một lỗi trong phép tính của mình."
+    },
+    {
+      "term": "option",
+      "partOfSpeech": "n",
+      "meaning": "lựa chọn",
+      "ipaUk": "/ˈɒpʃn/",
+      "ipaUs": "/ˈɑːpʃn/",
+      "example": "You have the option to pay by card.",
+      "exampleTranslation": "Bạn có lựa chọn thanh toán bằng thẻ."
+    },
+    {
+      "term": "according to",
+      "partOfSpeech": "prep",
+      "meaning": "theo như",
+      "ipaUk": "/əˈkɔːdɪŋ tə/",
+      "ipaUs": "/əˈkɔːrdɪŋ tə/",
+      "example": "According to the weather report, it will rain tomorrow.",
+      "exampleTranslation": "Theo như bản tin thời tiết, ngày mai trời sẽ mưa."
+    },
+    {
+      "term": "advantage",
+      "partOfSpeech": "n",
+      "meaning": "lợi thế",
+      "ipaUk": "/ədˈvɑːntɪdʒ/",
+      "ipaUs": "/ədˈvæntɪdʒ/",
+      "example": "Being tall is an advantage in basketball.",
+      "exampleTranslation": "Cao là một lợi thế trong bóng rổ."
+    },
+    {
+      "term": "anyway",
+      "partOfSpeech": "adv",
+      "meaning": "dù sao đi nữa",
+      "ipaUk": "/ˈeniweɪ/",
+      "ipaUs": "/ˈeniweɪ/",
+      "example": "It was raining, but we went anyway.",
+      "exampleTranslation": "Trời đang mưa, nhưng dù sao chúng tôi vẫn đi."
+    },
+    {
+      "term": "arrangement",
+      "partOfSpeech": "n",
+      "meaning": "sự sắp xếp",
+      "ipaUk": "/əˈreɪndʒmənt/",
+      "ipaUs": "/əˈreɪndʒmənt/",
+      "example": "We made arrangements for the wedding.",
+      "exampleTranslation": "Chúng tôi đã chuẩn bị mọi thứ cho đám cưới."
+    },
+    {
+      "term": "attention",
+      "partOfSpeech": "n",
+      "meaning": "sự chú ý",
+      "ipaUk": "/əˈtenʃn/",
+      "ipaUs": "/əˈtenʃn/",
+      "example": "Please pay attention to the teacher.",
+      "exampleTranslation": "Hãy chú ý đến giáo viên."
+    },
+    {
+      "term": "belong",
+      "partOfSpeech": "v",
+      "meaning": "ở đúng chỗ",
+      "ipaUk": "/bɪˈlɒŋ/",
+      "ipaUs": "/bɪˈlɔːŋ/",
+      "example": "This book belongs on the shelf.",
+      "exampleTranslation": "Chỗ của cuốn sách này là ở trên kệ."
+    },
+    {
+      "term": "case",
+      "partOfSpeech": "n",
+      "meaning": "trường hợp",
+      "ipaUk": "/keɪs/",
+      "ipaUs": "/keɪs/",
+      "example": "In this case, we should wait and see.",
+      "exampleTranslation": "Trong trường hợp này, chúng ta nên chờ xem."
+    },
+    {
+      "term": "cause",
+      "partOfSpeech": "n",
+      "meaning": "nguyên nhân",
+      "ipaUk": "/kɔːz/",
+      "ipaUs": "/kɔːz/",
+      "example": "The cause of the fire is unknown.",
+      "exampleTranslation": "Nguyên nhân của vụ cháy chưa được biết."
+    },
+    {
+      "term": "chance",
+      "partOfSpeech": "n",
+      "meaning": "cơ hội",
+      "ipaUk": "/tʃɑːns/",
+      "ipaUs": "/tʃæns/",
+      "example": "I had the chance to travel abroad.",
+      "exampleTranslation": "Tôi đã có cơ hội đi du lịch nước ngoài."
+    },
+    {
+      "term": "choice",
+      "partOfSpeech": "n",
+      "meaning": "sự lựa chọn",
+      "ipaUk": "/tʃɔɪs/",
+      "ipaUs": "/tʃɔɪs/",
+      "example": "You have a choice between tea and coffee.",
+      "exampleTranslation": "Bạn có một sự lựa chọn giữa trà và cà phê."
+    },
+    {
+      "term": "condition",
+      "partOfSpeech": "n",
+      "meaning": "tình trạng, điều kiện",
+      "ipaUk": "/kənˈdɪʃn/",
+      "ipaUs": "/kənˈdɪʃn/",
+      "example": "The car is in excellent condition.",
+      "exampleTranslation": "Chiếc xe đang trong tình trạng tuyệt vời."
+    },
+    {
+      "term": "connected",
+      "partOfSpeech": "adj",
+      "meaning": "có liên quan, có liên hệ",
+      "ipaUk": "/kəˈnektɪd/",
+      "ipaUs": "/kəˈnektɪd/",
+      "example": "The two problems are closely connected.",
+      "exampleTranslation": "Hai vấn đề này có liên quan chặt chẽ với nhau."
+    },
+    {
+      "term": "control",
+      "partOfSpeech": "n",
+      "meaning": "kiểm soát",
+      "ipaUk": "/kənˈtrəʊl/",
+      "ipaUs": "/kənˈtroʊl/",
+      "example": "The government has control of the army.",
+      "exampleTranslation": "Chính phủ nắm quyền kiểm soát quân đội."
+    },
+    {
+      "term": "danger",
+      "partOfSpeech": "n",
+      "meaning": "nguy hiểm",
+      "ipaUk": "/ˈdeɪndʒə(r)/",
+      "ipaUs": "/ˈdeɪndʒər/",
+      "example": "There is danger in crossing the street.",
+      "exampleTranslation": "Có nguy hiểm khi băng qua đường."
+    },
+    {
+      "term": "decision",
+      "partOfSpeech": "n",
+      "meaning": "quyết định",
+      "ipaUk": "/dɪˈsɪʒn/",
+      "ipaUs": "/dɪˈsɪʒn/",
+      "example": "Making a decision can be difficult.",
+      "exampleTranslation": "Việc đưa ra quyết định có thể khó khăn."
+    },
+    {
+      "term": "depend",
+      "partOfSpeech": "v",
+      "meaning": "phụ thuộc",
+      "ipaUk": "/dɪˈpend/",
+      "ipaUs": "/dɪˈpend/",
+      "example": "Success depends on hard work.",
+      "exampleTranslation": "Thành công phụ thuộc vào sự chăm chỉ."
+    },
+    {
+      "term": "dream",
+      "partOfSpeech": "n",
+      "meaning": "giấc mơ",
+      "ipaUk": "/driːm/",
+      "ipaUs": "/driːm/",
+      "example": "I had a strange dream last night.",
+      "exampleTranslation": "Tôi đã có một giấc mơ kỳ lạ đêm qua."
+    },
+    {
+      "term": "effect",
+      "partOfSpeech": "n",
+      "meaning": "tác động, ảnh hưởng",
+      "ipaUk": "/ɪˈfekt/",
+      "ipaUs": "/ɪˈfekt/",
+      "example": "The medicine had a positive effect on his health.",
+      "exampleTranslation": "Thuốc có tác động tích cực đến sức khoẻ của anh ấy."
+    },
+    {
+      "term": "equipment",
+      "partOfSpeech": "n",
+      "meaning": "thiết bị",
+      "ipaUk": "/ɪˈkwɪpmənt/",
+      "ipaUs": "/ɪˈkwɪpmənt/",
+      "example": "The gym has a lot of new equipment.",
+      "exampleTranslation": "Phòng tập có rất nhiều thiết bị mới."
+    },
+    {
+      "term": "exist",
+      "partOfSpeech": "v",
+      "meaning": "tồn tại",
+      "ipaUk": "/ɪɡˈzɪst/",
+      "ipaUs": "/ɪɡˈzɪst/",
+      "example": "Do ghosts exist?",
+      "exampleTranslation": "Ma có tồn tại không?"
+    },
+    {
+      "term": "gap",
+      "partOfSpeech": "n",
+      "meaning": "khoảng trống",
+      "ipaUk": "/ɡæp/",
+      "ipaUs": "/ɡæp/",
+      "example": "There is a gap between the two buildings.",
+      "exampleTranslation": "Có một khoảng trống giữa hai toà nhà."
+    },
+    {
+      "term": "habit",
+      "partOfSpeech": "n",
+      "meaning": "thói quen",
+      "ipaUk": "/ˈhæbɪt/",
+      "ipaUs": "/ˈhæbɪt/",
+      "example": "She has a habit of reading before bed.",
+      "exampleTranslation": "Cô ấy có thói quen đọc sách trước khi ngủ."
+    },
+    {
+      "term": "instead",
+      "partOfSpeech": "adv",
+      "meaning": "thay vào đó",
+      "ipaUk": "/ɪnˈsted/",
+      "ipaUs": "/ɪnˈsted/",
+      "example": "I don't want coffee; I'll have tea instead.",
+      "exampleTranslation": "Tôi không muốn cà phê; thay vào đó tôi sẽ uống trà."
+    },
+    {
+      "term": "likely",
+      "partOfSpeech": "adj",
+      "meaning": "có khả năng",
+      "ipaUk": "/ˈlaɪkli/",
+      "ipaUs": "/ˈlaɪkli/",
+      "example": "It is likely to rain later.",
+      "exampleTranslation": "Có khả năng trời sẽ mưa sau đó."
+    },
+    {
+      "term": "luck",
+      "partOfSpeech": "n",
+      "meaning": "may mắn",
+      "ipaUk": "/lʌk/",
+      "ipaUs": "/lʌk/",
+      "example": "It was pure luck that I found my keys.",
+      "exampleTranslation": "Tìm lại được chùm chìa khoá hoàn toàn là nhờ may mắn."
+    },
+    {
+      "term": "mark",
+      "partOfSpeech": "n",
+      "meaning": "dấu, ký hiệu",
+      "ipaUk": "/mɑːk/",
+      "ipaUs": "/mɑːrk/",
+      "example": "She put a mark next to the correct answer.",
+      "exampleTranslation": "Cô ấy đánh dấu bên cạnh câu trả lời đúng."
+    },
+    {
+      "term": "material",
+      "partOfSpeech": "n",
+      "meaning": "vật liệu, chất liệu",
+      "ipaUk": "/məˈtɪəriəl/",
+      "ipaUs": "/məˈtɪriəl/",
+      "example": "The bag is made of strong material.",
+      "exampleTranslation": "Chiếc túi được làm bằng chất liệu bền."
+    },
+    {
+      "term": "matter",
+      "partOfSpeech": "n",
+      "meaning": "vấn đề, chuyện",
+      "ipaUk": "/ˈmætə(r)/",
+      "ipaUs": "/ˈmætər/",
+      "example": "What's the matter with you?",
+      "exampleTranslation": "Có chuyện gì với bạn vậy?"
+    },
+    {
+      "term": "memory",
+      "partOfSpeech": "n",
+      "meaning": "trí nhớ",
+      "ipaUk": "/ˈmeməri/",
+      "ipaUs": "/ˈmeməri/",
+      "example": "She has a good memory for names.",
+      "exampleTranslation": "Cô ấy có trí nhớ tốt về tên người."
+    },
+    {
+      "term": "might",
+      "partOfSpeech": "v",
+      "meaning": "có thể",
+      "ipaUk": "/maɪt/",
+      "ipaUs": "/maɪt/",
+      "example": "It might rain later.",
+      "exampleTranslation": "Trời có thể mưa sau đó."
+    },
+    {
+      "term": "mind",
+      "partOfSpeech": "n",
+      "meaning": "tâm trí",
+      "ipaUk": "/maɪnd/",
+      "ipaUs": "/maɪnd/",
+      "example": "She has a sharp mind.",
+      "exampleTranslation": "Cô ấy có một tâm trí sắc bén."
+    },
+    {
+      "term": "noise",
+      "partOfSpeech": "n",
+      "meaning": "tiếng ồn",
+      "ipaUk": "/nɔɪz/",
+      "ipaUs": "/nɔɪz/",
+      "example": "The noise from the street kept me awake.",
+      "exampleTranslation": "Tiếng ồn từ đường phố khiến tôi thức giấc."
+    },
+    {
+      "term": "opportunity",
+      "partOfSpeech": "n",
+      "meaning": "cơ hội",
+      "ipaUk": "/ˌɒpəˈtjuːnəti/",
+      "ipaUs": "/ˌɑːpərˈtuːnəti/",
+      "example": "This job is a great opportunity for me.",
+      "exampleTranslation": "Công việc này là một cơ hội lớn cho tôi."
+    },
+    {
+      "term": "particular",
+      "partOfSpeech": "adj",
+      "meaning": "cụ thể, riêng biệt",
+      "ipaUk": "/pəˈtɪkjələ(r)/",
+      "ipaUs": "/pərˈtɪkjələr/",
+      "example": "Is there a particular reason for your decision?",
+      "exampleTranslation": "Có lý do cụ thể nào cho quyết định của bạn không?"
+    },
+    {
+      "term": "pattern",
+      "partOfSpeech": "n",
+      "meaning": "mô hình, kiểu mẫu",
+      "ipaUk": "/ˈpætn/",
+      "ipaUs": "/ˈpætərn/",
+      "example": "The weather pattern is changing due to climate change.",
+      "exampleTranslation": "Mô hình thời tiết đang thay đổi do biến đổi khí hậu."
+    },
+    {
+      "term": "perhaps",
+      "partOfSpeech": "adv",
+      "meaning": "có lẽ",
+      "ipaUk": "/pəˈhæps/",
+      "ipaUs": "/pərˈhæps/",
+      "example": "Perhaps we will go to the beach tomorrow.",
+      "exampleTranslation": "Có lẽ ngày mai chúng tôi sẽ đi biển."
+    },
+    {
+      "term": "possibility",
+      "partOfSpeech": "n",
+      "meaning": "khả năng",
+      "ipaUk": "/ˌpɒsəˈbɪləti/",
+      "ipaUs": "/ˌpɑːsəˈbɪləti/",
+      "example": "There is a possibility of rain this afternoon.",
+      "exampleTranslation": "Có khả năng trời sẽ mưa vào chiều nay."
+    },
+    {
+      "term": "profile",
+      "partOfSpeech": "n",
+      "meaning": "hồ sơ, mô tả",
+      "ipaUk": "/ˈprəʊfaɪl/",
+      "ipaUs": "/ˈproʊfaɪl/",
+      "example": "The newspaper published a profile of the new mayor.",
+      "exampleTranslation": "Tờ báo đã đăng một bài mô tả về thị trưởng mới."
+    },
+    {
+      "term": "progress",
+      "partOfSpeech": "n",
+      "meaning": "sự tiến bộ",
+      "ipaUk": "/ˈprəʊɡres/",
+      "ipaUs": "/ˈprɑːɡres/",
+      "example": "She is making good progress in her English class.",
+      "exampleTranslation": "Cô ấy đang tiến bộ tốt trong lớp tiếng Anh."
+    },
+    {
+      "term": "purpose",
+      "partOfSpeech": "n",
+      "meaning": "mục đích",
+      "ipaUk": "/ˈpɜːpəs/",
+      "ipaUs": "/ˈpɜːrpəs/",
+      "example": "The purpose of this meeting is to discuss the new project.",
+      "exampleTranslation": "Mục đích của cuộc họp này là thảo luận về dự án mới."
+    },
+    {
+      "term": "record",
+      "partOfSpeech": "n",
+      "meaning": "hồ sơ, bản ghi",
+      "ipaUk": "/ˈrekɔːd/",
+      "ipaUs": "/ˈrekərd/",
+      "example": "I keep a record of all my expenses.",
+      "exampleTranslation": "Tôi giữ một bản ghi tất cả các khoản chi tiêu của mình."
+    },
+    {
+      "term": "secondly",
+      "partOfSpeech": "adv",
+      "meaning": "thứ hai là",
+      "ipaUk": "/ˈsekəndli/",
+      "ipaUs": "/ˈsekəndli/",
+      "example": "Firstly, we need to plan; secondly, we need to act.",
+      "exampleTranslation": "Thứ nhất, chúng ta cần lập kế hoạch; thứ hai là, chúng ta cần hành động."
+    },
+    {
+      "term": "seem",
+      "partOfSpeech": "v",
+      "meaning": "dường như",
+      "ipaUk": "/siːm/",
+      "ipaUs": "/siːm/",
+      "example": "She seems happy today.",
+      "exampleTranslation": "Hôm nay cô ấy dường như vui vẻ."
+    },
+    {
+      "term": "shall",
+      "partOfSpeech": "v",
+      "meaning": "sẽ",
+      "ipaUk": "/ʃæl/",
+      "ipaUs": "/ʃæl/",
+      "example": "I shall call you tomorrow.",
+      "exampleTranslation": "Tôi sẽ gọi cho bạn vào ngày mai."
+    },
+    {
+      "term": "sign",
+      "partOfSpeech": "n",
+      "meaning": "dấu hiệu",
+      "ipaUk": "/saɪn/",
+      "ipaUs": "/saɪn/",
+      "example": "Dark clouds are a sign of rain.",
+      "exampleTranslation": "Mây đen là dấu hiệu của mưa."
+    },
+    {
+      "term": "solution",
+      "partOfSpeech": "n",
+      "meaning": "giải pháp",
+      "ipaUk": "/səˈluːʃn/",
+      "ipaUs": "/səˈluːʃn/",
+      "example": "We need to find a solution to this problem.",
+      "exampleTranslation": "Chúng ta cần tìm giải pháp cho vấn đề này."
+    },
+    {
+      "term": "sort",
+      "partOfSpeech": "n",
+      "meaning": "loại",
+      "ipaUk": "/sɔːt/",
+      "ipaUs": "/sɔːrt/",
+      "example": "What sort of music do you like?",
+      "exampleTranslation": "Bạn thích loại nhạc nào?"
+    },
+    {
+      "term": "suppose",
+      "partOfSpeech": "v",
+      "meaning": "cho rằng, giả sử",
+      "ipaUk": "/səˈpəʊz/",
+      "ipaUs": "/səˈpoʊz/",
+      "example": "I suppose you are right.",
+      "exampleTranslation": "Tôi cho rằng bạn đúng."
+    },
+    {
+      "term": "thinking",
+      "partOfSpeech": "n",
+      "meaning": "sự suy nghĩ",
+      "ipaUk": "/ˈθɪŋkɪŋ/",
+      "ipaUs": "/ˈθɪŋkɪŋ/",
+      "example": "His thinking is very clear.",
+      "exampleTranslation": "Sự suy nghĩ của anh ấy rất rõ ràng."
+    },
+    {
+      "term": "thought",
+      "partOfSpeech": "n",
+      "meaning": "ý nghĩ, suy nghĩ",
+      "ipaUk": "/θɔːt/",
+      "ipaUs": "/θɔːt/",
+      "example": "I had a strange thought last night.",
+      "exampleTranslation": "Tôi đã có một ý nghĩ kỳ lạ tối qua."
+    },
+    {
+      "term": "tip",
+      "partOfSpeech": "n",
+      "meaning": "mẹo, lời khuyên",
+      "ipaUk": "/tɪp/",
+      "ipaUs": "/tɪp/",
+      "example": "He gave me a useful tip on how to save money.",
+      "exampleTranslation": "Anh ấy cho tôi một lời khuyên hữu ích về cách tiết kiệm tiền."
+    },
+    {
+      "term": "trouble",
+      "partOfSpeech": "n",
+      "meaning": "rắc rối",
+      "ipaUk": "/ˈtrʌbl/",
+      "ipaUs": "/ˈtrʌbl/",
+      "example": "I'm having trouble with my car.",
+      "exampleTranslation": "Tôi đang gặp rắc rối với chiếc xe của mình."
+    },
+    {
+      "term": "understanding",
+      "partOfSpeech": "n",
+      "meaning": "sự hiểu biết",
+      "ipaUk": "/ˌʌndəˈstændɪŋ/",
+      "ipaUs": "/ˌʌndərˈstændɪŋ/",
+      "example": "She has a good understanding of the problem.",
+      "exampleTranslation": "Cô ấy có sự hiểu biết tốt về vấn đề."
+    },
+    {
+      "term": "unit",
+      "partOfSpeech": "n",
+      "meaning": "đơn vị",
+      "ipaUk": "/ˈjuːnɪt/",
+      "ipaUs": "/ˈjuːnɪt/",
+      "example": "A metre is a unit of length.",
+      "exampleTranslation": "Mét là một đơn vị đo chiều dài."
+    },
+    {
+      "term": "variety",
+      "partOfSpeech": "n",
+      "meaning": "sự đa dạng",
+      "ipaUk": "/vəˈraɪəti/",
+      "ipaUs": "/vəˈraɪəti/",
+      "example": "We need more variety in our diet.",
+      "exampleTranslation": "Chúng ta cần thêm sự đa dạng trong chế độ ăn uống."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "toeic-a2-khac",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "khac",
+  "words": [
+    {
+      "term": "benefit",
+      "partOfSpeech": "n",
+      "meaning": "lợi ích",
+      "ipaUk": "/ˈbenɪfɪt/",
+      "ipaUs": "/ˈbenɪfɪt/",
+      "example": "One benefit of exercise is better sleep.",
+      "exampleTranslation": "Một lợi ích của việc tập thể dục là ngủ ngon hơn."
+    },
+    {
+      "term": "region",
+      "partOfSpeech": "n",
+      "meaning": "vùng",
+      "ipaUk": "/ˈriːdʒən/",
+      "ipaUs": "/ˈriːdʒən/",
+      "example": "They live in a mountainous region.",
+      "exampleTranslation": "Họ sống ở một vùng núi."
+    },
+    {
+      "term": "site",
+      "partOfSpeech": "n",
+      "meaning": "địa điểm",
+      "ipaUk": "/saɪt/",
+      "ipaUs": "/saɪt/",
+      "example": "This is the site of the new school.",
+      "exampleTranslation": "Đây là địa điểm của trường học mới."
+    },
+    {
+      "term": "borrow",
+      "partOfSpeech": "v",
+      "meaning": "mượn",
+      "ipaUk": "/ˈbɒrəʊ/",
+      "ipaUs": "/ˈbɔːroʊ/",
+      "example": "Can I borrow your pen?",
+      "exampleTranslation": "Tôi có thể mượn bút của bạn không?"
+    },
+    {
+      "term": "crowded",
+      "partOfSpeech": "adj",
+      "meaning": "đông đúc",
+      "ipaUk": "/ˈkraʊdɪd/",
+      "ipaUs": "/ˈkraʊdɪd/",
+      "example": "The bus was so crowded that I couldn't find a seat.",
+      "exampleTranslation": "Xe buýt đông đúc đến nỗi tôi không tìm được chỗ ngồi."
+    },
+    {
+      "term": "lend",
+      "partOfSpeech": "v",
+      "meaning": "cho mượn",
+      "ipaUk": "/lend/",
+      "ipaUs": "/lend/",
+      "example": "Can you lend me your pen, please?",
+      "exampleTranslation": "Bạn có thể cho tôi mượn bút của bạn được không?"
+    },
+    {
+      "term": "owner",
+      "partOfSpeech": "n",
+      "meaning": "người chủ, chủ sở hữu",
+      "ipaUk": "/ˈəʊnə(r)/",
+      "ipaUs": "/ˈoʊnər/",
+      "example": "The owner of the shop is very friendly.",
+      "exampleTranslation": "Chủ cửa hàng rất thân thiện."
+    },
+    {
+      "term": "penny",
+      "partOfSpeech": "n",
+      "meaning": "đồng xu (Anh)",
+      "ipaUk": "/ˈpeni/",
+      "ipaUs": "/ˈpeni/",
+      "example": "I found a penny on the street.",
+      "exampleTranslation": "Tôi tìm thấy một đồng xu trên phố."
+    },
+    {
+      "term": "possession",
+      "partOfSpeech": "n",
+      "meaning": "tài sản, đồ sở hữu",
+      "ipaUk": "/pəˈzeʃn/",
+      "ipaUs": "/pəˈzeʃn/",
+      "example": "The fire destroyed all their possessions.",
+      "exampleTranslation": "Trận hoả hoạn đã thiêu rụi toàn bộ tài sản của họ."
+    },
+    {
+      "term": "tower",
+      "partOfSpeech": "n",
+      "meaning": "toà tháp",
+      "ipaUk": "/ˈtaʊə(r)/",
+      "ipaUs": "/ˈtaʊər/",
+      "example": "The tower of the church is very old.",
+      "exampleTranslation": "Toà tháp của nhà thờ rất cổ."
+    },
+    {
+      "term": "underground",
+      "partOfSpeech": "adj",
+      "meaning": "dưới lòng đất, ngầm",
+      "ipaUk": "/ˌʌndəˈɡraʊnd/",
+      "ipaUs": "/ˌʌndərˈɡraʊnd/",
+      "example": "There is an underground car park near the station.",
+      "exampleTranslation": "Có một bãi đỗ xe ngầm gần nhà ga."
+    }
+  ]
+}

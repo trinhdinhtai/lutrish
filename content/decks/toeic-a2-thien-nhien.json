@@ -1,0 +1,413 @@
+{
+  "slug": "toeic-a2-thien-nhien",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "thien-nhien",
+  "words": [
+    {
+      "term": "environment",
+      "partOfSpeech": "n",
+      "meaning": "môi trường",
+      "ipaUk": "/ɪnˈvaɪrənmənt/",
+      "ipaUs": "/ɪnˈvaɪrənmənt/",
+      "example": "We should protect the environment from pollution.",
+      "exampleTranslation": "Chúng ta nên bảo vệ môi trường khỏi ô nhiễm."
+    },
+    {
+      "term": "energy",
+      "partOfSpeech": "n",
+      "meaning": "năng lượng",
+      "ipaUk": "/ˈenədʒi/",
+      "ipaUs": "/ˈenərdʒi/",
+      "example": "I don't have much energy after work.",
+      "exampleTranslation": "Tôi không có nhiều năng lượng sau giờ làm."
+    },
+    {
+      "term": "bear",
+      "partOfSpeech": "n",
+      "meaning": "con gấu",
+      "ipaUk": "/beə(r)/",
+      "ipaUs": "/ber/",
+      "example": "We saw a brown bear in the forest.",
+      "exampleTranslation": "Chúng tôi đã thấy một con gấu nâu trong rừng."
+    },
+    {
+      "term": "blow",
+      "partOfSpeech": "v",
+      "meaning": "thổi",
+      "ipaUk": "/bləʊ/",
+      "ipaUs": "/bloʊ/",
+      "example": "She blew out the candles on her cake.",
+      "exampleTranslation": "Cô ấy thổi tắt nến trên bánh sinh nhật."
+    },
+    {
+      "term": "climate",
+      "partOfSpeech": "n",
+      "meaning": "khí hậu",
+      "ipaUk": "/ˈklaɪmət/",
+      "ipaUs": "/ˈklaɪmət/",
+      "example": "The climate in this region is very hot and dry.",
+      "exampleTranslation": "Khí hậu ở vùng này rất nóng và khô."
+    },
+    {
+      "term": "cloud",
+      "partOfSpeech": "n",
+      "meaning": "mây",
+      "ipaUk": "/klaʊd/",
+      "ipaUs": "/klaʊd/",
+      "example": "There are many white clouds in the sky.",
+      "exampleTranslation": "Có nhiều đám mây trắng trên bầu trời."
+    },
+    {
+      "term": "coast",
+      "partOfSpeech": "n",
+      "meaning": "bờ biển",
+      "ipaUk": "/kəʊst/",
+      "ipaUs": "/koʊst/",
+      "example": "We walked along the coast and watched the sunset.",
+      "exampleTranslation": "Chúng tôi đi dọc bờ biển và ngắm hoàng hôn."
+    },
+    {
+      "term": "continent",
+      "partOfSpeech": "n",
+      "meaning": "lục địa",
+      "ipaUk": "/ˈkɒntɪnənt/",
+      "ipaUs": "/ˈkɑːntɪnənt/",
+      "example": "Africa is a large continent.",
+      "exampleTranslation": "Châu Phi là một lục địa lớn."
+    },
+    {
+      "term": "desert",
+      "partOfSpeech": "n",
+      "meaning": "sa mạc",
+      "ipaUk": "/ˈdezət/",
+      "ipaUs": "/ˈdezərt/",
+      "example": "The Sahara is the largest hot desert in the world.",
+      "exampleTranslation": "Sahara là sa mạc nóng lớn nhất thế giới."
+    },
+    {
+      "term": "disaster",
+      "partOfSpeech": "n",
+      "meaning": "thảm hoạ",
+      "ipaUk": "/dɪˈzɑːstə(r)/",
+      "ipaUs": "/dɪˈzæstər/",
+      "example": "The flood was a terrible disaster.",
+      "exampleTranslation": "Trận lụt là một thảm hoạ khủng khiếp."
+    },
+    {
+      "term": "dry",
+      "partOfSpeech": "adj",
+      "meaning": "khô",
+      "ipaUk": "/draɪ/",
+      "ipaUs": "/draɪ/",
+      "example": "The towel is dry now.",
+      "exampleTranslation": "Cái khăn bây giờ đã khô."
+    },
+    {
+      "term": "earth",
+      "partOfSpeech": "n",
+      "meaning": "Trái Đất",
+      "ipaUk": "/ɜːθ/",
+      "ipaUs": "/ɜːrθ/",
+      "example": "The earth goes round the sun.",
+      "exampleTranslation": "Trái Đất quay quanh Mặt Trời."
+    },
+    {
+      "term": "electricity",
+      "partOfSpeech": "n",
+      "meaning": "điện",
+      "ipaUk": "/ɪˌlekˈtrɪsəti/",
+      "ipaUs": "/ɪˌlekˈtrɪsəti/",
+      "example": "We use electricity to light our homes.",
+      "exampleTranslation": "Chúng tôi dùng điện để thắp sáng nhà."
+    },
+    {
+      "term": "field",
+      "partOfSpeech": "n",
+      "meaning": "cánh đồng",
+      "ipaUk": "/fiːld/",
+      "ipaUs": "/fiːld/",
+      "example": "The children are playing in the field.",
+      "exampleTranslation": "Bọn trẻ đang chơi trên cánh đồng."
+    },
+    {
+      "term": "forest",
+      "partOfSpeech": "n",
+      "meaning": "rừng",
+      "ipaUk": "/ˈfɒrɪst/",
+      "ipaUs": "/ˈfɔːrɪst/",
+      "example": "We walked through the forest and saw many birds.",
+      "exampleTranslation": "Chúng tôi đi bộ qua khu rừng và thấy nhiều chim."
+    },
+    {
+      "term": "frog",
+      "partOfSpeech": "n",
+      "meaning": "con ếch",
+      "ipaUk": "/frɒɡ/",
+      "ipaUs": "/frɑːɡ/",
+      "example": "We saw a green frog near the pond.",
+      "exampleTranslation": "Chúng tôi thấy một con ếch xanh gần ao."
+    },
+    {
+      "term": "gas",
+      "partOfSpeech": "n",
+      "meaning": "khí",
+      "ipaUk": "/ɡæs/",
+      "ipaUs": "/ɡæs/",
+      "example": "Oxygen is a gas that we need to breathe.",
+      "exampleTranslation": "Oxy là chất khí mà chúng ta cần để thở."
+    },
+    {
+      "term": "grass",
+      "partOfSpeech": "n",
+      "meaning": "cỏ",
+      "ipaUk": "/ɡrɑːs/",
+      "ipaUs": "/ɡræs/",
+      "example": "The grass is green in the spring.",
+      "exampleTranslation": "Cỏ xanh vào mùa xuân."
+    },
+    {
+      "term": "heat",
+      "partOfSpeech": "n",
+      "meaning": "nhiệt",
+      "ipaUk": "/hiːt/",
+      "ipaUs": "/hiːt/",
+      "example": "The heat from the sun is very strong.",
+      "exampleTranslation": "Nhiệt từ mặt trời rất mạnh."
+    },
+    {
+      "term": "hill",
+      "partOfSpeech": "n",
+      "meaning": "ngọn đồi",
+      "ipaUk": "/hɪl/",
+      "ipaUs": "/hɪl/",
+      "example": "The children love to roll down the hill.",
+      "exampleTranslation": "Bọn trẻ thích lăn xuống ngọn đồi."
+    },
+    {
+      "term": "insect",
+      "partOfSpeech": "n",
+      "meaning": "côn trùng",
+      "ipaUk": "/ˈɪnsekt/",
+      "ipaUs": "/ˈɪnsekt/",
+      "example": "A bee is an insect.",
+      "exampleTranslation": "Ong là một loài côn trùng."
+    },
+    {
+      "term": "lake",
+      "partOfSpeech": "n",
+      "meaning": "hồ",
+      "ipaUk": "/leɪk/",
+      "ipaUs": "/leɪk/",
+      "example": "We went swimming in the lake.",
+      "exampleTranslation": "Chúng tôi đi bơi trong hồ."
+    },
+    {
+      "term": "monkey",
+      "partOfSpeech": "n",
+      "meaning": "con khỉ",
+      "ipaUk": "/ˈmʌŋki/",
+      "ipaUs": "/ˈmʌŋki/",
+      "example": "The monkey climbed the tree quickly.",
+      "exampleTranslation": "Con khỉ trèo cây nhanh chóng."
+    },
+    {
+      "term": "moon",
+      "partOfSpeech": "n",
+      "meaning": "mặt trăng",
+      "ipaUk": "/muːn/",
+      "ipaUs": "/muːn/",
+      "example": "The moon shines brightly at night.",
+      "exampleTranslation": "Mặt trăng toả sáng rực rỡ vào ban đêm."
+    },
+    {
+      "term": "nature",
+      "partOfSpeech": "n",
+      "meaning": "tự nhiên, thiên nhiên",
+      "ipaUk": "/ˈneɪtʃə(r)/",
+      "ipaUs": "/ˈneɪtʃər/",
+      "example": "I love walking in nature.",
+      "exampleTranslation": "Tôi thích đi dạo trong thiên nhiên."
+    },
+    {
+      "term": "ocean",
+      "partOfSpeech": "n",
+      "meaning": "đại dương",
+      "ipaUk": "/ˈəʊʃn/",
+      "ipaUs": "/ˈoʊʃn/",
+      "example": "The Pacific Ocean is very large.",
+      "exampleTranslation": "Thái Bình Dương rất lớn."
+    },
+    {
+      "term": "pet",
+      "partOfSpeech": "n",
+      "meaning": "thú cưng",
+      "ipaUk": "/pet/",
+      "ipaUs": "/pet/",
+      "example": "My pet is a small dog.",
+      "exampleTranslation": "Thú cưng của tôi là một chú chó nhỏ."
+    },
+    {
+      "term": "planet",
+      "partOfSpeech": "n",
+      "meaning": "hành tinh",
+      "ipaUk": "/ˈplænɪt/",
+      "ipaUs": "/ˈplænɪt/",
+      "example": "Earth is the third planet from the Sun.",
+      "exampleTranslation": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+    },
+    {
+      "term": "plastic",
+      "partOfSpeech": "n",
+      "meaning": "nhựa",
+      "ipaUk": "/ˈplæstɪk/",
+      "ipaUs": "/ˈplæstɪk/",
+      "example": "This bottle is made of plastic.",
+      "exampleTranslation": "Cái chai này được làm bằng nhựa."
+    },
+    {
+      "term": "pollution",
+      "partOfSpeech": "n",
+      "meaning": "ô nhiễm",
+      "ipaUk": "/pəˈluːʃn/",
+      "ipaUs": "/pəˈluːʃn/",
+      "example": "Air pollution is a serious problem in big cities.",
+      "exampleTranslation": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở các thành phố lớn."
+    },
+    {
+      "term": "recycle",
+      "partOfSpeech": "v",
+      "meaning": "tái chế",
+      "ipaUk": "/ˌriːˈsaɪkl/",
+      "ipaUs": "/ˌriːˈsaɪkl/",
+      "example": "We should recycle plastic bottles to help the environment.",
+      "exampleTranslation": "Chúng ta nên tái chế chai nhựa để giúp bảo vệ môi trường."
+    },
+    {
+      "term": "rock",
+      "partOfSpeech": "n",
+      "meaning": "đá",
+      "ipaUk": "/rɒk/",
+      "ipaUs": "/rɑːk/",
+      "example": "He threw a rock into the lake.",
+      "exampleTranslation": "Anh ấy ném một hòn đá xuống hồ."
+    },
+    {
+      "term": "season",
+      "partOfSpeech": "n",
+      "meaning": "mùa",
+      "ipaUk": "/ˈsiːzn/",
+      "ipaUs": "/ˈsiːzn/",
+      "example": "My favourite season is summer because I love the beach.",
+      "exampleTranslation": "Mùa yêu thích của tôi là mùa hè vì tôi thích bãi biển."
+    },
+    {
+      "term": "sky",
+      "partOfSpeech": "n",
+      "meaning": "bầu trời",
+      "ipaUk": "/skaɪ/",
+      "ipaUs": "/skaɪ/",
+      "example": "The sky is clear and blue today.",
+      "exampleTranslation": "Bầu trời hôm nay trong xanh."
+    },
+    {
+      "term": "smoke",
+      "partOfSpeech": "n",
+      "meaning": "khói",
+      "ipaUk": "/sməʊk/",
+      "ipaUs": "/smoʊk/",
+      "example": "Smoke came out of the chimney.",
+      "exampleTranslation": "Khói bốc ra từ ống khói."
+    },
+    {
+      "term": "spider",
+      "partOfSpeech": "n",
+      "meaning": "con nhện",
+      "ipaUk": "/ˈspaɪdə(r)/",
+      "ipaUs": "/ˈspaɪdər/",
+      "example": "A spider is making a web in the corner.",
+      "exampleTranslation": "Một con nhện đang giăng mạng ở góc nhà."
+    },
+    {
+      "term": "stone",
+      "partOfSpeech": "n",
+      "meaning": "đá",
+      "ipaUk": "/stəʊn/",
+      "ipaUs": "/stoʊn/",
+      "example": "The house is built of stone.",
+      "exampleTranslation": "Ngôi nhà được xây bằng đá."
+    },
+    {
+      "term": "storm",
+      "partOfSpeech": "n",
+      "meaning": "bão",
+      "ipaUk": "/stɔːm/",
+      "ipaUs": "/stɔːrm/",
+      "example": "The storm caused many trees to fall.",
+      "exampleTranslation": "Cơn bão đã làm nhiều cây đổ."
+    },
+    {
+      "term": "temperature",
+      "partOfSpeech": "n",
+      "meaning": "nhiệt độ",
+      "ipaUk": "/ˈtemprətʃə(r)/",
+      "ipaUs": "/ˈtemprətʃər/",
+      "example": "The temperature is high today.",
+      "exampleTranslation": "Nhiệt độ hôm nay cao."
+    },
+    {
+      "term": "valley",
+      "partOfSpeech": "n",
+      "meaning": "thung lũng",
+      "ipaUk": "/ˈvæli/",
+      "ipaUs": "/ˈvæli/",
+      "example": "The village is located in a beautiful valley.",
+      "exampleTranslation": "Ngôi làng nằm trong một thung lũng xinh đẹp."
+    },
+    {
+      "term": "wave",
+      "partOfSpeech": "n",
+      "meaning": "sóng",
+      "ipaUk": "/weɪv/",
+      "ipaUs": "/weɪv/",
+      "example": "The waves crashed against the shore.",
+      "exampleTranslation": "Những con sóng đập vào bờ."
+    },
+    {
+      "term": "wet",
+      "partOfSpeech": "adj",
+      "meaning": "ướt",
+      "ipaUk": "/wet/",
+      "ipaUs": "/wet/",
+      "example": "The grass is wet after the rain.",
+      "exampleTranslation": "Cỏ ướt sau cơn mưa."
+    },
+    {
+      "term": "wild",
+      "partOfSpeech": "adj",
+      "meaning": "hoang dã",
+      "ipaUk": "/waɪld/",
+      "ipaUs": "/waɪld/",
+      "example": "We saw many wild animals in the forest.",
+      "exampleTranslation": "Chúng tôi đã thấy nhiều động vật hoang dã trong rừng."
+    },
+    {
+      "term": "wind",
+      "partOfSpeech": "n",
+      "meaning": "gió",
+      "ipaUk": "/wɪnd/",
+      "ipaUs": "/wɪnd/",
+      "example": "The wind blew the leaves off the tree.",
+      "exampleTranslation": "Gió thổi lá rụng khỏi cây."
+    },
+    {
+      "term": "wood",
+      "partOfSpeech": "n",
+      "meaning": "gỗ",
+      "ipaUk": "/wʊd/",
+      "ipaUs": "/wʊd/",
+      "example": "The table is made of wood.",
+      "exampleTranslation": "Cái bàn được làm bằng gỗ."
+    }
+  ]
+}

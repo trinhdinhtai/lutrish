@@ -14,6 +14,7 @@ import {
   Palette,
   Plane,
   Scale,
+  Shapes,
   Smile,
   Sparkles,
   Trophy,
@@ -47,4 +48,5 @@ export const TOPIC_ICONS: Record<VocabularyTopicKey, LucideIcon> = {
   "hanh-dong": Footprints,
   "tinh-chat": Sparkles,
   "khai-niem": Lightbulb,
+  khac: Shapes,
 };

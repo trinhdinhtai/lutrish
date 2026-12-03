@@ -1,0 +1,539 @@
+{
+  "slug": "toeic-a2-thoi-gian",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "thoi-gian",
+  "words": [
+    {
+      "term": "per cent",
+      "partOfSpeech": "n",
+      "meaning": "phần trăm",
+      "ipaUk": "/pə ˈsent/",
+      "ipaUs": "/pər ˈsent/",
+      "example": "Only 20 per cent of students passed the exam.",
+      "exampleTranslation": "Chỉ 20 phần trăm học sinh đỗ kỳ thi."
+    },
+    {
+      "term": "couple",
+      "partOfSpeech": "n",
+      "meaning": "một đôi, một vài",
+      "ipaUk": "/ˈkʌpl/",
+      "ipaUs": "/ˈkʌpl/",
+      "example": "I'll be back in a couple of minutes.",
+      "exampleTranslation": "Vài phút nữa tôi sẽ quay lại."
+    },
+    {
+      "term": "enormous",
+      "partOfSpeech": "adj",
+      "meaning": "khổng lồ, to lớn",
+      "ipaUk": "/ɪˈnɔːməs/",
+      "ipaUs": "/ɪˈnɔːrməs/",
+      "example": "They live in an enormous house.",
+      "exampleTranslation": "Họ sống trong một ngôi nhà khổng lồ."
+    },
+    {
+      "term": "already",
+      "partOfSpeech": "adv",
+      "meaning": "đã, rồi",
+      "ipaUk": "/ɔːlˈredi/",
+      "ipaUs": "/ɔːlˈredi/",
+      "example": "I have already eaten.",
+      "exampleTranslation": "Tôi đã ăn rồi."
+    },
+    {
+      "term": "amount",
+      "partOfSpeech": "n",
+      "meaning": "số lượng, tổng số",
+      "ipaUk": "/əˈmaʊnt/",
+      "ipaUs": "/əˈmaʊnt/",
+      "example": "The amount of water in the lake is decreasing.",
+      "exampleTranslation": "Lượng nước trong hồ đang giảm dần."
+    },
+    {
+      "term": "any more",
+      "partOfSpeech": "adv",
+      "meaning": "(không còn) … nữa",
+      "ipaUk": "/ˌeni ˈmɔː(r)/",
+      "ipaUs": "/ˌeni ˈmɔːr/",
+      "example": "She doesn't live here any more.",
+      "exampleTranslation": "Cô ấy không còn sống ở đây nữa."
+    },
+    {
+      "term": "anywhere",
+      "partOfSpeech": "adv",
+      "meaning": "bất cứ đâu",
+      "ipaUk": "/ˈeniweə(r)/",
+      "ipaUs": "/ˈeniwer/",
+      "example": "You can sit anywhere you like.",
+      "exampleTranslation": "Bạn có thể ngồi bất cứ đâu bạn thích."
+    },
+    {
+      "term": "average",
+      "partOfSpeech": "n",
+      "meaning": "trung bình",
+      "ipaUk": "/ˈævərɪdʒ/",
+      "ipaUs": "/ˈævərɪdʒ/",
+      "example": "The average of 2, 3, and 4 is 3.",
+      "exampleTranslation": "Trung bình của 2, 3 và 4 là 3."
+    },
+    {
+      "term": "bit",
+      "partOfSpeech": "n",
+      "meaning": "một chút",
+      "ipaUk": "/bɪt/",
+      "ipaUs": "/bɪt/",
+      "example": "I need a bit of help with this.",
+      "exampleTranslation": "Tôi cần một chút giúp đỡ với việc này."
+    },
+    {
+      "term": "bottom",
+      "partOfSpeech": "n",
+      "meaning": "đáy, phần dưới cùng",
+      "ipaUk": "/ˈbɒtəm/",
+      "ipaUs": "/ˈbɑːtəm/",
+      "example": "The keys are at the bottom of my bag.",
+      "exampleTranslation": "Chìa khoá ở dưới đáy túi của tôi."
+    },
+    {
+      "term": "circle",
+      "partOfSpeech": "n",
+      "meaning": "hình tròn",
+      "ipaUk": "/ˈsɜːkl/",
+      "ipaUs": "/ˈsɜːrkl/",
+      "example": "Draw a circle on the paper.",
+      "exampleTranslation": "Vẽ một hình tròn trên tờ giấy."
+    },
+    {
+      "term": "corner",
+      "partOfSpeech": "n",
+      "meaning": "góc",
+      "ipaUk": "/ˈkɔːnə(r)/",
+      "ipaUs": "/ˈkɔːrnər/",
+      "example": "The cat is sitting in the corner of the room.",
+      "exampleTranslation": "Con mèo đang ngồi ở góc phòng."
+    },
+    {
+      "term": "count",
+      "partOfSpeech": "v",
+      "meaning": "đếm",
+      "ipaUk": "/kaʊnt/",
+      "ipaUs": "/kaʊnt/",
+      "example": "The child can count from one to ten.",
+      "exampleTranslation": "Đứa trẻ có thể đếm từ một đến mười."
+    },
+    {
+      "term": "daily",
+      "partOfSpeech": "adj",
+      "meaning": "hàng ngày",
+      "ipaUk": "/ˈdeɪli/",
+      "ipaUs": "/ˈdeɪli/",
+      "example": "I read the daily newspaper.",
+      "exampleTranslation": "Tôi đọc tờ báo hàng ngày."
+    },
+    {
+      "term": "deep",
+      "partOfSpeech": "adj",
+      "meaning": "sâu",
+      "ipaUk": "/diːp/",
+      "ipaUs": "/diːp/",
+      "example": "The water is very deep here.",
+      "exampleTranslation": "Nước ở đây rất sâu."
+    },
+    {
+      "term": "degree",
+      "partOfSpeech": "n",
+      "meaning": "độ (nhiệt độ)",
+      "ipaUk": "/dɪˈɡriː/",
+      "ipaUs": "/dɪˈɡriː/",
+      "example": "The temperature is 30 degrees Celsius today.",
+      "exampleTranslation": "Nhiệt độ hôm nay là 30 độ C."
+    },
+    {
+      "term": "distance",
+      "partOfSpeech": "n",
+      "meaning": "khoảng cách",
+      "ipaUk": "/ˈdɪstəns/",
+      "ipaUs": "/ˈdɪstəns/",
+      "example": "The distance between the two cities is 100 kilometres.",
+      "exampleTranslation": "Khoảng cách giữa hai thành phố là 100 km."
+    },
+    {
+      "term": "double",
+      "partOfSpeech": "adj",
+      "meaning": "gấp đôi",
+      "ipaUk": "/ˈdʌbl/",
+      "ipaUs": "/ˈdʌbl/",
+      "example": "I would like a double espresso.",
+      "exampleTranslation": "Tôi muốn một ly espresso đúp."
+    },
+    {
+      "term": "everywhere",
+      "partOfSpeech": "adv",
+      "meaning": "khắp mọi nơi",
+      "ipaUk": "/ˈevriweə(r)/",
+      "ipaUs": "/ˈevriwer/",
+      "example": "I looked everywhere for my keys but couldn't find them.",
+      "exampleTranslation": "Tôi đã tìm chìa khoá khắp mọi nơi nhưng không thấy."
+    },
+    {
+      "term": "finally",
+      "partOfSpeech": "adv",
+      "meaning": "cuối cùng",
+      "ipaUk": "/ˈfaɪnəli/",
+      "ipaUs": "/ˈfaɪnəli/",
+      "example": "Finally, the bus arrived after an hour.",
+      "exampleTranslation": "Cuối cùng, xe buýt đã đến sau một giờ."
+    },
+    {
+      "term": "firstly",
+      "partOfSpeech": "adv",
+      "meaning": "trước hết",
+      "ipaUk": "/ˈfɜːstli/",
+      "ipaUs": "/ˈfɜːrstli/",
+      "example": "Firstly, I want to thank everyone for coming.",
+      "exampleTranslation": "Trước hết, tôi muốn cảm ơn mọi người đã đến."
+    },
+    {
+      "term": "following",
+      "partOfSpeech": "adj",
+      "meaning": "tiếp theo",
+      "ipaUk": "/ˈfɒləʊɪŋ/",
+      "ipaUs": "/ˈfɑːloʊɪŋ/",
+      "example": "The following day, we went to the beach.",
+      "exampleTranslation": "Ngày hôm sau, chúng tôi đã đi biển."
+    },
+    {
+      "term": "forward",
+      "partOfSpeech": "adv",
+      "meaning": "về phía trước",
+      "ipaUk": "/ˈfɔːwəd/",
+      "ipaUs": "/ˈfɔːrwərd/",
+      "example": "He took a step forward to greet her.",
+      "exampleTranslation": "Anh ấy bước lên phía trước để chào cô ấy."
+    },
+    {
+      "term": "gold",
+      "partOfSpeech": "n",
+      "meaning": "vàng",
+      "ipaUk": "/ɡəʊld/",
+      "ipaUs": "/ɡoʊld/",
+      "example": "She wears a gold necklace.",
+      "exampleTranslation": "Cô ấy đeo một chiếc vòng cổ bằng vàng."
+    },
+    {
+      "term": "ground",
+      "partOfSpeech": "n",
+      "meaning": "mặt đất",
+      "ipaUk": "/ɡraʊnd/",
+      "ipaUs": "/ɡraʊnd/",
+      "example": "The children sat on the ground and played.",
+      "exampleTranslation": "Bọn trẻ ngồi trên mặt đất và chơi."
+    },
+    {
+      "term": "heavy",
+      "partOfSpeech": "adj",
+      "meaning": "nặng",
+      "ipaUk": "/ˈhevi/",
+      "ipaUs": "/ˈhevi/",
+      "example": "This box is very heavy.",
+      "exampleTranslation": "Cái hộp này rất nặng."
+    },
+    {
+      "term": "height",
+      "partOfSpeech": "n",
+      "meaning": "chiều cao",
+      "ipaUk": "/haɪt/",
+      "ipaUs": "/haɪt/",
+      "example": "What is the height of this building?",
+      "exampleTranslation": "Chiều cao của toà nhà này là bao nhiêu?"
+    },
+    {
+      "term": "hole",
+      "partOfSpeech": "n",
+      "meaning": "lỗ, hố",
+      "ipaUk": "/həʊl/",
+      "ipaUs": "/hoʊl/",
+      "example": "There is a hole in my sock.",
+      "exampleTranslation": "Có một cái lỗ trên tất của tôi."
+    },
+    {
+      "term": "huge",
+      "partOfSpeech": "adj",
+      "meaning": "khổng lồ",
+      "ipaUk": "/hjuːdʒ/",
+      "ipaUs": "/hjuːdʒ/",
+      "example": "They have a huge garden.",
+      "exampleTranslation": "Họ có một khu vườn khổng lồ."
+    },
+    {
+      "term": "immediately",
+      "partOfSpeech": "adv",
+      "meaning": "ngay lập tức",
+      "ipaUk": "/ɪˈmiːdiətli/",
+      "ipaUs": "/ɪˈmiːdiətli/",
+      "example": "She left immediately after the meeting.",
+      "exampleTranslation": "Cô ấy rời đi ngay lập tức sau cuộc họp."
+    },
+    {
+      "term": "level",
+      "partOfSpeech": "n",
+      "meaning": "mức, mức độ",
+      "ipaUk": "/ˈlevl/",
+      "ipaUs": "/ˈlevl/",
+      "example": "Noise levels in the city are very high.",
+      "exampleTranslation": "Mức độ tiếng ồn trong thành phố rất cao."
+    },
+    {
+      "term": "low",
+      "partOfSpeech": "adj",
+      "meaning": "thấp",
+      "ipaUk": "/ləʊ/",
+      "ipaUs": "/loʊ/",
+      "example": "The table is too low for me.",
+      "exampleTranslation": "Cái bàn quá thấp đối với tôi."
+    },
+    {
+      "term": "middle",
+      "partOfSpeech": "n",
+      "meaning": "giữa, trung tâm",
+      "ipaUk": "/ˈmɪdl/",
+      "ipaUs": "/ˈmɪdl/",
+      "example": "The ball is in the middle of the field.",
+      "exampleTranslation": "Quả bóng ở giữa sân."
+    },
+    {
+      "term": "movement",
+      "partOfSpeech": "n",
+      "meaning": "sự chuyển động",
+      "ipaUk": "/ˈmuːvmənt/",
+      "ipaUs": "/ˈmuːvmənt/",
+      "example": "The movement of the dancers was graceful.",
+      "exampleTranslation": "Sự chuyển động của các vũ công rất duyên dáng."
+    },
+    {
+      "term": "narrow",
+      "partOfSpeech": "adj",
+      "meaning": "hẹp",
+      "ipaUk": "/ˈnærəʊ/",
+      "ipaUs": "/ˈnæroʊ/",
+      "example": "The street is too narrow for two cars.",
+      "exampleTranslation": "Con phố quá hẹp cho hai chiếc xe."
+    },
+    {
+      "term": "nearly",
+      "partOfSpeech": "adv",
+      "meaning": "gần như, suýt",
+      "ipaUk": "/ˈnɪəli/",
+      "ipaUs": "/ˈnɪrli/",
+      "example": "I nearly missed the bus.",
+      "exampleTranslation": "Tôi suýt lỡ xe buýt."
+    },
+    {
+      "term": "nowhere",
+      "partOfSpeech": "adv",
+      "meaning": "không nơi nào",
+      "ipaUk": "/ˈnəʊweə(r)/",
+      "ipaUs": "/ˈnoʊwer/",
+      "example": "My keys are nowhere to be found.",
+      "exampleTranslation": "Chìa khoá của tôi không thấy ở đâu cả."
+    },
+    {
+      "term": "position",
+      "partOfSpeech": "n",
+      "meaning": "vị trí",
+      "ipaUk": "/pəˈzɪʃn/",
+      "ipaUs": "/pəˈzɪʃn/",
+      "example": "Can you show me the position of the hotel on the map?",
+      "exampleTranslation": "Bạn có thể chỉ cho tôi vị trí của khách sạn trên bản đồ không?"
+    },
+    {
+      "term": "quantity",
+      "partOfSpeech": "n",
+      "meaning": "số lượng",
+      "ipaUk": "/ˈkwɒntəti/",
+      "ipaUs": "/ˈkwɑːntəti/",
+      "example": "We need a large quantity of water.",
+      "exampleTranslation": "Chúng tôi cần một số lượng lớn nước."
+    },
+    {
+      "term": "rate",
+      "partOfSpeech": "n",
+      "meaning": "tỉ lệ",
+      "ipaUk": "/reɪt/",
+      "ipaUs": "/reɪt/",
+      "example": "The birth rate is falling.",
+      "exampleTranslation": "Tỉ lệ sinh đang giảm."
+    },
+    {
+      "term": "recent",
+      "partOfSpeech": "adj",
+      "meaning": "gần đây",
+      "ipaUk": "/ˈriːsnt/",
+      "ipaUs": "/ˈriːsnt/",
+      "example": "Have you seen her recent photos?",
+      "exampleTranslation": "Bạn đã xem những bức ảnh gần đây của cô ấy chưa?"
+    },
+    {
+      "term": "recently",
+      "partOfSpeech": "adv",
+      "meaning": "gần đây",
+      "ipaUk": "/ˈriːsntli/",
+      "ipaUs": "/ˈriːsntli/",
+      "example": "I recently started learning Spanish.",
+      "exampleTranslation": "Gần đây tôi bắt đầu học tiếng Tây Ban Nha."
+    },
+    {
+      "term": "rest",
+      "partOfSpeech": "n",
+      "meaning": "phần còn lại",
+      "ipaUk": "/rest/",
+      "ipaUs": "/rest/",
+      "example": "He ate the rest of the cake.",
+      "exampleTranslation": "Anh ấy đã ăn phần còn lại của cái bánh."
+    },
+    {
+      "term": "round",
+      "partOfSpeech": "adj",
+      "meaning": "tròn",
+      "ipaUk": "/raʊnd/",
+      "ipaUs": "/raʊnd/",
+      "example": "The table is round.",
+      "exampleTranslation": "Cái bàn tròn."
+    },
+    {
+      "term": "shape",
+      "partOfSpeech": "n",
+      "meaning": "hình dạng",
+      "ipaUk": "/ʃeɪp/",
+      "ipaUs": "/ʃeɪp/",
+      "example": "The pool was in the shape of a heart.",
+      "exampleTranslation": "Hồ bơi có hình trái tim."
+    },
+    {
+      "term": "side",
+      "partOfSpeech": "n",
+      "meaning": "cạnh",
+      "ipaUk": "/saɪd/",
+      "ipaUs": "/saɪd/",
+      "example": "A square has four sides.",
+      "exampleTranslation": "Một hình vuông có bốn cạnh."
+    },
+    {
+      "term": "silver",
+      "partOfSpeech": "n",
+      "meaning": "bạc",
+      "ipaUk": "/ˈsɪlvə(r)/",
+      "ipaUs": "/ˈsɪlvər/",
+      "example": "The ring is made of silver.",
+      "exampleTranslation": "Chiếc nhẫn được làm bằng bạc."
+    },
+    {
+      "term": "size",
+      "partOfSpeech": "n",
+      "meaning": "kích cỡ",
+      "ipaUk": "/saɪz/",
+      "ipaUs": "/saɪz/",
+      "example": "What size do you need?",
+      "exampleTranslation": "Bạn cần kích cỡ nào?"
+    },
+    {
+      "term": "somewhere",
+      "partOfSpeech": "adv",
+      "meaning": "ở đâu đó",
+      "ipaUk": "/ˈsʌmweə(r)/",
+      "ipaUs": "/ˈsʌmwer/",
+      "example": "I left my keys somewhere in the house.",
+      "exampleTranslation": "Tôi để chìa khoá ở đâu đó trong nhà."
+    },
+    {
+      "term": "speed",
+      "partOfSpeech": "n",
+      "meaning": "tốc độ",
+      "ipaUk": "/spiːd/",
+      "ipaUs": "/spiːd/",
+      "example": "The car was moving at high speed.",
+      "exampleTranslation": "Chiếc xe đang di chuyển với tốc độ cao."
+    },
+    {
+      "term": "square",
+      "partOfSpeech": "n",
+      "meaning": "hình vuông",
+      "ipaUk": "/skweə(r)/",
+      "ipaUs": "/skwer/",
+      "example": "Draw a square on the paper.",
+      "exampleTranslation": "Hãy vẽ một hình vuông trên giấy."
+    },
+    {
+      "term": "stage",
+      "partOfSpeech": "n",
+      "meaning": "giai đoạn",
+      "ipaUk": "/steɪdʒ/",
+      "ipaUs": "/steɪdʒ/",
+      "example": "The project is in its final stage.",
+      "exampleTranslation": "Dự án đang ở giai đoạn cuối cùng."
+    },
+    {
+      "term": "straight",
+      "partOfSpeech": "adj",
+      "meaning": "thẳng",
+      "ipaUk": "/streɪt/",
+      "ipaUs": "/streɪt/",
+      "example": "Draw a straight line.",
+      "exampleTranslation": "Hãy vẽ một đường thẳng."
+    },
+    {
+      "term": "suddenly",
+      "partOfSpeech": "adv",
+      "meaning": "đột ngột, bỗng nhiên",
+      "ipaUk": "/ˈsʌdənli/",
+      "ipaUs": "/ˈsʌdənli/",
+      "example": "Suddenly, the lights went out.",
+      "exampleTranslation": "Đột ngột, đèn tắt hết."
+    },
+    {
+      "term": "thick",
+      "partOfSpeech": "adj",
+      "meaning": "dày",
+      "ipaUk": "/θɪk/",
+      "ipaUs": "/θɪk/",
+      "example": "The book is very thick.",
+      "exampleTranslation": "Cuốn sách rất dày."
+    },
+    {
+      "term": "top",
+      "partOfSpeech": "n",
+      "meaning": "đỉnh, phần cao nhất",
+      "ipaUk": "/tɒp/",
+      "ipaUs": "/tɑːp/",
+      "example": "We climbed to the top of the hill.",
+      "exampleTranslation": "Chúng tôi leo lên đỉnh đồi."
+    },
+    {
+      "term": "used to",
+      "partOfSpeech": "phrase",
+      "meaning": "đã từng",
+      "ipaUk": "/ˈjuːst tə/",
+      "ipaUs": "/ˈjuːst tə/",
+      "example": "She used to live in London.",
+      "exampleTranslation": "Cô ấy đã từng sống ở London."
+    },
+    {
+      "term": "weight",
+      "partOfSpeech": "n",
+      "meaning": "trọng lượng",
+      "ipaUk": "/weɪt/",
+      "ipaUs": "/weɪt/",
+      "example": "The weight of the box is 5 kilograms.",
+      "exampleTranslation": "Trọng lượng của cái hộp là 5 kilogram."
+    },
+    {
+      "term": "yet",
+      "partOfSpeech": "adv",
+      "meaning": "chưa",
+      "ipaUk": "/jet/",
+      "ipaUs": "/jet/",
+      "example": "I haven't finished my homework yet.",
+      "exampleTranslation": "Tôi vẫn chưa làm xong bài tập về nhà."
+    }
+  ]
+}

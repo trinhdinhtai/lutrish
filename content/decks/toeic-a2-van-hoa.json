@@ -1,0 +1,314 @@
+{
+  "slug": "toeic-a2-van-hoa",
+  "course": "toeic",
+  "level": "225-549",
+  "topic": "van-hoa",
+  "words": [
+    {
+      "term": "role",
+      "partOfSpeech": "n",
+      "meaning": "vai, vai diễn",
+      "ipaUk": "/rəʊl/",
+      "ipaUs": "/roʊl/",
+      "example": "She played the role of Juliet in the play.",
+      "exampleTranslation": "Cô ấy đã đóng vai Juliet trong vở kịch."
+    },
+    {
+      "term": "tradition",
+      "partOfSpeech": "n",
+      "meaning": "truyền thống",
+      "ipaUk": "/trəˈdɪʃn/",
+      "ipaUs": "/trəˈdɪʃn/",
+      "example": "It is a tradition in my family to eat together on Sundays.",
+      "exampleTranslation": "Đó là truyền thống trong gia đình tôi khi ăn cùng nhau vào Chủ nhật."
+    },
+    {
+      "term": "author",
+      "partOfSpeech": "n",
+      "meaning": "tác giả",
+      "ipaUk": "/ˈɔːθə(r)/",
+      "ipaUs": "/ˈɔːθər/",
+      "example": "J.K. Rowling is the author of the Harry Potter series.",
+      "exampleTranslation": "J.K. Rowling là tác giả của bộ truyện Harry Potter."
+    },
+    {
+      "term": "drama",
+      "partOfSpeech": "n",
+      "meaning": "kịch",
+      "ipaUk": "/ˈdrɑːmə/",
+      "ipaUs": "/ˈdrɑːmə/",
+      "example": "We watched a drama at the theatre.",
+      "exampleTranslation": "Chúng tôi đã xem một vở kịch ở nhà hát."
+    },
+    {
+      "term": "ancient",
+      "partOfSpeech": "adj",
+      "meaning": "cổ đại, cổ xưa",
+      "ipaUk": "/ˈeɪnʃənt/",
+      "ipaUs": "/ˈeɪnʃənt/",
+      "example": "They visited an ancient temple in Greece.",
+      "exampleTranslation": "Họ đã thăm một ngôi đền cổ ở Hy Lạp."
+    },
+    {
+      "term": "architecture",
+      "partOfSpeech": "n",
+      "meaning": "kiến trúc",
+      "ipaUk": "/ˈɑːkɪtektʃə(r)/",
+      "ipaUs": "/ˈɑːrkɪtektʃər/",
+      "example": "She studies architecture at university.",
+      "exampleTranslation": "Cô ấy học kiến trúc ở trường đại học."
+    },
+    {
+      "term": "award",
+      "partOfSpeech": "n",
+      "meaning": "giải thưởng",
+      "ipaUk": "/əˈwɔːd/",
+      "ipaUs": "/əˈwɔːrd/",
+      "example": "She received an award for her outstanding performance.",
+      "exampleTranslation": "Cô ấy đã nhận được một giải thưởng cho thành tích xuất sắc của mình."
+    },
+    {
+      "term": "cartoon",
+      "partOfSpeech": "n",
+      "meaning": "tranh biếm hoạ",
+      "ipaUk": "/kɑːˈtuːn/",
+      "ipaUs": "/kɑːrˈtuːn/",
+      "example": "The cartoon made fun of the politicians.",
+      "exampleTranslation": "Bức tranh biếm hoạ chế giễu các chính trị gia."
+    },
+    {
+      "term": "celebrate",
+      "partOfSpeech": "v",
+      "meaning": "ăn mừng, kỷ niệm",
+      "ipaUk": "/ˈselɪbreɪt/",
+      "ipaUs": "/ˈselɪbreɪt/",
+      "example": "We celebrate Christmas every year.",
+      "exampleTranslation": "Chúng tôi ăn mừng Giáng sinh hàng năm."
+    },
+    {
+      "term": "celebrity",
+      "partOfSpeech": "n",
+      "meaning": "người nổi tiếng",
+      "ipaUk": "/səˈlebrəti/",
+      "ipaUs": "/səˈlebrəti/",
+      "example": "She became a celebrity after her first film.",
+      "exampleTranslation": "Cô ấy trở thành người nổi tiếng sau bộ phim đầu tiên."
+    },
+    {
+      "term": "character",
+      "partOfSpeech": "n",
+      "meaning": "nhân vật",
+      "ipaUk": "/ˈkærəktə(r)/",
+      "ipaUs": "/ˈkærəktər/",
+      "example": "Harry Potter is a famous character.",
+      "exampleTranslation": "Harry Potter là một nhân vật nổi tiếng."
+    },
+    {
+      "term": "church",
+      "partOfSpeech": "n",
+      "meaning": "nhà thờ",
+      "ipaUk": "/tʃɜːtʃ/",
+      "ipaUs": "/tʃɜːrtʃ/",
+      "example": "They go to church every Sunday.",
+      "exampleTranslation": "Họ đi nhà thờ mỗi Chủ nhật."
+    },
+    {
+      "term": "classical",
+      "partOfSpeech": "adj",
+      "meaning": "cổ điển",
+      "ipaUk": "/ˈklæsɪkl/",
+      "ipaUs": "/ˈklæsɪkl/",
+      "example": "I enjoy listening to classical music.",
+      "exampleTranslation": "Tôi thích nghe nhạc cổ điển."
+    },
+    {
+      "term": "comedy",
+      "partOfSpeech": "n",
+      "meaning": "hài kịch",
+      "ipaUk": "/ˈkɒmədi/",
+      "ipaUs": "/ˈkɑːmədi/",
+      "example": "We watched a funny comedy at the theatre.",
+      "exampleTranslation": "Chúng tôi đã xem một vở hài kịch vui nhộn ở rạp."
+    },
+    {
+      "term": "creative",
+      "partOfSpeech": "adj",
+      "meaning": "sáng tạo",
+      "ipaUk": "/kriˈeɪtɪv/",
+      "ipaUs": "/kriˈeɪtɪv/",
+      "example": "She is a very creative person.",
+      "exampleTranslation": "Cô ấy là một người rất sáng tạo."
+    },
+    {
+      "term": "drawing",
+      "partOfSpeech": "n",
+      "meaning": "bức vẽ",
+      "ipaUk": "/ˈdrɔːɪŋ/",
+      "ipaUs": "/ˈdrɔːɪŋ/",
+      "example": "She showed me a drawing of her cat.",
+      "exampleTranslation": "Cô ấy cho tôi xem một bức vẽ con mèo của cô ấy."
+    },
+    {
+      "term": "ending",
+      "partOfSpeech": "n",
+      "meaning": "kết thúc, phần cuối",
+      "ipaUk": "/ˈendɪŋ/",
+      "ipaUs": "/ˈendɪŋ/",
+      "example": "The film has a happy ending.",
+      "exampleTranslation": "Bộ phim có một kết thúc có hậu."
+    },
+    {
+      "term": "fiction",
+      "partOfSpeech": "n",
+      "meaning": "truyện hư cấu",
+      "ipaUk": "/ˈfɪkʃn/",
+      "ipaUs": "/ˈfɪkʃn/",
+      "example": "She enjoys reading science fiction.",
+      "exampleTranslation": "Cô ấy thích đọc truyện khoa học viễn tưởng."
+    },
+    {
+      "term": "gallery",
+      "partOfSpeech": "n",
+      "meaning": "phòng trưng bày",
+      "ipaUk": "/ˈɡæləri/",
+      "ipaUs": "/ˈɡæləri/",
+      "example": "We visited an art gallery last weekend.",
+      "exampleTranslation": "Cuối tuần trước chúng tôi đã thăm một phòng trưng bày nghệ thuật."
+    },
+    {
+      "term": "god",
+      "partOfSpeech": "n",
+      "meaning": "Chúa, Thượng đế",
+      "ipaUk": "/ɡɒd/",
+      "ipaUs": "/ɡɑːd/",
+      "example": "Many people believe in God.",
+      "exampleTranslation": "Nhiều người tin vào Chúa."
+    },
+    {
+      "term": "hero",
+      "partOfSpeech": "n",
+      "meaning": "anh hùng",
+      "ipaUk": "/ˈhɪərəʊ/",
+      "ipaUs": "/ˈhɪroʊ/",
+      "example": "The firefighter was a hero.",
+      "exampleTranslation": "Người lính cứu hoả là một anh hùng."
+    },
+    {
+      "term": "instrument",
+      "partOfSpeech": "n",
+      "meaning": "nhạc cụ",
+      "ipaUk": "/ˈɪnstrəmənt/",
+      "ipaUs": "/ˈɪnstrəmənt/",
+      "example": "She can play three instruments: piano, guitar, and violin.",
+      "exampleTranslation": "Cô ấy có thể chơi ba nhạc cụ: piano, guitar và violin."
+    },
+    {
+      "term": "jazz",
+      "partOfSpeech": "n",
+      "meaning": "nhạc jazz",
+      "ipaUk": "/dʒæz/",
+      "ipaUs": "/dʒæz/",
+      "example": "They listened to jazz at the club last night.",
+      "exampleTranslation": "Họ đã nghe nhạc jazz ở câu lạc bộ tối qua."
+    },
+    {
+      "term": "manner",
+      "partOfSpeech": "n",
+      "meaning": "phép lịch sự (dùng số nhiều: manners)",
+      "ipaUk": "/ˈmænə(r)/",
+      "ipaUs": "/ˈmænər/",
+      "example": "It's bad manners to talk with your mouth full.",
+      "exampleTranslation": "Nói chuyện khi miệng đầy thức ăn là bất lịch sự."
+    },
+    {
+      "term": "musical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về âm nhạc",
+      "ipaUk": "/ˈmjuːzɪkl/",
+      "ipaUs": "/ˈmjuːzɪkl/",
+      "example": "She has a great musical talent.",
+      "exampleTranslation": "Cô ấy có tài năng âm nhạc tuyệt vời."
+    },
+    {
+      "term": "musician",
+      "partOfSpeech": "n",
+      "meaning": "nhạc sĩ, nhạc công",
+      "ipaUk": "/mjuˈzɪʃn/",
+      "ipaUs": "/mjuˈzɪʃn/",
+      "example": "He is a talented musician who plays the piano.",
+      "exampleTranslation": "Anh ấy là một nhạc sĩ tài năng chơi đàn piano."
+    },
+    {
+      "term": "novel",
+      "partOfSpeech": "n",
+      "meaning": "tiểu thuyết",
+      "ipaUk": "/ˈnɒvl/",
+      "ipaUs": "/ˈnɑːvl/",
+      "example": "She is reading a novel by a famous author.",
+      "exampleTranslation": "Cô ấy đang đọc một cuốn tiểu thuyết của một tác giả nổi tiếng."
+    },
+    {
+      "term": "palace",
+      "partOfSpeech": "n",
+      "meaning": "cung điện",
+      "ipaUk": "/ˈpæləs/",
+      "ipaUs": "/ˈpæləs/",
+      "example": "The king lives in a palace.",
+      "exampleTranslation": "Nhà vua sống trong một cung điện."
+    },
+    {
+      "term": "perform",
+      "partOfSpeech": "v",
+      "meaning": "biểu diễn",
+      "ipaUk": "/pəˈfɔːm/",
+      "ipaUs": "/pərˈfɔːrm/",
+      "example": "The band will perform their new song tonight.",
+      "exampleTranslation": "Ban nhạc sẽ biểu diễn bài hát mới của họ tối nay."
+    },
+    {
+      "term": "pop",
+      "partOfSpeech": "n",
+      "meaning": "nhạc pop",
+      "ipaUk": "/pɒp/",
+      "ipaUs": "/pɑːp/",
+      "example": "She likes listening to pop music.",
+      "exampleTranslation": "Cô ấy thích nghe nhạc pop."
+    },
+    {
+      "term": "queen",
+      "partOfSpeech": "n",
+      "meaning": "nữ hoàng",
+      "ipaUk": "/kwiːn/",
+      "ipaUs": "/kwiːn/",
+      "example": "The queen lives in a palace.",
+      "exampleTranslation": "Nữ hoàng sống trong một cung điện."
+    },
+    {
+      "term": "scene",
+      "partOfSpeech": "n",
+      "meaning": "hiện trường, cảnh",
+      "ipaUk": "/siːn/",
+      "ipaUs": "/siːn/",
+      "example": "The police arrived at the scene of the accident.",
+      "exampleTranslation": "Cảnh sát đã đến hiện trường vụ tai nạn."
+    },
+    {
+      "term": "singing",
+      "partOfSpeech": "n",
+      "meaning": "việc hát",
+      "ipaUk": "/ˈsɪŋɪŋ/",
+      "ipaUs": "/ˈsɪŋɪŋ/",
+      "example": "Her singing is very beautiful.",
+      "exampleTranslation": "Việc hát của cô ấy rất hay."
+    },
+    {
+      "term": "traditional",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc truyền thống",
+      "ipaUk": "/trəˈdɪʃənl/",
+      "ipaUs": "/trəˈdɪʃənl/",
+      "example": "We had a traditional meal for the holiday.",
+      "exampleTranslation": "Chúng tôi đã có một bữa ăn truyền thống cho ngày lễ."
+    }
+  ]
+}
