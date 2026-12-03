@@ -82,3 +82,8 @@ export function deckPath(deck: {
 export function learnPath(deck: Parameters<typeof deckPath>[0]) {
   return `${deckPath(deck)}/hoc`;
 }
+
+/** Where a Curated Deck's Words are practiced (Luyện lại): …/an-uong/luyen-lai. */
+export function practicePath(deck: Parameters<typeof deckPath>[0]) {
+  return `${deckPath(deck)}/luyen-lai`;
+}

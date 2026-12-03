@@ -7,7 +7,8 @@ import { requireLearner } from "@/server/session";
 import { bandPath } from "@/app/tu-vung-labels";
 import { deckAt } from "@/app/tu-vung/deck-at";
 import { PageSkeleton } from "@/components/loading";
-import { LearnSessionView, type LessonMode } from "./learn-session-view";
+import { lessonMode } from "@/lib/lesson";
+import { LearnSessionView } from "./learn-session-view";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]/hoc">;
 
@@ -40,7 +41,7 @@ async function Learn({
   searchParams,
 }: Pick<Props, "params" | "searchParams">) {
   const { learner } = await requireLearner();
-  const mode: LessonMode = (await searchParams).mode === "nhanh" ? "nhanh" : "sau";
+  const mode = lessonMode((await searchParams).mode);
   const found = await deckOf(params);
   if (!found) notFound();
   const { deck } = found;
