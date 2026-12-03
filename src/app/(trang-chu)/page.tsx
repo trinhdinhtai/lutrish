@@ -16,7 +16,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Hôm nay · Lutrish" };
+export const metadata: Metadata = { title: "Trang chủ · Lutrish" };
 
 /** A panel of the dashboard: white on the frost ground. */
 const panel = "rounded-2xl bg-card ring-1 ring-foreground/10";

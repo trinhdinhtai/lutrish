@@ -29,7 +29,7 @@ type NavItem = {
 };
 
 const ITEMS: NavItem[] = [
-  { href: "/hoc", label: "Hôm nay", short: "Hôm nay", icon: House, matches: (p) => p === "/hoc" },
+  { href: "/", label: "Trang chủ", short: "Trang chủ", icon: House, matches: (p) => p === "/" },
   {
     href: "/hoc/on-tap",
     label: "Ôn tập",

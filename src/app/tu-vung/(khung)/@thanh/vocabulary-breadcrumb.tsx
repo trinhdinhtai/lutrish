@@ -1,0 +1,85 @@
+import Link from "next/link";
+import { Fragment, type ReactNode } from "react";
+import { GraduationCap, House, Library, type LucideIcon } from "lucide-react";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
+import { Separator } from "@/components/ui/separator";
+import { Skeleton } from "@/components/ui/skeleton";
+import { cn } from "@/lib/utils";
+
+type Crumb = { label: string; href: string; icon?: LucideIcon };
+
+/** The first steps of every trail: Trang chủ, Từ vựng, then a Course. */
+const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
+export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };
+export function courseCrumb(course: { slug: string; title: string }): Crumb {
+  return { label: course.title, href: `/tu-vung/${course.slug}`, icon: GraduationCap };
+}
+
+/**
+ * What a page under Từ vựng puts in the frame's bar beside the sidebar
+ * button. `data-thanh` tells the frame there is a bar to show on phones,
+ * which have no button.
+ */
+export function VocabularyBar({ children }: { children: ReactNode }) {
+  return (
+    <div data-thanh className="flex min-w-0 items-center gap-3">
+      {/* Sets the path off from the button, which phones do not have. */}
+      <Separator orientation="vertical" className="hidden h-4 data-vertical:self-center md:block" />
+      {children}
+    </div>
+  );
+}
+
+/** Where a page sits under Từ vựng: Trang chủ and the other steps above as links, then the page itself. */
+export function VocabularyBreadcrumb({ trail }: { trail: Crumb[] }) {
+  return (
+    <Breadcrumb aria-label="Đường dẫn" className="min-w-0">
+      <BreadcrumbList className="flex-nowrap">
+        {[HOME, ...trail].map((crumb, i, all) => {
+          const last = i === all.length - 1;
+          const content = (
+            <>
+              {/* The same icons as in the navigation and on the course's heading. */}
+              {crumb.icon && <crumb.icon aria-hidden className="size-4 shrink-0" />}
+              {/* On phones a step above with an icon is the icon alone, to leave room for the page. */}
+              <span className={cn("truncate", crumb.icon && !last && "max-sm:sr-only")}>
+                {crumb.label}
+              </span>
+            </>
+          );
+          return (
+            <Fragment key={crumb.href}>
+              {i > 0 && <BreadcrumbSeparator />}
+              <BreadcrumbItem className="min-w-0">
+                {last ? (
+                  <BreadcrumbPage className="inline-flex min-w-0 items-center gap-1.5">
+                    {content}
+                  </BreadcrumbPage>
+                ) : (
+                  <BreadcrumbLink
+                    render={<Link href={crumb.href} />}
+                    className="inline-flex min-w-0 items-center gap-1.5"
+                  >
+                    {content}
+                  </BreadcrumbLink>
+                )}
+              </BreadcrumbItem>
+            </Fragment>
+          );
+        })}
+      </BreadcrumbList>
+    </Breadcrumb>
+  );
+}
+
+/** The trail while its names load. */
+export function BreadcrumbSkeleton() {
+  return <Skeleton className="h-5 w-48" />;
+}

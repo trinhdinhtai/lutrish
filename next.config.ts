@@ -13,7 +13,9 @@ const nextConfig: NextConfig = {
       { source: "/hoc/bo-tu", destination: "/tu-vung", permanent: true },
       { source: "/learn/review", destination: "/hoc/on-tap", permanent: true },
       { source: "/learn/progress", destination: "/hoc/tien-do", permanent: true },
-      { source: "/learn", destination: "/hoc", permanent: true },
+      { source: "/learn", destination: "/", permanent: true },
+      // Trang chủ, once Hôm nay, moved from /hoc to /.
+      { source: "/hoc", destination: "/", permanent: true },
       { source: "/admin", destination: "/quan-ly", permanent: true },
       // Từ vựng moved out of /hoc. Old Deck pages, named by the Deck's slug,
       // are sent on by src/app/hoc/(khung)/tu-vung/[khoa-hoc]/[bo-tu].

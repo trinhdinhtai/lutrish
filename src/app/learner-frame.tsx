@@ -9,23 +9,32 @@ import {
   SidebarGroup,
   SidebarHeader,
   SidebarInset,
-  SidebarProvider,
 } from "@/components/ui/sidebar";
 import { requireLearner } from "@/server/session";
 import { SidebarNav, TabBar } from "./learner-nav";
+import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
 
 /**
  * The frame of the Learner's pages, under /hoc and /tu-vung: a sidebar on
  * wide screens and a tab bar on phones. Study sessions (Ôn tập, a Passage
  * being translated) stay outside it, full screen.
  */
-export function LearnerFrame({ children }: { children: ReactNode }) {
+export function LearnerFrame({
+  children,
+  bar,
+}: {
+  children: ReactNode;
+  /** What a page puts in the bar beside the sidebar button, such as where it sits. */
+  bar?: ReactNode;
+}) {
   return (
-    <SidebarProvider>
-      <Sidebar
-        collapsible="none"
-        className="sticky top-0 hidden h-svh border-r md:flex"
-      >
+    <LearnerSidebarProvider>
+      {/*
+       * Inset: the sidebar sits flat on the white frame, and the page is a
+       * frost panel set into it, ringed rather than shadowed (DESIGN.md).
+       * Closed, it leaves the screen entirely; there is no icon rail.
+       */}
+      <Sidebar variant="inset" collapsible="offcanvas">
         <SidebarHeader className="px-4 pt-5 pb-4">
           <Brand />
         </SidebarHeader>
@@ -41,7 +50,7 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
         </SidebarFooter>
       </Sidebar>
 
-      <SidebarInset className="pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0">
+      <SidebarInset className="pb-[calc(3.5rem+env(safe-area-inset-bottom))] md:pb-0 md:peer-data-[variant=inset]:shadow-none md:peer-data-[variant=inset]:ring-1 md:peer-data-[variant=inset]:ring-foreground/10">
         {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
         <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
           <Brand />
@@ -49,12 +58,22 @@ export function LearnerFrame({ children }: { children: ReactNode }) {
             <Account compact />
           </Suspense>
         </header>
-        <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:py-10">
+        {/*
+         * The panel's own bar: the button that brings a closed sidebar back,
+         * then whatever the page puts beside it. Phones have no button, so
+         * there the bar shows only when the page puts something in it.
+         */}
+        <div className="hidden min-w-0 items-center gap-3 px-4 pt-6 sm:px-6 has-data-thanh:flex md:flex md:px-8 md:pt-5">
+          <SidebarToggle className="hidden md:inline-flex" />
+          {/* A page's bar may wait on data; it streams in beside the button. */}
+          <Suspense>{bar}</Suspense>
+        </div>
+        <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pt-4 md:pb-10">
           {children}
         </div>
       </SidebarInset>
       <TabBar />
-    </SidebarProvider>
+    </LearnerSidebarProvider>
   );
 }
 

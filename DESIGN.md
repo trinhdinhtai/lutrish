@@ -171,11 +171,11 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 
 ## Layout
 
-The Learner area (`/hoc`, `/tu-vung`) is a white sidebar rail on wide screens (`md` and up) and a fixed bottom tab bar on phones, with a mobile header carrying the brand, settings and sign-out. Study sessions (Ôn tập, a Passage being translated) leave the frame and go full screen. Page content gets 16px side padding on phones, 24px from `sm`, 40px from `md`, and 24px/40px vertical padding. The landing page is a single centered column, max 56rem wide. Text blocks cap their width (`max-w-xl`, `max-w-prose`) for readable line lengths. Bottom padding on phones reserves the tab bar height plus the safe-area inset.
+The Learner area (`/` when signed in, `/hoc`, `/tu-vung`) is an inset frame on wide screens (`md` and up): a white sidebar with the page set into it as a frost panel and a fixed bottom tab bar on phones, with a mobile header carrying the brand, settings and sign-out. Study sessions (Ôn tập, a Passage being translated) leave the frame and go full screen. Page content gets 16px side padding on phones, 24px from `sm`, 40px from `md`, and 24px/40px vertical padding. The landing page is a single centered column, max 56rem wide. Text blocks cap their width (`max-w-xl`, `max-w-prose`) for readable line lengths. Bottom padding on phones reserves the tab bar height plus the safe-area inset.
 
 ## Elevation & Depth
 
-Flat. No component uses a shadow. Cards separate from the frost ground by being white with a 1px ring at 10% ink; the sidebar is a white rail with a hairline border; card footers step down to a 50% mist tint.
+Flat. No component uses a shadow. Cards separate from the frost ground by being white with a 1px ring at 10% ink; the page on wide screens is a frost panel set 8px into the white sidebar frame, with a 14px radius and the same ring; card footers step down to a 50% mist tint.
 
 ### Named Rules
 **The No-Shadow Rule.** Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the teal, never a drop shadow.
@@ -214,7 +214,7 @@ Compact and restrained: controls are small, quiet and consistent; the teal carri
 - Selects, textareas and toggles follow the same stroke and focus language. Never native form controls.
 
 ### Navigation
-- **Sidebar (md+):** white rail, brand at top, nav in the middle, account, Cài đặt and Đăng xuất at the foot behind a hairline. The current page is a teal-wash item with deep-teal text.
+- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, nav in the middle, the account menu at the foot behind a hairline. The current page is a teal-wash item with deep-teal text. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
 - **Tab bar (phones):** fixed to the bottom, clear of the safe-area inset.
 
 ### Brand Mark
