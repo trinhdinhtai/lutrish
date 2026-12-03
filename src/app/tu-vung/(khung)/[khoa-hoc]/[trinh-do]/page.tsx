@@ -94,7 +94,6 @@ async function BandTopics({ params }: { params: Props["params"] }) {
           value={learnedCount}
           max={Math.max(wordCount, 1)}
           aria-valuetext={`${learnedCount}/${wordCount} từ đã học`}
-          className="max-w-md"
         >
           <ProgressLabel>Đã học</ProgressLabel>
           <span className="ml-auto text-sm text-muted-foreground tabular-nums">
