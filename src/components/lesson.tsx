@@ -33,7 +33,7 @@ import {
   type Step,
 } from "@/lib/lesson";
 import { Ipa } from "@/app/ipa";
-import { WordAudioButton } from "@/components/word-audio-button";
+import { sayWord, WordAudioButton } from "@/components/word-audio-button";
 import { WordExample } from "@/components/word-example";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
@@ -334,7 +334,7 @@ const OPTION_KEYS = ["A", "B", "C", "D"];
 /** How long a right answer stays marked before the next question: the pop, then a beat to see it. */
 const RIGHT_PAUSE_MS = 700;
 
-/** Longer after Viết lại, where the Word is also heard: time for it to be said. */
+/** Longer where the Word is heard once answered (Quiz ngược, Viết lại): time for it to be said. */
 const SPOKEN_PAUSE_MS = 1300;
 
 /**
@@ -373,14 +373,17 @@ function QuizStep({
   const [chosen, setChosen] = useState<string | null>(null);
   const correct = chosen === word.id;
   const missed = chosen !== null && !correct;
+  const accent = use(AccentContext);
 
-  useMoveOnWhenRight(correct, onAnswer);
+  // Quiz ngược says the Word once answered, so it waits as Viết lại does.
+  useMoveOnWhenRight(correct, onAnswer, reverse ? SPOKEN_PAUSE_MS : RIGHT_PAUSE_MS);
 
   return (
     <>
       {/* Compact from sm, with the options two by two, so a missed question fits a desktop screen unscrolled. */}
       <section className={cn(card, "sm:py-8")}>
-        {reverse ? <MeaningFace word={word} /> : <WordFace word={word} />}
+        {/* Quiz says the Word as its card shows; Quiz ngược, whose card is the meaning, only once answered. */}
+        {reverse ? <MeaningFace word={word} /> : <WordFace word={word} autoPlay />}
         {missed && (
           <div className="w-full border-t pt-6 motion-safe:animate-in motion-safe:fade-in">
             <ExampleBox word={word} />
@@ -403,6 +406,7 @@ function QuizStep({
                 onClick={() => {
                   setChosen(option.id);
                   playFeedback(isAnswer ? "right" : "wrong");
+                  if (reverse) sayWord(word, accent);
                 }}
                 className={cn(
                   // Full height, so two options on one row match.
