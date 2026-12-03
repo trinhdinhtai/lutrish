@@ -47,11 +47,14 @@ const ROUND_NAMES: Record<Round, string> = {
   flip: "Lật thẻ",
 };
 
-/** What each round asks the Learner to do, above its question. */
-const ROUND_PROMPTS: Record<Round, string> = {
+/**
+ * What each round asks the Learner to do, above its question. Viết lại has
+ * none: its box says it.
+ */
+const ROUND_PROMPTS: Record<Round, string | null> = {
   choice: "Chọn nghĩa đúng của từ",
   reverse: "Chọn từ đúng với nghĩa",
-  write: "Gõ từ có nghĩa này",
+  write: null,
   flip: "Bạn có nhớ nghĩa của từ này?",
 };
 
@@ -193,14 +196,27 @@ const ACCENTS: { accent: Accent; label: string }[] = [
   { accent: "us", label: "Anh-Mỹ" },
 ];
 
-/** The Word as the front of its Card shows it. */
-export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPlay?: boolean }) {
+/**
+ * The Word as the front of its Card shows it. Without its part of speech
+ * under a meaning that already shows it.
+ */
+export function WordFace({
+  word,
+  autoPlay = false,
+  partOfSpeech = true,
+}: {
+  word: LibraryWord;
+  autoPlay?: boolean;
+  partOfSpeech?: boolean;
+}) {
   const accent = use(AccentContext);
   return (
     <div className="flex flex-col items-center gap-3">
-      <Badge variant="secondary" className="h-7 px-3 text-sm">
-        {partOfSpeechLabel(word.partOfSpeech)}
-      </Badge>
+      {partOfSpeech && (
+        <Badge variant="secondary" className="h-7 px-3 text-sm">
+          {partOfSpeechLabel(word.partOfSpeech)}
+        </Badge>
+      )}
       <h1 lang="en" className="font-term text-4xl font-bold break-words sm:text-5xl">
         {word.term}
       </h1>
@@ -264,7 +280,9 @@ export function LessonStep({
   const props = { word, pending, onAnswer };
   return (
     <div className="flex flex-1 flex-col gap-4">
-      <p className="text-sm font-medium text-muted-foreground">{ROUND_PROMPTS[step.round]}</p>
+      {ROUND_PROMPTS[step.round] && (
+        <p className="text-sm font-medium text-muted-foreground">{ROUND_PROMPTS[step.round]}</p>
+      )}
       {step.round === "choice" && <QuizStep {...props} words={words} reverse={false} />}
       {step.round === "reverse" && <QuizStep {...props} words={words} reverse />}
       {step.round === "write" && <WriteStep {...props} />}
@@ -308,48 +326,6 @@ function Feedback({ correct, children }: { correct: boolean; children: ReactNode
       )}
       <p className="font-medium">{children}</p>
     </div>
-  );
-}
-
-/** A box to type the Word in, sent with Enter or the button. */
-function TermForm({
-  label,
-  disabled,
-  onSubmit,
-  children,
-}: {
-  label: string;
-  disabled: boolean;
-  onSubmit: (typed: string) => void;
-  children?: ReactNode;
-}) {
-  const [typed, setTyped] = useState("");
-  function submit(event: FormEvent) {
-    event.preventDefault();
-    if (typed.trim()) onSubmit(typed);
-  }
-  return (
-    <form onSubmit={submit} className="flex flex-col gap-2">
-      <Input
-        autoFocus
-        lang="en"
-        autoComplete="off"
-        autoCapitalize="off"
-        spellCheck={false}
-        aria-label={label}
-        placeholder="Gõ từ tiếng Anh…"
-        value={typed}
-        disabled={disabled}
-        onChange={(e) => setTyped(e.target.value)}
-        className="h-14 rounded-2xl px-4 text-center text-lg"
-      />
-      <div className="flex gap-2">
-        {children}
-        <Button type="submit" size="lg" className="h-12 flex-1" disabled={disabled || !typed.trim()}>
-          Kiểm tra
-        </Button>
-      </div>
-    </form>
   );
 }
 
@@ -480,17 +456,27 @@ function QuizStep({
 }
 
 /**
- * Viết lại: type the Word from its meaning. Each Gợi ý shows one more
- * letter; showing them all counts as a miss.
+ * Viết lại: type the Word from its meaning, on the card under it, as if
+ * writing it there. Each Gợi ý opens one more letter tile; opening them all
+ * counts as a miss. A miss shows what was typed, struck out, over the Word.
  */
 function WriteStep({ word, pending, onAnswer }: StepProps) {
+  const [typed, setTyped] = useState("");
   const [revealed, setRevealed] = useState(0);
   const [result, setResult] = useState<boolean | null>(null);
   const shown = hint(word.term, revealed);
   useMoveOnWhenRight(result === true, onAnswer);
 
+  function check(event: FormEvent) {
+    event.preventDefault();
+    if (!typed.trim() || result !== null) return;
+    const right = matchesTerm(typed, word.term) && !shown.revealedAll;
+    setResult(right);
+    playFeedback(right ? "right" : "wrong");
+  }
+
   return (
-    <>
+    <form onSubmit={check} className="flex flex-1 flex-col gap-4">
       <section
         className={cn(
           card,
@@ -500,27 +486,43 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
         )}
       >
         <MeaningFace word={word} />
-        {revealed > 0 && result === null && (
-          <p
-            lang="en"
-            className="rounded-2xl bg-muted/60 px-4 py-2 font-mono text-2xl tracking-[0.3em]"
-            aria-label={`Gợi ý: ${shown.text}`}
-          >
-            {shown.text}
-          </p>
+        {result === null ? (
+          <div className="flex w-full max-w-md flex-col items-center gap-5">
+            {revealed > 0 && <HintTiles term={word.term} revealed={revealed} label={shown.text} />}
+            <Input
+              autoFocus
+              lang="en"
+              autoComplete="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              aria-label="Gõ từ có nghĩa này"
+              placeholder="Gõ từ tiếng Anh"
+              value={typed}
+              disabled={pending}
+              onChange={(e) => setTyped(e.target.value)}
+              // Written on the card: an underline rather than a box.
+              className="h-auto rounded-none border-0 border-b-2 border-input bg-transparent px-0 pb-2 text-center text-3xl font-semibold placeholder:text-xl placeholder:font-normal focus-visible:border-primary focus-visible:ring-0 md:text-3xl dark:bg-transparent"
+            />
+          </div>
+        ) : (
+          <div className="flex flex-col items-center gap-4">
+            {result === false && (
+              <p className="flex flex-col items-center gap-1">
+                <span className="text-xs text-muted-foreground">Bạn đã gõ</span>
+                <span
+                  lang="en"
+                  className="text-2xl font-semibold break-all text-destructive line-through decoration-2"
+                >
+                  {typed.trim()}
+                </span>
+              </p>
+            )}
+            <WordFace word={word} partOfSpeech={false} />
+          </div>
         )}
-        {result !== null && <WordFace word={word} />}
       </section>
       {result === null ? (
-        <TermForm
-          label="Gõ từ có nghĩa này"
-          disabled={pending}
-          onSubmit={(typed) => {
-            const right = matchesTerm(typed, word.term) && !shown.revealedAll;
-            setResult(right);
-            playFeedback(right ? "right" : "wrong");
-          }}
-        >
+        <div className="flex gap-2">
           <Button
             type="button"
             variant="outline"
@@ -532,7 +534,10 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
             <Lightbulb aria-hidden />
             Gợi ý
           </Button>
-        </TermForm>
+          <Button type="submit" size="lg" className="h-12 flex-1" disabled={pending || !typed.trim()}>
+            Kiểm tra
+          </Button>
+        </div>
       ) : result ? (
         // The Word popping up says it; this says it to screen readers.
         <p role="status" className="sr-only">
@@ -540,17 +545,55 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
         </p>
       ) : (
         <div className="flex flex-col gap-3">
-          <Feedback correct={false}>
-            {shown.revealedAll
-              ? "Bạn đã xem hết đáp án, lần này tính là sai. Từ này sẽ được hỏi lại ở cuối bước."
-              : "Chưa đúng. Từ này sẽ được hỏi lại ở cuối bước."}
-          </Feedback>
-          <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(false)}>
+          {/* What was typed against the Word says the rest; only a spent hint needs saying. */}
+          {shown.revealedAll ? (
+            <Feedback correct={false}>Bạn đã xem hết gợi ý, lần này tính là sai.</Feedback>
+          ) : (
+            <p role="status" className="sr-only">
+              Chưa đúng, đáp án là {word.term}
+            </p>
+          )}
+          <Button
+            type="button"
+            size="lg"
+            className="h-12"
+            autoFocus
+            disabled={pending}
+            onClick={() => onAnswer(false)}
+          >
             Tiếp tục
           </Button>
         </div>
       )}
-    </>
+    </form>
+  );
+}
+
+/** The Word's letters as tiles, the first `revealed` of them open, a gap between words. */
+function HintTiles({ term, revealed, label }: { term: string; revealed: number; label: string }) {
+  let index = 0;
+  return (
+    <p aria-label={`Gợi ý: ${label}`} className="flex flex-wrap justify-center gap-x-4 gap-y-2">
+      {term.split(" ").map((part, w) => (
+        <span key={w} aria-hidden className="flex gap-1">
+          {[...part].map((letter, i) => {
+            const open = index++ < revealed;
+            return (
+              <span
+                key={i}
+                lang="en"
+                className={cn(
+                  "grid size-9 place-items-center rounded-lg text-lg font-semibold",
+                  open ? "bg-muted text-foreground" : "ring-1 ring-foreground/15 ring-inset",
+                )}
+              >
+                {open ? letter : ""}
+              </span>
+            );
+          })}
+        </span>
+      ))}
+    </p>
   );
 }
 
