@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import type { Accent, Rating, ReviewItem } from "@/core";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
+import { WordExample } from "@/components/word-example";
 import { formatInterval } from "@/core/interval";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { rateAction } from "./actions";
@@ -68,7 +69,9 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
             </p>
             <p className="text-2xl font-medium">{word.meaning}</p>
             <div className="flex flex-col gap-1 border-t pt-4">
-              <p lang="en">{word.example}</p>
+              <p lang="en">
+                <WordExample word={word} />
+              </p>
               <p className="text-muted-foreground">{word.exampleTranslation}</p>
             </div>
           </div>

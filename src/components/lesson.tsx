@@ -25,6 +25,7 @@ import {
 } from "@/lib/lesson";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
+import { WordExample } from "@/components/word-example";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 // Lessons on Words, shared by Học từ mới and Luyện lại.
@@ -205,7 +206,7 @@ export function WordBack({ word }: { word: LibraryWord }) {
       <p className="text-2xl font-medium text-balance">{word.meaning}</p>
       <div className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left">
         <p lang="en" className="font-medium">
-          {word.example}
+          <WordExample word={word} />
         </p>
         <p className="text-sm text-muted-foreground">{word.exampleTranslation}</p>
       </div>
