@@ -1,0 +1,557 @@
+{
+  "slug": "toeic-c1-truyen-thong",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "truyen-thong",
+  "words": [
+    {
+      "term": "correspond",
+      "partOfSpeech": "v",
+      "meaning": "tương ứng",
+      "ipaUk": "/ˌkɒrəˈspɒnd/",
+      "ipaUs": "/ˌkɔːrəˈspɑːnd/",
+      "example": "The results correspond with our predictions.",
+      "exampleTranslation": "Kết quả tương ứng với dự đoán của chúng tôi."
+    },
+    {
+      "term": "confer",
+      "partOfSpeech": "v",
+      "meaning": "bàn bạc, trao đổi",
+      "ipaUk": "/kənˈfɜː(r)/",
+      "ipaUs": "/kənˈfɜːr/",
+      "example": "The managers conferred before making a decision.",
+      "exampleTranslation": "Các quản lý đã bàn bạc trước khi đưa ra quyết định."
+    },
+    {
+      "term": "explicit",
+      "partOfSpeech": "adj",
+      "meaning": "rõ ràng",
+      "ipaUk": "/ɪkˈsplɪsɪt/",
+      "ipaUs": "/ɪkˈsplɪsɪt/",
+      "example": "The instructions were explicit and easy to follow.",
+      "exampleTranslation": "Các hướng dẫn rất rõ ràng và dễ làm theo."
+    },
+    {
+      "term": "analogy",
+      "partOfSpeech": "n",
+      "meaning": "phép loại suy, sự tương tự",
+      "ipaUk": "/əˈnælədʒi/",
+      "ipaUs": "/əˈnælədʒi/",
+      "example": "He drew an analogy between the human brain and a computer.",
+      "exampleTranslation": "Anh ấy đưa ra phép loại suy giữa não người và máy tính."
+    },
+    {
+      "term": "compile",
+      "partOfSpeech": "v",
+      "meaning": "biên soạn, tổng hợp",
+      "ipaUk": "/kəmˈpaɪl/",
+      "ipaUs": "/kəmˈpaɪl/",
+      "example": "She compiled a report from various data sources.",
+      "exampleTranslation": "Cô ấy đã biên soạn một báo cáo từ nhiều nguồn dữ liệu khác nhau."
+    },
+    {
+      "term": "archive",
+      "partOfSpeech": "n",
+      "meaning": "kho lưu trữ",
+      "ipaUk": "/ˈɑːkaɪv/",
+      "ipaUs": "/ˈɑːrkaɪv/",
+      "example": "The museum's archive contains letters from the 18th century.",
+      "exampleTranslation": "Kho lưu trữ của bảo tàng chứa các bức thư từ thế kỷ 18."
+    },
+    {
+      "term": "articulate",
+      "partOfSpeech": "v",
+      "meaning": "trình bày rõ ràng",
+      "ipaUk": "/ɑːˈtɪkjuleɪt/",
+      "ipaUs": "/ɑːrˈtɪkjuleɪt/",
+      "example": "She articulated her thoughts very clearly.",
+      "exampleTranslation": "Cô ấy trình bày suy nghĩ của mình rất rõ ràng."
+    },
+    {
+      "term": "assert",
+      "partOfSpeech": "v",
+      "meaning": "khẳng định",
+      "ipaUk": "/əˈsɜːt/",
+      "ipaUs": "/əˈsɜːrt/",
+      "example": "She asserted her innocence.",
+      "exampleTranslation": "Cô ấy khẳng định sự vô tội của mình."
+    },
+    {
+      "term": "assertion",
+      "partOfSpeech": "n",
+      "meaning": "sự khẳng định",
+      "ipaUk": "/əˈsɜːʃn/",
+      "ipaUs": "/əˈsɜːrʃn/",
+      "example": "His assertion was proven correct.",
+      "exampleTranslation": "Sự khẳng định của anh ấy đã được chứng minh là đúng."
+    },
+    {
+      "term": "banner",
+      "partOfSpeech": "n",
+      "meaning": "biểu ngữ",
+      "ipaUk": "/ˈbænə(r)/",
+      "ipaUs": "/ˈbænər/",
+      "example": "The protesters carried a large banner.",
+      "exampleTranslation": "Những người biểu tình mang theo một biểu ngữ lớn."
+    },
+    {
+      "term": "catalogue",
+      "partOfSpeech": "n",
+      "meaning": "danh mục",
+      "ipaUk": "/ˈkætəlɒɡ/",
+      "ipaUs": "/ˈkætəlɔːɡ/",
+      "example": "The library has an online catalogue.",
+      "exampleTranslation": "Thư viện có một danh mục trực tuyến."
+    },
+    {
+      "term": "clarity",
+      "partOfSpeech": "n",
+      "meaning": "sự rõ ràng",
+      "ipaUk": "/ˈklærəti/",
+      "ipaUs": "/ˈklærəti/",
+      "example": "The clarity of her explanation impressed everyone.",
+      "exampleTranslation": "Sự rõ ràng trong lời giải thích của cô ấy đã gây ấn tượng với mọi người."
+    },
+    {
+      "term": "columnist",
+      "partOfSpeech": "n",
+      "meaning": "người viết chuyên mục",
+      "ipaUk": "/ˈkɒləmnɪst/",
+      "ipaUs": "/ˈkɑːləmnɪst/",
+      "example": "She is a popular columnist for a fashion magazine.",
+      "exampleTranslation": "Cô ấy là một người viết chuyên mục nổi tiếng cho một tạp chí thời trang."
+    },
+    {
+      "term": "commentary",
+      "partOfSpeech": "n",
+      "meaning": "lời bình luận (trực tiếp)",
+      "ipaUk": "/ˈkɒməntri/",
+      "ipaUs": "/ˈkɑːmənteri/",
+      "example": "We listened to the match commentary on the radio.",
+      "exampleTranslation": "Chúng tôi nghe bình luận trận đấu trên đài."
+    },
+    {
+      "term": "commentator",
+      "partOfSpeech": "n",
+      "meaning": "bình luận viên",
+      "ipaUk": "/ˈkɒmənteɪtə(r)/",
+      "ipaUs": "/ˈkɑːmənteɪtər/",
+      "example": "The commentator explained the game very well.",
+      "exampleTranslation": "Bình luận viên đã giải thích trận đấu rất tốt."
+    },
+    {
+      "term": "contradiction",
+      "partOfSpeech": "n",
+      "meaning": "sự mâu thuẫn",
+      "ipaUk": "/ˌkɒntrəˈdɪkʃn/",
+      "ipaUs": "/ˌkɑːntrəˈdɪkʃn/",
+      "example": "There is a contradiction between the two statements.",
+      "exampleTranslation": "Có một sự mâu thuẫn giữa hai tuyên bố."
+    },
+    {
+      "term": "correspondence",
+      "partOfSpeech": "n",
+      "meaning": "thư từ",
+      "ipaUk": "/ˌkɒrəˈspɒndəns/",
+      "ipaUs": "/ˌkɔːrəˈspɑːndəns/",
+      "example": "She spends an hour every morning dealing with her correspondence.",
+      "exampleTranslation": "Mỗi sáng cô ấy dành một tiếng để xử lý thư từ."
+    },
+    {
+      "term": "correspondent",
+      "partOfSpeech": "n",
+      "meaning": "phóng viên",
+      "ipaUk": "/ˌkɒrəˈspɒndənt/",
+      "ipaUs": "/ˌkɔːrəˈspɑːndənt/",
+      "example": "The war correspondent reported live from the front line.",
+      "exampleTranslation": "Phóng viên chiến trường đã tường thuật trực tiếp từ tiền tuyến."
+    },
+    {
+      "term": "credibility",
+      "partOfSpeech": "n",
+      "meaning": "uy tín, độ tin cậy",
+      "ipaUk": "/ˌkredəˈbɪləti/",
+      "ipaUs": "/ˌkredəˈbɪləti/",
+      "example": "The scandal damaged his credibility.",
+      "exampleTranslation": "Vụ bê bối đã làm tổn hại uy tín của ông ấy."
+    },
+    {
+      "term": "credible",
+      "partOfSpeech": "adj",
+      "meaning": "đáng tin cậy",
+      "ipaUk": "/ˈkredəbl/",
+      "ipaUs": "/ˈkredəbl/",
+      "example": "The witness gave a credible account of the event.",
+      "exampleTranslation": "Nhân chứng đã đưa ra lời kể đáng tin cậy về sự kiện."
+    },
+    {
+      "term": "critique",
+      "partOfSpeech": "n",
+      "meaning": "bài phê bình",
+      "ipaUk": "/krɪˈtiːk/",
+      "ipaUs": "/krɪˈtiːk/",
+      "example": "The professor wrote a detailed critique of the theory.",
+      "exampleTranslation": "Giáo sư đã viết một bài phê bình chi tiết về lý thuyết đó."
+    },
+    {
+      "term": "cutting",
+      "partOfSpeech": "n",
+      "meaning": "bài báo cắt ra",
+      "ipaUk": "/ˈkʌtɪŋ/",
+      "ipaUs": "/ˈkʌtɪŋ/",
+      "example": "She kept a cutting of the article.",
+      "exampleTranslation": "Cô ấy giữ một mẩu cắt của bài báo."
+    },
+    {
+      "term": "directory",
+      "partOfSpeech": "n",
+      "meaning": "danh bạ",
+      "ipaUk": "/dəˈrektəri/",
+      "ipaUs": "/dəˈrektəri/",
+      "example": "I found his number in the telephone directory.",
+      "exampleTranslation": "Tôi tìm thấy số của anh ấy trong danh bạ điện thoại."
+    },
+    {
+      "term": "disclose",
+      "partOfSpeech": "v",
+      "meaning": "tiết lộ",
+      "ipaUk": "/dɪsˈkləʊz/",
+      "ipaUs": "/dɪsˈkloʊz/",
+      "example": "The company refused to disclose the details of the contract.",
+      "exampleTranslation": "Công ty từ chối tiết lộ chi tiết hợp đồng."
+    },
+    {
+      "term": "disclosure",
+      "partOfSpeech": "n",
+      "meaning": "sự tiết lộ",
+      "ipaUk": "/dɪsˈkləʊʒə(r)/",
+      "ipaUs": "/dɪsˈkloʊʒər/",
+      "example": "The disclosure of the secret caused a scandal.",
+      "exampleTranslation": "Sự tiết lộ bí mật đã gây ra một vụ bê bối."
+    },
+    {
+      "term": "discourse",
+      "partOfSpeech": "n",
+      "meaning": "bài diễn thuyết, bài luận (dài, nghiêm túc)",
+      "ipaUk": "/ˈdɪskɔːs/",
+      "ipaUs": "/ˈdɪskɔːrs/",
+      "example": "The professor gave a discourse on ancient history.",
+      "exampleTranslation": "Giáo sư đã có một bài diễn thuyết về lịch sử cổ đại."
+    },
+    {
+      "term": "documentation",
+      "partOfSpeech": "n",
+      "meaning": "tài liệu, hồ sơ",
+      "ipaUk": "/ˌdɒkjumenˈteɪʃn/",
+      "ipaUs": "/ˌdɑːkjumenˈteɪʃn/",
+      "example": "Please submit all the required documentation.",
+      "exampleTranslation": "Vui lòng nộp tất cả tài liệu cần thiết."
+    },
+    {
+      "term": "dub",
+      "partOfSpeech": "v",
+      "meaning": "đặt tên, gọi là",
+      "ipaUk": "/dʌb/",
+      "ipaUs": "/dʌb/",
+      "example": "She was dubbed the queen of pop.",
+      "exampleTranslation": "Cô ấy được gọi là nữ hoàng nhạc pop."
+    },
+    {
+      "term": "enquire",
+      "partOfSpeech": "v",
+      "meaning": "hỏi, thăm dò",
+      "ipaUk": "/ɪnˈkwaɪə(r)/",
+      "ipaUs": "/ɪnˈkwaɪər/",
+      "example": "I would like to enquire about the job vacancy.",
+      "exampleTranslation": "Tôi muốn hỏi về vị trí tuyển dụng."
+    },
+    {
+      "term": "exaggerate",
+      "partOfSpeech": "v",
+      "meaning": "phóng đại",
+      "ipaUk": "/ɪɡˈzædʒəreɪt/",
+      "ipaUs": "/ɪɡˈzædʒəreɪt/",
+      "example": "He tends to exaggerate his achievements.",
+      "exampleTranslation": "Anh ấy có xu hướng phóng đại thành tích của mình."
+    },
+    {
+      "term": "explicitly",
+      "partOfSpeech": "adv",
+      "meaning": "một cách rõ ràng",
+      "ipaUk": "/ɪkˈsplɪsɪtli/",
+      "ipaUs": "/ɪkˈsplɪsɪtli/",
+      "example": "She explicitly stated her opinion on the matter.",
+      "exampleTranslation": "Cô ấy đã nêu rõ ý kiến của mình về vấn đề này."
+    },
+    {
+      "term": "footage",
+      "partOfSpeech": "n",
+      "meaning": "cảnh quay",
+      "ipaUk": "/ˈfʊtɪdʒ/",
+      "ipaUs": "/ˈfʊtɪdʒ/",
+      "example": "The news showed footage of the event.",
+      "exampleTranslation": "Bản tin chiếu cảnh quay về sự kiện."
+    },
+    {
+      "term": "hail",
+      "partOfSpeech": "v",
+      "meaning": "ca ngợi, hoan nghênh",
+      "ipaUk": "/heɪl/",
+      "ipaUs": "/heɪl/",
+      "example": "The critics hailed her performance as a masterpiece.",
+      "exampleTranslation": "Các nhà phê bình ca ngợi màn trình diễn của cô ấy là một kiệt tác."
+    },
+    {
+      "term": "high-profile",
+      "partOfSpeech": "adj",
+      "meaning": "nổi tiếng, được chú ý",
+      "ipaUk": "/ˌhaɪ ˈprəʊfaɪl/",
+      "ipaUs": "/ˌhaɪ ˈproʊfaɪl/",
+      "example": "The high-profile event attracted many celebrities.",
+      "exampleTranslation": "Sự kiện nổi tiếng thu hút nhiều người nổi tiếng."
+    },
+    {
+      "term": "hint",
+      "partOfSpeech": "n",
+      "meaning": "lời gợi ý bóng gió",
+      "ipaUk": "/hɪnt/",
+      "ipaUs": "/hɪnt/",
+      "example": "She dropped a hint that she would like a new watch for her birthday.",
+      "exampleTranslation": "Cô ấy bóng gió rằng mình muốn có một chiếc đồng hồ mới vào dịp sinh nhật."
+    },
+    {
+      "term": "listing",
+      "partOfSpeech": "n",
+      "meaning": "danh sách, bản liệt kê",
+      "ipaUk": "/ˈlɪstɪŋ/",
+      "ipaUs": "/ˈlɪstɪŋ/",
+      "example": "The estate agent showed us the listing of houses.",
+      "exampleTranslation": "Nhân viên bất động sản cho chúng tôi xem danh sách nhà."
+    },
+    {
+      "term": "misleading",
+      "partOfSpeech": "adj",
+      "meaning": "gây hiểu lầm",
+      "ipaUk": "/ˌmɪsˈliːdɪŋ/",
+      "ipaUs": "/ˌmɪsˈliːdɪŋ/",
+      "example": "The advertisement was misleading because it hid the extra fees.",
+      "exampleTranslation": "Quảng cáo đó gây hiểu lầm vì nó che giấu các khoản phí thêm."
+    },
+    {
+      "term": "newsletter",
+      "partOfSpeech": "n",
+      "meaning": "bản tin định kỳ",
+      "ipaUk": "/ˈnjuːzletə(r)/",
+      "ipaUs": "/ˈnuːzletər/",
+      "example": "The club sends a monthly newsletter to all its members.",
+      "exampleTranslation": "Câu lạc bộ gửi bản tin hằng tháng cho tất cả hội viên."
+    },
+    {
+      "term": "notify",
+      "partOfSpeech": "v",
+      "meaning": "thông báo",
+      "ipaUk": "/ˈnəʊtɪfaɪ/",
+      "ipaUs": "/ˈnoʊtɪfaɪ/",
+      "example": "The school will notify parents about the meeting.",
+      "exampleTranslation": "Nhà trường sẽ thông báo cho phụ huynh về cuộc họp."
+    },
+    {
+      "term": "oral",
+      "partOfSpeech": "adj",
+      "meaning": "bằng miệng",
+      "ipaUk": "/ˈɔːrəl/",
+      "ipaUs": "/ˈɔːrəl/",
+      "example": "The course includes an oral exam.",
+      "exampleTranslation": "Khoá học có một bài thi nói."
+    },
+    {
+      "term": "plea",
+      "partOfSpeech": "n",
+      "meaning": "lời cầu xin, lời thỉnh cầu",
+      "ipaUk": "/pliː/",
+      "ipaUs": "/pliː/",
+      "example": "The charity made a plea for donations.",
+      "exampleTranslation": "Tổ chức từ thiện đã đưa ra lời kêu gọi quyên góp."
+    },
+    {
+      "term": "plead",
+      "partOfSpeech": "v",
+      "meaning": "cầu xin, van nài",
+      "ipaUk": "/pliːd/",
+      "ipaUs": "/pliːd/",
+      "example": "She pleaded with him to stay.",
+      "exampleTranslation": "Cô ấy van nài anh ở lại."
+    },
+    {
+      "term": "pledge",
+      "partOfSpeech": "n",
+      "meaning": "lời hứa nghiêm túc",
+      "ipaUk": "/pledʒ/",
+      "ipaUs": "/pledʒ/",
+      "example": "He made a pledge to donate money to the charity.",
+      "exampleTranslation": "Anh ấy đã đưa ra một lời hứa nghiêm túc sẽ quyên góp tiền cho tổ chức từ thiện."
+    },
+    {
+      "term": "proclaim",
+      "partOfSpeech": "v",
+      "meaning": "tuyên bố",
+      "ipaUk": "/prəˈkleɪm/",
+      "ipaUs": "/prəˈkleɪm/",
+      "example": "The president proclaimed a national holiday.",
+      "exampleTranslation": "Tổng thống đã tuyên bố một ngày lễ quốc gia."
+    },
+    {
+      "term": "query",
+      "partOfSpeech": "n",
+      "meaning": "câu hỏi, thắc mắc",
+      "ipaUk": "/ˈkwɪəri/",
+      "ipaUs": "/ˈkwɪri/",
+      "example": "Please send your queries to the support team.",
+      "exampleTranslation": "Vui lòng gửi câu hỏi của bạn cho nhóm hỗ trợ."
+    },
+    {
+      "term": "recount",
+      "partOfSpeech": "v",
+      "meaning": "kể lại",
+      "ipaUk": "/rɪˈkaʊnt/",
+      "ipaUs": "/rɪˈkaʊnt/",
+      "example": "She recounted her adventures in detail.",
+      "exampleTranslation": "Cô ấy kể lại chi tiết những cuộc phiêu lưu của mình."
+    },
+    {
+      "term": "reminder",
+      "partOfSpeech": "n",
+      "meaning": "lời nhắc",
+      "ipaUk": "/rɪˈmaɪndə(r)/",
+      "ipaUs": "/rɪˈmaɪndər/",
+      "example": "I set a reminder for the meeting.",
+      "exampleTranslation": "Tôi đặt một lời nhắc cho cuộc họp."
+    },
+    {
+      "term": "reportedly",
+      "partOfSpeech": "adv",
+      "meaning": "theo báo cáo",
+      "ipaUk": "/rɪˈpɔːtɪdli/",
+      "ipaUs": "/rɪˈpɔːrtɪdli/",
+      "example": "The company is reportedly in trouble.",
+      "exampleTranslation": "Theo báo cáo, công ty đang gặp khó khăn."
+    },
+    {
+      "term": "revelation",
+      "partOfSpeech": "n",
+      "meaning": "sự tiết lộ",
+      "ipaUk": "/ˌrevəˈleɪʃn/",
+      "ipaUs": "/ˌrevəˈleɪʃn/",
+      "example": "The revelation of the secret shocked everyone.",
+      "exampleTranslation": "Sự tiết lộ bí mật đã gây sốc cho mọi người."
+    },
+    {
+      "term": "rhetoric",
+      "partOfSpeech": "n",
+      "meaning": "luận điệu, lời lẽ hoa mỹ",
+      "ipaUk": "/ˈretərɪk/",
+      "ipaUs": "/ˈretərɪk/",
+      "example": "The politician's rhetoric was persuasive but lacked substance.",
+      "exampleTranslation": "Lời hùng biện của chính trị gia có sức thuyết phục nhưng thiếu thực chất."
+    },
+    {
+      "term": "rumour",
+      "partOfSpeech": "n",
+      "meaning": "tin đồn",
+      "ipaUk": "/ˈruːmə(r)/",
+      "ipaUs": "/ˈruːmər/",
+      "example": "There is a rumour that she is leaving.",
+      "exampleTranslation": "Có tin đồn rằng cô ấy sẽ rời đi."
+    },
+    {
+      "term": "serial",
+      "partOfSpeech": "adj",
+      "meaning": "hàng loạt (lặp lại nhiều lần)",
+      "ipaUk": "/ˈsɪəriəl/",
+      "ipaUs": "/ˈsɪriəl/",
+      "example": "The police are investigating a serial killer.",
+      "exampleTranslation": "Cảnh sát đang điều tra một kẻ giết người hàng loạt."
+    },
+    {
+      "term": "shrug",
+      "partOfSpeech": "v",
+      "meaning": "nhún vai",
+      "ipaUk": "/ʃrʌɡ/",
+      "ipaUs": "/ʃrʌɡ/",
+      "example": "He just shrugged when I asked him about the missing money.",
+      "exampleTranslation": "Anh ta chỉ nhún vai khi tôi hỏi về số tiền bị mất."
+    },
+    {
+      "term": "subscriber",
+      "partOfSpeech": "n",
+      "meaning": "người đăng ký",
+      "ipaUk": "/səbˈskraɪbə(r)/",
+      "ipaUs": "/səbˈskraɪbər/",
+      "example": "The magazine has over 10,000 subscribers.",
+      "exampleTranslation": "Tạp chí có hơn 10.000 người đăng ký."
+    },
+    {
+      "term": "subscription",
+      "partOfSpeech": "n",
+      "meaning": "sự đăng ký, thuê bao",
+      "ipaUk": "/səbˈskrɪpʃn/",
+      "ipaUs": "/səbˈskrɪpʃn/",
+      "example": "I have a subscription to a streaming service.",
+      "exampleTranslation": "Tôi có đăng ký một dịch vụ phát trực tuyến."
+    },
+    {
+      "term": "symbolic",
+      "partOfSpeech": "adj",
+      "meaning": "mang tính biểu tượng",
+      "ipaUk": "/sɪmˈbɒlɪk/",
+      "ipaUs": "/sɪmˈbɑːlɪk/",
+      "example": "The ceremony was purely symbolic.",
+      "exampleTranslation": "Buổi lễ chỉ mang tính biểu tượng."
+    },
+    {
+      "term": "transmission",
+      "partOfSpeech": "n",
+      "meaning": "sự truyền tải",
+      "ipaUk": "/trænzˈmɪʃn/",
+      "ipaUs": "/trænzˈmɪʃn/",
+      "example": "The transmission of data via satellite is fast.",
+      "exampleTranslation": "Sự truyền tải dữ liệu qua vệ tinh rất nhanh."
+    },
+    {
+      "term": "unveil",
+      "partOfSpeech": "v",
+      "meaning": "công bố, ra mắt",
+      "ipaUk": "/ˌʌnˈveɪl/",
+      "ipaUs": "/ˌʌnˈveɪl/",
+      "example": "The company will unveil its new product next week.",
+      "exampleTranslation": "Công ty sẽ ra mắt sản phẩm mới vào tuần tới."
+    },
+    {
+      "term": "verbal",
+      "partOfSpeech": "adj",
+      "meaning": "bằng lời nói",
+      "ipaUk": "/ˈvɜːbl/",
+      "ipaUs": "/ˈvɜːrbl/",
+      "example": "We had a verbal agreement, not a written one.",
+      "exampleTranslation": "Chúng tôi có một thoả thuận bằng lời nói, không phải bằng văn bản."
+    },
+    {
+      "term": "vocal",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về giọng nói",
+      "ipaUk": "/ˈvəʊkl/",
+      "ipaUs": "/ˈvoʊkl/",
+      "example": "Vocal exercises can improve your singing.",
+      "exampleTranslation": "Các bài tập thanh nhạc có thể cải thiện giọng hát của bạn."
+    },
+    {
+      "term": "yell",
+      "partOfSpeech": "v",
+      "meaning": "la hét",
+      "ipaUk": "/jel/",
+      "ipaUs": "/jel/",
+      "example": "The coach yelled at the players to run faster.",
+      "exampleTranslation": "Huấn luyện viên la hét các cầu thủ chạy nhanh hơn."
+    }
+  ]
+}

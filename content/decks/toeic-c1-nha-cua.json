@@ -1,0 +1,179 @@
+{
+  "slug": "toeic-c1-nha-cua",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "nha-cua",
+  "words": [
+    {
+      "term": "adoption",
+      "partOfSpeech": "n",
+      "meaning": "sự nhận nuôi",
+      "ipaUk": "/əˈdɒpʃn/",
+      "ipaUs": "/əˈdɑːpʃn/",
+      "example": "They are considering adoption.",
+      "exampleTranslation": "Họ đang tính đến việc nhận con nuôi."
+    },
+    {
+      "term": "barrel",
+      "partOfSpeech": "n",
+      "meaning": "thùng",
+      "ipaUk": "/ˈbærəl/",
+      "ipaUs": "/ˈbærəl/",
+      "example": "They stored wine in oak barrels.",
+      "exampleTranslation": "Họ cất rượu vang trong những thùng gỗ sồi."
+    },
+    {
+      "term": "bench",
+      "partOfSpeech": "n",
+      "meaning": "ghế dài",
+      "ipaUk": "/bentʃ/",
+      "ipaUs": "/bentʃ/",
+      "example": "They sat on a bench in the park.",
+      "exampleTranslation": "Họ ngồi trên ghế dài trong công viên."
+    },
+    {
+      "term": "drain",
+      "partOfSpeech": "v",
+      "meaning": "tháo nước, làm ráo",
+      "ipaUk": "/dreɪn/",
+      "ipaUs": "/dreɪn/",
+      "example": "Drain the pasta and add the sauce.",
+      "exampleTranslation": "Hãy làm ráo mì và thêm nước sốt."
+    },
+    {
+      "term": "interior",
+      "partOfSpeech": "n",
+      "meaning": "nội thất, bên trong",
+      "ipaUk": "/ɪnˈtɪəriə(r)/",
+      "ipaUs": "/ɪnˈtɪriər/",
+      "example": "The interior of the house is very modern.",
+      "exampleTranslation": "Nội thất của ngôi nhà rất hiện đại."
+    },
+    {
+      "term": "landlord",
+      "partOfSpeech": "n",
+      "meaning": "chủ nhà",
+      "ipaUk": "/ˈlændlɔːd/",
+      "ipaUs": "/ˈlændlɔːrd/",
+      "example": "The landlord increased the rent.",
+      "exampleTranslation": "Chủ nhà đã tăng tiền thuê."
+    },
+    {
+      "term": "lawn",
+      "partOfSpeech": "n",
+      "meaning": "bãi cỏ",
+      "ipaUk": "/lɔːn/",
+      "ipaUs": "/lɔːn/",
+      "example": "He mows the lawn every Saturday morning.",
+      "exampleTranslation": "Anh ấy cắt cỏ bãi cỏ mỗi sáng thứ Bảy."
+    },
+    {
+      "term": "mask",
+      "partOfSpeech": "n",
+      "meaning": "mặt nạ",
+      "ipaUk": "/mɑːsk/",
+      "ipaUs": "/mæsk/",
+      "example": "He wore a mask to the fancy-dress party.",
+      "exampleTranslation": "Anh ấy đeo mặt nạ đến bữa tiệc hoá trang."
+    },
+    {
+      "term": "mill",
+      "partOfSpeech": "n",
+      "meaning": "cối xay",
+      "ipaUk": "/mɪl/",
+      "ipaUs": "/mɪl/",
+      "example": "The old mill still grinds wheat into flour.",
+      "exampleTranslation": "Cối xay cũ vẫn nghiền lúa mì thành bột."
+    },
+    {
+      "term": "offspring",
+      "partOfSpeech": "n",
+      "meaning": "con cái",
+      "ipaUk": "/ˈɒfsprɪŋ/",
+      "ipaUs": "/ˈɔːfsprɪŋ/",
+      "example": "She is proud of her offspring.",
+      "exampleTranslation": "Bà ấy tự hào về con cái của mình."
+    },
+    {
+      "term": "pad",
+      "partOfSpeech": "n",
+      "meaning": "đệm",
+      "ipaUk": "/pæd/",
+      "ipaUs": "/pæd/",
+      "example": "She placed a soft pad on the chair.",
+      "exampleTranslation": "Cô ấy đặt một cái đệm mềm lên ghế."
+    },
+    {
+      "term": "plug",
+      "partOfSpeech": "n",
+      "meaning": "phích cắm",
+      "ipaUk": "/plʌɡ/",
+      "ipaUs": "/plʌɡ/",
+      "example": "Insert the plug into the socket.",
+      "exampleTranslation": "Cắm phích cắm vào ổ điện."
+    },
+    {
+      "term": "residential",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về nhà ở",
+      "ipaUk": "/ˌrezɪˈdenʃl/",
+      "ipaUs": "/ˌrezɪˈdenʃl/",
+      "example": "They moved to a quiet residential area outside the city.",
+      "exampleTranslation": "Họ chuyển đến một khu dân cư yên tĩnh bên ngoài thành phố."
+    },
+    {
+      "term": "screw",
+      "partOfSpeech": "n",
+      "meaning": "đinh vít",
+      "ipaUk": "/skruː/",
+      "ipaUs": "/skruː/",
+      "example": "Tighten the screws with a screwdriver.",
+      "exampleTranslation": "Vặn chặt các đinh vít bằng tua vít."
+    },
+    {
+      "term": "spouse",
+      "partOfSpeech": "n",
+      "meaning": "vợ/chồng",
+      "ipaUk": "/spaʊs/",
+      "ipaUs": "/spaʊs/",
+      "example": "My spouse and I enjoy travelling together.",
+      "exampleTranslation": "Vợ/chồng tôi và tôi thích đi du lịch cùng nhau."
+    },
+    {
+      "term": "tenant",
+      "partOfSpeech": "n",
+      "meaning": "người thuê nhà",
+      "ipaUk": "/ˈtenənt/",
+      "ipaUs": "/ˈtenənt/",
+      "example": "The tenant pays rent every month.",
+      "exampleTranslation": "Người thuê nhà trả tiền thuê mỗi tháng."
+    },
+    {
+      "term": "thread",
+      "partOfSpeech": "n",
+      "meaning": "sợi chỉ",
+      "ipaUk": "/θred/",
+      "ipaUs": "/θred/",
+      "example": "She used a needle and thread to sew the button.",
+      "exampleTranslation": "Cô ấy dùng kim và chỉ để khâu cái cúc."
+    },
+    {
+      "term": "threshold",
+      "partOfSpeech": "n",
+      "meaning": "ngưỡng cửa",
+      "ipaUk": "/ˈθreʃhəʊld/",
+      "ipaUs": "/ˈθreʃhoʊld/",
+      "example": "She stood on the threshold, hesitant to enter.",
+      "exampleTranslation": "Cô ấy đứng ở ngưỡng cửa, do dự không dám vào."
+    },
+    {
+      "term": "wipe",
+      "partOfSpeech": "v",
+      "meaning": "lau, chùi",
+      "ipaUk": "/waɪp/",
+      "ipaUs": "/waɪp/",
+      "example": "She wiped the table with a cloth.",
+      "exampleTranslation": "Cô ấy lau bàn bằng một miếng vải."
+    }
+  ]
+}

@@ -1,0 +1,1169 @@
+{
+  "slug": "toeic-c1-hanh-dong",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "hanh-dong",
+  "words": [
+    {
+      "term": "maximise",
+      "partOfSpeech": "v",
+      "meaning": "tối đa hoá",
+      "ipaUk": "/ˈmæksɪmaɪz/",
+      "ipaUs": "/ˈmæksɪmaɪz/",
+      "example": "We need to maximise our profits this year.",
+      "exampleTranslation": "Chúng ta cần tối đa hoá lợi nhuận trong năm nay."
+    },
+    {
+      "term": "facilitate",
+      "partOfSpeech": "v",
+      "meaning": "tạo điều kiện",
+      "ipaUk": "/fəˈsɪlɪteɪt/",
+      "ipaUs": "/fəˈsɪlɪteɪt/",
+      "example": "The new software facilitates communication between teams.",
+      "exampleTranslation": "Phần mềm mới tạo điều kiện cho giao tiếp giữa các nhóm."
+    },
+    {
+      "term": "inhibit",
+      "partOfSpeech": "v",
+      "meaning": "ức chế",
+      "ipaUk": "/ɪnˈhɪbɪt/",
+      "ipaUs": "/ɪnˈhɪbɪt/",
+      "example": "Fear can inhibit your ability to speak clearly.",
+      "exampleTranslation": "Nỗi sợ có thể ức chế khả năng nói rõ ràng của bạn."
+    },
+    {
+      "term": "utilise",
+      "partOfSpeech": "v",
+      "meaning": "sử dụng",
+      "ipaUk": "/ˈjuːtəlaɪz/",
+      "ipaUs": "/ˈjuːtəlaɪz/",
+      "example": "We must utilise all available resources.",
+      "exampleTranslation": "Chúng ta phải sử dụng tất cả các nguồn lực sẵn có."
+    },
+    {
+      "term": "differentiate",
+      "partOfSpeech": "v",
+      "meaning": "phân biệt",
+      "ipaUk": "/ˌdɪfəˈrenʃieɪt/",
+      "ipaUs": "/ˌdɪfəˈrenʃieɪt/",
+      "example": "It is important to differentiate between fact and opinion.",
+      "exampleTranslation": "Điều quan trọng là phân biệt giữa sự thật và ý kiến."
+    },
+    {
+      "term": "dispose",
+      "partOfSpeech": "v",
+      "meaning": "vứt bỏ, xử lý (dispose of)",
+      "ipaUk": "/dɪˈspəʊz/",
+      "ipaUs": "/dɪˈspoʊz/",
+      "example": "How do you dispose of your old batteries?",
+      "exampleTranslation": "Bạn xử lý pin cũ như thế nào?"
+    },
+    {
+      "term": "reverse",
+      "partOfSpeech": "v",
+      "meaning": "đảo ngược",
+      "ipaUk": "/rɪˈvɜːs/",
+      "ipaUs": "/rɪˈvɜːrs/",
+      "example": "The court reversed the decision.",
+      "exampleTranslation": "Toà án đã đảo ngược quyết định."
+    },
+    {
+      "term": "accumulate",
+      "partOfSpeech": "v",
+      "meaning": "tích luỹ",
+      "ipaUk": "/əˈkjuːmjəleɪt/",
+      "ipaUs": "/əˈkjuːmjəleɪt/",
+      "example": "Over the years, she has accumulated a large collection of rare books.",
+      "exampleTranslation": "Qua nhiều năm, cô ấy đã tích luỹ được một bộ sưu tập sách hiếm lớn."
+    },
+    {
+      "term": "complement",
+      "partOfSpeech": "v",
+      "meaning": "bổ sung",
+      "ipaUk": "/ˈkɒmplɪment/",
+      "ipaUs": "/ˈkɑːmplɪment/",
+      "example": "The wine complements the cheese perfectly.",
+      "exampleTranslation": "Rượu vang bổ sung hoàn hảo cho phô mai."
+    },
+    {
+      "term": "displace",
+      "partOfSpeech": "v",
+      "meaning": "thay thế, dời chỗ",
+      "ipaUk": "/dɪsˈpleɪs/",
+      "ipaUs": "/dɪsˈpleɪs/",
+      "example": "Robots are displacing workers in many factories.",
+      "exampleTranslation": "Robot đang thay thế công nhân trong nhiều nhà máy."
+    },
+    {
+      "term": "induce",
+      "partOfSpeech": "v",
+      "meaning": "thuyết phục, khiến (ai làm gì)",
+      "ipaUk": "/ɪnˈdjuːs/",
+      "ipaUs": "/ɪnˈduːs/",
+      "example": "Nothing would induce me to lie.",
+      "exampleTranslation": "Không gì có thể khiến tôi nói dối."
+    },
+    {
+      "term": "minimise",
+      "partOfSpeech": "v",
+      "meaning": "giảm thiểu",
+      "ipaUk": "/ˈmɪnɪmaɪz/",
+      "ipaUs": "/ˈmɪnɪmaɪz/",
+      "example": "We must minimise the risks involved.",
+      "exampleTranslation": "Chúng ta phải giảm thiểu những rủi ro liên quan."
+    },
+    {
+      "term": "terminate",
+      "partOfSpeech": "v",
+      "meaning": "chấm dứt",
+      "ipaUk": "/ˈtɜːmɪneɪt/",
+      "ipaUs": "/ˈtɜːrmɪneɪt/",
+      "example": "The company decided to terminate the contract.",
+      "exampleTranslation": "Công ty quyết định chấm dứt hợp đồng."
+    },
+    {
+      "term": "attain",
+      "partOfSpeech": "v",
+      "meaning": "đạt được",
+      "ipaUk": "/əˈteɪn/",
+      "ipaUs": "/əˈteɪn/",
+      "example": "She attained her goal of becoming a doctor.",
+      "exampleTranslation": "Cô ấy đã đạt được mục tiêu trở thành bác sĩ."
+    },
+    {
+      "term": "cease",
+      "partOfSpeech": "v",
+      "meaning": "ngừng, dừng",
+      "ipaUk": "/siːs/",
+      "ipaUs": "/siːs/",
+      "example": "The rain ceased suddenly.",
+      "exampleTranslation": "Cơn mưa đột ngột ngừng rơi."
+    },
+    {
+      "term": "commence",
+      "partOfSpeech": "v",
+      "meaning": "bắt đầu",
+      "ipaUk": "/kəˈmens/",
+      "ipaUs": "/kəˈmens/",
+      "example": "The meeting will commence at 10 a.m.",
+      "exampleTranslation": "Cuộc họp sẽ bắt đầu lúc 10 giờ sáng."
+    },
+    {
+      "term": "confine",
+      "partOfSpeech": "v",
+      "meaning": "giới hạn",
+      "ipaUk": "/kənˈfaɪn/",
+      "ipaUs": "/kənˈfaɪn/",
+      "example": "The doctor confined the patient to bed rest.",
+      "exampleTranslation": "Bác sĩ yêu cầu bệnh nhân nằm nghỉ trên giường."
+    },
+    {
+      "term": "diminish",
+      "partOfSpeech": "v",
+      "meaning": "giảm bớt",
+      "ipaUk": "/dɪˈmɪnɪʃ/",
+      "ipaUs": "/dɪˈmɪnɪʃ/",
+      "example": "The pain will gradually diminish over time.",
+      "exampleTranslation": "Cơn đau sẽ giảm bớt dần theo thời gian."
+    },
+    {
+      "term": "distort",
+      "partOfSpeech": "v",
+      "meaning": "làm méo mó",
+      "ipaUk": "/dɪˈstɔːt/",
+      "ipaUs": "/dɪˈstɔːrt/",
+      "example": "The mirror distorted her reflection.",
+      "exampleTranslation": "Chiếc gương làm méo mó hình ảnh phản chiếu của cô ấy."
+    },
+    {
+      "term": "absence",
+      "partOfSpeech": "n",
+      "meaning": "sự vắng mặt",
+      "ipaUk": "/ˈæbsəns/",
+      "ipaUs": "/ˈæbsəns/",
+      "example": "His absence was noticed by everyone.",
+      "exampleTranslation": "Sự vắng mặt của anh ấy đã được mọi người chú ý."
+    },
+    {
+      "term": "assemble",
+      "partOfSpeech": "v",
+      "meaning": "tập hợp, tụ họp",
+      "ipaUk": "/əˈsembl/",
+      "ipaUs": "/əˈsembl/",
+      "example": "The students assemble in the hall every morning.",
+      "exampleTranslation": "Học sinh tập hợp trong hội trường mỗi sáng."
+    },
+    {
+      "term": "absent",
+      "partOfSpeech": "adj",
+      "meaning": "vắng mặt",
+      "ipaUk": "/ˈæbsənt/",
+      "ipaUs": "/ˈæbsənt/",
+      "example": "He was absent from the meeting.",
+      "exampleTranslation": "Anh ấy đã vắng mặt trong cuộc họp."
+    },
+    {
+      "term": "accelerate",
+      "partOfSpeech": "v",
+      "meaning": "đẩy nhanh, tăng tốc",
+      "ipaUk": "/əkˈseləreɪt/",
+      "ipaUs": "/əkˈseləreɪt/",
+      "example": "The government wants to accelerate economic growth.",
+      "exampleTranslation": "Chính phủ muốn đẩy nhanh tăng trưởng kinh tế."
+    },
+    {
+      "term": "acceptance",
+      "partOfSpeech": "n",
+      "meaning": "sự chấp nhận",
+      "ipaUk": "/əkˈseptəns/",
+      "ipaUs": "/əkˈseptəns/",
+      "example": "Her acceptance of the award was very emotional.",
+      "exampleTranslation": "Khoảnh khắc cô ấy nhận giải thưởng thật xúc động."
+    },
+    {
+      "term": "accumulation",
+      "partOfSpeech": "n",
+      "meaning": "sự tích luỹ",
+      "ipaUk": "/əˌkjuːmjəˈleɪʃn/",
+      "ipaUs": "/əˌkjuːmjəˈleɪʃn/",
+      "example": "The accumulation of snow on the roof caused it to collapse.",
+      "exampleTranslation": "Sự tích tụ tuyết trên mái nhà đã khiến nó sụp đổ."
+    },
+    {
+      "term": "adaptation",
+      "partOfSpeech": "n",
+      "meaning": "sự thích nghi, sự điều chỉnh",
+      "ipaUk": "/ˌædæpˈteɪʃn/",
+      "ipaUs": "/ˌædæpˈteɪʃn/",
+      "example": "Adaptation to a new culture takes time.",
+      "exampleTranslation": "Việc thích nghi với một nền văn hoá mới cần thời gian."
+    },
+    {
+      "term": "adhere",
+      "partOfSpeech": "v",
+      "meaning": "dính, bám chặt",
+      "ipaUk": "/ədˈhɪə(r)/",
+      "ipaUs": "/ədˈhɪr/",
+      "example": "The tape adheres firmly to the wall.",
+      "exampleTranslation": "Băng dính dính chặt vào tường."
+    },
+    {
+      "term": "adjustment",
+      "partOfSpeech": "n",
+      "meaning": "sự điều chỉnh",
+      "ipaUk": "/əˈdʒʌstmənt/",
+      "ipaUs": "/əˈdʒʌstmənt/",
+      "example": "The mechanic made a small adjustment to the engine.",
+      "exampleTranslation": "Người thợ máy đã thực hiện một sự điều chỉnh nhỏ cho động cơ."
+    },
+    {
+      "term": "align",
+      "partOfSpeech": "v",
+      "meaning": "căn chỉnh",
+      "ipaUk": "/əˈlaɪn/",
+      "ipaUs": "/əˈlaɪn/",
+      "example": "Please align the text to the left.",
+      "exampleTranslation": "Vui lòng căn chỉnh văn bản sang trái."
+    },
+    {
+      "term": "await",
+      "partOfSpeech": "v",
+      "meaning": "chờ đợi",
+      "ipaUk": "/əˈweɪt/",
+      "ipaUs": "/əˈweɪt/",
+      "example": "We eagerly await the results of the competition.",
+      "exampleTranslation": "Chúng tôi háo hức chờ đợi kết quả của cuộc thi."
+    },
+    {
+      "term": "bind",
+      "partOfSpeech": "v",
+      "meaning": "trói, buộc",
+      "ipaUk": "/baɪnd/",
+      "ipaUs": "/baɪnd/",
+      "example": "The robbers bound his hands with rope.",
+      "exampleTranslation": "Bọn cướp trói tay anh ấy bằng dây thừng."
+    },
+    {
+      "term": "blast",
+      "partOfSpeech": "n",
+      "meaning": "vụ nổ",
+      "ipaUk": "/blɑːst/",
+      "ipaUs": "/blæst/",
+      "example": "The blast destroyed the building.",
+      "exampleTranslation": "Vụ nổ phá huỷ toà nhà."
+    },
+    {
+      "term": "bounce",
+      "partOfSpeech": "v",
+      "meaning": "nảy lên",
+      "ipaUk": "/baʊns/",
+      "ipaUs": "/baʊns/",
+      "example": "The ball bounced off the wall.",
+      "exampleTranslation": "Quả bóng nảy ra khỏi tường."
+    },
+    {
+      "term": "burst",
+      "partOfSpeech": "v",
+      "meaning": "nổ tung",
+      "ipaUk": "/bɜːst/",
+      "ipaUs": "/bɜːrst/",
+      "example": "The balloon burst with a loud pop.",
+      "exampleTranslation": "Quả bóng bay nổ tung với một tiếng bốp lớn."
+    },
+    {
+      "term": "cling",
+      "partOfSpeech": "v",
+      "meaning": "bám chặt",
+      "ipaUk": "/klɪŋ/",
+      "ipaUs": "/klɪŋ/",
+      "example": "The child clung to her mother's hand.",
+      "exampleTranslation": "Đứa trẻ bám chặt tay mẹ."
+    },
+    {
+      "term": "closure",
+      "partOfSpeech": "n",
+      "meaning": "sự đóng cửa",
+      "ipaUk": "/ˈkləʊʒə(r)/",
+      "ipaUs": "/ˈkloʊʒər/",
+      "example": "The closure of the factory caused many job losses.",
+      "exampleTranslation": "Việc nhà máy đóng cửa đã khiến nhiều người mất việc."
+    },
+    {
+      "term": "compel",
+      "partOfSpeech": "v",
+      "meaning": "ép buộc",
+      "ipaUk": "/kəmˈpel/",
+      "ipaUs": "/kəmˈpel/",
+      "example": "The law compels employers to provide safety equipment.",
+      "exampleTranslation": "Luật pháp buộc người sử dụng lao động phải cung cấp thiết bị an toàn."
+    },
+    {
+      "term": "conceal",
+      "partOfSpeech": "v",
+      "meaning": "che giấu",
+      "ipaUk": "/kənˈsiːl/",
+      "ipaUs": "/kənˈsiːl/",
+      "example": "He tried to conceal his disappointment.",
+      "exampleTranslation": "Anh ấy đã cố che giấu sự thất vọng của mình."
+    },
+    {
+      "term": "concede",
+      "partOfSpeech": "v",
+      "meaning": "thừa nhận (miễn cưỡng)",
+      "ipaUk": "/kənˈsiːd/",
+      "ipaUs": "/kənˈsiːd/",
+      "example": "The candidate conceded defeat after the election.",
+      "exampleTranslation": "Ứng cử viên đã thừa nhận thất bại sau cuộc bầu cử."
+    },
+    {
+      "term": "consolidate",
+      "partOfSpeech": "v",
+      "meaning": "củng cố",
+      "ipaUk": "/kənˈsɒlɪdeɪt/",
+      "ipaUs": "/kənˈsɑːlɪdeɪt/",
+      "example": "They consolidated their power after the election.",
+      "exampleTranslation": "Họ củng cố quyền lực sau cuộc bầu cử."
+    },
+    {
+      "term": "contemplate",
+      "partOfSpeech": "v",
+      "meaning": "cân nhắc, suy tính",
+      "ipaUk": "/ˈkɒntəmpleɪt/",
+      "ipaUs": "/ˈkɑːntəmpleɪt/",
+      "example": "She is contemplating moving abroad.",
+      "exampleTranslation": "Cô ấy đang cân nhắc chuyện ra nước ngoài sống."
+    },
+    {
+      "term": "contend",
+      "partOfSpeech": "v",
+      "meaning": "khẳng định, cho rằng",
+      "ipaUk": "/kənˈtend/",
+      "ipaUs": "/kənˈtend/",
+      "example": "The lawyer contended that his client was innocent.",
+      "exampleTranslation": "Luật sư khẳng định rằng thân chủ của mình vô tội."
+    },
+    {
+      "term": "crawl",
+      "partOfSpeech": "v",
+      "meaning": "bò",
+      "ipaUk": "/krɔːl/",
+      "ipaUs": "/krɔːl/",
+      "example": "The baby learned to crawl before walking.",
+      "exampleTranslation": "Em bé học bò trước khi đi."
+    },
+    {
+      "term": "creep",
+      "partOfSpeech": "v",
+      "meaning": "bò, trườn",
+      "ipaUk": "/kriːp/",
+      "ipaUs": "/kriːp/",
+      "example": "The cat crept silently towards the bird.",
+      "exampleTranslation": "Con mèo bò lặng lẽ về phía con chim."
+    },
+    {
+      "term": "crush",
+      "partOfSpeech": "v",
+      "meaning": "nghiền nát, đè bẹp",
+      "ipaUk": "/krʌʃ/",
+      "ipaUs": "/krʌʃ/",
+      "example": "The machine crushes the grapes to make wine.",
+      "exampleTranslation": "Cái máy nghiền nát nho để làm rượu."
+    },
+    {
+      "term": "deem",
+      "partOfSpeech": "v",
+      "meaning": "cho là",
+      "ipaUk": "/diːm/",
+      "ipaUs": "/diːm/",
+      "example": "The judge deemed the evidence insufficient.",
+      "exampleTranslation": "Thẩm phán cho rằng bằng chứng không đủ."
+    },
+    {
+      "term": "defy",
+      "partOfSpeech": "v",
+      "meaning": "bất chấp, không tuân theo",
+      "ipaUk": "/dɪˈfaɪ/",
+      "ipaUs": "/dɪˈfaɪ/",
+      "example": "The protesters decided to defy the ban on gatherings.",
+      "exampleTranslation": "Những người biểu tình quyết định bất chấp lệnh cấm tụ tập."
+    },
+    {
+      "term": "descend",
+      "partOfSpeech": "v",
+      "meaning": "đi xuống",
+      "ipaUk": "/dɪˈsend/",
+      "ipaUs": "/dɪˈsend/",
+      "example": "We watched the eagle descend from the sky.",
+      "exampleTranslation": "Chúng tôi nhìn con đại bàng đi xuống từ bầu trời."
+    },
+    {
+      "term": "descent",
+      "partOfSpeech": "n",
+      "meaning": "sự đi xuống",
+      "ipaUk": "/dɪˈsent/",
+      "ipaUs": "/dɪˈsent/",
+      "example": "The plane began its descent towards the airport.",
+      "exampleTranslation": "Máy bay bắt đầu hạ xuống về phía sân bay."
+    },
+    {
+      "term": "discard",
+      "partOfSpeech": "v",
+      "meaning": "vứt bỏ",
+      "ipaUk": "/dɪˈskɑːd/",
+      "ipaUs": "/dɪˈskɑːrd/",
+      "example": "Please discard your old newspapers.",
+      "exampleTranslation": "Vui lòng vứt bỏ những tờ báo cũ của bạn."
+    },
+    {
+      "term": "disposal",
+      "partOfSpeech": "n",
+      "meaning": "sự vứt bỏ, xử lý",
+      "ipaUk": "/dɪˈspəʊzl/",
+      "ipaUs": "/dɪˈspoʊzl/",
+      "example": "The disposal of hazardous waste must be carefully managed.",
+      "exampleTranslation": "Việc xử lý chất thải nguy hại phải được quản lý cẩn thận."
+    },
+    {
+      "term": "disrupt",
+      "partOfSpeech": "v",
+      "meaning": "làm gián đoạn",
+      "ipaUk": "/dɪsˈrʌpt/",
+      "ipaUs": "/dɪsˈrʌpt/",
+      "example": "The noise disrupted the meeting.",
+      "exampleTranslation": "Tiếng ồn đã làm gián đoạn cuộc họp."
+    },
+    {
+      "term": "divert",
+      "partOfSpeech": "v",
+      "meaning": "chuyển hướng",
+      "ipaUk": "/daɪˈvɜːt/",
+      "ipaUs": "/daɪˈvɜːrt/",
+      "example": "They diverted the river to supply water to the town.",
+      "exampleTranslation": "Họ chuyển hướng dòng sông để cung cấp nước cho thị trấn."
+    },
+    {
+      "term": "drift",
+      "partOfSpeech": "v",
+      "meaning": "trôi dạt",
+      "ipaUk": "/drɪft/",
+      "ipaUs": "/drɪft/",
+      "example": "The boat drifted slowly down the river.",
+      "exampleTranslation": "Con thuyền trôi dạt từ từ xuôi dòng sông."
+    },
+    {
+      "term": "elevate",
+      "partOfSpeech": "v",
+      "meaning": "nâng lên",
+      "ipaUk": "/ˈelɪveɪt/",
+      "ipaUs": "/ˈelɪveɪt/",
+      "example": "He was elevated to the post of prime minister.",
+      "exampleTranslation": "Ông được đưa lên cương vị thủ tướng."
+    },
+    {
+      "term": "endeavour",
+      "partOfSpeech": "n",
+      "meaning": "nỗ lực, cố gắng",
+      "ipaUk": "/ɪnˈdevə(r)/",
+      "ipaUs": "/ɪnˈdevər/",
+      "example": "She made every endeavour to finish the work on time.",
+      "exampleTranslation": "Cô ấy đã nỗ lực hết sức để hoàn thành công việc đúng hạn."
+    },
+    {
+      "term": "exert",
+      "partOfSpeech": "v",
+      "meaning": "vận dụng, áp dụng",
+      "ipaUk": "/ɪɡˈzɜːt/",
+      "ipaUs": "/ɪɡˈzɜːrt/",
+      "example": "He exerts a lot of influence on the team.",
+      "exampleTranslation": "Anh ấy có ảnh hưởng lớn đến đội."
+    },
+    {
+      "term": "fade",
+      "partOfSpeech": "v",
+      "meaning": "phai, nhạt đi",
+      "ipaUk": "/feɪd/",
+      "ipaUs": "/feɪd/",
+      "example": "The colour of the curtains faded over time.",
+      "exampleTranslation": "Màu của rèm cửa phai dần theo thời gian."
+    },
+    {
+      "term": "feat",
+      "partOfSpeech": "n",
+      "meaning": "kỳ công",
+      "ipaUk": "/fiːt/",
+      "ipaUs": "/fiːt/",
+      "example": "Climbing Everest is an amazing feat.",
+      "exampleTranslation": "Leo núi Everest là một kỳ công đáng kinh ngạc."
+    },
+    {
+      "term": "flourish",
+      "partOfSpeech": "v",
+      "meaning": "phát triển mạnh",
+      "ipaUk": "/ˈflʌrɪʃ/",
+      "ipaUs": "/ˈflɜːrɪʃ/",
+      "example": "These plants flourish in direct sunlight.",
+      "exampleTranslation": "Những cây này phát triển mạnh dưới ánh nắng trực tiếp."
+    },
+    {
+      "term": "forge",
+      "partOfSpeech": "v",
+      "meaning": "tạo dựng",
+      "ipaUk": "/fɔːdʒ/",
+      "ipaUs": "/fɔːrdʒ/",
+      "example": "They forged a strong partnership.",
+      "exampleTranslation": "Họ đã tạo dựng một mối quan hệ đối tác vững mạnh."
+    },
+    {
+      "term": "formulate",
+      "partOfSpeech": "v",
+      "meaning": "xây dựng, soạn thảo (kế hoạch)",
+      "ipaUk": "/ˈfɔːmjuleɪt/",
+      "ipaUs": "/ˈfɔːrmjuleɪt/",
+      "example": "She formulated a new strategy for the project.",
+      "exampleTranslation": "Cô ấy đã xây dựng một chiến lược mới cho dự án."
+    },
+    {
+      "term": "foster",
+      "partOfSpeech": "v",
+      "meaning": "thúc đẩy, khuyến khích",
+      "ipaUk": "/ˈfɒstə(r)/",
+      "ipaUs": "/ˈfɑːstər/",
+      "example": "Teachers should foster a love of reading in children.",
+      "exampleTranslation": "Giáo viên nên nuôi dưỡng tình yêu đọc sách ở trẻ."
+    },
+    {
+      "term": "gaze",
+      "partOfSpeech": "v",
+      "meaning": "nhìn chằm chằm",
+      "ipaUk": "/ɡeɪz/",
+      "ipaUs": "/ɡeɪz/",
+      "example": "She gazed at the stars in wonder.",
+      "exampleTranslation": "Cô ấy nhìn chằm chằm vào những vì sao một cách kinh ngạc."
+    },
+    {
+      "term": "glance",
+      "partOfSpeech": "v",
+      "meaning": "liếc nhìn",
+      "ipaUk": "/ɡlɑːns/",
+      "ipaUs": "/ɡlæns/",
+      "example": "He glanced at his watch during the meeting.",
+      "exampleTranslation": "Anh ấy liếc nhìn đồng hồ trong cuộc họp."
+    },
+    {
+      "term": "glimpse",
+      "partOfSpeech": "n",
+      "meaning": "cái nhìn thoáng qua",
+      "ipaUk": "/ɡlɪmps/",
+      "ipaUs": "/ɡlɪmps/",
+      "example": "I caught a glimpse of a deer in the forest.",
+      "exampleTranslation": "Tôi thoáng thấy một con hươu trong rừng."
+    },
+    {
+      "term": "grasp",
+      "partOfSpeech": "v",
+      "meaning": "nắm chặt",
+      "ipaUk": "/ɡrɑːsp/",
+      "ipaUs": "/ɡræsp/",
+      "example": "He grasped the rope firmly.",
+      "exampleTranslation": "Anh ấy nắm chặt sợi dây."
+    },
+    {
+      "term": "grip",
+      "partOfSpeech": "v",
+      "meaning": "nắm chặt",
+      "ipaUk": "/ɡrɪp/",
+      "ipaUs": "/ɡrɪp/",
+      "example": "He gripped the steering wheel tightly.",
+      "exampleTranslation": "Anh ấy nắm chặt vô lăng."
+    },
+    {
+      "term": "halt",
+      "partOfSpeech": "v",
+      "meaning": "dừng lại",
+      "ipaUk": "/hɔːlt/",
+      "ipaUs": "/hɔːlt/",
+      "example": "The train halted at the station.",
+      "exampleTranslation": "Tàu dừng lại ở ga."
+    },
+    {
+      "term": "heighten",
+      "partOfSpeech": "v",
+      "meaning": "tăng cường",
+      "ipaUk": "/ˈhaɪtn/",
+      "ipaUs": "/ˈhaɪtn/",
+      "example": "The music heightened the tension in the scene.",
+      "exampleTranslation": "Âm nhạc làm tăng thêm sự căng thẳng trong cảnh đó."
+    },
+    {
+      "term": "inflict",
+      "partOfSpeech": "v",
+      "meaning": "gây ra, áp đặt",
+      "ipaUk": "/ɪnˈflɪkt/",
+      "ipaUs": "/ɪnˈflɪkt/",
+      "example": "The storm inflicted severe damage on the coastal town.",
+      "exampleTranslation": "Cơn bão đã gây ra thiệt hại nặng nề cho thị trấn ven biển."
+    },
+    {
+      "term": "insertion",
+      "partOfSpeech": "n",
+      "meaning": "sự chèn vào",
+      "ipaUk": "/ɪnˈsɜːʃn/",
+      "ipaUs": "/ɪnˈsɜːrʃn/",
+      "example": "The insertion of the needle was quick.",
+      "exampleTranslation": "Việc đưa kim vào rất nhanh."
+    },
+    {
+      "term": "intensify",
+      "partOfSpeech": "v",
+      "meaning": "tăng cường",
+      "ipaUk": "/ɪnˈtensɪfaɪ/",
+      "ipaUs": "/ɪnˈtensɪfaɪ/",
+      "example": "The government plans to intensify its efforts to combat crime.",
+      "exampleTranslation": "Chính phủ dự định tăng cường nỗ lực chống tội phạm."
+    },
+    {
+      "term": "leak",
+      "partOfSpeech": "v",
+      "meaning": "rò rỉ",
+      "ipaUk": "/liːk/",
+      "ipaUs": "/liːk/",
+      "example": "The roof leaks when it rains.",
+      "exampleTranslation": "Mái nhà bị dột khi trời mưa."
+    },
+    {
+      "term": "leap",
+      "partOfSpeech": "v",
+      "meaning": "nhảy vọt",
+      "ipaUk": "/liːp/",
+      "ipaUs": "/liːp/",
+      "example": "The cat leaped onto the table.",
+      "exampleTranslation": "Con mèo nhảy vọt lên bàn."
+    },
+    {
+      "term": "linger",
+      "partOfSpeech": "v",
+      "meaning": "còn vương lại, kéo dài",
+      "ipaUk": "/ˈlɪŋɡə(r)/",
+      "ipaUs": "/ˈlɪŋɡər/",
+      "example": "The smell of smoke lingered in the room.",
+      "exampleTranslation": "Mùi khói vẫn còn vương lại trong phòng."
+    },
+    {
+      "term": "loom",
+      "partOfSpeech": "v",
+      "meaning": "hiện ra lờ mờ",
+      "ipaUk": "/luːm/",
+      "ipaUs": "/luːm/",
+      "example": "A dark shape loomed in the distance.",
+      "exampleTranslation": "Một hình dáng tối tăm hiện ra lờ mờ ở đằng xa."
+    },
+    {
+      "term": "maintenance",
+      "partOfSpeech": "n",
+      "meaning": "bảo trì",
+      "ipaUk": "/ˈmeɪntənəns/",
+      "ipaUs": "/ˈmeɪntənəns/",
+      "example": "Regular maintenance is required for the car.",
+      "exampleTranslation": "Xe cần được bảo trì thường xuyên."
+    },
+    {
+      "term": "manifest",
+      "partOfSpeech": "v",
+      "meaning": "biểu lộ, thể hiện rõ",
+      "ipaUk": "/ˈmænɪfest/",
+      "ipaUs": "/ˈmænɪfest/",
+      "example": "His nervousness manifested itself in his trembling hands.",
+      "exampleTranslation": "Sự lo lắng của anh ấy thể hiện rõ qua đôi tay run rẩy."
+    },
+    {
+      "term": "modification",
+      "partOfSpeech": "n",
+      "meaning": "sự biến đổi, sửa đổi",
+      "ipaUk": "/ˌmɒdɪfɪˈkeɪʃn/",
+      "ipaUs": "/ˌmɑːdɪfɪˈkeɪʃn/",
+      "example": "The plan needs some modification.",
+      "exampleTranslation": "Kế hoạch cần sửa đổi đôi chút."
+    },
+    {
+      "term": "nod",
+      "partOfSpeech": "v",
+      "meaning": "gật đầu",
+      "ipaUk": "/nɒd/",
+      "ipaUs": "/nɑːd/",
+      "example": "She nodded to show she agreed.",
+      "exampleTranslation": "Cô ấy gật đầu để thể hiện sự đồng ý."
+    },
+    {
+      "term": "opt",
+      "partOfSpeech": "v",
+      "meaning": "chọn",
+      "ipaUk": "/ɒpt/",
+      "ipaUs": "/ɑːpt/",
+      "example": "Many students opt to study abroad.",
+      "exampleTranslation": "Nhiều sinh viên chọn du học."
+    },
+    {
+      "term": "overlook",
+      "partOfSpeech": "v",
+      "meaning": "bỏ sót, không nhận ra",
+      "ipaUk": "/ˌəʊvəˈlʊk/",
+      "ipaUs": "/ˌoʊvərˈlʊk/",
+      "example": "He overlooked a spelling mistake in the report.",
+      "exampleTranslation": "Anh ấy đã bỏ sót một lỗi chính tả trong báo cáo."
+    },
+    {
+      "term": "overturn",
+      "partOfSpeech": "v",
+      "meaning": "lật úp, đảo ngược",
+      "ipaUk": "/ˌəʊvəˈtɜːn/",
+      "ipaUs": "/ˌoʊvərˈtɜːrn/",
+      "example": "The boat overturned in the storm.",
+      "exampleTranslation": "Con thuyền bị lật úp trong cơn bão."
+    },
+    {
+      "term": "plunge",
+      "partOfSpeech": "v",
+      "meaning": "lao xuống, lao vào",
+      "ipaUk": "/plʌndʒ/",
+      "ipaUs": "/plʌndʒ/",
+      "example": "The car plunged into the river.",
+      "exampleTranslation": "Chiếc xe lao xuống sông."
+    },
+    {
+      "term": "processing",
+      "partOfSpeech": "n",
+      "meaning": "sự chế biến, sự xử lý",
+      "ipaUk": "/ˈprəʊsesɪŋ/",
+      "ipaUs": "/ˈprɑːsesɪŋ/",
+      "example": "Food processing is a big industry in this region.",
+      "exampleTranslation": "Chế biến thực phẩm là một ngành lớn ở vùng này."
+    },
+    {
+      "term": "regain",
+      "partOfSpeech": "v",
+      "meaning": "lấy lại",
+      "ipaUk": "/rɪˈɡeɪn/",
+      "ipaUs": "/rɪˈɡeɪn/",
+      "example": "She managed to regain her confidence after the failure.",
+      "exampleTranslation": "Cô ấy đã lấy lại được sự tự tin sau thất bại."
+    },
+    {
+      "term": "removal",
+      "partOfSpeech": "n",
+      "meaning": "sự loại bỏ",
+      "ipaUk": "/rɪˈmuːvl/",
+      "ipaUs": "/rɪˈmuːvl/",
+      "example": "The removal of the old furniture took hours.",
+      "exampleTranslation": "Việc loại bỏ đồ đạc cũ mất nhiều giờ."
+    },
+    {
+      "term": "render",
+      "partOfSpeech": "v",
+      "meaning": "làm cho",
+      "ipaUk": "/ˈrendə(r)/",
+      "ipaUs": "/ˈrendər/",
+      "example": "The news rendered him speechless.",
+      "exampleTranslation": "Tin tức đó làm anh ấy không nói nên lời."
+    },
+    {
+      "term": "renew",
+      "partOfSpeech": "v",
+      "meaning": "gia hạn",
+      "ipaUk": "/rɪˈnjuː/",
+      "ipaUs": "/rɪˈnuː/",
+      "example": "She renewed her passport before it expired.",
+      "exampleTranslation": "Cô ấy đã làm mới hộ chiếu trước khi nó hết hạn."
+    },
+    {
+      "term": "replacement",
+      "partOfSpeech": "n",
+      "meaning": "sự thay thế",
+      "ipaUk": "/rɪˈpleɪsmənt/",
+      "ipaUs": "/rɪˈpleɪsmənt/",
+      "example": "The replacement of the old windows will take two days.",
+      "exampleTranslation": "Việc thay các cửa sổ cũ sẽ mất hai ngày."
+    },
+    {
+      "term": "reproduce",
+      "partOfSpeech": "v",
+      "meaning": "tái tạo, sao chép",
+      "ipaUk": "/ˌriːprəˈdjuːs/",
+      "ipaUs": "/ˌriːprəˈduːs/",
+      "example": "The machine can reproduce documents quickly.",
+      "exampleTranslation": "Máy có thể sao chép tài liệu nhanh chóng."
+    },
+    {
+      "term": "resemble",
+      "partOfSpeech": "v",
+      "meaning": "giống với",
+      "ipaUk": "/rɪˈzembl/",
+      "ipaUs": "/rɪˈzembl/",
+      "example": "She resembles her mother very much.",
+      "exampleTranslation": "Cô ấy rất giống mẹ mình."
+    },
+    {
+      "term": "restoration",
+      "partOfSpeech": "n",
+      "meaning": "sự phục hồi",
+      "ipaUk": "/ˌrestəˈreɪʃn/",
+      "ipaUs": "/ˌrestəˈreɪʃn/",
+      "example": "The restoration of the old painting took several months.",
+      "exampleTranslation": "Việc phục hồi bức tranh cũ mất vài tháng."
+    },
+    {
+      "term": "resume",
+      "partOfSpeech": "v",
+      "meaning": "tiếp tục",
+      "ipaUk": "/rɪˈzjuːm/",
+      "ipaUs": "/rɪˈzuːm/",
+      "example": "After the break, we will resume the meeting.",
+      "exampleTranslation": "Sau giờ giải lao, chúng ta sẽ tiếp tục cuộc họp."
+    },
+    {
+      "term": "retrieve",
+      "partOfSpeech": "v",
+      "meaning": "lấy lại",
+      "ipaUk": "/rɪˈtriːv/",
+      "ipaUs": "/rɪˈtriːv/",
+      "example": "I need to retrieve my bag from the car.",
+      "exampleTranslation": "Tôi cần lấy lại túi từ trong xe."
+    },
+    {
+      "term": "revive",
+      "partOfSpeech": "v",
+      "meaning": "hồi tỉnh",
+      "ipaUk": "/rɪˈvaɪv/",
+      "ipaUs": "/rɪˈvaɪv/",
+      "example": "The paramedics managed to revive the unconscious man.",
+      "exampleTranslation": "Các nhân viên y tế đã hồi tỉnh được người đàn ông bất tỉnh."
+    },
+    {
+      "term": "rip",
+      "partOfSpeech": "v",
+      "meaning": "xé rách",
+      "ipaUk": "/rɪp/",
+      "ipaUs": "/rɪp/",
+      "example": "Be careful not to rip the paper.",
+      "exampleTranslation": "Cẩn thận đừng làm rách tờ giấy."
+    },
+    {
+      "term": "rotate",
+      "partOfSpeech": "v",
+      "meaning": "xoay",
+      "ipaUk": "/rəʊˈteɪt/",
+      "ipaUs": "/ˈroʊteɪt/",
+      "example": "The Earth rotates on its axis.",
+      "exampleTranslation": "Trái Đất xoay quanh trục của nó."
+    },
+    {
+      "term": "rotation",
+      "partOfSpeech": "n",
+      "meaning": "sự xoay",
+      "ipaUk": "/rəʊˈteɪʃn/",
+      "ipaUs": "/roʊˈteɪʃn/",
+      "example": "The rotation of the wheel is smooth.",
+      "exampleTranslation": "Sự xoay của bánh xe rất trơn tru."
+    },
+    {
+      "term": "sacrifice",
+      "partOfSpeech": "v",
+      "meaning": "hy sinh",
+      "ipaUk": "/ˈsækrɪfaɪs/",
+      "ipaUs": "/ˈsækrɪfaɪs/",
+      "example": "She sacrificed her career for her family.",
+      "exampleTranslation": "Cô ấy đã hy sinh sự nghiệp vì gia đình."
+    },
+    {
+      "term": "seal",
+      "partOfSpeech": "v",
+      "meaning": "niêm phong",
+      "ipaUk": "/siːl/",
+      "ipaUs": "/siːl/",
+      "example": "He sealed the envelope before posting it.",
+      "exampleTranslation": "Anh ấy đã niêm phong phong bì trước khi gửi."
+    },
+    {
+      "term": "seize",
+      "partOfSpeech": "v",
+      "meaning": "nắm lấy",
+      "ipaUk": "/siːz/",
+      "ipaUs": "/siːz/",
+      "example": "He seized the bag and ran off.",
+      "exampleTranslation": "Anh ta chộp lấy chiếc túi rồi bỏ chạy."
+    },
+    {
+      "term": "shatter",
+      "partOfSpeech": "v",
+      "meaning": "vỡ tan tành",
+      "ipaUk": "/ˈʃætə(r)/",
+      "ipaUs": "/ˈʃætər/",
+      "example": "The explosion shattered the windows of nearby buildings.",
+      "exampleTranslation": "Vụ nổ đã làm vỡ tan tành cửa sổ của các toà nhà gần đó."
+    },
+    {
+      "term": "shed",
+      "partOfSpeech": "v",
+      "meaning": "rụng, lột, trút bỏ",
+      "ipaUk": "/ʃed/",
+      "ipaUs": "/ʃed/",
+      "example": "The company plans to shed 200 jobs.",
+      "exampleTranslation": "Công ty dự định cắt giảm 200 việc làm."
+    },
+    {
+      "term": "shrink",
+      "partOfSpeech": "v",
+      "meaning": "co lại",
+      "ipaUk": "/ʃrɪŋk/",
+      "ipaUs": "/ʃrɪŋk/",
+      "example": "My jumper shrank in the wash.",
+      "exampleTranslation": "Chiếc áo len của tôi bị co lại sau khi giặt."
+    },
+    {
+      "term": "slam",
+      "partOfSpeech": "v",
+      "meaning": "đóng sầm",
+      "ipaUk": "/slæm/",
+      "ipaUs": "/slæm/",
+      "example": "He slammed the door in anger.",
+      "exampleTranslation": "Anh ấy đóng sầm cửa vì tức giận."
+    },
+    {
+      "term": "slap",
+      "partOfSpeech": "v",
+      "meaning": "tát",
+      "ipaUk": "/slæp/",
+      "ipaUs": "/slæp/",
+      "example": "He slapped her face in anger.",
+      "exampleTranslation": "Anh ta tát vào mặt cô ấy trong cơn giận."
+    },
+    {
+      "term": "slash",
+      "partOfSpeech": "v",
+      "meaning": "rạch, chém",
+      "ipaUk": "/slæʃ/",
+      "ipaUs": "/slæʃ/",
+      "example": "The attacker slashed the painting with a knife.",
+      "exampleTranslation": "Kẻ tấn công rạch bức tranh bằng dao."
+    },
+    {
+      "term": "smash",
+      "partOfSpeech": "v",
+      "meaning": "đập vỡ",
+      "ipaUk": "/smæʃ/",
+      "ipaUs": "/smæʃ/",
+      "example": "He smashed the window with a rock.",
+      "exampleTranslation": "Anh ta đập vỡ cửa sổ bằng một hòn đá."
+    },
+    {
+      "term": "snap",
+      "partOfSpeech": "v",
+      "meaning": "bẻ gãy",
+      "ipaUk": "/snæp/",
+      "ipaUs": "/snæp/",
+      "example": "She snapped the pencil in half.",
+      "exampleTranslation": "Cô ấy bẻ gãy cây bút chì làm đôi."
+    },
+    {
+      "term": "soak",
+      "partOfSpeech": "v",
+      "meaning": "ngâm",
+      "ipaUk": "/səʊk/",
+      "ipaUs": "/soʊk/",
+      "example": "Soak the beans in water overnight.",
+      "exampleTranslation": "Ngâm đậu trong nước qua đêm."
+    },
+    {
+      "term": "spark",
+      "partOfSpeech": "v",
+      "meaning": "gây ra, khơi mào",
+      "ipaUk": "/spɑːk/",
+      "ipaUs": "/spɑːrk/",
+      "example": "The incident sparked a heated debate.",
+      "exampleTranslation": "Sự việc đã gây ra một cuộc tranh luận sôi nổi."
+    },
+    {
+      "term": "spin",
+      "partOfSpeech": "v",
+      "meaning": "quay tròn",
+      "ipaUk": "/spɪn/",
+      "ipaUs": "/spɪn/",
+      "example": "The dancer spun around quickly.",
+      "exampleTranslation": "Vũ công quay vòng nhanh chóng."
+    },
+    {
+      "term": "squeeze",
+      "partOfSpeech": "v",
+      "meaning": "ép, vắt",
+      "ipaUk": "/skwiːz/",
+      "ipaUs": "/skwiːz/",
+      "example": "She squeezed the lemon to get fresh juice.",
+      "exampleTranslation": "Cô ấy vắt chanh để lấy nước cốt tươi."
+    },
+    {
+      "term": "stabilise",
+      "partOfSpeech": "v",
+      "meaning": "làm ổn định",
+      "ipaUk": "/ˈsteɪbəlaɪz/",
+      "ipaUs": "/ˈsteɪbəlaɪz/",
+      "example": "The government took measures to stabilise the economy.",
+      "exampleTranslation": "Chính phủ đã thực hiện các biện pháp để ổn định nền kinh tế."
+    },
+    {
+      "term": "strive",
+      "partOfSpeech": "v",
+      "meaning": "phấn đấu, nỗ lực",
+      "ipaUk": "/straɪv/",
+      "ipaUs": "/straɪv/",
+      "example": "We must strive for excellence in everything we do.",
+      "exampleTranslation": "Chúng ta phải phấn đấu vì sự xuất sắc trong mọi việc chúng ta làm."
+    },
+    {
+      "term": "stumble",
+      "partOfSpeech": "v",
+      "meaning": "vấp, loạng choạng",
+      "ipaUk": "/ˈstʌmbl/",
+      "ipaUs": "/ˈstʌmbl/",
+      "example": "He stumbled over a rock and fell.",
+      "exampleTranslation": "Anh ấy vấp phải một hòn đá và ngã."
+    },
+    {
+      "term": "swing",
+      "partOfSpeech": "v",
+      "meaning": "đu đưa, lắc lư",
+      "ipaUk": "/swɪŋ/",
+      "ipaUs": "/swɪŋ/",
+      "example": "The pendulum swings back and forth.",
+      "exampleTranslation": "Con lắc đu đưa qua lại."
+    },
+    {
+      "term": "thrive",
+      "partOfSpeech": "v",
+      "meaning": "phát triển mạnh",
+      "ipaUk": "/θraɪv/",
+      "ipaUs": "/θraɪv/",
+      "example": "The plants thrive in this sunny spot.",
+      "exampleTranslation": "Những cái cây phát triển mạnh ở chỗ nắng này."
+    },
+    {
+      "term": "tighten",
+      "partOfSpeech": "v",
+      "meaning": "siết chặt",
+      "ipaUk": "/ˈtaɪtn/",
+      "ipaUs": "/ˈtaɪtn/",
+      "example": "He tightened the screws on the chair.",
+      "exampleTranslation": "Anh ấy siết chặt các con ốc trên ghế."
+    },
+    {
+      "term": "toss",
+      "partOfSpeech": "v",
+      "meaning": "tung nhẹ",
+      "ipaUk": "/tɒs/",
+      "ipaUs": "/tɔːs/",
+      "example": "She tossed the ball to her friend.",
+      "exampleTranslation": "Cô ấy tung nhẹ quả bóng cho bạn."
+    },
+    {
+      "term": "trail",
+      "partOfSpeech": "n",
+      "meaning": "vệt, dấu vết",
+      "ipaUk": "/treɪl/",
+      "ipaUs": "/treɪl/",
+      "example": "He left a trail of muddy footprints across the kitchen floor.",
+      "exampleTranslation": "Anh ấy để lại một vệt dấu chân lấm bùn dài trên sàn bếp."
+    },
+    {
+      "term": "twist",
+      "partOfSpeech": "v",
+      "meaning": "xoắn, vặn",
+      "ipaUk": "/twɪst/",
+      "ipaUs": "/twɪst/",
+      "example": "She twisted the wire into a loop.",
+      "exampleTranslation": "Cô ấy xoắn sợi dây thành một vòng."
+    },
+    {
+      "term": "uphold",
+      "partOfSpeech": "v",
+      "meaning": "giữ vững",
+      "ipaUk": "/ʌpˈhəʊld/",
+      "ipaUs": "/ʌpˈhoʊld/",
+      "example": "We must uphold the law.",
+      "exampleTranslation": "Chúng ta phải giữ gìn pháp luật."
+    },
+    {
+      "term": "vanish",
+      "partOfSpeech": "v",
+      "meaning": "biến mất",
+      "ipaUk": "/ˈvænɪʃ/",
+      "ipaUs": "/ˈvænɪʃ/",
+      "example": "The magician made the rabbit vanish.",
+      "exampleTranslation": "Nhà ảo thuật đã làm con thỏ biến mất."
+    },
+    {
+      "term": "verify",
+      "partOfSpeech": "v",
+      "meaning": "xác minh",
+      "ipaUk": "/ˈverɪfaɪ/",
+      "ipaUs": "/ˈverɪfaɪ/",
+      "example": "We need to verify the information before publishing it.",
+      "exampleTranslation": "Chúng ta cần xác minh thông tin trước khi công bố nó."
+    },
+    {
+      "term": "vow",
+      "partOfSpeech": "v",
+      "meaning": "thề",
+      "ipaUk": "/vaʊ/",
+      "ipaUs": "/vaʊ/",
+      "example": "She vowed to tell the truth.",
+      "exampleTranslation": "Cô ấy thề sẽ nói sự thật."
+    },
+    {
+      "term": "weaken",
+      "partOfSpeech": "v",
+      "meaning": "làm yếu đi",
+      "ipaUk": "/ˈwiːkən/",
+      "ipaUs": "/ˈwiːkən/",
+      "example": "The illness weakened her body.",
+      "exampleTranslation": "Căn bệnh đã làm cơ thể cô ấy yếu đi."
+    }
+  ]
+}

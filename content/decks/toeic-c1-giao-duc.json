@@ -1,0 +1,170 @@
+{
+  "slug": "toeic-c1-giao-duc",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "giao-duc",
+  "words": [
+    {
+      "term": "academy",
+      "partOfSpeech": "n",
+      "meaning": "học viện",
+      "ipaUk": "/əˈkædəmi/",
+      "ipaUs": "/əˈkædəmi/",
+      "example": "She was accepted into a prestigious academy.",
+      "exampleTranslation": "Cô ấy được nhận vào một học viện danh tiếng."
+    },
+    {
+      "term": "instruct",
+      "partOfSpeech": "v",
+      "meaning": "hướng dẫn, chỉ dạy",
+      "ipaUk": "/ɪnˈstrʌkt/",
+      "ipaUs": "/ɪnˈstrʌkt/",
+      "example": "The coach will instruct the players on the new strategy.",
+      "exampleTranslation": "Huấn luyện viên sẽ hướng dẫn các cầu thủ về chiến lược mới."
+    },
+    {
+      "term": "intermediate",
+      "partOfSpeech": "adj",
+      "meaning": "trung cấp",
+      "ipaUk": "/ˌɪntəˈmiːdiət/",
+      "ipaUs": "/ˌɪntərˈmiːdiət/",
+      "example": "She is taking an intermediate English course.",
+      "exampleTranslation": "Cô ấy đang tham gia một khoá học tiếng Anh trung cấp."
+    },
+    {
+      "term": "acquisition",
+      "partOfSpeech": "n",
+      "meaning": "sự thu nhận",
+      "ipaUk": "/ˌækwɪˈzɪʃn/",
+      "ipaUs": "/ˌækwɪˈzɪʃn/",
+      "example": "The acquisition of language is a complex process.",
+      "exampleTranslation": "Sự thu nhận ngôn ngữ là một quá trình phức tạp."
+    },
+    {
+      "term": "admission",
+      "partOfSpeech": "n",
+      "meaning": "sự cho vào, sự kết nạp",
+      "ipaUk": "/ədˈmɪʃn/",
+      "ipaUs": "/ədˈmɪʃn/",
+      "example": "Admission to the museum is free on Sundays.",
+      "exampleTranslation": "Vào cửa bảo tàng miễn phí vào Chủ nhật."
+    },
+    {
+      "term": "attendance",
+      "partOfSpeech": "n",
+      "meaning": "sự có mặt",
+      "ipaUk": "/əˈtendəns/",
+      "ipaUs": "/əˈtendəns/",
+      "example": "Regular attendance is essential for success in this course.",
+      "exampleTranslation": "Sự có mặt thường xuyên là điều cần thiết để thành công trong khoá học này."
+    },
+    {
+      "term": "correction",
+      "partOfSpeech": "n",
+      "meaning": "sự sửa chữa",
+      "ipaUk": "/kəˈrekʃn/",
+      "ipaUs": "/kəˈrekʃn/",
+      "example": "The editor made a correction to the article.",
+      "exampleTranslation": "Biên tập viên đã thực hiện một sự sửa chữa cho bài báo."
+    },
+    {
+      "term": "educator",
+      "partOfSpeech": "n",
+      "meaning": "nhà giáo dục",
+      "ipaUk": "/ˈedʒukeɪtə(r)/",
+      "ipaUs": "/ˈedʒukeɪtər/",
+      "example": "She is a respected educator who has trained many teachers.",
+      "exampleTranslation": "Bà là một nhà giáo dục được kính trọng, đã đào tạo nhiều giáo viên."
+    },
+    {
+      "term": "enrol",
+      "partOfSpeech": "v",
+      "meaning": "ghi danh, đăng ký",
+      "ipaUk": "/ɪnˈrəʊl/",
+      "ipaUs": "/ɪnˈroʊl/",
+      "example": "She decided to enrol in a photography course.",
+      "exampleTranslation": "Cô ấy quyết định ghi danh vào một khoá học nhiếp ảnh."
+    },
+    {
+      "term": "faculty",
+      "partOfSpeech": "n",
+      "meaning": "khoa (đại học)",
+      "ipaUk": "/ˈfæklti/",
+      "ipaUs": "/ˈfæklti/",
+      "example": "She is a professor in the Faculty of Arts.",
+      "exampleTranslation": "Bà ấy là giáo sư ở Khoa Nghệ thuật."
+    },
+    {
+      "term": "guidance",
+      "partOfSpeech": "n",
+      "meaning": "sự hướng dẫn",
+      "ipaUk": "/ˈɡaɪdns/",
+      "ipaUs": "/ˈɡaɪdns/",
+      "example": "She sought guidance from her teacher on choosing a career.",
+      "exampleTranslation": "Cô ấy tìm kiếm sự hướng dẫn từ giáo viên về việc chọn nghề nghiệp."
+    },
+    {
+      "term": "intensive",
+      "partOfSpeech": "adj",
+      "meaning": "chuyên sâu",
+      "ipaUk": "/ɪnˈtensɪv/",
+      "ipaUs": "/ɪnˈtensɪv/",
+      "example": "She took an intensive course to improve her Spanish.",
+      "exampleTranslation": "Cô ấy đã tham gia một khoá học chuyên sâu để cải thiện tiếng Tây Ban Nha."
+    },
+    {
+      "term": "literacy",
+      "partOfSpeech": "n",
+      "meaning": "khả năng đọc viết, biết chữ",
+      "ipaUk": "/ˈlɪtərəsi/",
+      "ipaUs": "/ˈlɪtərəsi/",
+      "example": "Literacy rates have improved in the region.",
+      "exampleTranslation": "Tỷ lệ biết chữ đã được cải thiện trong khu vực."
+    },
+    {
+      "term": "mathematical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc toán học",
+      "ipaUk": "/ˌmæθəˈmætɪkl/",
+      "ipaUs": "/ˌmæθəˈmætɪkl/",
+      "example": "She solved the mathematical problem easily.",
+      "exampleTranslation": "Cô ấy giải bài toán một cách dễ dàng."
+    },
+    {
+      "term": "nursery",
+      "partOfSpeech": "n",
+      "meaning": "nhà trẻ",
+      "ipaUk": "/ˈnɜːsəri/",
+      "ipaUs": "/ˈnɜːrsəri/",
+      "example": "She takes her son to the nursery every morning.",
+      "exampleTranslation": "Sáng nào cô ấy cũng đưa con trai đến nhà trẻ."
+    },
+    {
+      "term": "transcript",
+      "partOfSpeech": "n",
+      "meaning": "bản ghi chép",
+      "ipaUk": "/ˈtrænskrɪpt/",
+      "ipaUs": "/ˈtrænskrɪpt/",
+      "example": "I need a transcript of the meeting.",
+      "exampleTranslation": "Tôi cần một bản ghi chép cuộc họp."
+    },
+    {
+      "term": "tuition",
+      "partOfSpeech": "n",
+      "meaning": "sự giảng dạy",
+      "ipaUk": "/tjuˈɪʃn/",
+      "ipaUs": "/tuˈɪʃn/",
+      "example": "She received private tuition in mathematics.",
+      "exampleTranslation": "Cô ấy được dạy kèm riêng môn toán."
+    },
+    {
+      "term": "undergraduate",
+      "partOfSpeech": "n",
+      "meaning": "sinh viên đại học",
+      "ipaUk": "/ˌʌndəˈɡrædʒuət/",
+      "ipaUs": "/ˌʌndərˈɡrædʒuət/",
+      "example": "She is an undergraduate at Harvard.",
+      "exampleTranslation": "Cô ấy là sinh viên đại học tại Harvard."
+    }
+  ]
+}

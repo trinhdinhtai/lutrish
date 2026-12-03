@@ -1,0 +1,125 @@
+{
+  "slug": "toeic-c1-the-thao",
+  "course": "toeic",
+  "level": "945-990",
+  "topic": "the-thao",
+  "words": [
+    {
+      "term": "amateur",
+      "partOfSpeech": "n",
+      "meaning": "người nghiệp dư",
+      "ipaUk": "/ˈæmətə(r)/",
+      "ipaUs": "/ˈæmətər/",
+      "example": "The tournament is open to amateurs as well as professionals.",
+      "exampleTranslation": "Giải đấu mở cho cả người chơi nghiệp dư lẫn chuyên nghiệp."
+    },
+    {
+      "term": "arena",
+      "partOfSpeech": "n",
+      "meaning": "đấu trường",
+      "ipaUk": "/əˈriːnə/",
+      "ipaUs": "/əˈriːnə/",
+      "example": "The gladiators fought in the arena.",
+      "exampleTranslation": "Các đấu sĩ chiến đấu trong đấu trường."
+    },
+    {
+      "term": "casino",
+      "partOfSpeech": "n",
+      "meaning": "sòng bạc",
+      "ipaUk": "/kəˈsiːnəʊ/",
+      "ipaUs": "/kəˈsiːnoʊ/",
+      "example": "They visited a famous casino in Las Vegas.",
+      "exampleTranslation": "Họ đã ghé thăm một sòng bạc nổi tiếng ở Las Vegas."
+    },
+    {
+      "term": "contender",
+      "partOfSpeech": "n",
+      "meaning": "đối thủ cạnh tranh",
+      "ipaUk": "/kənˈtendə(r)/",
+      "ipaUs": "/kənˈtendər/",
+      "example": "She is a strong contender for the gold medal.",
+      "exampleTranslation": "Cô ấy là một đối thủ cạnh tranh mạnh cho huy chương vàng."
+    },
+    {
+      "term": "defensive",
+      "partOfSpeech": "adj",
+      "meaning": "phòng thủ",
+      "ipaUk": "/dɪˈfensɪv/",
+      "ipaUs": "/dɪˈfensɪv/",
+      "example": "They built defensive walls around the city.",
+      "exampleTranslation": "Họ xây tường phòng thủ quanh thành phố."
+    },
+    {
+      "term": "fixture",
+      "partOfSpeech": "n",
+      "meaning": "trận đấu thể thao",
+      "ipaUk": "/ˈfɪkstʃə(r)/",
+      "ipaUs": "/ˈfɪkstʃər/",
+      "example": "The fixture between the two teams is next Saturday.",
+      "exampleTranslation": "Trận đấu giữa hai đội diễn ra vào thứ Bảy tới."
+    },
+    {
+      "term": "gambling",
+      "partOfSpeech": "n",
+      "meaning": "cờ bạc",
+      "ipaUk": "/ˈɡæmblɪŋ/",
+      "ipaUs": "/ˈɡæmblɪŋ/",
+      "example": "Gambling can lead to serious financial problems.",
+      "exampleTranslation": "Cờ bạc có thể dẫn đến các vấn đề tài chính nghiêm trọng."
+    },
+    {
+      "term": "line-up",
+      "partOfSpeech": "n",
+      "meaning": "đội hình, danh sách",
+      "ipaUk": "/ˈlaɪn ʌp/",
+      "ipaUs": "/ˈlaɪn ʌp/",
+      "example": "The band's line-up for the concert was announced.",
+      "exampleTranslation": "Đội hình của ban nhạc cho buổi hoà nhạc đã được công bố."
+    },
+    {
+      "term": "punch",
+      "partOfSpeech": "n",
+      "meaning": "cú đấm",
+      "ipaUk": "/pʌntʃ/",
+      "ipaUs": "/pʌntʃ/",
+      "example": "He threw a punch at his opponent during the fight.",
+      "exampleTranslation": "Anh ta tung một cú đấm vào đối thủ trong lúc đánh nhau."
+    },
+    {
+      "term": "skip",
+      "partOfSpeech": "v",
+      "meaning": "nhảy chân sáo",
+      "ipaUk": "/skɪp/",
+      "ipaUs": "/skɪp/",
+      "example": "The children skipped happily down the path.",
+      "exampleTranslation": "Bọn trẻ nhảy chân sáo vui vẻ trên con đường."
+    },
+    {
+      "term": "tactic",
+      "partOfSpeech": "n",
+      "meaning": "chiến thuật",
+      "ipaUk": "/ˈtæktɪk/",
+      "ipaUs": "/ˈtæktɪk/",
+      "example": "His tactic was to wait until the last moment.",
+      "exampleTranslation": "Chiến thuật của anh ta là chờ đến phút cuối."
+    },
+    {
+      "term": "tactical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc chiến thuật",
+      "ipaUk": "/ˈtæktɪkl/",
+      "ipaUs": "/ˈtæktɪkl/",
+      "example": "The general made a tactical decision to retreat.",
+      "exampleTranslation": "Vị tướng đưa ra quyết định chiến thuật là rút lui."
+    },
+    {
+      "term": "trophy",
+      "partOfSpeech": "n",
+      "meaning": "cúp, giải thưởng",
+      "ipaUk": "/ˈtrəʊfi/",
+      "ipaUs": "/ˈtroʊfi/",
+      "example": "She proudly displayed her trophy on the shelf.",
+      "exampleTranslation": "Cô ấy tự hào trưng bày chiếc cúp của mình trên kệ."
+    }
+  ]
+}
