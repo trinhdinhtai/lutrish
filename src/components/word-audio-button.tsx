@@ -4,6 +4,7 @@ import { Volume2Icon } from "lucide-react";
 import { useEffect } from "react";
 import type { Accent } from "@/core";
 import { Button } from "@/components/ui/button";
+import { soundOn } from "@/components/sound-setting";
 
 /** The one player every Word audio button shares, made on first use. */
 let player: HTMLAudioElement | undefined;
@@ -23,8 +24,9 @@ function play(url: string) {
 
 /**
  * Plays a Word's term in the accent the Learner chose in Cài đặt, and with
- * `autoPlay` also as soon as it shows. Shows nothing while the Word has no
- * audio in that accent.
+ * `autoPlay` also as soon as it shows, unless the Learner turned sounds off.
+ * A click still plays it. Shows nothing while the Word has no audio in that
+ * accent.
  */
 export function WordAudioButton({
   word,
@@ -37,7 +39,7 @@ export function WordAudioButton({
 }) {
   const url = accent === "uk" ? word.audioUk : word.audioUs;
   useEffect(() => {
-    if (autoPlay && url) play(url);
+    if (autoPlay && url && soundOn()) play(url);
   }, [autoPlay, url]);
   if (!url) return null;
   return (

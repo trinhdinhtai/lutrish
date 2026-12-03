@@ -16,7 +16,7 @@ export function SoundSetting() {
   return (
     <ToggleGroup
       variant="outline"
-      aria-label="Âm thanh đúng sai"
+      aria-label="Âm thanh"
       value={[on ? "bat" : "tat"]}
       onValueChange={choose}
     >

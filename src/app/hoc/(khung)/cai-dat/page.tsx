@@ -37,13 +37,13 @@ async function Settings() {
         </div>
         <AccentSetting accent={learner.accent} />
       </section>
-      <section aria-labelledby="am-thanh-dung-sai" className={section}>
+      <section aria-labelledby="am-thanh" className={section}>
         <div className="flex flex-col gap-1">
-          <h2 id="am-thanh-dung-sai" className="font-medium">
-            Âm thanh đúng sai
+          <h2 id="am-thanh" className="font-medium">
+            Âm thanh
           </h2>
           <p className="text-sm text-muted-foreground">
-            Tiếng báo khi trả lời đúng, sai và khi xong bài. Chỉ áp dụng trên trình duyệt này.
+            Âm thanh trong toàn bộ ứng dụng: tiếng báo đúng, sai, xong bài và tự đọc từ khi thẻ hiện ra. Nút loa trên thẻ vẫn phát khi bấm. Chỉ áp dụng trên trình duyệt này.
           </p>
         </div>
         <SoundSetting />
