@@ -1,7 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, use, useEffect, useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
+import {
+  createContext,
+  use,
+  useEffect,
+  useEffectEvent,
+  useState,
+  type CSSProperties,
+  type FormEvent,
+  type ReactNode,
+} from "react";
 import {
   Check,
   CircleCheck,
@@ -346,6 +355,9 @@ function TermForm({
 
 const OPTION_KEYS = ["A", "B", "C", "D"];
 
+/** How long a right pick stays marked before the next question: the pop, then a beat to see it. */
+const RIGHT_PAUSE_MS = 700;
+
 /**
  * Quiz: pick the meaning of the Word. Quiz ngược (`reverse`): pick the Word
  * for its meaning. After a wrong pick nothing is shown twice: the right
@@ -365,6 +377,14 @@ function QuizStep({
   const [chosen, setChosen] = useState<string | null>(null);
   const correct = chosen === word.id;
   const missed = chosen !== null && !correct;
+
+  // A right pick moves on by itself; only a miss waits for Tiếp tục, to be read.
+  const moveOn = useEffectEvent(() => onAnswer(true));
+  useEffect(() => {
+    if (!correct) return;
+    const timer = setTimeout(moveOn, RIGHT_PAUSE_MS);
+    return () => clearTimeout(timer);
+  }, [correct]);
 
   return (
     <>
@@ -441,9 +461,11 @@ function QuizStep({
           <p role="status" className="sr-only">
             {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
           </p>
-          <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(correct)}>
-            Tiếp tục
-          </Button>
+          {missed && (
+            <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(false)}>
+              Tiếp tục
+            </Button>
+          )}
         </div>
       )}
     </>
