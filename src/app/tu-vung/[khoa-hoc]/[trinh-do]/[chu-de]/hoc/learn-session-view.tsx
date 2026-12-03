@@ -36,6 +36,7 @@ import {
   WordBack,
   WordFace,
 } from "@/components/lesson";
+import { playFeedback } from "@/components/feedback-sound";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
 
 
@@ -129,6 +130,7 @@ export function LearnSessionView({
         if (outcome.ok) {
           setLeftToday((l) => l - results.length);
           setFinished(results);
+          playFeedback("done");
         } else {
           setLeftToday(0);
           setError(outcome.error);
@@ -192,6 +194,7 @@ export function LearnSessionView({
       <Message
         icon={<PartyPopper />}
         title="Xong một bài!"
+        celebrate
         description={
           missed > 0
             ? `${finished.length} từ mới đã vào lịch ôn tập. ${missed} từ bạn còn nhầm sẽ được nhắc ôn sớm hơn.`
@@ -261,7 +264,7 @@ export function LearnSessionView({
       )}
 
       <section aria-live="polite" aria-label="Từ cần phân loại" className={cn(card, "flex-1")}>
-        <WordFace word={word} />
+        <WordFace word={word} autoPlay />
         <WordBack word={word} />
       </section>
 

@@ -1,18 +1,22 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, use, useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { createContext, use, useEffect, useState, type CSSProperties, type FormEvent, type ReactNode } from "react";
 import {
   Check,
   CircleCheck,
   CircleX,
   Lightbulb,
+  Volume2,
+  VolumeOff,
   X,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
+import { Toggle } from "@/components/ui/toggle";
+import { playFeedback, setFeedbackSoundOn, useFeedbackSoundOn } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
 import {
@@ -82,9 +86,27 @@ export function SessionHeader({
           <span className="truncate text-xs font-medium text-primary">{modeName}</span>
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
         </div>
+        <FeedbackSoundToggle />
       </div>
       {children}
     </header>
+  );
+}
+
+/** Turns the sounds for right and wrong answers on or off. */
+function FeedbackSoundToggle() {
+  const on = useFeedbackSoundOn();
+  return (
+    <Toggle
+      size="lg"
+      className="ml-auto shrink-0 text-muted-foreground"
+      aria-label="Âm thanh đúng sai"
+      title={on ? "Tắt âm thanh đúng sai" : "Bật âm thanh đúng sai"}
+      pressed={on}
+      onPressedChange={setFeedbackSoundOn}
+    >
+      {on ? <Volume2 /> : <VolumeOff />}
+    </Toggle>
   );
 }
 
@@ -130,20 +152,28 @@ export function Message({
   icon,
   title,
   description,
+  celebrate = false,
   children,
 }: {
   icon: ReactNode;
   title: string;
   description?: string;
+  /** Whether the icon pops in with a burst, for a finished lesson. */
+  celebrate?: boolean;
   children?: ReactNode;
 }) {
   return (
     <section className="flex flex-1 flex-col items-center justify-center gap-5 text-center">
-      <span
-        aria-hidden
-        className="grid size-16 place-items-center rounded-full bg-primary/10 text-primary [&_svg]:size-8"
-      >
-        {icon}
+      <span aria-hidden className="relative">
+        {celebrate && <Burst />}
+        <span
+          className={cn(
+            "relative grid size-16 place-items-center rounded-full bg-primary/10 text-primary [&_svg]:size-8",
+            celebrate && "motion-safe:animate-celebrate",
+          )}
+        >
+          {icon}
+        </span>
       </span>
       <div className="flex flex-col gap-1.5">
         <h1 className="text-2xl font-semibold tracking-tight text-balance">{title}</h1>
@@ -152,6 +182,22 @@ export function Message({
       {children}
     </section>
   );
+}
+
+const BURST_COLORS = ["bg-primary", "bg-amber-400", "bg-rose-400", "bg-sky-400", "bg-emerald-400"];
+
+/** Dots flying out from the middle of a finished lesson's icon. */
+function Burst() {
+  return Array.from({ length: 10 }, (_, i) => (
+    <span
+      key={i}
+      style={{ "--angle": `${i * 36}deg` } as CSSProperties}
+      className={cn(
+        "absolute top-1/2 left-1/2 -mt-1 -ml-1 size-2 rounded-full opacity-0 motion-safe:animate-burst",
+        BURST_COLORS[i % BURST_COLORS.length],
+      )}
+    />
+  ));
 }
 
 /** The Word as the front of its Card shows it. */
@@ -235,7 +281,7 @@ function Feedback({ correct, children }: { correct: boolean; children: ReactNode
     <div
       role="status"
       className={cn(
-        "flex items-start gap-3 rounded-2xl px-4 py-3 text-left",
+        "flex items-start gap-3 rounded-2xl px-4 py-3 text-left motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2",
         correct ? "bg-primary/10 text-primary" : "bg-destructive/10 text-destructive",
       )}
     >
@@ -338,11 +384,14 @@ function QuizStep({
               <Button
                 variant="outline"
                 disabled={chosen !== null}
-                onClick={() => setChosen(option.id)}
+                onClick={() => {
+                  setChosen(option.id);
+                  playFeedback(isAnswer ? "right" : "wrong");
+                }}
                 className={cn(
                   "h-auto min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
-                  showRight && "border-primary bg-primary/10 text-primary",
-                  showWrong && "border-destructive bg-destructive/10 text-destructive",
+                  showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
+                  showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
                   chosen !== null && !showRight && !showWrong && "opacity-60",
                 )}
               >
@@ -399,7 +448,14 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
 
   return (
     <>
-      <section className={cn(card, "flex-1")}>
+      <section
+        className={cn(
+          card,
+          "flex-1",
+          result === true && "motion-safe:animate-answer-pop",
+          result === false && "motion-safe:animate-answer-shake",
+        )}
+      >
         <MeaningFace word={word} />
         {revealed > 0 && result === null && (
           <p
@@ -416,7 +472,11 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
         <TermForm
           label="Gõ từ có nghĩa này"
           disabled={pending}
-          onSubmit={(typed) => setResult(matchesTerm(typed, word.term) && !shown.revealedAll)}
+          onSubmit={(typed) => {
+            const right = matchesTerm(typed, word.term) && !shown.revealedAll;
+            setResult(right);
+            playFeedback(right ? "right" : "wrong");
+          }}
         >
           <Button
             type="button"
