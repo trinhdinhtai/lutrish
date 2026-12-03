@@ -334,17 +334,24 @@ const OPTION_KEYS = ["A", "B", "C", "D"];
 /** How long a right answer stays marked before the next question: the pop, then a beat to see it. */
 const RIGHT_PAUSE_MS = 700;
 
+/** Longer after Viết lại, where the Word is also heard: time for it to be said. */
+const SPOKEN_PAUSE_MS = 1300;
+
 /**
  * Moves on by itself once the answer is right; only a miss waits for
  * Tiếp tục, so what went wrong can be read.
  */
-function useMoveOnWhenRight(right: boolean, onAnswer: (correct: boolean) => void) {
+function useMoveOnWhenRight(
+  right: boolean,
+  onAnswer: (correct: boolean) => void,
+  pauseMs = RIGHT_PAUSE_MS,
+) {
   const moveOn = useEffectEvent(() => onAnswer(true));
   useEffect(() => {
     if (!right) return;
-    const timer = setTimeout(moveOn, RIGHT_PAUSE_MS);
+    const timer = setTimeout(moveOn, pauseMs);
     return () => clearTimeout(timer);
-  }, [right]);
+  }, [right, pauseMs]);
 }
 
 /**
@@ -458,14 +465,15 @@ function QuizStep({
 /**
  * Viết lại: type the Word from its meaning, on the card under it, as if
  * writing it there. Each Gợi ý opens one more letter tile; opening them all
- * counts as a miss. A miss shows what was typed, struck out, over the Word.
+ * counts as a miss. Checked, the Word shows and is heard; a miss also shows
+ * what was typed, struck out, over it.
  */
 function WriteStep({ word, pending, onAnswer }: StepProps) {
   const [typed, setTyped] = useState("");
   const [revealed, setRevealed] = useState(0);
   const [result, setResult] = useState<boolean | null>(null);
   const shown = hint(word.term, revealed);
-  useMoveOnWhenRight(result === true, onAnswer);
+  useMoveOnWhenRight(result === true, onAnswer, SPOKEN_PAUSE_MS);
 
   function check(event: FormEvent) {
     event.preventDefault();
@@ -517,7 +525,8 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
                 </span>
               </p>
             )}
-            <WordFace word={word} partOfSpeech={false} />
+            {/* Heard as it shows, right or wrong, so its spelling meets its sound. */}
+            <WordFace word={word} partOfSpeech={false} autoPlay />
           </div>
         )}
       </section>
