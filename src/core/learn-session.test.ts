@@ -200,6 +200,34 @@ describe("Learn Session", () => {
     });
   });
 
+  describe("a Deck's Words", () => {
+    it("are every Word of the Deck in Deck order, each Chưa học, Để sau or Đã học for the Learner", async () => {
+      const { core, learner, wordId } = await setup();
+      await core.skipWord(learner.id, await wordId("agenda"));
+      await core.markWordKnown(learner.id, await wordId("memo"));
+
+      const words = await core.deckWordsFor(learner.id, "hop-hanh");
+
+      expect(words?.map((w) => [w.term, w.status])).toEqual([
+        ["agenda", "later"],
+        ["minutes", "new"],
+        ["memo", "learned"],
+      ]);
+    });
+
+    it("are Đã học once learned, even when put off (Để sau) before", async () => {
+      const { core, learner, wordId } = await setup();
+      const agenda = await wordId("agenda");
+      await core.skipWord(learner.id, agenda);
+      await core.finishLesson(learner.id, [{ wordId: agenda, missed: false }]);
+
+      const words = await core.deckWordsFor(learner.id, "hop-hanh");
+
+      expect(words?.[0]).toMatchObject({ term: "agenda", status: "learned" });
+      expect(await core.deckWordsFor(learner.id, "khong-co")).toBeNull();
+    });
+  });
+
   describe("Decks in progress", () => {
     it("are the Decks the Learner has started and not learned every Word of, latest first", async () => {
       const { core, clock, learner, wordId } = await setup([

@@ -40,6 +40,11 @@ typography:
     fontSize: "0.75rem"
     fontWeight: 500
     lineHeight: 1.33
+  term:
+    fontFamily: "Bricolage Grotesque, sans-serif"
+    fontSize: "3rem"
+    fontWeight: 700
+    lineHeight: 1
 rounded:
   sm: "6px"
   md: "8px"
@@ -114,7 +119,7 @@ The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than 
 - One teal accent for action, selection and focus.
 - Flat: hairline rings and tonal steps instead of shadows.
 - Compact controls (32px), gently rounded (10px).
-- Be Vietnam Pro at 400/500/600 only.
+- Be Vietnam Pro at 400/500/600 for the interface; the English Word being learned alone in Bricolage Grotesque.
 - Light theme only for now; dark theme is undecided (see Colors).
 
 ## Colors
@@ -148,9 +153,10 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 
 **Display Font:** Be Vietnam Pro (via `next/font`, subsets latin + vietnamese)
 **Body Font:** Be Vietnam Pro
+**Term Font:** Bricolage Grotesque (via `next/font`, subset latin, `opsz` axis)
 **Label/Mono Font:** none distinct
 
-**Character:** One humanist sans that handles Vietnamese diacritics cleanly; hierarchy comes from size and weight, not from a second family.
+**Character:** One humanist sans that handles Vietnamese diacritics cleanly; hierarchy comes from size and weight. The one exception is the English Word being learned: set large on a card, it takes a display face so the content to learn stands apart from the Vietnamese interface around it.
 
 ### Hierarchy
 - **Display** (500, 3rem / 2.25rem on mobile, tracking -0.04em): the landing hero only.
@@ -158,9 +164,10 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 - **Title** (500, 1rem): card titles, section names.
 - **Body** (400, 0.875rem): the workhorse; most UI text and descriptions. Inputs are 1rem on mobile to prevent zoom, 0.875rem from `md`.
 - **Label** (500, 0.75rem): badges, meta and counts.
+- **Term** (Bricolage Grotesque 700, 3rem / 2.25rem on mobile): the English Word on lesson and review cards (`font-term`), nothing else. Its IPA, example sentence and every smaller English word stay in Be Vietnam Pro, which has the IPA glyphs and reads better small.
 
 ### Named Rules
-**The Three Weights Rule.** Only 400, 500 and 600 are loaded. Never use 700 or above; emphasis comes from 600 at most.
+**The Three Weights Rule.** Be Vietnam Pro loads only 400, 500 and 600. Never use 700 or above in it; emphasis comes from 600 at most. The Term face at 700 is the single exception.
 
 ## Layout
 
@@ -225,6 +232,6 @@ The otter logo on a rounded teal tile, 32px, beside the word "Lutrish" in 600 we
 ### Don't:
 - **Don't** add drop shadows.
 - **Don't** use teal for decoration, headings or large background fills.
-- **Don't** use font weights above 600 or a second typeface.
+- **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned.
 - **Don't** use native `<select>` or other unstyled form controls.
 - **Don't** design against the current `.dark` or chart tokens; they are unbranded defaults.

@@ -43,3 +43,6 @@ next-env.d.ts
 
 # taste skill working state
 /.taste-skill/
+
+# impeccable live mode: local helper state
+/.impeccable/live/

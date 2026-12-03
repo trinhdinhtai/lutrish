@@ -5,13 +5,13 @@ import { useState, useTransition, type ReactNode } from "react";
 import {
   Check,
   CircleCheck,
+  Eye,
   PartyPopper,
   Plus,
   SkipForward,
   TriangleAlert,
 } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { Accent, LessonResult, LibraryWord } from "@/core";
@@ -80,9 +80,12 @@ export function LearnSessionView({
   const [finished, setFinished] = useState<LessonResult[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
+  /** The Word whose meaning the Learner has uncovered; another Word starts covered. */
+  const [revealedId, setRevealedId] = useState<string | null>(null);
 
   const word = queue[0] as LibraryWord | undefined;
   const canPick = picked.length < leftToday;
+  const revealed = word !== undefined && revealedId === word.id;
 
   function start(lessonWords: LibraryWord[]) {
     setLesson(startLesson(lessonWords.map((w) => w.id), MODES[mode].rounds));
@@ -251,7 +254,7 @@ export function LearnSessionView({
   }
 
   return frame(
-    <PickProgress picked={picked.length} left={queue.length} />,
+    <PickProgress picked={picked} left={queue.length} />,
     <>
       {overloaded && (
         <Alert>
@@ -263,21 +266,42 @@ export function LearnSessionView({
         </Alert>
       )}
 
-      <section aria-live="polite" aria-label="Từ cần phân loại" className={cn(card, "flex-1")}>
-        <WordFace word={word} autoPlay />
-        <WordBack word={word} />
-      </section>
-
-      {picked.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 text-sm">
-          <span className="text-muted-foreground">Sẽ học:</span>
-          {picked.map((w) => (
-            <Badge key={w.id} variant="secondary" lang="en">
-              {w.term}
-            </Badge>
-          ))}
+      {/* Two halves, like the two sides of a card: the Word, then what it means. */}
+      <section
+        aria-live="polite"
+        aria-label="Từ cần phân loại"
+        className={cn(card, "flex-1 gap-0 overflow-hidden p-0 sm:p-0")}
+      >
+        <div className="flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
+          <WordFace word={word} autoPlay />
         </div>
-      )}
+        {/* The meaning stays covered until asked for, so Biết rồi is the Learner's own recall. */}
+        <div className="relative flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-8 sm:px-8">
+          {/* Keyed by Word, so the next Word starts covered rather than fading into it. */}
+          <div
+            key={word.id}
+            inert={!revealed}
+            className={cn(
+              "flex w-full flex-col items-center transition-[filter,opacity] duration-300 motion-reduce:transition-none",
+              !revealed && "opacity-40 blur-md select-none",
+            )}
+          >
+            <WordBack word={word} />
+          </div>
+          {!revealed && (
+            <Button
+              variant="ghost"
+              className="absolute inset-0 h-auto rounded-none text-base text-muted-foreground hover:bg-transparent"
+              onClick={() => setRevealedId(word.id)}
+            >
+              <span className="flex items-center gap-2 rounded-full bg-background px-4 py-2 shadow-sm ring-1 ring-foreground/10">
+                <Eye aria-hidden />
+                Chạm để xem nghĩa
+              </span>
+            </Button>
+          )}
+        </div>
+      </section>
 
       {!canPick && (
         <p className="text-sm text-muted-foreground">
@@ -299,7 +323,8 @@ export function LearnSessionView({
           <Button
             variant="outline"
             className="h-14 text-base"
-            disabled={pending}
+            disabled={pending || !revealed}
+            title={revealed ? undefined : "Xem nghĩa trước để chắc bạn biết từ này"}
             onClick={() => saveChoice("known")}
           >
             <Check aria-hidden />
@@ -322,28 +347,44 @@ export function LearnSessionView({
 }
 
 
-/** How many Words are picked for the coming lesson, as LESSON_SIZE slots. */
-function PickProgress({ picked, left }: { picked: number; left: number }) {
+/**
+ * The Words picked for the coming lesson, each in one of LESSON_SIZE slots
+ * in the order picked; the slots still empty wait for the next.
+ */
+function PickProgress({ picked, left }: { picked: LibraryWord[]; left: number }) {
   return (
     <div className="flex flex-col gap-2">
-      <div className="flex gap-1.5" aria-hidden>
-        {Array.from({ length: LESSON_SIZE }, (_, i) => (
-          <span
-            key={i}
-            className={cn(
-              "h-1.5 flex-1 rounded-full transition-colors duration-300",
-              i < picked ? "bg-primary" : "bg-muted",
-            )}
-          />
-        ))}
-      </div>
+      <ol className="grid grid-cols-5 gap-1.5" aria-label="Từ sẽ học">
+        {Array.from({ length: LESSON_SIZE }, (_, i) => {
+          const word = picked[i];
+          return word ? (
+            <li
+              key={word.id}
+              lang="en"
+              title={word.term}
+              className="flex h-8 min-w-0 items-center justify-center rounded-lg bg-primary/10 px-1.5 text-sm font-medium text-primary motion-safe:animate-in motion-safe:fade-in motion-safe:zoom-in-95 motion-safe:duration-300"
+            >
+              <span className="truncate">{word.term}</span>
+            </li>
+          ) : (
+            <li
+              key={`empty-${i}`}
+              aria-hidden
+              className="h-8 rounded-lg border border-dashed border-foreground/15"
+            />
+          );
+        })}
+      </ol>
       <p className="flex justify-between gap-4 text-sm text-muted-foreground tabular-nums">
         <span>
-          Đã chọn <span className="font-medium text-foreground">{picked}/{LESSON_SIZE}</span> từ để học
+          Đã chọn{" "}
+          <span className="font-medium text-foreground">
+            {picked.length}/{LESSON_SIZE}
+          </span>{" "}
+          từ để học
         </span>
         <span>Còn {left} từ</span>
       </p>
     </div>
   );
 }
-

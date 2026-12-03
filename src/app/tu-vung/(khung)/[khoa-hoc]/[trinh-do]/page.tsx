@@ -9,7 +9,13 @@ import { Progress, ProgressLabel } from "@/components/ui/progress";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { learnPath, levelLabel, levelOfSlug, practicePath } from "@/app/tu-vung-labels";
+import {
+  deckPath,
+  learnPath,
+  levelLabel,
+  levelOfSlug,
+  practicePath,
+} from "@/app/tu-vung-labels";
 import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
 import { TOPIC_ICONS } from "../../topic-icons";
 import { TopicsSkeleton } from "@/components/loading";
@@ -113,7 +119,7 @@ async function BandTopics({ params }: { params: Props["params"] }) {
 /**
  * A Vocabulary Topic's Deck, with how much of it the Learner has learned;
  * clicking it opens the choice of how to learn it, or once learned, how to
- * practice it.
+ * practice it, with a way to its list of Words.
  */
 function TopicCard({
   deck,
@@ -134,6 +140,7 @@ function TopicCard({
       topicName={deck.topic.name}
       href={done ? practicePath(deck) : learnPath(deck)}
       practice={done}
+      listHref={deckPath(deck)}
       className="group flex h-full w-full flex-col gap-4 text-left rounded-2xl bg-card p-4 ring-1 ring-foreground/10 outline-none transition-[box-shadow,background-color] duration-200 ease-out hover:shadow-md hover:ring-primary/30 focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       <span className="flex items-start gap-3">

@@ -25,6 +25,7 @@ import {
 } from "@/lib/lesson";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
+import { WordExample } from "@/components/word-example";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 // Lessons on Words, shared by Học từ mới and Luyện lại.
@@ -52,7 +53,7 @@ export const AccentContext = createContext<Accent>("uk");
 
 /** The card a Word, a question or a message sits on. */
 export const card =
-  "flex flex-col items-center justify-center gap-6 rounded-3xl bg-card px-5 py-8 text-center shadow-sm ring-1 ring-foreground/10 sm:px-8 sm:py-10";
+  "flex flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 sm:px-8 sm:py-10";
 
 /** The top of the session: the way out, what is being learned, and how far along. */
 export function SessionHeader({
@@ -80,8 +81,8 @@ export function SessionHeader({
           <X />
         </Link>
         <div className="flex min-w-0 flex-col">
-          <span className="truncate text-xs font-medium text-primary">{modeName}</span>
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
+          <span className="truncate text-sm text-muted-foreground">{modeName}</span>
         </div>
       </div>
       {children}
@@ -179,20 +180,41 @@ function Burst() {
   ));
 }
 
+/** The accents a Word is given in, as Learners read their names. */
+const ACCENTS: { accent: Accent; label: string }[] = [
+  { accent: "uk", label: "Anh-Anh" },
+  { accent: "us", label: "Anh-Mỹ" },
+];
+
 /** The Word as the front of its Card shows it. */
 export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPlay?: boolean }) {
   const accent = use(AccentContext);
   return (
     <div className="flex flex-col items-center gap-3">
-      <Badge variant="secondary">{partOfSpeechLabel(word.partOfSpeech)}</Badge>
-      <h1 lang="en" className="text-4xl font-semibold tracking-tight break-words sm:text-5xl">
+      <Badge variant="secondary" className="h-7 px-3 text-sm">
+        {partOfSpeechLabel(word.partOfSpeech)}
+      </Badge>
+      <h1 lang="en" className="font-term text-4xl font-bold break-words sm:text-5xl">
         {word.term}
       </h1>
-      <div className="flex items-center gap-1">
-        <p className="text-lg text-muted-foreground">
-          <Ipa word={word} accent={accent} />
-        </p>
-        <WordAudioButton word={word} accent={accent} autoPlay={autoPlay} />
+      {/* Both accents as dictionary rows: label, IPA, then the speaker; the Learner's own plays as the card shows. */}
+      <div className="mx-auto grid w-fit grid-cols-[auto_auto_auto] items-center gap-x-3 gap-y-1">
+        {ACCENTS.map(({ accent: shown, label }) => (
+          <div key={shown} className="contents">
+            <Badge variant="outline" className="h-6 justify-self-start px-2 text-xs text-muted-foreground">
+              {label}
+            </Badge>
+            <span className="text-left text-lg text-muted-foreground">
+              <Ipa word={word} accent={shown} />
+            </span>
+            <WordAudioButton
+              word={word}
+              accent={shown}
+              autoPlay={autoPlay && shown === accent}
+              className="rounded-full bg-muted hover:bg-muted-foreground/15"
+            />
+          </div>
+        ))}
       </div>
     </div>
   );
@@ -202,10 +224,10 @@ export function WordFace({ word, autoPlay = false }: { word: LibraryWord; autoPl
 export function WordBack({ word }: { word: LibraryWord }) {
   return (
     <div className="flex w-full flex-col items-center gap-4">
-      <p className="text-2xl font-medium text-balance">{word.meaning}</p>
+      <p className="text-2xl font-semibold text-balance sm:text-3xl">{word.meaning}</p>
       <div className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left">
         <p lang="en" className="font-medium">
-          {word.example}
+          <WordExample word={word} />
         </p>
         <p className="text-sm text-muted-foreground">{word.exampleTranslation}</p>
       </div>
@@ -248,7 +270,9 @@ type StepProps = {
 function MeaningFace({ word }: { word: LibraryWord }) {
   return (
     <div className="flex flex-col items-center gap-3">
-      <Badge variant="secondary">{partOfSpeechLabel(word.partOfSpeech)}</Badge>
+      <Badge variant="secondary" className="h-7 px-3 text-sm">
+        {partOfSpeechLabel(word.partOfSpeech)}
+      </Badge>
       <p className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">{word.meaning}</p>
     </div>
   );
