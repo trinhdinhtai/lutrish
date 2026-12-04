@@ -72,6 +72,12 @@ Word chỉ trở thành Card qua Learn Session. Biết rồi và Để sau khôn
 
 _Tránh_: Bỏ qua (tên cũ của Để sau, khi Word bị loại hẳn).
 
+## Deck đang học (Đang học)
+
+**Curated Deck** mà Learner đã phân loại ít nhất một Word trong Learn Session nhưng chưa học hết: còn Word chưa thành Card, kể cả Word để sau. Một Learner có thể có nhiều Deck đang học cùng lúc, ở một hay nhiều trình độ.
+
+_Tránh_: bộ học dở, bộ đã bắt đầu.
+
 ## Practice (Luyện lại)
 
 Luyện thêm các Word đã có Card trong một Word List, hoặc trong một Curated Deck đã học hết. Practice không đổi lịch ôn của Card và không tính vào Studied Day hay New Word Limit.

@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronRight, CircleCheck } from "lucide-react";
+import { ChevronRight, CircleCheck, Play } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { ProgressRing } from "@/components/progress-ring";
 import { Separator } from "@/components/ui/separator";
@@ -59,6 +61,9 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   ]);
   const studying = new Set(inProgress.map((d) => d.slug));
   if (decks.length === 0) notFound();
+  // Tiếp tục goes to this level's Deck đang học sorted most recently: the first, as
+  // decksInProgress puts the latest first.
+  const resume = inProgress.find((d) => decks.some((deck) => deck.slug === d.slug));
 
   const wordCount = decks.reduce((sum, d) => sum + d.wordCount, 0);
   const learnedCount = decks.reduce((sum, d) => sum + (learned[d.slug] ?? 0), 0);
@@ -68,7 +73,7 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   return (
     <>
       {/* Where the level sits is in the frame's bar above (@thanh). */}
-      <header>
+      <header className="flex flex-col gap-4 @xl:flex-row @xl:items-center @xl:justify-between">
         {/* A ring stays compact where a bar would cross a wide page as a sliver. */}
         <div className="flex items-center gap-4">
           <ProgressRing
@@ -89,6 +94,22 @@ async function BandTopics({ params }: { params: Props["params"] }) {
             </div>
           </div>
         </div>
+        {/*
+         * Straight into the Learn Session, in Ghi nhớ sâu, so a Deck under
+         * way low in the grid needs no scrolling; Học nhanh is its card's.
+         */}
+        {resume && (
+          <Link
+            href={learnPath(resume)}
+            className={buttonVariants({
+              size: "lg",
+              className: "h-11 w-full min-w-0 px-5 @xl:w-auto @xl:max-w-xs",
+            })}
+          >
+            <Play aria-hidden />
+            <span className="truncate">Tiếp tục: {resume.topic.name}</span>
+          </Link>
+        )}
       </header>
       <ul className={TOPIC_GRID}>
         {decks.map((deck) => (
