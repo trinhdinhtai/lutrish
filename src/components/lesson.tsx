@@ -18,6 +18,16 @@ import {
   Lightbulb,
   X,
 } from "lucide-react";
+import {
+  AlertDialog,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+} from "@/components/ui/alert-dialog";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -69,6 +79,7 @@ export const card =
 export function SessionHeader({
   backHref,
   exitLabel = "Thoát học từ mới",
+  confirmExit = false,
   modeName,
   deckName,
   children,
@@ -76,20 +87,39 @@ export function SessionHeader({
   backHref: string;
   /** What the way out says to screen readers. */
   exitLabel?: string;
+  /** Whether a lesson is under way, so leaving asks first: its progress is lost. */
+  confirmExit?: boolean;
   modeName: string;
   deckName: string;
   children?: ReactNode;
 }) {
+  const exitClass = buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2 shrink-0" });
   return (
     <header className="flex flex-col gap-3">
       <div className="flex items-center gap-2">
-        <Link
-          href={backHref}
-          aria-label={exitLabel}
-          className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2 shrink-0" })}
-        >
-          <X />
-        </Link>
+        {confirmExit ? (
+          <AlertDialog>
+            <AlertDialogTrigger aria-label={exitLabel} className={exitClass}>
+              <X />
+            </AlertDialogTrigger>
+            <AlertDialogContent>
+              <AlertDialogHeader>
+                <AlertDialogTitle>Thoát bài học?</AlertDialogTitle>
+                <AlertDialogDescription>Tiến độ bài này sẽ không được lưu.</AlertDialogDescription>
+              </AlertDialogHeader>
+              <AlertDialogFooter>
+                <AlertDialogCancel variant="default">Học tiếp</AlertDialogCancel>
+                <Link href={backHref} className={buttonVariants({ variant: "outline" })}>
+                  Thoát
+                </Link>
+              </AlertDialogFooter>
+            </AlertDialogContent>
+          </AlertDialog>
+        ) : (
+          <Link href={backHref} aria-label={exitLabel} className={exitClass}>
+            <X />
+          </Link>
+        )}
         <div className="flex min-w-0 flex-col">
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
           <span className="truncate text-sm text-muted-foreground">{modeName}</span>
