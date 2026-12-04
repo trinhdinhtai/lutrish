@@ -4,6 +4,8 @@ import { Suspense } from "react";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { CourseBands } from "../course-bands";
+import { deckProgress } from "@/app/tu-vung/deck-progress";
+import { ProgressHeader } from "@/components/progress-header";
 import { BandsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]">;
@@ -17,7 +19,7 @@ export default function CoursePage({ params }: Props) {
   return (
     <div className="@container flex w-full flex-col gap-6">
       {/* The way back is the breadcrumb in the frame's bar (@thanh). */}
-      <Suspense fallback={<BandsSkeleton />}>
+      <Suspense fallback={<BandsSkeleton header />}>
         <Bands params={params} />
       </Suspense>
     </div>
@@ -36,5 +38,14 @@ async function Bands({ params }: { params: Props["params"] }) {
   ]);
   if (!course || decks.length === 0) notFound();
   const learnerDecks = { learned, studying: new Set(inProgress.map((d) => d.slug)) };
-  return <CourseBands course={course} decks={decks} learner={learnerDecks} heading="h1" />;
+  return (
+    <>
+      <ProgressHeader
+        title={course.title}
+        label="Tiến độ của khoá học"
+        progress={deckProgress(decks, learned)}
+      />
+      <CourseBands course={course} decks={decks} learner={learnerDecks} titled={false} />
+    </>
+  );
 }

@@ -37,38 +37,38 @@ export function bandsOf(
 /**
  * A Course with a card for each of its levels that has published Decks,
  * linking to that level's page, with how far the Learner has got in it.
+ * Under its title, as on Từ vựng, unless the page heads it already.
  * Renders nothing for a Course with none.
  */
 export function CourseBands({
   course,
   decks,
   learner,
-  heading = "h2",
+  titled = true,
 }: {
   course: Course;
   decks: CuratedDeckSummary[];
   learner: LearnerDecks;
-  heading?: "h1" | "h2";
+  /** Whether the Course's title heads the levels. */
+  titled?: boolean;
 }) {
   const bands = bandsOf(course, decks, learner);
   if (bands.length === 0) return null;
-  const Heading = heading;
   const headingId = `khoa-hoc-${course.slug}`;
 
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-4">
-      <Heading
-        id={headingId}
-        className={
-          heading === "h1"
-            ? "flex items-center gap-2 text-2xl font-semibold tracking-tight"
-            : "flex items-center gap-2 text-lg font-semibold tracking-tight"
-        }
-      >
-        {/* The same icon as the Course in a level's breadcrumb. */}
-        <GraduationCap aria-hidden className="size-5 text-muted-foreground" />
-        {course.title}
-      </Heading>
+    <section
+      aria-labelledby={titled ? headingId : undefined}
+      aria-label={titled ? undefined : "Các trình độ"}
+      className="flex flex-col gap-4"
+    >
+      {titled && (
+        <h2 id={headingId} className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+          {/* The same icon as the Course in a level's breadcrumb. */}
+          <GraduationCap aria-hidden className="size-5 text-muted-foreground" />
+          {course.title}
+        </h2>
+      )}
       <ul className={TOPIC_GRID}>
         {bands.map((band) => {
           const label = levelLabel(course.levelScale, band.level);
@@ -120,3 +120,4 @@ export function CourseBands({
     </section>
   );
 }
+

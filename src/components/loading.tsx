@@ -55,12 +55,29 @@ export function PageSkeleton() {
   );
 }
 
-/** Courses, each with a card for each of its levels. */
-export function BandsSkeleton() {
+/** A ProgressHeader: the ring beside the title and figures. */
+function ProgressHeaderSkeleton() {
+  return (
+    <div className="flex items-center gap-4">
+      <Skeleton className="size-18 shrink-0 rounded-full" />
+      <div className="flex flex-1 flex-col gap-2">
+        <Skeleton className="h-8 w-56 max-w-full" />
+        <Skeleton className="h-12 w-64 max-w-full" />
+      </div>
+    </div>
+  );
+}
+
+/**
+ * Courses, each with a card for each of its levels; with `header`, one
+ * Course's levels under its page's ProgressHeader.
+ */
+export function BandsSkeleton({ header = false }: { header?: boolean }) {
   return (
     <Loading>
+      {header && <ProgressHeaderSkeleton />}
       <div className="flex flex-col gap-4">
-        <Skeleton className="h-7 w-32" />
+        {!header && <Skeleton className="h-7 w-32" />}
         <div className={TOPIC_GRID}>
           {Array.from({ length: 5 }, (_, i) => (
             <div
@@ -84,16 +101,7 @@ export function BandsSkeleton() {
 export function TopicsSkeleton() {
   return (
     <Loading>
-      {/* The level's header: the ring beside the title and figures. */}
-      <div className="flex flex-col gap-4">
-        <div className="flex items-center gap-4">
-          <Skeleton className="size-18 shrink-0 rounded-full" />
-          <div className="flex flex-1 flex-col gap-2">
-            <Skeleton className="h-8 w-56 max-w-full" />
-            <Skeleton className="h-12 w-64 max-w-full" />
-          </div>
-        </div>
-      </div>
+      <ProgressHeaderSkeleton />
       <div className={TOPIC_GRID}>
         {Array.from({ length: 8 }, (_, i) => (
           <div
