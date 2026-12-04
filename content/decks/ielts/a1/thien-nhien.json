@@ -1,0 +1,350 @@
+{
+  "slug": "ielts-a1-thien-nhien",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "thien-nhien",
+  "words": [
+    {
+      "term": "air",
+      "partOfSpeech": "n",
+      "meaning": "không khí",
+      "ipaUk": "/eə(r)/",
+      "ipaUs": "/er/",
+      "example": "We need fresh air.",
+      "exampleTranslation": "Chúng ta cần không khí trong lành."
+    },
+    {
+      "term": "animal",
+      "partOfSpeech": "n",
+      "meaning": "động vật",
+      "ipaUk": "/ˈænɪml/",
+      "ipaUs": "/ˈænɪml/",
+      "example": "The zoo has many different animals.",
+      "exampleTranslation": "Sở thú có nhiều loài động vật khác nhau."
+    },
+    {
+      "term": "autumn",
+      "partOfSpeech": "n",
+      "meaning": "mùa thu",
+      "ipaUk": "/ˈɔːtəm/",
+      "ipaUs": "/ˈɔːtəm/",
+      "example": "The leaves turn red and gold in autumn.",
+      "exampleTranslation": "Lá cây chuyển sang màu đỏ và vàng vào mùa thu."
+    },
+    {
+      "term": "bird",
+      "partOfSpeech": "n",
+      "meaning": "chim",
+      "ipaUk": "/bɜːd/",
+      "ipaUs": "/bɜːrd/",
+      "example": "A bird can fly in the sky.",
+      "exampleTranslation": "Một con chim có thể bay trên bầu trời."
+    },
+    {
+      "term": "cat",
+      "partOfSpeech": "n",
+      "meaning": "con mèo",
+      "ipaUk": "/kæt/",
+      "ipaUs": "/kæt/",
+      "example": "The cat is sleeping on the sofa.",
+      "exampleTranslation": "Con mèo đang ngủ trên ghế sofa."
+    },
+    {
+      "term": "cold",
+      "partOfSpeech": "adj",
+      "meaning": "lạnh",
+      "ipaUk": "/kəʊld/",
+      "ipaUs": "/koʊld/",
+      "example": "The water is very cold.",
+      "exampleTranslation": "Nước rất lạnh."
+    },
+    {
+      "term": "cool",
+      "partOfSpeech": "adj",
+      "meaning": "mát mẻ",
+      "ipaUk": "/kuːl/",
+      "ipaUs": "/kuːl/",
+      "example": "The water in the pool is cool.",
+      "exampleTranslation": "Nước trong hồ bơi mát mẻ."
+    },
+    {
+      "term": "cow",
+      "partOfSpeech": "n",
+      "meaning": "con bò cái",
+      "ipaUk": "/kaʊ/",
+      "ipaUs": "/kaʊ/",
+      "example": "The cow is eating grass.",
+      "exampleTranslation": "Con bò cái đang ăn cỏ."
+    },
+    {
+      "term": "dog",
+      "partOfSpeech": "n",
+      "meaning": "con chó",
+      "ipaUk": "/dɒɡ/",
+      "ipaUs": "/dɔːɡ/",
+      "example": "I have a small dog.",
+      "exampleTranslation": "Tôi có một con chó nhỏ."
+    },
+    {
+      "term": "elephant",
+      "partOfSpeech": "n",
+      "meaning": "con voi",
+      "ipaUk": "/ˈelɪfənt/",
+      "ipaUs": "/ˈelɪfənt/",
+      "example": "The elephant is a very big animal.",
+      "exampleTranslation": "Con voi là một loài động vật rất lớn."
+    },
+    {
+      "term": "fire",
+      "partOfSpeech": "n",
+      "meaning": "lửa",
+      "ipaUk": "/ˈfaɪə(r)/",
+      "ipaUs": "/ˈfaɪər/",
+      "example": "Most animals are afraid of fire.",
+      "exampleTranslation": "Hầu hết các loài động vật đều sợ lửa."
+    },
+    {
+      "term": "flower",
+      "partOfSpeech": "n",
+      "meaning": "hoa",
+      "ipaUk": "/ˈflaʊə(r)/",
+      "ipaUs": "/ˈflaʊər/",
+      "example": "She gave me a beautiful flower.",
+      "exampleTranslation": "Cô ấy đã tặng tôi một bông hoa đẹp."
+    },
+    {
+      "term": "horse",
+      "partOfSpeech": "n",
+      "meaning": "con ngựa",
+      "ipaUk": "/hɔːs/",
+      "ipaUs": "/hɔːrs/",
+      "example": "The horse runs fast.",
+      "exampleTranslation": "Con ngựa chạy nhanh."
+    },
+    {
+      "term": "hot",
+      "partOfSpeech": "adj",
+      "meaning": "nóng",
+      "ipaUk": "/hɒt/",
+      "ipaUs": "/hɑːt/",
+      "example": "The soup is very hot.",
+      "exampleTranslation": "Món súp rất nóng."
+    },
+    {
+      "term": "ice",
+      "partOfSpeech": "n",
+      "meaning": "đá",
+      "ipaUk": "/aɪs/",
+      "ipaUs": "/aɪs/",
+      "example": "I put some ice in my drink to keep it cold.",
+      "exampleTranslation": "Tôi cho một ít đá vào đồ uống để giữ lạnh."
+    },
+    {
+      "term": "island",
+      "partOfSpeech": "n",
+      "meaning": "hòn đảo",
+      "ipaUk": "/ˈaɪlənd/",
+      "ipaUs": "/ˈaɪlənd/",
+      "example": "We spent our holiday on a beautiful island.",
+      "exampleTranslation": "Chúng tôi đã đi nghỉ ở một hòn đảo xinh đẹp."
+    },
+    {
+      "term": "land",
+      "partOfSpeech": "n",
+      "meaning": "đất liền",
+      "ipaUk": "/lænd/",
+      "ipaUs": "/lænd/",
+      "example": "After two weeks at sea, we saw land.",
+      "exampleTranslation": "Sau hai tuần lênh đênh trên biển, chúng tôi đã nhìn thấy đất liền."
+    },
+    {
+      "term": "light",
+      "partOfSpeech": "n",
+      "meaning": "ánh sáng",
+      "ipaUk": "/laɪt/",
+      "ipaUs": "/laɪt/",
+      "example": "The sun gives us light.",
+      "exampleTranslation": "Mặt trời cho chúng ta ánh sáng."
+    },
+    {
+      "term": "lion",
+      "partOfSpeech": "n",
+      "meaning": "sư tử",
+      "ipaUk": "/ˈlaɪən/",
+      "ipaUs": "/ˈlaɪən/",
+      "example": "The lion is the king of the jungle.",
+      "exampleTranslation": "Sư tử là chúa tể rừng xanh."
+    },
+    {
+      "term": "mountain",
+      "partOfSpeech": "n",
+      "meaning": "núi",
+      "ipaUk": "/ˈmaʊntən/",
+      "ipaUs": "/ˈmaʊntn/",
+      "example": "We went hiking in the mountains.",
+      "exampleTranslation": "Chúng tôi đã đi bộ đường dài trên núi."
+    },
+    {
+      "term": "mouse",
+      "partOfSpeech": "n",
+      "meaning": "chuột",
+      "ipaUk": "/maʊs/",
+      "ipaUs": "/maʊs/",
+      "example": "A mouse ran across the kitchen floor.",
+      "exampleTranslation": "Một con chuột chạy qua sàn bếp."
+    },
+    {
+      "term": "natural",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) tự nhiên, thiên nhiên",
+      "ipaUk": "/ˈnætʃrəl/",
+      "ipaUs": "/ˈnætʃrəl/",
+      "example": "The country is rich in natural resources.",
+      "exampleTranslation": "Đất nước này giàu tài nguyên thiên nhiên."
+    },
+    {
+      "term": "pig",
+      "partOfSpeech": "n",
+      "meaning": "con lợn",
+      "ipaUk": "/pɪɡ/",
+      "ipaUs": "/pɪɡ/",
+      "example": "The pig is eating from a trough.",
+      "exampleTranslation": "Con lợn đang ăn trong máng."
+    },
+    {
+      "term": "plant",
+      "partOfSpeech": "n",
+      "meaning": "thực vật",
+      "ipaUk": "/plɑːnt/",
+      "ipaUs": "/plænt/",
+      "example": "I water the plants in my garden every day.",
+      "exampleTranslation": "Tôi tưới cây trong vườn mỗi ngày."
+    },
+    {
+      "term": "rain",
+      "partOfSpeech": "n",
+      "meaning": "mưa",
+      "ipaUk": "/reɪn/",
+      "ipaUs": "/reɪn/",
+      "example": "The rain stopped after an hour.",
+      "exampleTranslation": "Mưa tạnh sau một giờ."
+    },
+    {
+      "term": "river",
+      "partOfSpeech": "n",
+      "meaning": "sông",
+      "ipaUk": "/ˈrɪvə(r)/",
+      "ipaUs": "/ˈrɪvər/",
+      "example": "The river flows through the city.",
+      "exampleTranslation": "Con sông chảy qua thành phố."
+    },
+    {
+      "term": "sea",
+      "partOfSpeech": "n",
+      "meaning": "biển",
+      "ipaUk": "/siː/",
+      "ipaUs": "/siː/",
+      "example": "We swam in the sea during our holiday.",
+      "exampleTranslation": "Chúng tôi đã bơi ở biển trong kỳ nghỉ."
+    },
+    {
+      "term": "sheep",
+      "partOfSpeech": "n",
+      "meaning": "con cừu",
+      "ipaUk": "/ʃiːp/",
+      "ipaUs": "/ʃiːp/",
+      "example": "The farmer has a flock of sheep.",
+      "exampleTranslation": "Người nông dân có một đàn cừu."
+    },
+    {
+      "term": "snake",
+      "partOfSpeech": "n",
+      "meaning": "con rắn",
+      "ipaUk": "/sneɪk/",
+      "ipaUs": "/sneɪk/",
+      "example": "A snake is in the garden.",
+      "exampleTranslation": "Có một con rắn trong vườn."
+    },
+    {
+      "term": "snow",
+      "partOfSpeech": "n",
+      "meaning": "tuyết",
+      "ipaUk": "/snəʊ/",
+      "ipaUs": "/snoʊ/",
+      "example": "Snow is falling outside.",
+      "exampleTranslation": "Tuyết đang rơi bên ngoài."
+    },
+    {
+      "term": "spring",
+      "partOfSpeech": "n",
+      "meaning": "mùa xuân",
+      "ipaUk": "/sprɪŋ/",
+      "ipaUs": "/sprɪŋ/",
+      "example": "Flowers bloom in spring.",
+      "exampleTranslation": "Hoa nở vào mùa xuân."
+    },
+    {
+      "term": "summer",
+      "partOfSpeech": "n",
+      "meaning": "mùa hè",
+      "ipaUk": "/ˈsʌmə(r)/",
+      "ipaUs": "/ˈsʌmər/",
+      "example": "We go to the beach every summer.",
+      "exampleTranslation": "Chúng tôi đi biển mỗi mùa hè."
+    },
+    {
+      "term": "sun",
+      "partOfSpeech": "n",
+      "meaning": "mặt trời",
+      "ipaUk": "/sʌn/",
+      "ipaUs": "/sʌn/",
+      "example": "The sun is shining today.",
+      "exampleTranslation": "Hôm nay mặt trời chiếu sáng."
+    },
+    {
+      "term": "tree",
+      "partOfSpeech": "n",
+      "meaning": "cây",
+      "ipaUk": "/triː/",
+      "ipaUs": "/triː/",
+      "example": "There is a big tree in the garden.",
+      "exampleTranslation": "Có một cái cây to trong vườn."
+    },
+    {
+      "term": "warm",
+      "partOfSpeech": "adj",
+      "meaning": "ấm áp",
+      "ipaUk": "/wɔːm/",
+      "ipaUs": "/wɔːrm/",
+      "example": "The sun feels warm on my skin.",
+      "exampleTranslation": "Ánh nắng mặt trời cảm thấy ấm áp trên da tôi."
+    },
+    {
+      "term": "water",
+      "partOfSpeech": "n",
+      "meaning": "nước",
+      "ipaUk": "/ˈwɔːtə(r)/",
+      "ipaUs": "/ˈwɔːtər/",
+      "example": "I drink water every day.",
+      "exampleTranslation": "Tôi uống nước mỗi ngày."
+    },
+    {
+      "term": "weather",
+      "partOfSpeech": "n",
+      "meaning": "thời tiết",
+      "ipaUk": "/ˈweðə(r)/",
+      "ipaUs": "/ˈweðər/",
+      "example": "The weather is sunny today.",
+      "exampleTranslation": "Thời tiết hôm nay nắng đẹp."
+    },
+    {
+      "term": "winter",
+      "partOfSpeech": "n",
+      "meaning": "mùa đông",
+      "ipaUk": "/ˈwɪntə(r)/",
+      "ipaUs": "/ˈwɪntər/",
+      "example": "It often snows in winter.",
+      "exampleTranslation": "Trời thường có tuyết vào mùa đông."
+    }
+  ]
+}
