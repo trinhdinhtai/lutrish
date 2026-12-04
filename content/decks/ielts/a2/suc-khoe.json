@@ -1,0 +1,332 @@
+{
+  "slug": "ielts-a2-suc-khoe",
+  "course": "ielts",
+  "level": "3.0-3.5",
+  "topic": "suc-khoe",
+  "words": [
+    {
+      "term": "physical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về thể chất",
+      "ipaUk": "/ˈfɪzɪkl/",
+      "ipaUs": "/ˈfɪzɪkl/",
+      "example": "He does physical exercise every morning.",
+      "exampleTranslation": "Anh ấy tập thể dục thể chất mỗi sáng."
+    },
+    {
+      "term": "stress",
+      "partOfSpeech": "n",
+      "meaning": "căng thẳng",
+      "ipaUk": "/stres/",
+      "ipaUs": "/stres/",
+      "example": "Too much stress can make you ill.",
+      "exampleTranslation": "Quá nhiều căng thẳng có thể khiến bạn bị bệnh."
+    },
+    {
+      "term": "medical",
+      "partOfSpeech": "adj",
+      "meaning": "y tế",
+      "ipaUk": "/ˈmedɪkl/",
+      "ipaUs": "/ˈmedɪkl/",
+      "example": "She needs medical attention immediately.",
+      "exampleTranslation": "Cô ấy cần được chăm sóc y tế ngay lập tức."
+    },
+    {
+      "term": "alive",
+      "partOfSpeech": "adj",
+      "meaning": "còn sống",
+      "ipaUk": "/əˈlaɪv/",
+      "ipaUs": "/əˈlaɪv/",
+      "example": "The plant is still alive.",
+      "exampleTranslation": "Cây vẫn còn sống."
+    },
+    {
+      "term": "ankle",
+      "partOfSpeech": "n",
+      "meaning": "mắt cá chân",
+      "ipaUk": "/ˈæŋkl/",
+      "ipaUs": "/ˈæŋkl/",
+      "example": "He twisted his ankle while playing football.",
+      "exampleTranslation": "Anh ấy bị trẹo mắt cá chân khi chơi bóng đá."
+    },
+    {
+      "term": "blood",
+      "partOfSpeech": "n",
+      "meaning": "máu",
+      "ipaUk": "/blʌd/",
+      "ipaUs": "/blʌd/",
+      "example": "The nurse took a sample of my blood.",
+      "exampleTranslation": "Y tá đã lấy một mẫu máu của tôi."
+    },
+    {
+      "term": "bone",
+      "partOfSpeech": "n",
+      "meaning": "xương",
+      "ipaUk": "/bəʊn/",
+      "ipaUs": "/boʊn/",
+      "example": "He broke a bone in his leg.",
+      "exampleTranslation": "Anh ấy bị gãy một cái xương ở chân."
+    },
+    {
+      "term": "brain",
+      "partOfSpeech": "n",
+      "meaning": "não",
+      "ipaUk": "/breɪn/",
+      "ipaUs": "/breɪn/",
+      "example": "The human brain is very complex.",
+      "exampleTranslation": "Não người rất phức tạp."
+    },
+    {
+      "term": "care",
+      "partOfSpeech": "n",
+      "meaning": "sự chăm sóc",
+      "ipaUk": "/keə(r)/",
+      "ipaUs": "/ker/",
+      "example": "She takes care of her younger brother.",
+      "exampleTranslation": "Cô ấy chăm sóc em trai mình."
+    },
+    {
+      "term": "cigarette",
+      "partOfSpeech": "n",
+      "meaning": "điếu thuốc lá",
+      "ipaUk": "/ˌsɪɡəˈret/",
+      "ipaUs": "/ˈsɪɡəret/",
+      "example": "He lit a cigarette outside the building.",
+      "exampleTranslation": "Anh ấy châm một điếu thuốc lá bên ngoài toà nhà."
+    },
+    {
+      "term": "dead",
+      "partOfSpeech": "adj",
+      "meaning": "chết",
+      "ipaUk": "/ded/",
+      "ipaUs": "/ded/",
+      "example": "The plant is dead because it had no water.",
+      "exampleTranslation": "Cái cây đã chết vì không có nước."
+    },
+    {
+      "term": "death",
+      "partOfSpeech": "n",
+      "meaning": "cái chết",
+      "ipaUk": "/deθ/",
+      "ipaUs": "/deθ/",
+      "example": "The death of his pet made him very sad.",
+      "exampleTranslation": "Cái chết của thú cưng khiến cậu ấy rất buồn."
+    },
+    {
+      "term": "dentist",
+      "partOfSpeech": "n",
+      "meaning": "nha sĩ",
+      "ipaUk": "/ˈdentɪst/",
+      "ipaUs": "/ˈdentɪst/",
+      "example": "I have an appointment with the dentist tomorrow.",
+      "exampleTranslation": "Ngày mai tôi có hẹn với nha sĩ."
+    },
+    {
+      "term": "disease",
+      "partOfSpeech": "n",
+      "meaning": "bệnh",
+      "ipaUk": "/dɪˈziːz/",
+      "ipaUs": "/dɪˈziːz/",
+      "example": "She has a serious disease.",
+      "exampleTranslation": "Cô ấy mắc một căn bệnh nghiêm trọng."
+    },
+    {
+      "term": "drug",
+      "partOfSpeech": "n",
+      "meaning": "ma tuý",
+      "ipaUk": "/drʌɡ/",
+      "ipaUs": "/drʌɡ/",
+      "example": "He was arrested for selling drugs.",
+      "exampleTranslation": "Anh ta bị bắt vì bán ma tuý."
+    },
+    {
+      "term": "finger",
+      "partOfSpeech": "n",
+      "meaning": "ngón tay",
+      "ipaUk": "/ˈfɪŋɡə(r)/",
+      "ipaUs": "/ˈfɪŋɡər/",
+      "example": "She has a ring on her finger.",
+      "exampleTranslation": "Cô ấy có một chiếc nhẫn trên ngón tay."
+    },
+    {
+      "term": "flu",
+      "partOfSpeech": "n",
+      "meaning": "cúm",
+      "ipaUk": "/fluː/",
+      "ipaUs": "/fluː/",
+      "example": "I caught the flu last winter.",
+      "exampleTranslation": "Tôi đã bị cúm mùa đông năm ngoái."
+    },
+    {
+      "term": "headache",
+      "partOfSpeech": "n",
+      "meaning": "cơn đau đầu",
+      "ipaUk": "/ˈhedeɪk/",
+      "ipaUs": "/ˈhedeɪk/",
+      "example": "I have a bad headache.",
+      "exampleTranslation": "Tôi bị đau đầu dữ dội."
+    },
+    {
+      "term": "heart",
+      "partOfSpeech": "n",
+      "meaning": "trái tim",
+      "ipaUk": "/hɑːt/",
+      "ipaUs": "/hɑːrt/",
+      "example": "My heart beats fast when I run.",
+      "exampleTranslation": "Tim tôi đập nhanh khi tôi chạy."
+    },
+    {
+      "term": "hurt",
+      "partOfSpeech": "v",
+      "meaning": "làm đau",
+      "ipaUk": "/hɜːt/",
+      "ipaUs": "/hɜːrt/",
+      "example": "I hurt my leg playing football.",
+      "exampleTranslation": "Tôi bị đau chân khi chơi bóng đá."
+    },
+    {
+      "term": "ill",
+      "partOfSpeech": "adj",
+      "meaning": "ốm, bệnh",
+      "ipaUk": "/ɪl/",
+      "ipaUs": "/ɪl/",
+      "example": "She is ill and cannot come to work.",
+      "exampleTranslation": "Cô ấy bị ốm và không thể đi làm."
+    },
+    {
+      "term": "illness",
+      "partOfSpeech": "n",
+      "meaning": "bệnh tật",
+      "ipaUk": "/ˈɪlnəs/",
+      "ipaUs": "/ˈɪlnəs/",
+      "example": "She missed school due to a sudden illness.",
+      "exampleTranslation": "Cô ấy nghỉ học vì bị ốm đột ngột."
+    },
+    {
+      "term": "injury",
+      "partOfSpeech": "n",
+      "meaning": "vết thương",
+      "ipaUk": "/ˈɪndʒəri/",
+      "ipaUs": "/ˈɪndʒəri/",
+      "example": "She had a serious injury on her leg.",
+      "exampleTranslation": "Cô ấy có một vết thương nghiêm trọng ở chân."
+    },
+    {
+      "term": "knee",
+      "partOfSpeech": "n",
+      "meaning": "đầu gối",
+      "ipaUk": "/niː/",
+      "ipaUs": "/niː/",
+      "example": "He fell and hurt his knee.",
+      "exampleTranslation": "Anh ấy bị ngã và đau đầu gối."
+    },
+    {
+      "term": "medicine",
+      "partOfSpeech": "n",
+      "meaning": "thuốc",
+      "ipaUk": "/ˈmedsn/",
+      "ipaUs": "/ˈmedɪsn/",
+      "example": "Take this medicine three times a day.",
+      "exampleTranslation": "Uống thuốc này ba lần một ngày."
+    },
+    {
+      "term": "neck",
+      "partOfSpeech": "n",
+      "meaning": "cổ",
+      "ipaUk": "/nek/",
+      "ipaUs": "/nek/",
+      "example": "She wears a scarf around her neck.",
+      "exampleTranslation": "Cô ấy quàng khăn quanh cổ."
+    },
+    {
+      "term": "pain",
+      "partOfSpeech": "n",
+      "meaning": "đau",
+      "ipaUk": "/peɪn/",
+      "ipaUs": "/peɪn/",
+      "example": "He felt a sharp pain in his leg.",
+      "exampleTranslation": "Anh ấy cảm thấy một cơn đau nhói ở chân."
+    },
+    {
+      "term": "patient",
+      "partOfSpeech": "n",
+      "meaning": "bệnh nhân",
+      "ipaUk": "/ˈpeɪʃnt/",
+      "ipaUs": "/ˈpeɪʃnt/",
+      "example": "The patient is waiting for the doctor.",
+      "exampleTranslation": "Bệnh nhân đang đợi bác sĩ."
+    },
+    {
+      "term": "shoulder",
+      "partOfSpeech": "n",
+      "meaning": "vai",
+      "ipaUk": "/ˈʃəʊldə(r)/",
+      "ipaUs": "/ˈʃoʊldər/",
+      "example": "He carried the bag on his shoulder.",
+      "exampleTranslation": "Anh ấy vác cái túi trên vai."
+    },
+    {
+      "term": "skin",
+      "partOfSpeech": "n",
+      "meaning": "da",
+      "ipaUk": "/skɪn/",
+      "ipaUs": "/skɪn/",
+      "example": "She has very fair skin that burns easily in the sun.",
+      "exampleTranslation": "Cô ấy có làn da rất trắng, dễ bị cháy nắng."
+    },
+    {
+      "term": "smell",
+      "partOfSpeech": "n",
+      "meaning": "mùi",
+      "ipaUk": "/smel/",
+      "ipaUs": "/smel/",
+      "example": "The smell of fresh bread is wonderful.",
+      "exampleTranslation": "Mùi bánh mì mới nướng thật tuyệt."
+    },
+    {
+      "term": "smoking",
+      "partOfSpeech": "n",
+      "meaning": "hút thuốc",
+      "ipaUk": "/ˈsməʊkɪŋ/",
+      "ipaUs": "/ˈsmoʊkɪŋ/",
+      "example": "Smoking is not allowed in this building.",
+      "exampleTranslation": "Hút thuốc không được phép trong toà nhà này."
+    },
+    {
+      "term": "stomach",
+      "partOfSpeech": "n",
+      "meaning": "dạ dày",
+      "ipaUk": "/ˈstʌmək/",
+      "ipaUs": "/ˈstʌmək/",
+      "example": "My stomach hurts after eating too much.",
+      "exampleTranslation": "Dạ dày tôi đau sau khi ăn quá nhiều."
+    },
+    {
+      "term": "virus",
+      "partOfSpeech": "n",
+      "meaning": "vi-rút",
+      "ipaUk": "/ˈvaɪrəs/",
+      "ipaUs": "/ˈvaɪrəs/",
+      "example": "A virus can make you sick.",
+      "exampleTranslation": "Vi-rút có thể khiến bạn bị bệnh."
+    },
+    {
+      "term": "weak",
+      "partOfSpeech": "adj",
+      "meaning": "yếu",
+      "ipaUk": "/wiːk/",
+      "ipaUs": "/wiːk/",
+      "example": "He is too weak to lift the box.",
+      "exampleTranslation": "Anh ấy quá yếu để nhấc cái hộp lên."
+    },
+    {
+      "term": "regular exercise",
+      "partOfSpeech": "phrase",
+      "meaning": "vận động thường xuyên",
+      "ipaUk": "/ˈreɡjələ(r) ˈeksəsaɪz/",
+      "ipaUs": "/ˈreɡjələr ˈeksərsaɪz/",
+      "example": "Her doctor prescribed regular exercise for her blood pressure.",
+      "exampleTranslation": "Bác sĩ kê cho cô ấy việc vận động thường xuyên để điều trị huyết áp."
+    }
+  ]
+}
