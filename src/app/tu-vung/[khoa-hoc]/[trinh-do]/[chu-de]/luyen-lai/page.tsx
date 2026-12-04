@@ -7,6 +7,7 @@ import { bandPath } from "@/app/tu-vung-labels";
 import { deckAt } from "@/app/tu-vung/deck-at";
 import { PageSkeleton } from "@/components/loading";
 import { lessonMode } from "@/lib/lesson";
+import { FreshOnVisit } from "@/components/fresh-on-visit";
 import { PracticeView } from "./practice-view";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]/luyen-lai">;
@@ -48,14 +49,16 @@ async function Practice({
   if (!words) notFound();
 
   return (
-    <PracticeView
-      key={mode}
-      mode={mode}
-      deckName={deck.topic.name}
-      backHref={bandPath(deck.course.slug, deck.level)}
-      words={words}
-      pool={deck.words}
-      accent={learner.accent}
-    />
+    <FreshOnVisit>
+      <PracticeView
+        key={mode}
+        mode={mode}
+        deckName={deck.topic.name}
+        backHref={bandPath(deck.course.slug, deck.level)}
+        words={words}
+        pool={deck.words}
+        accent={learner.accent}
+      />
+    </FreshOnVisit>
   );
 }
