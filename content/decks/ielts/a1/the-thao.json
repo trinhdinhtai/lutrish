@@ -1,0 +1,188 @@
+{
+  "slug": "ielts-a1-the-thao",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "the-thao",
+  "words": [
+    {
+      "term": "relax",
+      "partOfSpeech": "v",
+      "meaning": "thư giãn",
+      "ipaUk": "/rɪˈlæks/",
+      "ipaUs": "/rɪˈlæks/",
+      "example": "I like to relax with a good book.",
+      "exampleTranslation": "Tôi thích thư giãn với một cuốn sách hay."
+    },
+    {
+      "term": "ball",
+      "partOfSpeech": "n",
+      "meaning": "quả bóng",
+      "ipaUk": "/bɔːl/",
+      "ipaUs": "/bɔːl/",
+      "example": "The children played with a ball.",
+      "exampleTranslation": "Lũ trẻ chơi với một quả bóng."
+    },
+    {
+      "term": "cinema",
+      "partOfSpeech": "n",
+      "meaning": "rạp chiếu phim",
+      "ipaUk": "/ˈsɪnəmə/",
+      "ipaUs": "/ˈsɪnəmə/",
+      "example": "Let's go to the cinema tonight.",
+      "exampleTranslation": "Tối nay chúng ta hãy đi rạp chiếu phim."
+    },
+    {
+      "term": "club",
+      "partOfSpeech": "n",
+      "meaning": "câu lạc bộ",
+      "ipaUk": "/klʌb/",
+      "ipaUs": "/klʌb/",
+      "example": "He joined a sports club at school.",
+      "exampleTranslation": "Anh ấy đã tham gia một câu lạc bộ thể thao ở trường."
+    },
+    {
+      "term": "football",
+      "partOfSpeech": "n",
+      "meaning": "bóng đá",
+      "ipaUk": "/ˈfʊtbɔːl/",
+      "ipaUs": "/ˈfʊtbɔːl/",
+      "example": "We play football every Saturday.",
+      "exampleTranslation": "Chúng tôi chơi bóng đá mỗi thứ Bảy."
+    },
+    {
+      "term": "fun",
+      "partOfSpeech": "n",
+      "meaning": "niềm vui",
+      "ipaUk": "/fʌn/",
+      "ipaUs": "/fʌn/",
+      "example": "We had a lot of fun at the beach.",
+      "exampleTranslation": "Chúng tôi đã có rất nhiều niềm vui ở bãi biển."
+    },
+    {
+      "term": "game",
+      "partOfSpeech": "n",
+      "meaning": "trò chơi",
+      "ipaUk": "/ɡeɪm/",
+      "ipaUs": "/ɡeɪm/",
+      "example": "The children are playing a game in the garden.",
+      "exampleTranslation": "Bọn trẻ đang chơi một trò chơi trong vườn."
+    },
+    {
+      "term": "hobby",
+      "partOfSpeech": "n",
+      "meaning": "sở thích",
+      "ipaUk": "/ˈhɒbi/",
+      "ipaUs": "/ˈhɑːbi/",
+      "example": "My hobby is reading books.",
+      "exampleTranslation": "Sở thích của tôi là đọc sách."
+    },
+    {
+      "term": "match",
+      "partOfSpeech": "n",
+      "meaning": "trận đấu",
+      "ipaUk": "/mætʃ/",
+      "ipaUs": "/mætʃ/",
+      "example": "We watched a football match on TV.",
+      "exampleTranslation": "Chúng tôi đã xem một trận đấu bóng đá trên TV."
+    },
+    {
+      "term": "party",
+      "partOfSpeech": "n",
+      "meaning": "bữa tiệc, buổi liên hoan",
+      "ipaUk": "/ˈpɑːti/",
+      "ipaUs": "/ˈpɑːrti/",
+      "example": "We had a party for her birthday.",
+      "exampleTranslation": "Chúng tôi đã tổ chức một bữa tiệc cho sinh nhật cô ấy."
+    },
+    {
+      "term": "play",
+      "partOfSpeech": "v",
+      "meaning": "chơi",
+      "ipaUk": "/pleɪ/",
+      "ipaUs": "/pleɪ/",
+      "example": "The children play in the park every afternoon.",
+      "exampleTranslation": "Bọn trẻ chơi trong công viên mỗi buổi chiều."
+    },
+    {
+      "term": "player",
+      "partOfSpeech": "n",
+      "meaning": "người chơi",
+      "ipaUk": "/ˈpleɪə(r)/",
+      "ipaUs": "/ˈpleɪər/",
+      "example": "He is a good football player.",
+      "exampleTranslation": "Anh ấy là một cầu thủ bóng đá giỏi."
+    },
+    {
+      "term": "pool",
+      "partOfSpeech": "n",
+      "meaning": "hồ bơi",
+      "ipaUk": "/puːl/",
+      "ipaUs": "/puːl/",
+      "example": "We went swimming in the pool.",
+      "exampleTranslation": "Chúng tôi đã đi bơi trong hồ bơi."
+    },
+    {
+      "term": "run",
+      "partOfSpeech": "v",
+      "meaning": "chạy",
+      "ipaUk": "/rʌn/",
+      "ipaUs": "/rʌn/",
+      "example": "I run in the park every day.",
+      "exampleTranslation": "Tôi chạy trong công viên mỗi ngày."
+    },
+    {
+      "term": "sport",
+      "partOfSpeech": "n",
+      "meaning": "thể thao",
+      "ipaUk": "/spɔːt/",
+      "ipaUs": "/spɔːrt/",
+      "example": "I like to play sport with my friends.",
+      "exampleTranslation": "Tôi thích chơi thể thao với bạn bè."
+    },
+    {
+      "term": "swim",
+      "partOfSpeech": "v",
+      "meaning": "bơi",
+      "ipaUk": "/swɪm/",
+      "ipaUs": "/swɪm/",
+      "example": "She swims in the pool every morning.",
+      "exampleTranslation": "Cô ấy bơi trong hồ bơi mỗi sáng."
+    },
+    {
+      "term": "swimming",
+      "partOfSpeech": "n",
+      "meaning": "môn bơi lội",
+      "ipaUk": "/ˈswɪmɪŋ/",
+      "ipaUs": "/ˈswɪmɪŋ/",
+      "example": "Swimming is my favourite sport.",
+      "exampleTranslation": "Bơi lội là môn thể thao yêu thích của tôi."
+    },
+    {
+      "term": "tennis",
+      "partOfSpeech": "n",
+      "meaning": "quần vợt",
+      "ipaUk": "/ˈtenɪs/",
+      "ipaUs": "/ˈtenɪs/",
+      "example": "I play tennis every weekend.",
+      "exampleTranslation": "Tôi chơi quần vợt mỗi cuối tuần."
+    },
+    {
+      "term": "watch",
+      "partOfSpeech": "v",
+      "meaning": "xem, theo dõi",
+      "ipaUk": "/wɒtʃ/",
+      "ipaUs": "/wɑːtʃ/",
+      "example": "We watch TV in the evening.",
+      "exampleTranslation": "Chúng tôi xem TV vào buổi tối."
+    },
+    {
+      "term": "win",
+      "partOfSpeech": "v",
+      "meaning": "thắng, chiến thắng",
+      "ipaUk": "/wɪn/",
+      "ipaUs": "/wɪn/",
+      "example": "Our team won the game.",
+      "exampleTranslation": "Đội của chúng tôi đã thắng trận đấu."
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "slug": "ielts-a1-thoi-gian",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "thoi-gian",
+  "words": [
+    {
+      "term": "period",
+      "partOfSpeech": "n",
+      "meaning": "khoảng thời gian",
+      "ipaUk": "/ˈpɪəriəd/",
+      "ipaUs": "/ˈpɪriəd/",
+      "example": "He lived in Paris for a short period.",
+      "exampleTranslation": "Anh ấy sống ở Paris trong một khoảng thời gian ngắn."
+    },
+    {
+      "term": "final",
+      "partOfSpeech": "adj",
+      "meaning": "cuối cùng",
+      "ipaUk": "/ˈfaɪnl/",
+      "ipaUs": "/ˈfaɪnl/",
+      "example": "I have a final exam tomorrow.",
+      "exampleTranslation": "Tôi có một kỳ thi cuối kỳ vào ngày mai."
+    },
+    {
+      "term": "afternoon",
+      "partOfSpeech": "n",
+      "meaning": "buổi chiều",
+      "ipaUk": "/ˌɑːftəˈnuːn/",
+      "ipaUs": "/ˌæftərˈnuːn/",
+      "example": "I have a meeting this afternoon.",
+      "exampleTranslation": "Tôi có một cuộc họp vào chiều nay."
+    },
+    {
+      "term": "again",
+      "partOfSpeech": "adv",
+      "meaning": "lại, một lần nữa",
+      "ipaUk": "/əˈɡen/",
+      "ipaUs": "/əˈɡen/",
+      "example": "Can you say that again, please?",
+      "exampleTranslation": "Bạn có thể nói lại điều đó được không?"
+    },
+    {
+      "term": "ago",
+      "partOfSpeech": "adv",
+      "meaning": "trước đây",
+      "ipaUk": "/əˈɡəʊ/",
+      "ipaUs": "/əˈɡoʊ/",
+      "example": "I saw her two days ago.",
+      "exampleTranslation": "Tôi đã gặp cô ấy hai ngày trước."
+    },
+    {
+      "term": "always",
+      "partOfSpeech": "adv",
+      "meaning": "luôn luôn",
+      "ipaUk": "/ˈɔːlweɪz/",
+      "ipaUs": "/ˈɔːlweɪz/",
+      "example": "She always eats breakfast.",
+      "exampleTranslation": "Cô ấy luôn luôn ăn sáng."
+    },
+    {
+      "term": "april",
+      "partOfSpeech": "n",
+      "meaning": "tháng tư",
+      "ipaUk": "/ˈeɪprəl/",
+      "ipaUs": "/ˈeɪprəl/",
+      "example": "My birthday is in April.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng tư."
+    },
+    {
+      "term": "august",
+      "partOfSpeech": "n",
+      "meaning": "tháng tám",
+      "ipaUk": "/ˈɔːɡəst/",
+      "ipaUs": "/ˈɔːɡəst/",
+      "example": "We usually go on holiday in August.",
+      "exampleTranslation": "Chúng tôi thường đi nghỉ vào tháng tám."
+    },
+    {
+      "term": "away",
+      "partOfSpeech": "adv",
+      "meaning": "xa, đi khỏi",
+      "ipaUk": "/əˈweɪ/",
+      "ipaUs": "/əˈweɪ/",
+      "example": "He walked away without saying goodbye.",
+      "exampleTranslation": "Anh ấy bỏ đi mà không nói lời tạm biệt."
+    },
+    {
+      "term": "back",
+      "partOfSpeech": "adv",
+      "meaning": "trở lại",
+      "ipaUk": "/bæk/",
+      "ipaUs": "/bæk/",
+      "example": "He went back to his hometown.",
+      "exampleTranslation": "Anh ấy trở về quê hương của mình."
+    },
+    {
+      "term": "beginning",
+      "partOfSpeech": "n",
+      "meaning": "phần đầu, lúc đầu",
+      "ipaUk": "/bɪˈɡɪnɪŋ/",
+      "ipaUs": "/bɪˈɡɪnɪŋ/",
+      "example": "The beginning of the story was very exciting.",
+      "exampleTranslation": "Phần đầu của câu chuyện rất thú vị."
+    },
+    {
+      "term": "big",
+      "partOfSpeech": "adj",
+      "meaning": "to lớn",
+      "ipaUk": "/bɪɡ/",
+      "ipaUs": "/bɪɡ/",
+      "example": "They live in a big house with a garden.",
+      "exampleTranslation": "Họ sống trong một ngôi nhà to lớn có vườn."
+    },
+    {
+      "term": "century",
+      "partOfSpeech": "n",
+      "meaning": "thế kỷ",
+      "ipaUk": "/ˈsentʃəri/",
+      "ipaUs": "/ˈsentʃəri/",
+      "example": "We live in the twenty-first century.",
+      "exampleTranslation": "Chúng ta đang sống ở thế kỷ hai mươi mốt."
+    },
+    {
+      "term": "date",
+      "partOfSpeech": "n",
+      "meaning": "ngày tháng",
+      "ipaUk": "/deɪt/",
+      "ipaUs": "/deɪt/",
+      "example": "What is the date today?",
+      "exampleTranslation": "Hôm nay là ngày mấy?"
+    },
+    {
+      "term": "day",
+      "partOfSpeech": "n",
+      "meaning": "ngày",
+      "ipaUk": "/deɪ/",
+      "ipaUs": "/deɪ/",
+      "example": "There are seven days in a week.",
+      "exampleTranslation": "Có bảy ngày trong một tuần."
+    },
+    {
+      "term": "december",
+      "partOfSpeech": "n",
+      "meaning": "tháng Mười Hai",
+      "ipaUk": "/dɪˈsembə(r)/",
+      "ipaUs": "/dɪˈsembər/",
+      "example": "My birthday is in December.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng Mười Hai."
+    },
+    {
+      "term": "down",
+      "partOfSpeech": "adv",
+      "meaning": "xuống",
+      "ipaUk": "/daʊn/",
+      "ipaUs": "/daʊn/",
+      "example": "Please sit down.",
+      "exampleTranslation": "Làm ơn ngồi xuống."
+    },
+    {
+      "term": "early",
+      "partOfSpeech": "adj",
+      "meaning": "sớm",
+      "ipaUk": "/ˈɜːli/",
+      "ipaUs": "/ˈɜːrli/",
+      "example": "We caught the early train.",
+      "exampleTranslation": "Chúng tôi bắt chuyến tàu sớm."
+    },
+    {
+      "term": "end",
+      "partOfSpeech": "n",
+      "meaning": "kết thúc, điểm cuối",
+      "ipaUk": "/end/",
+      "ipaUs": "/end/",
+      "example": "I'm going on holiday at the end of the month.",
+      "exampleTranslation": "Tôi sẽ đi nghỉ vào cuối tháng."
+    },
+    {
+      "term": "evening",
+      "partOfSpeech": "n",
+      "meaning": "buổi tối",
+      "ipaUk": "/ˈiːvnɪŋ/",
+      "ipaUs": "/ˈiːvnɪŋ/",
+      "example": "I like to read a book in the evening.",
+      "exampleTranslation": "Tôi thích đọc sách vào buổi tối."
+    },
+    {
+      "term": "ever",
+      "partOfSpeech": "adv",
+      "meaning": "từng, bao giờ",
+      "ipaUk": "/ˈevə(r)/",
+      "ipaUs": "/ˈevər/",
+      "example": "Have you ever been to Paris?",
+      "exampleTranslation": "Bạn đã từng đến Paris chưa?"
+    },
+    {
+      "term": "far",
+      "partOfSpeech": "adv",
+      "meaning": "xa",
+      "ipaUk": "/fɑː(r)/",
+      "ipaUs": "/fɑːr/",
+      "example": "The school is far from my house.",
+      "exampleTranslation": "Trường học cách xa nhà tôi."
+    },
+    {
+      "term": "february",
+      "partOfSpeech": "n",
+      "meaning": "tháng hai",
+      "ipaUk": "/ˈfebruəri/",
+      "ipaUs": "/ˈfebrueri/",
+      "example": "My birthday is in February.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng hai."
+    },
+    {
+      "term": "form",
+      "partOfSpeech": "n",
+      "meaning": "hình dạng",
+      "ipaUk": "/fɔːm/",
+      "ipaUs": "/fɔːrm/",
+      "example": "The form of the building is very modern.",
+      "exampleTranslation": "Hình dạng của toà nhà rất hiện đại."
+    },
+    {
+      "term": "friday",
+      "partOfSpeech": "n",
+      "meaning": "thứ Sáu",
+      "ipaUk": "/ˈfraɪdeɪ/",
+      "ipaUs": "/ˈfraɪdeɪ/",
+      "example": "We have a meeting on Friday morning.",
+      "exampleTranslation": "Chúng tôi có một cuộc họp vào sáng thứ Sáu."
+    },
+    {
+      "term": "front",
+      "partOfSpeech": "n",
+      "meaning": "mặt trước",
+      "ipaUk": "/frʌnt/",
+      "ipaUs": "/frʌnt/",
+      "example": "The front of the house is painted white.",
+      "exampleTranslation": "Mặt trước của ngôi nhà được sơn màu trắng."
+    },
+    {
+      "term": "future",
+      "partOfSpeech": "n",
+      "meaning": "tương lai",
+      "ipaUk": "/ˈfjuːtʃə(r)/",
+      "ipaUs": "/ˈfjuːtʃər/",
+      "example": "In the future, I want to be a doctor.",
+      "exampleTranslation": "Trong tương lai, tôi muốn trở thành bác sĩ."
+    },
+    {
+      "term": "half",
+      "partOfSpeech": "n",
+      "meaning": "một nửa",
+      "ipaUk": "/hɑːf/",
+      "ipaUs": "/hæf/",
+      "example": "I ate half of the cake.",
+      "exampleTranslation": "Tôi đã ăn một nửa cái bánh."
+    },
+    {
+      "term": "here",
+      "partOfSpeech": "adv",
+      "meaning": "ở đây",
+      "ipaUk": "/hɪə(r)/",
+      "ipaUs": "/hɪr/",
+      "example": "Please come here.",
+      "exampleTranslation": "Làm ơn đến đây."
+    },
+    {
+      "term": "high",
+      "partOfSpeech": "adj",
+      "meaning": "cao",
+      "ipaUk": "/haɪ/",
+      "ipaUs": "/haɪ/",
+      "example": "The mountain is very high.",
+      "exampleTranslation": "Ngọn núi rất cao."
+    },
+    {
+      "term": "hour",
+      "partOfSpeech": "n",
+      "meaning": "giờ",
+      "ipaUk": "/ˈaʊə(r)/",
+      "ipaUs": "/ˈaʊər/",
+      "example": "I will be back in an hour.",
+      "exampleTranslation": "Tôi sẽ trở lại trong một giờ."
+    },
+    {
+      "term": "january",
+      "partOfSpeech": "n",
+      "meaning": "tháng Một",
+      "ipaUk": "/ˈdʒænjuəri/",
+      "ipaUs": "/ˈdʒænjueri/",
+      "example": "My birthday is in January.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng Một."
+    },
+    {
+      "term": "july",
+      "partOfSpeech": "n",
+      "meaning": "tháng Bảy",
+      "ipaUk": "/dʒuˈlaɪ/",
+      "ipaUs": "/dʒuˈlaɪ/",
+      "example": "My birthday is in July.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng Bảy."
+    },
+    {
+      "term": "june",
+      "partOfSpeech": "n",
+      "meaning": "tháng Sáu",
+      "ipaUk": "/dʒuːn/",
+      "ipaUs": "/dʒuːn/",
+      "example": "School ends in June.",
+      "exampleTranslation": "Trường học kết thúc vào tháng Sáu."
+    },
+    {
+      "term": "kilometre",
+      "partOfSpeech": "n",
+      "meaning": "ki-lô-mét",
+      "ipaUk": "/kɪˈlɒmɪtə(r)/",
+      "ipaUs": "/kɪˈlɑːmɪtər/",
+      "example": "The school is one kilometre away.",
+      "exampleTranslation": "Trường học cách đó một ki-lô-mét."
+    },
+    {
+      "term": "large",
+      "partOfSpeech": "adj",
+      "meaning": "lớn",
+      "ipaUk": "/lɑːdʒ/",
+      "ipaUs": "/lɑːrdʒ/",
+      "example": "They have a large house with a garden.",
+      "exampleTranslation": "Họ có một ngôi nhà lớn với một khu vườn."
+    },
+    {
+      "term": "late",
+      "partOfSpeech": "adj",
+      "meaning": "muộn",
+      "ipaUk": "/leɪt/",
+      "ipaUs": "/leɪt/",
+      "example": "I am sorry I am late for the meeting.",
+      "exampleTranslation": "Tôi xin lỗi vì tôi đến muộn cuộc họp."
+    },
+    {
+      "term": "later",
+      "partOfSpeech": "adv",
+      "meaning": "sau này",
+      "ipaUk": "/ˈleɪtə(r)/",
+      "ipaUs": "/ˈleɪtər/",
+      "example": "I will call you later.",
+      "exampleTranslation": "Tôi sẽ gọi cho bạn sau."
+    },
+    {
+      "term": "left",
+      "partOfSpeech": "adj",
+      "meaning": "bên trái",
+      "ipaUk": "/left/",
+      "ipaUs": "/left/",
+      "example": "She writes with her left hand.",
+      "exampleTranslation": "Cô ấy viết bằng tay trái."
+    },
+    {
+      "term": "line",
+      "partOfSpeech": "n",
+      "meaning": "đường kẻ, đường thẳng",
+      "ipaUk": "/laɪn/",
+      "ipaUs": "/laɪn/",
+      "example": "Draw a straight line on the paper.",
+      "exampleTranslation": "Hãy vẽ một đường thẳng trên giấy."
+    },
+    {
+      "term": "little",
+      "partOfSpeech": "adj",
+      "meaning": "nhỏ",
+      "ipaUk": "/ˈlɪtl/",
+      "ipaUs": "/ˈlɪtl/",
+      "example": "She has a little dog.",
+      "exampleTranslation": "Cô ấy có một con chó nhỏ."
+    },
+    {
+      "term": "long",
+      "partOfSpeech": "adj",
+      "meaning": "dài",
+      "ipaUk": "/lɒŋ/",
+      "ipaUs": "/lɔːŋ/",
+      "example": "The river is very long.",
+      "exampleTranslation": "Con sông rất dài."
+    },
+    {
+      "term": "march",
+      "partOfSpeech": "n",
+      "meaning": "tháng Ba",
+      "ipaUk": "/mɑːtʃ/",
+      "ipaUs": "/mɑːrtʃ/",
+      "example": "Spring begins in March.",
+      "exampleTranslation": "Mùa xuân bắt đầu vào tháng Ba."
+    },
+    {
+      "term": "metre",
+      "partOfSpeech": "n",
+      "meaning": "mét",
+      "ipaUk": "/ˈmiːtə(r)/",
+      "ipaUs": "/ˈmiːtər/",
+      "example": "The table is one metre long.",
+      "exampleTranslation": "Cái bàn dài một mét."
+    },
+    {
+      "term": "midnight",
+      "partOfSpeech": "n",
+      "meaning": "nửa đêm",
+      "ipaUk": "/ˈmɪdnaɪt/",
+      "ipaUs": "/ˈmɪdnaɪt/",
+      "example": "We stayed up until midnight.",
+      "exampleTranslation": "Chúng tôi thức đến nửa đêm."
+    },
+    {
+      "term": "mile",
+      "partOfSpeech": "n",
+      "meaning": "dặm",
+      "ipaUk": "/maɪl/",
+      "ipaUs": "/maɪl/",
+      "example": "The school is two miles away.",
+      "exampleTranslation": "Trường cách đây hai dặm."
+    },
+    {
+      "term": "minute",
+      "partOfSpeech": "n",
+      "meaning": "phút",
+      "ipaUk": "/ˈmɪnɪt/",
+      "ipaUs": "/ˈmɪnɪt/",
+      "example": "I'll be ready in a minute.",
+      "exampleTranslation": "Tôi sẽ sẵn sàng trong một phút nữa."
+    },
+    {
+      "term": "moment",
+      "partOfSpeech": "n",
+      "meaning": "khoảnh khắc",
+      "ipaUk": "/ˈməʊmənt/",
+      "ipaUs": "/ˈmoʊmənt/",
+      "example": "Wait a moment, please.",
+      "exampleTranslation": "Làm ơn đợi một chút."
+    },
+    {
+      "term": "monday",
+      "partOfSpeech": "n",
+      "meaning": "thứ Hai",
+      "ipaUk": "/ˈmʌndeɪ/",
+      "ipaUs": "/ˈmʌndeɪ/",
+      "example": "I have a meeting on Monday morning.",
+      "exampleTranslation": "Tôi có một cuộc họp vào sáng thứ Hai."
+    },
+    {
+      "term": "month",
+      "partOfSpeech": "n",
+      "meaning": "tháng",
+      "ipaUk": "/mʌnθ/",
+      "ipaUs": "/mʌnθ/",
+      "example": "January is the first month of the year.",
+      "exampleTranslation": "Tháng Một là tháng đầu tiên của năm."
+    },
+    {
+      "term": "morning",
+      "partOfSpeech": "n",
+      "meaning": "buổi sáng",
+      "ipaUk": "/ˈmɔːnɪŋ/",
+      "ipaUs": "/ˈmɔːrnɪŋ/",
+      "example": "I like to go jogging in the morning.",
+      "exampleTranslation": "Tôi thích chạy bộ vào buổi sáng."
+    },
+    {
+      "term": "never",
+      "partOfSpeech": "adv",
+      "meaning": "không bao giờ",
+      "ipaUk": "/ˈnevə(r)/",
+      "ipaUs": "/ˈnevər/",
+      "example": "I have never been to Japan.",
+      "exampleTranslation": "Tôi chưa bao giờ đến Nhật Bản."
+    },
+    {
+      "term": "next",
+      "partOfSpeech": "adj",
+      "meaning": "tiếp theo",
+      "ipaUk": "/nekst/",
+      "ipaUs": "/nekst/",
+      "example": "The next bus will arrive in five minutes.",
+      "exampleTranslation": "Xe buýt tiếp theo sẽ đến trong năm phút."
+    },
+    {
+      "term": "next to",
+      "partOfSpeech": "prep",
+      "meaning": "bên cạnh",
+      "ipaUk": "/ˈnekst tə/",
+      "ipaUs": "/ˈnekst tə/",
+      "example": "The library is next to the park.",
+      "exampleTranslation": "Thư viện ở bên cạnh công viên."
+    },
+    {
+      "term": "night",
+      "partOfSpeech": "n",
+      "meaning": "đêm",
+      "ipaUk": "/naɪt/",
+      "ipaUs": "/naɪt/",
+      "example": "I sleep at night.",
+      "exampleTranslation": "Tôi ngủ vào ban đêm."
+    },
+    {
+      "term": "november",
+      "partOfSpeech": "n",
+      "meaning": "tháng Mười Một",
+      "ipaUk": "/nəʊˈvembə(r)/",
+      "ipaUs": "/noʊˈvembər/",
+      "example": "My birthday is in November.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng Mười Một."
+    },
+    {
+      "term": "now",
+      "partOfSpeech": "adv",
+      "meaning": "bây giờ, hiện tại",
+      "ipaUk": "/naʊ/",
+      "ipaUs": "/naʊ/",
+      "example": "I am busy now.",
+      "exampleTranslation": "Tôi đang bận bây giờ."
+    },
+    {
+      "term": "number",
+      "partOfSpeech": "n",
+      "meaning": "số, con số",
+      "ipaUk": "/ˈnʌmbə(r)/",
+      "ipaUs": "/ˈnʌmbər/",
+      "example": "Think of a number between one and ten.",
+      "exampleTranslation": "Hãy nghĩ ra một số từ một đến mười."
+    },
+    {
+      "term": "o'clock",
+      "partOfSpeech": "adv",
+      "meaning": "giờ",
+      "ipaUk": "/əˈklɒk/",
+      "ipaUs": "/əˈklɑːk/",
+      "example": "I wake up at seven o'clock.",
+      "exampleTranslation": "Tôi thức dậy lúc bảy giờ."
+    },
+    {
+      "term": "october",
+      "partOfSpeech": "n",
+      "meaning": "tháng Mười",
+      "ipaUk": "/ɒkˈtəʊbə(r)/",
+      "ipaUs": "/ɑːkˈtoʊbər/",
+      "example": "My birthday is in October.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng Mười."
+    },
+    {
+      "term": "often",
+      "partOfSpeech": "adv",
+      "meaning": "thường xuyên",
+      "ipaUk": "/ˈɒfn/",
+      "ipaUs": "/ˈɔːfn/",
+      "example": "I often go to the park.",
+      "exampleTranslation": "Tôi thường xuyên đi công viên."
+    },
+    {
+      "term": "once",
+      "partOfSpeech": "adv",
+      "meaning": "một lần",
+      "ipaUk": "/wʌns/",
+      "ipaUs": "/wʌns/",
+      "example": "I have been to Paris once.",
+      "exampleTranslation": "Tôi đã đến Paris một lần."
+    },
+    {
+      "term": "order",
+      "partOfSpeech": "n",
+      "meaning": "thứ tự",
+      "ipaUk": "/ˈɔːdə(r)/",
+      "ipaUs": "/ˈɔːrdər/",
+      "example": "Please put the books in order.",
+      "exampleTranslation": "Vui lòng sắp xếp sách theo thứ tự."
+    },
+    {
+      "term": "out",
+      "partOfSpeech": "adv",
+      "meaning": "ra ngoài",
+      "ipaUk": "/aʊt/",
+      "ipaUs": "/aʊt/",
+      "example": "She went out to buy some milk.",
+      "exampleTranslation": "Cô ấy ra ngoài để mua sữa."
+    },
+    {
+      "term": "outside",
+      "partOfSpeech": "adv",
+      "meaning": "bên ngoài",
+      "ipaUk": "/ˈaʊtsaɪd/",
+      "ipaUs": "/ˈaʊtsaɪd/",
+      "example": "The children are playing outside.",
+      "exampleTranslation": "Bọn trẻ đang chơi bên ngoài."
+    },
+    {
+      "term": "past",
+      "partOfSpeech": "adj",
+      "meaning": "đã qua, quá khứ",
+      "ipaUk": "/pɑːst/",
+      "ipaUs": "/pæst/",
+      "example": "The past year has been difficult for everyone.",
+      "exampleTranslation": "Năm vừa qua thật khó khăn với mọi người."
+    },
+    {
+      "term": "present",
+      "partOfSpeech": "adj",
+      "meaning": "hiện tại",
+      "ipaUk": "/ˈpreznt/",
+      "ipaUs": "/ˈpreznt/",
+      "example": "I live in the present moment.",
+      "exampleTranslation": "Tôi sống trong khoảnh khắc hiện tại."
+    },
+    {
+      "term": "quarter",
+      "partOfSpeech": "n",
+      "meaning": "một phần tư",
+      "ipaUk": "/ˈkwɔːtə(r)/",
+      "ipaUs": "/ˈkwɔːrtər/",
+      "example": "I ate a quarter of the pizza.",
+      "exampleTranslation": "Tôi đã ăn một phần tư chiếc bánh pizza."
+    },
+    {
+      "term": "right",
+      "partOfSpeech": "adj",
+      "meaning": "bên phải",
+      "ipaUk": "/raɪt/",
+      "ipaUs": "/raɪt/",
+      "example": "Raise your right hand.",
+      "exampleTranslation": "Hãy giơ tay phải lên."
+    },
+    {
+      "term": "saturday",
+      "partOfSpeech": "n",
+      "meaning": "thứ Bảy",
+      "ipaUk": "/ˈsætədeɪ/",
+      "ipaUs": "/ˈsætərdeɪ/",
+      "example": "We usually go shopping on Saturday.",
+      "exampleTranslation": "Chúng tôi thường đi mua sắm vào thứ Bảy."
+    },
+    {
+      "term": "september",
+      "partOfSpeech": "n",
+      "meaning": "tháng Chín",
+      "ipaUk": "/sepˈtembə(r)/",
+      "ipaUs": "/sepˈtembər/",
+      "example": "My birthday is in September.",
+      "exampleTranslation": "Sinh nhật của tôi vào tháng Chín."
+    },
+    {
+      "term": "short",
+      "partOfSpeech": "adj",
+      "meaning": "ngắn",
+      "ipaUk": "/ʃɔːt/",
+      "ipaUs": "/ʃɔːrt/",
+      "example": "She has short hair.",
+      "exampleTranslation": "Cô ấy có mái tóc ngắn."
+    },
+    {
+      "term": "small",
+      "partOfSpeech": "adj",
+      "meaning": "nhỏ",
+      "ipaUk": "/smɔːl/",
+      "ipaUs": "/smɔːl/",
+      "example": "The cat is small.",
+      "exampleTranslation": "Con mèo nhỏ."
+    },
+    {
+      "term": "sometimes",
+      "partOfSpeech": "adv",
+      "meaning": "thỉnh thoảng",
+      "ipaUk": "/ˈsʌmtaɪmz/",
+      "ipaUs": "/ˈsʌmtaɪmz/",
+      "example": "Sometimes I go to the park after school.",
+      "exampleTranslation": "Thỉnh thoảng tôi đến công viên sau giờ học."
+    },
+    {
+      "term": "soon",
+      "partOfSpeech": "adv",
+      "meaning": "sớm",
+      "ipaUk": "/suːn/",
+      "ipaUs": "/suːn/",
+      "example": "I will call you soon.",
+      "exampleTranslation": "Tôi sẽ gọi cho bạn sớm."
+    },
+    {
+      "term": "space",
+      "partOfSpeech": "n",
+      "meaning": "chỗ trống, không gian",
+      "ipaUk": "/speɪs/",
+      "ipaUs": "/speɪs/",
+      "example": "There is not enough space for a table.",
+      "exampleTranslation": "Không có đủ không gian cho một cái bàn."
+    },
+    {
+      "term": "still",
+      "partOfSpeech": "adv",
+      "meaning": "vẫn, vẫn còn",
+      "ipaUk": "/stɪl/",
+      "ipaUs": "/stɪl/",
+      "example": "I still live with my parents.",
+      "exampleTranslation": "Tôi vẫn sống với bố mẹ."
+    },
+    {
+      "term": "sunday",
+      "partOfSpeech": "n",
+      "meaning": "Chủ nhật",
+      "ipaUk": "/ˈsʌndeɪ/",
+      "ipaUs": "/ˈsʌndeɪ/",
+      "example": "We go to church on Sunday.",
+      "exampleTranslation": "Chúng tôi đi nhà thờ vào chủ nhật."
+    },
+    {
+      "term": "tall",
+      "partOfSpeech": "adj",
+      "meaning": "cao",
+      "ipaUk": "/tɔːl/",
+      "ipaUs": "/tɔːl/",
+      "example": "My brother is very tall.",
+      "exampleTranslation": "Anh trai tôi rất cao."
+    },
+    {
+      "term": "then",
+      "partOfSpeech": "adv",
+      "meaning": "lúc đó",
+      "ipaUk": "/ðen/",
+      "ipaUs": "/ðen/",
+      "example": "I was at school then.",
+      "exampleTranslation": "Lúc đó tôi đang ở trường."
+    },
+    {
+      "term": "there",
+      "partOfSpeech": "adv",
+      "meaning": "ở đó",
+      "ipaUk": "/ðeə(r)/",
+      "ipaUs": "/ðer/",
+      "example": "The book is over there.",
+      "exampleTranslation": "Cuốn sách ở đằng kia."
+    },
+    {
+      "term": "thursday",
+      "partOfSpeech": "n",
+      "meaning": "thứ Năm",
+      "ipaUk": "/ˈθɜːzdeɪ/",
+      "ipaUs": "/ˈθɜːrzdeɪ/",
+      "example": "We have a meeting on Thursday.",
+      "exampleTranslation": "Chúng tôi có một cuộc họp vào thứ Năm."
+    },
+    {
+      "term": "time",
+      "partOfSpeech": "n",
+      "meaning": "thời gian",
+      "ipaUk": "/taɪm/",
+      "ipaUs": "/taɪm/",
+      "example": "Time passes quickly when you're having fun.",
+      "exampleTranslation": "Thời gian trôi nhanh khi bạn đang vui."
+    },
+    {
+      "term": "today",
+      "partOfSpeech": "adv",
+      "meaning": "hôm nay",
+      "ipaUk": "/təˈdeɪ/",
+      "ipaUs": "/təˈdeɪ/",
+      "example": "I am going to school today.",
+      "exampleTranslation": "Hôm nay tôi đi học."
+    },
+    {
+      "term": "tomorrow",
+      "partOfSpeech": "adv",
+      "meaning": "ngày mai",
+      "ipaUk": "/təˈmɒrəʊ/",
+      "ipaUs": "/təˈmɑːroʊ/",
+      "example": "I will see you tomorrow.",
+      "exampleTranslation": "Tôi sẽ gặp bạn vào ngày mai."
+    },
+    {
+      "term": "tonight",
+      "partOfSpeech": "adv",
+      "meaning": "tối nay",
+      "ipaUk": "/təˈnaɪt/",
+      "ipaUs": "/təˈnaɪt/",
+      "example": "We are going to a party tonight.",
+      "exampleTranslation": "Tối nay chúng tôi sẽ đi dự tiệc."
+    },
+    {
+      "term": "tuesday",
+      "partOfSpeech": "n",
+      "meaning": "thứ Ba",
+      "ipaUk": "/ˈtjuːzdeɪ/",
+      "ipaUs": "/ˈtuːzdeɪ/",
+      "example": "We have a meeting on Tuesday.",
+      "exampleTranslation": "Chúng tôi có một cuộc họp vào thứ Ba."
+    },
+    {
+      "term": "twice",
+      "partOfSpeech": "adv",
+      "meaning": "hai lần",
+      "ipaUk": "/twaɪs/",
+      "ipaUs": "/twaɪs/",
+      "example": "I brush my teeth twice a day.",
+      "exampleTranslation": "Tôi đánh răng hai lần một ngày."
+    },
+    {
+      "term": "up",
+      "partOfSpeech": "adv",
+      "meaning": "lên trên",
+      "ipaUk": "/ʌp/",
+      "ipaUs": "/ʌp/",
+      "example": "The balloon floated up into the sky.",
+      "exampleTranslation": "Quả bóng bay lên trên bầu trời."
+    },
+    {
+      "term": "wednesday",
+      "partOfSpeech": "n",
+      "meaning": "thứ Tư",
+      "ipaUk": "/ˈwenzdeɪ/",
+      "ipaUs": "/ˈwenzdeɪ/",
+      "example": "We have a meeting on Wednesday.",
+      "exampleTranslation": "Chúng tôi có một cuộc họp vào thứ Tư."
+    },
+    {
+      "term": "week",
+      "partOfSpeech": "n",
+      "meaning": "tuần",
+      "ipaUk": "/wiːk/",
+      "ipaUs": "/wiːk/",
+      "example": "I go to the gym three times a week.",
+      "exampleTranslation": "Tôi đi tập gym ba lần một tuần."
+    },
+    {
+      "term": "weekend",
+      "partOfSpeech": "n",
+      "meaning": "cuối tuần",
+      "ipaUk": "/ˌwiːkˈend/",
+      "ipaUs": "/ˈwiːkend/",
+      "example": "We are going to the beach this weekend.",
+      "exampleTranslation": "Chúng tôi sẽ đi biển vào cuối tuần này."
+    },
+    {
+      "term": "west",
+      "partOfSpeech": "n",
+      "meaning": "phía tây",
+      "ipaUk": "/west/",
+      "ipaUs": "/west/",
+      "example": "The sun sets in the west.",
+      "exampleTranslation": "Mặt trời lặn ở hướng tây."
+    },
+    {
+      "term": "when",
+      "partOfSpeech": "adv",
+      "meaning": "khi nào",
+      "ipaUk": "/wen/",
+      "ipaUs": "/wen/",
+      "example": "When is your birthday?",
+      "exampleTranslation": "Sinh nhật của bạn khi nào?"
+    },
+    {
+      "term": "where",
+      "partOfSpeech": "adv",
+      "meaning": "ở đâu",
+      "ipaUk": "/weə(r)/",
+      "ipaUs": "/wer/",
+      "example": "Where do you live?",
+      "exampleTranslation": "Bạn sống ở đâu?"
+    },
+    {
+      "term": "year",
+      "partOfSpeech": "n",
+      "meaning": "năm",
+      "ipaUk": "/jɪə(r)/",
+      "ipaUs": "/jɪr/",
+      "example": "We moved to Manchester last year.",
+      "exampleTranslation": "Năm ngoái chúng tôi chuyển đến Manchester."
+    },
+    {
+      "term": "yesterday",
+      "partOfSpeech": "adv",
+      "meaning": "hôm qua",
+      "ipaUk": "/ˈjestədeɪ/",
+      "ipaUs": "/ˈjestərdeɪ/",
+      "example": "I went to the park yesterday.",
+      "exampleTranslation": "Hôm qua tôi đã đi công viên."
+    }
+  ]
+}

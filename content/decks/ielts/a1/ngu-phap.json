@@ -1,0 +1,1034 @@
+{
+  "slug": "ielts-a1-ngu-phap",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "ngu-phap",
+  "words": [
+    {
+      "term": "about",
+      "partOfSpeech": "prep",
+      "meaning": "về",
+      "ipaUk": "/əˈbaʊt/",
+      "ipaUs": "/əˈbaʊt/",
+      "example": "This book is about animals.",
+      "exampleTranslation": "Cuốn sách này nói về động vật."
+    },
+    {
+      "term": "above",
+      "partOfSpeech": "prep",
+      "meaning": "ở trên",
+      "ipaUk": "/əˈbʌv/",
+      "ipaUs": "/əˈbʌv/",
+      "example": "The picture is above the sofa.",
+      "exampleTranslation": "Bức tranh ở trên ghế sofa."
+    },
+    {
+      "term": "across",
+      "partOfSpeech": "prep",
+      "meaning": "qua, ngang qua",
+      "ipaUk": "/əˈkrɒs/",
+      "ipaUs": "/əˈkrɔːs/",
+      "example": "She walked across the street.",
+      "exampleTranslation": "Cô ấy đi bộ qua đường."
+    },
+    {
+      "term": "after",
+      "partOfSpeech": "prep",
+      "meaning": "sau, sau khi",
+      "ipaUk": "/ˈɑːftə(r)/",
+      "ipaUs": "/ˈæftər/",
+      "example": "We went home after the film.",
+      "exampleTranslation": "Chúng tôi về nhà sau bộ phim."
+    },
+    {
+      "term": "all",
+      "partOfSpeech": "det",
+      "meaning": "tất cả",
+      "ipaUk": "/ɔːl/",
+      "ipaUs": "/ɔːl/",
+      "example": "All the students passed the exam.",
+      "exampleTranslation": "Tất cả học sinh đều đỗ kỳ thi."
+    },
+    {
+      "term": "another",
+      "partOfSpeech": "det",
+      "meaning": "khác, nữa",
+      "ipaUk": "/əˈnʌðə(r)/",
+      "ipaUs": "/əˈnʌðər/",
+      "example": "Can I have another glass of water, please?",
+      "exampleTranslation": "Làm ơn cho tôi một cốc nước nữa được không?"
+    },
+    {
+      "term": "any",
+      "partOfSpeech": "det",
+      "meaning": "bất kỳ; chút nào",
+      "ipaUk": "/ˈeni/",
+      "ipaUs": "/ˈeni/",
+      "example": "Do you have any questions?",
+      "exampleTranslation": "Bạn có câu hỏi nào không?"
+    },
+    {
+      "term": "anyone",
+      "partOfSpeech": "pron",
+      "meaning": "bất kỳ ai",
+      "ipaUk": "/ˈeniwʌn/",
+      "ipaUs": "/ˈeniwʌn/",
+      "example": "Anyone can join the club.",
+      "exampleTranslation": "Bất kỳ ai cũng có thể tham gia câu lạc bộ."
+    },
+    {
+      "term": "anything",
+      "partOfSpeech": "pron",
+      "meaning": "bất cứ thứ gì",
+      "ipaUk": "/ˈeniθɪŋ/",
+      "ipaUs": "/ˈeniθɪŋ/",
+      "example": "Is there anything I can do to help?",
+      "exampleTranslation": "Có điều gì tôi có thể giúp không?"
+    },
+    {
+      "term": "around",
+      "partOfSpeech": "prep",
+      "meaning": "xung quanh",
+      "ipaUk": "/əˈraʊnd/",
+      "ipaUs": "/əˈraʊnd/",
+      "example": "There are trees around the house.",
+      "exampleTranslation": "Có những cái cây xung quanh ngôi nhà."
+    },
+    {
+      "term": "as",
+      "partOfSpeech": "prep",
+      "meaning": "với tư cách là, làm (nghề)",
+      "ipaUk": "/æz/",
+      "ipaUs": "/æz/",
+      "example": "She works as a teacher.",
+      "exampleTranslation": "Cô ấy làm giáo viên."
+    },
+    {
+      "term": "at",
+      "partOfSpeech": "prep",
+      "meaning": "tại, ở",
+      "ipaUk": "/æt/",
+      "ipaUs": "/æt/",
+      "example": "She is at the door.",
+      "exampleTranslation": "Cô ấy đang ở cửa."
+    },
+    {
+      "term": "because",
+      "partOfSpeech": "conj",
+      "meaning": "bởi vì",
+      "ipaUk": "/bɪˈkɒz/",
+      "ipaUs": "/bɪˈkɔːz/",
+      "example": "I stayed home because it was raining.",
+      "exampleTranslation": "Tôi ở nhà bởi vì trời đang mưa."
+    },
+    {
+      "term": "before",
+      "partOfSpeech": "prep",
+      "meaning": "trước, trước khi",
+      "ipaUk": "/bɪˈfɔː(r)/",
+      "ipaUs": "/bɪˈfɔːr/",
+      "example": "Wash your hands before dinner.",
+      "exampleTranslation": "Rửa tay trước bữa tối."
+    },
+    {
+      "term": "behind",
+      "partOfSpeech": "prep",
+      "meaning": "phía sau",
+      "ipaUk": "/bɪˈhaɪnd/",
+      "ipaUs": "/bɪˈhaɪnd/",
+      "example": "The cat is hiding behind the door.",
+      "exampleTranslation": "Con mèo đang trốn phía sau cánh cửa."
+    },
+    {
+      "term": "below",
+      "partOfSpeech": "prep",
+      "meaning": "ở dưới",
+      "ipaUk": "/bɪˈləʊ/",
+      "ipaUs": "/bɪˈloʊ/",
+      "example": "The temperature is below zero.",
+      "exampleTranslation": "Nhiệt độ ở dưới không độ."
+    },
+    {
+      "term": "between",
+      "partOfSpeech": "prep",
+      "meaning": "ở giữa",
+      "ipaUk": "/bɪˈtwiːn/",
+      "ipaUs": "/bɪˈtwiːn/",
+      "example": "The ball is between the two boxes.",
+      "exampleTranslation": "Quả bóng ở giữa hai cái hộp."
+    },
+    {
+      "term": "both",
+      "partOfSpeech": "det",
+      "meaning": "cả hai",
+      "ipaUk": "/bəʊθ/",
+      "ipaUs": "/boʊθ/",
+      "example": "Both of my parents are teachers.",
+      "exampleTranslation": "Cả bố và mẹ tôi đều là giáo viên."
+    },
+    {
+      "term": "but",
+      "partOfSpeech": "conj",
+      "meaning": "nhưng",
+      "ipaUk": "/bʌt/",
+      "ipaUs": "/bʌt/",
+      "example": "I want to go, but I'm too tired.",
+      "exampleTranslation": "Tôi muốn đi, nhưng tôi quá mệt."
+    },
+    {
+      "term": "by",
+      "partOfSpeech": "prep",
+      "meaning": "bởi, do",
+      "ipaUk": "/baɪ/",
+      "ipaUs": "/baɪ/",
+      "example": "The book was written by a famous author.",
+      "exampleTranslation": "Cuốn sách được viết bởi một tác giả nổi tiếng."
+    },
+    {
+      "term": "bye",
+      "partOfSpeech": "interj",
+      "meaning": "tạm biệt",
+      "ipaUk": "/baɪ/",
+      "ipaUs": "/baɪ/",
+      "example": "Bye! See you tomorrow.",
+      "exampleTranslation": "Tạm biệt! Hẹn gặp bạn ngày mai."
+    },
+    {
+      "term": "during",
+      "partOfSpeech": "prep",
+      "meaning": "trong suốt",
+      "ipaUk": "/ˈdjʊərɪŋ/",
+      "ipaUs": "/ˈdʊrɪŋ/",
+      "example": "I stayed at home during the storm.",
+      "exampleTranslation": "Tôi đã ở nhà trong suốt cơn bão."
+    },
+    {
+      "term": "each",
+      "partOfSpeech": "det",
+      "meaning": "mỗi",
+      "ipaUk": "/iːtʃ/",
+      "ipaUs": "/iːtʃ/",
+      "example": "Each student has a book.",
+      "exampleTranslation": "Mỗi học sinh có một quyển sách."
+    },
+    {
+      "term": "eight",
+      "partOfSpeech": "num",
+      "meaning": "số tám",
+      "ipaUk": "/eɪt/",
+      "ipaUs": "/eɪt/",
+      "example": "I have eight books.",
+      "exampleTranslation": "Tôi có tám quyển sách."
+    },
+    {
+      "term": "eighteen",
+      "partOfSpeech": "num",
+      "meaning": "số mười tám",
+      "ipaUk": "/ˌeɪˈtiːn/",
+      "ipaUs": "/ˌeɪˈtiːn/",
+      "example": "She is eighteen years old.",
+      "exampleTranslation": "Cô ấy mười tám tuổi."
+    },
+    {
+      "term": "eighty",
+      "partOfSpeech": "num",
+      "meaning": "số tám mươi",
+      "ipaUk": "/ˈeɪti/",
+      "ipaUs": "/ˈeɪti/",
+      "example": "My grandfather is eighty years old.",
+      "exampleTranslation": "Ông tôi tám mươi tuổi."
+    },
+    {
+      "term": "eleven",
+      "partOfSpeech": "num",
+      "meaning": "số mười một",
+      "ipaUk": "/ɪˈlevn/",
+      "ipaUs": "/ɪˈlevn/",
+      "example": "I have eleven pencils.",
+      "exampleTranslation": "Tôi có mười một cây bút chì."
+    },
+    {
+      "term": "enough",
+      "partOfSpeech": "det",
+      "meaning": "đủ",
+      "ipaUk": "/ɪˈnʌf/",
+      "ipaUs": "/ɪˈnʌf/",
+      "example": "We have enough food for everyone.",
+      "exampleTranslation": "Chúng ta có đủ thức ăn cho mọi người."
+    },
+    {
+      "term": "every",
+      "partOfSpeech": "det",
+      "meaning": "mỗi, mọi",
+      "ipaUk": "/ˈevri/",
+      "ipaUs": "/ˈevri/",
+      "example": "Every student must complete the assignment.",
+      "exampleTranslation": "Mỗi học sinh phải hoàn thành bài tập."
+    },
+    {
+      "term": "everybody",
+      "partOfSpeech": "pron",
+      "meaning": "mọi người",
+      "ipaUk": "/ˈevribɒdi/",
+      "ipaUs": "/ˈevribɑːdi/",
+      "example": "Everybody enjoyed the party.",
+      "exampleTranslation": "Mọi người đều thích bữa tiệc."
+    },
+    {
+      "term": "everyone",
+      "partOfSpeech": "pron",
+      "meaning": "mọi người",
+      "ipaUk": "/ˈevriwʌn/",
+      "ipaUs": "/ˈevriwʌn/",
+      "example": "Everyone is invited to the meeting.",
+      "exampleTranslation": "Mọi người đều được mời đến cuộc họp."
+    },
+    {
+      "term": "everything",
+      "partOfSpeech": "pron",
+      "meaning": "mọi thứ",
+      "ipaUk": "/ˈevriθɪŋ/",
+      "ipaUs": "/ˈevriθɪŋ/",
+      "example": "She packed everything she needed for the trip.",
+      "exampleTranslation": "Cô ấy đã đóng gói mọi thứ cần thiết cho chuyến đi."
+    },
+    {
+      "term": "few",
+      "partOfSpeech": "det",
+      "meaning": "(a few) một vài",
+      "ipaUk": "/fjuː/",
+      "ipaUs": "/fjuː/",
+      "example": "I have a few friends in this city.",
+      "exampleTranslation": "Tôi có một vài người bạn ở thành phố này."
+    },
+    {
+      "term": "fifteen",
+      "partOfSpeech": "num",
+      "meaning": "mười lăm",
+      "ipaUk": "/ˌfɪfˈtiːn/",
+      "ipaUs": "/ˌfɪfˈtiːn/",
+      "example": "She made fifteen cupcakes for the party.",
+      "exampleTranslation": "Cô ấy đã làm mười lăm chiếc bánh nướng nhỏ cho bữa tiệc."
+    },
+    {
+      "term": "fifth",
+      "partOfSpeech": "num",
+      "meaning": "thứ năm",
+      "ipaUk": "/fɪfθ/",
+      "ipaUs": "/fɪfθ/",
+      "example": "He finished in fifth place in the race.",
+      "exampleTranslation": "Anh ấy đã về đích ở vị trí thứ năm trong cuộc đua."
+    },
+    {
+      "term": "fifty",
+      "partOfSpeech": "num",
+      "meaning": "năm mươi",
+      "ipaUk": "/ˈfɪfti/",
+      "ipaUs": "/ˈfɪfti/",
+      "example": "She is fifty years old.",
+      "exampleTranslation": "Bà ấy năm mươi tuổi."
+    },
+    {
+      "term": "first",
+      "partOfSpeech": "det",
+      "meaning": "đầu tiên",
+      "ipaUk": "/fɜːst/",
+      "ipaUs": "/fɜːrst/",
+      "example": "This is my first time visiting Hanoi.",
+      "exampleTranslation": "Đây là lần đầu tiên tôi đến Hà Nội."
+    },
+    {
+      "term": "five",
+      "partOfSpeech": "num",
+      "meaning": "số năm",
+      "ipaUk": "/faɪv/",
+      "ipaUs": "/faɪv/",
+      "example": "I have five apples.",
+      "exampleTranslation": "Tôi có năm quả táo."
+    },
+    {
+      "term": "for",
+      "partOfSpeech": "prep",
+      "meaning": "cho, dành cho",
+      "ipaUk": "/fɔː(r)/",
+      "ipaUs": "/fɔːr/",
+      "example": "This present is for you.",
+      "exampleTranslation": "Món quà này là dành cho bạn."
+    },
+    {
+      "term": "forty",
+      "partOfSpeech": "num",
+      "meaning": "bốn mươi",
+      "ipaUk": "/ˈfɔːti/",
+      "ipaUs": "/ˈfɔːrti/",
+      "example": "She is forty years old.",
+      "exampleTranslation": "Cô ấy bốn mươi tuổi."
+    },
+    {
+      "term": "four",
+      "partOfSpeech": "num",
+      "meaning": "số bốn",
+      "ipaUk": "/fɔː(r)/",
+      "ipaUs": "/fɔːr/",
+      "example": "I have four apples in my bag.",
+      "exampleTranslation": "Tôi có bốn quả táo trong túi."
+    },
+    {
+      "term": "fourteen",
+      "partOfSpeech": "num",
+      "meaning": "mười bốn",
+      "ipaUk": "/ˌfɔːˈtiːn/",
+      "ipaUs": "/ˌfɔːrˈtiːn/",
+      "example": "She is fourteen years old.",
+      "exampleTranslation": "Cô ấy mười bốn tuổi."
+    },
+    {
+      "term": "fourth",
+      "partOfSpeech": "num",
+      "meaning": "thứ tư",
+      "ipaUk": "/fɔːθ/",
+      "ipaUs": "/fɔːrθ/",
+      "example": "He finished in fourth place in the race.",
+      "exampleTranslation": "Anh ấy về đích ở vị trí thứ tư trong cuộc đua."
+    },
+    {
+      "term": "from",
+      "partOfSpeech": "prep",
+      "meaning": "từ",
+      "ipaUk": "/frɒm/",
+      "ipaUs": "/frʌm/",
+      "example": "I am from Vietnam.",
+      "exampleTranslation": "Tôi đến từ Việt Nam."
+    },
+    {
+      "term": "goodbye",
+      "partOfSpeech": "interj",
+      "meaning": "tạm biệt",
+      "ipaUk": "/ˌɡʊdˈbaɪ/",
+      "ipaUs": "/ˌɡʊdˈbaɪ/",
+      "example": "Goodbye! See you tomorrow.",
+      "exampleTranslation": "Tạm biệt! Hẹn gặp lại vào ngày mai."
+    },
+    {
+      "term": "her",
+      "partOfSpeech": "det",
+      "meaning": "của cô ấy, của bà ấy",
+      "ipaUk": "/hɜː(r)/",
+      "ipaUs": "/hɜːr/",
+      "example": "This is her bag.",
+      "exampleTranslation": "Đây là túi của cô ấy."
+    },
+    {
+      "term": "hey",
+      "partOfSpeech": "interj",
+      "meaning": "này, ơi",
+      "ipaUk": "/heɪ/",
+      "ipaUs": "/heɪ/",
+      "example": "Hey, how are you?",
+      "exampleTranslation": "Này, bạn khoẻ không?"
+    },
+    {
+      "term": "him",
+      "partOfSpeech": "pron",
+      "meaning": "anh ấy, ông ấy, nó (đực)",
+      "ipaUk": "/hɪm/",
+      "ipaUs": "/hɪm/",
+      "example": "I saw him at the park yesterday.",
+      "exampleTranslation": "Tôi đã thấy anh ấy ở công viên hôm qua."
+    },
+    {
+      "term": "his",
+      "partOfSpeech": "det",
+      "meaning": "của anh ấy",
+      "ipaUk": "/hɪz/",
+      "ipaUs": "/hɪz/",
+      "example": "This is his book.",
+      "exampleTranslation": "Đây là cuốn sách của anh ấy."
+    },
+    {
+      "term": "hundred",
+      "partOfSpeech": "num",
+      "meaning": "một trăm",
+      "ipaUk": "/ˈhʌndrəd/",
+      "ipaUs": "/ˈhʌndrəd/",
+      "example": "I need a hundred dollars.",
+      "exampleTranslation": "Tôi cần một trăm đô la."
+    },
+    {
+      "term": "if",
+      "partOfSpeech": "conj",
+      "meaning": "nếu",
+      "ipaUk": "/ɪf/",
+      "ipaUs": "/ɪf/",
+      "example": "I will go out if it stops raining.",
+      "exampleTranslation": "Tôi sẽ ra ngoài nếu trời tạnh mưa."
+    },
+    {
+      "term": "in",
+      "partOfSpeech": "prep",
+      "meaning": "trong, ở trong",
+      "ipaUk": "/ɪn/",
+      "ipaUs": "/ɪn/",
+      "example": "The cat is in the box.",
+      "exampleTranslation": "Con mèo ở trong hộp."
+    },
+    {
+      "term": "into",
+      "partOfSpeech": "prep",
+      "meaning": "vào trong",
+      "ipaUk": "/ˈɪntə/",
+      "ipaUs": "/ˈɪntə/",
+      "example": "She walked into the room.",
+      "exampleTranslation": "Cô ấy bước vào phòng."
+    },
+    {
+      "term": "its",
+      "partOfSpeech": "det",
+      "meaning": "của nó",
+      "ipaUk": "/ɪts/",
+      "ipaUs": "/ɪts/",
+      "example": "The cat licked its paw.",
+      "exampleTranslation": "Con mèo liếm chân của nó."
+    },
+    {
+      "term": "last",
+      "partOfSpeech": "det",
+      "meaning": "cuối cùng",
+      "ipaUk": "/lɑːst/",
+      "ipaUs": "/læst/",
+      "example": "December is the last month of the year.",
+      "exampleTranslation": "Tháng mười hai là tháng cuối cùng của năm."
+    },
+    {
+      "term": "lot",
+      "partOfSpeech": "pron",
+      "meaning": "nhiều",
+      "ipaUk": "/lɒt/",
+      "ipaUs": "/lɑːt/",
+      "example": "She has a lot of friends.",
+      "exampleTranslation": "Cô ấy có nhiều bạn bè."
+    },
+    {
+      "term": "many",
+      "partOfSpeech": "det",
+      "meaning": "nhiều",
+      "ipaUk": "/ˈmeni/",
+      "ipaUs": "/ˈmeni/",
+      "example": "There are many books on the shelf.",
+      "exampleTranslation": "Có nhiều sách trên kệ."
+    },
+    {
+      "term": "me",
+      "partOfSpeech": "pron",
+      "meaning": "tôi (tân ngữ)",
+      "ipaUk": "/miː/",
+      "ipaUs": "/miː/",
+      "example": "She gave me a book.",
+      "exampleTranslation": "Cô ấy đưa cho tôi một cuốn sách."
+    },
+    {
+      "term": "million",
+      "partOfSpeech": "num",
+      "meaning": "triệu",
+      "ipaUk": "/ˈmɪljən/",
+      "ipaUs": "/ˈmɪljən/",
+      "example": "The city has a million people.",
+      "exampleTranslation": "Thành phố có một triệu người."
+    },
+    {
+      "term": "more",
+      "partOfSpeech": "det",
+      "meaning": "nhiều hơn",
+      "ipaUk": "/mɔː(r)/",
+      "ipaUs": "/mɔːr/",
+      "example": "I need more time to finish.",
+      "exampleTranslation": "Tôi cần thêm thời gian để hoàn thành."
+    },
+    {
+      "term": "most",
+      "partOfSpeech": "det",
+      "meaning": "nhiều nhất, hầu hết",
+      "ipaUk": "/məʊst/",
+      "ipaUs": "/moʊst/",
+      "example": "Most students love the summer holidays.",
+      "exampleTranslation": "Hầu hết học sinh đều thích kỳ nghỉ hè."
+    },
+    {
+      "term": "much",
+      "partOfSpeech": "det",
+      "meaning": "nhiều",
+      "ipaUk": "/mʌtʃ/",
+      "ipaUs": "/mʌtʃ/",
+      "example": "I don't have much money.",
+      "exampleTranslation": "Tôi không có nhiều tiền."
+    },
+    {
+      "term": "near",
+      "partOfSpeech": "prep",
+      "meaning": "gần",
+      "ipaUk": "/nɪə(r)/",
+      "ipaUs": "/nɪr/",
+      "example": "The school is near my house.",
+      "exampleTranslation": "Trường học gần nhà tôi."
+    },
+    {
+      "term": "nine",
+      "partOfSpeech": "num",
+      "meaning": "số chín",
+      "ipaUk": "/naɪn/",
+      "ipaUs": "/naɪn/",
+      "example": "I have nine apples.",
+      "exampleTranslation": "Tôi có chín quả táo."
+    },
+    {
+      "term": "nineteen",
+      "partOfSpeech": "num",
+      "meaning": "số mười chín",
+      "ipaUk": "/ˌnaɪnˈtiːn/",
+      "ipaUs": "/ˌnaɪnˈtiːn/",
+      "example": "She is nineteen years old.",
+      "exampleTranslation": "Cô ấy mười chín tuổi."
+    },
+    {
+      "term": "ninety",
+      "partOfSpeech": "num",
+      "meaning": "số chín mươi",
+      "ipaUk": "/ˈnaɪnti/",
+      "ipaUs": "/ˈnaɪnti/",
+      "example": "My grandmother is ninety years old.",
+      "exampleTranslation": "Bà tôi chín mươi tuổi."
+    },
+    {
+      "term": "nobody",
+      "partOfSpeech": "pron",
+      "meaning": "không ai",
+      "ipaUk": "/ˈnəʊbədi/",
+      "ipaUs": "/ˈnoʊbədi/",
+      "example": "Nobody answered the phone.",
+      "exampleTranslation": "Không ai nghe máy."
+    },
+    {
+      "term": "nothing",
+      "partOfSpeech": "pron",
+      "meaning": "không có gì",
+      "ipaUk": "/ˈnʌθɪŋ/",
+      "ipaUs": "/ˈnʌθɪŋ/",
+      "example": "There is nothing in the box.",
+      "exampleTranslation": "Không có gì trong hộp cả."
+    },
+    {
+      "term": "of",
+      "partOfSpeech": "prep",
+      "meaning": "của",
+      "ipaUk": "/ɒv/",
+      "ipaUs": "/ʌv/",
+      "example": "She is a friend of my sister.",
+      "exampleTranslation": "Cô ấy là bạn của chị gái tôi."
+    },
+    {
+      "term": "oh",
+      "partOfSpeech": "interj",
+      "meaning": "ồ",
+      "ipaUk": "/əʊ/",
+      "ipaUs": "/oʊ/",
+      "example": "Oh, I didn't see you there!",
+      "exampleTranslation": "Ồ, tôi không thấy bạn ở đó!"
+    },
+    {
+      "term": "on",
+      "partOfSpeech": "prep",
+      "meaning": "trên, ở trên",
+      "ipaUk": "/ɒn/",
+      "ipaUs": "/ɑːn/",
+      "example": "The book is on the table.",
+      "exampleTranslation": "Cuốn sách ở trên bàn."
+    },
+    {
+      "term": "one",
+      "partOfSpeech": "num",
+      "meaning": "một",
+      "ipaUk": "/wʌn/",
+      "ipaUs": "/wʌn/",
+      "example": "I have one brother.",
+      "exampleTranslation": "Tôi có một người anh trai."
+    },
+    {
+      "term": "opposite",
+      "partOfSpeech": "prep",
+      "meaning": "đối diện",
+      "ipaUk": "/ˈɒpəzɪt/",
+      "ipaUs": "/ˈɑːpəzɪt/",
+      "example": "The bank is opposite the supermarket.",
+      "exampleTranslation": "Ngân hàng đối diện siêu thị."
+    },
+    {
+      "term": "our",
+      "partOfSpeech": "det",
+      "meaning": "của chúng tôi",
+      "ipaUk": "/ˈaʊə(r)/",
+      "ipaUs": "/ˈaʊər/",
+      "example": "Our house is near the park.",
+      "exampleTranslation": "Nhà của chúng tôi ở gần công viên."
+    },
+    {
+      "term": "over",
+      "partOfSpeech": "prep",
+      "meaning": "trên, phủ lên",
+      "ipaUk": "/ˈəʊvə(r)/",
+      "ipaUs": "/ˈoʊvər/",
+      "example": "She put a blanket over the sleeping child.",
+      "exampleTranslation": "Cô ấy đắp một chiếc chăn lên đứa trẻ đang ngủ."
+    },
+    {
+      "term": "please",
+      "partOfSpeech": "interj",
+      "meaning": "xin vui lòng",
+      "ipaUk": "/pliːz/",
+      "ipaUs": "/pliːz/",
+      "example": "Please sit down.",
+      "exampleTranslation": "Xin vui lòng ngồi xuống."
+    },
+    {
+      "term": "second",
+      "partOfSpeech": "det",
+      "meaning": "thứ hai",
+      "ipaUk": "/ˈsekənd/",
+      "ipaUs": "/ˈsekənd/",
+      "example": "This is my second cup of coffee.",
+      "exampleTranslation": "Đây là tách cà phê thứ hai của tôi."
+    },
+    {
+      "term": "seven",
+      "partOfSpeech": "num",
+      "meaning": "số bảy",
+      "ipaUk": "/ˈsevn/",
+      "ipaUs": "/ˈsevn/",
+      "example": "I have seven apples.",
+      "exampleTranslation": "Tôi có bảy quả táo."
+    },
+    {
+      "term": "seventeen",
+      "partOfSpeech": "num",
+      "meaning": "số mười bảy",
+      "ipaUk": "/ˌsevnˈtiːn/",
+      "ipaUs": "/ˌsevnˈtiːn/",
+      "example": "She is seventeen years old.",
+      "exampleTranslation": "Cô ấy mười bảy tuổi."
+    },
+    {
+      "term": "seventy",
+      "partOfSpeech": "num",
+      "meaning": "số bảy mươi",
+      "ipaUk": "/ˈsevnti/",
+      "ipaUs": "/ˈsevnti/",
+      "example": "My grandmother is seventy years old.",
+      "exampleTranslation": "Bà tôi bảy mươi tuổi."
+    },
+    {
+      "term": "six",
+      "partOfSpeech": "num",
+      "meaning": "sáu",
+      "ipaUk": "/sɪks/",
+      "ipaUs": "/sɪks/",
+      "example": "I have six apples.",
+      "exampleTranslation": "Tôi có sáu quả táo."
+    },
+    {
+      "term": "sixteen",
+      "partOfSpeech": "num",
+      "meaning": "mười sáu",
+      "ipaUk": "/ˌsɪksˈtiːn/",
+      "ipaUs": "/ˌsɪksˈtiːn/",
+      "example": "She is sixteen years old.",
+      "exampleTranslation": "Cô ấy mười sáu tuổi."
+    },
+    {
+      "term": "sixty",
+      "partOfSpeech": "num",
+      "meaning": "sáu mươi",
+      "ipaUk": "/ˈsɪksti/",
+      "ipaUs": "/ˈsɪksti/",
+      "example": "My father is sixty years old.",
+      "exampleTranslation": "Bố tôi sáu mươi tuổi."
+    },
+    {
+      "term": "some",
+      "partOfSpeech": "det",
+      "meaning": "một vài",
+      "ipaUk": "/sʌm/",
+      "ipaUs": "/sʌm/",
+      "example": "There are some apples on the table.",
+      "exampleTranslation": "Có một vài quả táo trên bàn."
+    },
+    {
+      "term": "somebody",
+      "partOfSpeech": "pron",
+      "meaning": "ai đó",
+      "ipaUk": "/ˈsʌmbədi/",
+      "ipaUs": "/ˈsʌmbədi/",
+      "example": "Somebody left their bag here.",
+      "exampleTranslation": "Ai đó đã để quên túi ở đây."
+    },
+    {
+      "term": "someone",
+      "partOfSpeech": "pron",
+      "meaning": "ai đó",
+      "ipaUk": "/ˈsʌmwʌn/",
+      "ipaUs": "/ˈsʌmwʌn/",
+      "example": "Someone is knocking on the door.",
+      "exampleTranslation": "Có ai đó đang gõ cửa."
+    },
+    {
+      "term": "something",
+      "partOfSpeech": "pron",
+      "meaning": "cái gì đó",
+      "ipaUk": "/ˈsʌmθɪŋ/",
+      "ipaUs": "/ˈsʌmθɪŋ/",
+      "example": "I want to eat something sweet.",
+      "exampleTranslation": "Tôi muốn ăn cái gì đó ngọt."
+    },
+    {
+      "term": "ten",
+      "partOfSpeech": "num",
+      "meaning": "mười",
+      "ipaUk": "/ten/",
+      "ipaUs": "/ten/",
+      "example": "I have ten fingers.",
+      "exampleTranslation": "Tôi có mười ngón tay."
+    },
+    {
+      "term": "than",
+      "partOfSpeech": "conj",
+      "meaning": "hơn",
+      "ipaUk": "/ðæn/",
+      "ipaUs": "/ðæn/",
+      "example": "She is taller than me.",
+      "exampleTranslation": "Cô ấy cao hơn tôi."
+    },
+    {
+      "term": "thanks",
+      "partOfSpeech": "interj",
+      "meaning": "cảm ơn",
+      "ipaUk": "/θæŋks/",
+      "ipaUs": "/θæŋks/",
+      "example": "Thanks for your help!",
+      "exampleTranslation": "Cảm ơn sự giúp đỡ của bạn!"
+    },
+    {
+      "term": "that",
+      "partOfSpeech": "pron",
+      "meaning": "đó, kia",
+      "ipaUk": "/ðæt/",
+      "ipaUs": "/ðæt/",
+      "example": "That is my car.",
+      "exampleTranslation": "Đó là xe của tôi."
+    },
+    {
+      "term": "their",
+      "partOfSpeech": "det",
+      "meaning": "của họ",
+      "ipaUk": "/ðeə(r)/",
+      "ipaUs": "/ðer/",
+      "example": "Their house is big.",
+      "exampleTranslation": "Nhà của họ thì lớn."
+    },
+    {
+      "term": "them",
+      "partOfSpeech": "pron",
+      "meaning": "họ, chúng",
+      "ipaUk": "/ðem/",
+      "ipaUs": "/ðem/",
+      "example": "I saw them at the park.",
+      "exampleTranslation": "Tôi đã thấy họ ở công viên."
+    },
+    {
+      "term": "third",
+      "partOfSpeech": "num",
+      "meaning": "thứ ba",
+      "ipaUk": "/θɜːd/",
+      "ipaUs": "/θɜːrd/",
+      "example": "This is my third cup of coffee.",
+      "exampleTranslation": "Đây là tách cà phê thứ ba của tôi."
+    },
+    {
+      "term": "thirteen",
+      "partOfSpeech": "num",
+      "meaning": "mười ba",
+      "ipaUk": "/ˌθɜːˈtiːn/",
+      "ipaUs": "/ˌθɜːrˈtiːn/",
+      "example": "She is thirteen years old.",
+      "exampleTranslation": "Cô ấy mười ba tuổi."
+    },
+    {
+      "term": "thirty",
+      "partOfSpeech": "num",
+      "meaning": "ba mươi",
+      "ipaUk": "/ˈθɜːti/",
+      "ipaUs": "/ˈθɜːrti/",
+      "example": "There are thirty students in the class.",
+      "exampleTranslation": "Có ba mươi học sinh trong lớp."
+    },
+    {
+      "term": "thousand",
+      "partOfSpeech": "num",
+      "meaning": "một nghìn",
+      "ipaUk": "/ˈθaʊznd/",
+      "ipaUs": "/ˈθaʊznd/",
+      "example": "There are a thousand people in the hall.",
+      "exampleTranslation": "Có một nghìn người trong hội trường."
+    },
+    {
+      "term": "three",
+      "partOfSpeech": "num",
+      "meaning": "số ba",
+      "ipaUk": "/θriː/",
+      "ipaUs": "/θriː/",
+      "example": "I have three apples.",
+      "exampleTranslation": "Tôi có ba quả táo."
+    },
+    {
+      "term": "through",
+      "partOfSpeech": "prep",
+      "meaning": "qua, xuyên qua",
+      "ipaUk": "/θruː/",
+      "ipaUs": "/θruː/",
+      "example": "The train goes through the tunnel.",
+      "exampleTranslation": "Tàu đi qua đường hầm."
+    },
+    {
+      "term": "to",
+      "partOfSpeech": "prep",
+      "meaning": "đến, về phía",
+      "ipaUk": "/tuː/",
+      "ipaUs": "/tuː/",
+      "example": "She is going to the shop.",
+      "exampleTranslation": "Cô ấy đang đi đến cửa hàng."
+    },
+    {
+      "term": "twelve",
+      "partOfSpeech": "num",
+      "meaning": "mười hai",
+      "ipaUk": "/twelv/",
+      "ipaUs": "/twelv/",
+      "example": "There are twelve months in a year.",
+      "exampleTranslation": "Có mười hai tháng trong một năm."
+    },
+    {
+      "term": "twenty",
+      "partOfSpeech": "num",
+      "meaning": "hai mươi",
+      "ipaUk": "/ˈtwenti/",
+      "ipaUs": "/ˈtwenti/",
+      "example": "She is twenty years old.",
+      "exampleTranslation": "Cô ấy hai mươi tuổi."
+    },
+    {
+      "term": "two",
+      "partOfSpeech": "num",
+      "meaning": "số hai",
+      "ipaUk": "/tuː/",
+      "ipaUs": "/tuː/",
+      "example": "I have two cats.",
+      "exampleTranslation": "Tôi có hai con mèo."
+    },
+    {
+      "term": "under",
+      "partOfSpeech": "prep",
+      "meaning": "dưới, ở dưới",
+      "ipaUk": "/ˈʌndə(r)/",
+      "ipaUs": "/ˈʌndər/",
+      "example": "The cat is under the table.",
+      "exampleTranslation": "Con mèo ở dưới bàn."
+    },
+    {
+      "term": "until",
+      "partOfSpeech": "prep",
+      "meaning": "cho đến",
+      "ipaUk": "/ənˈtɪl/",
+      "ipaUs": "/ənˈtɪl/",
+      "example": "The shop is open until 8 p.m.",
+      "exampleTranslation": "Cửa hàng mở cửa đến 8 giờ tối."
+    },
+    {
+      "term": "us",
+      "partOfSpeech": "pron",
+      "meaning": "chúng ta, chúng tôi",
+      "ipaUk": "/ʌs/",
+      "ipaUs": "/ʌs/",
+      "example": "They invited us to the party.",
+      "exampleTranslation": "Họ đã mời chúng tôi đến bữa tiệc."
+    },
+    {
+      "term": "what",
+      "partOfSpeech": "pron",
+      "meaning": "cái gì, thế nào",
+      "ipaUk": "/wɒt/",
+      "ipaUs": "/wʌt/",
+      "example": "What do you mean?",
+      "exampleTranslation": "Ý bạn là gì?"
+    },
+    {
+      "term": "which",
+      "partOfSpeech": "det",
+      "meaning": "cái nào, người nào",
+      "ipaUk": "/wɪtʃ/",
+      "ipaUs": "/wɪtʃ/",
+      "example": "Which book is yours?",
+      "exampleTranslation": "Cuốn sách nào là của bạn?"
+    },
+    {
+      "term": "who",
+      "partOfSpeech": "pron",
+      "meaning": "ai",
+      "ipaUk": "/huː/",
+      "ipaUs": "/huː/",
+      "example": "Who is that woman?",
+      "exampleTranslation": "Người phụ nữ đó là ai?"
+    },
+    {
+      "term": "with",
+      "partOfSpeech": "prep",
+      "meaning": "với, cùng",
+      "ipaUk": "/wɪð/",
+      "ipaUs": "/wɪð/",
+      "example": "I went to the park with my friends.",
+      "exampleTranslation": "Tôi đã đi công viên với bạn bè."
+    },
+    {
+      "term": "without",
+      "partOfSpeech": "prep",
+      "meaning": "không có",
+      "ipaUk": "/wɪˈðaʊt/",
+      "ipaUs": "/wɪˈðaʊt/",
+      "example": "I can't live without music.",
+      "exampleTranslation": "Tôi không thể sống thiếu âm nhạc."
+    },
+    {
+      "term": "yeah",
+      "partOfSpeech": "interj",
+      "meaning": "ừ, vâng",
+      "ipaUk": "/jeə/",
+      "ipaUs": "/jæ/",
+      "example": "Yeah, I will come to the party.",
+      "exampleTranslation": "Ừ, tôi sẽ đến bữa tiệc."
+    },
+    {
+      "term": "your",
+      "partOfSpeech": "det",
+      "meaning": "của bạn",
+      "ipaUk": "/jɔː(r)/",
+      "ipaUs": "/jʊr/",
+      "example": "This is your book.",
+      "exampleTranslation": "Đây là sách của bạn."
+    },
+    {
+      "term": "yourself",
+      "partOfSpeech": "pron",
+      "meaning": "chính bạn",
+      "ipaUk": "/jɔːˈself/",
+      "ipaUs": "/jɔːrˈself/",
+      "example": "You can do it yourself.",
+      "exampleTranslation": "Bạn có thể tự làm điều đó."
+    }
+  ]
+}
