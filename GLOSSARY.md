@@ -64,7 +64,7 @@ _Tránh_: từ đã thuộc, từ đã giới thiệu.
 
 Buổi Learner chủ động đưa Word mới vào học từ một Curated Deck hoặc Word List. Learner phân loại từng Word chưa có Card:
 
-- **Học** — đủ 5 Word thì vào bài, theo kiểu **Học nhanh với Flashcard** hoặc **Ghi nhớ sâu**. Card ra đời ở vòng Lật thẻ cuối bài.
+- **Học** — đủ 5 Word thì vào bài, theo kiểu **Ghi nhớ sâu** (Quiz → Quiz ngược → Viết lại) hoặc **Học nhanh với Flashcard** (chỉ Lật thẻ). Vòng nào cũng hỏi, không có vòng làm quen (ADR 0007). Card ra đời khi xong bài.
 - **Biết rồi** — thành Card ngay, lượt đầu tính là Quá dễ.
 - **Để sau** — Word bị đẩy xuống cuối: Learn Session của Learner đó chỉ hỏi lại nó sau mọi Word chưa phân loại, Word để sau trước thì hỏi trước. Để sau lần nữa thì lại xuống cuối. Chủ đề còn Word để sau thì chưa học xong.
 
