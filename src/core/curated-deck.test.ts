@@ -401,7 +401,10 @@ describe("Curated Deck import", () => {
 /** The JSON files of a folder of content/, as scripts/import-decks.ts reads them. */
 async function contentFiles(folder: string): Promise<ContentFile[]> {
   const dir = path.join(process.cwd(), "content", folder);
-  const names = (await readdir(dir)).filter((n) => n.endsWith(".json")).sort();
+  const names = (await readdir(dir, { recursive: true }))
+    .map((n) => n.replaceAll(path.sep, "/"))
+    .filter((n) => n.endsWith(".json"))
+    .sort();
   return Promise.all(
     names.map(async (name) => ({
       source: `content/${folder}/${name}`,

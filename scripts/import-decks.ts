@@ -1,6 +1,6 @@
 /**
  * Imports every course file in content/courses/ and Curated Deck file in
- * content/decks/ into DATABASE_URL. Only creates Courses and Decks that do
+ * content/decks/, at any depth, into DATABASE_URL. Only creates Courses and Decks that do
  * not exist yet: see importContent in src/core/curated-deck.ts. Then makes
  * the audio new Words are missing, when Word audio is set up.
  *
@@ -19,10 +19,14 @@ import {
 import * as schema from "@/db/schema";
 import { wordAudioFromEnv } from "@/server/word-audio";
 
-/** The JSON files of content/`folder`, adding any that do not parse to `problems`. */
+/**
+ * The JSON files of content/`folder` and its subfolders, adding any that do
+ * not parse to `problems`.
+ */
 async function readContentFiles(folder: string, problems: string[]) {
   const dir = path.join(process.cwd(), "content", folder);
-  const names = (await readdir(dir))
+  const names = (await readdir(dir, { recursive: true }))
+    .map((name) => name.replaceAll(path.sep, "/"))
     .filter((name) => name.endsWith(".json"))
     .sort();
   const files: ContentFile[] = [];
