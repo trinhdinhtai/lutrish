@@ -31,6 +31,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Kbd } from "@/components/ui/kbd";
 import { Progress } from "@/components/ui/progress";
 import { playFeedback } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
@@ -74,6 +75,37 @@ export const AccentContext = createContext<Accent>("uk");
 /** The card a Word, a question or a message sits on. */
 export const card =
   "flex flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 sm:px-8 sm:py-10";
+
+/**
+ * Calls `onKey` for a key pressed in the lesson: not one typed into a box,
+ * nor one meant for an open dialog, and never a held key or a shortcut of
+ * the browser's.
+ */
+function useLessonKeys(onKey: (event: KeyboardEvent) => void) {
+  const handle = useEffectEvent(onKey);
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target instanceof Element ? event.target : null;
+      if (target?.closest("input, textarea, [role=dialog], [role=alertdialog]")) return;
+      handle(event);
+    }
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+}
+
+/** The key a button answers to, on it; left out on a phone, which has no keys. */
+function KeyHint({ children }: { children: ReactNode }) {
+  return (
+    <Kbd
+      aria-hidden
+      className="ml-1 bg-transparent text-current opacity-75 ring-1 ring-current/30 max-sm:hidden"
+    >
+      {children}
+    </Kbd>
+  );
+}
 
 /** The top of the session: the way out, what is being learned, and how far along. */
 export function SessionHeader({
@@ -408,6 +440,29 @@ function QuizStep({
   // Quiz ngược says the Word once answered, so it waits as Viết lại does.
   useMoveOnWhenRight(correct, onAnswer, reverse ? SPOKEN_PAUSE_MS : RIGHT_PAUSE_MS);
 
+  function pick(option: LibraryWord) {
+    if (chosen !== null) return;
+    setChosen(option.id);
+    playFeedback(option.id === word.id ? "right" : "wrong");
+    if (reverse) sayWord(word, accent);
+  }
+
+  // 1–4 or A–D pick an option; Enter goes on after a miss.
+  useLessonKeys((event) => {
+    if (chosen === null) {
+      const key = event.key.toLowerCase();
+      const i = Math.max(["1", "2", "3", "4"].indexOf(key), ["a", "b", "c", "d"].indexOf(key));
+      if (i >= 0 && options[i]) {
+        event.preventDefault();
+        pick(options[i]);
+      }
+    } else if (missed && !pending && event.key === "Enter") {
+      // Kept from the focused Tiếp tục too, which would answer twice.
+      event.preventDefault();
+      onAnswer(false);
+    }
+  });
+
   return (
     <>
       {/* Compact from sm, with the options two by two, so a missed question fits a desktop screen unscrolled. */}
@@ -433,11 +488,8 @@ function QuizStep({
               <Button
                 variant="outline"
                 disabled={chosen !== null}
-                onClick={() => {
-                  setChosen(option.id);
-                  playFeedback(isAnswer ? "right" : "wrong");
-                  if (reverse) sayWord(word, accent);
-                }}
+                aria-keyshortcuts={String(i + 1)}
+                onClick={() => pick(option)}
                 className={cn(
                   // Full height, so two options on one row match.
                   "h-full min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
@@ -486,8 +538,16 @@ function QuizStep({
             {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
           </p>
           {missed && (
-            <Button size="lg" className="h-12" autoFocus disabled={pending} onClick={() => onAnswer(false)}>
+            <Button
+              size="lg"
+              className="h-12"
+              autoFocus
+              aria-keyshortcuts="Enter"
+              disabled={pending}
+              onClick={() => onAnswer(false)}
+            >
               Tiếp tục
+              <KeyHint>Enter</KeyHint>
             </Button>
           )}
         </div>
@@ -508,6 +568,14 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
   const [result, setResult] = useState<boolean | null>(null);
   const shown = hint(word.term, revealed);
   useMoveOnWhenRight(result === true, onAnswer, SPOKEN_PAUSE_MS);
+
+  // Enter goes on after a miss; before, it checks, as the form's own.
+  useLessonKeys((event) => {
+    if (result === false && !pending && event.key === "Enter") {
+      event.preventDefault();
+      onAnswer(false);
+    }
+  });
 
   function check(event: FormEvent) {
     event.preventDefault();
@@ -601,10 +669,12 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
             size="lg"
             className="h-12"
             autoFocus
+            aria-keyshortcuts="Enter"
             disabled={pending}
             onClick={() => onAnswer(false)}
           >
             Tiếp tục
+            <KeyHint>Enter</KeyHint>
           </Button>
         </div>
       )}
@@ -647,18 +717,18 @@ function HintTiles({ term, revealed, label }: { term: string; revealed: number; 
 function FlipStep({ word, pending, onAnswer }: StepProps) {
   const [flipped, setFlipped] = useState(false);
 
-  // Space shows the answer.
-  useEffect(() => {
-    function onKeyDown(event: KeyboardEvent) {
-      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
-      if (!flipped && event.key === " ") {
+  // Space or Enter shows the answer; then 1 is Chưa nhớ and 2 Đã nhớ.
+  useLessonKeys((event) => {
+    if (!flipped) {
+      if (event.key === " " || event.key === "Enter") {
         event.preventDefault();
         setFlipped(true);
       }
+    } else if (!pending && (event.key === "1" || event.key === "2")) {
+      event.preventDefault();
+      onAnswer(event.key === "2");
     }
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [flipped]);
+  });
 
   return (
     <>
@@ -675,15 +745,23 @@ function FlipStep({ word, pending, onAnswer }: StepProps) {
           <Button
             variant="outline"
             className="h-14 border-destructive/40 text-base text-destructive hover:bg-destructive/10 hover:text-destructive"
+            aria-keyshortcuts="1"
             disabled={pending}
             onClick={() => onAnswer(false)}
           >
             <X aria-hidden />
             Chưa nhớ
+            <KeyHint>1</KeyHint>
           </Button>
-          <Button className="h-14 text-base" disabled={pending} onClick={() => onAnswer(true)}>
+          <Button
+            className="h-14 text-base"
+            aria-keyshortcuts="2"
+            disabled={pending}
+            onClick={() => onAnswer(true)}
+          >
             <Check aria-hidden />
             Đã nhớ
+            <KeyHint>2</KeyHint>
           </Button>
         </div>
       ) : (
@@ -694,9 +772,7 @@ function FlipStep({ word, pending, onAnswer }: StepProps) {
           onClick={() => setFlipped(true)}
         >
           Hiện đáp án
-          <kbd className="ml-1 rounded border border-current/30 px-1.5 text-xs font-normal opacity-75">
-            Space
-          </kbd>
+          <KeyHint>Space</KeyHint>
         </Button>
       )}
     </>
