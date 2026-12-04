@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { ProgressRing } from "@/components/progress-ring";
 import { TOPIC_GRID } from "@/components/loading";
 import { bandPath, levelLabel } from "@/app/tu-vung-labels";
+import { deckProgress } from "@/app/tu-vung/deck-progress";
 
 /** Where the Learner stands in every Deck: Words learned by Deck slug, and the Decks under way. */
 export type LearnerDecks = {
@@ -25,9 +26,7 @@ export function bandsOf(
       );
       return {
         level,
-        topicCount: own.length,
-        wordCount: own.reduce((sum, d) => sum + d.wordCount, 0),
-        learnedCount: own.reduce((sum, d) => sum + (learner.learned[d.slug] ?? 0), 0),
+        ...deckProgress(own, learner.learned),
         studying: own.some((d) => learner.studying.has(d.slug)),
       };
     })
@@ -49,7 +48,7 @@ export function CourseBands({
   course: Course;
   decks: CuratedDeckSummary[];
   learner: LearnerDecks;
-  /** Whether the Course's title heads the levels. */
+  /** Whether the Course's title, with how far the Learner has got in it, heads the levels. */
   titled?: boolean;
 }) {
   const bands = bandsOf(course, decks, learner);
@@ -63,11 +62,21 @@ export function CourseBands({
       className="flex flex-col gap-4"
     >
       {titled && (
-        <h2 id={headingId} className="flex items-center gap-2 text-lg font-semibold tracking-tight">
-          {/* The same icon as the Course in a level's breadcrumb. */}
-          <GraduationCap aria-hidden className="size-5 text-muted-foreground" />
-          {course.title}
-        </h2>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5">
+          <h2 id={headingId} className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+            {/* The same icon as the Course in a level's breadcrumb. */}
+            <GraduationCap aria-hidden className="size-5 text-muted-foreground" />
+            {course.title}
+          </h2>
+          <p className="text-sm text-muted-foreground tabular-nums">
+            <LearnedText
+              progress={deckProgress(
+                decks.filter((d) => d.course.slug === course.slug),
+                learner.learned,
+              )}
+            />
+          </p>
+        </div>
       )}
       <ul className={TOPIC_GRID}>
         {bands.map((band) => {
@@ -93,19 +102,7 @@ export function CourseBands({
                 <span className="flex min-w-0 flex-1 flex-col gap-0.5">
                   <span className="font-semibold tracking-tight">{label}</span>
                   <span className="text-sm text-muted-foreground tabular-nums">
-                    {band.learnedCount > 0 ? (
-                      <>
-                        Đã học{" "}
-                        <span className="whitespace-nowrap">
-                          {band.learnedCount}/{band.wordCount} từ
-                        </span>
-                      </>
-                    ) : (
-                      <>
-                        {band.topicCount} chủ đề,{" "}
-                        <span className="whitespace-nowrap">{band.wordCount} từ</span>
-                      </>
-                    )}
+                    <LearnedText progress={band} />
                   </span>
                 </span>
                 <ChevronRight
@@ -121,3 +118,19 @@ export function CourseBands({
   );
 }
 
+/**
+ * How far the Learner has got in a level or a Course, as its card or title
+ * says it; before the first Word, how big it is.
+ */
+function LearnedText({ progress }: { progress: ReturnType<typeof deckProgress> }) {
+  const { learnedCount, wordCount, topicCount } = progress;
+  return learnedCount > 0 ? (
+    <>
+      Đã học <span className="whitespace-nowrap">{learnedCount}/{wordCount} từ</span>
+    </>
+  ) : (
+    <>
+      {topicCount} chủ đề, <span className="whitespace-nowrap">{wordCount} từ</span>
+    </>
+  );
+}
