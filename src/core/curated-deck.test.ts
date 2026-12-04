@@ -286,8 +286,11 @@ describe("Curated Deck import", () => {
       "ielts-a2-con-nguoi": "3.0-3.5: 16",
       "ielts-a2-cong-viec": "3.0-3.5: 51",
       "ielts-a2-giao-duc": "3.0-3.5: 19",
+      "ielts-a2-khoa-hoc": "3.0-3.5: 35",
       "ielts-a2-nha-cua": "3.0-3.5: 46",
       "ielts-a2-suc-khoe": "3.0-3.5: 36",
+      "ielts-a2-the-thao": "3.0-3.5: 27",
+      "ielts-a2-truyen-thong": "3.0-3.5: 42",
     });
 
     /** The number of Decks and of Words in them at a TOEIC level. */
