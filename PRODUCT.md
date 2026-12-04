@@ -43,7 +43,7 @@ Chưa xác nhận. Các ứng viên có trong code nhưng người dùng chưa c
 
 ## Evidence on Hand
 
-- Course TOEIC (`content/courses/toeic.json`) và các Curated Deck A1 theo Vocabulary Topic, cùng bộ "Công sở" (`content/decks/`).
+- Course TOEIC (`content/courses/toeic.json`) và các Curated Deck A1 đến C1 theo Vocabulary Topic (`content/decks/toeic/`).
 - Chưa có lời chứng thực, số liệu người dùng, khách hàng hay báo chí. Không được bịa.
 
 ## Product Principles

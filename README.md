@@ -52,7 +52,7 @@ Mỗi Course là một file JSON trong `content/courses/` (mẫu: `toeic.json`):
 - `ielts`: `1.0-2.5`, `3.0-3.5`, `4.0-5.0`, `5.5-6.5`, `7.0-8.0`, tức A1, A2, B1, B2, C1; từ B1 trở lên theo bảng đối chiếu IELTS với CEFR của Cambridge, IELTS không đo dưới B1 nên A1 và A2 lấy các band dưới 4.0
 - `toeic`: `120-224`, `225-549`, `550-784`, `785-944`, `945-990`, tức A1, A2, B1, B2, C1 theo bảng đối chiếu TOEIC Listening & Reading với CEFR của ETS (mốc dưới là tổng điểm tối thiểu của mỗi bậc)
 
-Mỗi Curated Deck là một file JSON trong `content/decks/`, nằm trong một Course (`course` là `slug` của Course, có trong `content/courses/` hoặc đã có trong database) với một nhãn trình độ `level` theo thang của Course đó:
+Mỗi Curated Deck là một file JSON `content/decks/<course>/<cấp CEFR>/<chủ đề>.json`, ví dụ `content/decks/toeic/a1/an-uong.json`. Script đọc mọi thư mục con, nên tên thư mục chỉ để dễ tìm; Deck thuộc Course và trình độ nào là do nội dung file. Deck nằm trong một Course (`course` là `slug` của Course, có trong `content/courses/` hoặc đã có trong database) với một nhãn trình độ `level` theo thang của Course đó:
 
 ```json
 {
