@@ -107,7 +107,7 @@ export function PracticeView({
       <SessionHeader
         backHref={backHref}
         exitLabel="Thoát luyện lại"
-        confirmExit={lesson !== null}
+        lessonUnderWay={lesson !== null}
         modeName={MODES[mode].practiceName}
         deckName={deckName}
       >
