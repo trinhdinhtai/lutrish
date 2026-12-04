@@ -254,8 +254,19 @@ describe("Curated Deck import", () => {
       expect.objectContaining({ slug: "ielts", title: "IELTS" }),
       expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
     ]);
-    const decks = await core.listCuratedDecks();
-    expect(new Set(decks.map((d) => d.course.slug))).toEqual(new Set(["toeic"]));
+    const decks = await core.listCuratedDecks({ course: "toeic" });
+    // The team's IELTS A1 sets are the same as its TOEIC A1 ones.
+    const ieltsDecks = await core.listCuratedDecks({ course: "ielts" });
+    expect(
+      Object.fromEntries(ieltsDecks.map((d) => [d.slug, `${d.level}: ${d.wordCount}`])),
+    ).toEqual({
+      "ielts-a1-an-uong": "1.0-2.5: 54",
+      "ielts-a1-cam-xuc": "1.0-2.5: 35",
+      "ielts-a1-con-nguoi": "1.0-2.5: 24",
+      "ielts-a1-kinh-te": "1.0-2.5: 10",
+      "ielts-a1-nha-cua": "1.0-2.5: 77",
+      "ielts-a1-suc-khoe": "1.0-2.5: 27",
+    });
 
     /** The number of Decks and of Words in them at a TOEIC level. */
     const atLevel = (level: string) => {

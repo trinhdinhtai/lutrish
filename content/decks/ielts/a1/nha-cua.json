@@ -1,0 +1,701 @@
+{
+  "slug": "ielts-a1-nha-cua",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "nha-cua",
+  "words": [
+    {
+      "term": "apartment",
+      "partOfSpeech": "n",
+      "meaning": "căn hộ",
+      "ipaUk": "/əˈpɑːtmənt/",
+      "ipaUs": "/əˈpɑːrtmənt/",
+      "example": "She lives in a small apartment near the city centre.",
+      "exampleTranslation": "Cô ấy sống trong một căn hộ nhỏ gần trung tâm thành phố."
+    },
+    {
+      "term": "aunt",
+      "partOfSpeech": "n",
+      "meaning": "dì/cô",
+      "ipaUk": "/ɑːnt/",
+      "ipaUs": "/ænt/",
+      "example": "My aunt is visiting us this weekend.",
+      "exampleTranslation": "Dì của tôi sẽ đến thăm chúng tôi vào cuối tuần này."
+    },
+    {
+      "term": "baby",
+      "partOfSpeech": "n",
+      "meaning": "em bé",
+      "ipaUk": "/ˈbeɪbi/",
+      "ipaUs": "/ˈbeɪbi/",
+      "example": "The baby is sleeping peacefully.",
+      "exampleTranslation": "Em bé đang ngủ yên bình."
+    },
+    {
+      "term": "bag",
+      "partOfSpeech": "n",
+      "meaning": "túi",
+      "ipaUk": "/bæɡ/",
+      "ipaUs": "/bæɡ/",
+      "example": "I put my books in a bag.",
+      "exampleTranslation": "Tôi để sách vào một cái túi."
+    },
+    {
+      "term": "bath",
+      "partOfSpeech": "n",
+      "meaning": "bồn tắm",
+      "ipaUk": "/bɑːθ/",
+      "ipaUs": "/bæθ/",
+      "example": "The bath in our hotel room was huge.",
+      "exampleTranslation": "Bồn tắm trong phòng khách sạn của chúng tôi rất rộng."
+    },
+    {
+      "term": "bathroom",
+      "partOfSpeech": "n",
+      "meaning": "phòng tắm",
+      "ipaUk": "/ˈbɑːθruːm/",
+      "ipaUs": "/ˈbæθruːm/",
+      "example": "The bathroom is next to the bedroom.",
+      "exampleTranslation": "Phòng tắm ở cạnh phòng ngủ."
+    },
+    {
+      "term": "bed",
+      "partOfSpeech": "n",
+      "meaning": "cái giường",
+      "ipaUk": "/bed/",
+      "ipaUs": "/bed/",
+      "example": "I go to bed at ten o'clock.",
+      "exampleTranslation": "Tôi đi ngủ lúc mười giờ."
+    },
+    {
+      "term": "bedroom",
+      "partOfSpeech": "n",
+      "meaning": "phòng ngủ",
+      "ipaUk": "/ˈbedruːm/",
+      "ipaUs": "/ˈbedruːm/",
+      "example": "My bedroom is very small.",
+      "exampleTranslation": "Phòng ngủ của tôi rất nhỏ."
+    },
+    {
+      "term": "boot",
+      "partOfSpeech": "n",
+      "meaning": "ủng",
+      "ipaUk": "/buːt/",
+      "ipaUs": "/buːt/",
+      "example": "She wore boots in the snow.",
+      "exampleTranslation": "Cô ấy đi ủng trong tuyết."
+    },
+    {
+      "term": "bottle",
+      "partOfSpeech": "n",
+      "meaning": "chai",
+      "ipaUk": "/ˈbɒtl/",
+      "ipaUs": "/ˈbɑːtl/",
+      "example": "I need a bottle of water.",
+      "exampleTranslation": "Tôi cần một chai nước."
+    },
+    {
+      "term": "box",
+      "partOfSpeech": "n",
+      "meaning": "hộp",
+      "ipaUk": "/bɒks/",
+      "ipaUs": "/bɑːks/",
+      "example": "I put the toys in a box.",
+      "exampleTranslation": "Tôi để đồ chơi vào một cái hộp."
+    },
+    {
+      "term": "boyfriend",
+      "partOfSpeech": "n",
+      "meaning": "bạn trai",
+      "ipaUk": "/ˈbɔɪfrend/",
+      "ipaUs": "/ˈbɔɪfrend/",
+      "example": "Her boyfriend is very nice.",
+      "exampleTranslation": "Bạn trai của cô ấy rất tốt."
+    },
+    {
+      "term": "brother",
+      "partOfSpeech": "n",
+      "meaning": "anh/em trai",
+      "ipaUk": "/ˈbrʌðə(r)/",
+      "ipaUs": "/ˈbrʌðər/",
+      "example": "My brother is taller than me.",
+      "exampleTranslation": "Anh trai tôi cao hơn tôi."
+    },
+    {
+      "term": "chair",
+      "partOfSpeech": "n",
+      "meaning": "ghế",
+      "ipaUk": "/tʃeə(r)/",
+      "ipaUs": "/tʃer/",
+      "example": "Please sit on the chair.",
+      "exampleTranslation": "Xin hãy ngồi lên ghế."
+    },
+    {
+      "term": "child",
+      "partOfSpeech": "n",
+      "meaning": "đứa trẻ",
+      "ipaUk": "/tʃaɪld/",
+      "ipaUs": "/tʃaɪld/",
+      "example": "The child is playing in the park.",
+      "exampleTranslation": "Đứa trẻ đang chơi trong công viên."
+    },
+    {
+      "term": "clean",
+      "partOfSpeech": "adj",
+      "meaning": "sạch",
+      "ipaUk": "/kliːn/",
+      "ipaUs": "/kliːn/",
+      "example": "The kitchen is clean.",
+      "exampleTranslation": "Nhà bếp sạch sẽ."
+    },
+    {
+      "term": "clock",
+      "partOfSpeech": "n",
+      "meaning": "đồng hồ",
+      "ipaUk": "/klɒk/",
+      "ipaUs": "/klɑːk/",
+      "example": "The clock on the wall shows three o'clock.",
+      "exampleTranslation": "Đồng hồ trên tường chỉ ba giờ."
+    },
+    {
+      "term": "clothes",
+      "partOfSpeech": "n",
+      "meaning": "quần áo",
+      "ipaUk": "/kləʊðz/",
+      "ipaUs": "/kloʊðz/",
+      "example": "I need to buy new clothes for summer.",
+      "exampleTranslation": "Tôi cần mua quần áo mới cho mùa hè."
+    },
+    {
+      "term": "coat",
+      "partOfSpeech": "n",
+      "meaning": "áo khoác",
+      "ipaUk": "/kəʊt/",
+      "ipaUs": "/koʊt/",
+      "example": "She put on her coat because it was cold outside.",
+      "exampleTranslation": "Cô ấy mặc áo khoác vì bên ngoài trời lạnh."
+    },
+    {
+      "term": "cousin",
+      "partOfSpeech": "n",
+      "meaning": "anh chị em họ",
+      "ipaUk": "/ˈkʌzn/",
+      "ipaUs": "/ˈkʌzn/",
+      "example": "My cousin is coming to visit us.",
+      "exampleTranslation": "Anh họ của tôi sắp đến thăm chúng tôi."
+    },
+    {
+      "term": "cup",
+      "partOfSpeech": "n",
+      "meaning": "cốc, tách",
+      "ipaUk": "/kʌp/",
+      "ipaUs": "/kʌp/",
+      "example": "She drinks tea from a small cup.",
+      "exampleTranslation": "Cô ấy uống trà từ một chiếc tách nhỏ."
+    },
+    {
+      "term": "dad",
+      "partOfSpeech": "n",
+      "meaning": "bố",
+      "ipaUk": "/dæd/",
+      "ipaUs": "/dæd/",
+      "example": "My dad is a teacher.",
+      "exampleTranslation": "Bố tôi là giáo viên."
+    },
+    {
+      "term": "daughter",
+      "partOfSpeech": "n",
+      "meaning": "con gái",
+      "ipaUk": "/ˈdɔːtə(r)/",
+      "ipaUs": "/ˈdɔːtər/",
+      "example": "My daughter is five years old.",
+      "exampleTranslation": "Con gái tôi năm tuổi."
+    },
+    {
+      "term": "desk",
+      "partOfSpeech": "n",
+      "meaning": "bàn làm việc",
+      "ipaUk": "/desk/",
+      "ipaUs": "/desk/",
+      "example": "She puts her books on the desk.",
+      "exampleTranslation": "Cô ấy đặt sách lên bàn làm việc."
+    },
+    {
+      "term": "dirty",
+      "partOfSpeech": "adj",
+      "meaning": "bẩn",
+      "ipaUk": "/ˈdɜːti/",
+      "ipaUs": "/ˈdɜːrti/",
+      "example": "My hands are dirty from gardening.",
+      "exampleTranslation": "Tay tôi bị bẩn vì làm vườn."
+    },
+    {
+      "term": "door",
+      "partOfSpeech": "n",
+      "meaning": "cửa",
+      "ipaUk": "/dɔː(r)/",
+      "ipaUs": "/dɔːr/",
+      "example": "Please close the door.",
+      "exampleTranslation": "Làm ơn đóng cửa lại."
+    },
+    {
+      "term": "downstairs",
+      "partOfSpeech": "adv",
+      "meaning": "ở tầng dưới",
+      "ipaUk": "/ˌdaʊnˈsteəz/",
+      "ipaUs": "/ˌdaʊnˈsterz/",
+      "example": "She went downstairs to answer the door.",
+      "exampleTranslation": "Cô ấy đi xuống tầng dưới để mở cửa."
+    },
+    {
+      "term": "dress",
+      "partOfSpeech": "n",
+      "meaning": "váy liền",
+      "ipaUk": "/dres/",
+      "ipaUs": "/dres/",
+      "example": "She wore a beautiful red dress to the party.",
+      "exampleTranslation": "Cô ấy mặc một chiếc váy liền đỏ đẹp đến bữa tiệc."
+    },
+    {
+      "term": "family",
+      "partOfSpeech": "n",
+      "meaning": "gia đình",
+      "ipaUk": "/ˈfæməli/",
+      "ipaUs": "/ˈfæməli/",
+      "example": "My family lives in a small town.",
+      "exampleTranslation": "Gia đình tôi sống ở một thị trấn nhỏ."
+    },
+    {
+      "term": "father",
+      "partOfSpeech": "n",
+      "meaning": "cha, bố",
+      "ipaUk": "/ˈfɑːðə(r)/",
+      "ipaUs": "/ˈfɑːðər/",
+      "example": "My father is tall.",
+      "exampleTranslation": "Bố tôi cao."
+    },
+    {
+      "term": "flat",
+      "partOfSpeech": "n",
+      "meaning": "căn hộ",
+      "ipaUk": "/flæt/",
+      "ipaUs": "/flæt/",
+      "example": "They live in a flat on the third floor.",
+      "exampleTranslation": "Họ sống trong một căn hộ ở tầng ba."
+    },
+    {
+      "term": "floor",
+      "partOfSpeech": "n",
+      "meaning": "sàn nhà",
+      "ipaUk": "/flɔː(r)/",
+      "ipaUs": "/flɔːr/",
+      "example": "The cat is sleeping on the floor.",
+      "exampleTranslation": "Con mèo đang ngủ trên sàn nhà."
+    },
+    {
+      "term": "garden",
+      "partOfSpeech": "n",
+      "meaning": "khu vườn",
+      "ipaUk": "/ˈɡɑːdn/",
+      "ipaUs": "/ˈɡɑːrdn/",
+      "example": "My grandmother loves working in her garden.",
+      "exampleTranslation": "Bà tôi thích làm việc trong khu vườn của bà."
+    },
+    {
+      "term": "girlfriend",
+      "partOfSpeech": "n",
+      "meaning": "bạn gái",
+      "ipaUk": "/ˈɡɜːlfrend/",
+      "ipaUs": "/ˈɡɜːrlfrend/",
+      "example": "She is my girlfriend.",
+      "exampleTranslation": "Cô ấy là bạn gái của tôi."
+    },
+    {
+      "term": "glass",
+      "partOfSpeech": "n",
+      "meaning": "thuỷ tinh",
+      "ipaUk": "/ɡlɑːs/",
+      "ipaUs": "/ɡlæs/",
+      "example": "The window is made of glass.",
+      "exampleTranslation": "Cửa sổ được làm bằng thuỷ tinh."
+    },
+    {
+      "term": "grandfather",
+      "partOfSpeech": "n",
+      "meaning": "ông (nội/ngoại)",
+      "ipaUk": "/ˈɡrænfɑːðə(r)/",
+      "ipaUs": "/ˈɡrænfɑːðər/",
+      "example": "My grandfather tells wonderful stories.",
+      "exampleTranslation": "Ông tôi kể những câu chuyện tuyệt vời."
+    },
+    {
+      "term": "grandmother",
+      "partOfSpeech": "n",
+      "meaning": "bà (nội/ngoại)",
+      "ipaUk": "/ˈɡrænmʌðə(r)/",
+      "ipaUs": "/ˈɡrænmʌðər/",
+      "example": "My grandmother bakes delicious biscuits.",
+      "exampleTranslation": "Bà tôi nướng bánh quy rất ngon."
+    },
+    {
+      "term": "grandparent",
+      "partOfSpeech": "n",
+      "meaning": "ông bà",
+      "ipaUk": "/ˈɡrænpeərənt/",
+      "ipaUs": "/ˈɡrænperənt/",
+      "example": "My grandparents live in the countryside.",
+      "exampleTranslation": "Ông bà tôi sống ở nông thôn."
+    },
+    {
+      "term": "hat",
+      "partOfSpeech": "n",
+      "meaning": "cái mũ",
+      "ipaUk": "/hæt/",
+      "ipaUs": "/hæt/",
+      "example": "She wore a red hat to the party.",
+      "exampleTranslation": "Cô ấy đội một chiếc mũ đỏ đến bữa tiệc."
+    },
+    {
+      "term": "home",
+      "partOfSpeech": "n",
+      "meaning": "nhà",
+      "ipaUk": "/həʊm/",
+      "ipaUs": "/hoʊm/",
+      "example": "My home is near the school.",
+      "exampleTranslation": "Nhà tôi ở gần trường học."
+    },
+    {
+      "term": "house",
+      "partOfSpeech": "n",
+      "meaning": "ngôi nhà",
+      "ipaUk": "/haʊs/",
+      "ipaUs": "/haʊs/",
+      "example": "They live in a big house.",
+      "exampleTranslation": "Họ sống trong một ngôi nhà lớn."
+    },
+    {
+      "term": "husband",
+      "partOfSpeech": "n",
+      "meaning": "chồng",
+      "ipaUk": "/ˈhʌzbənd/",
+      "ipaUs": "/ˈhʌzbənd/",
+      "example": "My husband and I have been married for ten years.",
+      "exampleTranslation": "Chồng tôi và tôi đã kết hôn được mười năm."
+    },
+    {
+      "term": "jacket",
+      "partOfSpeech": "n",
+      "meaning": "áo khoác",
+      "ipaUk": "/ˈdʒækɪt/",
+      "ipaUs": "/ˈdʒækɪt/",
+      "example": "He wore a warm jacket because it was cold outside.",
+      "exampleTranslation": "Anh ấy mặc một chiếc áo khoác ấm vì bên ngoài trời lạnh."
+    },
+    {
+      "term": "jeans",
+      "partOfSpeech": "n",
+      "meaning": "quần jeans",
+      "ipaUk": "/dʒiːnz/",
+      "ipaUs": "/dʒiːnz/",
+      "example": "She wore blue jeans and a T-shirt.",
+      "exampleTranslation": "Cô ấy mặc quần jeans xanh và áo phông."
+    },
+    {
+      "term": "key",
+      "partOfSpeech": "n",
+      "meaning": "chìa khoá",
+      "ipaUk": "/kiː/",
+      "ipaUs": "/kiː/",
+      "example": "I use my key to open the door.",
+      "exampleTranslation": "Tôi dùng chìa khoá để mở cửa."
+    },
+    {
+      "term": "kitchen",
+      "partOfSpeech": "n",
+      "meaning": "nhà bếp",
+      "ipaUk": "/ˈkɪtʃɪn/",
+      "ipaUs": "/ˈkɪtʃɪn/",
+      "example": "She is cooking dinner in the kitchen.",
+      "exampleTranslation": "Cô ấy đang nấu bữa tối trong nhà bếp."
+    },
+    {
+      "term": "married",
+      "partOfSpeech": "adj",
+      "meaning": "đã kết hôn",
+      "ipaUk": "/ˈmærid/",
+      "ipaUs": "/ˈmærid/",
+      "example": "She is married to a doctor.",
+      "exampleTranslation": "Cô ấy đã kết hôn với một bác sĩ."
+    },
+    {
+      "term": "mother",
+      "partOfSpeech": "n",
+      "meaning": "mẹ",
+      "ipaUk": "/ˈmʌðə(r)/",
+      "ipaUs": "/ˈmʌðər/",
+      "example": "My mother cooks delicious food.",
+      "exampleTranslation": "Mẹ tôi nấu đồ ăn ngon."
+    },
+    {
+      "term": "mum",
+      "partOfSpeech": "n",
+      "meaning": "mẹ",
+      "ipaUk": "/mʌm/",
+      "ipaUs": "/mʌm/",
+      "example": "My mum makes the best biscuits.",
+      "exampleTranslation": "Mẹ tôi làm bánh quy ngon nhất."
+    },
+    {
+      "term": "neighbour",
+      "partOfSpeech": "n",
+      "meaning": "hàng xóm",
+      "ipaUk": "/ˈneɪbə(r)/",
+      "ipaUs": "/ˈneɪbər/",
+      "example": "My neighbour is very friendly.",
+      "exampleTranslation": "Hàng xóm của tôi rất thân thiện."
+    },
+    {
+      "term": "paper",
+      "partOfSpeech": "n",
+      "meaning": "giấy",
+      "ipaUk": "/ˈpeɪpə(r)/",
+      "ipaUs": "/ˈpeɪpər/",
+      "example": "I need a piece of paper.",
+      "exampleTranslation": "Tôi cần một mảnh giấy."
+    },
+    {
+      "term": "parent",
+      "partOfSpeech": "n",
+      "meaning": "cha mẹ",
+      "ipaUk": "/ˈpeərənt/",
+      "ipaUs": "/ˈperənt/",
+      "example": "My parents are at home.",
+      "exampleTranslation": "Cha mẹ tôi đang ở nhà."
+    },
+    {
+      "term": "room",
+      "partOfSpeech": "n",
+      "meaning": "phòng",
+      "ipaUk": "/ruːm/",
+      "ipaUs": "/ruːm/",
+      "example": "My room is on the second floor.",
+      "exampleTranslation": "Phòng của tôi ở tầng hai."
+    },
+    {
+      "term": "routine",
+      "partOfSpeech": "n",
+      "meaning": "nếp sinh hoạt, thói quen hằng ngày",
+      "ipaUk": "/ruːˈtiːn/",
+      "ipaUs": "/ruːˈtiːn/",
+      "example": "My morning routine includes exercise.",
+      "exampleTranslation": "Thói quen buổi sáng của tôi bao gồm tập thể dục."
+    },
+    {
+      "term": "shirt",
+      "partOfSpeech": "n",
+      "meaning": "áo sơ mi",
+      "ipaUk": "/ʃɜːt/",
+      "ipaUs": "/ʃɜːrt/",
+      "example": "He wore a white shirt to the interview.",
+      "exampleTranslation": "Anh ấy mặc một chiếc áo sơ mi trắng đến buổi phỏng vấn."
+    },
+    {
+      "term": "shoe",
+      "partOfSpeech": "n",
+      "meaning": "giày",
+      "ipaUk": "/ʃuː/",
+      "ipaUs": "/ʃuː/",
+      "example": "I need to buy a new pair of shoes.",
+      "exampleTranslation": "Tôi cần mua một đôi giày mới."
+    },
+    {
+      "term": "shop",
+      "partOfSpeech": "n",
+      "meaning": "cửa hàng",
+      "ipaUk": "/ʃɒp/",
+      "ipaUs": "/ʃɑːp/",
+      "example": "I went to the shop to buy some milk.",
+      "exampleTranslation": "Tôi đến cửa hàng để mua ít sữa."
+    },
+    {
+      "term": "shopping",
+      "partOfSpeech": "n",
+      "meaning": "mua sắm",
+      "ipaUk": "/ˈʃɒpɪŋ/",
+      "ipaUs": "/ˈʃɑːpɪŋ/",
+      "example": "I do my shopping at the supermarket every Saturday.",
+      "exampleTranslation": "Tôi đi mua sắm ở siêu thị mỗi thứ Bảy."
+    },
+    {
+      "term": "shower",
+      "partOfSpeech": "n",
+      "meaning": "vòi sen",
+      "ipaUk": "/ˈʃaʊə(r)/",
+      "ipaUs": "/ˈʃaʊər/",
+      "example": "I take a shower every morning.",
+      "exampleTranslation": "Tôi tắm vòi sen mỗi sáng."
+    },
+    {
+      "term": "sister",
+      "partOfSpeech": "n",
+      "meaning": "chị/em gái",
+      "ipaUk": "/ˈsɪstə(r)/",
+      "ipaUs": "/ˈsɪstər/",
+      "example": "My sister is younger than me.",
+      "exampleTranslation": "Em gái tôi nhỏ tuổi hơn tôi."
+    },
+    {
+      "term": "skirt",
+      "partOfSpeech": "n",
+      "meaning": "váy",
+      "ipaUk": "/skɜːt/",
+      "ipaUs": "/skɜːrt/",
+      "example": "She wore a long skirt to the party.",
+      "exampleTranslation": "Cô ấy mặc một chiếc váy dài đến bữa tiệc."
+    },
+    {
+      "term": "sleep",
+      "partOfSpeech": "v",
+      "meaning": "ngủ",
+      "ipaUk": "/sliːp/",
+      "ipaUs": "/sliːp/",
+      "example": "I sleep eight hours every night.",
+      "exampleTranslation": "Tôi ngủ tám tiếng mỗi đêm."
+    },
+    {
+      "term": "son",
+      "partOfSpeech": "n",
+      "meaning": "con trai",
+      "ipaUk": "/sʌn/",
+      "ipaUs": "/sʌn/",
+      "example": "My son is five years old.",
+      "exampleTranslation": "Con trai tôi năm tuổi."
+    },
+    {
+      "term": "sweater",
+      "partOfSpeech": "n",
+      "meaning": "áo len",
+      "ipaUk": "/ˈswetə(r)/",
+      "ipaUs": "/ˈswetər/",
+      "example": "She wore a warm sweater in winter.",
+      "exampleTranslation": "Cô ấy mặc một chiếc áo len ấm vào mùa đông."
+    },
+    {
+      "term": "t-shirt",
+      "partOfSpeech": "n",
+      "meaning": "áo thun",
+      "ipaUk": "/ˈtiː ʃɜːt/",
+      "ipaUs": "/ˈtiː ʃɜːrt/",
+      "example": "He bought a new T-shirt yesterday.",
+      "exampleTranslation": "Anh ấy đã mua một chiếc áo thun mới hôm qua."
+    },
+    {
+      "term": "table",
+      "partOfSpeech": "n",
+      "meaning": "cái bàn",
+      "ipaUk": "/ˈteɪbl/",
+      "ipaUs": "/ˈteɪbl/",
+      "example": "There is a book on the table.",
+      "exampleTranslation": "Có một quyển sách trên bàn."
+    },
+    {
+      "term": "toilet",
+      "partOfSpeech": "n",
+      "meaning": "nhà vệ sinh",
+      "ipaUk": "/ˈtɔɪlət/",
+      "ipaUs": "/ˈtɔɪlət/",
+      "example": "Where is the toilet?",
+      "exampleTranslation": "Nhà vệ sinh ở đâu?"
+    },
+    {
+      "term": "trousers",
+      "partOfSpeech": "n",
+      "meaning": "quần dài",
+      "ipaUk": "/ˈtraʊzəz/",
+      "ipaUs": "/ˈtraʊzərz/",
+      "example": "He wore a blue shirt and black trousers.",
+      "exampleTranslation": "Anh ấy mặc áo sơ mi xanh và quần dài đen."
+    },
+    {
+      "term": "umbrella",
+      "partOfSpeech": "n",
+      "meaning": "ô, dù",
+      "ipaUk": "/ʌmˈbrelə/",
+      "ipaUs": "/ʌmˈbrelə/",
+      "example": "Take an umbrella; it's raining.",
+      "exampleTranslation": "Mang ô đi, trời đang mưa."
+    },
+    {
+      "term": "uncle",
+      "partOfSpeech": "n",
+      "meaning": "chú, bác, cậu",
+      "ipaUk": "/ˈʌŋkl/",
+      "ipaUs": "/ˈʌŋkl/",
+      "example": "My uncle lives in London.",
+      "exampleTranslation": "Chú tôi sống ở Luân Đôn."
+    },
+    {
+      "term": "upstairs",
+      "partOfSpeech": "adv",
+      "meaning": "lên gác, ở tầng trên",
+      "ipaUk": "/ˌʌpˈsteəz/",
+      "ipaUs": "/ˌʌpˈsterz/",
+      "example": "The bedroom is upstairs.",
+      "exampleTranslation": "Phòng ngủ ở trên gác."
+    },
+    {
+      "term": "wake",
+      "partOfSpeech": "v",
+      "meaning": "thức dậy",
+      "ipaUk": "/weɪk/",
+      "ipaUs": "/weɪk/",
+      "example": "I usually wake at 7 a.m. every day.",
+      "exampleTranslation": "Tôi thường thức dậy lúc 7 giờ sáng mỗi ngày."
+    },
+    {
+      "term": "wall",
+      "partOfSpeech": "n",
+      "meaning": "bức tường",
+      "ipaUk": "/wɔːl/",
+      "ipaUs": "/wɔːl/",
+      "example": "The wall around the city is very old.",
+      "exampleTranslation": "Bức tường quanh thành phố rất cũ."
+    },
+    {
+      "term": "wash",
+      "partOfSpeech": "v",
+      "meaning": "rửa, giặt",
+      "ipaUk": "/wɒʃ/",
+      "ipaUs": "/wɑːʃ/",
+      "example": "I wash my hands before eating.",
+      "exampleTranslation": "Tôi rửa tay trước khi ăn."
+    },
+    {
+      "term": "wear",
+      "partOfSpeech": "v",
+      "meaning": "mặc, đeo",
+      "ipaUk": "/weə(r)/",
+      "ipaUs": "/wer/",
+      "example": "I wear a coat when it is cold.",
+      "exampleTranslation": "Tôi mặc áo khoác khi trời lạnh."
+    },
+    {
+      "term": "wife",
+      "partOfSpeech": "n",
+      "meaning": "vợ",
+      "ipaUk": "/waɪf/",
+      "ipaUs": "/waɪf/",
+      "example": "My wife and I have been married for ten years.",
+      "exampleTranslation": "Vợ tôi và tôi đã kết hôn được mười năm."
+    },
+    {
+      "term": "window",
+      "partOfSpeech": "n",
+      "meaning": "cửa sổ",
+      "ipaUk": "/ˈwɪndəʊ/",
+      "ipaUs": "/ˈwɪndoʊ/",
+      "example": "Please open the window; it's hot in here.",
+      "exampleTranslation": "Làm ơn mở cửa sổ; trong này nóng quá."
+    }
+  ]
+}

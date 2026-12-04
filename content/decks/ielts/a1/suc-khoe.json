@@ -1,0 +1,251 @@
+{
+  "slug": "ielts-a1-suc-khoe",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "suc-khoe",
+  "words": [
+    {
+      "term": "arm",
+      "partOfSpeech": "n",
+      "meaning": "cánh tay",
+      "ipaUk": "/ɑːm/",
+      "ipaUs": "/ɑːrm/",
+      "example": "She broke her arm while playing football.",
+      "exampleTranslation": "Cô ấy bị gãy cánh tay khi chơi bóng đá."
+    },
+    {
+      "term": "body",
+      "partOfSpeech": "n",
+      "meaning": "cơ thể",
+      "ipaUk": "/ˈbɒdi/",
+      "ipaUs": "/ˈbɑːdi/",
+      "example": "Exercise is good for your body.",
+      "exampleTranslation": "Tập thể dục tốt cho cơ thể của bạn."
+    },
+    {
+      "term": "die",
+      "partOfSpeech": "v",
+      "meaning": "chết",
+      "ipaUk": "/daɪ/",
+      "ipaUs": "/daɪ/",
+      "example": "My grandfather died last year.",
+      "exampleTranslation": "Ông tôi đã chết năm ngoái."
+    },
+    {
+      "term": "doctor",
+      "partOfSpeech": "n",
+      "meaning": "bác sĩ",
+      "ipaUk": "/ˈdɒktə(r)/",
+      "ipaUs": "/ˈdɑːktər/",
+      "example": "The doctor gave me some medicine.",
+      "exampleTranslation": "Bác sĩ đưa cho tôi một ít thuốc."
+    },
+    {
+      "term": "ear",
+      "partOfSpeech": "n",
+      "meaning": "tai",
+      "ipaUk": "/ɪə(r)/",
+      "ipaUs": "/ɪr/",
+      "example": "She whispered something in my ear.",
+      "exampleTranslation": "Cô ấy thì thầm điều gì đó vào tai tôi."
+    },
+    {
+      "term": "exercise",
+      "partOfSpeech": "n",
+      "meaning": "sự tập thể dục, luyện tập",
+      "ipaUk": "/ˈeksəsaɪz/",
+      "ipaUs": "/ˈeksərsaɪz/",
+      "example": "I do exercise every morning.",
+      "exampleTranslation": "Tôi tập thể dục mỗi sáng."
+    },
+    {
+      "term": "eye",
+      "partOfSpeech": "n",
+      "meaning": "mắt",
+      "ipaUk": "/aɪ/",
+      "ipaUs": "/aɪ/",
+      "example": "She has beautiful blue eyes.",
+      "exampleTranslation": "Cô ấy có đôi mắt xanh tuyệt đẹp."
+    },
+    {
+      "term": "face",
+      "partOfSpeech": "n",
+      "meaning": "khuôn mặt",
+      "ipaUk": "/feɪs/",
+      "ipaUs": "/feɪs/",
+      "example": "She has a smile on her face.",
+      "exampleTranslation": "Cô ấy có một nụ cười trên khuôn mặt."
+    },
+    {
+      "term": "fat",
+      "partOfSpeech": "adj",
+      "meaning": "béo, mập",
+      "ipaUk": "/fæt/",
+      "ipaUs": "/fæt/",
+      "example": "The cat is fat.",
+      "exampleTranslation": "Con mèo béo."
+    },
+    {
+      "term": "fine",
+      "partOfSpeech": "adj",
+      "meaning": "khoẻ, ổn",
+      "ipaUk": "/faɪn/",
+      "ipaUs": "/faɪn/",
+      "example": "I'm fine, thank you.",
+      "exampleTranslation": "Tôi khoẻ, cảm ơn bạn."
+    },
+    {
+      "term": "foot",
+      "partOfSpeech": "n",
+      "meaning": "bàn chân",
+      "ipaUk": "/fʊt/",
+      "ipaUs": "/fʊt/",
+      "example": "My foot hurts.",
+      "exampleTranslation": "Bàn chân tôi đau."
+    },
+    {
+      "term": "gym",
+      "partOfSpeech": "n",
+      "meaning": "phòng tập thể dục",
+      "ipaUk": "/dʒɪm/",
+      "ipaUs": "/dʒɪm/",
+      "example": "I go to the gym every morning before work.",
+      "exampleTranslation": "Tôi đến phòng tập thể dục mỗi sáng trước khi đi làm."
+    },
+    {
+      "term": "hair",
+      "partOfSpeech": "n",
+      "meaning": "tóc",
+      "ipaUk": "/heə(r)/",
+      "ipaUs": "/her/",
+      "example": "She has long brown hair.",
+      "exampleTranslation": "Cô ấy có mái tóc dài màu nâu."
+    },
+    {
+      "term": "hand",
+      "partOfSpeech": "n",
+      "meaning": "bàn tay",
+      "ipaUk": "/hænd/",
+      "ipaUs": "/hænd/",
+      "example": "She raised her hand to ask a question.",
+      "exampleTranslation": "Cô ấy giơ tay để hỏi một câu hỏi."
+    },
+    {
+      "term": "head",
+      "partOfSpeech": "n",
+      "meaning": "cái đầu",
+      "ipaUk": "/hed/",
+      "ipaUs": "/hed/",
+      "example": "She has a hat on her head.",
+      "exampleTranslation": "Cô ấy có một chiếc mũ trên đầu."
+    },
+    {
+      "term": "health",
+      "partOfSpeech": "n",
+      "meaning": "sức khoẻ",
+      "ipaUk": "/helθ/",
+      "ipaUs": "/helθ/",
+      "example": "She is in good health.",
+      "exampleTranslation": "Cô ấy có sức khoẻ tốt."
+    },
+    {
+      "term": "healthy",
+      "partOfSpeech": "adj",
+      "meaning": "khoẻ mạnh",
+      "ipaUk": "/ˈhelθi/",
+      "ipaUs": "/ˈhelθi/",
+      "example": "My grandfather is 80 but still very healthy.",
+      "exampleTranslation": "Ông tôi đã 80 tuổi nhưng vẫn rất khoẻ mạnh."
+    },
+    {
+      "term": "hospital",
+      "partOfSpeech": "n",
+      "meaning": "bệnh viện",
+      "ipaUk": "/ˈhɒspɪtl/",
+      "ipaUs": "/ˈhɑːspɪtl/",
+      "example": "She works at the hospital.",
+      "exampleTranslation": "Cô ấy làm việc ở bệnh viện."
+    },
+    {
+      "term": "leg",
+      "partOfSpeech": "n",
+      "meaning": "chân",
+      "ipaUk": "/leɡ/",
+      "ipaUs": "/leɡ/",
+      "example": "She broke her leg while skiing.",
+      "exampleTranslation": "Cô ấy bị gãy chân khi trượt tuyết."
+    },
+    {
+      "term": "mouth",
+      "partOfSpeech": "n",
+      "meaning": "miệng",
+      "ipaUk": "/maʊθ/",
+      "ipaUs": "/maʊθ/",
+      "example": "Open your mouth and say 'Ah'.",
+      "exampleTranslation": "Há miệng ra và nói 'A'."
+    },
+    {
+      "term": "nose",
+      "partOfSpeech": "n",
+      "meaning": "mũi",
+      "ipaUk": "/nəʊz/",
+      "ipaUs": "/noʊz/",
+      "example": "She has a small nose.",
+      "exampleTranslation": "Cô ấy có cái mũi nhỏ."
+    },
+    {
+      "term": "nurse",
+      "partOfSpeech": "n",
+      "meaning": "y tá",
+      "ipaUk": "/nɜːs/",
+      "ipaUs": "/nɜːrs/",
+      "example": "The nurse takes care of the patients.",
+      "exampleTranslation": "Y tá chăm sóc bệnh nhân."
+    },
+    {
+      "term": "see",
+      "partOfSpeech": "v",
+      "meaning": "nhìn thấy",
+      "ipaUk": "/siː/",
+      "ipaUs": "/siː/",
+      "example": "I can see the mountains from my window.",
+      "exampleTranslation": "Tôi có thể nhìn thấy những ngọn núi từ cửa sổ của mình."
+    },
+    {
+      "term": "sick",
+      "partOfSpeech": "adj",
+      "meaning": "ốm",
+      "ipaUk": "/sɪk/",
+      "ipaUs": "/sɪk/",
+      "example": "She is sick and cannot come to school.",
+      "exampleTranslation": "Cô ấy bị ốm và không thể đến trường."
+    },
+    {
+      "term": "strong",
+      "partOfSpeech": "adj",
+      "meaning": "khoẻ, mạnh",
+      "ipaUk": "/strɒŋ/",
+      "ipaUs": "/strɔːŋ/",
+      "example": "He is very strong and can lift heavy boxes.",
+      "exampleTranslation": "Anh ấy rất khoẻ và có thể nâng những chiếc hộp nặng."
+    },
+    {
+      "term": "tired",
+      "partOfSpeech": "adj",
+      "meaning": "mệt mỏi",
+      "ipaUk": "/ˈtaɪəd/",
+      "ipaUs": "/ˈtaɪərd/",
+      "example": "I am tired after work.",
+      "exampleTranslation": "Tôi mệt mỏi sau giờ làm."
+    },
+    {
+      "term": "tooth",
+      "partOfSpeech": "n",
+      "meaning": "răng",
+      "ipaUk": "/tuːθ/",
+      "ipaUs": "/tuːθ/",
+      "example": "I broke a tooth when I fell.",
+      "exampleTranslation": "Tôi bị gãy một chiếc răng khi ngã."
+    }
+  ]
+}

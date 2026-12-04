@@ -1,0 +1,224 @@
+{
+  "slug": "ielts-a1-con-nguoi",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "con-nguoi",
+  "words": [
+    {
+      "term": "partner",
+      "partOfSpeech": "n",
+      "meaning": "bạn cùng cặp (trong một hoạt động)",
+      "ipaUk": "/ˈpɑːtnə(r)/",
+      "ipaUs": "/ˈpɑːrtnər/",
+      "example": "Work with a partner and practise the dialogue.",
+      "exampleTranslation": "Hãy làm việc cùng một bạn và luyện đoạn hội thoại."
+    },
+    {
+      "term": "adult",
+      "partOfSpeech": "n",
+      "meaning": "người lớn, người trưởng thành",
+      "ipaUk": "/ˈædʌlt/",
+      "ipaUs": "/əˈdʌlt/",
+      "example": "Children must be accompanied by an adult.",
+      "exampleTranslation": "Trẻ em phải có người lớn đi cùng."
+    },
+    {
+      "term": "age",
+      "partOfSpeech": "n",
+      "meaning": "tuổi",
+      "ipaUk": "/eɪdʒ/",
+      "ipaUs": "/eɪdʒ/",
+      "example": "She left school at the age of sixteen.",
+      "exampleTranslation": "Cô ấy thôi học ở tuổi mười sáu."
+    },
+    {
+      "term": "beautiful",
+      "partOfSpeech": "adj",
+      "meaning": "đẹp",
+      "ipaUk": "/ˈbjuːtɪfl/",
+      "ipaUs": "/ˈbjuːtɪfl/",
+      "example": "She has a beautiful smile.",
+      "exampleTranslation": "Cô ấy có nụ cười đẹp."
+    },
+    {
+      "term": "birthday",
+      "partOfSpeech": "n",
+      "meaning": "sinh nhật",
+      "ipaUk": "/ˈbɜːθdeɪ/",
+      "ipaUs": "/ˈbɜːrθdeɪ/",
+      "example": "Today is my birthday.",
+      "exampleTranslation": "Hôm nay là sinh nhật của tôi."
+    },
+    {
+      "term": "blonde",
+      "partOfSpeech": "adj",
+      "meaning": "vàng hoe",
+      "ipaUk": "/blɒnd/",
+      "ipaUs": "/blɑːnd/",
+      "example": "She has long blonde hair.",
+      "exampleTranslation": "Cô ấy có mái tóc dài vàng hoe."
+    },
+    {
+      "term": "born",
+      "partOfSpeech": "v",
+      "meaning": "được sinh ra",
+      "ipaUk": "/bɔːn/",
+      "ipaUs": "/bɔːrn/",
+      "example": "She was born in 1990.",
+      "exampleTranslation": "Cô ấy được sinh ra năm 1990."
+    },
+    {
+      "term": "boy",
+      "partOfSpeech": "n",
+      "meaning": "bé trai",
+      "ipaUk": "/bɔɪ/",
+      "ipaUs": "/bɔɪ/",
+      "example": "The boy is playing in the park.",
+      "exampleTranslation": "Bé trai đang chơi trong công viên."
+    },
+    {
+      "term": "dear",
+      "partOfSpeech": "adj",
+      "meaning": "thân mến",
+      "ipaUk": "/dɪə(r)/",
+      "ipaUs": "/dɪr/",
+      "example": "Dear Mr. Smith, I am writing to apply for the position.",
+      "exampleTranslation": "Ông Smith thân mến, tôi viết thư này để ứng tuyển vị trí."
+    },
+    {
+      "term": "friend",
+      "partOfSpeech": "n",
+      "meaning": "bạn bè",
+      "ipaUk": "/frend/",
+      "ipaUs": "/frend/",
+      "example": "She is my best friend.",
+      "exampleTranslation": "Cô ấy là bạn thân nhất của tôi."
+    },
+    {
+      "term": "girl",
+      "partOfSpeech": "n",
+      "meaning": "bé gái, cô gái",
+      "ipaUk": "/ɡɜːl/",
+      "ipaUs": "/ɡɜːrl/",
+      "example": "The girl is playing with her doll.",
+      "exampleTranslation": "Bé gái đang chơi với búp bê của mình."
+    },
+    {
+      "term": "life",
+      "partOfSpeech": "n",
+      "meaning": "cuộc sống",
+      "ipaUk": "/laɪf/",
+      "ipaUs": "/laɪf/",
+      "example": "Life is beautiful.",
+      "exampleTranslation": "Cuộc sống thật đẹp."
+    },
+    {
+      "term": "live",
+      "partOfSpeech": "v",
+      "meaning": "sống",
+      "ipaUk": "/lɪv/",
+      "ipaUs": "/lɪv/",
+      "example": "I live in Hanoi.",
+      "exampleTranslation": "Tôi sống ở Hà Nội."
+    },
+    {
+      "term": "man",
+      "partOfSpeech": "n",
+      "meaning": "đàn ông",
+      "ipaUk": "/mæn/",
+      "ipaUs": "/mæn/",
+      "example": "The man is reading a book.",
+      "exampleTranslation": "Người đàn ông đang đọc sách."
+    },
+    {
+      "term": "meet",
+      "partOfSpeech": "v",
+      "meaning": "gặp",
+      "ipaUk": "/miːt/",
+      "ipaUs": "/miːt/",
+      "example": "I met an old friend at the supermarket yesterday.",
+      "exampleTranslation": "Hôm qua tôi tình cờ gặp một người bạn cũ ở siêu thị."
+    },
+    {
+      "term": "member",
+      "partOfSpeech": "n",
+      "meaning": "thành viên",
+      "ipaUk": "/ˈmembə(r)/",
+      "ipaUs": "/ˈmembər/",
+      "example": "He is a member of the chess club.",
+      "exampleTranslation": "Anh ấy là thành viên của câu lạc bộ cờ vua."
+    },
+    {
+      "term": "old",
+      "partOfSpeech": "adj",
+      "meaning": "già",
+      "ipaUk": "/əʊld/",
+      "ipaUs": "/oʊld/",
+      "example": "My grandfather is very old.",
+      "exampleTranslation": "Ông tôi rất già."
+    },
+    {
+      "term": "people",
+      "partOfSpeech": "n",
+      "meaning": "người, mọi người",
+      "ipaUk": "/ˈpiːpl/",
+      "ipaUs": "/ˈpiːpl/",
+      "example": "There were a lot of people at the concert.",
+      "exampleTranslation": "Có rất nhiều người ở buổi hoà nhạc."
+    },
+    {
+      "term": "person",
+      "partOfSpeech": "n",
+      "meaning": "người",
+      "ipaUk": "/ˈpɜːsn/",
+      "ipaUs": "/ˈpɜːrsn/",
+      "example": "She is a kind person.",
+      "exampleTranslation": "Cô ấy là một người tốt bụng."
+    },
+    {
+      "term": "pretty",
+      "partOfSpeech": "adj",
+      "meaning": "xinh đẹp",
+      "ipaUk": "/ˈprɪti/",
+      "ipaUs": "/ˈprɪti/",
+      "example": "She has a pretty smile.",
+      "exampleTranslation": "Cô ấy có nụ cười xinh đẹp."
+    },
+    {
+      "term": "teenager",
+      "partOfSpeech": "n",
+      "meaning": "thiếu niên",
+      "ipaUk": "/ˈtiːneɪdʒə(r)/",
+      "ipaUs": "/ˈtiːneɪdʒər/",
+      "example": "The teenager likes to play video games.",
+      "exampleTranslation": "Cậu thiếu niên thích chơi trò chơi điện tử."
+    },
+    {
+      "term": "welcome",
+      "partOfSpeech": "v",
+      "meaning": "chào đón",
+      "ipaUk": "/ˈwelkəm/",
+      "ipaUs": "/ˈwelkəm/",
+      "example": "I welcome my friends to my house.",
+      "exampleTranslation": "Tôi chào đón bạn bè đến nhà tôi."
+    },
+    {
+      "term": "woman",
+      "partOfSpeech": "n",
+      "meaning": "phụ nữ",
+      "ipaUk": "/ˈwʊmən/",
+      "ipaUs": "/ˈwʊmən/",
+      "example": "The woman is reading a book.",
+      "exampleTranslation": "Người phụ nữ đang đọc sách."
+    },
+    {
+      "term": "young",
+      "partOfSpeech": "adj",
+      "meaning": "trẻ",
+      "ipaUk": "/jʌŋ/",
+      "ipaUs": "/jʌŋ/",
+      "example": "She has a young cat.",
+      "exampleTranslation": "Cô ấy có một con mèo non."
+    }
+  ]
+}
