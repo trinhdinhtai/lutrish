@@ -6,8 +6,7 @@ import { ChevronRight, CircleCheck, Play } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { ProgressRing } from "@/components/progress-ring";
-import { Separator } from "@/components/ui/separator";
+import { ProgressHeader } from "@/components/progress-header";
 import type { CuratedDeckSummary } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
@@ -19,6 +18,7 @@ import {
   practicePath,
 } from "@/app/tu-vung-labels";
 import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
+import { deckProgress } from "@/app/tu-vung/deck-progress";
 import { TOPIC_ICONS } from "../../topic-icons";
 import { TOPIC_GRID, TopicsSkeleton } from "@/components/loading";
 
@@ -65,35 +65,19 @@ async function BandTopics({ params }: { params: Props["params"] }) {
   // decksInProgress puts the latest first.
   const resume = inProgress.find((d) => decks.some((deck) => deck.slug === d.slug));
 
-  const wordCount = decks.reduce((sum, d) => sum + d.wordCount, 0);
-  const learnedCount = decks.reduce((sum, d) => sum + (learned[d.slug] ?? 0), 0);
-  const doneCount = decks.filter(
-    (d) => d.wordCount > 0 && (learned[d.slug] ?? 0) >= d.wordCount,
-  ).length;
   return (
     <>
       {/* Where the level sits is in the frame's bar above (@thanh). */}
-      <header className="flex flex-col gap-4 @xl:flex-row @xl:items-center @xl:justify-between">
-        {/* A ring stays compact where a bar would cross a wide page as a sliver. */}
-        <div className="flex items-center gap-4">
-          <ProgressRing
-            value={learnedCount}
-            max={wordCount}
-            label="Tiến độ của trình độ"
-            valueText={`${learnedCount}/${wordCount} từ đã học, ${doneCount}/${decks.length} chủ đề đã xong`}
-          />
-          <div className="flex min-w-0 flex-col gap-2">
-            <h1 className="text-2xl font-semibold tracking-tight text-balance">
-              <span className="sr-only">{course.title} </span>
-              {levelLabel(course.levelScale, level)}
-            </h1>
-            <div className="flex gap-4">
-              <LevelFigure done={learnedCount} total={wordCount} label="Từ đã học" />
-              <Separator orientation="vertical" />
-              <LevelFigure done={doneCount} total={decks.length} label="Chủ đề đã xong" />
-            </div>
-          </div>
-        </div>
+      <ProgressHeader
+        title={
+          <>
+            <span className="sr-only">{course.title} </span>
+            {levelLabel(course.levelScale, level)}
+          </>
+        }
+        label="Tiến độ của trình độ"
+        progress={deckProgress(decks, learned)}
+      >
         {/*
          * Straight into the Learn Session, in Ghi nhớ sâu, so a Deck under
          * way low in the grid needs no scrolling; Học nhanh is its card's.
@@ -110,7 +94,7 @@ async function BandTopics({ params }: { params: Props["params"] }) {
             <span className="truncate">Tiếp tục: {resume.topic.name}</span>
           </Link>
         )}
-      </header>
+      </ProgressHeader>
       <ul className={TOPIC_GRID}>
         {decks.map((deck) => (
           <li key={deck.slug}>
@@ -123,19 +107,6 @@ async function BandTopics({ params }: { params: Props["params"] }) {
         ))}
       </ul>
     </>
-  );
-}
-
-/** One figure of a level: how many of how many, over what it counts. */
-function LevelFigure({ done, total, label }: { done: number; total: number; label: string }) {
-  return (
-    <p className="flex flex-col">
-      <span className="text-xl font-semibold tabular-nums">
-        {done}
-        <span className="text-sm font-normal text-muted-foreground">/{total}</span>
-      </span>
-      <span className="text-sm text-muted-foreground">{label}</span>
-    </p>
   );
 }
 
