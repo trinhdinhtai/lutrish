@@ -40,6 +40,7 @@ import {
 } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Kbd } from "@/components/ui/kbd";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { Progress } from "@/components/ui/progress";
 import { playFeedback } from "@/components/feedback-sound";
 import { cn } from "@/lib/utils";
@@ -139,13 +140,24 @@ const SHORTCUTS: { title: string; keys: { key: string; does: string }[] }[] = [
 function ShortcutsDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogTrigger
-        aria-label="Phím tắt"
-        title="Phím tắt (?)"
-        className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "-mr-2 ml-auto shrink-0 max-sm:hidden" })}
-      >
-        <Keyboard />
-      </DialogTrigger>
+      <Tooltip>
+        <TooltipTrigger
+          render={
+            <DialogTrigger
+              aria-label="Phím tắt"
+              aria-keyshortcuts="?"
+              className={buttonVariants({
+                variant: "ghost",
+                size: "icon-lg",
+                className: "-mr-2 ml-auto shrink-0 max-sm:hidden",
+              })}
+            />
+          }
+        >
+          <Keyboard />
+        </TooltipTrigger>
+        <TooltipContent side="bottom">Phím tắt (?)</TooltipContent>
+      </Tooltip>
       <DialogContent className="sm:max-w-sm">
         <DialogHeader>
           <DialogTitle>Phím tắt</DialogTitle>
