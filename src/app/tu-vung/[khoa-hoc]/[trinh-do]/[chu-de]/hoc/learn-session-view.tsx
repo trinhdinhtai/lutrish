@@ -164,7 +164,7 @@ export function LearnSessionView({
       <AccentContext value={accent}>
         <SessionHeader
           backHref={backHref}
-          confirmExit={lesson !== null}
+          lessonUnderWay={lesson !== null}
           modeName={MODES[mode].learnName}
           deckName={deckName}
         >

@@ -15,6 +15,7 @@ import {
   Check,
   CircleCheck,
   CircleX,
+  Keyboard,
   Lightbulb,
   X,
 } from "lucide-react";
@@ -30,6 +31,13 @@ import {
 } from "@/components/ui/alert-dialog";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogHeader,
+  DialogTitle,
+  DialogTrigger,
+} from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Kbd } from "@/components/ui/kbd";
 import { Progress } from "@/components/ui/progress";
@@ -107,11 +115,68 @@ function KeyHint({ children }: { children: ReactNode }) {
   );
 }
 
+/** The lesson's keys, by round, as Phím tắt lists them. */
+const SHORTCUTS: { title: string; keys: { key: string; does: string }[] }[] = [
+  { title: "Quiz, Quiz ngược", keys: [{ key: "1 – 4", does: "Chọn đáp án" }] },
+  {
+    title: "Lật thẻ",
+    keys: [
+      { key: "Space", does: "Hiện đáp án" },
+      { key: "1 / 2", does: "Chưa nhớ / Đã nhớ" },
+    ],
+  },
+  {
+    title: "Mọi vòng",
+    keys: [
+      { key: "Enter", does: "Tiếp tục" },
+      { key: "Esc", does: "Thoát bài" },
+      { key: "?", does: "Mở bảng này" },
+    ],
+  },
+];
+
+/** Phím tắt: the lesson's keys, opened from the header or with `?`. */
+function ShortcutsDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
+  return (
+    <Dialog open={open} onOpenChange={onOpenChange}>
+      <DialogTrigger
+        aria-label="Phím tắt"
+        title="Phím tắt (?)"
+        className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "-mr-2 ml-auto shrink-0 max-sm:hidden" })}
+      >
+        <Keyboard />
+      </DialogTrigger>
+      <DialogContent className="sm:max-w-sm">
+        <DialogHeader>
+          <DialogTitle>Phím tắt</DialogTitle>
+        </DialogHeader>
+        <div className="flex flex-col gap-4">
+          {SHORTCUTS.map(({ title, keys }) => (
+            <section key={title} className="flex flex-col gap-2">
+              <h2 className="text-sm font-medium text-muted-foreground">{title}</h2>
+              <dl className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-2">
+                {keys.map(({ key, does }) => (
+                  <div key={key} className="contents">
+                    <dt>
+                      <Kbd>{key}</Kbd>
+                    </dt>
+                    <dd>{does}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          ))}
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 /** The top of the session: the way out, what is being learned, and how far along. */
 export function SessionHeader({
   backHref,
   exitLabel = "Thoát học từ mới",
-  confirmExit = false,
+  lessonUnderWay = false,
   modeName,
   deckName,
   children,
@@ -119,18 +184,31 @@ export function SessionHeader({
   backHref: string;
   /** What the way out says to screen readers. */
   exitLabel?: string;
-  /** Whether a lesson is under way, so leaving asks first: its progress is lost. */
-  confirmExit?: boolean;
+  /**
+   * Whether a lesson is under way: leaving then asks first, as its progress
+   * is lost, and its keys have Phím tắt.
+   */
+  lessonUnderWay?: boolean;
   modeName: string;
   deckName: string;
   children?: ReactNode;
 }) {
   const exitClass = buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2 shrink-0" });
+  const [exitOpen, setExitOpen] = useState(false);
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+
+  // Esc asks to leave; ? opens Phím tắt.
+  useLessonKeys((event) => {
+    if (!lessonUnderWay) return;
+    if (event.key === "Escape") setExitOpen(true);
+    else if (event.key === "?") setShortcutsOpen(true);
+  });
+
   return (
     <header className="flex flex-col gap-3">
       <div className="flex items-center gap-2">
-        {confirmExit ? (
-          <AlertDialog>
+        {lessonUnderWay ? (
+          <AlertDialog open={exitOpen} onOpenChange={setExitOpen}>
             <AlertDialogTrigger aria-label={exitLabel} className={exitClass}>
               <X />
             </AlertDialogTrigger>
@@ -156,6 +234,7 @@ export function SessionHeader({
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
           <span className="truncate text-sm text-muted-foreground">{modeName}</span>
         </div>
+        {lessonUnderWay && <ShortcutsDialog open={shortcutsOpen} onOpenChange={setShortcutsOpen} />}
       </div>
       {children}
     </header>
