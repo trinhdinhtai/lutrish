@@ -104,12 +104,12 @@ function useLessonKeys(onKey: (event: KeyboardEvent) => void) {
   }, []);
 }
 
-/** The key a button answers to, on it; left out on a phone, which has no keys. */
+/** The key a button answers to, on it; left out on a touch screen, which has none. */
 function KeyHint({ children }: { children: ReactNode }) {
   return (
     <Kbd
       aria-hidden
-      className="ml-1 bg-transparent text-current opacity-75 ring-1 ring-current/30 max-sm:hidden"
+      className="ml-1 bg-transparent text-current opacity-75 ring-1 ring-current/30 pointer-coarse:hidden"
     >
       {children}
     </Kbd>
@@ -149,7 +149,7 @@ function ShortcutsDialog({ open, onOpenChange }: { open: boolean; onOpenChange: 
               className={buttonVariants({
                 variant: "ghost",
                 size: "icon-lg",
-                className: "-mr-2 ml-auto shrink-0 max-sm:hidden",
+                className: "-mr-2 ml-auto shrink-0 pointer-coarse:hidden",
               })}
             />
           }
