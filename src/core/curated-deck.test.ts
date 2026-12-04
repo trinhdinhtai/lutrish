@@ -242,7 +242,7 @@ describe("Curated Deck import", () => {
     });
   });
 
-  it("imports the content folder: the TOEIC Course and its Decks", async () => {
+  it("imports the content folder: the TOEIC and IELTS Courses and their Decks", async () => {
     const { core } = await createTestCore({ now });
 
     await core.importContent({
@@ -251,6 +251,7 @@ describe("Curated Deck import", () => {
     });
 
     expect(await core.listCourses()).toEqual([
+      expect.objectContaining({ slug: "ielts", title: "IELTS" }),
       expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
     ]);
     const decks = await core.listCuratedDecks();
