@@ -264,6 +264,7 @@ describe("Curated Deck import", () => {
       "ielts-a1-cam-xuc": "1.0-2.5: 35",
       "ielts-a1-con-nguoi": "1.0-2.5: 24",
       "ielts-a1-cong-viec": "1.0-2.5: 21",
+      "ielts-a1-do-thi": "1.0-2.5: 16",
       "ielts-a1-du-lich": "1.0-2.5: 33",
       "ielts-a1-giao-duc": "1.0-2.5: 26",
       "ielts-a1-kinh-te": "1.0-2.5: 10",
