@@ -2,21 +2,23 @@ import type { LessonResult } from "@/core";
 
 /**
  * The rounds of a lesson:
- * - Làm quen (`intro`): see and hear the Word, then go on; not scored.
  * - Quiz (`choice`): pick the meaning of the Word.
  * - Quiz ngược (`reverse`): pick the Word for the meaning shown.
  * - Viết lại (`write`): type the Word from its meaning, with hints.
  * - Lật thẻ (`flip`): show the answer, then say Chưa nhớ or Đã nhớ.
  */
-export type Round = "intro" | "choice" | "reverse" | "write" | "flip";
+export type Round = "choice" | "reverse" | "write" | "flip";
 
 /** How many Words a Learner picks Học for before a lesson starts. */
 export const LESSON_SIZE = 5;
 
-/** Nạp sâu ghi nhớ: Làm quen, Quiz, Quiz ngược, then Viết lại. */
-export const DEEP_ROUNDS: readonly Round[] = ["intro", "choice", "reverse", "write"];
+/**
+ * Ghi nhớ sâu: Quiz, Quiz ngược, then Viết lại. No round shows the Card
+ * first: the Learner saw it when picking Học, and a lesson asks from there.
+ */
+export const DEEP_ROUNDS: readonly Round[] = ["choice", "reverse", "write"];
 
-/** Nạp nhanh với Flashcard: Lật thẻ only. */
+/** Học nhanh với Flashcard: Lật thẻ only. */
 export const QUICK_ROUNDS: readonly Round[] = ["flip"];
 
 /** The ways to run a lesson: the deep rounds, or Lật thẻ only (?mode=nhanh). */
@@ -32,13 +34,13 @@ export const MODES: Record<
 > = {
   sau: {
     rounds: DEEP_ROUNDS,
-    learnName: "Nạp sâu ghi nhớ",
+    learnName: "Ghi nhớ sâu",
     practiceName: "Luyện lại kỹ",
-    detail: "Từng từ qua làm quen, quiz, quiz ngược và viết lại.",
+    detail: "Từng từ qua quiz, quiz ngược và viết lại.",
   },
   nhanh: {
     rounds: QUICK_ROUNDS,
-    learnName: "Nạp nhanh với Flashcard",
+    learnName: "Học nhanh với Flashcard",
     practiceName: "Luyện lại nhanh với Flashcard",
     detail: "Chỉ lật thẻ và tự chấm, đi qua nhiều từ nhanh hơn.",
   },
@@ -94,15 +96,14 @@ export function currentStep(lesson: Lesson): Step | null {
 /**
  * The lesson after the Learner answered the current step: right or wrong,
  * or Đã nhớ or Chưa nhớ on Lật thẻ. A Word answered wrong is missed and
- * asked again at the end of the round, except in Làm quen, which is not
- * scored.
+ * asked again at the end of the round.
  */
 export function answer(lesson: Lesson, correct: boolean): Lesson {
   const step = currentStep(lesson);
   if (!step) throw new Error("The lesson is over");
   const [wordId, ...rest] = lesson.queue;
   const next: Lesson =
-    correct || step.round === "intro"
+    correct
       ? { ...lesson, queue: rest }
       : {
           ...lesson,

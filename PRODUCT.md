@@ -22,7 +22,7 @@ Chưa xác nhận. Các ứng viên có trong code nhưng người dùng chưa c
 
 ## Operating Context
 
-- Learner: Học từ mới (Learn Session: Học / Biết rồi / Bỏ qua, Nạp nhanh hoặc Nạp sâu), Ôn tập hằng ngày (Ôn nhanh lật thẻ, Ôn sâu gõ lại hoặc nghe rồi viết, tự chấm Quên rồi / Mơ hồ / Đã nhớ / Quá dễ), Luyện lại, Luyện dịch, Tiến độ, Cài đặt.
+- Learner: Học từ mới (Learn Session: Học / Biết rồi / Bỏ qua, Học nhanh với Flashcard hoặc Ghi nhớ sâu), Ôn tập hằng ngày (Ôn nhanh lật thẻ, Ôn sâu gõ lại hoặc nghe rồi viết, tự chấm Quên rồi / Mơ hồ / Đã nhớ / Quá dễ), Luyện lại, Luyện dịch, Tiến độ, Cài đặt.
 - Operator: quản lý khoá học, bộ từ, thư viện từ, bài đọc (có sinh bài đọc bằng AI).
 - Đăng nhập bằng Google hoặc magic link qua email.
 - Thiết bị chính (điện thoại hay máy tính): chưa xác nhận. Có issue PWA (#15).

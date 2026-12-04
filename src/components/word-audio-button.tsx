@@ -22,6 +22,12 @@ function play(url: string) {
   player.play().catch(() => {});
 }
 
+/** Says a Word's term in `accent`, unless the Learner turned sounds off or it has no audio there. */
+export function sayWord(word: { audioUk: string | null; audioUs: string | null }, accent: Accent) {
+  const url = accent === "uk" ? word.audioUk : word.audioUs;
+  if (url && soundOn()) play(url);
+}
+
 /**
  * Plays a Word's term in the accent the Learner chose in Cài đặt, and with
  * `autoPlay` also as soon as it shows, unless the Learner turned sounds off.
@@ -41,7 +47,9 @@ export function WordAudioButton({
 }) {
   const url = accent === "uk" ? word.audioUk : word.audioUs;
   useEffect(() => {
-    if (autoPlay && url && soundOn()) play(url);
+    if (autoPlay) sayWord(word, accent);
+    // The Word's audio is its url; the object itself may be new each render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [autoPlay, url]);
   if (!url) return null;
   return (

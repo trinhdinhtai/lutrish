@@ -24,12 +24,11 @@ function play(
   return { steps, lesson };
 }
 
-describe("Nạp sâu lesson", () => {
-  it("asks each Word in Làm quen, Quiz, Quiz ngược and Viết lại, in that order", () => {
+describe("Ghi nhớ sâu lesson", () => {
+  it("asks each Word in Quiz, Quiz ngược and Viết lại, in that order", () => {
     const { steps, lesson } = play(startLesson(["a", "b"], DEEP_ROUNDS), () => true);
 
     expect(steps).toEqual([
-      "intro:a", "intro:b",
       "choice:a", "choice:b",
       "reverse:a", "reverse:b",
       "write:a", "write:b",
@@ -38,13 +37,6 @@ describe("Nạp sâu lesson", () => {
       { wordId: "a", missed: false },
       { wordId: "b", missed: false },
     ]);
-  });
-
-  it("does not score Làm quen", () => {
-    const { steps, lesson } = play(startLesson(["a"], DEEP_ROUNDS), (step) => step.round !== "intro");
-
-    expect(steps).toEqual(["intro:a", "choice:a", "reverse:a", "write:a"]);
-    expect(lessonResults(lesson)).toEqual([{ wordId: "a", missed: false }]);
   });
 
   it.each(["choice", "reverse", "write"] as const)(
@@ -69,7 +61,7 @@ describe("Nạp sâu lesson", () => {
   it("tells how far the round has got, counting a Word asked again as still to do", () => {
     let lesson = startLesson(["a", "b"], DEEP_ROUNDS);
     lesson = answer(answer(lesson, true), true);
-    expect(currentStep(lesson)).toMatchObject({ round: "choice", roundIndex: 1, roundCount: 4, done: 0, total: 2 });
+    expect(currentStep(lesson)).toMatchObject({ round: "reverse", roundIndex: 1, roundCount: 3, done: 0, total: 2 });
 
     lesson = answer(lesson, false);
     expect(currentStep(lesson)).toMatchObject({ wordId: "b", done: 0, total: 2 });
@@ -78,7 +70,7 @@ describe("Nạp sâu lesson", () => {
   });
 });
 
-describe("Nạp nhanh lesson", () => {
+describe("Học nhanh lesson", () => {
   it("only flips each Card", () => {
     const { steps, lesson } = play(startLesson(["a", "b"], QUICK_ROUNDS), () => true);
 
