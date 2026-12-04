@@ -14,6 +14,7 @@ import {
 import { cn } from "@/lib/utils";
 import {
   SidebarMenu,
+  SidebarMenuBadge,
   SidebarMenuButton,
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
@@ -26,6 +27,8 @@ type NavItem = {
   icon: LucideIcon;
   /** Whether the item is the current page for `pathname`. */
   matches: (pathname: string) => boolean;
+  /** Not finished yet: shown dimmed, not a link. */
+  soon?: boolean;
 };
 
 const ITEMS: NavItem[] = [
@@ -36,6 +39,7 @@ const ITEMS: NavItem[] = [
     short: "Ôn tập",
     icon: Layers,
     matches: (p) => p.startsWith("/hoc/on-tap"),
+    soon: true,
   },
   {
     href: "/tu-vung",
@@ -50,6 +54,7 @@ const ITEMS: NavItem[] = [
     short: "Dịch",
     icon: Languages,
     matches: (p) => p.startsWith("/hoc/luyen-dich"),
+    soon: true,
   },
   {
     href: "/hoc/tien-do",
@@ -57,6 +62,7 @@ const ITEMS: NavItem[] = [
     short: "Tiến độ",
     icon: ChartColumn,
     matches: (p) => p.startsWith("/hoc/tien-do"),
+    soon: true,
   },
 ];
 
@@ -82,6 +88,19 @@ function SidebarMenuItems({ pathname }: { pathname: string | null }) {
   return (
     <SidebarMenu>
       {ITEMS.map((item) => {
+        if (item.soon) {
+          return (
+            <SidebarMenuItem key={item.href}>
+              <SidebarMenuButton size="lg" aria-disabled>
+                <item.icon aria-hidden />
+                <span>{item.label}</span>
+              </SidebarMenuButton>
+              <SidebarMenuBadge className="font-normal text-muted-foreground">
+                Sắp có
+              </SidebarMenuBadge>
+            </SidebarMenuItem>
+          );
+        }
         const current = pathname !== null && item.matches(pathname);
         return (
           <SidebarMenuItem key={item.href}>
@@ -123,6 +142,20 @@ function TabBarItems({ pathname }: { pathname: string | null }) {
     >
       <ul className="mx-auto grid max-w-lg grid-cols-5">
         {ITEMS.map((item) => {
+          if (item.soon) {
+            return (
+              <li key={item.href}>
+                <span
+                  aria-disabled
+                  className="flex min-h-14 flex-col items-center justify-center gap-1 text-[0.7rem] font-medium text-muted-foreground opacity-50"
+                >
+                  <item.icon aria-hidden className="size-5" />
+                  {item.short}
+                  <span className="sr-only"> (sắp có)</span>
+                </span>
+              </li>
+            );
+          }
           const current = pathname !== null && item.matches(pathname);
           return (
             <li key={item.href}>
