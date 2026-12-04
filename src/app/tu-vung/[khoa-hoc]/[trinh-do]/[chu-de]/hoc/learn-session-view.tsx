@@ -162,7 +162,12 @@ export function LearnSessionView({
   function frame(progress: ReactNode, body: ReactNode) {
     return (
       <AccentContext value={accent}>
-        <SessionHeader backHref={backHref} modeName={MODES[mode].learnName} deckName={deckName}>
+        <SessionHeader
+          backHref={backHref}
+          confirmExit={lesson !== null}
+          modeName={MODES[mode].learnName}
+          deckName={deckName}
+        >
           {progress}
         </SessionHeader>
         {errorAlert}
