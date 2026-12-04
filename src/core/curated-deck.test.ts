@@ -78,7 +78,7 @@ describe("Curated Deck import", () => {
         slug: "ielts",
         title: "IELTS",
         levelScale: "ielts",
-        levels: ["4.0-4.5", "5.0-5.5", "6.0-6.5", "7.0-7.5", "8.0-9.0"],
+        levels: ["1.0-2.5", "3.0-3.5", "4.0-5.0", "5.5-6.5", "7.0-8.0"],
       },
     ]);
   });
@@ -89,14 +89,14 @@ describe("Curated Deck import", () => {
 
     await core.importContent({
       courses: [],
-      decks: [deckFile("moi-truong", ["climate"], { course: "ielts", level: "6.0-6.5" })],
+      decks: [deckFile("moi-truong", ["climate"], { course: "ielts", level: "5.5-6.5" })],
     });
 
     expect(await core.listCuratedDecks()).toEqual([
       expect.objectContaining({
         slug: "moi-truong",
         course: { slug: "ielts", title: "IELTS", levelScale: "ielts" },
-        level: "6.0-6.5",
+        level: "5.5-6.5",
       }),
     ]);
   });
