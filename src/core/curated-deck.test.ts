@@ -285,6 +285,7 @@ describe("Curated Deck import", () => {
       "ielts-a2-cam-xuc": "3.0-3.5: 40",
       "ielts-a2-con-nguoi": "3.0-3.5: 16",
       "ielts-a2-cong-viec": "3.0-3.5: 51",
+      "ielts-a2-do-thi": "3.0-3.5: 8",
       "ielts-a2-du-lich": "3.0-3.5: 38",
       "ielts-a2-giao-duc": "3.0-3.5: 19",
       "ielts-a2-khoa-hoc": "3.0-3.5: 35",
