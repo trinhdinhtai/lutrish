@@ -203,7 +203,7 @@ describe("Operator editing Curated Decks", () => {
     );
     await operator.createDraftDeck("toeic", { ...details, level: "785-944" });
     await operator.createDraftDeck("toeic", { ...details, topicKey: "an-uong" });
-    await operator.createDraftDeck("ielts", { ...details, level: "6.0-6.5" });
+    await operator.createDraftDeck("ielts", { ...details, level: "5.5-6.5" });
     expect(await operator.listCuratedDecks()).toHaveLength(4);
   });
 
@@ -232,7 +232,7 @@ describe("Operator editing Curated Decks", () => {
     await operator.createDraftDeck("toeic", { ...details, topicKey: "an-uong" });
 
     await expect(
-      operator.editCuratedDeck(slug, { ...details, level: "6.0-6.5" }),
+      operator.editCuratedDeck(slug, { ...details, level: "5.5-6.5" }),
     ).rejects.toThrow(LevelNotOnScaleError);
     await expect(
       operator.editCuratedDeck(slug, { ...details, topicKey: "khong-co" }),

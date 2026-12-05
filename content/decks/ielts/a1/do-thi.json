@@ -1,0 +1,152 @@
+{
+  "slug": "ielts-a1-do-thi",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "do-thi",
+  "words": [
+    {
+      "term": "area",
+      "partOfSpeech": "n",
+      "meaning": "khu vực",
+      "ipaUk": "/ˈeəriə/",
+      "ipaUs": "/ˈeriə/",
+      "example": "The park is a popular area for families.",
+      "exampleTranslation": "Công viên là một khu vực phổ biến cho các gia đình."
+    },
+    {
+      "term": "address",
+      "partOfSpeech": "n",
+      "meaning": "địa chỉ",
+      "ipaUk": "/əˈdres/",
+      "ipaUs": "/əˈdres/",
+      "example": "What is your email address?",
+      "exampleTranslation": "Địa chỉ email của bạn là gì?"
+    },
+    {
+      "term": "build",
+      "partOfSpeech": "v",
+      "meaning": "xây dựng",
+      "ipaUk": "/bɪld/",
+      "ipaUs": "/bɪld/",
+      "example": "They build a new house every year.",
+      "exampleTranslation": "Họ xây một ngôi nhà mới mỗi năm."
+    },
+    {
+      "term": "building",
+      "partOfSpeech": "n",
+      "meaning": "toà nhà",
+      "ipaUk": "/ˈbɪldɪŋ/",
+      "ipaUs": "/ˈbɪldɪŋ/",
+      "example": "The building is very tall.",
+      "exampleTranslation": "Toà nhà rất cao."
+    },
+    {
+      "term": "capital",
+      "partOfSpeech": "n",
+      "meaning": "thủ đô",
+      "ipaUk": "/ˈkæpɪtl/",
+      "ipaUs": "/ˈkæpɪtl/",
+      "example": "Hanoi is the capital of Vietnam.",
+      "exampleTranslation": "Hà Nội là thủ đô của Việt Nam."
+    },
+    {
+      "term": "centre",
+      "partOfSpeech": "n",
+      "meaning": "trung tâm",
+      "ipaUk": "/ˈsentə(r)/",
+      "ipaUs": "/ˈsentər/",
+      "example": "The town centre is very busy on Saturdays.",
+      "exampleTranslation": "Trung tâm thị trấn rất nhộn nhịp vào các ngày thứ Bảy."
+    },
+    {
+      "term": "city",
+      "partOfSpeech": "n",
+      "meaning": "thành phố",
+      "ipaUk": "/ˈsɪti/",
+      "ipaUs": "/ˈsɪti/",
+      "example": "I live in a big city.",
+      "exampleTranslation": "Tôi sống ở một thành phố lớn."
+    },
+    {
+      "term": "country",
+      "partOfSpeech": "n",
+      "meaning": "đất nước",
+      "ipaUk": "/ˈkʌntri/",
+      "ipaUs": "/ˈkʌntri/",
+      "example": "I love my country.",
+      "exampleTranslation": "Tôi yêu đất nước của tôi."
+    },
+    {
+      "term": "east",
+      "partOfSpeech": "n",
+      "meaning": "phía đông",
+      "ipaUk": "/iːst/",
+      "ipaUs": "/iːst/",
+      "example": "The sun rises in the east.",
+      "exampleTranslation": "Mặt trời mọc ở hướng đông."
+    },
+    {
+      "term": "local",
+      "partOfSpeech": "adj",
+      "meaning": "địa phương",
+      "ipaUk": "/ˈləʊkl/",
+      "ipaUs": "/ˈloʊkl/",
+      "example": "I buy vegetables at the local market.",
+      "exampleTranslation": "Tôi mua rau ở chợ địa phương."
+    },
+    {
+      "term": "north",
+      "partOfSpeech": "n",
+      "meaning": "phía bắc",
+      "ipaUk": "/nɔːθ/",
+      "ipaUs": "/nɔːrθ/",
+      "example": "The wind is blowing from the north.",
+      "exampleTranslation": "Gió đang thổi từ phía bắc."
+    },
+    {
+      "term": "park",
+      "partOfSpeech": "n",
+      "meaning": "công viên",
+      "ipaUk": "/pɑːk/",
+      "ipaUs": "/pɑːrk/",
+      "example": "We play in the park.",
+      "exampleTranslation": "Chúng tôi chơi trong công viên."
+    },
+    {
+      "term": "south",
+      "partOfSpeech": "n",
+      "meaning": "hướng nam",
+      "ipaUk": "/saʊθ/",
+      "ipaUs": "/saʊθ/",
+      "example": "The wind is blowing from the south.",
+      "exampleTranslation": "Gió đang thổi từ hướng nam."
+    },
+    {
+      "term": "town",
+      "partOfSpeech": "n",
+      "meaning": "thị trấn",
+      "ipaUk": "/taʊn/",
+      "ipaUs": "/taʊn/",
+      "example": "I live in a small town near the mountains.",
+      "exampleTranslation": "Tôi sống ở một thị trấn nhỏ gần núi."
+    },
+    {
+      "term": "village",
+      "partOfSpeech": "n",
+      "meaning": "làng",
+      "ipaUk": "/ˈvɪlɪdʒ/",
+      "ipaUs": "/ˈvɪlɪdʒ/",
+      "example": "My grandparents live in a small village.",
+      "exampleTranslation": "Ông bà tôi sống trong một ngôi làng nhỏ."
+    },
+    {
+      "term": "world",
+      "partOfSpeech": "n",
+      "meaning": "thế giới",
+      "ipaUk": "/wɜːld/",
+      "ipaUs": "/wɜːrld/",
+      "example": "The world is full of interesting places.",
+      "exampleTranslation": "Thế giới đầy những nơi thú vị."
+    }
+  ]
+}

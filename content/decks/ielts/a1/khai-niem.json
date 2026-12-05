@@ -1,0 +1,422 @@
+{
+  "slug": "ielts-a1-khai-niem",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "khai-niem",
+  "words": [
+    {
+      "term": "section",
+      "partOfSpeech": "n",
+      "meaning": "phần, khu",
+      "ipaUk": "/ˈsekʃn/",
+      "ipaUs": "/ˈsekʃn/",
+      "example": "Please read the first section of the book for homework.",
+      "exampleTranslation": "Vui lòng đọc phần đầu tiên của cuốn sách cho bài tập về nhà."
+    },
+    {
+      "term": "also",
+      "partOfSpeech": "adv",
+      "meaning": "cũng",
+      "ipaUk": "/ˈɔːlsəʊ/",
+      "ipaUs": "/ˈɔːlsoʊ/",
+      "example": "I like pizza. I also like pasta.",
+      "exampleTranslation": "Tôi thích pizza. Tôi cũng thích mì ống."
+    },
+    {
+      "term": "be",
+      "partOfSpeech": "v",
+      "meaning": "thì, là, ở",
+      "ipaUk": "/biː/",
+      "ipaUs": "/biː/",
+      "example": "She is a teacher.",
+      "exampleTranslation": "Cô ấy là giáo viên."
+    },
+    {
+      "term": "can",
+      "partOfSpeech": "v",
+      "meaning": "có thể",
+      "ipaUk": "/kæn/",
+      "ipaUs": "/kæn/",
+      "example": "I can swim very well.",
+      "exampleTranslation": "Tôi có thể bơi rất giỏi."
+    },
+    {
+      "term": "cannot",
+      "partOfSpeech": "v",
+      "meaning": "không thể",
+      "ipaUk": "/ˈkænɒt/",
+      "ipaUs": "/ˈkænɑːt/",
+      "example": "I cannot swim.",
+      "exampleTranslation": "Tôi không thể bơi."
+    },
+    {
+      "term": "compare",
+      "partOfSpeech": "v",
+      "meaning": "so sánh",
+      "ipaUk": "/kəmˈpeə(r)/",
+      "ipaUs": "/kəmˈper/",
+      "example": "I often compare prices before I buy something.",
+      "exampleTranslation": "Tôi thường so sánh giá cả trước khi mua thứ gì đó."
+    },
+    {
+      "term": "could",
+      "partOfSpeech": "v",
+      "meaning": "đã có thể (quá khứ của can)",
+      "ipaUk": "/kʊd/",
+      "ipaUs": "/kʊd/",
+      "example": "When I was young, I could swim very fast.",
+      "exampleTranslation": "Hồi nhỏ tôi có thể bơi rất nhanh."
+    },
+    {
+      "term": "detail",
+      "partOfSpeech": "n",
+      "meaning": "chi tiết",
+      "ipaUk": "/ˈdiːteɪl/",
+      "ipaUs": "/ˈdiːteɪl/",
+      "example": "Please check every detail of the report.",
+      "exampleTranslation": "Vui lòng kiểm tra từng chi tiết của báo cáo."
+    },
+    {
+      "term": "difference",
+      "partOfSpeech": "n",
+      "meaning": "sự khác biệt",
+      "ipaUk": "/ˈdɪfrəns/",
+      "ipaUs": "/ˈdɪfrəns/",
+      "example": "There is a big difference between the two colours.",
+      "exampleTranslation": "Có một sự khác biệt lớn giữa hai màu sắc."
+    },
+    {
+      "term": "else",
+      "partOfSpeech": "adv",
+      "meaning": "khác",
+      "ipaUk": "/els/",
+      "ipaUs": "/els/",
+      "example": "Do you want anything else?",
+      "exampleTranslation": "Bạn có muốn gì khác không?"
+    },
+    {
+      "term": "event",
+      "partOfSpeech": "n",
+      "meaning": "sự kiện",
+      "ipaUk": "/ɪˈvent/",
+      "ipaUs": "/ɪˈvent/",
+      "example": "The wedding was a big event for the family.",
+      "exampleTranslation": "Đám cưới là một sự kiện lớn đối với gia đình."
+    },
+    {
+      "term": "example",
+      "partOfSpeech": "n",
+      "meaning": "ví dụ",
+      "ipaUk": "/ɪɡˈzɑːmpl/",
+      "ipaUs": "/ɪɡˈzæmpl/",
+      "example": "Can you give me an example?",
+      "exampleTranslation": "Bạn có thể cho tôi một ví dụ không?"
+    },
+    {
+      "term": "fact",
+      "partOfSpeech": "n",
+      "meaning": "sự thật",
+      "ipaUk": "/fækt/",
+      "ipaUs": "/fækt/",
+      "example": "It is a fact that the Earth is round.",
+      "exampleTranslation": "Đó là sự thật rằng Trái Đất hình tròn."
+    },
+    {
+      "term": "group",
+      "partOfSpeech": "n",
+      "meaning": "nhóm",
+      "ipaUk": "/ɡruːp/",
+      "ipaUs": "/ɡruːp/",
+      "example": "A group of students is waiting at the bus stop.",
+      "exampleTranslation": "Một nhóm học sinh đang đợi ở trạm xe buýt."
+    },
+    {
+      "term": "how",
+      "partOfSpeech": "adv",
+      "meaning": "như thế nào, bằng cách nào",
+      "ipaUk": "/haʊ/",
+      "ipaUs": "/haʊ/",
+      "example": "How do you get to school?",
+      "exampleTranslation": "Bạn đến trường bằng cách nào?"
+    },
+    {
+      "term": "however",
+      "partOfSpeech": "adv",
+      "meaning": "tuy nhiên",
+      "ipaUk": "/haʊˈevə(r)/",
+      "ipaUs": "/haʊˈevər/",
+      "example": "It was raining; however, we went out.",
+      "exampleTranslation": "Trời đang mưa; tuy nhiên, chúng tôi vẫn ra ngoài."
+    },
+    {
+      "term": "idea",
+      "partOfSpeech": "n",
+      "meaning": "ý tưởng",
+      "ipaUk": "/aɪˈdɪə/",
+      "ipaUs": "/aɪˈdiːə/",
+      "example": "I have an idea for a new project.",
+      "exampleTranslation": "Tôi có một ý tưởng cho một dự án mới."
+    },
+    {
+      "term": "kind",
+      "partOfSpeech": "n",
+      "meaning": "loại",
+      "ipaUk": "/kaɪnd/",
+      "ipaUs": "/kaɪnd/",
+      "example": "What kind of music do you like?",
+      "exampleTranslation": "Bạn thích loại nhạc nào?"
+    },
+    {
+      "term": "know",
+      "partOfSpeech": "v",
+      "meaning": "biết",
+      "ipaUk": "/nəʊ/",
+      "ipaUs": "/noʊ/",
+      "example": "I know the answer to this question.",
+      "exampleTranslation": "Tôi biết câu trả lời cho câu hỏi này."
+    },
+    {
+      "term": "may",
+      "partOfSpeech": "v",
+      "meaning": "có thể",
+      "ipaUk": "/meɪ/",
+      "ipaUs": "/meɪ/",
+      "example": "It may rain this afternoon.",
+      "exampleTranslation": "Chiều nay trời có thể mưa."
+    },
+    {
+      "term": "maybe",
+      "partOfSpeech": "adv",
+      "meaning": "có lẽ",
+      "ipaUk": "/ˈmeɪbi/",
+      "ipaUs": "/ˈmeɪbi/",
+      "example": "Maybe it will rain tomorrow.",
+      "exampleTranslation": "Có lẽ ngày mai trời sẽ mưa."
+    },
+    {
+      "term": "mistake",
+      "partOfSpeech": "n",
+      "meaning": "lỗi, nhầm lẫn",
+      "ipaUk": "/mɪˈsteɪk/",
+      "ipaUs": "/mɪˈsteɪk/",
+      "example": "I made a mistake in my homework.",
+      "exampleTranslation": "Tôi đã mắc một lỗi trong bài tập về nhà."
+    },
+    {
+      "term": "must",
+      "partOfSpeech": "v",
+      "meaning": "phải",
+      "ipaUk": "/mʌst/",
+      "ipaUs": "/mʌst/",
+      "example": "You must wear a seatbelt in the car.",
+      "exampleTranslation": "Bạn phải thắt dây an toàn khi ngồi trong xe."
+    },
+    {
+      "term": "no one",
+      "partOfSpeech": "pron",
+      "meaning": "không ai",
+      "ipaUk": "/ˈnəʊ wʌn/",
+      "ipaUs": "/ˈnoʊ wʌn/",
+      "example": "No one knows the answer.",
+      "exampleTranslation": "Không ai biết câu trả lời."
+    },
+    {
+      "term": "object",
+      "partOfSpeech": "n",
+      "meaning": "đồ vật",
+      "ipaUk": "/ˈɒbdʒɪkt/",
+      "ipaUs": "/ˈɑːbdʒɪkt/",
+      "example": "The table is an object.",
+      "exampleTranslation": "Cái bàn là một đồ vật."
+    },
+    {
+      "term": "other",
+      "partOfSpeech": "adj",
+      "meaning": "khác",
+      "ipaUk": "/ˈʌðə(r)/",
+      "ipaUs": "/ˈʌðər/",
+      "example": "I have two cats; one is black and the other is white.",
+      "exampleTranslation": "Tôi có hai con mèo; một con màu đen và con kia màu trắng."
+    },
+    {
+      "term": "own",
+      "partOfSpeech": "adj",
+      "meaning": "của riêng",
+      "ipaUk": "/əʊn/",
+      "ipaUs": "/oʊn/",
+      "example": "I have my own room.",
+      "exampleTranslation": "Tôi có phòng riêng của mình."
+    },
+    {
+      "term": "pair",
+      "partOfSpeech": "n",
+      "meaning": "đôi, cặp",
+      "ipaUk": "/peə(r)/",
+      "ipaUs": "/per/",
+      "example": "I have a pair of shoes.",
+      "exampleTranslation": "Tôi có một đôi giày."
+    },
+    {
+      "term": "part",
+      "partOfSpeech": "n",
+      "meaning": "phần",
+      "ipaUk": "/pɑːt/",
+      "ipaUs": "/pɑːrt/",
+      "example": "This is a part of the book.",
+      "exampleTranslation": "Đây là một phần của cuốn sách."
+    },
+    {
+      "term": "piece",
+      "partOfSpeech": "n",
+      "meaning": "mảnh, miếng",
+      "ipaUk": "/piːs/",
+      "ipaUs": "/piːs/",
+      "example": "I ate a piece of cake.",
+      "exampleTranslation": "Tôi đã ăn một miếng bánh."
+    },
+    {
+      "term": "place",
+      "partOfSpeech": "n",
+      "meaning": "nơi, chỗ",
+      "ipaUk": "/pleɪs/",
+      "ipaUs": "/pleɪs/",
+      "example": "This is a nice place to sit.",
+      "exampleTranslation": "Đây là một nơi đẹp để ngồi."
+    },
+    {
+      "term": "plan",
+      "partOfSpeech": "n",
+      "meaning": "kế hoạch",
+      "ipaUk": "/plæn/",
+      "ipaUs": "/plæn/",
+      "example": "We need a plan for the weekend.",
+      "exampleTranslation": "Chúng ta cần một kế hoạch cho cuối tuần."
+    },
+    {
+      "term": "point",
+      "partOfSpeech": "n",
+      "meaning": "ý, luận điểm",
+      "ipaUk": "/pɔɪnt/",
+      "ipaUs": "/pɔɪnt/",
+      "example": "That's a good point.",
+      "exampleTranslation": "Đó là một ý hay."
+    },
+    {
+      "term": "problem",
+      "partOfSpeech": "n",
+      "meaning": "vấn đề",
+      "ipaUk": "/ˈprɒbləm/",
+      "ipaUs": "/ˈprɑːbləm/",
+      "example": "I have a problem with my computer.",
+      "exampleTranslation": "Tôi có một vấn đề với máy tính của mình."
+    },
+    {
+      "term": "reason",
+      "partOfSpeech": "n",
+      "meaning": "lý do",
+      "ipaUk": "/ˈriːzn/",
+      "ipaUs": "/ˈriːzn/",
+      "example": "What is the reason for your visit?",
+      "exampleTranslation": "Lý do cho chuyến thăm của bạn là gì?"
+    },
+    {
+      "term": "result",
+      "partOfSpeech": "n",
+      "meaning": "kết quả",
+      "ipaUk": "/rɪˈzʌlt/",
+      "ipaUs": "/rɪˈzʌlt/",
+      "example": "The result of the match was 2–1.",
+      "exampleTranslation": "Kết quả trận đấu là 2–1."
+    },
+    {
+      "term": "should",
+      "partOfSpeech": "v",
+      "meaning": "nên",
+      "ipaUk": "/ʃʊd/",
+      "ipaUs": "/ʃʊd/",
+      "example": "You should eat more vegetables.",
+      "exampleTranslation": "Bạn nên ăn nhiều rau hơn."
+    },
+    {
+      "term": "situation",
+      "partOfSpeech": "n",
+      "meaning": "tình huống",
+      "ipaUk": "/ˌsɪtʃuˈeɪʃn/",
+      "ipaUs": "/ˌsɪtʃuˈeɪʃn/",
+      "example": "The situation is under control.",
+      "exampleTranslation": "Tình huống đang được kiểm soát."
+    },
+    {
+      "term": "thing",
+      "partOfSpeech": "n",
+      "meaning": "vật, điều",
+      "ipaUk": "/θɪŋ/",
+      "ipaUs": "/θɪŋ/",
+      "example": "What is that thing on the table?",
+      "exampleTranslation": "Cái gì ở trên bàn vậy?"
+    },
+    {
+      "term": "together",
+      "partOfSpeech": "adv",
+      "meaning": "cùng nhau",
+      "ipaUk": "/təˈɡeðə(r)/",
+      "ipaUs": "/təˈɡeðər/",
+      "example": "We work together.",
+      "exampleTranslation": "Chúng tôi làm việc cùng nhau."
+    },
+    {
+      "term": "type",
+      "partOfSpeech": "n",
+      "meaning": "loại, kiểu",
+      "ipaUk": "/taɪp/",
+      "ipaUs": "/taɪp/",
+      "example": "What type of music do you like?",
+      "exampleTranslation": "Bạn thích loại nhạc nào?"
+    },
+    {
+      "term": "understand",
+      "partOfSpeech": "v",
+      "meaning": "hiểu",
+      "ipaUk": "/ˌʌndəˈstænd/",
+      "ipaUs": "/ˌʌndərˈstænd/",
+      "example": "I understand the instructions.",
+      "exampleTranslation": "Tôi hiểu các hướng dẫn."
+    },
+    {
+      "term": "way",
+      "partOfSpeech": "n",
+      "meaning": "cách, phương pháp",
+      "ipaUk": "/weɪ/",
+      "ipaUs": "/weɪ/",
+      "example": "This is the best way to learn English.",
+      "exampleTranslation": "Đây là cách tốt nhất để học tiếng Anh."
+    },
+    {
+      "term": "why",
+      "partOfSpeech": "adv",
+      "meaning": "tại sao",
+      "ipaUk": "/waɪ/",
+      "ipaUs": "/waɪ/",
+      "example": "Why are you late?",
+      "exampleTranslation": "Tại sao bạn đến muộn?"
+    },
+    {
+      "term": "will",
+      "partOfSpeech": "v",
+      "meaning": "sẽ",
+      "ipaUk": "/wɪl/",
+      "ipaUs": "/wɪl/",
+      "example": "I will visit my grandmother tomorrow.",
+      "exampleTranslation": "Tôi sẽ thăm bà tôi vào ngày mai."
+    },
+    {
+      "term": "would",
+      "partOfSpeech": "v",
+      "meaning": "sẽ (quá khứ của will)",
+      "ipaUk": "/wʊd/",
+      "ipaUs": "/wʊd/",
+      "example": "He said he would call me later.",
+      "exampleTranslation": "Anh ấy nói rằng anh ấy sẽ gọi cho tôi sau."
+    }
+  ]
+}

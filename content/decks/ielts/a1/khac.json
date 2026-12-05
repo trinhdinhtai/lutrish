@@ -1,0 +1,53 @@
+{
+  "slug": "ielts-a1-khac",
+  "course": "ielts",
+  "level": "1.0-2.5",
+  "topic": "khac",
+  "words": [
+    {
+      "term": "free",
+      "partOfSpeech": "adj",
+      "meaning": "tự do",
+      "ipaUk": "/friː/",
+      "ipaUs": "/friː/",
+      "example": "The bird is free to fly anywhere.",
+      "exampleTranslation": "Con chim được tự do bay đến bất cứ đâu."
+    },
+    {
+      "term": "police",
+      "partOfSpeech": "n",
+      "meaning": "cảnh sát",
+      "ipaUk": "/pəˈliːs/",
+      "ipaUs": "/pəˈliːs/",
+      "example": "The police arrived quickly.",
+      "exampleTranslation": "Cảnh sát đến nhanh chóng."
+    },
+    {
+      "term": "policeman",
+      "partOfSpeech": "n",
+      "meaning": "cảnh sát nam",
+      "ipaUk": "/pəˈliːsmən/",
+      "ipaUs": "/pəˈliːsmən/",
+      "example": "The policeman helped the lost child.",
+      "exampleTranslation": "Người cảnh sát đã giúp đứa trẻ bị lạc."
+    },
+    {
+      "term": "poor",
+      "partOfSpeech": "adj",
+      "meaning": "nghèo",
+      "ipaUk": "/pɔː(r)/",
+      "ipaUs": "/pʊr/",
+      "example": "He is poor and cannot afford a car.",
+      "exampleTranslation": "Anh ấy nghèo và không đủ tiền mua xe hơi."
+    },
+    {
+      "term": "rule",
+      "partOfSpeech": "n",
+      "meaning": "quy tắc",
+      "ipaUk": "/ruːl/",
+      "ipaUs": "/ruːl/",
+      "example": "You must follow the rules.",
+      "exampleTranslation": "Bạn phải tuân theo các quy tắc."
+    }
+  ]
+}

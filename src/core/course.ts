@@ -6,12 +6,14 @@ import { freeSlug, tidyTitle } from "./content-text";
 /**
  * The level scales a Course can use, with the labels its Curated Decks may
  * carry, from easiest: CEFR, IELTS bands and TOEIC (Listening & Reading)
- * score ranges. The TOEIC ranges start at the minimum total ETS maps to
- * each CEFR level, A1 to C1.
+ * score ranges. Both run A1 to C1. The IELTS bands from B1 up are the
+ * ones Cambridge maps to CEFR; IELTS does not test below B1, so A1 and A2
+ * take the bands under 4.0. The TOEIC ranges start at the minimum total
+ * ETS maps to each CEFR level.
  */
 export const LEVEL_SCALES = {
   cefr: ["A1", "A2", "B1", "B2", "C1", "C2"],
-  ielts: ["4.0-4.5", "5.0-5.5", "6.0-6.5", "7.0-7.5", "8.0-9.0"],
+  ielts: ["1.0-2.5", "3.0-3.5", "4.0-5.0", "5.5-6.5", "7.0-8.0"],
   toeic: ["120-224", "225-549", "550-784", "785-944", "945-990"],
 } as const;
 

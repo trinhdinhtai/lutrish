@@ -1,0 +1,386 @@
+{
+  "slug": "ielts-b1-hanh-dong",
+  "course": "ielts",
+  "level": "4.0-5.0",
+  "topic": "hanh-dong",
+  "words": [
+    {
+      "term": "occur",
+      "partOfSpeech": "v",
+      "meaning": "xảy ra",
+      "ipaUk": "/əˈkɜː(r)/",
+      "ipaUs": "/əˈkɜːr/",
+      "example": "Accidents can occur at any time.",
+      "exampleTranslation": "Tai nạn có thể xảy ra bất cứ lúc nào."
+    },
+    {
+      "term": "require",
+      "partOfSpeech": "v",
+      "meaning": "đòi hỏi, yêu cầu",
+      "ipaUk": "/rɪˈkwaɪə(r)/",
+      "ipaUs": "/rɪˈkwaɪər/",
+      "example": "This job requires a lot of patience.",
+      "exampleTranslation": "Công việc này đòi hỏi nhiều kiên nhẫn."
+    },
+    {
+      "term": "assist",
+      "partOfSpeech": "v",
+      "meaning": "giúp đỡ",
+      "ipaUk": "/əˈsɪst/",
+      "ipaUs": "/əˈsɪst/",
+      "example": "She assists her colleagues with the project.",
+      "exampleTranslation": "Cô ấy giúp đỡ đồng nghiệp với dự án."
+    },
+    {
+      "term": "locate",
+      "partOfSpeech": "v",
+      "meaning": "xác định vị trí, tìm ra",
+      "ipaUk": "/ləʊˈkeɪt/",
+      "ipaUs": "/ˈloʊkeɪt/",
+      "example": "We need to locate the nearest hospital.",
+      "exampleTranslation": "Chúng tôi cần xác định vị trí bệnh viện gần nhất."
+    },
+    {
+      "term": "concentrate",
+      "partOfSpeech": "v",
+      "meaning": "tập trung",
+      "ipaUk": "/ˈkɒnsntreɪt/",
+      "ipaUs": "/ˈkɑːnsntreɪt/",
+      "example": "I need to concentrate on my homework.",
+      "exampleTranslation": "Tôi cần tập trung vào bài tập về nhà."
+    },
+    {
+      "term": "reject",
+      "partOfSpeech": "v",
+      "meaning": "từ chối",
+      "ipaUk": "/rɪˈdʒekt/",
+      "ipaUs": "/rɪˈdʒekt/",
+      "example": "She decided to reject the job offer.",
+      "exampleTranslation": "Cô ấy quyết định từ chối lời mời làm việc."
+    },
+    {
+      "term": "attach",
+      "partOfSpeech": "v",
+      "meaning": "gắn, đính kèm",
+      "ipaUk": "/əˈtætʃ/",
+      "ipaUs": "/əˈtætʃ/",
+      "example": "Please attach the file to your email.",
+      "exampleTranslation": "Vui lòng đính kèm tệp vào email của bạn."
+    },
+    {
+      "term": "confirm",
+      "partOfSpeech": "v",
+      "meaning": "xác nhận",
+      "ipaUk": "/kənˈfɜːm/",
+      "ipaUs": "/kənˈfɜːrm/",
+      "example": "Please confirm your email address.",
+      "exampleTranslation": "Vui lòng xác nhận địa chỉ email của bạn."
+    },
+    {
+      "term": "release",
+      "partOfSpeech": "v",
+      "meaning": "thả, phóng thích",
+      "ipaUk": "/rɪˈliːs/",
+      "ipaUs": "/rɪˈliːs/",
+      "example": "The police released the suspect after questioning.",
+      "exampleTranslation": "Cảnh sát đã thả nghi phạm sau khi thẩm vấn."
+    },
+    {
+      "term": "survive",
+      "partOfSpeech": "v",
+      "meaning": "sống sót",
+      "ipaUk": "/səˈvaɪv/",
+      "ipaUs": "/sərˈvaɪv/",
+      "example": "He survived the accident.",
+      "exampleTranslation": "Anh ấy đã sống sót sau vụ tai nạn."
+    },
+    {
+      "term": "admit",
+      "partOfSpeech": "v",
+      "meaning": "thừa nhận",
+      "ipaUk": "/ədˈmɪt/",
+      "ipaUs": "/ədˈmɪt/",
+      "example": "He admitted that he had made a mistake.",
+      "exampleTranslation": "Anh ấy thừa nhận rằng mình đã mắc lỗi."
+    },
+    {
+      "term": "attract",
+      "partOfSpeech": "v",
+      "meaning": "thu hút",
+      "ipaUk": "/əˈtrækt/",
+      "ipaUs": "/əˈtrækt/",
+      "example": "The festival attracts thousands of visitors.",
+      "exampleTranslation": "Lễ hội thu hút hàng nghìn du khách."
+    },
+    {
+      "term": "bend",
+      "partOfSpeech": "v",
+      "meaning": "cúi, uốn cong",
+      "ipaUk": "/bend/",
+      "ipaUs": "/bend/",
+      "example": "She bent down to pick up the pen.",
+      "exampleTranslation": "Cô ấy cúi xuống nhặt cây bút."
+    },
+    {
+      "term": "bother",
+      "partOfSpeech": "v",
+      "meaning": "chịu khó, mất công (làm gì)",
+      "ipaUk": "/ˈbɒðə(r)/",
+      "ipaUs": "/ˈbɑːðər/",
+      "example": "Don't bother to call me back – it's not important.",
+      "exampleTranslation": "Không cần mất công gọi lại cho tôi đâu, chuyện không quan trọng."
+    },
+    {
+      "term": "combine",
+      "partOfSpeech": "v",
+      "meaning": "kết hợp",
+      "ipaUk": "/kəmˈbaɪn/",
+      "ipaUs": "/kəmˈbaɪn/",
+      "example": "We need to combine our efforts to finish the project.",
+      "exampleTranslation": "Chúng ta cần kết hợp nỗ lực để hoàn thành dự án."
+    },
+    {
+      "term": "determine",
+      "partOfSpeech": "v",
+      "meaning": "xác định",
+      "ipaUk": "/dɪˈtɜːmɪn/",
+      "ipaUs": "/dɪˈtɜːrmɪn/",
+      "example": "We need to determine the cause of the problem.",
+      "exampleTranslation": "Chúng ta cần xác định nguyên nhân của vấn đề."
+    },
+    {
+      "term": "divide",
+      "partOfSpeech": "v",
+      "meaning": "chia",
+      "ipaUk": "/dɪˈvaɪd/",
+      "ipaUs": "/dɪˈvaɪd/",
+      "example": "We divided the pizza into eight slices.",
+      "exampleTranslation": "Chúng tôi chia chiếc bánh pizza thành tám miếng."
+    },
+    {
+      "term": "effort",
+      "partOfSpeech": "n",
+      "meaning": "nỗ lực",
+      "ipaUk": "/ˈefət/",
+      "ipaUs": "/ˈefərt/",
+      "example": "She put a lot of effort into her studies.",
+      "exampleTranslation": "Cô ấy đã nỗ lực rất nhiều vào việc học."
+    },
+    {
+      "term": "entry",
+      "partOfSpeech": "n",
+      "meaning": "sự đi vào, sự vào",
+      "ipaUk": "/ˈentri/",
+      "ipaUs": "/ˈentri/",
+      "example": "Entry to the building is restricted after 8 p.m.",
+      "exampleTranslation": "Việc vào toà nhà bị hạn chế sau 8 giờ tối."
+    },
+    {
+      "term": "escape",
+      "partOfSpeech": "v",
+      "meaning": "trốn thoát",
+      "ipaUk": "/ɪˈskeɪp/",
+      "ipaUs": "/ɪˈskeɪp/",
+      "example": "The prisoner escaped from jail.",
+      "exampleTranslation": "Tù nhân đã trốn thoát khỏi nhà tù."
+    },
+    {
+      "term": "examine",
+      "partOfSpeech": "v",
+      "meaning": "xem xét, kiểm tra",
+      "ipaUk": "/ɪɡˈzæmɪn/",
+      "ipaUs": "/ɪɡˈzæmɪn/",
+      "example": "The committee will examine the proposal carefully.",
+      "exampleTranslation": "Uỷ ban sẽ xem xét đề xuất một cách cẩn thận."
+    },
+    {
+      "term": "explode",
+      "partOfSpeech": "v",
+      "meaning": "nổ",
+      "ipaUk": "/ɪkˈspləʊd/",
+      "ipaUs": "/ɪkˈsploʊd/",
+      "example": "The bomb exploded in the middle of the street.",
+      "exampleTranslation": "Quả bom đã nổ giữa đường phố."
+    },
+    {
+      "term": "explosion",
+      "partOfSpeech": "n",
+      "meaning": "vụ nổ",
+      "ipaUk": "/ɪkˈspləʊʒn/",
+      "ipaUs": "/ɪkˈsploʊʒn/",
+      "example": "The explosion was heard miles away.",
+      "exampleTranslation": "Vụ nổ đã được nghe thấy từ cách xa hàng dặm."
+    },
+    {
+      "term": "fasten",
+      "partOfSpeech": "v",
+      "meaning": "buộc chặt",
+      "ipaUk": "/ˈfɑːsn/",
+      "ipaUs": "/ˈfæsn/",
+      "example": "Please fasten your seatbelt.",
+      "exampleTranslation": "Vui lòng thắt dây an toàn."
+    },
+    {
+      "term": "flow",
+      "partOfSpeech": "v",
+      "meaning": "chảy",
+      "ipaUk": "/fləʊ/",
+      "ipaUs": "/floʊ/",
+      "example": "The river flows gently through the valley.",
+      "exampleTranslation": "Dòng sông chảy nhẹ nhàng qua thung lũng."
+    },
+    {
+      "term": "gather",
+      "partOfSpeech": "v",
+      "meaning": "tụ tập, tập hợp",
+      "ipaUk": "/ˈɡæðə(r)/",
+      "ipaUs": "/ˈɡæðər/",
+      "example": "A crowd gathered in the square.",
+      "exampleTranslation": "Một đám đông tụ tập ở quảng trường."
+    },
+    {
+      "term": "hang",
+      "partOfSpeech": "v",
+      "meaning": "treo",
+      "ipaUk": "/hæŋ/",
+      "ipaUs": "/hæŋ/",
+      "example": "The picture hangs on the wall.",
+      "exampleTranslation": "Bức tranh treo trên tường."
+    },
+    {
+      "term": "hurry",
+      "partOfSpeech": "v",
+      "meaning": "vội vã",
+      "ipaUk": "/ˈhʌri/",
+      "ipaUs": "/ˈhɜːri/",
+      "example": "We need to hurry or we'll miss the bus.",
+      "exampleTranslation": "Chúng ta cần nhanh lên nếu không sẽ lỡ xe buýt."
+    },
+    {
+      "term": "intend",
+      "partOfSpeech": "v",
+      "meaning": "dự định",
+      "ipaUk": "/ɪnˈtend/",
+      "ipaUs": "/ɪnˈtend/",
+      "example": "I intend to finish this report by tomorrow.",
+      "exampleTranslation": "Tôi dự định hoàn thành báo cáo này vào ngày mai."
+    },
+    {
+      "term": "lay",
+      "partOfSpeech": "v",
+      "meaning": "đặt",
+      "ipaUk": "/leɪ/",
+      "ipaUs": "/leɪ/",
+      "example": "Please lay the book on the table.",
+      "exampleTranslation": "Làm ơn đặt cuốn sách lên bàn."
+    },
+    {
+      "term": "prove",
+      "partOfSpeech": "v",
+      "meaning": "chứng minh, xác nhận",
+      "ipaUk": "/pruːv/",
+      "ipaUs": "/pruːv/",
+      "example": "He tried to prove his innocence in court.",
+      "exampleTranslation": "Anh ấy cố gắng chứng minh sự vô tội của mình trước toà."
+    },
+    {
+      "term": "reflect",
+      "partOfSpeech": "v",
+      "meaning": "phản chiếu",
+      "ipaUk": "/rɪˈflekt/",
+      "ipaUs": "/rɪˈflekt/",
+      "example": "The trees were reflected in the lake.",
+      "exampleTranslation": "Hàng cây phản chiếu trên mặt hồ."
+    },
+    {
+      "term": "relate",
+      "partOfSpeech": "v",
+      "meaning": "liên hệ",
+      "ipaUk": "/rɪˈleɪt/",
+      "ipaUs": "/rɪˈleɪt/",
+      "example": "The report relates rising crime to unemployment.",
+      "exampleTranslation": "Bản báo cáo liên hệ tình trạng tội phạm gia tăng với nạn thất nghiệp."
+    },
+    {
+      "term": "remain",
+      "partOfSpeech": "v",
+      "meaning": "vẫn còn",
+      "ipaUk": "/rɪˈmeɪn/",
+      "ipaUs": "/rɪˈmeɪn/",
+      "example": "She remained silent.",
+      "exampleTranslation": "Cô ấy vẫn im lặng."
+    },
+    {
+      "term": "represent",
+      "partOfSpeech": "v",
+      "meaning": "thể hiện, miêu tả",
+      "ipaUk": "/ˌreprɪˈzent/",
+      "ipaUs": "/ˌreprɪˈzent/",
+      "example": "The painting represents a beautiful landscape.",
+      "exampleTranslation": "Bức tranh thể hiện một phong cảnh đẹp."
+    },
+    {
+      "term": "roll",
+      "partOfSpeech": "v",
+      "meaning": "lăn",
+      "ipaUk": "/rəʊl/",
+      "ipaUs": "/roʊl/",
+      "example": "The ball rolled down the hill.",
+      "exampleTranslation": "Quả bóng lăn xuống đồi."
+    },
+    {
+      "term": "set",
+      "partOfSpeech": "v",
+      "meaning": "sắp đặt, chuẩn bị",
+      "ipaUk": "/set/",
+      "ipaUs": "/set/",
+      "example": "She set the table for dinner.",
+      "exampleTranslation": "Cô ấy đã dọn bàn ăn tối."
+    },
+    {
+      "term": "shine",
+      "partOfSpeech": "v",
+      "meaning": "chiếu sáng, toả sáng",
+      "ipaUk": "/ʃaɪn/",
+      "ipaUs": "/ʃaɪn/",
+      "example": "The sun shines brightly in the summer.",
+      "exampleTranslation": "Mặt trời chiếu sáng rực rỡ vào mùa hè."
+    },
+    {
+      "term": "sink",
+      "partOfSpeech": "v",
+      "meaning": "chìm",
+      "ipaUk": "/sɪŋk/",
+      "ipaUs": "/sɪŋk/",
+      "example": "The boat began to sink slowly.",
+      "exampleTranslation": "Con thuyền bắt đầu chìm từ từ."
+    },
+    {
+      "term": "spread",
+      "partOfSpeech": "v",
+      "meaning": "lan truyền",
+      "ipaUk": "/spred/",
+      "ipaUs": "/spred/",
+      "example": "The news spread quickly through the town.",
+      "exampleTranslation": "Tin tức lan truyền nhanh chóng khắp thị trấn."
+    },
+    {
+      "term": "stick",
+      "partOfSpeech": "v",
+      "meaning": "dán, gắn",
+      "ipaUk": "/stɪk/",
+      "ipaUs": "/stɪk/",
+      "example": "I stuck the poster on the wall.",
+      "exampleTranslation": "Tôi đã dán tấm áp phích lên tường."
+    },
+    {
+      "term": "tend",
+      "partOfSpeech": "v",
+      "meaning": "có xu hướng",
+      "ipaUk": "/tend/",
+      "ipaUs": "/tend/",
+      "example": "People tend to eat more in winter.",
+      "exampleTranslation": "Mọi người có xu hướng ăn nhiều hơn vào mùa đông."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "slug": "ielts-a2-the-thao",
+  "course": "ielts",
+  "level": "3.0-3.5",
+  "topic": "the-thao",
+  "words": [
+    {
+      "term": "goal",
+      "partOfSpeech": "n",
+      "meaning": "khung thành",
+      "ipaUk": "/ɡəʊl/",
+      "ipaUs": "/ɡoʊl/",
+      "example": "He kicked the ball into the goal.",
+      "exampleTranslation": "Anh ấy đá bóng vào khung thành."
+    },
+    {
+      "term": "series",
+      "partOfSpeech": "n",
+      "meaning": "loạt chương trình, loạt phim",
+      "ipaUk": "/ˈsɪəriːz/",
+      "ipaUs": "/ˈsɪriːz/",
+      "example": "I watched a series of documentaries about space.",
+      "exampleTranslation": "Tôi đã xem một loạt phim tài liệu về vũ trụ."
+    },
+    {
+      "term": "athlete",
+      "partOfSpeech": "n",
+      "meaning": "vận động viên",
+      "ipaUk": "/ˈæθliːt/",
+      "ipaUs": "/ˈæθliːt/",
+      "example": "She is a professional athlete.",
+      "exampleTranslation": "Cô ấy là một vận động viên chuyên nghiệp."
+    },
+    {
+      "term": "baseball",
+      "partOfSpeech": "n",
+      "meaning": "bóng chày",
+      "ipaUk": "/ˈbeɪsbɔːl/",
+      "ipaUs": "/ˈbeɪsbɔːl/",
+      "example": "He plays baseball every weekend.",
+      "exampleTranslation": "Anh ấy chơi bóng chày mỗi cuối tuần."
+    },
+    {
+      "term": "basketball",
+      "partOfSpeech": "n",
+      "meaning": "bóng rổ",
+      "ipaUk": "/ˈbɑːskɪtbɔːl/",
+      "ipaUs": "/ˈbæskɪtbɔːl/",
+      "example": "They play basketball after school.",
+      "exampleTranslation": "Họ chơi bóng rổ sau giờ học."
+    },
+    {
+      "term": "beat",
+      "partOfSpeech": "v",
+      "meaning": "đánh bại",
+      "ipaUk": "/biːt/",
+      "ipaUs": "/biːt/",
+      "example": "Our team beat the opponents 3-0.",
+      "exampleTranslation": "Đội của chúng tôi đã đánh bại đối thủ 3-0."
+    },
+    {
+      "term": "coach",
+      "partOfSpeech": "n",
+      "meaning": "huấn luyện viên",
+      "ipaUk": "/kəʊtʃ/",
+      "ipaUs": "/koʊtʃ/",
+      "example": "The coach trained the team for the championship.",
+      "exampleTranslation": "Huấn luyện viên đã huấn luyện đội cho giải vô địch."
+    },
+    {
+      "term": "compete",
+      "partOfSpeech": "v",
+      "meaning": "cạnh tranh",
+      "ipaUk": "/kəmˈpiːt/",
+      "ipaUs": "/kəmˈpiːt/",
+      "example": "Many athletes compete in the Olympic Games.",
+      "exampleTranslation": "Nhiều vận động viên cạnh tranh trong Thế vận hội Olympic."
+    },
+    {
+      "term": "competition",
+      "partOfSpeech": "n",
+      "meaning": "cuộc thi",
+      "ipaUk": "/ˌkɒmpəˈtɪʃn/",
+      "ipaUs": "/ˌkɑːmpəˈtɪʃn/",
+      "example": "She won first prize in a singing competition.",
+      "exampleTranslation": "Cô ấy đạt giải nhất trong một cuộc thi hát."
+    },
+    {
+      "term": "deal",
+      "partOfSpeech": "v",
+      "meaning": "chia bài",
+      "ipaUk": "/diːl/",
+      "ipaUs": "/diːl/",
+      "example": "It's your turn to deal the cards.",
+      "exampleTranslation": "Đến lượt bạn chia bài."
+    },
+    {
+      "term": "fan",
+      "partOfSpeech": "n",
+      "meaning": "người hâm mộ",
+      "ipaUk": "/fæn/",
+      "ipaUs": "/fæn/",
+      "example": "He is a big fan of football.",
+      "exampleTranslation": "Anh ấy là một người hâm mộ lớn của bóng đá."
+    },
+    {
+      "term": "fishing",
+      "partOfSpeech": "n",
+      "meaning": "việc câu cá",
+      "ipaUk": "/ˈfɪʃɪŋ/",
+      "ipaUs": "/ˈfɪʃɪŋ/",
+      "example": "He goes fishing every weekend.",
+      "exampleTranslation": "Anh ấy đi câu cá mỗi cuối tuần."
+    },
+    {
+      "term": "golf",
+      "partOfSpeech": "n",
+      "meaning": "môn gôn",
+      "ipaUk": "/ɡɒlf/",
+      "ipaUs": "/ɡɑːlf/",
+      "example": "He plays golf every Sunday.",
+      "exampleTranslation": "Anh ấy chơi gôn mỗi Chủ nhật."
+    },
+    {
+      "term": "hockey",
+      "partOfSpeech": "n",
+      "meaning": "khúc côn cầu (trên cỏ)",
+      "ipaUk": "/ˈhɒki/",
+      "ipaUs": "/ˈhɑːki/",
+      "example": "They play hockey every Saturday.",
+      "exampleTranslation": "Họ chơi khúc côn cầu mỗi thứ Bảy."
+    },
+    {
+      "term": "joke",
+      "partOfSpeech": "n",
+      "meaning": "câu chuyện cười",
+      "ipaUk": "/dʒəʊk/",
+      "ipaUs": "/dʒoʊk/",
+      "example": "He told a funny joke that made everyone laugh.",
+      "exampleTranslation": "Anh ấy kể một câu chuyện cười hài hước khiến mọi người cười."
+    },
+    {
+      "term": "prize",
+      "partOfSpeech": "n",
+      "meaning": "giải thưởng",
+      "ipaUk": "/praɪz/",
+      "ipaUs": "/praɪz/",
+      "example": "She won a prize for her painting.",
+      "exampleTranslation": "Cô ấy đã giành được một giải thưởng cho bức tranh của mình."
+    },
+    {
+      "term": "race",
+      "partOfSpeech": "n",
+      "meaning": "cuộc đua",
+      "ipaUk": "/reɪs/",
+      "ipaUs": "/reɪs/",
+      "example": "They watched a car race on TV.",
+      "exampleTranslation": "Họ xem một cuộc đua xe hơi trên TV."
+    },
+    {
+      "term": "runner",
+      "partOfSpeech": "n",
+      "meaning": "người chạy",
+      "ipaUk": "/ˈrʌnə(r)/",
+      "ipaUs": "/ˈrʌnər/",
+      "example": "She is a fast runner.",
+      "exampleTranslation": "Cô ấy là một người chạy nhanh."
+    },
+    {
+      "term": "running",
+      "partOfSpeech": "n",
+      "meaning": "môn chạy",
+      "ipaUk": "/ˈrʌnɪŋ/",
+      "ipaUs": "/ˈrʌnɪŋ/",
+      "example": "Running is good for your health.",
+      "exampleTranslation": "Chạy bộ tốt cho sức khoẻ."
+    },
+    {
+      "term": "sailing",
+      "partOfSpeech": "n",
+      "meaning": "việc đi thuyền",
+      "ipaUk": "/ˈseɪlɪŋ/",
+      "ipaUs": "/ˈseɪlɪŋ/",
+      "example": "We went sailing on the lake last weekend.",
+      "exampleTranslation": "Cuối tuần trước chúng tôi đã đi thuyền trên hồ."
+    },
+    {
+      "term": "score",
+      "partOfSpeech": "n",
+      "meaning": "điểm số",
+      "ipaUk": "/skɔː(r)/",
+      "ipaUs": "/skɔːr/",
+      "example": "The final score was 3-1.",
+      "exampleTranslation": "Điểm số cuối cùng là 3-1."
+    },
+    {
+      "term": "ski",
+      "partOfSpeech": "n",
+      "meaning": "ván trượt tuyết",
+      "ipaUk": "/skiː/",
+      "ipaUs": "/skiː/",
+      "example": "I bought new skis for the winter.",
+      "exampleTranslation": "Tôi đã mua ván trượt tuyết mới cho mùa đông."
+    },
+    {
+      "term": "skiing",
+      "partOfSpeech": "n",
+      "meaning": "môn trượt tuyết",
+      "ipaUk": "/ˈskiːɪŋ/",
+      "ipaUs": "/ˈskiːɪŋ/",
+      "example": "Skiing is popular in winter.",
+      "exampleTranslation": "Môn trượt tuyết phổ biến vào mùa đông."
+    },
+    {
+      "term": "soccer",
+      "partOfSpeech": "n",
+      "meaning": "bóng đá",
+      "ipaUk": "/ˈsɒkə(r)/",
+      "ipaUs": "/ˈsɑːkər/",
+      "example": "We play soccer every Saturday.",
+      "exampleTranslation": "Chúng tôi chơi bóng đá mỗi thứ Bảy."
+    },
+    {
+      "term": "toy",
+      "partOfSpeech": "n",
+      "meaning": "đồ chơi",
+      "ipaUk": "/tɔɪ/",
+      "ipaUs": "/tɔɪ/",
+      "example": "The child is playing with a toy.",
+      "exampleTranslation": "Đứa trẻ đang chơi với một món đồ chơi."
+    },
+    {
+      "term": "trainer",
+      "partOfSpeech": "n",
+      "meaning": "huấn luyện viên",
+      "ipaUk": "/ˈtreɪnə(r)/",
+      "ipaUs": "/ˈtreɪnər/",
+      "example": "My trainer helps me exercise at the gym.",
+      "exampleTranslation": "Huấn luyện viên của tôi giúp tôi tập thể dục tại phòng gym."
+    },
+    {
+      "term": "winner",
+      "partOfSpeech": "n",
+      "meaning": "người chiến thắng",
+      "ipaUk": "/ˈwɪnə(r)/",
+      "ipaUs": "/ˈwɪnər/",
+      "example": "She was the winner of the race.",
+      "exampleTranslation": "Cô ấy là người chiến thắng cuộc đua."
+    }
+  ]
+}

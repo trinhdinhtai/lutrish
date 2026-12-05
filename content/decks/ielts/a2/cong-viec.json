@@ -1,0 +1,467 @@
+{
+  "slug": "ielts-a2-cong-viec",
+  "course": "ielts",
+  "level": "3.0-3.5",
+  "topic": "cong-viec",
+  "words": [
+    {
+      "term": "credit",
+      "partOfSpeech": "n",
+      "meaning": "tín dụng",
+      "ipaUk": "/ˈkredɪt/",
+      "ipaUs": "/ˈkredɪt/",
+      "example": "They bought the furniture on credit.",
+      "exampleTranslation": "Họ mua đồ nội thất bằng tín dụng."
+    },
+    {
+      "term": "strategy",
+      "partOfSpeech": "n",
+      "meaning": "chiến lược",
+      "ipaUk": "/ˈstrætədʒi/",
+      "ipaUs": "/ˈstrætədʒi/",
+      "example": "We need a new strategy to win.",
+      "exampleTranslation": "Chúng ta cần một chiến lược mới để chiến thắng."
+    },
+    {
+      "term": "survey",
+      "partOfSpeech": "n",
+      "meaning": "cuộc khảo sát",
+      "ipaUk": "/ˈsɜːveɪ/",
+      "ipaUs": "/ˈsɜːrveɪ/",
+      "example": "We did a survey of customer opinions.",
+      "exampleTranslation": "Chúng tôi đã thực hiện một cuộc khảo sát ý kiến khách hàng."
+    },
+    {
+      "term": "document",
+      "partOfSpeech": "n",
+      "meaning": "tài liệu",
+      "ipaUk": "/ˈdɒkjumənt/",
+      "ipaUs": "/ˈdɑːkjumənt/",
+      "example": "Please sign this document before you leave.",
+      "exampleTranslation": "Vui lòng ký vào tài liệu này trước khi bạn rời đi."
+    },
+    {
+      "term": "task",
+      "partOfSpeech": "n",
+      "meaning": "nhiệm vụ",
+      "ipaUk": "/tɑːsk/",
+      "ipaUs": "/tæsk/",
+      "example": "My task is to clean the kitchen.",
+      "exampleTranslation": "Nhiệm vụ của tôi là dọn dẹp nhà bếp."
+    },
+    {
+      "term": "professional",
+      "partOfSpeech": "adj",
+      "meaning": "chuyên nghiệp",
+      "ipaUk": "/prəˈfeʃənl/",
+      "ipaUs": "/prəˈfeʃənl/",
+      "example": "He is a professional tennis player.",
+      "exampleTranslation": "Anh ấy là một vận động viên quần vợt chuyên nghiệp."
+    },
+    {
+      "term": "target",
+      "partOfSpeech": "n",
+      "meaning": "mục tiêu",
+      "ipaUk": "/ˈtɑːɡɪt/",
+      "ipaUs": "/ˈtɑːrɡɪt/",
+      "example": "We met our sales target this month.",
+      "exampleTranslation": "Tháng này chúng tôi đã đạt chỉ tiêu doanh số."
+    },
+    {
+      "term": "expert",
+      "partOfSpeech": "n",
+      "meaning": "chuyên gia",
+      "ipaUk": "/ˈekspɜːt/",
+      "ipaUs": "/ˈekspɜːrt/",
+      "example": "He is an expert in computer programming.",
+      "exampleTranslation": "Anh ấy là một chuyên gia về lập trình máy tính."
+    },
+    {
+      "term": "schedule",
+      "partOfSpeech": "n",
+      "meaning": "lịch trình",
+      "ipaUk": "/ˈʃedjuːl/",
+      "ipaUs": "/ˈskedʒuːl/",
+      "example": "What's your schedule for tomorrow?",
+      "exampleTranslation": "Lịch trình ngày mai của bạn là gì?"
+    },
+    {
+      "term": "colleague",
+      "partOfSpeech": "n",
+      "meaning": "đồng nghiệp",
+      "ipaUk": "/ˈkɒliːɡ/",
+      "ipaUs": "/ˈkɑːliːɡ/",
+      "example": "I discussed the problem with a colleague.",
+      "exampleTranslation": "Tôi đã thảo luận vấn đề với một đồng nghiệp."
+    },
+    {
+      "term": "advertise",
+      "partOfSpeech": "v",
+      "meaning": "quảng cáo",
+      "ipaUk": "/ˈædvətaɪz/",
+      "ipaUs": "/ˈædvərtaɪz/",
+      "example": "They advertise their products on social media.",
+      "exampleTranslation": "Họ quảng cáo sản phẩm của mình trên mạng xã hội."
+    },
+    {
+      "term": "advertisement",
+      "partOfSpeech": "n",
+      "meaning": "quảng cáo",
+      "ipaUk": "/ədˈvɜːtɪsmənt/",
+      "ipaUs": "/ˌædvərˈtaɪzmənt/",
+      "example": "I saw an advertisement for a new smartphone on TV.",
+      "exampleTranslation": "Tôi đã thấy một quảng cáo cho điện thoại thông minh mới trên TV."
+    },
+    {
+      "term": "advertising",
+      "partOfSpeech": "n",
+      "meaning": "quảng cáo",
+      "ipaUk": "/ˈædvətaɪzɪŋ/",
+      "ipaUs": "/ˈædvərtaɪzɪŋ/",
+      "example": "Online advertising is a big part of modern marketing.",
+      "exampleTranslation": "Quảng cáo trực tuyến là một phần lớn của tiếp thị hiện đại."
+    },
+    {
+      "term": "apply",
+      "partOfSpeech": "v",
+      "meaning": "nộp đơn, xin",
+      "ipaUk": "/əˈplaɪ/",
+      "ipaUs": "/əˈplaɪ/",
+      "example": "He applied for a job at the bank.",
+      "exampleTranslation": "Anh ấy đã nộp đơn xin việc ở ngân hàng."
+    },
+    {
+      "term": "architect",
+      "partOfSpeech": "n",
+      "meaning": "kiến trúc sư",
+      "ipaUk": "/ˈɑːkɪtekt/",
+      "ipaUs": "/ˈɑːrkɪtekt/",
+      "example": "The architect designed a beautiful house.",
+      "exampleTranslation": "Kiến trúc sư đã thiết kế một ngôi nhà đẹp."
+    },
+    {
+      "term": "arrange",
+      "partOfSpeech": "v",
+      "meaning": "sắp xếp",
+      "ipaUk": "/əˈreɪndʒ/",
+      "ipaUs": "/əˈreɪndʒ/",
+      "example": "We arranged a meeting for next Monday.",
+      "exampleTranslation": "Chúng tôi đã sắp xếp một cuộc họp vào thứ Hai tới."
+    },
+    {
+      "term": "assistant",
+      "partOfSpeech": "n",
+      "meaning": "trợ lý",
+      "ipaUk": "/əˈsɪstənt/",
+      "ipaUs": "/əˈsɪstənt/",
+      "example": "She is an assistant to the manager.",
+      "exampleTranslation": "Cô ấy là trợ lý cho người quản lý."
+    },
+    {
+      "term": "attend",
+      "partOfSpeech": "v",
+      "meaning": "tham dự",
+      "ipaUk": "/əˈtend/",
+      "ipaUs": "/əˈtend/",
+      "example": "She attends school every day.",
+      "exampleTranslation": "Cô ấy đi học mỗi ngày."
+    },
+    {
+      "term": "boss",
+      "partOfSpeech": "n",
+      "meaning": "sếp",
+      "ipaUk": "/bɒs/",
+      "ipaUs": "/bɔːs/",
+      "example": "My boss is very kind.",
+      "exampleTranslation": "Sếp của tôi rất tốt bụng."
+    },
+    {
+      "term": "businessman",
+      "partOfSpeech": "n",
+      "meaning": "doanh nhân",
+      "ipaUk": "/ˈbɪznəsmæn/",
+      "ipaUs": "/ˈbɪznəsmæn/",
+      "example": "The businessman travelled to many countries for work.",
+      "exampleTranslation": "Doanh nhân đó đã đi công tác nhiều nước."
+    },
+    {
+      "term": "cash",
+      "partOfSpeech": "n",
+      "meaning": "tiền mặt",
+      "ipaUk": "/kæʃ/",
+      "ipaUs": "/kæʃ/",
+      "example": "Do you have any cash to pay for the coffee?",
+      "exampleTranslation": "Bạn có tiền mặt để trả cà phê không?"
+    },
+    {
+      "term": "conference",
+      "partOfSpeech": "n",
+      "meaning": "hội nghị",
+      "ipaUk": "/ˈkɒnfərəns/",
+      "ipaUs": "/ˈkɑːnfərəns/",
+      "example": "The conference will be held next month.",
+      "exampleTranslation": "Hội nghị sẽ được tổ chức vào tháng tới."
+    },
+    {
+      "term": "copy",
+      "partOfSpeech": "n",
+      "meaning": "bản sao",
+      "ipaUk": "/ˈkɒpi/",
+      "ipaUs": "/ˈkɑːpi/",
+      "example": "Please make a copy of this document.",
+      "exampleTranslation": "Vui lòng tạo một bản sao của tài liệu này."
+    },
+    {
+      "term": "department",
+      "partOfSpeech": "n",
+      "meaning": "phòng ban",
+      "ipaUk": "/dɪˈpɑːtmənt/",
+      "ipaUs": "/dɪˈpɑːrtmənt/",
+      "example": "She works in the marketing department.",
+      "exampleTranslation": "Cô ấy làm việc ở phòng tiếp thị."
+    },
+    {
+      "term": "designer",
+      "partOfSpeech": "n",
+      "meaning": "nhà thiết kế",
+      "ipaUk": "/dɪˈzaɪnə(r)/",
+      "ipaUs": "/dɪˈzaɪnər/",
+      "example": "She works as a fashion designer in Paris.",
+      "exampleTranslation": "Cô ấy làm việc như một nhà thiết kế thời trang ở Paris."
+    },
+    {
+      "term": "director",
+      "partOfSpeech": "n",
+      "meaning": "giám đốc",
+      "ipaUk": "/dəˈrektə(r)/",
+      "ipaUs": "/dəˈrektər/",
+      "example": "The director of the company gave a speech.",
+      "exampleTranslation": "Giám đốc công ty đã có một bài phát biểu."
+    },
+    {
+      "term": "earn",
+      "partOfSpeech": "v",
+      "meaning": "kiếm (tiền)",
+      "ipaUk": "/ɜːn/",
+      "ipaUs": "/ɜːrn/",
+      "example": "She works hard to earn money for her family.",
+      "exampleTranslation": "Cô ấy làm việc chăm chỉ để kiếm tiền cho gia đình."
+    },
+    {
+      "term": "employ",
+      "partOfSpeech": "v",
+      "meaning": "thuê, tuyển dụng",
+      "ipaUk": "/ɪmˈplɔɪ/",
+      "ipaUs": "/ɪmˈplɔɪ/",
+      "example": "The company employs over 200 people.",
+      "exampleTranslation": "Công ty thuê hơn 200 người."
+    },
+    {
+      "term": "employee",
+      "partOfSpeech": "n",
+      "meaning": "nhân viên",
+      "ipaUk": "/ɪmˈplɔɪiː/",
+      "ipaUs": "/ɪmˈplɔɪiː/",
+      "example": "She is an employee at a large bank.",
+      "exampleTranslation": "Cô ấy là một nhân viên tại một ngân hàng lớn."
+    },
+    {
+      "term": "employer",
+      "partOfSpeech": "n",
+      "meaning": "người sử dụng lao động",
+      "ipaUk": "/ɪmˈplɔɪə(r)/",
+      "ipaUs": "/ɪmˈplɔɪər/",
+      "example": "His employer gave him a raise.",
+      "exampleTranslation": "Người sử dụng lao động của anh ấy đã tăng lương cho anh."
+    },
+    {
+      "term": "experience",
+      "partOfSpeech": "n",
+      "meaning": "kinh nghiệm, trải nghiệm",
+      "ipaUk": "/ɪkˈspɪəriəns/",
+      "ipaUs": "/ɪkˈspɪriəns/",
+      "example": "She has a lot of experience working with children.",
+      "exampleTranslation": "Cô ấy có nhiều kinh nghiệm làm việc với trẻ em."
+    },
+    {
+      "term": "factory",
+      "partOfSpeech": "n",
+      "meaning": "nhà máy",
+      "ipaUk": "/ˈfæktri/",
+      "ipaUs": "/ˈfæktri/",
+      "example": "He works in a car factory.",
+      "exampleTranslation": "Anh ấy làm việc trong một nhà máy ô tô."
+    },
+    {
+      "term": "figure",
+      "partOfSpeech": "n",
+      "meaning": "con số",
+      "ipaUk": "/ˈfɪɡə(r)/",
+      "ipaUs": "/ˈfɪɡjər/",
+      "example": "The sales figures are impressive.",
+      "exampleTranslation": "Các con số bán hàng thật ấn tượng."
+    },
+    {
+      "term": "industry",
+      "partOfSpeech": "n",
+      "meaning": "ngành công nghiệp",
+      "ipaUk": "/ˈɪndəstri/",
+      "ipaUs": "/ˈɪndəstri/",
+      "example": "The steel industry is vital to the economy.",
+      "exampleTranslation": "Ngành công nghiệp thép rất quan trọng đối với nền kinh tế."
+    },
+    {
+      "term": "lead",
+      "partOfSpeech": "v",
+      "meaning": "dẫn đầu, chỉ huy",
+      "ipaUk": "/liːd/",
+      "ipaUs": "/liːd/",
+      "example": "She led the team to victory.",
+      "exampleTranslation": "Cô ấy dẫn dắt đội đến chiến thắng."
+    },
+    {
+      "term": "leader",
+      "partOfSpeech": "n",
+      "meaning": "lãnh đạo",
+      "ipaUk": "/ˈliːdə(r)/",
+      "ipaUs": "/ˈliːdər/",
+      "example": "She is a great leader.",
+      "exampleTranslation": "Cô ấy là một nhà lãnh đạo tuyệt vời."
+    },
+    {
+      "term": "manage",
+      "partOfSpeech": "v",
+      "meaning": "quản lý, điều hành",
+      "ipaUk": "/ˈmænɪdʒ/",
+      "ipaUs": "/ˈmænɪdʒ/",
+      "example": "She manages a small team at work.",
+      "exampleTranslation": "Cô ấy quản lý một nhóm nhỏ ở nơi làm việc."
+    },
+    {
+      "term": "manager",
+      "partOfSpeech": "n",
+      "meaning": "người quản lý",
+      "ipaUk": "/ˈmænɪdʒə(r)/",
+      "ipaUs": "/ˈmænɪdʒər/",
+      "example": "The manager is talking to the staff.",
+      "exampleTranslation": "Người quản lý đang nói chuyện với nhân viên."
+    },
+    {
+      "term": "officer",
+      "partOfSpeech": "n",
+      "meaning": "sĩ quan",
+      "ipaUk": "/ˈɒfɪsə(r)/",
+      "ipaUs": "/ˈɑːfɪsər/",
+      "example": "The officer gave an order.",
+      "exampleTranslation": "Viên sĩ quan đã ra lệnh."
+    },
+    {
+      "term": "organisation",
+      "partOfSpeech": "n",
+      "meaning": "sự tổ chức, sự sắp xếp",
+      "ipaUk": "/ˌɔːɡənaɪˈzeɪʃn/",
+      "ipaUs": "/ˌɔːrɡənəˈzeɪʃn/",
+      "example": "Good organisation is key to success.",
+      "exampleTranslation": "Tổ chức tốt là chìa khoá thành công."
+    },
+    {
+      "term": "organise",
+      "partOfSpeech": "v",
+      "meaning": "tổ chức",
+      "ipaUk": "/ˈɔːɡənaɪz/",
+      "ipaUs": "/ˈɔːrɡənaɪz/",
+      "example": "She helped organise the party.",
+      "exampleTranslation": "Cô ấy đã giúp tổ chức bữa tiệc."
+    },
+    {
+      "term": "painter",
+      "partOfSpeech": "n",
+      "meaning": "thợ sơn",
+      "ipaUk": "/ˈpeɪntə(r)/",
+      "ipaUs": "/ˈpeɪntər/",
+      "example": "The painter is painting the house.",
+      "exampleTranslation": "Người thợ sơn đang sơn ngôi nhà."
+    },
+    {
+      "term": "produce",
+      "partOfSpeech": "v",
+      "meaning": "sản xuất",
+      "ipaUk": "/prəˈdjuːs/",
+      "ipaUs": "/prəˈduːs/",
+      "example": "The factory produces cars.",
+      "exampleTranslation": "Nhà máy sản xuất ô tô."
+    },
+    {
+      "term": "reception",
+      "partOfSpeech": "n",
+      "meaning": "quầy lễ tân",
+      "ipaUk": "/rɪˈsepʃn/",
+      "ipaUs": "/rɪˈsepʃn/",
+      "example": "Please wait at the reception until someone assists you.",
+      "exampleTranslation": "Vui lòng đợi ở quầy lễ tân cho đến khi có người hỗ trợ bạn."
+    },
+    {
+      "term": "salary",
+      "partOfSpeech": "n",
+      "meaning": "lương",
+      "ipaUk": "/ˈsæləri/",
+      "ipaUs": "/ˈsæləri/",
+      "example": "She receives a good salary for her work at the bank.",
+      "exampleTranslation": "Cô ấy nhận được mức lương tốt cho công việc ở ngân hàng."
+    },
+    {
+      "term": "sale",
+      "partOfSpeech": "n",
+      "meaning": "sự bán hàng",
+      "ipaUk": "/seɪl/",
+      "ipaUs": "/seɪl/",
+      "example": "The sale of the house took three months.",
+      "exampleTranslation": "Việc bán ngôi nhà mất ba tháng."
+    },
+    {
+      "term": "secretary",
+      "partOfSpeech": "n",
+      "meaning": "thư ký",
+      "ipaUk": "/ˈsekrətri/",
+      "ipaUs": "/ˈsekrəteri/",
+      "example": "The secretary answered the phone and scheduled the meeting.",
+      "exampleTranslation": "Người thư ký trả lời điện thoại và lên lịch cuộc họp."
+    },
+    {
+      "term": "service",
+      "partOfSpeech": "n",
+      "meaning": "dịch vụ",
+      "ipaUk": "/ˈsɜːvɪs/",
+      "ipaUs": "/ˈsɜːrvɪs/",
+      "example": "The restaurant provides excellent service.",
+      "exampleTranslation": "Nhà hàng cung cấp dịch vụ tuyệt vời."
+    },
+    {
+      "term": "store",
+      "partOfSpeech": "n",
+      "meaning": "cửa hàng",
+      "ipaUk": "/stɔː(r)/",
+      "ipaUs": "/stɔːr/",
+      "example": "Harrods is a famous department store in London.",
+      "exampleTranslation": "Harrods là một cửa hàng bách hoá nổi tiếng ở London."
+    },
+    {
+      "term": "training",
+      "partOfSpeech": "n",
+      "meaning": "sự đào tạo",
+      "ipaUk": "/ˈtreɪnɪŋ/",
+      "ipaUs": "/ˈtreɪnɪŋ/",
+      "example": "She is in training to become a nurse.",
+      "exampleTranslation": "Cô ấy đang được đào tạo để trở thành y tá."
+    },
+    {
+      "term": "working",
+      "partOfSpeech": "adj",
+      "meaning": "có việc làm, đi làm",
+      "ipaUk": "/ˈwɜːkɪŋ/",
+      "ipaUs": "/ˈwɜːrkɪŋ/",
+      "example": "She is a working mother.",
+      "exampleTranslation": "Cô ấy là một bà mẹ đang đi làm."
+    }
+  ]
+}

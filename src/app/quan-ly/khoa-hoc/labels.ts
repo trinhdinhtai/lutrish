@@ -2,7 +2,7 @@ import { LEVEL_SCALES, type DeckState, type LevelScale } from "@/core";
 
 export const LEVEL_SCALE_LABELS: Record<LevelScale, string> = {
   cefr: "CEFR (A1 đến C2)",
-  ielts: "Band IELTS (4.0 đến 9.0)",
+  ielts: "Band IELTS (1.0 đến 8.0, A1 đến C1)",
   toeic: "Điểm TOEIC (120 đến 990, A1 đến C1)",
 };
 

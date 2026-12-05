@@ -1,0 +1,656 @@
+{
+  "slug": "ielts-b1-cam-xuc",
+  "course": "ielts",
+  "level": "4.0-5.0",
+  "topic": "cam-xuc",
+  "words": [
+    {
+      "term": "attitude",
+      "partOfSpeech": "n",
+      "meaning": "thái độ",
+      "ipaUk": "/ˈætɪtjuːd/",
+      "ipaUs": "/ˈætɪtuːd/",
+      "example": "Her attitude towards work is very positive.",
+      "exampleTranslation": "Thái độ của cô ấy đối với công việc rất tích cực."
+    },
+    {
+      "term": "appreciate",
+      "partOfSpeech": "v",
+      "meaning": "cảm kích",
+      "ipaUk": "/əˈpriːʃieɪt/",
+      "ipaUs": "/əˈpriːʃieɪt/",
+      "example": "I really appreciate your help with the project.",
+      "exampleTranslation": "Tôi thực sự cảm kích sự giúp đỡ của bạn với dự án."
+    },
+    {
+      "term": "convince",
+      "partOfSpeech": "v",
+      "meaning": "thuyết phục",
+      "ipaUk": "/kənˈvɪns/",
+      "ipaUs": "/kənˈvɪns/",
+      "example": "I convinced her that I was telling the truth.",
+      "exampleTranslation": "Tôi đã thuyết phục cô ấy tin rằng tôi nói thật."
+    },
+    {
+      "term": "admire",
+      "partOfSpeech": "v",
+      "meaning": "ngưỡng mộ",
+      "ipaUk": "/ədˈmaɪə(r)/",
+      "ipaUs": "/ədˈmaɪər/",
+      "example": "I admire her dedication to helping others.",
+      "exampleTranslation": "Tôi ngưỡng mộ sự cống hiến của cô ấy trong việc giúp đỡ người khác."
+    },
+    {
+      "term": "amazed",
+      "partOfSpeech": "adj",
+      "meaning": "kinh ngạc",
+      "ipaUk": "/əˈmeɪzd/",
+      "ipaUs": "/əˈmeɪzd/",
+      "example": "I was amazed by her talent.",
+      "exampleTranslation": "Tôi đã kinh ngạc trước tài năng của cô ấy."
+    },
+    {
+      "term": "ambition",
+      "partOfSpeech": "n",
+      "meaning": "hoài bão, ước mơ",
+      "ipaUk": "/æmˈbɪʃn/",
+      "ipaUs": "/æmˈbɪʃn/",
+      "example": "Her ambition is to become a doctor.",
+      "exampleTranslation": "Ước mơ của cô ấy là trở thành bác sĩ."
+    },
+    {
+      "term": "ambitious",
+      "partOfSpeech": "adj",
+      "meaning": "có tham vọng",
+      "ipaUk": "/æmˈbɪʃəs/",
+      "ipaUs": "/æmˈbɪʃəs/",
+      "example": "He is an ambitious young man.",
+      "exampleTranslation": "Anh ấy là một chàng trai trẻ có tham vọng."
+    },
+    {
+      "term": "annoy",
+      "partOfSpeech": "v",
+      "meaning": "làm phiền",
+      "ipaUk": "/əˈnɔɪ/",
+      "ipaUs": "/əˈnɔɪ/",
+      "example": "Loud noises annoy me when I'm trying to study.",
+      "exampleTranslation": "Tiếng ồn lớn làm phiền tôi khi tôi đang cố gắng học."
+    },
+    {
+      "term": "annoyed",
+      "partOfSpeech": "adj",
+      "meaning": "khó chịu",
+      "ipaUk": "/əˈnɔɪd/",
+      "ipaUs": "/əˈnɔɪd/",
+      "example": "She was annoyed by the constant interruptions.",
+      "exampleTranslation": "Cô ấy cảm thấy khó chịu vì những sự gián đoạn liên tục."
+    },
+    {
+      "term": "annoying",
+      "partOfSpeech": "adj",
+      "meaning": "gây khó chịu",
+      "ipaUk": "/əˈnɔɪɪŋ/",
+      "ipaUs": "/əˈnɔɪɪŋ/",
+      "example": "The annoying sound of the alarm clock woke me up.",
+      "exampleTranslation": "Âm thanh gây khó chịu của đồng hồ báo thức đã đánh thức tôi dậy."
+    },
+    {
+      "term": "belief",
+      "partOfSpeech": "n",
+      "meaning": "niềm tin",
+      "ipaUk": "/bɪˈliːf/",
+      "ipaUs": "/bɪˈliːf/",
+      "example": "She has a strong belief in God.",
+      "exampleTranslation": "Cô ấy có niềm tin mạnh mẽ vào Chúa."
+    },
+    {
+      "term": "brave",
+      "partOfSpeech": "adj",
+      "meaning": "dũng cảm",
+      "ipaUk": "/breɪv/",
+      "ipaUs": "/breɪv/",
+      "example": "The brave firefighter saved the child.",
+      "exampleTranslation": "Người lính cứu hoả dũng cảm đã cứu đứa trẻ."
+    },
+    {
+      "term": "calm",
+      "partOfSpeech": "adj",
+      "meaning": "bình tĩnh",
+      "ipaUk": "/kɑːm/",
+      "ipaUs": "/kɑːm/",
+      "example": "She remained calm during the emergency.",
+      "exampleTranslation": "Cô ấy vẫn bình tĩnh trong suốt tình huống khẩn cấp."
+    },
+    {
+      "term": "careless",
+      "partOfSpeech": "adj",
+      "meaning": "bất cẩn",
+      "ipaUk": "/ˈkeələs/",
+      "ipaUs": "/ˈkerləs/",
+      "example": "He made a careless mistake on the test.",
+      "exampleTranslation": "Anh ấy đã mắc một lỗi bất cẩn trong bài kiểm tra."
+    },
+    {
+      "term": "cheerful",
+      "partOfSpeech": "adj",
+      "meaning": "vui vẻ",
+      "ipaUk": "/ˈtʃɪəfl/",
+      "ipaUs": "/ˈtʃɪrfl/",
+      "example": "She has a cheerful personality that brightens everyone's day.",
+      "exampleTranslation": "Cô ấy có tính cách vui vẻ làm bừng sáng ngày của mọi người."
+    },
+    {
+      "term": "complaint",
+      "partOfSpeech": "n",
+      "meaning": "lời phàn nàn, lời khiếu nại",
+      "ipaUk": "/kəmˈpleɪnt/",
+      "ipaUs": "/kəmˈpleɪnt/",
+      "example": "We received a complaint about the noise.",
+      "exampleTranslation": "Chúng tôi đã nhận được một lời phàn nàn về tiếng ồn."
+    },
+    {
+      "term": "confident",
+      "partOfSpeech": "adj",
+      "meaning": "tự tin",
+      "ipaUk": "/ˈkɒnfɪdənt/",
+      "ipaUs": "/ˈkɑːnfɪdənt/",
+      "example": "I am confident that we will win the game.",
+      "exampleTranslation": "Tôi tự tin rằng chúng ta sẽ thắng trò chơi."
+    },
+    {
+      "term": "confuse",
+      "partOfSpeech": "v",
+      "meaning": "làm bối rối",
+      "ipaUk": "/kənˈfjuːz/",
+      "ipaUs": "/kənˈfjuːz/",
+      "example": "The instructions confuse me.",
+      "exampleTranslation": "Những hướng dẫn làm tôi bối rối."
+    },
+    {
+      "term": "confused",
+      "partOfSpeech": "adj",
+      "meaning": "bối rối",
+      "ipaUk": "/kənˈfjuːzd/",
+      "ipaUs": "/kənˈfjuːzd/",
+      "example": "He looked confused after reading the letter.",
+      "exampleTranslation": "Anh ấy trông bối rối sau khi đọc lá thư."
+    },
+    {
+      "term": "cruel",
+      "partOfSpeech": "adj",
+      "meaning": "độc ác",
+      "ipaUk": "/ˈkruːəl/",
+      "ipaUs": "/ˈkruːəl/",
+      "example": "It is cruel to hurt animals.",
+      "exampleTranslation": "Thật độc ác khi làm tổn thương động vật."
+    },
+    {
+      "term": "determined",
+      "partOfSpeech": "adj",
+      "meaning": "cương quyết",
+      "ipaUk": "/dɪˈtɜːmɪnd/",
+      "ipaUs": "/dɪˈtɜːrmɪnd/",
+      "example": "He was determined to finish the race.",
+      "exampleTranslation": "Anh ấy cương quyết hoàn thành cuộc đua."
+    },
+    {
+      "term": "disappointed",
+      "partOfSpeech": "adj",
+      "meaning": "thất vọng",
+      "ipaUk": "/ˌdɪsəˈpɔɪntɪd/",
+      "ipaUs": "/ˌdɪsəˈpɔɪntɪd/",
+      "example": "She was disappointed with her test results.",
+      "exampleTranslation": "Cô ấy thất vọng với kết quả bài kiểm tra."
+    },
+    {
+      "term": "disappointing",
+      "partOfSpeech": "adj",
+      "meaning": "gây thất vọng",
+      "ipaUk": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "ipaUs": "/ˌdɪsəˈpɔɪntɪŋ/",
+      "example": "The weather was disappointing during our holiday.",
+      "exampleTranslation": "Thời tiết trong kỳ nghỉ của chúng tôi thật đáng thất vọng."
+    },
+    {
+      "term": "dislike",
+      "partOfSpeech": "v",
+      "meaning": "không thích",
+      "ipaUk": "/dɪsˈlaɪk/",
+      "ipaUs": "/dɪsˈlaɪk/",
+      "example": "I dislike getting up early at weekends.",
+      "exampleTranslation": "Tôi không thích dậy sớm vào cuối tuần."
+    },
+    {
+      "term": "doubt",
+      "partOfSpeech": "n",
+      "meaning": "nghi ngờ",
+      "ipaUk": "/daʊt/",
+      "ipaUs": "/daʊt/",
+      "example": "There is no doubt that she is right.",
+      "exampleTranslation": "Chắc chắn là cô ấy đúng."
+    },
+    {
+      "term": "embarrassed",
+      "partOfSpeech": "adj",
+      "meaning": "xấu hổ",
+      "ipaUk": "/ɪmˈbærəst/",
+      "ipaUs": "/ɪmˈbærəst/",
+      "example": "He felt embarrassed when he forgot her name.",
+      "exampleTranslation": "Anh ấy cảm thấy xấu hổ khi quên tên cô ấy."
+    },
+    {
+      "term": "embarrassing",
+      "partOfSpeech": "adj",
+      "meaning": "gây xấu hổ",
+      "ipaUk": "/ɪmˈbærəsɪŋ/",
+      "ipaUs": "/ɪmˈbærəsɪŋ/",
+      "example": "It was an embarrassing situation for everyone.",
+      "exampleTranslation": "Đó là một tình huống gây xấu hổ cho mọi người."
+    },
+    {
+      "term": "emotion",
+      "partOfSpeech": "n",
+      "meaning": "cảm xúc",
+      "ipaUk": "/ɪˈməʊʃn/",
+      "ipaUs": "/ɪˈmoʊʃn/",
+      "example": "She couldn't hide her emotions.",
+      "exampleTranslation": "Cô ấy không giấu được cảm xúc của mình."
+    },
+    {
+      "term": "encourage",
+      "partOfSpeech": "v",
+      "meaning": "khuyến khích, động viên",
+      "ipaUk": "/ɪnˈkʌrɪdʒ/",
+      "ipaUs": "/ɪnˈkɜːrɪdʒ/",
+      "example": "My parents always encourage me to do my best.",
+      "exampleTranslation": "Bố mẹ tôi luôn khuyến khích tôi cố gắng hết sức."
+    },
+    {
+      "term": "excitement",
+      "partOfSpeech": "n",
+      "meaning": "sự hào hứng",
+      "ipaUk": "/ɪkˈsaɪtmənt/",
+      "ipaUs": "/ɪkˈsaɪtmənt/",
+      "example": "There was a lot of excitement before the concert.",
+      "exampleTranslation": "Có rất nhiều sự hào hứng trước buổi hoà nhạc."
+    },
+    {
+      "term": "expected",
+      "partOfSpeech": "adj",
+      "meaning": "được mong đợi",
+      "ipaUk": "/ɪkˈspektɪd/",
+      "ipaUs": "/ɪkˈspektɪd/",
+      "example": "The expected delivery date is tomorrow.",
+      "exampleTranslation": "Ngày giao hàng dự kiến là ngày mai."
+    },
+    {
+      "term": "fancy",
+      "partOfSpeech": "v",
+      "meaning": "muốn",
+      "ipaUk": "/ˈfænsi/",
+      "ipaUs": "/ˈfænsi/",
+      "example": "Do you fancy going to the cinema tonight?",
+      "exampleTranslation": "Bạn có muốn đi xem phim tối nay không?"
+    },
+    {
+      "term": "fascinating",
+      "partOfSpeech": "adj",
+      "meaning": "hấp dẫn",
+      "ipaUk": "/ˈfæsɪneɪtɪŋ/",
+      "ipaUs": "/ˈfæsɪneɪtɪŋ/",
+      "example": "The documentary was fascinating.",
+      "exampleTranslation": "Bộ phim tài liệu thật hấp dẫn."
+    },
+    {
+      "term": "frighten",
+      "partOfSpeech": "v",
+      "meaning": "làm sợ hãi",
+      "ipaUk": "/ˈfraɪtn/",
+      "ipaUs": "/ˈfraɪtn/",
+      "example": "The loud noise frightened the children.",
+      "exampleTranslation": "Tiếng ồn lớn làm lũ trẻ sợ hãi."
+    },
+    {
+      "term": "frightened",
+      "partOfSpeech": "adj",
+      "meaning": "sợ hãi",
+      "ipaUk": "/ˈfraɪtnd/",
+      "ipaUs": "/ˈfraɪtnd/",
+      "example": "She was frightened by the dark room.",
+      "exampleTranslation": "Cô ấy sợ hãi vì căn phòng tối."
+    },
+    {
+      "term": "frightening",
+      "partOfSpeech": "adj",
+      "meaning": "đáng sợ",
+      "ipaUk": "/ˈfraɪtnɪŋ/",
+      "ipaUs": "/ˈfraɪtnɪŋ/",
+      "example": "The horror film was very frightening.",
+      "exampleTranslation": "Bộ phim kinh dị rất đáng sợ."
+    },
+    {
+      "term": "generous",
+      "partOfSpeech": "adj",
+      "meaning": "hào phóng",
+      "ipaUk": "/ˈdʒenərəs/",
+      "ipaUs": "/ˈdʒenərəs/",
+      "example": "She is always generous with her time, helping anyone who asks.",
+      "exampleTranslation": "Cô ấy luôn hào phóng với thời gian của mình, giúp đỡ bất cứ ai yêu cầu."
+    },
+    {
+      "term": "gentle",
+      "partOfSpeech": "adj",
+      "meaning": "dịu dàng, hiền lành",
+      "ipaUk": "/ˈdʒentl/",
+      "ipaUs": "/ˈdʒentl/",
+      "example": "She spoke in a gentle voice to the child.",
+      "exampleTranslation": "Cô ấy nói với đứa trẻ bằng giọng dịu dàng."
+    },
+    {
+      "term": "glad",
+      "partOfSpeech": "adj",
+      "meaning": "vui mừng",
+      "ipaUk": "/ɡlæd/",
+      "ipaUs": "/ɡlæd/",
+      "example": "I am glad to see you.",
+      "exampleTranslation": "Tôi vui mừng được gặp bạn."
+    },
+    {
+      "term": "grateful",
+      "partOfSpeech": "adj",
+      "meaning": "biết ơn",
+      "ipaUk": "/ˈɡreɪtfl/",
+      "ipaUs": "/ˈɡreɪtfl/",
+      "example": "I am grateful for your help.",
+      "exampleTranslation": "Tôi biết ơn sự giúp đỡ của bạn."
+    },
+    {
+      "term": "happiness",
+      "partOfSpeech": "n",
+      "meaning": "hạnh phúc",
+      "ipaUk": "/ˈhæpinəs/",
+      "ipaUs": "/ˈhæpinəs/",
+      "example": "Happiness is more important than money.",
+      "exampleTranslation": "Hạnh phúc quan trọng hơn tiền bạc."
+    },
+    {
+      "term": "honest",
+      "partOfSpeech": "adj",
+      "meaning": "trung thực, thật thà",
+      "ipaUk": "/ˈɒnɪst/",
+      "ipaUs": "/ˈɑːnɪst/",
+      "example": "She is an honest person who never lies.",
+      "exampleTranslation": "Cô ấy là một người trung thực, không bao giờ nói dối."
+    },
+    {
+      "term": "horrible",
+      "partOfSpeech": "adj",
+      "meaning": "kinh khủng, khủng khiếp",
+      "ipaUk": "/ˈhɒrəbl/",
+      "ipaUs": "/ˈhɔːrəbl/",
+      "example": "The food tasted horrible.",
+      "exampleTranslation": "Món ăn có vị kinh khủng."
+    },
+    {
+      "term": "horror",
+      "partOfSpeech": "n",
+      "meaning": "nỗi kinh hoàng",
+      "ipaUk": "/ˈhɒrə(r)/",
+      "ipaUs": "/ˈhɔːrər/",
+      "example": "She screamed in horror when she saw the spider.",
+      "exampleTranslation": "Cô ấy hét lên kinh hoàng khi nhìn thấy con nhện."
+    },
+    {
+      "term": "ignore",
+      "partOfSpeech": "v",
+      "meaning": "phớt lờ",
+      "ipaUk": "/ɪɡˈnɔː(r)/",
+      "ipaUs": "/ɪɡˈnɔːr/",
+      "example": "She ignored my advice and did it her way.",
+      "exampleTranslation": "Cô ấy phớt lờ lời khuyên của tôi và làm theo cách của mình."
+    },
+    {
+      "term": "impression",
+      "partOfSpeech": "n",
+      "meaning": "ấn tượng",
+      "ipaUk": "/ɪmˈpreʃn/",
+      "ipaUs": "/ɪmˈpreʃn/",
+      "example": "The film left a deep impression on me.",
+      "exampleTranslation": "Bộ phim để lại ấn tượng sâu sắc trong tôi."
+    },
+    {
+      "term": "impressive",
+      "partOfSpeech": "adj",
+      "meaning": "ấn tượng",
+      "ipaUk": "/ɪmˈpresɪv/",
+      "ipaUs": "/ɪmˈpresɪv/",
+      "example": "The view from the mountain was impressive.",
+      "exampleTranslation": "Quang cảnh từ ngọn núi thật ấn tượng."
+    },
+    {
+      "term": "intention",
+      "partOfSpeech": "n",
+      "meaning": "dự định",
+      "ipaUk": "/ɪnˈtenʃn/",
+      "ipaUs": "/ɪnˈtenʃn/",
+      "example": "She announced her intention to run for office.",
+      "exampleTranslation": "Cô ấy tuyên bố dự định tranh cử."
+    },
+    {
+      "term": "keen",
+      "partOfSpeech": "adj",
+      "meaning": "hăng hái, nhiệt tình",
+      "ipaUk": "/kiːn/",
+      "ipaUs": "/kiːn/",
+      "example": "She is keen to learn new languages.",
+      "exampleTranslation": "Cô ấy hăng hái học các ngôn ngữ mới."
+    },
+    {
+      "term": "lonely",
+      "partOfSpeech": "adj",
+      "meaning": "cô đơn",
+      "ipaUk": "/ˈləʊnli/",
+      "ipaUs": "/ˈloʊnli/",
+      "example": "She felt lonely after moving to a new city.",
+      "exampleTranslation": "Cô ấy cảm thấy cô đơn sau khi chuyển đến thành phố mới."
+    },
+    {
+      "term": "mad",
+      "partOfSpeech": "adj",
+      "meaning": "điên rồ, ngu ngốc",
+      "ipaUk": "/mæd/",
+      "ipaUs": "/mæd/",
+      "example": "It's mad to go out in this storm.",
+      "exampleTranslation": "Thật điên rồ khi ra ngoài trong cơn bão này."
+    },
+    {
+      "term": "mood",
+      "partOfSpeech": "n",
+      "meaning": "tâm trạng",
+      "ipaUk": "/muːd/",
+      "ipaUs": "/muːd/",
+      "example": "She is in a good mood today.",
+      "exampleTranslation": "Hôm nay cô ấy có tâm trạng tốt."
+    },
+    {
+      "term": "organised",
+      "partOfSpeech": "adj",
+      "meaning": "có tổ chức",
+      "ipaUk": "/ˈɔːɡənaɪzd/",
+      "ipaUs": "/ˈɔːrɡənaɪzd/",
+      "example": "Her desk is always very organised.",
+      "exampleTranslation": "Bàn làm việc của cô ấy luôn rất gọn gàng."
+    },
+    {
+      "term": "passion",
+      "partOfSpeech": "n",
+      "meaning": "đam mê",
+      "ipaUk": "/ˈpæʃn/",
+      "ipaUs": "/ˈpæʃn/",
+      "example": "She has a passion for music.",
+      "exampleTranslation": "Cô ấy có đam mê với âm nhạc."
+    },
+    {
+      "term": "peaceful",
+      "partOfSpeech": "adj",
+      "meaning": "yên bình",
+      "ipaUk": "/ˈpiːsfl/",
+      "ipaUs": "/ˈpiːsfl/",
+      "example": "It was a peaceful afternoon in the garden.",
+      "exampleTranslation": "Đó là một buổi chiều yên bình trong khu vườn."
+    },
+    {
+      "term": "personally",
+      "partOfSpeech": "adv",
+      "meaning": "về phần tôi, theo ý kiến riêng",
+      "ipaUk": "/ˈpɜːsənəli/",
+      "ipaUs": "/ˈpɜːrsənəli/",
+      "example": "Personally, I prefer tea to coffee.",
+      "exampleTranslation": "Cá nhân tôi thích trà hơn cà phê."
+    },
+    {
+      "term": "pleasant",
+      "partOfSpeech": "adj",
+      "meaning": "dễ chịu, vui vẻ",
+      "ipaUk": "/ˈpleznt/",
+      "ipaUs": "/ˈpleznt/",
+      "example": "We had a pleasant evening with friends.",
+      "exampleTranslation": "Chúng tôi đã có một buổi tối vui vẻ với bạn bè."
+    },
+    {
+      "term": "pleasure",
+      "partOfSpeech": "n",
+      "meaning": "niềm vui, sự hài lòng",
+      "ipaUk": "/ˈpleʒə(r)/",
+      "ipaUs": "/ˈpleʒər/",
+      "example": "It gives me pleasure to help others.",
+      "exampleTranslation": "Giúp đỡ người khác mang lại cho tôi niềm vui."
+    },
+    {
+      "term": "pretend",
+      "partOfSpeech": "v",
+      "meaning": "giả vờ",
+      "ipaUk": "/prɪˈtend/",
+      "ipaUs": "/prɪˈtend/",
+      "example": "The children like to pretend they are superheroes.",
+      "exampleTranslation": "Bọn trẻ thích giả vờ làm siêu anh hùng."
+    },
+    {
+      "term": "proud",
+      "partOfSpeech": "adj",
+      "meaning": "tự hào, hãnh diện",
+      "ipaUk": "/praʊd/",
+      "ipaUs": "/praʊd/",
+      "example": "She was proud of her son's achievements.",
+      "exampleTranslation": "Cô ấy tự hào về thành tích của con trai mình."
+    },
+    {
+      "term": "reaction",
+      "partOfSpeech": "n",
+      "meaning": "phản ứng",
+      "ipaUk": "/riˈækʃn/",
+      "ipaUs": "/riˈækʃn/",
+      "example": "His reaction to the surprise party was priceless.",
+      "exampleTranslation": "Phản ứng của anh ấy trước bữa tiệc bất ngờ thật vô giá."
+    },
+    {
+      "term": "relaxed",
+      "partOfSpeech": "adj",
+      "meaning": "thoải mái",
+      "ipaUk": "/rɪˈlækst/",
+      "ipaUs": "/rɪˈlækst/",
+      "example": "She felt relaxed after the yoga class.",
+      "exampleTranslation": "Cô ấy cảm thấy thoải mái sau buổi tập yoga."
+    },
+    {
+      "term": "respect",
+      "partOfSpeech": "n",
+      "meaning": "sự tôn trọng",
+      "ipaUk": "/rɪˈspekt/",
+      "ipaUs": "/rɪˈspekt/",
+      "example": "You should show respect for your elders.",
+      "exampleTranslation": "Bạn nên thể hiện sự tôn trọng đối với người lớn tuổi."
+    },
+    {
+      "term": "responsible",
+      "partOfSpeech": "adj",
+      "meaning": "có trách nhiệm",
+      "ipaUk": "/rɪˈspɒnsəbl/",
+      "ipaUs": "/rɪˈspɑːnsəbl/",
+      "example": "He is responsible for managing the team.",
+      "exampleTranslation": "Anh ấy chịu trách nhiệm quản lý đội."
+    },
+    {
+      "term": "romantic",
+      "partOfSpeech": "adj",
+      "meaning": "lãng mạn",
+      "ipaUk": "/rəʊˈmæntɪk/",
+      "ipaUs": "/roʊˈmæntɪk/",
+      "example": "They had a romantic dinner by candlelight.",
+      "exampleTranslation": "Họ đã có một bữa tối lãng mạn dưới ánh nến."
+    },
+    {
+      "term": "sensible",
+      "partOfSpeech": "adj",
+      "meaning": "hợp lý, khôn ngoan",
+      "ipaUk": "/ˈsensəbl/",
+      "ipaUs": "/ˈsensəbl/",
+      "example": "It is sensible to wear a coat in cold weather.",
+      "exampleTranslation": "Thật hợp lý khi mặc áo khoác vào thời tiết lạnh."
+    },
+    {
+      "term": "shy",
+      "partOfSpeech": "adj",
+      "meaning": "nhút nhát",
+      "ipaUk": "/ʃaɪ/",
+      "ipaUs": "/ʃaɪ/",
+      "example": "The shy girl hid behind her mother.",
+      "exampleTranslation": "Cô bé nhút nhát trốn sau lưng mẹ."
+    },
+    {
+      "term": "silly",
+      "partOfSpeech": "adj",
+      "meaning": "ngớ ngẩn",
+      "ipaUk": "/ˈsɪli/",
+      "ipaUs": "/ˈsɪli/",
+      "example": "Don't be silly; it's just a game.",
+      "exampleTranslation": "Đừng ngớ ngẩn; đó chỉ là một trò chơi."
+    },
+    {
+      "term": "uncomfortable",
+      "partOfSpeech": "adj",
+      "meaning": "khó chịu, không thoải mái",
+      "ipaUk": "/ʌnˈkʌmftəbl/",
+      "ipaUs": "/ʌnˈkʌmftəbl/",
+      "example": "This chair is uncomfortable.",
+      "exampleTranslation": "Cái ghế này thật khó chịu."
+    },
+    {
+      "term": "unpleasant",
+      "partOfSpeech": "adj",
+      "meaning": "khó chịu",
+      "ipaUk": "/ʌnˈpleznt/",
+      "ipaUs": "/ʌnˈpleznt/",
+      "example": "The smell from the rubbish was very unpleasant.",
+      "exampleTranslation": "Mùi từ đống rác rất khó chịu."
+    },
+    {
+      "term": "upset",
+      "partOfSpeech": "adj",
+      "meaning": "buồn, phiền lòng",
+      "ipaUk": "/ˌʌpˈset/",
+      "ipaUs": "/ˌʌpˈset/",
+      "example": "She was upset about the bad news.",
+      "exampleTranslation": "Cô ấy buồn vì tin xấu."
+    },
+    {
+      "term": "wonder",
+      "partOfSpeech": "v",
+      "meaning": "tự hỏi, băn khoăn",
+      "ipaUk": "/ˈwʌndə(r)/",
+      "ipaUs": "/ˈwʌndər/",
+      "example": "I wonder why he is late.",
+      "exampleTranslation": "Tôi tự hỏi tại sao anh ấy đến muộn."
+    }
+  ]
+}

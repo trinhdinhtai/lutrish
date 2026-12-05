@@ -1,0 +1,152 @@
+{
+  "slug": "ielts-b1-kinh-te",
+  "course": "ielts",
+  "level": "4.0-5.0",
+  "topic": "kinh-te",
+  "words": [
+    {
+      "term": "consume",
+      "partOfSpeech": "v",
+      "meaning": "tiêu thụ",
+      "ipaUk": "/kənˈsjuːm/",
+      "ipaUs": "/kənˈsuːm/",
+      "example": "Cars consume a lot of fuel.",
+      "exampleTranslation": "Ô tô tiêu thụ nhiều nhiên liệu."
+    },
+    {
+      "term": "currency",
+      "partOfSpeech": "n",
+      "meaning": "tiền tệ",
+      "ipaUk": "/ˈkʌrənsi/",
+      "ipaUs": "/ˈkɜːrənsi/",
+      "example": "The euro is the currency used in many European countries.",
+      "exampleTranslation": "Đồng euro là tiền tệ được sử dụng ở nhiều nước châu Âu."
+    },
+    {
+      "term": "afford",
+      "partOfSpeech": "v",
+      "meaning": "có đủ khả năng",
+      "ipaUk": "/əˈfɔːd/",
+      "ipaUs": "/əˈfɔːrd/",
+      "example": "We can't afford to buy a new car right now.",
+      "exampleTranslation": "Hiện tại chúng tôi không có đủ khả năng mua một chiếc xe mới."
+    },
+    {
+      "term": "coin",
+      "partOfSpeech": "n",
+      "meaning": "đồng xu",
+      "ipaUk": "/kɔɪn/",
+      "ipaUs": "/kɔɪn/",
+      "example": "I found a coin on the street.",
+      "exampleTranslation": "Tôi tìm thấy một đồng xu trên phố."
+    },
+    {
+      "term": "competitor",
+      "partOfSpeech": "n",
+      "meaning": "đối thủ cạnh tranh",
+      "ipaUk": "/kəmˈpetɪtə(r)/",
+      "ipaUs": "/kəmˈpetɪtər/",
+      "example": "Our main competitor just lowered their prices.",
+      "exampleTranslation": "Đối thủ chính của chúng tôi vừa giảm giá."
+    },
+    {
+      "term": "exchange",
+      "partOfSpeech": "n",
+      "meaning": "trao đổi",
+      "ipaUk": "/ɪksˈtʃeɪndʒ/",
+      "ipaUs": "/ɪksˈtʃeɪndʒ/",
+      "example": "We had a friendly exchange of ideas.",
+      "exampleTranslation": "Chúng tôi đã có một cuộc trao đổi ý kiến thân thiện."
+    },
+    {
+      "term": "living",
+      "partOfSpeech": "n",
+      "meaning": "sinh kế",
+      "ipaUk": "/ˈlɪvɪŋ/",
+      "ipaUs": "/ˈlɪvɪŋ/",
+      "example": "He earns his living as a teacher.",
+      "exampleTranslation": "Anh ấy kiếm sống bằng nghề giáo viên."
+    },
+    {
+      "term": "luxury",
+      "partOfSpeech": "n",
+      "meaning": "sự xa hoa, sự xa xỉ",
+      "ipaUk": "/ˈlʌkʃəri/",
+      "ipaUs": "/ˈlʌkʃəri/",
+      "example": "Staying in a five-star hotel is a luxury.",
+      "exampleTranslation": "Ở khách sạn năm sao là một điều xa xỉ."
+    },
+    {
+      "term": "producer",
+      "partOfSpeech": "n",
+      "meaning": "nhà sản xuất",
+      "ipaUk": "/prəˈdjuːsə(r)/",
+      "ipaUs": "/prəˈduːsər/",
+      "example": "France is a major producer of wine.",
+      "exampleTranslation": "Pháp là một nước sản xuất rượu vang lớn."
+    },
+    {
+      "term": "property",
+      "partOfSpeech": "n",
+      "meaning": "tài sản, của cải",
+      "ipaUk": "/ˈprɒpəti/",
+      "ipaUs": "/ˈprɑːpərti/",
+      "example": "This land is my family's property.",
+      "exampleTranslation": "Mảnh đất này là tài sản của gia đình tôi."
+    },
+    {
+      "term": "risk",
+      "partOfSpeech": "n",
+      "meaning": "rủi ro",
+      "ipaUk": "/rɪsk/",
+      "ipaUs": "/rɪsk/",
+      "example": "There is a risk of fire in dry weather.",
+      "exampleTranslation": "Thời tiết khô hanh có nguy cơ hoả hoạn."
+    },
+    {
+      "term": "spending",
+      "partOfSpeech": "n",
+      "meaning": "chi tiêu",
+      "ipaUk": "/ˈspendɪŋ/",
+      "ipaUs": "/ˈspendɪŋ/",
+      "example": "Government spending on health has increased.",
+      "exampleTranslation": "Chi tiêu của chính phủ cho y tế đã tăng lên."
+    },
+    {
+      "term": "value",
+      "partOfSpeech": "n",
+      "meaning": "giá trị",
+      "ipaUk": "/ˈvæljuː/",
+      "ipaUs": "/ˈvæljuː/",
+      "example": "The value of the house has increased.",
+      "exampleTranslation": "Giá trị của ngôi nhà đã tăng lên."
+    },
+    {
+      "term": "waste",
+      "partOfSpeech": "v",
+      "meaning": "lãng phí",
+      "ipaUk": "/weɪst/",
+      "ipaUs": "/weɪst/",
+      "example": "Don't waste water when you brush your teeth.",
+      "exampleTranslation": "Đừng lãng phí nước khi đánh răng."
+    },
+    {
+      "term": "worth",
+      "partOfSpeech": "adj",
+      "meaning": "đáng giá, đáng",
+      "ipaUk": "/wɜːθ/",
+      "ipaUs": "/wɜːrθ/",
+      "example": "This ring is worth a lot of money.",
+      "exampleTranslation": "Chiếc nhẫn này đáng giá rất nhiều tiền."
+    },
+    {
+      "term": "online banking",
+      "partOfSpeech": "phrase",
+      "meaning": "ngân hàng trực tuyến",
+      "ipaUk": "/ˌɒnˈlaɪn ˈbæŋkɪŋ/",
+      "ipaUs": "/ˌɑːnˈlaɪn ˈbæŋkɪŋ/",
+      "example": "Online banking let the shop owner pay suppliers at midnight.",
+      "exampleTranslation": "Ngân hàng trực tuyến giúp chủ cửa hàng trả tiền cho nhà cung cấp lúc nửa đêm."
+    }
+  ]
+}

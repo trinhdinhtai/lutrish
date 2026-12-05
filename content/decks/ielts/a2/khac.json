@@ -1,0 +1,71 @@
+{
+  "slug": "ielts-a2-khac",
+  "course": "ielts",
+  "level": "3.0-3.5",
+  "topic": "khac",
+  "words": [
+    {
+      "term": "benefit",
+      "partOfSpeech": "n",
+      "meaning": "lợi ích",
+      "ipaUk": "/ˈbenɪfɪt/",
+      "ipaUs": "/ˈbenɪfɪt/",
+      "example": "One benefit of exercise is better sleep.",
+      "exampleTranslation": "Một lợi ích của việc tập thể dục là ngủ ngon hơn."
+    },
+    {
+      "term": "borrow",
+      "partOfSpeech": "v",
+      "meaning": "mượn",
+      "ipaUk": "/ˈbɒrəʊ/",
+      "ipaUs": "/ˈbɔːroʊ/",
+      "example": "Can I borrow your pen?",
+      "exampleTranslation": "Tôi có thể mượn bút của bạn không?"
+    },
+    {
+      "term": "lend",
+      "partOfSpeech": "v",
+      "meaning": "cho mượn",
+      "ipaUk": "/lend/",
+      "ipaUs": "/lend/",
+      "example": "Can you lend me your pen, please?",
+      "exampleTranslation": "Bạn có thể cho tôi mượn bút của bạn được không?"
+    },
+    {
+      "term": "owner",
+      "partOfSpeech": "n",
+      "meaning": "người chủ, chủ sở hữu",
+      "ipaUk": "/ˈəʊnə(r)/",
+      "ipaUs": "/ˈoʊnər/",
+      "example": "The owner of the shop is very friendly.",
+      "exampleTranslation": "Chủ cửa hàng rất thân thiện."
+    },
+    {
+      "term": "penny",
+      "partOfSpeech": "n",
+      "meaning": "đồng xu (Anh)",
+      "ipaUk": "/ˈpeni/",
+      "ipaUs": "/ˈpeni/",
+      "example": "I found a penny on the street.",
+      "exampleTranslation": "Tôi tìm thấy một đồng xu trên phố."
+    },
+    {
+      "term": "possession",
+      "partOfSpeech": "n",
+      "meaning": "tài sản, đồ sở hữu",
+      "ipaUk": "/pəˈzeʃn/",
+      "ipaUs": "/pəˈzeʃn/",
+      "example": "The fire destroyed all their possessions.",
+      "exampleTranslation": "Trận hoả hoạn đã thiêu rụi toàn bộ tài sản của họ."
+    },
+    {
+      "term": "small business",
+      "partOfSpeech": "phrase",
+      "meaning": "doanh nghiệp nhỏ",
+      "ipaUk": "/smɔːl ˈbɪznəs/",
+      "ipaUs": "/smɔːl ˈbɪznəs/",
+      "example": "Cheap rent on the high street helped small businesses survive.",
+      "exampleTranslation": "Tiền thuê mặt bằng phố chính rẻ đã giúp các doanh nghiệp nhỏ tồn tại."
+    }
+  ]
+}

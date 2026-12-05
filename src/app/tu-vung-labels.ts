@@ -1,7 +1,10 @@
 import { LEVEL_SCALES, type LevelScale } from "@/core";
 
-/** The CEFR level ETS maps each TOEIC score range to, in scale order. */
-const TOEIC_CEFR = ["A1", "A2", "B1", "B2", "C1"];
+/**
+ * The CEFR level of each level of the IELTS and TOEIC scales, which both
+ * run A1 to C1 in scale order.
+ */
+const SCALE_CEFR = ["A1", "A2", "B1", "B2", "C1"];
 
 /** A part of speech as Learners read it. */
 const PARTS_OF_SPEECH: Record<string, string> = {
@@ -25,20 +28,14 @@ export function partOfSpeechLabel(partOfSpeech: string) {
 
 /**
  * A level label of a Course's scale as Learners read it: "B1",
- * "Band 6.0–6.5" or "550–784 điểm (B1)".
+ * "Band 5.5–6.5 (B2)" or "550–784 điểm (B1)".
  */
 export function levelLabel(scale: LevelScale, level: string) {
+  if (scale === "cefr") return level;
   const range = level.replace("-", "–");
-  switch (scale) {
-    case "cefr":
-      return level;
-    case "ielts":
-      return `Band ${range}`;
-    case "toeic": {
-      const cefr = TOEIC_CEFR[(LEVEL_SCALES.toeic as readonly string[]).indexOf(level)];
-      return cefr ? `${range} điểm (${cefr})` : `${range} điểm`;
-    }
-  }
+  const cefr = SCALE_CEFR[(LEVEL_SCALES[scale] as readonly string[]).indexOf(level)];
+  const label = scale === "ielts" ? `Band ${range}` : `${range} điểm`;
+  return cefr ? `${label} (${cefr})` : label;
 }
 
 /**
@@ -54,7 +51,7 @@ export function deckLabel(deck: {
   return `${deck.topic.name} · ${deck.course.title} ${levelLabel(deck.course.levelScale, deck.level)}`;
 }
 
-/** A level label as a URL path segment: "120-224", "a1" or "6.0-6.5". */
+/** A level label as a URL path segment: "120-224", "a1" or "5.5-6.5". */
 export function levelSlug(level: string) {
   return level.toLowerCase();
 }

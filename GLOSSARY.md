@@ -28,7 +28,7 @@ _Tránh_: dùng "khoá học" cho một bộ từ đơn lẻ.
 
 ## Curated Deck (Bộ từ)
 
-Một tập Library Word có thứ tự về đúng một **Vocabulary Topic**, ở một trình độ của đúng một **Course**, do **Operator** soạn và đăng, ví dụ "Môi trường" ở band IELTS 6.0–6.5. Trình độ là một nhãn theo thang của Course đó (CEFR, band IELTS hay mức điểm TOEIC). Curated Deck không có tiêu đề hay mô tả riêng: người ta gọi nó theo Vocabulary Topic, và trong một Course mỗi Vocabulary Topic có nhiều nhất một Deck ở mỗi trình độ (ADR 0005). Curated Deck chỉ *tham chiếu* Word, không sở hữu Word: gỡ một Word khỏi Deck không ảnh hưởng Card của ai. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì không còn hiện trong Course.
+Một tập Library Word có thứ tự về đúng một **Vocabulary Topic**, ở một trình độ của đúng một **Course**, do **Operator** soạn và đăng, ví dụ "Môi trường" ở band IELTS 5.5–6.5. Trình độ là một nhãn theo thang của Course đó (CEFR, band IELTS hay mức điểm TOEIC). Curated Deck không có tiêu đề hay mô tả riêng: người ta gọi nó theo Vocabulary Topic, và trong một Course mỗi Vocabulary Topic có nhiều nhất một Deck ở mỗi trình độ (ADR 0005). Curated Deck chỉ *tham chiếu* Word, không sở hữu Word: gỡ một Word khỏi Deck không ảnh hưởng Card của ai. Curated Deck ở trạng thái nháp thì Learner không thấy; Deck đã ẩn thì không còn hiện trong Course.
 
 _Tránh_: Personal Deck (đã thay bằng **Word List**).
 

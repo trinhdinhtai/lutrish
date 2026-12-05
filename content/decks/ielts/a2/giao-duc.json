@@ -1,0 +1,179 @@
+{
+  "slug": "ielts-a2-giao-duc",
+  "course": "ielts",
+  "level": "3.0-3.5",
+  "topic": "giao-duc",
+  "words": [
+    {
+      "term": "research",
+      "partOfSpeech": "n",
+      "meaning": "nghiên cứu",
+      "ipaUk": "/rɪˈsɜːtʃ/",
+      "ipaUs": "/ˈriːsɜːrtʃ/",
+      "example": "She does research at the university.",
+      "exampleTranslation": "Cô ấy làm nghiên cứu tại trường đại học."
+    },
+    {
+      "term": "lecture",
+      "partOfSpeech": "n",
+      "meaning": "bài giảng",
+      "ipaUk": "/ˈlektʃə(r)/",
+      "ipaUs": "/ˈlektʃər/",
+      "example": "The professor gave a lecture on history.",
+      "exampleTranslation": "Giáo sư đã giảng một bài về lịch sử."
+    },
+    {
+      "term": "biology",
+      "partOfSpeech": "n",
+      "meaning": "sinh học",
+      "ipaUk": "/baɪˈɒlədʒi/",
+      "ipaUs": "/baɪˈɑːlədʒi/",
+      "example": "I study biology at school.",
+      "exampleTranslation": "Tôi học môn sinh học ở trường."
+    },
+    {
+      "term": "chemistry",
+      "partOfSpeech": "n",
+      "meaning": "hoá học",
+      "ipaUk": "/ˈkemɪstri/",
+      "ipaUs": "/ˈkemɪstri/",
+      "example": "She studies chemistry at university.",
+      "exampleTranslation": "Cô ấy học hoá học ở trường đại học."
+    },
+    {
+      "term": "education",
+      "partOfSpeech": "n",
+      "meaning": "sự giáo dục",
+      "ipaUk": "/ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˌedʒuˈkeɪʃn/",
+      "example": "Education is important for children.",
+      "exampleTranslation": "Giáo dục rất quan trọng đối với trẻ em."
+    },
+    {
+      "term": "essay",
+      "partOfSpeech": "n",
+      "meaning": "bài luận",
+      "ipaUk": "/ˈeseɪ/",
+      "ipaUs": "/ˈeseɪ/",
+      "example": "She wrote an essay about climate change.",
+      "exampleTranslation": "Cô ấy đã viết một bài luận về biến đổi khí hậu."
+    },
+    {
+      "term": "primary education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục tiểu học",
+      "ipaUk": "/ˈpraɪməri ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈpraɪmeri ˌedʒuˈkeɪʃn/",
+      "example": "Primary education is compulsory in many countries.",
+      "exampleTranslation": "Giáo dục tiểu học là bắt buộc ở nhiều quốc gia."
+    },
+    {
+      "term": "instruction",
+      "partOfSpeech": "n",
+      "meaning": "sự hướng dẫn, chỉ dẫn",
+      "ipaUk": "/ɪnˈstrʌkʃn/",
+      "ipaUs": "/ɪnˈstrʌkʃn/",
+      "example": "Please read the instructions carefully before using the machine.",
+      "exampleTranslation": "Vui lòng đọc kỹ hướng dẫn trước khi sử dụng máy."
+    },
+    {
+      "term": "instructor",
+      "partOfSpeech": "n",
+      "meaning": "người hướng dẫn, giảng viên",
+      "ipaUk": "/ɪnˈstrʌktə(r)/",
+      "ipaUs": "/ɪnˈstrʌktər/",
+      "example": "The driving instructor taught me how to parallel park.",
+      "exampleTranslation": "Người hướng dẫn lái xe đã dạy tôi cách đỗ xe song song."
+    },
+    {
+      "term": "knowledge",
+      "partOfSpeech": "n",
+      "meaning": "kiến thức",
+      "ipaUk": "/ˈnɒlɪdʒ/",
+      "ipaUs": "/ˈnɑːlɪdʒ/",
+      "example": "He has a lot of knowledge about history.",
+      "exampleTranslation": "Anh ấy có nhiều kiến thức về lịch sử."
+    },
+    {
+      "term": "learning",
+      "partOfSpeech": "n",
+      "meaning": "việc học",
+      "ipaUk": "/ˈlɜːnɪŋ/",
+      "ipaUs": "/ˈlɜːrnɪŋ/",
+      "example": "Learning a new language is fun.",
+      "exampleTranslation": "Việc học một ngôn ngữ mới rất thú vị."
+    },
+    {
+      "term": "mathematics",
+      "partOfSpeech": "n",
+      "meaning": "toán học",
+      "ipaUk": "/ˌmæθəˈmætɪks/",
+      "ipaUs": "/ˌmæθəˈmætɪks/",
+      "example": "Mathematics is my favourite subject.",
+      "exampleTranslation": "Toán học là môn học yêu thích của tôi."
+    },
+    {
+      "term": "maths",
+      "partOfSpeech": "n",
+      "meaning": "môn toán",
+      "ipaUk": "/mæθs/",
+      "ipaUs": "/mæθs/",
+      "example": "I have maths class every Monday.",
+      "exampleTranslation": "Tôi có lớp toán mỗi thứ Hai."
+    },
+    {
+      "term": "pass",
+      "partOfSpeech": "v",
+      "meaning": "đỗ, vượt qua",
+      "ipaUk": "/pɑːs/",
+      "ipaUs": "/pæs/",
+      "example": "He passed the driving test last week.",
+      "exampleTranslation": "Anh ấy đã đỗ kỳ thi lái xe tuần trước."
+    },
+    {
+      "term": "physics",
+      "partOfSpeech": "n",
+      "meaning": "vật lý",
+      "ipaUk": "/ˈfɪzɪks/",
+      "ipaUs": "/ˈfɪzɪks/",
+      "example": "I enjoy studying physics at school.",
+      "exampleTranslation": "Tôi thích học vật lý ở trường."
+    },
+    {
+      "term": "professor",
+      "partOfSpeech": "n",
+      "meaning": "giáo sư",
+      "ipaUk": "/prəˈfesə(r)/",
+      "ipaUs": "/prəˈfesər/",
+      "example": "The professor gave an interesting lecture.",
+      "exampleTranslation": "Vị giáo sư đã có một bài giảng thú vị."
+    },
+    {
+      "term": "researcher",
+      "partOfSpeech": "n",
+      "meaning": "nhà nghiên cứu",
+      "ipaUk": "/rɪˈsɜːtʃə(r)/",
+      "ipaUs": "/ˈriːsɜːrtʃər/",
+      "example": "The researcher works in a laboratory.",
+      "exampleTranslation": "Nhà nghiên cứu làm việc trong phòng thí nghiệm."
+    },
+    {
+      "term": "teaching",
+      "partOfSpeech": "n",
+      "meaning": "việc dạy học",
+      "ipaUk": "/ˈtiːtʃɪŋ/",
+      "ipaUs": "/ˈtiːtʃɪŋ/",
+      "example": "Teaching is a rewarding profession.",
+      "exampleTranslation": "Việc dạy học là một nghề bổ ích."
+    },
+    {
+      "term": "term",
+      "partOfSpeech": "n",
+      "meaning": "học kỳ",
+      "ipaUk": "/tɜːm/",
+      "ipaUs": "/tɜːrm/",
+      "example": "The school term starts in September.",
+      "exampleTranslation": "Học kỳ bắt đầu vào tháng Chín."
+    }
+  ]
+}

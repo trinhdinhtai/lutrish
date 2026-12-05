@@ -78,7 +78,7 @@ describe("Curated Deck import", () => {
         slug: "ielts",
         title: "IELTS",
         levelScale: "ielts",
-        levels: ["4.0-4.5", "5.0-5.5", "6.0-6.5", "7.0-7.5", "8.0-9.0"],
+        levels: ["1.0-2.5", "3.0-3.5", "4.0-5.0", "5.5-6.5", "7.0-8.0"],
       },
     ]);
   });
@@ -89,14 +89,14 @@ describe("Curated Deck import", () => {
 
     await core.importContent({
       courses: [],
-      decks: [deckFile("moi-truong", ["climate"], { course: "ielts", level: "6.0-6.5" })],
+      decks: [deckFile("moi-truong", ["climate"], { course: "ielts", level: "5.5-6.5" })],
     });
 
     expect(await core.listCuratedDecks()).toEqual([
       expect.objectContaining({
         slug: "moi-truong",
         course: { slug: "ielts", title: "IELTS", levelScale: "ielts" },
-        level: "6.0-6.5",
+        level: "5.5-6.5",
       }),
     ]);
   });
@@ -242,7 +242,7 @@ describe("Curated Deck import", () => {
     });
   });
 
-  it("imports the content folder: the TOEIC Course and its Decks", async () => {
+  it("imports the content folder: the TOEIC and IELTS Courses and their Decks", async () => {
     const { core } = await createTestCore({ now });
 
     await core.importContent({
@@ -251,10 +251,79 @@ describe("Curated Deck import", () => {
     });
 
     expect(await core.listCourses()).toEqual([
+      expect.objectContaining({ slug: "ielts", title: "IELTS" }),
       expect.objectContaining({ slug: "toeic", title: "TOEIC" }),
     ]);
-    const decks = await core.listCuratedDecks();
-    expect(new Set(decks.map((d) => d.course.slug))).toEqual(new Set(["toeic"]));
+    const decks = await core.listCuratedDecks({ course: "toeic" });
+    // The team's IELTS sets follow its TOEIC ones, a few Words added or left out.
+    const ieltsDecks = await core.listCuratedDecks({ course: "ielts" });
+    expect(
+      Object.fromEntries(ieltsDecks.map((d) => [d.slug, `${d.level}: ${d.wordCount}`])),
+    ).toEqual({
+      "ielts-a1-an-uong": "1.0-2.5: 54",
+      "ielts-a1-cam-xuc": "1.0-2.5: 35",
+      "ielts-a1-con-nguoi": "1.0-2.5: 24",
+      "ielts-a1-cong-viec": "1.0-2.5: 21",
+      "ielts-a1-do-thi": "1.0-2.5: 16",
+      "ielts-a1-du-lich": "1.0-2.5: 33",
+      "ielts-a1-giao-duc": "1.0-2.5: 26",
+      "ielts-a1-hanh-dong": "1.0-2.5: 69",
+      "ielts-a1-khac": "1.0-2.5: 5",
+      "ielts-a1-khai-niem": "1.0-2.5: 46",
+      "ielts-a1-khoa-hoc": "1.0-2.5: 12",
+      "ielts-a1-kinh-te": "1.0-2.5: 10",
+      "ielts-a1-ngu-phap": "1.0-2.5: 114",
+      "ielts-a1-nha-cua": "1.0-2.5: 77",
+      "ielts-a1-suc-khoe": "1.0-2.5: 27",
+      "ielts-a1-the-thao": "1.0-2.5: 20",
+      "ielts-a1-thien-nhien": "1.0-2.5: 38",
+      "ielts-a1-thoi-gian": "1.0-2.5: 97",
+      "ielts-a1-tinh-chat": "1.0-2.5: 62",
+      "ielts-a1-truyen-thong": "1.0-2.5: 64",
+      "ielts-a1-van-hoa": "1.0-2.5: 28",
+      "ielts-a2-an-uong": "3.0-3.5: 27",
+      "ielts-a2-cam-xuc": "3.0-3.5: 40",
+      "ielts-a2-con-nguoi": "3.0-3.5: 16",
+      "ielts-a2-cong-viec": "3.0-3.5: 51",
+      "ielts-a2-do-thi": "3.0-3.5: 8",
+      "ielts-a2-du-lich": "3.0-3.5: 38",
+      "ielts-a2-giao-duc": "3.0-3.5: 19",
+      "ielts-a2-hanh-dong": "3.0-3.5: 58",
+      "ielts-a2-khac": "3.0-3.5: 7",
+      "ielts-a2-khai-niem": "3.0-3.5: 68",
+      "ielts-a2-khoa-hoc": "3.0-3.5: 35",
+      "ielts-a2-ngu-phap": "3.0-3.5: 34",
+      "ielts-a2-nha-cua": "3.0-3.5: 46",
+      "ielts-a2-suc-khoe": "3.0-3.5: 36",
+      "ielts-a2-the-thao": "3.0-3.5: 27",
+      "ielts-a2-thien-nhien": "3.0-3.5: 46",
+      "ielts-a2-thoi-gian": "3.0-3.5: 59",
+      "ielts-a2-tinh-chat": "3.0-3.5: 75",
+      "ielts-a2-truyen-thong": "3.0-3.5: 42",
+      "ielts-a2-van-hoa": "3.0-3.5: 35",
+      "ielts-a2-xa-hoi": "3.0-3.5: 36",
+      "ielts-b1-an-uong": "4.0-5.0: 20",
+      "ielts-b1-cam-xuc": "4.0-5.0: 72",
+      "ielts-b1-con-nguoi": "4.0-5.0: 21",
+      "ielts-b1-cong-viec": "4.0-5.0: 56",
+      "ielts-b1-do-thi": "4.0-5.0: 12",
+      "ielts-b1-du-lich": "4.0-5.0: 28",
+      "ielts-b1-giao-duc": "4.0-5.0: 31",
+      "ielts-b1-hanh-dong": "4.0-5.0: 42",
+      "ielts-b1-khai-niem": "4.0-5.0: 55",
+      "ielts-b1-khoa-hoc": "4.0-5.0: 29",
+      "ielts-b1-kinh-te": "4.0-5.0: 16",
+      "ielts-b1-ngu-phap": "4.0-5.0: 16",
+      "ielts-b1-nha-cua": "4.0-5.0: 42",
+      "ielts-b1-suc-khoe": "4.0-5.0: 31",
+      "ielts-b1-the-thao": "4.0-5.0: 9",
+      "ielts-b1-thien-nhien": "4.0-5.0: 41",
+      "ielts-b1-thoi-gian": "4.0-5.0: 33",
+      "ielts-b1-tinh-chat": "4.0-5.0: 68",
+      "ielts-b1-truyen-thong": "4.0-5.0: 39",
+      "ielts-b1-van-hoa": "4.0-5.0: 41",
+      "ielts-b1-xa-hoi": "4.0-5.0: 66",
+    });
 
     /** The number of Decks and of Words in them at a TOEIC level. */
     const atLevel = (level: string) => {
@@ -400,7 +469,10 @@ describe("Curated Deck import", () => {
 /** The JSON files of a folder of content/, as scripts/import-decks.ts reads them. */
 async function contentFiles(folder: string): Promise<ContentFile[]> {
   const dir = path.join(process.cwd(), "content", folder);
-  const names = (await readdir(dir)).filter((n) => n.endsWith(".json")).sort();
+  const names = (await readdir(dir, { recursive: true }))
+    .map((n) => n.replaceAll(path.sep, "/"))
+    .filter((n) => n.endsWith(".json"))
+    .sort();
   return Promise.all(
     names.map(async (name) => ({
       source: `content/${folder}/${name}`,
