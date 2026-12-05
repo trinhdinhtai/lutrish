@@ -305,6 +305,7 @@ describe("Curated Deck import", () => {
       "ielts-b1-an-uong": "4.0-5.0: 20",
       "ielts-b1-cam-xuc": "4.0-5.0: 72",
       "ielts-b1-con-nguoi": "4.0-5.0: 21",
+      "ielts-b1-cong-viec": "4.0-5.0: 56",
       "ielts-b1-do-thi": "4.0-5.0: 12",
       "ielts-b1-du-lich": "4.0-5.0: 28",
       "ielts-b1-giao-duc": "4.0-5.0: 31",
@@ -319,6 +320,7 @@ describe("Curated Deck import", () => {
       "ielts-b1-thien-nhien": "4.0-5.0: 41",
       "ielts-b1-thoi-gian": "4.0-5.0: 33",
       "ielts-b1-tinh-chat": "4.0-5.0: 68",
+      "ielts-b1-truyen-thong": "4.0-5.0: 39",
       "ielts-b1-van-hoa": "4.0-5.0: 41",
       "ielts-b1-xa-hoi": "4.0-5.0: 66",
     });
