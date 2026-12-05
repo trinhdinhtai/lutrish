@@ -1,0 +1,620 @@
+{
+  "slug": "ielts-b1-tinh-chat",
+  "course": "ielts",
+  "level": "4.0-5.0",
+  "topic": "tinh-chat",
+  "words": [
+    {
+      "term": "complex",
+      "partOfSpeech": "adj",
+      "meaning": "phức tạp",
+      "ipaUk": "/ˈkɒmpleks/",
+      "ipaUs": "/kəmˈpleks/",
+      "example": "This maths problem is very complex.",
+      "exampleTranslation": "Bài toán này rất phức tạp."
+    },
+    {
+      "term": "primary",
+      "partOfSpeech": "adj",
+      "meaning": "chính, chủ yếu",
+      "ipaUk": "/ˈpraɪməri/",
+      "ipaUs": "/ˈpraɪmeri/",
+      "example": "Our primary goal is to improve safety.",
+      "exampleTranslation": "Mục tiêu chính của chúng tôi là cải thiện an toàn."
+    },
+    {
+      "term": "obvious",
+      "partOfSpeech": "adj",
+      "meaning": "rõ ràng",
+      "ipaUk": "/ˈɒbviəs/",
+      "ipaUs": "/ˈɑːbviəs/",
+      "example": "It was obvious that she was upset.",
+      "exampleTranslation": "Rõ ràng là cô ấy đang buồn."
+    },
+    {
+      "term": "definite",
+      "partOfSpeech": "adj",
+      "meaning": "rõ ràng, chắc chắn",
+      "ipaUk": "/ˈdefɪnət/",
+      "ipaUs": "/ˈdefɪnət/",
+      "example": "I need a definite answer by tomorrow.",
+      "exampleTranslation": "Tôi cần một câu trả lời rõ ràng trước ngày mai."
+    },
+    {
+      "term": "absolutely",
+      "partOfSpeech": "adv",
+      "meaning": "hoàn toàn",
+      "ipaUk": "/ˈæbsəluːtli/",
+      "ipaUs": "/ˈæbsəluːtli/",
+      "example": "I absolutely agree with you.",
+      "exampleTranslation": "Tôi hoàn toàn đồng ý với bạn."
+    },
+    {
+      "term": "odd",
+      "partOfSpeech": "adj",
+      "meaning": "kỳ lạ",
+      "ipaUk": "/ɒd/",
+      "ipaUs": "/ɑːd/",
+      "example": "That's an odd thing to say.",
+      "exampleTranslation": "Đó là một điều kỳ lạ để nói."
+    },
+    {
+      "term": "basic",
+      "partOfSpeech": "adj",
+      "meaning": "cơ bản",
+      "ipaUk": "/ˈbeɪsɪk/",
+      "ipaUs": "/ˈbeɪsɪk/",
+      "example": "Water is a basic need for survival.",
+      "exampleTranslation": "Nước là nhu cầu cơ bản để tồn tại."
+    },
+    {
+      "term": "coloured",
+      "partOfSpeech": "adj",
+      "meaning": "có màu",
+      "ipaUk": "/ˈkʌləd/",
+      "ipaUs": "/ˈkʌlərd/",
+      "example": "She wore a brightly coloured dress.",
+      "exampleTranslation": "Cô ấy mặc một chiếc váy có màu sắc rực rỡ."
+    },
+    {
+      "term": "covered",
+      "partOfSpeech": "adj",
+      "meaning": "được bao phủ",
+      "ipaUk": "/ˈkʌvəd/",
+      "ipaUs": "/ˈkʌvərd/",
+      "example": "The mountains were covered in snow.",
+      "exampleTranslation": "Những ngọn núi được bao phủ trong tuyết."
+    },
+    {
+      "term": "directly",
+      "partOfSpeech": "adv",
+      "meaning": "trực tiếp",
+      "ipaUk": "/dəˈrektli/",
+      "ipaUs": "/dəˈrektli/",
+      "example": "She looked directly at him.",
+      "exampleTranslation": "Cô ấy nhìn thẳng vào anh ta."
+    },
+    {
+      "term": "effective",
+      "partOfSpeech": "adj",
+      "meaning": "hiệu quả",
+      "ipaUk": "/ɪˈfektɪv/",
+      "ipaUs": "/ɪˈfektɪv/",
+      "example": "This is an effective method for learning vocabulary.",
+      "exampleTranslation": "Đây là một phương pháp hiệu quả để học từ vựng."
+    },
+    {
+      "term": "effectively",
+      "partOfSpeech": "adv",
+      "meaning": "một cách hiệu quả",
+      "ipaUk": "/ɪˈfektɪvli/",
+      "ipaUs": "/ɪˈfektɪvli/",
+      "example": "She managed her time effectively and finished the project early.",
+      "exampleTranslation": "Cô ấy quản lý thời gian một cách hiệu quả và hoàn thành dự án sớm."
+    },
+    {
+      "term": "equally",
+      "partOfSpeech": "adv",
+      "meaning": "đều, ngang nhau",
+      "ipaUk": "/ˈiːkwəli/",
+      "ipaUs": "/ˈiːkwəli/",
+      "example": "The prize money was divided equally among the winners.",
+      "exampleTranslation": "Tiền thưởng được chia đều cho những người chiến thắng."
+    },
+    {
+      "term": "essential",
+      "partOfSpeech": "adj",
+      "meaning": "thiết yếu",
+      "ipaUk": "/ɪˈsenʃl/",
+      "ipaUs": "/ɪˈsenʃl/",
+      "example": "Water is essential for life.",
+      "exampleTranslation": "Nước là thiết yếu cho sự sống."
+    },
+    {
+      "term": "fairly",
+      "partOfSpeech": "adv",
+      "meaning": "khá, tương đối",
+      "ipaUk": "/ˈfeəli/",
+      "ipaUs": "/ˈferli/",
+      "example": "The film was fairly good.",
+      "exampleTranslation": "Bộ phim khá hay."
+    },
+    {
+      "term": "familiar",
+      "partOfSpeech": "adj",
+      "meaning": "quen thuộc",
+      "ipaUk": "/fəˈmɪliə(r)/",
+      "ipaUs": "/fəˈmɪliər/",
+      "example": "The song sounds familiar to me.",
+      "exampleTranslation": "Bài hát nghe quen thuộc với tôi."
+    },
+    {
+      "term": "fixed",
+      "partOfSpeech": "adj",
+      "meaning": "được gắn cố định",
+      "ipaUk": "/fɪkst/",
+      "ipaUs": "/fɪkst/",
+      "example": "The picture is fixed to the wall.",
+      "exampleTranslation": "Bức tranh được gắn cố định trên tường."
+    },
+    {
+      "term": "generally",
+      "partOfSpeech": "adv",
+      "meaning": "nói chung, thường thì",
+      "ipaUk": "/ˈdʒenrəli/",
+      "ipaUs": "/ˈdʒenrəli/",
+      "example": "Generally, people prefer to work in a quiet environment.",
+      "exampleTranslation": "Nói chung, mọi người thích làm việc trong môi trường yên tĩnh."
+    },
+    {
+      "term": "hardly",
+      "partOfSpeech": "adv",
+      "meaning": "hầu như không",
+      "ipaUk": "/ˈhɑːdli/",
+      "ipaUs": "/ˈhɑːrdli/",
+      "example": "I could hardly hear what she was saying.",
+      "exampleTranslation": "Tôi hầu như không thể nghe thấy cô ấy đang nói gì."
+    },
+    {
+      "term": "heavily",
+      "partOfSpeech": "adv",
+      "meaning": "nhiều, mạnh",
+      "ipaUk": "/ˈhevɪli/",
+      "ipaUs": "/ˈhevɪli/",
+      "example": "It is raining heavily outside.",
+      "exampleTranslation": "Bên ngoài trời đang mưa rất to."
+    },
+    {
+      "term": "highly",
+      "partOfSpeech": "adv",
+      "meaning": "rất, hết sức",
+      "ipaUk": "/ˈhaɪli/",
+      "ipaUs": "/ˈhaɪli/",
+      "example": "She is highly respected by her colleagues.",
+      "exampleTranslation": "Cô ấy được đồng nghiệp rất kính trọng."
+    },
+    {
+      "term": "importance",
+      "partOfSpeech": "n",
+      "meaning": "tầm quan trọng",
+      "ipaUk": "/ɪmˈpɔːtns/",
+      "ipaUs": "/ɪmˈpɔːrtns/",
+      "example": "Education is of great importance for children.",
+      "exampleTranslation": "Giáo dục có tầm quan trọng lớn đối với trẻ em."
+    },
+    {
+      "term": "incredibly",
+      "partOfSpeech": "adv",
+      "meaning": "cực kỳ",
+      "ipaUk": "/ɪnˈkredəbli/",
+      "ipaUs": "/ɪnˈkredəbli/",
+      "example": "It was incredibly difficult.",
+      "exampleTranslation": "Nó cực kỳ khó khăn."
+    },
+    {
+      "term": "indeed",
+      "partOfSpeech": "adv",
+      "meaning": "thực sự, quả thực",
+      "ipaUk": "/ɪnˈdiːd/",
+      "ipaUs": "/ɪnˈdiːd/",
+      "example": "It is indeed a great honour to be here.",
+      "exampleTranslation": "Quả thực là một vinh dự lớn khi có mặt ở đây."
+    },
+    {
+      "term": "indirect",
+      "partOfSpeech": "adj",
+      "meaning": "gián tiếp",
+      "ipaUk": "/ˌɪndəˈrekt/",
+      "ipaUs": "/ˌɪndəˈrekt/",
+      "example": "We took an indirect route to avoid traffic.",
+      "exampleTranslation": "Chúng tôi đi đường vòng để tránh kẹt xe."
+    },
+    {
+      "term": "involved",
+      "partOfSpeech": "adj",
+      "meaning": "có liên quan, tham gia",
+      "ipaUk": "/ɪnˈvɒlvd/",
+      "ipaUs": "/ɪnˈvɑːlvd/",
+      "example": "She was deeply involved in the project from the start.",
+      "exampleTranslation": "Cô ấy đã tham gia sâu vào dự án ngay từ đầu."
+    },
+    {
+      "term": "mainly",
+      "partOfSpeech": "adv",
+      "meaning": "chủ yếu",
+      "ipaUk": "/ˈmeɪnli/",
+      "ipaUs": "/ˈmeɪnli/",
+      "example": "I mainly eat vegetables.",
+      "exampleTranslation": "Tôi chủ yếu ăn rau."
+    },
+    {
+      "term": "naturally",
+      "partOfSpeech": "adv",
+      "meaning": "dĩ nhiên, tất nhiên",
+      "ipaUk": "/ˈnætʃrəli/",
+      "ipaUs": "/ˈnætʃrəli/",
+      "example": "Naturally, she was upset when she lost her job.",
+      "exampleTranslation": "Dĩ nhiên cô ấy buồn khi mất việc."
+    },
+    {
+      "term": "necessarily",
+      "partOfSpeech": "adv",
+      "meaning": "nhất thiết",
+      "ipaUk": "/ˌnesəˈserəli/",
+      "ipaUs": "/ˌnesəˈserəli/",
+      "example": "Bigger doesn't necessarily mean better.",
+      "exampleTranslation": "To hơn không nhất thiết có nghĩa là tốt hơn."
+    },
+    {
+      "term": "obviously",
+      "partOfSpeech": "adv",
+      "meaning": "rõ ràng là",
+      "ipaUk": "/ˈɒbviəsli/",
+      "ipaUs": "/ˈɑːbviəsli/",
+      "example": "He was obviously tired after the long trip.",
+      "exampleTranslation": "Anh ấy rõ ràng là mệt sau chuyến đi dài."
+    },
+    {
+      "term": "old-fashioned",
+      "partOfSpeech": "adj",
+      "meaning": "lỗi thời",
+      "ipaUk": "/ˌəʊld ˈfæʃnd/",
+      "ipaUs": "/ˌoʊld ˈfæʃnd/",
+      "example": "She wears old-fashioned clothes.",
+      "exampleTranslation": "Cô ấy mặc quần áo lỗi thời."
+    },
+    {
+      "term": "particularly",
+      "partOfSpeech": "adv",
+      "meaning": "đặc biệt, nhất là",
+      "ipaUk": "/pəˈtɪkjələli/",
+      "ipaUs": "/pərˈtɪkjələrli/",
+      "example": "I am particularly interested in learning languages.",
+      "exampleTranslation": "Tôi đặc biệt quan tâm đến việc học ngôn ngữ."
+    },
+    {
+      "term": "perfectly",
+      "partOfSpeech": "adv",
+      "meaning": "một cách hoàn hảo",
+      "ipaUk": "/ˈpɜːfɪktli/",
+      "ipaUs": "/ˈpɜːrfɪktli/",
+      "example": "The cake was baked perfectly.",
+      "exampleTranslation": "Chiếc bánh được nướng một cách hoàn hảo."
+    },
+    {
+      "term": "possibly",
+      "partOfSpeech": "adv",
+      "meaning": "có lẽ",
+      "ipaUk": "/ˈpɒsəbli/",
+      "ipaUs": "/ˈpɑːsəbli/",
+      "example": "She will possibly arrive late due to traffic.",
+      "exampleTranslation": "Cô ấy có lẽ sẽ đến muộn vì tắc đường."
+    },
+    {
+      "term": "powerful",
+      "partOfSpeech": "adj",
+      "meaning": "mạnh mẽ, có quyền lực",
+      "ipaUk": "/ˈpaʊəfl/",
+      "ipaUs": "/ˈpaʊərfl/",
+      "example": "He is a powerful leader.",
+      "exampleTranslation": "Ông ấy là một nhà lãnh đạo mạnh mẽ."
+    },
+    {
+      "term": "practical",
+      "partOfSpeech": "adj",
+      "meaning": "thực tế, thiết thực",
+      "ipaUk": "/ˈpræktɪkl/",
+      "ipaUs": "/ˈpræktɪkl/",
+      "example": "She has a lot of practical experience of working with children.",
+      "exampleTranslation": "Cô ấy có nhiều kinh nghiệm thực tế về làm việc với trẻ em."
+    },
+    {
+      "term": "prepared",
+      "partOfSpeech": "adj",
+      "meaning": "sẵn sàng",
+      "ipaUk": "/prɪˈpeəd/",
+      "ipaUs": "/prɪˈperd/",
+      "example": "We were not prepared for the cold weather.",
+      "exampleTranslation": "Chúng tôi không chuẩn bị cho thời tiết lạnh."
+    },
+    {
+      "term": "proper",
+      "partOfSpeech": "adj",
+      "meaning": "phù hợp, đúng đắn",
+      "ipaUk": "/ˈprɒpə(r)/",
+      "ipaUs": "/ˈprɑːpər/",
+      "example": "Please wear proper shoes for the hike.",
+      "exampleTranslation": "Vui lòng mang giày phù hợp cho chuyến đi bộ đường dài."
+    },
+    {
+      "term": "properly",
+      "partOfSpeech": "adv",
+      "meaning": "một cách đúng đắn, phù hợp",
+      "ipaUk": "/ˈprɒpəli/",
+      "ipaUs": "/ˈprɑːpərli/",
+      "example": "Make sure you lock the door properly.",
+      "exampleTranslation": "Hãy đảm bảo bạn khoá cửa đúng cách."
+    },
+    {
+      "term": "rare",
+      "partOfSpeech": "adj",
+      "meaning": "hiếm",
+      "ipaUk": "/reə(r)/",
+      "ipaUs": "/rer/",
+      "example": "It is rare to see snow in this region.",
+      "exampleTranslation": "Thật hiếm khi thấy tuyết ở vùng này."
+    },
+    {
+      "term": "rarely",
+      "partOfSpeech": "adv",
+      "meaning": "hiếm khi",
+      "ipaUk": "/ˈreəli/",
+      "ipaUs": "/ˈrerli/",
+      "example": "She rarely eats out because she prefers home-cooked meals.",
+      "exampleTranslation": "Cô ấy hiếm khi ăn ngoài vì thích bữa ăn nấu tại nhà."
+    },
+    {
+      "term": "regularly",
+      "partOfSpeech": "adv",
+      "meaning": "đều đặn",
+      "ipaUk": "/ˈreɡjələli/",
+      "ipaUs": "/ˈreɡjələrli/",
+      "example": "She exercises regularly to stay healthy.",
+      "exampleTranslation": "Cô ấy tập thể dục đều đặn để giữ sức khoẻ."
+    },
+    {
+      "term": "related",
+      "partOfSpeech": "adj",
+      "meaning": "liên quan",
+      "ipaUk": "/rɪˈleɪtɪd/",
+      "ipaUs": "/rɪˈleɪtɪd/",
+      "example": "The two problems are closely related.",
+      "exampleTranslation": "Hai vấn đề này có liên quan chặt chẽ với nhau."
+    },
+    {
+      "term": "reliable",
+      "partOfSpeech": "adj",
+      "meaning": "đáng tin cậy",
+      "ipaUk": "/rɪˈlaɪəbl/",
+      "ipaUs": "/rɪˈlaɪəbl/",
+      "example": "She is a reliable friend.",
+      "exampleTranslation": "Cô ấy là một người bạn đáng tin cậy."
+    },
+    {
+      "term": "repeated",
+      "partOfSpeech": "adj",
+      "meaning": "được lặp lại",
+      "ipaUk": "/rɪˈpiːtɪd/",
+      "ipaUs": "/rɪˈpiːtɪd/",
+      "example": "He ignored her repeated warnings.",
+      "exampleTranslation": "Anh ấy phớt lờ những cảnh báo được lặp lại của cô ấy."
+    },
+    {
+      "term": "rough",
+      "partOfSpeech": "adj",
+      "meaning": "gồ ghề",
+      "ipaUk": "/rʌf/",
+      "ipaUs": "/rʌf/",
+      "example": "The surface of the rock is rough.",
+      "exampleTranslation": "Bề mặt của tảng đá gồ ghề."
+    },
+    {
+      "term": "seriously",
+      "partOfSpeech": "adv",
+      "meaning": "một cách nghiêm túc",
+      "ipaUk": "/ˈsɪəriəsli/",
+      "ipaUs": "/ˈsɪriəsli/",
+      "example": "You should take his advice seriously.",
+      "exampleTranslation": "Bạn nên xem xét lời khuyên của anh ấy một cách nghiêm túc."
+    },
+    {
+      "term": "shiny",
+      "partOfSpeech": "adj",
+      "meaning": "sáng bóng",
+      "ipaUk": "/ˈʃaɪni/",
+      "ipaUs": "/ˈʃaɪni/",
+      "example": "Her new car is red and shiny.",
+      "exampleTranslation": "Chiếc xe mới của cô ấy màu đỏ và sáng bóng."
+    },
+    {
+      "term": "similarity",
+      "partOfSpeech": "n",
+      "meaning": "sự tương tự",
+      "ipaUk": "/ˌsɪməˈlærəti/",
+      "ipaUs": "/ˌsɪməˈlærəti/",
+      "example": "There is a strong similarity between the two paintings.",
+      "exampleTranslation": "Có một sự tương tự mạnh mẽ giữa hai bức tranh."
+    },
+    {
+      "term": "similarly",
+      "partOfSpeech": "adv",
+      "meaning": "tương tự",
+      "ipaUk": "/ˈsɪmələli/",
+      "ipaUs": "/ˈsɪmələrli/",
+      "example": "The two boys were dressed similarly.",
+      "exampleTranslation": "Hai cậu bé ăn mặc giống nhau."
+    },
+    {
+      "term": "simply",
+      "partOfSpeech": "adv",
+      "meaning": "một cách đơn giản",
+      "ipaUk": "/ˈsɪmpli/",
+      "ipaUs": "/ˈsɪmpli/",
+      "example": "She explained the problem simply.",
+      "exampleTranslation": "Cô ấy giải thích vấn đề một cách đơn giản."
+    },
+    {
+      "term": "slightly",
+      "partOfSpeech": "adv",
+      "meaning": "hơi, một chút",
+      "ipaUk": "/ˈslaɪtli/",
+      "ipaUs": "/ˈslaɪtli/",
+      "example": "The soup is slightly salty.",
+      "exampleTranslation": "Món súp hơi mặn."
+    },
+    {
+      "term": "smooth",
+      "partOfSpeech": "adj",
+      "meaning": "nhẵn, mịn",
+      "ipaUk": "/smuːð/",
+      "ipaUs": "/smuːð/",
+      "example": "The baby's skin is very smooth.",
+      "exampleTranslation": "Da em bé rất mịn màng."
+    },
+    {
+      "term": "solid",
+      "partOfSpeech": "adj",
+      "meaning": "rắn",
+      "ipaUk": "/ˈsɒlɪd/",
+      "ipaUs": "/ˈsɑːlɪd/",
+      "example": "Ice is solid water.",
+      "exampleTranslation": "Băng là nước ở thể rắn."
+    },
+    {
+      "term": "specifically",
+      "partOfSpeech": "adv",
+      "meaning": "một cách cụ thể",
+      "ipaUk": "/spəˈsɪfɪkli/",
+      "ipaUs": "/spəˈsɪfɪkli/",
+      "example": "I specifically asked you to be here at 8 a.m.",
+      "exampleTranslation": "Tôi đã yêu cầu bạn một cách cụ thể là có mặt ở đây lúc 8 giờ sáng."
+    },
+    {
+      "term": "strongly",
+      "partOfSpeech": "adv",
+      "meaning": "một cách mạnh mẽ",
+      "ipaUk": "/ˈstrɒŋli/",
+      "ipaUs": "/ˈstrɔːŋli/",
+      "example": "I strongly believe that education is the key to success.",
+      "exampleTranslation": "Tôi tin chắc rằng giáo dục là chìa khoá dẫn tới thành công."
+    },
+    {
+      "term": "successfully",
+      "partOfSpeech": "adv",
+      "meaning": "một cách thành công",
+      "ipaUk": "/səkˈsesfəli/",
+      "ipaUs": "/səkˈsesfəli/",
+      "example": "She successfully completed the project.",
+      "exampleTranslation": "Cô ấy đã hoàn thành dự án một cách thành công."
+    },
+    {
+      "term": "suitable",
+      "partOfSpeech": "adj",
+      "meaning": "phù hợp",
+      "ipaUk": "/ˈsuːtəbl/",
+      "ipaUs": "/ˈsuːtəbl/",
+      "example": "This film is not suitable for children.",
+      "exampleTranslation": "Bộ phim này không phù hợp cho trẻ em."
+    },
+    {
+      "term": "surely",
+      "partOfSpeech": "adv",
+      "meaning": "chắc chắn",
+      "ipaUk": "/ˈʃʊəli/",
+      "ipaUs": "/ˈʃʊrli/",
+      "example": "Surely you don't believe that story?",
+      "exampleTranslation": "Chắc hẳn bạn không tin câu chuyện đó chứ?"
+    },
+    {
+      "term": "tight",
+      "partOfSpeech": "adj",
+      "meaning": "chặt, khít",
+      "ipaUk": "/taɪt/",
+      "ipaUs": "/taɪt/",
+      "example": "These shoes are too tight.",
+      "exampleTranslation": "Đôi giày này quá chật."
+    },
+    {
+      "term": "totally",
+      "partOfSpeech": "adv",
+      "meaning": "hoàn toàn",
+      "ipaUk": "/ˈtəʊtəli/",
+      "ipaUs": "/ˈtoʊtəli/",
+      "example": "I totally agree with your opinion.",
+      "exampleTranslation": "Tôi hoàn toàn đồng ý với ý kiến của bạn."
+    },
+    {
+      "term": "typically",
+      "partOfSpeech": "adv",
+      "meaning": "thường thường, điển hình",
+      "ipaUk": "/ˈtɪpɪkli/",
+      "ipaUs": "/ˈtɪpɪkli/",
+      "example": "She typically arrives at 8 a.m.",
+      "exampleTranslation": "Cô ấy thường đến lúc 8 giờ sáng."
+    },
+    {
+      "term": "unable",
+      "partOfSpeech": "adj",
+      "meaning": "không thể",
+      "ipaUk": "/ʌnˈeɪbl/",
+      "ipaUs": "/ʌnˈeɪbl/",
+      "example": "He is unable to swim.",
+      "exampleTranslation": "Anh ấy không thể bơi."
+    },
+    {
+      "term": "unlikely",
+      "partOfSpeech": "adj",
+      "meaning": "khó có khả năng",
+      "ipaUk": "/ʌnˈlaɪkli/",
+      "ipaUs": "/ʌnˈlaɪkli/",
+      "example": "It is unlikely to rain tomorrow.",
+      "exampleTranslation": "Ngày mai khó có khả năng mưa."
+    },
+    {
+      "term": "unnecessary",
+      "partOfSpeech": "adj",
+      "meaning": "không cần thiết",
+      "ipaUk": "/ʌnˈnesəsəri/",
+      "ipaUs": "/ʌnˈnesəseri/",
+      "example": "Buying more food would be unnecessary; we have enough.",
+      "exampleTranslation": "Mua thêm thức ăn là không cần thiết; chúng ta đã có đủ."
+    },
+    {
+      "term": "used",
+      "partOfSpeech": "adj",
+      "meaning": "quen với",
+      "ipaUk": "/juːst/",
+      "ipaUs": "/juːst/",
+      "example": "I'm used to getting up early.",
+      "exampleTranslation": "Tôi đã quen với việc dậy sớm."
+    },
+    {
+      "term": "valuable",
+      "partOfSpeech": "adj",
+      "meaning": "có giá trị",
+      "ipaUk": "/ˈvæljuəbl/",
+      "ipaUs": "/ˈvæljuəbl/",
+      "example": "This ring is very valuable.",
+      "exampleTranslation": "Chiếc nhẫn này rất có giá trị."
+    },
+    {
+      "term": "various",
+      "partOfSpeech": "adj",
+      "meaning": "khác nhau, nhiều loại",
+      "ipaUk": "/ˈveəriəs/",
+      "ipaUs": "/ˈveriəs/",
+      "example": "There are various reasons for his decision.",
+      "exampleTranslation": "Có nhiều lý do cho quyết định của anh ấy."
+    }
+  ]
+}
