@@ -1,0 +1,287 @@
+{
+  "slug": "ielts-b1-giao-duc",
+  "course": "ielts",
+  "level": "4.0-5.0",
+  "topic": "giao-duc",
+  "words": [
+    {
+      "term": "grade",
+      "partOfSpeech": "n",
+      "meaning": "điểm (bài thi, bài làm)",
+      "ipaUk": "/ɡreɪd/",
+      "ipaUs": "/ɡreɪd/",
+      "example": "I got a good grade on my test.",
+      "exampleTranslation": "Tôi đã đạt điểm tốt trong bài kiểm tra."
+    },
+    {
+      "term": "revise",
+      "partOfSpeech": "v",
+      "meaning": "sửa đổi",
+      "ipaUk": "/rɪˈvaɪz/",
+      "ipaUs": "/rɪˈvaɪz/",
+      "example": "She needs to revise her essay before submitting it.",
+      "exampleTranslation": "Cô ấy cần sửa đổi bài luận trước khi nộp."
+    },
+    {
+      "term": "academic",
+      "partOfSpeech": "adj",
+      "meaning": "học thuật",
+      "ipaUk": "/ˌækəˈdemɪk/",
+      "ipaUs": "/ˌækəˈdemɪk/",
+      "example": "She has a strong academic background.",
+      "exampleTranslation": "Cô ấy có nền tảng học thuật vững chắc."
+    },
+    {
+      "term": "advanced",
+      "partOfSpeech": "adj",
+      "meaning": "nâng cao, trình độ cao",
+      "ipaUk": "/ədˈvɑːnst/",
+      "ipaUs": "/ədˈvænst/",
+      "example": "She is taking an advanced English course this term.",
+      "exampleTranslation": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao."
+    },
+    {
+      "term": "assignment",
+      "partOfSpeech": "n",
+      "meaning": "bài tập",
+      "ipaUk": "/əˈsaɪnmənt/",
+      "ipaUs": "/əˈsaɪnmənt/",
+      "example": "I have a maths assignment due tomorrow.",
+      "exampleTranslation": "Tôi có bài tập toán phải nộp vào ngày mai."
+    },
+    {
+      "term": "campus",
+      "partOfSpeech": "n",
+      "meaning": "khuôn viên trường",
+      "ipaUk": "/ˈkæmpəs/",
+      "ipaUs": "/ˈkæmpəs/",
+      "example": "The students walked across the campus.",
+      "exampleTranslation": "Các sinh viên đi bộ qua khuôn viên trường."
+    },
+    {
+      "term": "educate",
+      "partOfSpeech": "v",
+      "meaning": "giáo dục",
+      "ipaUk": "/ˈedʒukeɪt/",
+      "ipaUs": "/ˈedʒukeɪt/",
+      "example": "She was educated at a school in London.",
+      "exampleTranslation": "Cô ấy được học ở một trường tại London."
+    },
+    {
+      "term": "educated",
+      "partOfSpeech": "adj",
+      "meaning": "có học thức",
+      "ipaUk": "/ˈedʒukeɪtɪd/",
+      "ipaUs": "/ˈedʒukeɪtɪd/",
+      "example": "She is an educated woman with a master's degree.",
+      "exampleTranslation": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ."
+    },
+    {
+      "term": "educational",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc giáo dục",
+      "ipaUk": "/ˌedʒuˈkeɪʃənl/",
+      "ipaUs": "/ˌedʒuˈkeɪʃənl/",
+      "example": "We watched an educational video about animals.",
+      "exampleTranslation": "Chúng tôi đã xem một video giáo dục về động vật."
+    },
+    {
+      "term": "graduate",
+      "partOfSpeech": "v",
+      "meaning": "tốt nghiệp",
+      "ipaUk": "/ˈɡrædʒueɪt/",
+      "ipaUs": "/ˈɡrædʒueɪt/",
+      "example": "She graduated from university last year.",
+      "exampleTranslation": "Cô ấy đã tốt nghiệp đại học năm ngoái."
+    },
+    {
+      "term": "laboratory",
+      "partOfSpeech": "n",
+      "meaning": "phòng thí nghiệm",
+      "ipaUk": "/ləˈbɒrətri/",
+      "ipaUs": "/ˈlæbrətɔːri/",
+      "example": "The scientist works in a laboratory.",
+      "exampleTranslation": "Nhà khoa học làm việc trong một phòng thí nghiệm."
+    },
+    {
+      "term": "literature",
+      "partOfSpeech": "n",
+      "meaning": "văn học",
+      "ipaUk": "/ˈlɪtrətʃə(r)/",
+      "ipaUs": "/ˈlɪtrətʃər/",
+      "example": "She studied English literature at university.",
+      "exampleTranslation": "Cô ấy học văn học Anh ở đại học."
+    },
+    {
+      "term": "qualification",
+      "partOfSpeech": "n",
+      "meaning": "bằng cấp, chứng chỉ",
+      "ipaUk": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "ipaUs": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+      "example": "He has the necessary qualifications for the job.",
+      "exampleTranslation": "Anh ấy có các bằng cấp cần thiết cho công việc."
+    },
+    {
+      "term": "qualified",
+      "partOfSpeech": "adj",
+      "meaning": "đủ tiêu chuẩn",
+      "ipaUk": "/ˈkwɒlɪfaɪd/",
+      "ipaUs": "/ˈkwɑːlɪfaɪd/",
+      "example": "He is a qualified teacher.",
+      "exampleTranslation": "Anh ấy là một giáo viên đủ tiêu chuẩn."
+    },
+    {
+      "term": "qualify",
+      "partOfSpeech": "v",
+      "meaning": "đủ điều kiện, đạt tiêu chuẩn",
+      "ipaUk": "/ˈkwɒlɪfaɪ/",
+      "ipaUs": "/ˈkwɑːlɪfaɪ/",
+      "example": "She qualified as a doctor last year.",
+      "exampleTranslation": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái."
+    },
+    {
+      "term": "reference",
+      "partOfSpeech": "n",
+      "meaning": "tài liệu tham khảo",
+      "ipaUk": "/ˈrefrəns/",
+      "ipaUs": "/ˈrefrəns/",
+      "example": "You need to include a list of references at the end of your essay.",
+      "exampleTranslation": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận."
+    },
+    {
+      "term": "secondary",
+      "partOfSpeech": "adj",
+      "meaning": "trung học",
+      "ipaUk": "/ˈsekəndri/",
+      "ipaUs": "/ˈsekənderi/",
+      "example": "She teaches at a secondary school.",
+      "exampleTranslation": "Cô ấy dạy ở một trường trung học."
+    },
+    {
+      "term": "higher education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục đại học",
+      "ipaUk": "/ˈhaɪə(r) ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈhaɪər ˌedʒuˈkeɪʃn/",
+      "example": "She is pursuing higher education at a university.",
+      "exampleTranslation": "Cô ấy đang theo học bậc đại học tại một trường đại học."
+    },
+    {
+      "term": "secondary education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục trung học",
+      "ipaUk": "/ˈsekəndri ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈsekənderi ˌedʒuˈkeɪʃn/",
+      "example": "Secondary education is compulsory in many countries until the age of 16.",
+      "exampleTranslation": "Giáo dục trung học là bắt buộc ở nhiều quốc gia cho đến 16 tuổi."
+    },
+    {
+      "term": "class size",
+      "partOfSpeech": "phrase",
+      "meaning": "quy mô lớp học",
+      "ipaUk": "/klɑːs saɪz/",
+      "ipaUs": "/klæs saɪz/",
+      "example": "Cutting class size from forty to twenty-five transformed discussions.",
+      "exampleTranslation": "Giảm quy mô lớp học từ bốn mươi xuống hai mươi lăm đã thay đổi hẳn các buổi thảo luận."
+    },
+    {
+      "term": "early learning",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục sớm",
+      "ipaUk": "/ˈɜːli ˈlɜːnɪŋ/",
+      "ipaUs": "/ˈɜːrli ˈlɜːrnɪŋ/",
+      "example": "Songs and play drive early learning in the nursery.",
+      "exampleTranslation": "Các bài hát và trò chơi thúc đẩy giáo dục sớm ở nhà trẻ."
+    },
+    {
+      "term": "head teacher",
+      "partOfSpeech": "n",
+      "meaning": "hiệu trưởng",
+      "ipaUk": "/ˌhed ˈtiːtʃə(r)/",
+      "ipaUs": "/ˌhed ˈtiːtʃər/",
+      "example": "The head teacher spoke to the whole school in assembly.",
+      "exampleTranslation": "Hiệu trưởng đã nói chuyện với toàn trường trong buổi sinh hoạt chung."
+    },
+    {
+      "term": "international education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục quốc tế",
+      "ipaUk": "/ˌɪntəˈnæʃnəl ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˌɪntərˈnæʃnəl ˌedʒuˈkeɪʃn/",
+      "example": "International education exposes students to new teaching styles.",
+      "exampleTranslation": "Giáo dục quốc tế giúp sinh viên tiếp xúc với những phong cách giảng dạy mới."
+    },
+    {
+      "term": "kindergarten",
+      "partOfSpeech": "n",
+      "meaning": "trường mẫu giáo",
+      "ipaUk": "/ˈkɪndəɡɑːtn/",
+      "ipaUs": "/ˈkɪndərɡɑːrtn/",
+      "example": "Their daughter starts kindergarten in September.",
+      "exampleTranslation": "Con gái họ bắt đầu đi mẫu giáo vào tháng Chín."
+    },
+    {
+      "term": "language learning",
+      "partOfSpeech": "phrase",
+      "meaning": "học ngôn ngữ",
+      "ipaUk": "/ˈlæŋɡwɪdʒ ˈlɜːnɪŋ/",
+      "ipaUs": "/ˈlæŋɡwɪdʒ ˈlɜːrnɪŋ/",
+      "example": "An app made daily language learning a habit for her.",
+      "exampleTranslation": "Một ứng dụng đã biến việc học ngôn ngữ hằng ngày thành thói quen của cô ấy."
+    },
+    {
+      "term": "learner",
+      "partOfSpeech": "n",
+      "meaning": "người học",
+      "ipaUk": "/ˈlɜːnə(r)/",
+      "ipaUs": "/ˈlɜːrnər/",
+      "example": "This dictionary is designed for learners of English.",
+      "exampleTranslation": "Cuốn từ điển này được biên soạn cho người học tiếng Anh."
+    },
+    {
+      "term": "lecturer",
+      "partOfSpeech": "n",
+      "meaning": "giảng viên (đại học)",
+      "ipaUk": "/ˈlektʃərə(r)/",
+      "ipaUs": "/ˈlektʃərər/",
+      "example": "She is a lecturer in history at Leeds University.",
+      "exampleTranslation": "Cô ấy là giảng viên môn lịch sử tại Đại học Leeds."
+    },
+    {
+      "term": "music education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục âm nhạc",
+      "ipaUk": "/ˈmjuːzɪk ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈmjuːzɪk ˌedʒuˈkeɪʃn/",
+      "example": "Music education returned to the school after the grant.",
+      "exampleTranslation": "Giáo dục âm nhạc đã trở lại trường sau khi nhận được khoản trợ cấp."
+    },
+    {
+      "term": "practical skills",
+      "partOfSpeech": "phrase",
+      "meaning": "kỹ năng thực hành",
+      "ipaUk": "/ˈpræktɪkl skɪlz/",
+      "ipaUs": "/ˈpræktɪkl skɪlz/",
+      "example": "Apprenticeships teach the practical skills classrooms can't.",
+      "exampleTranslation": "Các chương trình học nghề dạy những kỹ năng thực hành mà lớp học không thể truyền đạt."
+    },
+    {
+      "term": "teacher training",
+      "partOfSpeech": "phrase",
+      "meaning": "đào tạo giáo viên",
+      "ipaUk": "/ˈtiːtʃə(r) ˈtreɪnɪŋ/",
+      "ipaUs": "/ˈtiːtʃər ˈtreɪnɪŋ/",
+      "example": "Better teacher training raised results in struggling schools.",
+      "exampleTranslation": "Việc đào tạo giáo viên tốt hơn đã nâng cao kết quả ở những trường gặp nhiều khó khăn."
+    },
+    {
+      "term": "university research",
+      "partOfSpeech": "phrase",
+      "meaning": "nghiên cứu tại trường đại học",
+      "ipaUk": "/ˌjuːnɪˈvɜːsəti rɪˈsɜːtʃ/",
+      "ipaUs": "/ˌjuːnɪˈvɜːrsəti ˈriːsɜːrtʃ/",
+      "example": "University research spun off a cheap water filter.",
+      "exampleTranslation": "Nghiên cứu tại trường đại học đã tạo ra một bộ lọc nước rẻ tiền."
+    }
+  ]
+}
