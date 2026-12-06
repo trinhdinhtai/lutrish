@@ -1,0 +1,629 @@
+{
+  "slug": "ielts-c1-van-hoa",
+  "course": "ielts",
+  "level": "7.0-8.0",
+  "topic": "van-hoa",
+  "words": [
+    {
+      "term": "protocol",
+      "partOfSpeech": "n",
+      "meaning": "nghi thức, giao thức",
+      "ipaUk": "/ˈprəʊtəkɒl/",
+      "ipaUs": "/ˈproʊtəkɑːl/",
+      "example": "Diplomatic protocol must be followed during the visit.",
+      "exampleTranslation": "Phải tuân thủ nghi thức ngoại giao trong chuyến thăm."
+    },
+    {
+      "term": "aesthetic",
+      "partOfSpeech": "adj",
+      "meaning": "thẩm mỹ",
+      "ipaUk": "/iːsˈθetɪk/",
+      "ipaUs": "/esˈθetɪk/",
+      "example": "The design of the building is both functional and aesthetic.",
+      "exampleTranslation": "Thiết kế của toà nhà vừa có chức năng vừa mang tính thẩm mỹ."
+    },
+    {
+      "term": "angel",
+      "partOfSpeech": "n",
+      "meaning": "thiên thần",
+      "ipaUk": "/ˈeɪndʒl/",
+      "ipaUs": "/ˈeɪndʒl/",
+      "example": "The painting depicts an angel playing a harp.",
+      "exampleTranslation": "Bức tranh vẽ một thiên thần đang chơi đàn hạc."
+    },
+    {
+      "term": "applaud",
+      "partOfSpeech": "v",
+      "meaning": "vỗ tay, hoan nghênh",
+      "ipaUk": "/əˈplɔːd/",
+      "ipaUs": "/əˈplɔːd/",
+      "example": "The audience applauded loudly after the performance.",
+      "exampleTranslation": "Khán giả đã vỗ tay tán thưởng lớn sau buổi biểu diễn."
+    },
+    {
+      "term": "architectural",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc kiến trúc",
+      "ipaUk": "/ˌɑːkɪˈtektʃərəl/",
+      "ipaUs": "/ˌɑːrkɪˈtektʃərəl/",
+      "example": "The building is an architectural masterpiece.",
+      "exampleTranslation": "Toà nhà là một kiệt tác kiến trúc."
+    },
+    {
+      "term": "backdrop",
+      "partOfSpeech": "n",
+      "meaning": "phông nền",
+      "ipaUk": "/ˈbækdrɒp/",
+      "ipaUs": "/ˈbækdrɑːp/",
+      "example": "The mountains provided a stunning backdrop for the wedding.",
+      "exampleTranslation": "Những ngọn núi tạo nên một phông nền tuyệt đẹp cho đám cưới."
+    },
+    {
+      "term": "bass",
+      "partOfSpeech": "n",
+      "meaning": "âm trầm",
+      "ipaUk": "/beɪs/",
+      "ipaUs": "/beɪs/",
+      "example": "He sings in a deep bass voice.",
+      "exampleTranslation": "Anh ấy hát bằng giọng trầm sâu."
+    },
+    {
+      "term": "biography",
+      "partOfSpeech": "n",
+      "meaning": "tiểu sử",
+      "ipaUk": "/baɪˈɒɡrəfi/",
+      "ipaUs": "/baɪˈɑːɡrəfi/",
+      "example": "She wrote a biography of a famous scientist.",
+      "exampleTranslation": "Cô ấy đã viết một cuốn tiểu sử về một nhà khoa học nổi tiếng."
+    },
+    {
+      "term": "bishop",
+      "partOfSpeech": "n",
+      "meaning": "giám mục",
+      "ipaUk": "/ˈbɪʃəp/",
+      "ipaUs": "/ˈbɪʃəp/",
+      "example": "The bishop led the service at the cathedral.",
+      "exampleTranslation": "Vị giám mục đã chủ trì buổi lễ tại nhà thờ lớn."
+    },
+    {
+      "term": "bless",
+      "partOfSpeech": "v",
+      "meaning": "ban phước",
+      "ipaUk": "/bles/",
+      "ipaUs": "/bles/",
+      "example": "The priest blessed the young couple.",
+      "exampleTranslation": "Linh mục ban phước cho đôi vợ chồng trẻ."
+    },
+    {
+      "term": "blessing",
+      "partOfSpeech": "n",
+      "meaning": "phước lành",
+      "ipaUk": "/ˈblesɪŋ/",
+      "ipaUs": "/ˈblesɪŋ/",
+      "example": "They prayed for a blessing from God.",
+      "exampleTranslation": "Họ cầu nguyện xin một phước lành từ Chúa."
+    },
+    {
+      "term": "bow",
+      "partOfSpeech": "v",
+      "meaning": "cúi chào",
+      "ipaUk": "/baʊ/",
+      "ipaUs": "/baʊ/",
+      "example": "The actors bowed to the audience.",
+      "exampleTranslation": "Các diễn viên cúi chào khán giả."
+    },
+    {
+      "term": "burial",
+      "partOfSpeech": "n",
+      "meaning": "sự chôn cất",
+      "ipaUk": "/ˈberiəl/",
+      "ipaUs": "/ˈberiəl/",
+      "example": "The burial took place in the family cemetery.",
+      "exampleTranslation": "Lễ chôn cất diễn ra tại nghĩa trang gia đình."
+    },
+    {
+      "term": "canvas",
+      "partOfSpeech": "n",
+      "meaning": "vải bố",
+      "ipaUk": "/ˈkænvəs/",
+      "ipaUs": "/ˈkænvəs/",
+      "example": "The artist stretched the canvas over a wooden frame.",
+      "exampleTranslation": "Người hoạ sĩ căng tấm vải bố lên khung gỗ."
+    },
+    {
+      "term": "carve",
+      "partOfSpeech": "v",
+      "meaning": "chạm khắc, tạc",
+      "ipaUk": "/kɑːv/",
+      "ipaUs": "/kɑːrv/",
+      "example": "He carved a small bird out of wood.",
+      "exampleTranslation": "Anh ấy tạc một con chim nhỏ bằng gỗ."
+    },
+    {
+      "term": "congregation",
+      "partOfSpeech": "n",
+      "meaning": "hội chúng",
+      "ipaUk": "/ˌkɒŋɡrɪˈɡeɪʃn/",
+      "ipaUs": "/ˌkɑːŋɡrɪˈɡeɪʃn/",
+      "example": "The congregation gathered for the Sunday service.",
+      "exampleTranslation": "Hội chúng tụ họp cho buổi lễ Chủ nhật."
+    },
+    {
+      "term": "courtesy",
+      "partOfSpeech": "n",
+      "meaning": "phép lịch sự",
+      "ipaUk": "/ˈkɜːtəsi/",
+      "ipaUs": "/ˈkɜːrtəsi/",
+      "example": "He showed great courtesy to his guests.",
+      "exampleTranslation": "Anh ấy thể hiện phép lịch sự tuyệt vời với khách của mình."
+    },
+    {
+      "term": "creator",
+      "partOfSpeech": "n",
+      "meaning": "người sáng tạo",
+      "ipaUk": "/kriˈeɪtə(r)/",
+      "ipaUs": "/kriˈeɪtər/",
+      "example": "The creator of the popular app is a young entrepreneur.",
+      "exampleTranslation": "Người sáng tạo ra ứng dụng phổ biến là một doanh nhân trẻ."
+    },
+    {
+      "term": "crown",
+      "partOfSpeech": "n",
+      "meaning": "vương miện",
+      "ipaUk": "/kraʊn/",
+      "ipaUs": "/kraʊn/",
+      "example": "The queen wore a golden crown at the ceremony.",
+      "exampleTranslation": "Nữ hoàng đội một chiếc vương miện vàng tại buổi lễ."
+    },
+    {
+      "term": "cult",
+      "partOfSpeech": "n",
+      "meaning": "sự sùng bái",
+      "ipaUk": "/kʌlt/",
+      "ipaUs": "/kʌlt/",
+      "example": "Many people criticise the cult of celebrity in modern society.",
+      "exampleTranslation": "Nhiều người chỉ trích sự sùng bái người nổi tiếng trong xã hội hiện đại."
+    },
+    {
+      "term": "debut",
+      "partOfSpeech": "n",
+      "meaning": "màn ra mắt",
+      "ipaUk": "/ˈdeɪbjuː/",
+      "ipaUs": "/deɪˈbjuː/",
+      "example": "The singer made her debut at the age of 18.",
+      "exampleTranslation": "Nữ ca sĩ đã có màn ra mắt ở tuổi 18."
+    },
+    {
+      "term": "demon",
+      "partOfSpeech": "n",
+      "meaning": "quỷ dữ",
+      "ipaUk": "/ˈdiːmən/",
+      "ipaUs": "/ˈdiːmən/",
+      "example": "The hero fought a terrifying demon.",
+      "exampleTranslation": "Người anh hùng đã chiến đấu với một con quỷ dữ đáng sợ."
+    },
+    {
+      "term": "depict",
+      "partOfSpeech": "v",
+      "meaning": "miêu tả",
+      "ipaUk": "/dɪˈpɪkt/",
+      "ipaUs": "/dɪˈpɪkt/",
+      "example": "The painting depicts a beautiful sunset.",
+      "exampleTranslation": "Bức tranh miêu tả một cảnh hoàng hôn tuyệt đẹp."
+    },
+    {
+      "term": "devil",
+      "partOfSpeech": "n",
+      "meaning": "quỷ, ma quỷ",
+      "ipaUk": "/ˈdevl/",
+      "ipaUs": "/ˈdevl/",
+      "example": "In the story, the devil tried to trick the old man.",
+      "exampleTranslation": "Trong câu chuyện, con quỷ đã cố gắng lừa ông lão."
+    },
+    {
+      "term": "divine",
+      "partOfSpeech": "adj",
+      "meaning": "thần thánh",
+      "ipaUk": "/dɪˈvaɪn/",
+      "ipaUs": "/dɪˈvaɪn/",
+      "example": "They believed the king had divine power.",
+      "exampleTranslation": "Họ tin rằng nhà vua có quyền năng thần thánh."
+    },
+    {
+      "term": "doctrine",
+      "partOfSpeech": "n",
+      "meaning": "học thuyết",
+      "ipaUk": "/ˈdɒktrɪn/",
+      "ipaUs": "/ˈdɑːktrɪn/",
+      "example": "The church's doctrine is based on the teachings of its founder.",
+      "exampleTranslation": "Học thuyết của nhà thờ dựa trên lời dạy của người sáng lập."
+    },
+    {
+      "term": "film-maker",
+      "partOfSpeech": "n",
+      "meaning": "nhà làm phim",
+      "ipaUk": "/ˈfɪlm meɪkə(r)/",
+      "ipaUs": "/ˈfɪlm meɪkər/",
+      "example": "She is a famous film-maker from France.",
+      "exampleTranslation": "Cô ấy là một nhà làm phim nổi tiếng từ Pháp."
+    },
+    {
+      "term": "funeral",
+      "partOfSpeech": "n",
+      "meaning": "đám tang",
+      "ipaUk": "/ˈfjuːnərəl/",
+      "ipaUs": "/ˈfjuːnərəl/",
+      "example": "Many people attended the funeral to pay their respects.",
+      "exampleTranslation": "Nhiều người đã tham dự đám tang để bày tỏ lòng kính trọng."
+    },
+    {
+      "term": "heritage",
+      "partOfSpeech": "n",
+      "meaning": "di sản",
+      "ipaUk": "/ˈherɪtɪdʒ/",
+      "ipaUs": "/ˈherɪtɪdʒ/",
+      "example": "The old castle is part of our national heritage.",
+      "exampleTranslation": "Lâu đài cổ là một phần di sản quốc gia của chúng tôi."
+    },
+    {
+      "term": "imagery",
+      "partOfSpeech": "n",
+      "meaning": "hình tượng",
+      "ipaUk": "/ˈɪmɪdʒəri/",
+      "ipaUs": "/ˈɪmɪdʒəri/",
+      "example": "The poet uses vivid imagery to describe nature.",
+      "exampleTranslation": "Nhà thơ sử dụng hình tượng sống động để miêu tả thiên nhiên."
+    },
+    {
+      "term": "legacy",
+      "partOfSpeech": "n",
+      "meaning": "di sản (tài sản thừa kế)",
+      "ipaUk": "/ˈleɡəsi/",
+      "ipaUs": "/ˈleɡəsi/",
+      "example": "He received a large legacy from his grandfather.",
+      "exampleTranslation": "Anh ấy nhận được một di sản lớn từ ông nội."
+    },
+    {
+      "term": "legendary",
+      "partOfSpeech": "adj",
+      "meaning": "huyền thoại, nổi tiếng",
+      "ipaUk": "/ˈledʒəndri/",
+      "ipaUs": "/ˈledʒənderi/",
+      "example": "She became a legendary figure in the music industry.",
+      "exampleTranslation": "Cô ấy trở thành một nhân vật huyền thoại trong ngành công nghiệp âm nhạc."
+    },
+    {
+      "term": "magical",
+      "partOfSpeech": "adj",
+      "meaning": "kỳ diệu",
+      "ipaUk": "/ˈmædʒɪkl/",
+      "ipaUs": "/ˈmædʒɪkl/",
+      "example": "The forest had a magical atmosphere at night.",
+      "exampleTranslation": "Khu rừng có một bầu không khí kỳ diệu vào ban đêm."
+    },
+    {
+      "term": "manuscript",
+      "partOfSpeech": "n",
+      "meaning": "bản thảo",
+      "ipaUk": "/ˈmænjuskrɪpt/",
+      "ipaUs": "/ˈmænjuskrɪpt/",
+      "example": "The author sent the manuscript to the publisher.",
+      "exampleTranslation": "Tác giả đã gửi bản thảo cho nhà xuất bản."
+    },
+    {
+      "term": "medieval",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) thời Trung Cổ",
+      "ipaUk": "/ˌmediˈiːvl/",
+      "ipaUs": "/ˌmediˈiːvl/",
+      "example": "The castle is a fine example of medieval architecture.",
+      "exampleTranslation": "Lâu đài là một ví dụ điển hình của kiến trúc thời trung cổ."
+    },
+    {
+      "term": "melody",
+      "partOfSpeech": "n",
+      "meaning": "giai điệu",
+      "ipaUk": "/ˈmelədi/",
+      "ipaUs": "/ˈmelədi/",
+      "example": "The melody of the song is very catchy.",
+      "exampleTranslation": "Giai điệu của bài hát rất bắt tai."
+    },
+    {
+      "term": "memoir",
+      "partOfSpeech": "n",
+      "meaning": "hồi ký",
+      "ipaUk": "/ˈmemwɑː(r)/",
+      "ipaUs": "/ˈmemwɑːr/",
+      "example": "Her memoir recounts her childhood in rural France.",
+      "exampleTranslation": "Hồi ký của bà kể lại thời thơ ấu ở vùng nông thôn nước Pháp."
+    },
+    {
+      "term": "memorial",
+      "partOfSpeech": "n",
+      "meaning": "đài tưởng niệm",
+      "ipaUk": "/məˈmɔːriəl/",
+      "ipaUs": "/məˈmɔːriəl/",
+      "example": "They built a memorial to honour the soldiers who died in the war.",
+      "exampleTranslation": "Họ đã xây một đài tưởng niệm để tôn vinh những người lính đã hy sinh trong chiến tranh."
+    },
+    {
+      "term": "miracle",
+      "partOfSpeech": "n",
+      "meaning": "phép màu",
+      "ipaUk": "/ˈmɪrəkl/",
+      "ipaUs": "/ˈmɪrəkl/",
+      "example": "It was a miracle that no one was hurt.",
+      "exampleTranslation": "Thật là một phép màu khi không ai bị thương."
+    },
+    {
+      "term": "monk",
+      "partOfSpeech": "n",
+      "meaning": "thầy tu",
+      "ipaUk": "/mʌŋk/",
+      "ipaUs": "/mʌŋk/",
+      "example": "The monk spent hours in silent meditation.",
+      "exampleTranslation": "Thầy tu dành hàng giờ trong thiền định im lặng."
+    },
+    {
+      "term": "parish",
+      "partOfSpeech": "n",
+      "meaning": "giáo xứ",
+      "ipaUk": "/ˈpærɪʃ/",
+      "ipaUs": "/ˈpærɪʃ/",
+      "example": "The church is in the centre of the parish.",
+      "exampleTranslation": "Nhà thờ nằm ở trung tâm giáo xứ."
+    },
+    {
+      "term": "pastor",
+      "partOfSpeech": "n",
+      "meaning": "mục sư",
+      "ipaUk": "/ˈpɑːstə(r)/",
+      "ipaUs": "/ˈpæstər/",
+      "example": "The pastor delivered a moving sermon.",
+      "exampleTranslation": "Mục sư đã giảng một bài thuyết pháp cảm động."
+    },
+    {
+      "term": "philosopher",
+      "partOfSpeech": "n",
+      "meaning": "triết gia",
+      "ipaUk": "/fəˈlɒsəfə(r)/",
+      "ipaUs": "/fəˈlɑːsəfər/",
+      "example": "Socrates was a famous philosopher.",
+      "exampleTranslation": "Socrates là một triết gia nổi tiếng."
+    },
+    {
+      "term": "philosophical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc triết học",
+      "ipaUk": "/ˌfɪləˈsɒfɪkl/",
+      "ipaUs": "/ˌfɪləˈsɑːfɪkl/",
+      "example": "The book raises some difficult philosophical questions.",
+      "exampleTranslation": "Cuốn sách đặt ra một số câu hỏi triết học khó."
+    },
+    {
+      "term": "portray",
+      "partOfSpeech": "v",
+      "meaning": "khắc hoạ",
+      "ipaUk": "/pɔːˈtreɪ/",
+      "ipaUs": "/pɔːrˈtreɪ/",
+      "example": "The novel portrays life in the 19th century.",
+      "exampleTranslation": "Cuốn tiểu thuyết khắc hoạ cuộc sống ở thế kỷ 19."
+    },
+    {
+      "term": "preach",
+      "partOfSpeech": "v",
+      "meaning": "thuyết giảng",
+      "ipaUk": "/priːtʃ/",
+      "ipaUs": "/priːtʃ/",
+      "example": "The pastor preaches every Sunday.",
+      "exampleTranslation": "Mục sư thuyết giảng mỗi Chủ nhật."
+    },
+    {
+      "term": "renowned",
+      "partOfSpeech": "adj",
+      "meaning": "nổi tiếng",
+      "ipaUk": "/rɪˈnaʊnd/",
+      "ipaUs": "/rɪˈnaʊnd/",
+      "example": "She is a renowned scientist.",
+      "exampleTranslation": "Bà ấy là một nhà khoa học nổi tiếng."
+    },
+    {
+      "term": "revival",
+      "partOfSpeech": "n",
+      "meaning": "sự hồi sinh",
+      "ipaUk": "/rɪˈvaɪvl/",
+      "ipaUs": "/rɪˈvaɪvl/",
+      "example": "The revival of the old tradition brought the community together.",
+      "exampleTranslation": "Sự hồi sinh của truyền thống cũ đã gắn kết cộng đồng."
+    },
+    {
+      "term": "ritual",
+      "partOfSpeech": "n",
+      "meaning": "nghi lễ",
+      "ipaUk": "/ˈrɪtʃuəl/",
+      "ipaUs": "/ˈrɪtʃuəl/",
+      "example": "The tribe performed a ritual to bring rain.",
+      "exampleTranslation": "Bộ lạc đã thực hiện một nghi lễ để cầu mưa."
+    },
+    {
+      "term": "sacred",
+      "partOfSpeech": "adj",
+      "meaning": "linh thiêng",
+      "ipaUk": "/ˈseɪkrɪd/",
+      "ipaUs": "/ˈseɪkrɪd/",
+      "example": "This temple is a sacred place for the local community.",
+      "exampleTranslation": "Ngôi đền này là một nơi linh thiêng đối với cộng đồng địa phương."
+    },
+    {
+      "term": "saint",
+      "partOfSpeech": "n",
+      "meaning": "vị thánh",
+      "ipaUk": "/seɪnt/",
+      "ipaUs": "/seɪnt/",
+      "example": "Saint Francis of Assisi is known for his love of animals.",
+      "exampleTranslation": "Thánh Phanxicô thành Assisi được biết đến với tình yêu động vật."
+    },
+    {
+      "term": "secular",
+      "partOfSpeech": "adj",
+      "meaning": "thế tục",
+      "ipaUk": "/ˈsekjələ(r)/",
+      "ipaUs": "/ˈsekjələr/",
+      "example": "The country has a secular government that separates religion from state affairs.",
+      "exampleTranslation": "Quốc gia này có chính phủ thế tục tách biệt tôn giáo khỏi công việc nhà nước."
+    },
+    {
+      "term": "sketch",
+      "partOfSpeech": "n",
+      "meaning": "phác thảo",
+      "ipaUk": "/sketʃ/",
+      "ipaUs": "/sketʃ/",
+      "example": "She made a quick sketch of the landscape.",
+      "exampleTranslation": "Cô ấy vẽ phác nhanh phong cảnh."
+    },
+    {
+      "term": "spectacle",
+      "partOfSpeech": "n",
+      "meaning": "cảnh tượng ngoạn mục",
+      "ipaUk": "/ˈspektəkl/",
+      "ipaUs": "/ˈspektəkl/",
+      "example": "The fireworks display was a magnificent spectacle.",
+      "exampleTranslation": "Màn bắn pháo hoa là một cảnh tượng tráng lệ."
+    },
+    {
+      "term": "spotlight",
+      "partOfSpeech": "n",
+      "meaning": "đèn chiếu",
+      "ipaUk": "/ˈspɒtlaɪt/",
+      "ipaUs": "/ˈspɑːtlaɪt/",
+      "example": "The singer stood in the spotlight as the concert began.",
+      "exampleTranslation": "Ca sĩ đứng dưới ánh đèn chiếu khi buổi hoà nhạc bắt đầu."
+    },
+    {
+      "term": "sword",
+      "partOfSpeech": "n",
+      "meaning": "thanh kiếm",
+      "ipaUk": "/sɔːd/",
+      "ipaUs": "/sɔːrd/",
+      "example": "The knight drew his sword.",
+      "exampleTranslation": "Hiệp sĩ rút thanh kiếm ra."
+    },
+    {
+      "term": "theatrical",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc về sân khấu",
+      "ipaUk": "/θiˈætrɪkl/",
+      "ipaUs": "/θiˈætrɪkl/",
+      "example": "She comes from a theatrical family.",
+      "exampleTranslation": "Cô ấy xuất thân từ một gia đình làm nghề sân khấu."
+    },
+    {
+      "term": "theology",
+      "partOfSpeech": "n",
+      "meaning": "thần học",
+      "ipaUk": "/θiˈɒlədʒi/",
+      "ipaUs": "/θiˈɑːlədʒi/",
+      "example": "She is studying theology at university.",
+      "exampleTranslation": "Cô ấy đang học thần học ở trường đại học."
+    },
+    {
+      "term": "tribal",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc bộ lạc",
+      "ipaUk": "/ˈtraɪbl/",
+      "ipaUs": "/ˈtraɪbl/",
+      "example": "The museum displayed tribal art from Africa.",
+      "exampleTranslation": "Bảo tàng trưng bày nghệ thuật bộ lạc từ châu Phi."
+    },
+    {
+      "term": "tribute",
+      "partOfSpeech": "n",
+      "meaning": "sự tôn vinh",
+      "ipaUk": "/ˈtrɪbjuːt/",
+      "ipaUs": "/ˈtrɪbjuːt/",
+      "example": "The concert was a tribute to the late singer.",
+      "exampleTranslation": "Buổi hoà nhạc là để tôn vinh cố ca sĩ."
+    },
+    {
+      "term": "verse",
+      "partOfSpeech": "n",
+      "meaning": "thơ",
+      "ipaUk": "/vɜːs/",
+      "ipaUs": "/vɜːrs/",
+      "example": "She recited a verse from her favourite poem.",
+      "exampleTranslation": "Cô ấy ngâm một đoạn thơ từ bài thơ yêu thích của mình."
+    },
+    {
+      "term": "vibrant",
+      "partOfSpeech": "adj",
+      "meaning": "sôi động, rực rỡ",
+      "ipaUk": "/ˈvaɪbrənt/",
+      "ipaUs": "/ˈvaɪbrənt/",
+      "example": "The city's vibrant nightlife attracts many tourists.",
+      "exampleTranslation": "Cuộc sống về đêm sôi động của thành phố thu hút nhiều khách du lịch."
+    },
+    {
+      "term": "virtue",
+      "partOfSpeech": "n",
+      "meaning": "đức hạnh",
+      "ipaUk": "/ˈvɜːtʃuː/",
+      "ipaUs": "/ˈvɜːrtʃuː/",
+      "example": "He led a life of virtue.",
+      "exampleTranslation": "Ông ấy sống một cuộc đời đức hạnh."
+    },
+    {
+      "term": "weave",
+      "partOfSpeech": "v",
+      "meaning": "dệt",
+      "ipaUk": "/wiːv/",
+      "ipaUs": "/wiːv/",
+      "example": "She learned to weave cloth from her grandmother.",
+      "exampleTranslation": "Cô ấy học dệt vải từ bà của mình."
+    },
+    {
+      "term": "worship",
+      "partOfSpeech": "n",
+      "meaning": "sự thờ cúng",
+      "ipaUk": "/ˈwɜːʃɪp/",
+      "ipaUs": "/ˈwɜːrʃɪp/",
+      "example": "The temple is a place of worship for many people.",
+      "exampleTranslation": "Ngôi đền là nơi thờ cúng của nhiều người."
+    },
+    {
+      "term": "oral history",
+      "partOfSpeech": "phrase",
+      "meaning": "lịch sử truyền miệng",
+      "ipaUk": "/ˈɔːrəl ˈhɪstri/",
+      "ipaUs": "/ˈɔːrəl ˈhɪstri/",
+      "example": "The museum collected oral histories from war veterans.",
+      "exampleTranslation": "Bảo tàng thu thập lịch sử truyền miệng từ các cựu chiến binh."
+    },
+    {
+      "term": "indigenous knowledge",
+      "partOfSpeech": "phrase",
+      "meaning": "tri thức bản địa",
+      "ipaUk": "/ɪnˈdɪdʒənəs ˈnɒlɪdʒ/",
+      "ipaUs": "/ɪnˈdɪdʒənəs ˈnɑːlɪdʒ/",
+      "example": "Rangers combine satellites with indigenous knowledge of the land.",
+      "exampleTranslation": "Các kiểm lâm kết hợp vệ tinh với tri thức bản địa về vùng đất."
+    },
+    {
+      "term": "intercultural dialogue",
+      "partOfSpeech": "phrase",
+      "meaning": "đối thoại liên văn hoá",
+      "ipaUk": "/ˌɪntəˈkʌltʃərəl ˈdaɪəlɒɡ/",
+      "ipaUs": "/ˌɪntərˈkʌltʃərəl ˈdaɪəlɔːɡ/",
+      "example": "The exchange fostered intercultural dialogue between the schools.",
+      "exampleTranslation": "Chương trình trao đổi thúc đẩy đối thoại liên văn hoá giữa các trường học."
+    },
+    {
+      "term": "literary heritage",
+      "partOfSpeech": "phrase",
+      "meaning": "di sản văn học",
+      "ipaUk": "/ˈlɪtərəri ˈherɪtɪdʒ/",
+      "ipaUs": "/ˈlɪtəreri ˈherɪtɪdʒ/",
+      "example": "The archive protects the country's literary heritage.",
+      "exampleTranslation": "Kho lưu trữ bảo vệ di sản văn học của đất nước."
+    }
+  ]
+}
