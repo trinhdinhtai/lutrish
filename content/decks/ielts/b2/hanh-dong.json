@@ -1,0 +1,944 @@
+{
+  "slug": "ielts-b2-hanh-dong",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "hanh-dong",
+  "words": [
+    {
+      "term": "assess",
+      "partOfSpeech": "v",
+      "meaning": "đánh giá",
+      "ipaUk": "/əˈses/",
+      "ipaUs": "/əˈses/",
+      "example": "We need to assess the damage.",
+      "exampleTranslation": "Chúng ta cần đánh giá thiệt hại."
+    },
+    {
+      "term": "derive",
+      "partOfSpeech": "v",
+      "meaning": "bắt nguồn (từ)",
+      "ipaUk": "/dɪˈraɪv/",
+      "ipaUs": "/dɪˈraɪv/",
+      "example": "Many English words derive from Latin.",
+      "exampleTranslation": "Nhiều từ tiếng Anh bắt nguồn từ tiếng Latinh."
+    },
+    {
+      "term": "establish",
+      "partOfSpeech": "v",
+      "meaning": "thành lập, thiết lập",
+      "ipaUk": "/ɪˈstæblɪʃ/",
+      "ipaUs": "/ɪˈstæblɪʃ/",
+      "example": "The company was established in 1990.",
+      "exampleTranslation": "Công ty được thành lập vào năm 1990."
+    },
+    {
+      "term": "proceed",
+      "partOfSpeech": "v",
+      "meaning": "tiến hành",
+      "ipaUk": "/prəˈsiːd/",
+      "ipaUs": "/proʊˈsiːd/",
+      "example": "After the break, we will proceed with the meeting.",
+      "exampleTranslation": "Sau giờ giải lao, chúng ta sẽ tiến hành cuộc họp."
+    },
+    {
+      "term": "vary",
+      "partOfSpeech": "v",
+      "meaning": "thay đổi",
+      "ipaUk": "/ˈveəri/",
+      "ipaUs": "/ˈveri/",
+      "example": "The temperature can vary greatly from day to night.",
+      "exampleTranslation": "Nhiệt độ có thể thay đổi rất nhiều từ ngày sang đêm."
+    },
+    {
+      "term": "acquire",
+      "partOfSpeech": "v",
+      "meaning": "đạt được, thu được",
+      "ipaUk": "/əˈkwaɪə(r)/",
+      "ipaUs": "/əˈkwaɪər/",
+      "example": "He acquired a new skill during the training.",
+      "exampleTranslation": "Anh ấy đã thu được một kỹ năng mới trong khoá đào tạo."
+    },
+    {
+      "term": "conduct",
+      "partOfSpeech": "v",
+      "meaning": "tiến hành",
+      "ipaUk": "/kənˈdʌkt/",
+      "ipaUs": "/kənˈdʌkt/",
+      "example": "The scientists conducted an experiment to test the theory.",
+      "exampleTranslation": "Các nhà khoa học đã tiến hành một thí nghiệm để kiểm tra lý thuyết."
+    },
+    {
+      "term": "evaluate",
+      "partOfSpeech": "v",
+      "meaning": "đánh giá",
+      "ipaUk": "/ɪˈvæljueɪt/",
+      "ipaUs": "/ɪˈvæljueɪt/",
+      "example": "The teacher will evaluate the students' projects next week.",
+      "exampleTranslation": "Giáo viên sẽ đánh giá dự án của học sinh vào tuần tới."
+    },
+    {
+      "term": "maintain",
+      "partOfSpeech": "v",
+      "meaning": "duy trì",
+      "ipaUk": "/meɪnˈteɪn/",
+      "ipaUs": "/meɪnˈteɪn/",
+      "example": "It is important to maintain a healthy diet.",
+      "exampleTranslation": "Điều quan trọng là duy trì một chế độ ăn lành mạnh."
+    },
+    {
+      "term": "obtain",
+      "partOfSpeech": "v",
+      "meaning": "đạt được, có được",
+      "ipaUk": "/əbˈteɪn/",
+      "ipaUs": "/əbˈteɪn/",
+      "example": "She obtained a visa to travel abroad.",
+      "exampleTranslation": "Cô ấy đã có được thị thực để đi du lịch nước ngoài."
+    },
+    {
+      "term": "seek",
+      "partOfSpeech": "v",
+      "meaning": "tìm kiếm",
+      "ipaUk": "/siːk/",
+      "ipaUs": "/siːk/",
+      "example": "Many people seek happiness in their lives.",
+      "exampleTranslation": "Nhiều người tìm kiếm hạnh phúc trong cuộc sống."
+    },
+    {
+      "term": "select",
+      "partOfSpeech": "v",
+      "meaning": "chọn, lựa chọn",
+      "ipaUk": "/sɪˈlekt/",
+      "ipaUs": "/sɪˈlekt/",
+      "example": "She was selected for the national team.",
+      "exampleTranslation": "Cô ấy được chọn vào đội tuyển quốc gia."
+    },
+    {
+      "term": "transfer",
+      "partOfSpeech": "v",
+      "meaning": "chuyển, di chuyển",
+      "ipaUk": "/trænsˈfɜː(r)/",
+      "ipaUs": "/trænsˈfɜːr/",
+      "example": "She transferred the files to a new computer.",
+      "exampleTranslation": "Cô ấy đã chuyển các tập tin sang máy tính mới."
+    },
+    {
+      "term": "demonstrate",
+      "partOfSpeech": "v",
+      "meaning": "chứng minh",
+      "ipaUk": "/ˈdemənstreɪt/",
+      "ipaUs": "/ˈdemənstreɪt/",
+      "example": "The experiment demonstrates the law of gravity.",
+      "exampleTranslation": "Thí nghiệm chứng minh định luật hấp dẫn."
+    },
+    {
+      "term": "ensure",
+      "partOfSpeech": "v",
+      "meaning": "đảm bảo",
+      "ipaUk": "/ɪnˈʃʊə(r)/",
+      "ipaUs": "/ɪnˈʃʊr/",
+      "example": "Please ensure that all doors are locked before leaving.",
+      "exampleTranslation": "Vui lòng đảm bảo rằng tất cả các cửa đều được khoá trước khi rời đi."
+    },
+    {
+      "term": "exclude",
+      "partOfSpeech": "v",
+      "meaning": "loại trừ",
+      "ipaUk": "/ɪkˈskluːd/",
+      "ipaUs": "/ɪkˈskluːd/",
+      "example": "The club decided to exclude him from membership.",
+      "exampleTranslation": "Câu lạc bộ đã quyết định không cho anh ấy làm hội viên."
+    },
+    {
+      "term": "justify",
+      "partOfSpeech": "v",
+      "meaning": "biện minh",
+      "ipaUk": "/ˈdʒʌstɪfaɪ/",
+      "ipaUs": "/ˈdʒʌstɪfaɪ/",
+      "example": "How can you justify spending so much money?",
+      "exampleTranslation": "Làm sao bạn có thể biện minh cho việc tiêu nhiều tiền như vậy?"
+    },
+    {
+      "term": "rely",
+      "partOfSpeech": "v",
+      "meaning": "dựa vào",
+      "ipaUk": "/rɪˈlaɪ/",
+      "ipaUs": "/rɪˈlaɪ/",
+      "example": "You can rely on me to keep your secret.",
+      "exampleTranslation": "Bạn có thể dựa vào tôi để giữ bí mật của bạn."
+    },
+    {
+      "term": "specify",
+      "partOfSpeech": "v",
+      "meaning": "chỉ rõ",
+      "ipaUk": "/ˈspesɪfaɪ/",
+      "ipaUs": "/ˈspesɪfaɪ/",
+      "example": "Please specify your dietary requirements on the form.",
+      "exampleTranslation": "Vui lòng chỉ rõ yêu cầu về chế độ ăn uống của bạn trên mẫu đơn."
+    },
+    {
+      "term": "emerge",
+      "partOfSpeech": "v",
+      "meaning": "xuất hiện, nổi lên",
+      "ipaUk": "/ɪˈmɜːdʒ/",
+      "ipaUs": "/ɪˈmɜːrdʒ/",
+      "example": "The sun emerged from behind the clouds.",
+      "exampleTranslation": "Mặt trời ló ra từ sau những đám mây."
+    },
+    {
+      "term": "grant",
+      "partOfSpeech": "v",
+      "meaning": "ban cho",
+      "ipaUk": "/ɡrɑːnt/",
+      "ipaUs": "/ɡrænt/",
+      "example": "The court granted him permission to appeal.",
+      "exampleTranslation": "Toà án đã ban cho anh ấy quyền kháng cáo."
+    },
+    {
+      "term": "occupy",
+      "partOfSpeech": "v",
+      "meaning": "chiếm (chỗ, thời gian)",
+      "ipaUk": "/ˈɒkjupaɪ/",
+      "ipaUs": "/ˈɑːkjupaɪ/",
+      "example": "The bed occupies most of the room.",
+      "exampleTranslation": "Chiếc giường chiếm gần hết căn phòng."
+    },
+    {
+      "term": "resolve",
+      "partOfSpeech": "v",
+      "meaning": "giải quyết",
+      "ipaUk": "/rɪˈzɒlv/",
+      "ipaUs": "/rɪˈzɑːlv/",
+      "example": "We need to resolve this issue before the deadline.",
+      "exampleTranslation": "Chúng ta cần giải quyết vấn đề này trước thời hạn."
+    },
+    {
+      "term": "retain",
+      "partOfSpeech": "v",
+      "meaning": "giữ lại",
+      "ipaUk": "/rɪˈteɪn/",
+      "ipaUs": "/rɪˈteɪn/",
+      "example": "The company aims to retain its best employees.",
+      "exampleTranslation": "Công ty nhằm giữ chân những nhân viên giỏi nhất."
+    },
+    {
+      "term": "adjust",
+      "partOfSpeech": "v",
+      "meaning": "điều chỉnh",
+      "ipaUk": "/əˈdʒʌst/",
+      "ipaUs": "/əˈdʒʌst/",
+      "example": "He adjusted the volume on the TV.",
+      "exampleTranslation": "Anh ấy điều chỉnh âm lượng trên TV."
+    },
+    {
+      "term": "alter",
+      "partOfSpeech": "v",
+      "meaning": "thay đổi",
+      "ipaUk": "/ˈɔːltə(r)/",
+      "ipaUs": "/ˈɔːltər/",
+      "example": "She decided to alter her dress.",
+      "exampleTranslation": "Cô ấy quyết định sửa lại chiếc váy của mình."
+    },
+    {
+      "term": "enable",
+      "partOfSpeech": "v",
+      "meaning": "cho phép, làm cho có thể",
+      "ipaUk": "/ɪˈneɪbl/",
+      "ipaUs": "/ɪˈneɪbl/",
+      "example": "This money will enable me to buy a new computer.",
+      "exampleTranslation": "Số tiền này sẽ cho phép tôi mua một máy tính mới."
+    },
+    {
+      "term": "generate",
+      "partOfSpeech": "v",
+      "meaning": "tạo ra",
+      "ipaUk": "/ˈdʒenəreɪt/",
+      "ipaUs": "/ˈdʒenəreɪt/",
+      "example": "The new policy is expected to generate more jobs.",
+      "exampleTranslation": "Chính sách mới được kỳ vọng sẽ tạo ra nhiều việc làm hơn."
+    },
+    {
+      "term": "modify",
+      "partOfSpeech": "v",
+      "meaning": "sửa đổi",
+      "ipaUk": "/ˈmɒdɪfaɪ/",
+      "ipaUs": "/ˈmɑːdɪfaɪ/",
+      "example": "We need to modify the design to make it safer.",
+      "exampleTranslation": "Chúng ta cần sửa đổi thiết kế để làm cho nó an toàn hơn."
+    },
+    {
+      "term": "pursue",
+      "partOfSpeech": "v",
+      "meaning": "theo đuổi",
+      "ipaUk": "/pəˈsjuː/",
+      "ipaUs": "/pərˈsuː/",
+      "example": "The police pursued the suspect through the streets.",
+      "exampleTranslation": "Cảnh sát đuổi theo nghi phạm qua các con phố."
+    },
+    {
+      "term": "acknowledge",
+      "partOfSpeech": "v",
+      "meaning": "thừa nhận",
+      "ipaUk": "/əkˈnɒlɪdʒ/",
+      "ipaUs": "/əkˈnɑːlɪdʒ/",
+      "example": "She acknowledged that she had made a mistake.",
+      "exampleTranslation": "Cô ấy thừa nhận rằng mình đã phạm sai lầm."
+    },
+    {
+      "term": "display",
+      "partOfSpeech": "v",
+      "meaning": "trưng bày",
+      "ipaUk": "/dɪˈspleɪ/",
+      "ipaUs": "/dɪˈspleɪ/",
+      "example": "The museum displays ancient artefacts in glass cases.",
+      "exampleTranslation": "Bảo tàng trưng bày các hiện vật cổ trong tủ kính."
+    },
+    {
+      "term": "enhance",
+      "partOfSpeech": "v",
+      "meaning": "nâng cao, tăng cường",
+      "ipaUk": "/ɪnˈhɑːns/",
+      "ipaUs": "/ɪnˈhæns/",
+      "example": "This software will enhance your computer's performance.",
+      "exampleTranslation": "Phần mềm này sẽ nâng cao hiệu suất máy tính của bạn."
+    },
+    {
+      "term": "incorporate",
+      "partOfSpeech": "v",
+      "meaning": "hợp nhất, bao gồm",
+      "ipaUk": "/ɪnˈkɔːpəreɪt/",
+      "ipaUs": "/ɪnˈkɔːrpəreɪt/",
+      "example": "We should incorporate your ideas into the plan.",
+      "exampleTranslation": "Chúng ta nên kết hợp ý tưởng của bạn vào kế hoạch."
+    },
+    {
+      "term": "transform",
+      "partOfSpeech": "v",
+      "meaning": "biến đổi",
+      "ipaUk": "/trænsˈfɔːm/",
+      "ipaUs": "/trænsˈfɔːrm/",
+      "example": "The new manager transformed the company.",
+      "exampleTranslation": "Người quản lý mới đã biến đổi công ty."
+    },
+    {
+      "term": "adapt",
+      "partOfSpeech": "v",
+      "meaning": "thích nghi",
+      "ipaUk": "/əˈdæpt/",
+      "ipaUs": "/əˈdæpt/",
+      "example": "She adapted quickly to the new environment.",
+      "exampleTranslation": "Cô ấy thích nghi nhanh với môi trường mới."
+    },
+    {
+      "term": "convert",
+      "partOfSpeech": "v",
+      "meaning": "chuyển đổi",
+      "ipaUk": "/kənˈvɜːt/",
+      "ipaUs": "/kənˈvɜːrt/",
+      "example": "They converted the garage into a gym.",
+      "exampleTranslation": "Họ đã chuyển đổi gara thành phòng tập gym."
+    },
+    {
+      "term": "deny",
+      "partOfSpeech": "v",
+      "meaning": "phủ nhận",
+      "ipaUk": "/dɪˈnaɪ/",
+      "ipaUs": "/dɪˈnaɪ/",
+      "example": "She denied stealing the money.",
+      "exampleTranslation": "Cô ấy phủ nhận việc lấy trộm tiền."
+    },
+    {
+      "term": "eliminate",
+      "partOfSpeech": "v",
+      "meaning": "loại bỏ",
+      "ipaUk": "/ɪˈlɪmɪneɪt/",
+      "ipaUs": "/ɪˈlɪmɪneɪt/",
+      "example": "We need to eliminate errors from the report.",
+      "exampleTranslation": "Chúng ta cần loại bỏ lỗi khỏi báo cáo."
+    },
+    {
+      "term": "equip",
+      "partOfSpeech": "v",
+      "meaning": "trang bị",
+      "ipaUk": "/ɪˈkwɪp/",
+      "ipaUs": "/ɪˈkwɪp/",
+      "example": "We need to equip the lab with modern instruments.",
+      "exampleTranslation": "Chúng tôi cần trang bị cho phòng thí nghiệm những dụng cụ hiện đại."
+    },
+    {
+      "term": "guarantee",
+      "partOfSpeech": "v",
+      "meaning": "đảm bảo",
+      "ipaUk": "/ˌɡærənˈtiː/",
+      "ipaUs": "/ˌɡærənˈtiː/",
+      "example": "We guarantee to deliver your order within three days.",
+      "exampleTranslation": "Chúng tôi đảm bảo giao đơn hàng của bạn trong vòng ba ngày."
+    },
+    {
+      "term": "insert",
+      "partOfSpeech": "v",
+      "meaning": "chèn vào",
+      "ipaUk": "/ɪnˈsɜːt/",
+      "ipaUs": "/ɪnˈsɜːrt/",
+      "example": "Please insert your card into the machine.",
+      "exampleTranslation": "Vui lòng đưa thẻ của bạn vào máy."
+    },
+    {
+      "term": "accompany",
+      "partOfSpeech": "v",
+      "meaning": "đi cùng, hộ tống",
+      "ipaUk": "/əˈkʌmpəni/",
+      "ipaUs": "/əˈkʌmpəni/",
+      "example": "She will accompany me to the doctor.",
+      "exampleTranslation": "Cô ấy sẽ đi cùng tôi đến bác sĩ."
+    },
+    {
+      "term": "reinforce",
+      "partOfSpeech": "v",
+      "meaning": "củng cố",
+      "ipaUk": "/ˌriːɪnˈfɔːs/",
+      "ipaUs": "/ˌriːɪnˈfɔːrs/",
+      "example": "We need to reinforce the bridge with steel beams.",
+      "exampleTranslation": "Chúng ta cần củng cố cây cầu bằng dầm thép."
+    },
+    {
+      "term": "restore",
+      "partOfSpeech": "v",
+      "meaning": "khôi phục",
+      "ipaUk": "/rɪˈstɔː(r)/",
+      "ipaUs": "/rɪˈstɔːr/",
+      "example": "The government hopes to restore confidence in the economy.",
+      "exampleTranslation": "Chính phủ hy vọng khôi phục niềm tin vào nền kinh tế."
+    },
+    {
+      "term": "assure",
+      "partOfSpeech": "v",
+      "meaning": "đảm bảo",
+      "ipaUk": "/əˈʃʊə(r)/",
+      "ipaUs": "/əˈʃʊr/",
+      "example": "I assure you that everything is under control.",
+      "exampleTranslation": "Tôi đảm bảo với bạn rằng mọi thứ đều trong tầm kiểm soát."
+    },
+    {
+      "term": "suspend",
+      "partOfSpeech": "v",
+      "meaning": "treo (lơ lửng)",
+      "ipaUk": "/səˈspend/",
+      "ipaUs": "/səˈspend/",
+      "example": "The lamp was suspended from the ceiling.",
+      "exampleTranslation": "Chiếc đèn được treo lên từ trần nhà."
+    },
+    {
+      "term": "trigger",
+      "partOfSpeech": "v",
+      "meaning": "gây ra, kích hoạt",
+      "ipaUk": "/ˈtrɪɡə(r)/",
+      "ipaUs": "/ˈtrɪɡər/",
+      "example": "The announcement triggered a wave of protests.",
+      "exampleTranslation": "Thông báo đã gây ra một làn sóng phản đối."
+    },
+    {
+      "term": "encounter",
+      "partOfSpeech": "v",
+      "meaning": "gặp phải",
+      "ipaUk": "/ɪnˈkaʊntə(r)/",
+      "ipaUs": "/ɪnˈkaʊntər/",
+      "example": "We encountered many problems during the project.",
+      "exampleTranslation": "Chúng tôi đã gặp phải nhiều vấn đề trong suốt dự án."
+    },
+    {
+      "term": "pose",
+      "partOfSpeech": "v",
+      "meaning": "gây ra, tạo ra",
+      "ipaUk": "/pəʊz/",
+      "ipaUs": "/poʊz/",
+      "example": "Smoking poses a serious health risk.",
+      "exampleTranslation": "Hút thuốc gây ra nguy cơ sức khoẻ nghiêm trọng."
+    },
+    {
+      "term": "undergo",
+      "partOfSpeech": "v",
+      "meaning": "trải qua, chịu đựng",
+      "ipaUk": "/ˌʌndəˈɡəʊ/",
+      "ipaUs": "/ˌʌndərˈɡoʊ/",
+      "example": "She will undergo surgery tomorrow.",
+      "exampleTranslation": "Cô ấy sẽ trải qua phẫu thuật vào ngày mai."
+    },
+    {
+      "term": "accomplish",
+      "partOfSpeech": "v",
+      "meaning": "hoàn thành",
+      "ipaUk": "/əˈkʌmplɪʃ/",
+      "ipaUs": "/əˈkɑːmplɪʃ/",
+      "example": "We need to accomplish this task by Friday.",
+      "exampleTranslation": "Chúng ta cần hoàn thành nhiệm vụ này trước thứ Sáu."
+    },
+    {
+      "term": "approve",
+      "partOfSpeech": "v",
+      "meaning": "phê duyệt",
+      "ipaUk": "/əˈpruːv/",
+      "ipaUs": "/əˈpruːv/",
+      "example": "The board will approve the budget next week.",
+      "exampleTranslation": "Hội đồng sẽ phê duyệt ngân sách vào tuần tới."
+    },
+    {
+      "term": "arise",
+      "partOfSpeech": "v",
+      "meaning": "nảy sinh",
+      "ipaUk": "/əˈraɪz/",
+      "ipaUs": "/əˈraɪz/",
+      "example": "A problem arose during the meeting.",
+      "exampleTranslation": "Một vấn đề đã nảy sinh trong cuộc họp."
+    },
+    {
+      "term": "attempt",
+      "partOfSpeech": "n",
+      "meaning": "sự cố gắng, nỗ lực",
+      "ipaUk": "/əˈtempt/",
+      "ipaUs": "/əˈtempt/",
+      "example": "She made an attempt to solve the puzzle on her own.",
+      "exampleTranslation": "Cô ấy đã cố gắng tự mình giải câu đố."
+    },
+    {
+      "term": "chase",
+      "partOfSpeech": "v",
+      "meaning": "đuổi theo",
+      "ipaUk": "/tʃeɪs/",
+      "ipaUs": "/tʃeɪs/",
+      "example": "The dog chased the cat.",
+      "exampleTranslation": "Con chó đuổi theo con mèo."
+    },
+    {
+      "term": "dig",
+      "partOfSpeech": "v",
+      "meaning": "đào",
+      "ipaUk": "/dɪɡ/",
+      "ipaUs": "/dɪɡ/",
+      "example": "The workers dug a hole for the new tree.",
+      "exampleTranslation": "Các công nhân đào một cái hố để trồng cây mới."
+    },
+    {
+      "term": "dismiss",
+      "partOfSpeech": "v",
+      "meaning": "gạt bỏ, bác bỏ",
+      "ipaUk": "/dɪsˈmɪs/",
+      "ipaUs": "/dɪsˈmɪs/",
+      "example": "She dismissed the idea as impractical.",
+      "exampleTranslation": "Cô ấy gạt bỏ ý tưởng đó vì cho là không thực tế."
+    },
+    {
+      "term": "drag",
+      "partOfSpeech": "v",
+      "meaning": "kéo lê",
+      "ipaUk": "/dræɡ/",
+      "ipaUs": "/dræɡ/",
+      "example": "He dragged the heavy suitcase across the floor.",
+      "exampleTranslation": "Anh ấy kéo lê chiếc va li nặng trên sàn."
+    },
+    {
+      "term": "completion",
+      "partOfSpeech": "n",
+      "meaning": "sự hoàn thành",
+      "ipaUk": "/kəmˈpliːʃn/",
+      "ipaUs": "/kəmˈpliːʃn/",
+      "example": "The project is near completion.",
+      "exampleTranslation": "Dự án sắp hoàn thành."
+    },
+    {
+      "term": "engage",
+      "partOfSpeech": "v",
+      "meaning": "thu hút, lôi cuốn",
+      "ipaUk": "/ɪnˈɡeɪdʒ/",
+      "ipaUs": "/ɪnˈɡeɪdʒ/",
+      "example": "The teacher tried to engage the students with a fun activity.",
+      "exampleTranslation": "Giáo viên cố gắng thu hút học sinh bằng một hoạt động vui nhộn."
+    },
+    {
+      "term": "extend",
+      "partOfSpeech": "v",
+      "meaning": "mở rộng",
+      "ipaUk": "/ɪkˈstend/",
+      "ipaUs": "/ɪkˈstend/",
+      "example": "They plan to extend the road to the next town.",
+      "exampleTranslation": "Họ dự định mở rộng con đường đến thị trấn kế tiếp."
+    },
+    {
+      "term": "float",
+      "partOfSpeech": "v",
+      "meaning": "nổi",
+      "ipaUk": "/fləʊt/",
+      "ipaUs": "/floʊt/",
+      "example": "The boat floats on the water.",
+      "exampleTranslation": "Con thuyền nổi trên mặt nước."
+    },
+    {
+      "term": "gain",
+      "partOfSpeech": "v",
+      "meaning": "đạt được",
+      "ipaUk": "/ɡeɪn/",
+      "ipaUs": "/ɡeɪn/",
+      "example": "She gained valuable experience from her internship.",
+      "exampleTranslation": "Cô ấy đã đạt được kinh nghiệm quý báu từ kỳ thực tập."
+    },
+    {
+      "term": "grab",
+      "partOfSpeech": "v",
+      "meaning": "chộp lấy, nắm lấy",
+      "ipaUk": "/ɡræb/",
+      "ipaUs": "/ɡræb/",
+      "example": "He grabbed my arm to stop me from falling.",
+      "exampleTranslation": "Anh ấy chộp lấy cánh tay tôi để ngăn tôi ngã."
+    },
+    {
+      "term": "handle",
+      "partOfSpeech": "v",
+      "meaning": "xử lý",
+      "ipaUk": "/ˈhændl/",
+      "ipaUs": "/ˈhændl/",
+      "example": "She handled the difficult situation very well.",
+      "exampleTranslation": "Cô ấy xử lý tình huống khó khăn rất tốt."
+    },
+    {
+      "term": "distinguish",
+      "partOfSpeech": "v",
+      "meaning": "phân biệt",
+      "ipaUk": "/dɪˈstɪŋɡwɪʃ/",
+      "ipaUs": "/dɪˈstɪŋɡwɪʃ/",
+      "example": "It is important to distinguish facts from opinions.",
+      "exampleTranslation": "Điều quan trọng là phân biệt sự thật với ý kiến."
+    },
+    {
+      "term": "distract",
+      "partOfSpeech": "v",
+      "meaning": "làm xao lãng",
+      "ipaUk": "/dɪˈstrækt/",
+      "ipaUs": "/dɪˈstrækt/",
+      "example": "The noise outside distracted me from my work.",
+      "exampleTranslation": "Tiếng ồn bên ngoài làm tôi xao lãng công việc."
+    },
+    {
+      "term": "disturb",
+      "partOfSpeech": "v",
+      "meaning": "làm phiền, quấy rầy",
+      "ipaUk": "/dɪˈstɜːb/",
+      "ipaUs": "/dɪˈstɜːrb/",
+      "example": "Please do not disturb the sleeping baby.",
+      "exampleTranslation": "Xin đừng làm phiền em bé đang ngủ."
+    },
+    {
+      "term": "dump",
+      "partOfSpeech": "v",
+      "meaning": "vứt bỏ, đổ đi",
+      "ipaUk": "/dʌmp/",
+      "ipaUs": "/dʌmp/",
+      "example": "He dumped his old sofa on the street.",
+      "exampleTranslation": "Anh ta vứt chiếc ghế sofa cũ ra đường."
+    },
+    {
+      "term": "embrace",
+      "partOfSpeech": "v",
+      "meaning": "ôm",
+      "ipaUk": "/ɪmˈbreɪs/",
+      "ipaUs": "/ɪmˈbreɪs/",
+      "example": "They embraced each other warmly.",
+      "exampleTranslation": "Họ ôm nhau thắm thiết."
+    },
+    {
+      "term": "lean",
+      "partOfSpeech": "v",
+      "meaning": "nghiêng",
+      "ipaUk": "/liːn/",
+      "ipaUs": "/liːn/",
+      "example": "The tower leans to one side.",
+      "exampleTranslation": "Toà tháp nghiêng về một bên."
+    },
+    {
+      "term": "lower",
+      "partOfSpeech": "v",
+      "meaning": "hạ thấp",
+      "ipaUk": "/ˈləʊə(r)/",
+      "ipaUs": "/ˈloʊər/",
+      "example": "The shop has lowered its prices.",
+      "exampleTranslation": "Cửa hàng đã hạ giá."
+    },
+    {
+      "term": "evaluation",
+      "partOfSpeech": "n",
+      "meaning": "sự đánh giá",
+      "ipaUk": "/ɪˌvæljuˈeɪʃn/",
+      "ipaUs": "/ɪˌvæljuˈeɪʃn/",
+      "example": "The annual evaluation helps employees improve their performance.",
+      "exampleTranslation": "Đánh giá hàng năm giúp nhân viên cải thiện hiệu suất làm việc."
+    },
+    {
+      "term": "expansion",
+      "partOfSpeech": "n",
+      "meaning": "sự mở rộng",
+      "ipaUk": "/ɪkˈspænʃn/",
+      "ipaUs": "/ɪkˈspænʃn/",
+      "example": "The expansion of the airport will take two years.",
+      "exampleTranslation": "Việc mở rộng sân bay sẽ mất hai năm."
+    },
+    {
+      "term": "mount",
+      "partOfSpeech": "v",
+      "meaning": "tổ chức, bắt đầu",
+      "ipaUk": "/maʊnt/",
+      "ipaUs": "/maʊnt/",
+      "example": "They mounted an exhibition of modern art.",
+      "exampleTranslation": "Họ đã tổ chức một cuộc triển lãm nghệ thuật hiện đại."
+    },
+    {
+      "term": "fulfil",
+      "partOfSpeech": "v",
+      "meaning": "hoàn thành, thực hiện",
+      "ipaUk": "/fʊlˈfɪl/",
+      "ipaUs": "/fʊlˈfɪl/",
+      "example": "He worked hard to fulfil his dream of becoming a doctor.",
+      "exampleTranslation": "Anh ấy làm việc chăm chỉ để thực hiện ước mơ trở thành bác sĩ."
+    },
+    {
+      "term": "possess",
+      "partOfSpeech": "v",
+      "meaning": "sở hữu, có",
+      "ipaUk": "/pəˈzes/",
+      "ipaUs": "/pəˈzes/",
+      "example": "He possesses a rare collection of stamps.",
+      "exampleTranslation": "Anh ấy sở hữu một bộ sưu tập tem hiếm."
+    },
+    {
+      "term": "preparation",
+      "partOfSpeech": "n",
+      "meaning": "sự chuẩn bị",
+      "ipaUk": "/ˌprepəˈreɪʃn/",
+      "ipaUs": "/ˌprepəˈreɪʃn/",
+      "example": "Good preparation is key to a successful presentation.",
+      "exampleTranslation": "Chuẩn bị tốt là chìa khoá cho một bài thuyết trình thành công."
+    },
+    {
+      "term": "recall",
+      "partOfSpeech": "v",
+      "meaning": "nhớ lại",
+      "ipaUk": "/rɪˈkɔːl/",
+      "ipaUs": "/rɪˈkɔːl/",
+      "example": "I can't recall his name.",
+      "exampleTranslation": "Tôi không nhớ nổi tên anh ấy."
+    },
+    {
+      "term": "rid",
+      "partOfSpeech": "v",
+      "meaning": "loại bỏ",
+      "ipaUk": "/rɪd/",
+      "ipaUs": "/rɪd/",
+      "example": "She wants to rid her house of mice.",
+      "exampleTranslation": "Cô ấy muốn loại bỏ chuột khỏi nhà mình."
+    },
+    {
+      "term": "rub",
+      "partOfSpeech": "v",
+      "meaning": "chà xát",
+      "ipaUk": "/rʌb/",
+      "ipaUs": "/rʌb/",
+      "example": "She rubbed her hands together to warm them.",
+      "exampleTranslation": "Cô ấy chà xát hai tay vào nhau để làm ấm."
+    },
+    {
+      "term": "rush",
+      "partOfSpeech": "v",
+      "meaning": "vội vã",
+      "ipaUk": "/rʌʃ/",
+      "ipaUs": "/rʌʃ/",
+      "example": "She rushed to catch the bus.",
+      "exampleTranslation": "Cô ấy vội vã để bắt xe buýt."
+    },
+    {
+      "term": "settle",
+      "partOfSpeech": "v",
+      "meaning": "giải quyết, dàn xếp",
+      "ipaUk": "/ˈsetl/",
+      "ipaUs": "/ˈsetl/",
+      "example": "They settled the dispute out of court.",
+      "exampleTranslation": "Họ đã giải quyết tranh chấp ngoài toà án."
+    },
+    {
+      "term": "slide",
+      "partOfSpeech": "v",
+      "meaning": "trượt",
+      "ipaUk": "/slaɪd/",
+      "ipaUs": "/slaɪd/",
+      "example": "The children slid down the hill on their sledges.",
+      "exampleTranslation": "Bọn trẻ trượt xuống đồi trên xe trượt tuyết."
+    },
+    {
+      "term": "slip",
+      "partOfSpeech": "v",
+      "meaning": "trượt chân",
+      "ipaUk": "/slɪp/",
+      "ipaUs": "/slɪp/",
+      "example": "Be careful not to slip on the wet floor.",
+      "exampleTranslation": "Cẩn thận kẻo trượt chân trên sàn ướt."
+    },
+    {
+      "term": "split",
+      "partOfSpeech": "v",
+      "meaning": "chia, tách",
+      "ipaUk": "/splɪt/",
+      "ipaUs": "/splɪt/",
+      "example": "She split the cake into four pieces.",
+      "exampleTranslation": "Cô ấy chia chiếc bánh thành bốn phần."
+    },
+    {
+      "term": "stare",
+      "partOfSpeech": "v",
+      "meaning": "nhìn chằm chằm",
+      "ipaUk": "/steə(r)/",
+      "ipaUs": "/ster/",
+      "example": "She stared at the painting for a long time.",
+      "exampleTranslation": "Cô ấy nhìn chằm chằm vào bức tranh một lúc lâu."
+    },
+    {
+      "term": "strike",
+      "partOfSpeech": "v",
+      "meaning": "đánh, đập",
+      "ipaUk": "/straɪk/",
+      "ipaUs": "/straɪk/",
+      "example": "The boxer struck his opponent with a powerful blow.",
+      "exampleTranslation": "Võ sĩ đấm đối thủ bằng một cú đấm mạnh mẽ."
+    },
+    {
+      "term": "surround",
+      "partOfSpeech": "v",
+      "meaning": "bao quanh",
+      "ipaUk": "/səˈraʊnd/",
+      "ipaUs": "/səˈraʊnd/",
+      "example": "Tall trees surround the lake.",
+      "exampleTranslation": "Những cây cao bao quanh hồ."
+    },
+    {
+      "term": "tear",
+      "partOfSpeech": "v",
+      "meaning": "xé rách",
+      "ipaUk": "/teə(r)/",
+      "ipaUs": "/ter/",
+      "example": "He tore the paper in half.",
+      "exampleTranslation": "Anh ấy xé tờ giấy làm đôi."
+    },
+    {
+      "term": "making",
+      "partOfSpeech": "n",
+      "meaning": "sự tạo ra, sự chế tạo",
+      "ipaUk": "/ˈmeɪkɪŋ/",
+      "ipaUs": "/ˈmeɪkɪŋ/",
+      "example": "The making of this film took over two years.",
+      "exampleTranslation": "Việc tạo ra bộ phim này mất hơn hai năm."
+    },
+    {
+      "term": "urge",
+      "partOfSpeech": "v",
+      "meaning": "thúc giục",
+      "ipaUk": "/ɜːdʒ/",
+      "ipaUs": "/ɜːrdʒ/",
+      "example": "I urge you to reconsider your decision.",
+      "exampleTranslation": "Tôi thúc giục bạn xem xét lại quyết định của mình."
+    },
+    {
+      "term": "overcome",
+      "partOfSpeech": "v",
+      "meaning": "vượt qua",
+      "ipaUk": "/ˌəʊvəˈkʌm/",
+      "ipaUs": "/ˌoʊvərˈkʌm/",
+      "example": "She managed to overcome her fear of public speaking.",
+      "exampleTranslation": "Cô ấy đã vượt qua được nỗi sợ nói trước đám đông."
+    },
+    {
+      "term": "prompt",
+      "partOfSpeech": "v",
+      "meaning": "thúc đẩy, gây ra",
+      "ipaUk": "/prɒmpt/",
+      "ipaUs": "/prɑːmpt/",
+      "example": "The news prompted a strong reaction from the public.",
+      "exampleTranslation": "Tin tức đã thúc đẩy một phản ứng mạnh mẽ từ công chúng."
+    },
+    {
+      "term": "ruin",
+      "partOfSpeech": "v",
+      "meaning": "phá huỷ",
+      "ipaUk": "/ˈruːɪn/",
+      "ipaUs": "/ˈruːɪn/",
+      "example": "The rain ruined our picnic.",
+      "exampleTranslation": "Cơn mưa đã phá huỷ buổi dã ngoại của chúng tôi."
+    },
+    {
+      "term": "spill",
+      "partOfSpeech": "v",
+      "meaning": "làm đổ",
+      "ipaUk": "/spɪl/",
+      "ipaUs": "/spɪl/",
+      "example": "Be careful not to spill the milk on the table.",
+      "exampleTranslation": "Hãy cẩn thận đừng làm đổ sữa ra bàn."
+    },
+    {
+      "term": "spoil",
+      "partOfSpeech": "v",
+      "meaning": "làm hỏng",
+      "ipaUk": "/spɔɪl/",
+      "ipaUs": "/spɔɪl/",
+      "example": "The heavy rain spoiled our plans for a picnic.",
+      "exampleTranslation": "Cơn mưa lớn đã làm hỏng kế hoạch dã ngoại của chúng tôi."
+    },
+    {
+      "term": "stimulate",
+      "partOfSpeech": "v",
+      "meaning": "kích thích",
+      "ipaUk": "/ˈstɪmjuleɪt/",
+      "ipaUs": "/ˈstɪmjuleɪt/",
+      "example": "Coffee stimulates the brain.",
+      "exampleTranslation": "Cà phê kích thích não bộ."
+    },
+    {
+      "term": "strengthen",
+      "partOfSpeech": "v",
+      "meaning": "tăng cường",
+      "ipaUk": "/ˈstreŋkθn/",
+      "ipaUs": "/ˈstreŋkθn/",
+      "example": "Exercise can strengthen your muscles.",
+      "exampleTranslation": "Tập thể dục có thể tăng cường cơ bắp của bạn."
+    },
+    {
+      "term": "tackle",
+      "partOfSpeech": "v",
+      "meaning": "giải quyết",
+      "ipaUk": "/ˈtækl/",
+      "ipaUs": "/ˈtækl/",
+      "example": "We need to tackle the problem immediately.",
+      "exampleTranslation": "Chúng ta cần giải quyết vấn đề ngay lập tức."
+    },
+    {
+      "term": "trap",
+      "partOfSpeech": "n",
+      "meaning": "cái bẫy",
+      "ipaUk": "/træp/",
+      "ipaUs": "/træp/",
+      "example": "The hunter set a trap to catch rabbits.",
+      "exampleTranslation": "Người thợ săn đặt một cái bẫy để bắt thỏ."
+    },
+    {
+      "term": "unfold",
+      "partOfSpeech": "v",
+      "meaning": "mở ra",
+      "ipaUk": "/ʌnˈfəʊld/",
+      "ipaUs": "/ʌnˈfoʊld/",
+      "example": "She unfolded the map to find the route.",
+      "exampleTranslation": "Cô ấy mở tấm bản đồ ra để tìm đường."
+    },
+    {
+      "term": "miss the boat",
+      "partOfSpeech": "phrase",
+      "meaning": "lỡ cơ hội",
+      "ipaUk": "/mɪs ðə bəʊt/",
+      "ipaUs": "/mɪs ðə boʊt/",
+      "example": "If you don't apply now, you'll miss the boat.",
+      "exampleTranslation": "Nếu bạn không nộp đơn ngay bây giờ, bạn sẽ lỡ cơ hội."
+    }
+  ]
+}

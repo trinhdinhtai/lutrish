@@ -1,0 +1,98 @@
+{
+  "slug": "ielts-b2-ngu-phap",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "ngu-phap",
+  "words": [
+    {
+      "term": "whereas",
+      "partOfSpeech": "conj",
+      "meaning": "trong khi đó",
+      "ipaUk": "/ˌweərˈæz/",
+      "ipaUs": "/ˌwerˈæz/",
+      "example": "He likes coffee, whereas she prefers tea.",
+      "exampleTranslation": "Anh ấy thích cà phê, trong khi đó cô ấy thích trà hơn."
+    },
+    {
+      "term": "via",
+      "partOfSpeech": "prep",
+      "meaning": "qua, theo đường",
+      "ipaUk": "/ˈvaɪə/",
+      "ipaUs": "/ˈvaɪə/",
+      "example": "We flew to London via Dubai.",
+      "exampleTranslation": "Chúng tôi bay đến London qua Dubai."
+    },
+    {
+      "term": "alongside",
+      "partOfSpeech": "prep",
+      "meaning": "bên cạnh",
+      "ipaUk": "/əˌlɒŋˈsaɪd/",
+      "ipaUs": "/əˌlɔːŋˈsaɪd/",
+      "example": "The boat docked alongside the pier.",
+      "exampleTranslation": "Con thuyền cập bến bên cạnh cầu tàu."
+    },
+    {
+      "term": "beyond",
+      "partOfSpeech": "prep",
+      "meaning": "bên kia, vượt quá",
+      "ipaUk": "/bɪˈjɒnd/",
+      "ipaUs": "/bɪˈjɑːnd/",
+      "example": "The village lies beyond the mountains.",
+      "exampleTranslation": "Ngôi làng nằm bên kia những ngọn núi."
+    },
+    {
+      "term": "beside",
+      "partOfSpeech": "prep",
+      "meaning": "bên cạnh",
+      "ipaUk": "/bɪˈsaɪd/",
+      "ipaUs": "/bɪˈsaɪd/",
+      "example": "She sat beside her friend during the film.",
+      "exampleTranslation": "Cô ấy ngồi bên cạnh bạn mình trong suốt bộ phim."
+    },
+    {
+      "term": "besides",
+      "partOfSpeech": "prep",
+      "meaning": "ngoài … ra",
+      "ipaUk": "/bɪˈsaɪdz/",
+      "ipaUs": "/bɪˈsaɪdz/",
+      "example": "Besides English, she speaks French fluently.",
+      "exampleTranslation": "Ngoài tiếng Anh, cô ấy còn nói tiếng Pháp trôi chảy."
+    },
+    {
+      "term": "wherever",
+      "partOfSpeech": "conj",
+      "meaning": "bất cứ nơi đâu",
+      "ipaUk": "/weərˈevə(r)/",
+      "ipaUs": "/werˈevər/",
+      "example": "You can sit wherever you like.",
+      "exampleTranslation": "Bạn có thể ngồi bất cứ nơi đâu bạn thích."
+    },
+    {
+      "term": "whom",
+      "partOfSpeech": "pron",
+      "meaning": "người mà",
+      "ipaUk": "/huːm/",
+      "ipaUs": "/huːm/",
+      "example": "The man whom you met is my uncle.",
+      "exampleTranslation": "Người đàn ông mà bạn gặp là chú tôi."
+    },
+    {
+      "term": "trillion",
+      "partOfSpeech": "num",
+      "meaning": "nghìn tỷ",
+      "ipaUk": "/ˈtrɪljən/",
+      "ipaUs": "/ˈtrɪljən/",
+      "example": "The national debt is over a trillion pounds.",
+      "exampleTranslation": "Nợ quốc gia đã vượt quá một nghìn tỷ bảng."
+    },
+    {
+      "term": "whoever",
+      "partOfSpeech": "pron",
+      "meaning": "bất cứ ai",
+      "ipaUk": "/huːˈevə(r)/",
+      "ipaUs": "/huːˈevər/",
+      "example": "Whoever wants to join is welcome.",
+      "exampleTranslation": "Bất cứ ai muốn tham gia đều được chào đón."
+    }
+  ]
+}

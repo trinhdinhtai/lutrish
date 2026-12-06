@@ -1,0 +1,386 @@
+{
+  "slug": "ielts-b2-nha-cua",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "nha-cua",
+  "words": [
+    {
+      "term": "domestic",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) gia đình, việc nhà",
+      "ipaUk": "/dəˈmestɪk/",
+      "ipaUs": "/dəˈmestɪk/",
+      "example": "She enjoys domestic activities like cooking and gardening.",
+      "exampleTranslation": "Cô ấy thích các hoạt động gia đình như nấu ăn và làm vườn."
+    },
+    {
+      "term": "accommodate",
+      "partOfSpeech": "v",
+      "meaning": "cung cấp chỗ ở",
+      "ipaUk": "/əˈkɒmədeɪt/",
+      "ipaUs": "/əˈkɑːmədeɪt/",
+      "example": "The hotel can accommodate up to 200 guests.",
+      "exampleTranslation": "Khách sạn có thể cung cấp chỗ ở cho tối đa 200 khách."
+    },
+    {
+      "term": "panel",
+      "partOfSpeech": "n",
+      "meaning": "tấm, bảng",
+      "ipaUk": "/ˈpænl/",
+      "ipaUs": "/ˈpænl/",
+      "example": "The wall is made of wooden panels.",
+      "exampleTranslation": "Bức tường được làm bằng các tấm gỗ."
+    },
+    {
+      "term": "adopt",
+      "partOfSpeech": "v",
+      "meaning": "nhận nuôi",
+      "ipaUk": "/əˈdɒpt/",
+      "ipaUs": "/əˈdɑːpt/",
+      "example": "They decided to adopt a child from the orphanage.",
+      "exampleTranslation": "Họ quyết định nhận nuôi một đứa trẻ từ trại trẻ mồ côi."
+    },
+    {
+      "term": "badge",
+      "partOfSpeech": "n",
+      "meaning": "huy hiệu",
+      "ipaUk": "/bædʒ/",
+      "ipaUs": "/bædʒ/",
+      "example": "He wore a badge with his name on it.",
+      "exampleTranslation": "Anh ấy đeo một huy hiệu có tên mình trên đó."
+    },
+    {
+      "term": "basement",
+      "partOfSpeech": "n",
+      "meaning": "tầng hầm",
+      "ipaUk": "/ˈbeɪsmənt/",
+      "ipaUs": "/ˈbeɪsmənt/",
+      "example": "They store old furniture in the basement.",
+      "exampleTranslation": "Họ cất đồ đạc cũ ở tầng hầm."
+    },
+    {
+      "term": "basket",
+      "partOfSpeech": "n",
+      "meaning": "cái rổ",
+      "ipaUk": "/ˈbɑːskɪt/",
+      "ipaUs": "/ˈbæskɪt/",
+      "example": "She put the apples in a basket.",
+      "exampleTranslation": "Cô ấy để những quả táo vào một cái rổ."
+    },
+    {
+      "term": "blanket",
+      "partOfSpeech": "n",
+      "meaning": "chăn",
+      "ipaUk": "/ˈblæŋkɪt/",
+      "ipaUs": "/ˈblæŋkɪt/",
+      "example": "I need a blanket because it's cold.",
+      "exampleTranslation": "Tôi cần một cái chăn vì trời lạnh."
+    },
+    {
+      "term": "candle",
+      "partOfSpeech": "n",
+      "meaning": "nến",
+      "ipaUk": "/ˈkændl/",
+      "ipaUs": "/ˈkændl/",
+      "example": "She lit a candle during the power outage.",
+      "exampleTranslation": "Cô ấy thắp một ngọn nến trong lúc mất điện."
+    },
+    {
+      "term": "casual",
+      "partOfSpeech": "adj",
+      "meaning": "bình thường, không trang trọng",
+      "ipaUk": "/ˈkæʒuəl/",
+      "ipaUs": "/ˈkæʒuəl/",
+      "example": "We had a casual dinner at home.",
+      "exampleTranslation": "Chúng tôi có bữa tối bình thường ở nhà."
+    },
+    {
+      "term": "decoration",
+      "partOfSpeech": "n",
+      "meaning": "đồ trang trí",
+      "ipaUk": "/ˌdekəˈreɪʃn/",
+      "ipaUs": "/ˌdekəˈreɪʃn/",
+      "example": "We put up Christmas decorations.",
+      "exampleTranslation": "Chúng tôi treo đồ trang trí Giáng sinh."
+    },
+    {
+      "term": "convenience",
+      "partOfSpeech": "n",
+      "meaning": "sự tiện lợi",
+      "ipaUk": "/kənˈviːniəns/",
+      "ipaUs": "/kənˈviːniəns/",
+      "example": "The convenience of online shopping is undeniable.",
+      "exampleTranslation": "Sự tiện lợi của mua sắm trực tuyến là không thể phủ nhận."
+    },
+    {
+      "term": "corridor",
+      "partOfSpeech": "n",
+      "meaning": "hành lang",
+      "ipaUk": "/ˈkɒrɪdɔː(r)/",
+      "ipaUs": "/ˈkɔːrɪdɔːr/",
+      "example": "The students walked quietly down the corridor.",
+      "exampleTranslation": "Các học sinh đi bộ yên lặng dọc hành lang."
+    },
+    {
+      "term": "counter",
+      "partOfSpeech": "n",
+      "meaning": "quầy",
+      "ipaUk": "/ˈkaʊntə(r)/",
+      "ipaUs": "/ˈkaʊntər/",
+      "example": "I asked at the counter for help.",
+      "exampleTranslation": "Tôi hỏi ở quầy để được giúp đỡ."
+    },
+    {
+      "term": "folding",
+      "partOfSpeech": "adj",
+      "meaning": "có thể gấp được",
+      "ipaUk": "/ˈfəʊldɪŋ/",
+      "ipaUs": "/ˈfoʊldɪŋ/",
+      "example": "I bought a folding chair for the picnic.",
+      "exampleTranslation": "Tôi đã mua một chiếc ghế gấp cho buổi dã ngoại."
+    },
+    {
+      "term": "household",
+      "partOfSpeech": "n",
+      "meaning": "hộ gia đình",
+      "ipaUk": "/ˈhaʊshəʊld/",
+      "ipaUs": "/ˈhaʊshoʊld/",
+      "example": "The household consists of four people.",
+      "exampleTranslation": "Hộ gia đình bao gồm bốn người."
+    },
+    {
+      "term": "housing",
+      "partOfSpeech": "n",
+      "meaning": "nhà ở",
+      "ipaUk": "/ˈhaʊzɪŋ/",
+      "ipaUs": "/ˈhaʊzɪŋ/",
+      "example": "The government is working to provide affordable housing.",
+      "exampleTranslation": "Chính phủ đang nỗ lực cung cấp nhà ở giá rẻ."
+    },
+    {
+      "term": "divorce",
+      "partOfSpeech": "n",
+      "meaning": "ly hôn",
+      "ipaUk": "/dɪˈvɔːs/",
+      "ipaUs": "/dɪˈvɔːrs/",
+      "example": "Their divorce was finalised last year.",
+      "exampleTranslation": "Cuộc ly hôn của họ được hoàn tất vào năm ngoái."
+    },
+    {
+      "term": "envelope",
+      "partOfSpeech": "n",
+      "meaning": "phong bì",
+      "ipaUk": "/ˈenvələʊp/",
+      "ipaUs": "/ˈenvəloʊp/",
+      "example": "She put the letter in an envelope and sealed it.",
+      "exampleTranslation": "Cô ấy bỏ lá thư vào phong bì và dán kín lại."
+    },
+    {
+      "term": "matching",
+      "partOfSpeech": "adj",
+      "meaning": "đồng bộ, hợp nhau (màu, kiểu)",
+      "ipaUk": "/ˈmætʃɪŋ/",
+      "ipaUs": "/ˈmætʃɪŋ/",
+      "example": "She wore a matching hat and scarf.",
+      "exampleTranslation": "Cô ấy đội mũ và quàng khăn đồng bộ với nhau."
+    },
+    {
+      "term": "fabric",
+      "partOfSpeech": "n",
+      "meaning": "vải",
+      "ipaUk": "/ˈfæbrɪk/",
+      "ipaUs": "/ˈfæbrɪk/",
+      "example": "She bought some fabric to make a dress.",
+      "exampleTranslation": "Cô ấy mua ít vải để may váy."
+    },
+    {
+      "term": "neat",
+      "partOfSpeech": "adj",
+      "meaning": "gọn gàng, sạch sẽ",
+      "ipaUk": "/niːt/",
+      "ipaUs": "/niːt/",
+      "example": "Her room is always neat.",
+      "exampleTranslation": "Phòng của cô ấy luôn gọn gàng."
+    },
+    {
+      "term": "passage",
+      "partOfSpeech": "n",
+      "meaning": "hành lang, lối đi",
+      "ipaUk": "/ˈpæsɪdʒ/",
+      "ipaUs": "/ˈpæsɪdʒ/",
+      "example": "There is a secret passage behind the bookshelf.",
+      "exampleTranslation": "Có một lối đi bí mật phía sau giá sách."
+    },
+    {
+      "term": "silk",
+      "partOfSpeech": "n",
+      "meaning": "lụa",
+      "ipaUk": "/sɪlk/",
+      "ipaUs": "/sɪlk/",
+      "example": "She wore a beautiful dress made of silk.",
+      "exampleTranslation": "Cô ấy mặc một chiếc váy đẹp làm bằng lụa."
+    },
+    {
+      "term": "kit",
+      "partOfSpeech": "n",
+      "meaning": "bộ dụng cụ",
+      "ipaUk": "/kɪt/",
+      "ipaUs": "/kɪt/",
+      "example": "I need a first-aid kit for the trip.",
+      "exampleTranslation": "Tôi cần một bộ dụng cụ sơ cứu cho chuyến đi."
+    },
+    {
+      "term": "ladder",
+      "partOfSpeech": "n",
+      "meaning": "cái thang",
+      "ipaUk": "/ˈlædə(r)/",
+      "ipaUs": "/ˈlædər/",
+      "example": "He climbed the ladder to fix the roof.",
+      "exampleTranslation": "Anh ấy trèo thang để sửa mái nhà."
+    },
+    {
+      "term": "lighting",
+      "partOfSpeech": "n",
+      "meaning": "hệ thống đèn",
+      "ipaUk": "/ˈlaɪtɪŋ/",
+      "ipaUs": "/ˈlaɪtɪŋ/",
+      "example": "The lighting in the room was too dim.",
+      "exampleTranslation": "Hệ thống đèn trong phòng quá mờ."
+    },
+    {
+      "term": "sweep",
+      "partOfSpeech": "v",
+      "meaning": "quét",
+      "ipaUk": "/swiːp/",
+      "ipaUs": "/swiːp/",
+      "example": "She sweeps the floor every morning.",
+      "exampleTranslation": "Cô ấy quét sàn nhà mỗi sáng."
+    },
+    {
+      "term": "tank",
+      "partOfSpeech": "n",
+      "meaning": "bể chứa",
+      "ipaUk": "/tæŋk/",
+      "ipaUs": "/tæŋk/",
+      "example": "The water tank is full.",
+      "exampleTranslation": "Bể nước đã đầy."
+    },
+    {
+      "term": "make-up",
+      "partOfSpeech": "n",
+      "meaning": "đồ trang điểm",
+      "ipaUk": "/ˈmeɪk ʌp/",
+      "ipaUs": "/ˈmeɪk ʌp/",
+      "example": "She put on some make-up before the party.",
+      "exampleTranslation": "Cô ấy trang điểm một chút trước bữa tiệc."
+    },
+    {
+      "term": "wrap",
+      "partOfSpeech": "v",
+      "meaning": "gói, bọc",
+      "ipaUk": "/ræp/",
+      "ipaUs": "/ræp/",
+      "example": "Please wrap the gift before the party.",
+      "exampleTranslation": "Làm ơn gói món quà trước bữa tiệc."
+    },
+    {
+      "term": "outfit",
+      "partOfSpeech": "n",
+      "meaning": "bộ trang phục",
+      "ipaUk": "/ˈaʊtfɪt/",
+      "ipaUs": "/ˈaʊtfɪt/",
+      "example": "She wore a stylish outfit to the party.",
+      "exampleTranslation": "Cô ấy mặc một bộ trang phục sành điệu đến bữa tiệc."
+    },
+    {
+      "term": "packet",
+      "partOfSpeech": "n",
+      "meaning": "gói nhỏ",
+      "ipaUk": "/ˈpækɪt/",
+      "ipaUs": "/ˈpækɪt/",
+      "example": "She bought a packet of biscuits.",
+      "exampleTranslation": "Cô ấy mua một gói bánh quy nhỏ."
+    },
+    {
+      "term": "sibling",
+      "partOfSpeech": "n",
+      "meaning": "anh chị em ruột",
+      "ipaUk": "/ˈsɪblɪŋ/",
+      "ipaUs": "/ˈsɪblɪŋ/",
+      "example": "I have two siblings: a brother and a sister.",
+      "exampleTranslation": "Tôi có hai anh chị em ruột: một anh trai và một chị gái."
+    },
+    {
+      "term": "stall",
+      "partOfSpeech": "n",
+      "meaning": "quầy hàng, gian hàng",
+      "ipaUk": "/stɔːl/",
+      "ipaUs": "/stɔːl/",
+      "example": "She bought fruit from a market stall.",
+      "exampleTranslation": "Cô ấy mua trái cây từ một quầy hàng ở chợ."
+    },
+    {
+      "term": "tag",
+      "partOfSpeech": "n",
+      "meaning": "nhãn",
+      "ipaUk": "/tæɡ/",
+      "ipaUs": "/tæɡ/",
+      "example": "The price tag is still on the shirt.",
+      "exampleTranslation": "Nhãn giá vẫn còn trên áo."
+    },
+    {
+      "term": "tissue",
+      "partOfSpeech": "n",
+      "meaning": "khăn giấy",
+      "ipaUk": "/ˈtɪʃuː/",
+      "ipaUs": "/ˈtɪʃuː/",
+      "example": "She wiped her tears with a tissue.",
+      "exampleTranslation": "Cô ấy lau nước mắt bằng khăn giấy."
+    },
+    {
+      "term": "a roof overhead",
+      "partOfSpeech": "phrase",
+      "meaning": "một nơi an toàn để ở",
+      "ipaUk": "/ə ruːf ˌəʊvəˈhed/",
+      "ipaUs": "/ə ruːf ˌoʊvərˈhed/",
+      "example": "Everyone deserves a secure roof overhead.",
+      "exampleTranslation": "Ai cũng xứng đáng có một mái nhà an toàn."
+    },
+    {
+      "term": "building insulation",
+      "partOfSpeech": "phrase",
+      "meaning": "cách nhiệt công trình",
+      "ipaUk": "/ˈbɪldɪŋ ˌɪnsjuˈleɪʃn/",
+      "ipaUs": "/ˈbɪldɪŋ ˌɪnsəˈleɪʃn/",
+      "example": "Better building insulation halved the family's heating bill.",
+      "exampleTranslation": "Cách nhiệt công trình tốt hơn đã giảm một nửa hoá đơn sưởi của gia đình."
+    },
+    {
+      "term": "energy-efficient home",
+      "partOfSpeech": "phrase",
+      "meaning": "nhà ở tiết kiệm năng lượng",
+      "ipaUk": "/ˈenədʒi ɪˈfɪʃnt həʊm/",
+      "ipaUs": "/ˈenərdʒi ɪˈfɪʃnt hoʊm/",
+      "example": "Grants helped tenants move into energy-efficient homes.",
+      "exampleTranslation": "Các khoản trợ cấp đã giúp người thuê chuyển vào những ngôi nhà tiết kiệm năng lượng."
+    },
+    {
+      "term": "housing maintenance",
+      "partOfSpeech": "phrase",
+      "meaning": "bảo trì nhà ở",
+      "ipaUk": "/ˈhaʊzɪŋ ˈmeɪntənəns/",
+      "ipaUs": "/ˈhaʊzɪŋ ˈmeɪntənəns/",
+      "example": "Neglected housing maintenance left tenants with damp walls.",
+      "exampleTranslation": "Việc bảo trì nhà ở bị bỏ bê khiến người thuê phải sống với những bức tường ẩm mốc."
+    },
+    {
+      "term": "tenant rights",
+      "partOfSpeech": "phrase",
+      "meaning": "quyền của người thuê nhà",
+      "ipaUk": "/ˈtenənt raɪts/",
+      "ipaUs": "/ˈtenənt raɪts/",
+      "example": "A leaflet explained tenant rights after the rent rise.",
+      "exampleTranslation": "Một tờ rơi đã giải thích quyền của người thuê nhà sau khi tiền thuê tăng."
+    }
+  ]
+}

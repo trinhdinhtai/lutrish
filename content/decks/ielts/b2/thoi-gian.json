@@ -1,0 +1,854 @@
+{
+  "slug": "ielts-b2-thoi-gian",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "thoi-gian",
+  "words": [
+    {
+      "term": "estimate",
+      "partOfSpeech": "n",
+      "meaning": "ước tính",
+      "ipaUk": "/ˈestɪmət/",
+      "ipaUs": "/ˈestɪmət/",
+      "example": "Can you give me an estimate of the repair costs?",
+      "exampleTranslation": "Bạn có thể cho tôi một ước tính về chi phí sửa chữa không?"
+    },
+    {
+      "term": "considerable",
+      "partOfSpeech": "adj",
+      "meaning": "đáng kể, lớn lao",
+      "ipaUk": "/kənˈsɪdərəbl/",
+      "ipaUs": "/kənˈsɪdərəbl/",
+      "example": "She has made considerable progress in her studies.",
+      "exampleTranslation": "Cô ấy đã có tiến bộ đáng kể trong học tập."
+    },
+    {
+      "term": "initial",
+      "partOfSpeech": "adj",
+      "meaning": "ban đầu",
+      "ipaUk": "/ɪˈnɪʃl/",
+      "ipaUs": "/ɪˈnɪʃl/",
+      "example": "My initial reaction was surprise.",
+      "exampleTranslation": "Phản ứng ban đầu của tôi là ngạc nhiên."
+    },
+    {
+      "term": "proportion",
+      "partOfSpeech": "n",
+      "meaning": "tỷ lệ, phần",
+      "ipaUk": "/prəˈpɔːʃn/",
+      "ipaUs": "/prəˈpɔːrʃn/",
+      "example": "A large proportion of the students passed the exam.",
+      "exampleTranslation": "Một tỷ lệ lớn học sinh đã vượt qua kỳ thi."
+    },
+    {
+      "term": "sequence",
+      "partOfSpeech": "n",
+      "meaning": "chuỗi, trình tự",
+      "ipaUk": "/ˈsiːkwəns/",
+      "ipaUs": "/ˈsiːkwəns/",
+      "example": "The sequence of events was confusing.",
+      "exampleTranslation": "Trình tự các sự kiện thật khó hiểu."
+    },
+    {
+      "term": "volume",
+      "partOfSpeech": "n",
+      "meaning": "thể tích",
+      "ipaUk": "/ˈvɒljuːm/",
+      "ipaUs": "/ˈvɑːljəm/",
+      "example": "The volume of the box is one cubic metre.",
+      "exampleTranslation": "Thể tích của cái hộp là một mét khối."
+    },
+    {
+      "term": "annual",
+      "partOfSpeech": "adj",
+      "meaning": "hàng năm",
+      "ipaUk": "/ˈænjuəl/",
+      "ipaUs": "/ˈænjuəl/",
+      "example": "The annual festival attracts thousands of visitors.",
+      "exampleTranslation": "Lễ hội hàng năm thu hút hàng ngàn du khách."
+    },
+    {
+      "term": "parallel",
+      "partOfSpeech": "adj",
+      "meaning": "song song",
+      "ipaUk": "/ˈpærəlel/",
+      "ipaUs": "/ˈpærəlel/",
+      "example": "The two lines are parallel.",
+      "exampleTranslation": "Hai đường thẳng đó song song."
+    },
+    {
+      "term": "phase",
+      "partOfSpeech": "n",
+      "meaning": "giai đoạn",
+      "ipaUk": "/feɪz/",
+      "ipaUs": "/feɪz/",
+      "example": "The project is in its final phase.",
+      "exampleTranslation": "Dự án đang ở giai đoạn cuối cùng."
+    },
+    {
+      "term": "prior",
+      "partOfSpeech": "adj",
+      "meaning": "trước đó",
+      "ipaUk": "/ˈpraɪə(r)/",
+      "ipaUs": "/ˈpraɪər/",
+      "example": "Please submit the form prior to the meeting.",
+      "exampleTranslation": "Vui lòng nộp mẫu đơn trước cuộc họp."
+    },
+    {
+      "term": "subsequent",
+      "partOfSpeech": "adj",
+      "meaning": "tiếp theo, sau đó",
+      "ipaUk": "/ˈsʌbsɪkwənt/",
+      "ipaUs": "/ˈsʌbsɪkwənt/",
+      "example": "The subsequent chapters are more interesting.",
+      "exampleTranslation": "Các chương tiếp theo thú vị hơn."
+    },
+    {
+      "term": "capacity",
+      "partOfSpeech": "n",
+      "meaning": "sức chứa",
+      "ipaUk": "/kəˈpæsəti/",
+      "ipaUs": "/kəˈpæsəti/",
+      "example": "The stadium has a capacity of 50,000 spectators.",
+      "exampleTranslation": "Sân vận động có sức chứa 50.000 khán giả."
+    },
+    {
+      "term": "brief",
+      "partOfSpeech": "adj",
+      "meaning": "ngắn gọn",
+      "ipaUk": "/briːf/",
+      "ipaUs": "/briːf/",
+      "example": "The meeting was brief and to the point.",
+      "exampleTranslation": "Cuộc họp ngắn gọn và đi thẳng vào vấn đề."
+    },
+    {
+      "term": "interval",
+      "partOfSpeech": "n",
+      "meaning": "khoảng thời gian nghỉ",
+      "ipaUk": "/ˈɪntəvl/",
+      "ipaUs": "/ˈɪntərvl/",
+      "example": "There will be a short interval between the two acts.",
+      "exampleTranslation": "Sẽ có một khoảng nghỉ ngắn giữa hai màn."
+    },
+    {
+      "term": "minimum",
+      "partOfSpeech": "n",
+      "meaning": "tối thiểu",
+      "ipaUk": "/ˈmɪnɪməm/",
+      "ipaUs": "/ˈmɪnɪməm/",
+      "example": "The minimum age to vote is 18.",
+      "exampleTranslation": "Độ tuổi tối thiểu để bầu cử là 18."
+    },
+    {
+      "term": "precede",
+      "partOfSpeech": "v",
+      "meaning": "đi trước, xảy ra trước",
+      "ipaUk": "/prɪˈsiːd/",
+      "ipaUs": "/prɪˈsiːd/",
+      "example": "The introduction precedes the main text.",
+      "exampleTranslation": "Phần giới thiệu đi trước văn bản chính."
+    },
+    {
+      "term": "contemporary",
+      "partOfSpeech": "adj",
+      "meaning": "đương đại, hiện đại",
+      "ipaUk": "/kənˈtemprəri/",
+      "ipaUs": "/kənˈtempəreri/",
+      "example": "She enjoys contemporary art exhibitions.",
+      "exampleTranslation": "Cô ấy thích các triển lãm nghệ thuật đương đại."
+    },
+    {
+      "term": "duration",
+      "partOfSpeech": "n",
+      "meaning": "khoảng thời gian",
+      "ipaUk": "/djuˈreɪʃn/",
+      "ipaUs": "/duˈreɪʃn/",
+      "example": "The duration of the flight was approximately three hours.",
+      "exampleTranslation": "Khoảng thời gian của chuyến bay là khoảng ba tiếng."
+    },
+    {
+      "term": "portion",
+      "partOfSpeech": "n",
+      "meaning": "phần",
+      "ipaUk": "/ˈpɔːʃn/",
+      "ipaUs": "/ˈpɔːrʃn/",
+      "example": "He ate a large portion of cake.",
+      "exampleTranslation": "Anh ấy đã ăn một phần bánh lớn."
+    },
+    {
+      "term": "temporary",
+      "partOfSpeech": "adj",
+      "meaning": "tạm thời",
+      "ipaUk": "/ˈtemprəri/",
+      "ipaUs": "/ˈtempəreri/",
+      "example": "She found a temporary job for the summer.",
+      "exampleTranslation": "Cô ấy tìm được một công việc tạm thời cho mùa hè."
+    },
+    {
+      "term": "ongoing",
+      "partOfSpeech": "adj",
+      "meaning": "đang diễn ra",
+      "ipaUk": "/ˈɒnɡəʊɪŋ/",
+      "ipaUs": "/ˈɑːnɡoʊɪŋ/",
+      "example": "The project is ongoing.",
+      "exampleTranslation": "Dự án đang diễn ra."
+    },
+    {
+      "term": "afterwards",
+      "partOfSpeech": "adv",
+      "meaning": "sau đó",
+      "ipaUk": "/ˈɑːftəwədz/",
+      "ipaUs": "/ˈæftərwərdz/",
+      "example": "We had dinner and afterwards watched a film.",
+      "exampleTranslation": "Chúng tôi ăn tối và sau đó xem một bộ phim."
+    },
+    {
+      "term": "angle",
+      "partOfSpeech": "n",
+      "meaning": "góc",
+      "ipaUk": "/ˈæŋɡl/",
+      "ipaUs": "/ˈæŋɡl/",
+      "example": "The angle of the roof is very steep.",
+      "exampleTranslation": "Góc của mái nhà rất dốc."
+    },
+    {
+      "term": "anniversary",
+      "partOfSpeech": "n",
+      "meaning": "ngày kỷ niệm",
+      "ipaUk": "/ˌænɪˈvɜːsəri/",
+      "ipaUs": "/ˌænɪˈvɜːrsəri/",
+      "example": "They celebrated their 10th wedding anniversary.",
+      "exampleTranslation": "Họ kỷ niệm 10 năm ngày cưới."
+    },
+    {
+      "term": "annually",
+      "partOfSpeech": "adv",
+      "meaning": "hàng năm",
+      "ipaUk": "/ˈænjuəli/",
+      "ipaUs": "/ˈænjuəli/",
+      "example": "The event is held annually in the spring.",
+      "exampleTranslation": "Sự kiện được tổ chức hàng năm vào mùa xuân."
+    },
+    {
+      "term": "aside",
+      "partOfSpeech": "adv",
+      "meaning": "sang một bên",
+      "ipaUk": "/əˈsaɪd/",
+      "ipaUs": "/əˈsaɪd/",
+      "example": "He stepped aside to let her pass.",
+      "exampleTranslation": "Anh ấy bước sang một bên để cô ấy đi qua."
+    },
+    {
+      "term": "broad",
+      "partOfSpeech": "adj",
+      "meaning": "rộng",
+      "ipaUk": "/brɔːd/",
+      "ipaUs": "/brɔːd/",
+      "example": "The river is very broad here.",
+      "exampleTranslation": "Con sông ở đây rất rộng."
+    },
+    {
+      "term": "bunch",
+      "partOfSpeech": "n",
+      "meaning": "bó, chùm",
+      "ipaUk": "/bʌntʃ/",
+      "ipaUs": "/bʌntʃ/",
+      "example": "She bought a bunch of bananas.",
+      "exampleTranslation": "Cô ấy mua một nải chuối."
+    },
+    {
+      "term": "calculate",
+      "partOfSpeech": "v",
+      "meaning": "tính toán",
+      "ipaUk": "/ˈkælkjuleɪt/",
+      "ipaUs": "/ˈkælkjuleɪt/",
+      "example": "He calculated the total cost of the trip.",
+      "exampleTranslation": "Anh ấy đã tính toán tổng chi phí cho chuyến đi."
+    },
+    {
+      "term": "briefly",
+      "partOfSpeech": "adv",
+      "meaning": "trong thời gian ngắn",
+      "ipaUk": "/ˈbriːfli/",
+      "ipaUs": "/ˈbriːfli/",
+      "example": "She stopped briefly to tie her shoe.",
+      "exampleTranslation": "Cô ấy dừng lại một lát để buộc dây giày."
+    },
+    {
+      "term": "curve",
+      "partOfSpeech": "n",
+      "meaning": "đường cong",
+      "ipaUk": "/kɜːv/",
+      "ipaUs": "/kɜːrv/",
+      "example": "The road has a sharp curve ahead.",
+      "exampleTranslation": "Con đường có một khúc cua gấp phía trước."
+    },
+    {
+      "term": "curved",
+      "partOfSpeech": "adj",
+      "meaning": "cong",
+      "ipaUk": "/kɜːvd/",
+      "ipaUs": "/kɜːrvd/",
+      "example": "The road has a curved section near the hill.",
+      "exampleTranslation": "Con đường có một đoạn cong gần ngọn đồi."
+    },
+    {
+      "term": "decrease",
+      "partOfSpeech": "v",
+      "meaning": "giảm",
+      "ipaUk": "/dɪˈkriːs/",
+      "ipaUs": "/dɪˈkriːs/",
+      "example": "The number of students decreased this year.",
+      "exampleTranslation": "Số lượng sinh viên giảm trong năm nay."
+    },
+    {
+      "term": "depth",
+      "partOfSpeech": "n",
+      "meaning": "độ sâu",
+      "ipaUk": "/depθ/",
+      "ipaUs": "/depθ/",
+      "example": "The depth of the lake is over 50 metres.",
+      "exampleTranslation": "Độ sâu của hồ là hơn 50 mét."
+    },
+    {
+      "term": "coincidence",
+      "partOfSpeech": "n",
+      "meaning": "sự trùng hợp",
+      "ipaUk": "/kəʊˈɪnsɪdəns/",
+      "ipaUs": "/koʊˈɪnsɪdəns/",
+      "example": "Meeting her there was a complete coincidence.",
+      "exampleTranslation": "Gặp cô ấy ở đó là một sự trùng hợp hoàn toàn."
+    },
+    {
+      "term": "downwards",
+      "partOfSpeech": "adv",
+      "meaning": "hướng xuống",
+      "ipaUk": "/ˈdaʊnwədz/",
+      "ipaUs": "/ˈdaʊnwərdz/",
+      "example": "The path slopes downwards.",
+      "exampleTranslation": "Con đường dốc xuống."
+    },
+    {
+      "term": "dozen",
+      "partOfSpeech": "n",
+      "meaning": "tá (12 cái)",
+      "ipaUk": "/ˈdʌzn/",
+      "ipaUs": "/ˈdʌzn/",
+      "example": "I bought a dozen eggs at the market.",
+      "exampleTranslation": "Tôi đã mua một tá trứng ở chợ."
+    },
+    {
+      "term": "entire",
+      "partOfSpeech": "adj",
+      "meaning": "toàn bộ, cả",
+      "ipaUk": "/ɪnˈtaɪə(r)/",
+      "ipaUs": "/ɪnˈtaɪər/",
+      "example": "He spent the entire day reading.",
+      "exampleTranslation": "Anh ấy đã dành cả ngày để đọc sách."
+    },
+    {
+      "term": "extent",
+      "partOfSpeech": "n",
+      "meaning": "phạm vi",
+      "ipaUk": "/ɪkˈstent/",
+      "ipaUs": "/ɪkˈstent/",
+      "example": "We don't yet know the full extent of the damage.",
+      "exampleTranslation": "Chúng tôi vẫn chưa biết toàn bộ phạm vi thiệt hại."
+    },
+    {
+      "term": "former",
+      "partOfSpeech": "adj",
+      "meaning": "trước đây",
+      "ipaUk": "/ˈfɔːmə(r)/",
+      "ipaUs": "/ˈfɔːrmər/",
+      "example": "The former president visited the school.",
+      "exampleTranslation": "Cựu tổng thống đã đến thăm trường."
+    },
+    {
+      "term": "frequency",
+      "partOfSpeech": "n",
+      "meaning": "tần suất",
+      "ipaUk": "/ˈfriːkwənsi/",
+      "ipaUs": "/ˈfriːkwənsi/",
+      "example": "The frequency of earthquakes in this region is alarming.",
+      "exampleTranslation": "Tần suất động đất ở khu vực này thật đáng báo động."
+    },
+    {
+      "term": "gradually",
+      "partOfSpeech": "adv",
+      "meaning": "dần dần",
+      "ipaUk": "/ˈɡrædʒuəli/",
+      "ipaUs": "/ˈɡrædʒuəli/",
+      "example": "The weather gradually became warmer.",
+      "exampleTranslation": "Thời tiết dần dần trở nên ấm hơn."
+    },
+    {
+      "term": "distant",
+      "partOfSpeech": "adj",
+      "meaning": "xa xôi",
+      "ipaUk": "/ˈdɪstənt/",
+      "ipaUs": "/ˈdɪstənt/",
+      "example": "We could see a distant mountain.",
+      "exampleTranslation": "Chúng tôi có thể thấy một ngọn núi xa xôi."
+    },
+    {
+      "term": "inch",
+      "partOfSpeech": "n",
+      "meaning": "inch (đơn vị đo)",
+      "ipaUk": "/ɪntʃ/",
+      "ipaUs": "/ɪntʃ/",
+      "example": "The screen is 15 inches wide.",
+      "exampleTranslation": "Màn hình rộng 15 inch."
+    },
+    {
+      "term": "initially",
+      "partOfSpeech": "adv",
+      "meaning": "ban đầu",
+      "ipaUk": "/ɪˈnɪʃəli/",
+      "ipaUs": "/ɪˈnɪʃəli/",
+      "example": "Initially, I found the task difficult.",
+      "exampleTranslation": "Ban đầu, tôi thấy nhiệm vụ khó khăn."
+    },
+    {
+      "term": "dot",
+      "partOfSpeech": "n",
+      "meaning": "chấm",
+      "ipaUk": "/dɒt/",
+      "ipaUs": "/dɑːt/",
+      "example": "There is a dot on the map.",
+      "exampleTranslation": "Có một chấm trên bản đồ."
+    },
+    {
+      "term": "long-term",
+      "partOfSpeech": "adj",
+      "meaning": "dài hạn",
+      "ipaUk": "/ˌlɒŋ ˈtɜːm/",
+      "ipaUs": "/ˌlɔːŋ ˈtɜːrm/",
+      "example": "We need a long-term solution.",
+      "exampleTranslation": "Chúng ta cần một giải pháp dài hạn."
+    },
+    {
+      "term": "era",
+      "partOfSpeech": "n",
+      "meaning": "kỷ nguyên",
+      "ipaUk": "/ˈɪərə/",
+      "ipaUs": "/ˈɪrə/",
+      "example": "We live in an era of rapid technological change.",
+      "exampleTranslation": "Chúng ta sống trong một kỷ nguyên thay đổi công nghệ nhanh chóng."
+    },
+    {
+      "term": "mass",
+      "partOfSpeech": "n",
+      "meaning": "khối, đống",
+      "ipaUk": "/mæs/",
+      "ipaUs": "/mæs/",
+      "example": "A mass of snow fell from the roof.",
+      "exampleTranslation": "Một khối tuyết rơi từ mái nhà xuống."
+    },
+    {
+      "term": "massive",
+      "partOfSpeech": "adj",
+      "meaning": "đồ sộ",
+      "ipaUk": "/ˈmæsɪv/",
+      "ipaUs": "/ˈmæsɪv/",
+      "example": "The massive building dominated the skyline.",
+      "exampleTranslation": "Toà nhà đồ sộ thống trị đường chân trời."
+    },
+    {
+      "term": "maximum",
+      "partOfSpeech": "n",
+      "meaning": "tối đa",
+      "ipaUk": "/ˈmæksɪməm/",
+      "ipaUs": "/ˈmæksɪməm/",
+      "example": "The maximum speed on this road is 60 km/h.",
+      "exampleTranslation": "Tốc độ tối đa trên con đường này là 60 km/h."
+    },
+    {
+      "term": "measurement",
+      "partOfSpeech": "n",
+      "meaning": "sự đo lường",
+      "ipaUk": "/ˈmeʒəmənt/",
+      "ipaUs": "/ˈmeʒərmənt/",
+      "example": "Accurate measurement is important in science.",
+      "exampleTranslation": "Sự đo lường chính xác rất quan trọng trong khoa học."
+    },
+    {
+      "term": "extension",
+      "partOfSpeech": "n",
+      "meaning": "sự gia hạn, sự kéo dài",
+      "ipaUk": "/ɪkˈstenʃn/",
+      "ipaUs": "/ɪkˈstenʃn/",
+      "example": "She asked for an extension to finish her essay.",
+      "exampleTranslation": "Cô ấy xin gia hạn để hoàn thành bài luận."
+    },
+    {
+      "term": "multiple",
+      "partOfSpeech": "adj",
+      "meaning": "nhiều",
+      "ipaUk": "/ˈmʌltɪpl/",
+      "ipaUs": "/ˈmʌltɪpl/",
+      "example": "She has multiple reasons for choosing this career.",
+      "exampleTranslation": "Cô ấy có nhiều lý do để chọn nghề này."
+    },
+    {
+      "term": "multiply",
+      "partOfSpeech": "v",
+      "meaning": "nhân lên",
+      "ipaUk": "/ˈmʌltɪplaɪ/",
+      "ipaUs": "/ˈmʌltɪplaɪ/",
+      "example": "If you multiply 4 by 5, you get 20.",
+      "exampleTranslation": "Nếu nhân 4 với 5, bạn được 20."
+    },
+    {
+      "term": "numerous",
+      "partOfSpeech": "adj",
+      "meaning": "nhiều, vô số",
+      "ipaUk": "/ˈnjuːmərəs/",
+      "ipaUs": "/ˈnuːmərəs/",
+      "example": "She has numerous books on the shelf.",
+      "exampleTranslation": "Cô ấy có nhiều sách trên kệ."
+    },
+    {
+      "term": "occasionally",
+      "partOfSpeech": "adv",
+      "meaning": "thỉnh thoảng",
+      "ipaUk": "/əˈkeɪʒnəli/",
+      "ipaUs": "/əˈkeɪʒnəli/",
+      "example": "I occasionally go for a walk in the park.",
+      "exampleTranslation": "Thỉnh thoảng tôi đi dạo trong công viên."
+    },
+    {
+      "term": "outer",
+      "partOfSpeech": "adj",
+      "meaning": "bên ngoài",
+      "ipaUk": "/ˈaʊtə(r)/",
+      "ipaUs": "/ˈaʊtər/",
+      "example": "The outer layer of the cake was chocolate.",
+      "exampleTranslation": "Lớp bên ngoài của chiếc bánh là sô cô la."
+    },
+    {
+      "term": "pace",
+      "partOfSpeech": "n",
+      "meaning": "tốc độ, nhịp bước",
+      "ipaUk": "/peɪs/",
+      "ipaUs": "/peɪs/",
+      "example": "He walks at a fast pace.",
+      "exampleTranslation": "Anh ấy đi bộ với tốc độ nhanh."
+    },
+    {
+      "term": "formerly",
+      "partOfSpeech": "adv",
+      "meaning": "trước kia",
+      "ipaUk": "/ˈfɔːməli/",
+      "ipaUs": "/ˈfɔːrmərli/",
+      "example": "She was formerly a teacher.",
+      "exampleTranslation": "Trước kia cô ấy là một giáo viên."
+    },
+    {
+      "term": "fraction",
+      "partOfSpeech": "n",
+      "meaning": "phần nhỏ",
+      "ipaUk": "/ˈfrækʃn/",
+      "ipaUs": "/ˈfrækʃn/",
+      "example": "Only a fraction of the students passed the exam.",
+      "exampleTranslation": "Chỉ một phần nhỏ học sinh đã vượt qua kỳ thi."
+    },
+    {
+      "term": "frequent",
+      "partOfSpeech": "adj",
+      "meaning": "thường xuyên",
+      "ipaUk": "/ˈfriːkwənt/",
+      "ipaUs": "/ˈfriːkwənt/",
+      "example": "She is a frequent visitor to the museum.",
+      "exampleTranslation": "Cô ấy là một khách tham quan thường xuyên của bảo tàng."
+    },
+    {
+      "term": "pointed",
+      "partOfSpeech": "adj",
+      "meaning": "nhọn, sắc",
+      "ipaUk": "/ˈpɔɪntɪd/",
+      "ipaUs": "/ˈpɔɪntɪd/",
+      "example": "The stick has a pointed end.",
+      "exampleTranslation": "Cái que có đầu nhọn."
+    },
+    {
+      "term": "golden",
+      "partOfSpeech": "adj",
+      "meaning": "bằng vàng",
+      "ipaUk": "/ˈɡəʊldən/",
+      "ipaUs": "/ˈɡoʊldən/",
+      "example": "She wore a golden necklace.",
+      "exampleTranslation": "Cô ấy đeo một chiếc vòng cổ bằng vàng."
+    },
+    {
+      "term": "hook",
+      "partOfSpeech": "n",
+      "meaning": "móc, cái móc",
+      "ipaUk": "/hʊk/",
+      "ipaUs": "/hʊk/",
+      "example": "Hang your coat on the hook.",
+      "exampleTranslation": "Treo áo khoác của bạn lên móc."
+    },
+    {
+      "term": "scale",
+      "partOfSpeech": "n",
+      "meaning": "quy mô, phạm vi",
+      "ipaUk": "/skeɪl/",
+      "ipaUs": "/skeɪl/",
+      "example": "The scale of the damage was enormous.",
+      "exampleTranslation": "Quy mô thiệt hại là rất lớn."
+    },
+    {
+      "term": "instant",
+      "partOfSpeech": "adj",
+      "meaning": "tức thì",
+      "ipaUk": "/ˈɪnstənt/",
+      "ipaUs": "/ˈɪnstənt/",
+      "example": "The instant response surprised everyone.",
+      "exampleTranslation": "Phản hồi tức thì làm mọi người ngạc nhiên."
+    },
+    {
+      "term": "instantly",
+      "partOfSpeech": "adv",
+      "meaning": "ngay lập tức",
+      "ipaUk": "/ˈɪnstəntli/",
+      "ipaUs": "/ˈɪnstəntli/",
+      "example": "She recognised him instantly despite the disguise.",
+      "exampleTranslation": "Cô ấy nhận ra anh ta ngay lập tức dù có cải trang."
+    },
+    {
+      "term": "shallow",
+      "partOfSpeech": "adj",
+      "meaning": "nông",
+      "ipaUk": "/ˈʃæləʊ/",
+      "ipaUs": "/ˈʃæloʊ/",
+      "example": "The children played in the shallow water.",
+      "exampleTranslation": "Bọn trẻ chơi ở vùng nước nông."
+    },
+    {
+      "term": "lately",
+      "partOfSpeech": "adv",
+      "meaning": "gần đây",
+      "ipaUk": "/ˈleɪtli/",
+      "ipaUs": "/ˈleɪtli/",
+      "example": "Have you seen any good films lately?",
+      "exampleTranslation": "Gần đây bạn có xem bộ phim hay nào không?"
+    },
+    {
+      "term": "steep",
+      "partOfSpeech": "adj",
+      "meaning": "dốc",
+      "ipaUk": "/stiːp/",
+      "ipaUs": "/stiːp/",
+      "example": "The hill is too steep to climb.",
+      "exampleTranslation": "Ngọn đồi quá dốc để leo."
+    },
+    {
+      "term": "lifetime",
+      "partOfSpeech": "n",
+      "meaning": "cả đời",
+      "ipaUk": "/ˈlaɪftaɪm/",
+      "ipaUs": "/ˈlaɪftaɪm/",
+      "example": "It was the chance of a lifetime.",
+      "exampleTranslation": "Đó là cơ hội của cả đời."
+    },
+    {
+      "term": "surrounding",
+      "partOfSpeech": "adj",
+      "meaning": "xung quanh",
+      "ipaUk": "/səˈraʊndɪŋ/",
+      "ipaUs": "/səˈraʊndɪŋ/",
+      "example": "The surrounding area is very quiet.",
+      "exampleTranslation": "Khu vực xung quanh rất yên tĩnh."
+    },
+    {
+      "term": "litre",
+      "partOfSpeech": "n",
+      "meaning": "lít",
+      "ipaUk": "/ˈliːtə(r)/",
+      "ipaUs": "/ˈliːtər/",
+      "example": "The bottle holds two litres of water.",
+      "exampleTranslation": "Chai chứa được hai lít nước."
+    },
+    {
+      "term": "upper",
+      "partOfSpeech": "adj",
+      "meaning": "phía trên, cao hơn",
+      "ipaUk": "/ˈʌpə(r)/",
+      "ipaUs": "/ˈʌpər/",
+      "example": "The upper floors of the building offer a great view.",
+      "exampleTranslation": "Các tầng trên của toà nhà có tầm nhìn đẹp."
+    },
+    {
+      "term": "upwards",
+      "partOfSpeech": "adv",
+      "meaning": "hướng lên trên",
+      "ipaUk": "/ˈʌpwədz/",
+      "ipaUs": "/ˈʌpwərdz/",
+      "example": "The bird flew upwards into the sky.",
+      "exampleTranslation": "Con chim bay vút lên bầu trời."
+    },
+    {
+      "term": "vast",
+      "partOfSpeech": "adj",
+      "meaning": "rộng lớn",
+      "ipaUk": "/vɑːst/",
+      "ipaUs": "/væst/",
+      "example": "The Sahara is a vast desert.",
+      "exampleTranslation": "Sahara là một sa mạc rộng lớn."
+    },
+    {
+      "term": "monthly",
+      "partOfSpeech": "adj",
+      "meaning": "hàng tháng",
+      "ipaUk": "/ˈmʌnθli/",
+      "ipaUs": "/ˈmʌnθli/",
+      "example": "We have a monthly meeting at the office.",
+      "exampleTranslation": "Chúng tôi có một cuộc họp hàng tháng ở văn phòng."
+    },
+    {
+      "term": "nearby",
+      "partOfSpeech": "adv",
+      "meaning": "gần đó",
+      "ipaUk": "/ˌnɪəˈbaɪ/",
+      "ipaUs": "/ˌnɪrˈbaɪ/",
+      "example": "There is a park nearby.",
+      "exampleTranslation": "Có một công viên gần đó."
+    },
+    {
+      "term": "newly",
+      "partOfSpeech": "adv",
+      "meaning": "mới đây, vừa mới",
+      "ipaUk": "/ˈnjuːli/",
+      "ipaUs": "/ˈnuːli/",
+      "example": "They are a newly married couple.",
+      "exampleTranslation": "Họ là một cặp vợ chồng mới cưới."
+    },
+    {
+      "term": "nowadays",
+      "partOfSpeech": "adv",
+      "meaning": "ngày nay",
+      "ipaUk": "/ˈnaʊədeɪz/",
+      "ipaUs": "/ˈnaʊədeɪz/",
+      "example": "Nowadays, people use smartphones a lot.",
+      "exampleTranslation": "Ngày nay, mọi người sử dụng điện thoại thông minh rất nhiều."
+    },
+    {
+      "term": "pause",
+      "partOfSpeech": "n",
+      "meaning": "sự tạm dừng, quãng nghỉ",
+      "ipaUk": "/pɔːz/",
+      "ipaUs": "/pɔːz/",
+      "example": "There was a long pause before she answered.",
+      "exampleTranslation": "Có một khoảng lặng dài trước khi cô ấy trả lời."
+    },
+    {
+      "term": "roughly",
+      "partOfSpeech": "adv",
+      "meaning": "khoảng, xấp xỉ",
+      "ipaUk": "/ˈrʌfli/",
+      "ipaUs": "/ˈrʌfli/",
+      "example": "The trip takes roughly two hours.",
+      "exampleTranslation": "Chuyến đi mất khoảng hai tiếng."
+    },
+    {
+      "term": "shaped",
+      "partOfSpeech": "adj",
+      "meaning": "có hình dạng",
+      "ipaUk": "/ʃeɪpt/",
+      "ipaUs": "/ʃeɪpt/",
+      "example": "The vase was beautifully shaped.",
+      "exampleTranslation": "Chiếc bình có hình dạng đẹp."
+    },
+    {
+      "term": "short-term",
+      "partOfSpeech": "adj",
+      "meaning": "ngắn hạn",
+      "ipaUk": "/ˌʃɔːt ˈtɜːm/",
+      "ipaUs": "/ˌʃɔːrt ˈtɜːrm/",
+      "example": "We need a short-term solution to this problem.",
+      "exampleTranslation": "Chúng ta cần một giải pháp ngắn hạn cho vấn đề này."
+    },
+    {
+      "term": "shortly",
+      "partOfSpeech": "adv",
+      "meaning": "sớm",
+      "ipaUk": "/ˈʃɔːtli/",
+      "ipaUs": "/ˈʃɔːrtli/",
+      "example": "The train will arrive shortly.",
+      "exampleTranslation": "Tàu sẽ đến sớm."
+    },
+    {
+      "term": "sometime",
+      "partOfSpeech": "adv",
+      "meaning": "lúc nào đó",
+      "ipaUk": "/ˈsʌmtaɪm/",
+      "ipaUs": "/ˈsʌmtaɪm/",
+      "example": "Let's meet sometime next week.",
+      "exampleTranslation": "Hãy gặp nhau lúc nào đó vào tuần tới."
+    },
+    {
+      "term": "subsequently",
+      "partOfSpeech": "adv",
+      "meaning": "sau đó",
+      "ipaUk": "/ˈsʌbsɪkwəntli/",
+      "ipaUs": "/ˈsʌbsɪkwəntli/",
+      "example": "He subsequently became a doctor.",
+      "exampleTranslation": "Sau đó anh ấy trở thành bác sĩ."
+    },
+    {
+      "term": "temporarily",
+      "partOfSpeech": "adv",
+      "meaning": "tạm thời",
+      "ipaUk": "/ˈtemprərəli/",
+      "ipaUs": "/ˌtempəˈrerəli/",
+      "example": "The shop is temporarily closed.",
+      "exampleTranslation": "Cửa hàng tạm thời đóng cửa."
+    },
+    {
+      "term": "timing",
+      "partOfSpeech": "n",
+      "meaning": "thời điểm, sự canh thời gian",
+      "ipaUk": "/ˈtaɪmɪŋ/",
+      "ipaUs": "/ˈtaɪmɪŋ/",
+      "example": "The timing of his joke was perfect.",
+      "exampleTranslation": "Thời điểm kể chuyện cười của anh ấy thật hoàn hảo."
+    },
+    {
+      "term": "ton",
+      "partOfSpeech": "n",
+      "meaning": "tấn (đơn vị đo lường)",
+      "ipaUk": "/tʌn/",
+      "ipaUs": "/tʌn/",
+      "example": "The lorry weighs several tons.",
+      "exampleTranslation": "Chiếc xe tải nặng vài tấn."
+    },
+    {
+      "term": "tonne",
+      "partOfSpeech": "n",
+      "meaning": "tấn (hệ mét)",
+      "ipaUk": "/tʌn/",
+      "ipaUs": "/tʌn/",
+      "example": "The shipment weighed 5 tonnes.",
+      "exampleTranslation": "Lô hàng nặng 5 tấn."
+    },
+    {
+      "term": "vertical",
+      "partOfSpeech": "adj",
+      "meaning": "thẳng đứng",
+      "ipaUk": "/ˈvɜːtɪkl/",
+      "ipaUs": "/ˈvɜːrtɪkl/",
+      "example": "The cliff was almost vertical.",
+      "exampleTranslation": "Vách đá gần như thẳng đứng."
+    },
+    {
+      "term": "weekly",
+      "partOfSpeech": "adj",
+      "meaning": "hàng tuần",
+      "ipaUk": "/ˈwiːkli/",
+      "ipaUs": "/ˈwiːkli/",
+      "example": "She writes a weekly column for a local newspaper.",
+      "exampleTranslation": "Cô ấy viết một chuyên mục hằng tuần cho một tờ báo địa phương."
+    }
+  ]
+}

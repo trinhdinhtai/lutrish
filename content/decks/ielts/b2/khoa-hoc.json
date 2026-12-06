@@ -1,0 +1,746 @@
+{
+  "slug": "ielts-b2-khoa-hoc",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "khoa-hoc",
+  "words": [
+    {
+      "term": "hypothesis",
+      "partOfSpeech": "n",
+      "meaning": "giả thuyết",
+      "ipaUk": "/haɪˈpɒθəsɪs/",
+      "ipaUs": "/haɪˈpɑːθəsɪs/",
+      "example": "The scientist tested her hypothesis with a series of experiments.",
+      "exampleTranslation": "Nhà khoa học đã kiểm tra giả thuyết của mình bằng một loạt thí nghiệm."
+    },
+    {
+      "term": "mechanism",
+      "partOfSpeech": "n",
+      "meaning": "cơ chế",
+      "ipaUk": "/ˈmekənɪzəm/",
+      "ipaUs": "/ˈmekənɪzəm/",
+      "example": "The clock's mechanism is very precise.",
+      "exampleTranslation": "Cơ chế của đồng hồ rất chính xác."
+    },
+    {
+      "term": "compound",
+      "partOfSpeech": "n",
+      "meaning": "hợp chất",
+      "ipaUk": "/ˈkɒmpaʊnd/",
+      "ipaUs": "/ˈkɑːmpaʊnd/",
+      "example": "Water is a compound of hydrogen and oxygen.",
+      "exampleTranslation": "Nước là một hợp chất của hydro và oxy."
+    },
+    {
+      "term": "evolve",
+      "partOfSpeech": "v",
+      "meaning": "tiến hoá, phát triển dần",
+      "ipaUk": "/ɪˈvɒlv/",
+      "ipaUs": "/ɪˈvɑːlv/",
+      "example": "The company has evolved into a global brand.",
+      "exampleTranslation": "Công ty đã phát triển thành một thương hiệu toàn cầu."
+    },
+    {
+      "term": "monitor",
+      "partOfSpeech": "n",
+      "meaning": "màn hình",
+      "ipaUk": "/ˈmɒnɪtə(r)/",
+      "ipaUs": "/ˈmɑːnɪtər/",
+      "example": "I need a bigger monitor for my computer.",
+      "exampleTranslation": "Tôi cần một màn hình lớn hơn cho máy tính."
+    },
+    {
+      "term": "phenomenon",
+      "partOfSpeech": "n",
+      "meaning": "hiện tượng",
+      "ipaUk": "/fəˈnɒmɪnən/",
+      "ipaUs": "/fəˈnɑːmɪnən/",
+      "example": "A rainbow is a natural phenomenon.",
+      "exampleTranslation": "Cầu vồng là một hiện tượng tự nhiên."
+    },
+    {
+      "term": "transmit",
+      "partOfSpeech": "v",
+      "meaning": "truyền",
+      "ipaUk": "/trænzˈmɪt/",
+      "ipaUs": "/trænzˈmɪt/",
+      "example": "The radio station transmits signals across the city.",
+      "exampleTranslation": "Đài phát thanh truyền tín hiệu khắp thành phố."
+    },
+    {
+      "term": "detect",
+      "partOfSpeech": "v",
+      "meaning": "phát hiện",
+      "ipaUk": "/dɪˈtekt/",
+      "ipaUs": "/dɪˈtekt/",
+      "example": "The test can detect small amounts of lead.",
+      "exampleTranslation": "Bài kiểm tra có thể phát hiện một lượng nhỏ chì."
+    },
+    {
+      "term": "random",
+      "partOfSpeech": "adj",
+      "meaning": "ngẫu nhiên",
+      "ipaUk": "/ˈrændəm/",
+      "ipaUs": "/ˈrændəm/",
+      "example": "The winner was chosen at random.",
+      "exampleTranslation": "Người chiến thắng được chọn một cách ngẫu nhiên."
+    },
+    {
+      "term": "virtual",
+      "partOfSpeech": "adj",
+      "meaning": "ảo",
+      "ipaUk": "/ˈvɜːtʃuəl/",
+      "ipaUs": "/ˈvɜːrtʃuəl/",
+      "example": "The company holds virtual meetings to save time.",
+      "exampleTranslation": "Công ty tổ chức các cuộc họp ảo để tiết kiệm thời gian."
+    },
+    {
+      "term": "format",
+      "partOfSpeech": "n",
+      "meaning": "định dạng",
+      "ipaUk": "/ˈfɔːmæt/",
+      "ipaUs": "/ˈfɔːrmæt/",
+      "example": "Please save the file in PDF format.",
+      "exampleTranslation": "Làm ơn lưu tệp ở định dạng PDF."
+    },
+    {
+      "term": "absorb",
+      "partOfSpeech": "v",
+      "meaning": "hấp thụ",
+      "ipaUk": "/əbˈzɔːb/",
+      "ipaUs": "/əbˈzɔːrb/",
+      "example": "The sponge absorbs water quickly.",
+      "exampleTranslation": "Miếng bọt biển hấp thụ nước nhanh chóng."
+    },
+    {
+      "term": "acid",
+      "partOfSpeech": "n",
+      "meaning": "axit",
+      "ipaUk": "/ˈæsɪd/",
+      "ipaUs": "/ˈæsɪd/",
+      "example": "The acid burned a hole in the metal.",
+      "exampleTranslation": "Axit đã đốt cháy một lỗ trên kim loại."
+    },
+    {
+      "term": "activate",
+      "partOfSpeech": "v",
+      "meaning": "kích hoạt",
+      "ipaUk": "/ˈæktɪveɪt/",
+      "ipaUs": "/ˈæktɪveɪt/",
+      "example": "Press this button to activate the alarm.",
+      "exampleTranslation": "Nhấn nút này để kích hoạt chuông báo."
+    },
+    {
+      "term": "artificial",
+      "partOfSpeech": "adj",
+      "meaning": "nhân tạo",
+      "ipaUk": "/ˌɑːtɪˈfɪʃl/",
+      "ipaUs": "/ˌɑːrtɪˈfɪʃl/",
+      "example": "This is an artificial flower.",
+      "exampleTranslation": "Đây là một bông hoa nhân tạo."
+    },
+    {
+      "term": "attachment",
+      "partOfSpeech": "n",
+      "meaning": "tệp đính kèm",
+      "ipaUk": "/əˈtætʃmənt/",
+      "ipaUs": "/əˈtætʃmənt/",
+      "example": "Please find the file in the attachment.",
+      "exampleTranslation": "Vui lòng tìm tệp trong phần đính kèm."
+    },
+    {
+      "term": "audio",
+      "partOfSpeech": "adj",
+      "meaning": "(thuộc) âm thanh",
+      "ipaUk": "/ˈɔːdiəʊ/",
+      "ipaUs": "/ˈɔːdioʊ/",
+      "example": "The audio quality of this recording is excellent.",
+      "exampleTranslation": "Chất lượng âm thanh của bản ghi âm này rất tuyệt vời."
+    },
+    {
+      "term": "automatic",
+      "partOfSpeech": "adj",
+      "meaning": "tự động",
+      "ipaUk": "/ˌɔːtəˈmætɪk/",
+      "ipaUs": "/ˌɔːtəˈmætɪk/",
+      "example": "The doors are automatic and open when you approach.",
+      "exampleTranslation": "Các cánh cửa tự động mở khi bạn đến gần."
+    },
+    {
+      "term": "automatically",
+      "partOfSpeech": "adv",
+      "meaning": "một cách tự động",
+      "ipaUk": "/ˌɔːtəˈmætɪkli/",
+      "ipaUs": "/ˌɔːtəˈmætɪkli/",
+      "example": "The system automatically saves your work every five minutes.",
+      "exampleTranslation": "Hệ thống tự động lưu công việc của bạn mỗi năm phút."
+    },
+    {
+      "term": "cable",
+      "partOfSpeech": "n",
+      "meaning": "dây cáp",
+      "ipaUk": "/ˈkeɪbl/",
+      "ipaUs": "/ˈkeɪbl/",
+      "example": "Plug the cable into the back of the TV.",
+      "exampleTranslation": "Cắm dây cáp vào phía sau tivi."
+    },
+    {
+      "term": "cell",
+      "partOfSpeech": "n",
+      "meaning": "tế bào",
+      "ipaUk": "/sel/",
+      "ipaUs": "/sel/",
+      "example": "The human body is made up of millions of cells.",
+      "exampleTranslation": "Cơ thể con người được tạo thành từ hàng triệu tế bào."
+    },
+    {
+      "term": "biological",
+      "partOfSpeech": "adj",
+      "meaning": "sinh học",
+      "ipaUk": "/ˌbaɪəˈlɒdʒɪkl/",
+      "ipaUs": "/ˌbaɪəˈlɑːdʒɪkl/",
+      "example": "The biological diversity of the rainforest is amazing.",
+      "exampleTranslation": "Sự đa dạng sinh học của rừng mưa thật đáng kinh ngạc."
+    },
+    {
+      "term": "classify",
+      "partOfSpeech": "v",
+      "meaning": "phân loại",
+      "ipaUk": "/ˈklæsɪfaɪ/",
+      "ipaUs": "/ˈklæsɪfaɪ/",
+      "example": "We need to classify these documents by date.",
+      "exampleTranslation": "Chúng ta cần phân loại các tài liệu này theo ngày."
+    },
+    {
+      "term": "disc",
+      "partOfSpeech": "n",
+      "meaning": "đĩa",
+      "ipaUk": "/dɪsk/",
+      "ipaUs": "/dɪsk/",
+      "example": "He threw a flying disc to the dog.",
+      "exampleTranslation": "Anh ấy ném chiếc đĩa bay cho con chó."
+    },
+    {
+      "term": "disk",
+      "partOfSpeech": "n",
+      "meaning": "đĩa (lưu trữ máy tính)",
+      "ipaUk": "/dɪsk/",
+      "ipaUs": "/dɪsk/",
+      "example": "I saved the file on a disk.",
+      "exampleTranslation": "Tôi đã lưu tệp vào một cái đĩa."
+    },
+    {
+      "term": "finding",
+      "partOfSpeech": "n",
+      "meaning": "phát hiện",
+      "ipaUk": "/ˈfaɪndɪŋ/",
+      "ipaUs": "/ˈfaɪndɪŋ/",
+      "example": "The scientist presented her findings at the conference.",
+      "exampleTranslation": "Nhà khoa học đã trình bày các phát hiện của mình tại hội nghị."
+    },
+    {
+      "term": "database",
+      "partOfSpeech": "n",
+      "meaning": "cơ sở dữ liệu",
+      "ipaUk": "/ˈdeɪtəbeɪs/",
+      "ipaUs": "/ˈdeɪtəbeɪs/",
+      "example": "The company uses a database to manage employee records.",
+      "exampleTranslation": "Công ty sử dụng cơ sở dữ liệu để quản lý hồ sơ nhân viên."
+    },
+    {
+      "term": "delete",
+      "partOfSpeech": "v",
+      "meaning": "xoá",
+      "ipaUk": "/dɪˈliːt/",
+      "ipaUs": "/dɪˈliːt/",
+      "example": "Please delete the old files from the computer.",
+      "exampleTranslation": "Vui lòng xoá các tệp cũ khỏi máy tính."
+    },
+    {
+      "term": "install",
+      "partOfSpeech": "v",
+      "meaning": "cài đặt, lắp đặt",
+      "ipaUk": "/ɪnˈstɔːl/",
+      "ipaUs": "/ɪnˈstɔːl/",
+      "example": "They installed a new air conditioner in the office.",
+      "exampleTranslation": "Họ lắp đặt một máy điều hoà mới trong văn phòng."
+    },
+    {
+      "term": "electronics",
+      "partOfSpeech": "n",
+      "meaning": "điện tử học",
+      "ipaUk": "/ɪˌlekˈtrɒnɪks/",
+      "ipaUs": "/ɪˌlekˈtrɑːnɪks/",
+      "example": "He studies electronics at university.",
+      "exampleTranslation": "Anh ấy học điện tử học ở đại học."
+    },
+    {
+      "term": "evolution",
+      "partOfSpeech": "n",
+      "meaning": "sự tiến hoá, sự phát triển",
+      "ipaUk": "/ˌiːvəˈluːʃn/",
+      "ipaUs": "/ˌevəˈluːʃn/",
+      "example": "Darwin developed the theory of evolution.",
+      "exampleTranslation": "Darwin đã phát triển thuyết tiến hoá."
+    },
+    {
+      "term": "motor",
+      "partOfSpeech": "n",
+      "meaning": "động cơ",
+      "ipaUk": "/ˈməʊtə(r)/",
+      "ipaUs": "/ˈmoʊtər/",
+      "example": "The motor of the car is very powerful.",
+      "exampleTranslation": "Động cơ của chiếc xe rất mạnh mẽ."
+    },
+    {
+      "term": "observation",
+      "partOfSpeech": "n",
+      "meaning": "sự quan sát",
+      "ipaUk": "/ˌɒbzəˈveɪʃn/",
+      "ipaUs": "/ˌɑːbzərˈveɪʃn/",
+      "example": "His observation of the birds was very detailed.",
+      "exampleTranslation": "Sự quan sát của anh ấy về những con chim rất chi tiết."
+    },
+    {
+      "term": "observe",
+      "partOfSpeech": "v",
+      "meaning": "quan sát",
+      "ipaUk": "/əbˈzɜːv/",
+      "ipaUs": "/əbˈzɜːrv/",
+      "example": "Scientists observe the stars at night.",
+      "exampleTranslation": "Các nhà khoa học quan sát các ngôi sao vào ban đêm."
+    },
+    {
+      "term": "gene",
+      "partOfSpeech": "n",
+      "meaning": "gen",
+      "ipaUk": "/dʒiːn/",
+      "ipaUs": "/dʒiːn/",
+      "example": "Genes determine many of our physical traits.",
+      "exampleTranslation": "Gen quy định nhiều đặc điểm thể chất của chúng ta."
+    },
+    {
+      "term": "genetic",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc di truyền",
+      "ipaUk": "/dʒəˈnetɪk/",
+      "ipaUs": "/dʒəˈnetɪk/",
+      "example": "Some diseases have a genetic component.",
+      "exampleTranslation": "Một số bệnh có yếu tố di truyền."
+    },
+    {
+      "term": "graphic",
+      "partOfSpeech": "adj",
+      "meaning": "đồ hoạ, hình vẽ",
+      "ipaUk": "/ˈɡræfɪk/",
+      "ipaUs": "/ˈɡræfɪk/",
+      "example": "The book contains graphic illustrations of the process.",
+      "exampleTranslation": "Cuốn sách chứa các minh hoạ đồ hoạ về quy trình."
+    },
+    {
+      "term": "graphics",
+      "partOfSpeech": "n",
+      "meaning": "đồ hoạ",
+      "ipaUk": "/ˈɡræfɪks/",
+      "ipaUs": "/ˈɡræfɪks/",
+      "example": "The graphics in this video game are amazing.",
+      "exampleTranslation": "Đồ hoạ trong trò chơi điện tử này thật tuyệt vời."
+    },
+    {
+      "term": "icon",
+      "partOfSpeech": "n",
+      "meaning": "biểu tượng",
+      "ipaUk": "/ˈaɪkɒn/",
+      "ipaUs": "/ˈaɪkɑːn/",
+      "example": "Click on the printer icon to print the document.",
+      "exampleTranslation": "Nhấp vào biểu tượng máy in để in tài liệu."
+    },
+    {
+      "term": "rubber",
+      "partOfSpeech": "n",
+      "meaning": "cao su",
+      "ipaUk": "/ˈrʌbə(r)/",
+      "ipaUs": "/ˈrʌbər/",
+      "example": "The tyres are made of rubber.",
+      "exampleTranslation": "Lốp xe được làm bằng cao su."
+    },
+    {
+      "term": "satellite",
+      "partOfSpeech": "n",
+      "meaning": "vệ tinh",
+      "ipaUk": "/ˈsætəlaɪt/",
+      "ipaUs": "/ˈsætəlaɪt/",
+      "example": "The match was broadcast live by satellite.",
+      "exampleTranslation": "Trận đấu được truyền hình trực tiếp qua vệ tinh."
+    },
+    {
+      "term": "innovation",
+      "partOfSpeech": "n",
+      "meaning": "sự đổi mới",
+      "ipaUk": "/ˌɪnəˈveɪʃn/",
+      "ipaUs": "/ˌɪnəˈveɪʃn/",
+      "example": "The innovation changed the industry.",
+      "exampleTranslation": "Sự đổi mới đã thay đổi ngành công nghiệp."
+    },
+    {
+      "term": "innovative",
+      "partOfSpeech": "adj",
+      "meaning": "có tính đổi mới",
+      "ipaUk": "/ˈɪnəveɪtɪv/",
+      "ipaUs": "/ˈɪnəveɪtɪv/",
+      "example": "She has many innovative ideas.",
+      "exampleTranslation": "Cô ấy có nhiều ý tưởng đổi mới."
+    },
+    {
+      "term": "installation",
+      "partOfSpeech": "n",
+      "meaning": "sự lắp đặt, cài đặt",
+      "ipaUk": "/ˌɪnstəˈleɪʃn/",
+      "ipaUs": "/ˌɪnstəˈleɪʃn/",
+      "example": "The installation of the new air conditioning system took two days.",
+      "exampleTranslation": "Việc lắp đặt hệ thống điều hoà mới mất hai ngày."
+    },
+    {
+      "term": "intellectual",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc trí tuệ",
+      "ipaUk": "/ˌɪntəˈlektʃuəl/",
+      "ipaUs": "/ˌɪntəˈlektʃuəl/",
+      "example": "She enjoys intellectual conversations about philosophy.",
+      "exampleTranslation": "Cô ấy thích những cuộc trò chuyện thuộc trí tuệ về triết học."
+    },
+    {
+      "term": "steel",
+      "partOfSpeech": "n",
+      "meaning": "thép",
+      "ipaUk": "/stiːl/",
+      "ipaUs": "/stiːl/",
+      "example": "The bridge is made of steel.",
+      "exampleTranslation": "Cây cầu được làm bằng thép."
+    },
+    {
+      "term": "lens",
+      "partOfSpeech": "n",
+      "meaning": "thấu kính",
+      "ipaUk": "/lenz/",
+      "ipaUs": "/lenz/",
+      "example": "The camera lens needs to be cleaned.",
+      "exampleTranslation": "Ống kính máy ảnh cần được lau sạch."
+    },
+    {
+      "term": "mechanical",
+      "partOfSpeech": "adj",
+      "meaning": "cơ khí",
+      "ipaUk": "/məˈkænɪkl/",
+      "ipaUs": "/məˈkænɪkl/",
+      "example": "They used a mechanical digger to move the soil.",
+      "exampleTranslation": "Họ dùng máy xúc để chuyển đất."
+    },
+    {
+      "term": "universe",
+      "partOfSpeech": "n",
+      "meaning": "vũ trụ",
+      "ipaUk": "/ˈjuːnɪvɜːs/",
+      "ipaUs": "/ˈjuːnɪvɜːrs/",
+      "example": "Scientists are still exploring the mysteries of the universe.",
+      "exampleTranslation": "Các nhà khoa học vẫn đang khám phá những bí ẩn của vũ trụ."
+    },
+    {
+      "term": "motion",
+      "partOfSpeech": "n",
+      "meaning": "chuyển động",
+      "ipaUk": "/ˈməʊʃn/",
+      "ipaUs": "/ˈmoʊʃn/",
+      "example": "The motion of the train made me feel sleepy.",
+      "exampleTranslation": "Chuyển động của tàu khiến tôi buồn ngủ."
+    },
+    {
+      "term": "wire",
+      "partOfSpeech": "n",
+      "meaning": "dây kim loại",
+      "ipaUk": "/ˈwaɪə(r)/",
+      "ipaUs": "/ˈwaɪər/",
+      "example": "The electrician connected the wires carefully.",
+      "exampleTranslation": "Thợ điện đã nối các dây điện một cách cẩn thận."
+    },
+    {
+      "term": "observer",
+      "partOfSpeech": "n",
+      "meaning": "người quan sát",
+      "ipaUk": "/əbˈzɜːvə(r)/",
+      "ipaUs": "/əbˈzɜːrvər/",
+      "example": "The observer took notes during the experiment.",
+      "exampleTranslation": "Người quan sát đã ghi chép trong suốt thí nghiệm."
+    },
+    {
+      "term": "password",
+      "partOfSpeech": "n",
+      "meaning": "mật khẩu",
+      "ipaUk": "/ˈpɑːswɜːd/",
+      "ipaUs": "/ˈpæswɜːrd/",
+      "example": "Enter your password to log in.",
+      "exampleTranslation": "Nhập mật khẩu của bạn để đăng nhập."
+    },
+    {
+      "term": "probability",
+      "partOfSpeech": "n",
+      "meaning": "xác suất",
+      "ipaUk": "/ˌprɒbəˈbɪləti/",
+      "ipaUs": "/ˌprɑːbəˈbɪləti/",
+      "example": "The probability of rain tomorrow is high.",
+      "exampleTranslation": "Xác suất mưa vào ngày mai là cao."
+    },
+    {
+      "term": "programming",
+      "partOfSpeech": "n",
+      "meaning": "lập trình",
+      "ipaUk": "/ˈprəʊɡræmɪŋ/",
+      "ipaUs": "/ˈproʊɡræmɪŋ/",
+      "example": "She is studying computer programming.",
+      "exampleTranslation": "Cô ấy đang học lập trình máy tính."
+    },
+    {
+      "term": "questionnaire",
+      "partOfSpeech": "n",
+      "meaning": "bảng câu hỏi",
+      "ipaUk": "/ˌkwestʃəˈneə(r)/",
+      "ipaUs": "/ˌkwestʃəˈner/",
+      "example": "Please complete this questionnaire about your shopping habits.",
+      "exampleTranslation": "Vui lòng hoàn thành bảng câu hỏi này về thói quen mua sắm của bạn."
+    },
+    {
+      "term": "receiver",
+      "partOfSpeech": "n",
+      "meaning": "ống nghe điện thoại",
+      "ipaUk": "/rɪˈsiːvə(r)/",
+      "ipaUs": "/rɪˈsiːvər/",
+      "example": "She picked up the receiver and dialled the number.",
+      "exampleTranslation": "Cô ấy nhấc ống nghe và quay số."
+    },
+    {
+      "term": "rocket",
+      "partOfSpeech": "n",
+      "meaning": "tên lửa",
+      "ipaUk": "/ˈrɒkɪt/",
+      "ipaUs": "/ˈrɑːkɪt/",
+      "example": "The rocket launched successfully into space.",
+      "exampleTranslation": "Tên lửa đã phóng thành công vào không gian."
+    },
+    {
+      "term": "technological",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc công nghệ",
+      "ipaUk": "/ˌteknəˈlɒdʒɪkl/",
+      "ipaUs": "/ˌteknəˈlɑːdʒɪkl/",
+      "example": "The company invests in technological research.",
+      "exampleTranslation": "Công ty đầu tư vào nghiên cứu công nghệ."
+    },
+    {
+      "term": "testing",
+      "partOfSpeech": "n",
+      "meaning": "kiểm tra",
+      "ipaUk": "/ˈtestɪŋ/",
+      "ipaUs": "/ˈtestɪŋ/",
+      "example": "The testing of new products is essential.",
+      "exampleTranslation": "Việc kiểm tra sản phẩm mới là cần thiết."
+    },
+    {
+      "term": "artificial intelligence",
+      "partOfSpeech": "phrase",
+      "meaning": "trí tuệ nhân tạo",
+      "ipaUk": "/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+      "ipaUs": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+      "example": "Artificial intelligence is changing many industries.",
+      "exampleTranslation": "Trí tuệ nhân tạo đang thay đổi nhiều ngành công nghiệp."
+    },
+    {
+      "term": "climate science",
+      "partOfSpeech": "phrase",
+      "meaning": "khoa học khí hậu",
+      "ipaUk": "/ˈklaɪmət ˈsaɪəns/",
+      "ipaUs": "/ˈklaɪmət ˈsaɪəns/",
+      "example": "Climate science informs the city's new flood defences.",
+      "exampleTranslation": "Khoa học khí hậu cung cấp cơ sở cho hệ thống phòng chống lũ mới của thành phố."
+    },
+    {
+      "term": "cloud computing",
+      "partOfSpeech": "phrase",
+      "meaning": "điện toán đám mây",
+      "ipaUk": "/klaʊd kəmˈpjuːtɪŋ/",
+      "ipaUs": "/klaʊd kəmˈpjuːtɪŋ/",
+      "example": "Cloud computing lets the start-up scale without buying servers.",
+      "exampleTranslation": "Điện toán đám mây cho phép công ty khởi nghiệp mở rộng mà không cần mua máy chủ."
+    },
+    {
+      "term": "cybersecurity",
+      "partOfSpeech": "n",
+      "meaning": "an ninh mạng",
+      "ipaUk": "/ˌsaɪbəsɪˈkjʊərəti/",
+      "ipaUs": "/ˌsaɪbərsɪˈkjʊrəti/",
+      "example": "A single phishing email exposed gaps in the firm's cybersecurity.",
+      "exampleTranslation": "Một email lừa đảo duy nhất đã phơi bày những lỗ hổng trong hệ thống an ninh mạng của công ty."
+    },
+    {
+      "term": "data privacy",
+      "partOfSpeech": "phrase",
+      "meaning": "quyền riêng tư dữ liệu",
+      "ipaUk": "/ˈdeɪtə ˈprɪvəsi/",
+      "ipaUs": "/ˈdeɪtə ˈpraɪvəsi/",
+      "example": "Weak data privacy rules let apps sell users' location histories.",
+      "exampleTranslation": "Các quy định lỏng lẻo về quyền riêng tư dữ liệu cho phép ứng dụng bán lịch sử vị trí của người dùng."
+    },
+    {
+      "term": "data quality",
+      "partOfSpeech": "phrase",
+      "meaning": "chất lượng dữ liệu",
+      "ipaUk": "/ˈdeɪtə ˈkwɒləti/",
+      "ipaUs": "/ˈdeɪtə ˈkwɑːləti/",
+      "example": "Poor data quality skewed the census for a decade.",
+      "exampleTranslation": "Chất lượng dữ liệu kém đã làm sai lệch cuộc điều tra dân số suốt một thập kỷ."
+    },
+    {
+      "term": "digital literacy",
+      "partOfSpeech": "phrase",
+      "meaning": "năng lực sử dụng công nghệ số",
+      "ipaUk": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
+      "ipaUs": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
+      "example": "Digital literacy classes taught grandparents to spot scams.",
+      "exampleTranslation": "Các lớp học về năng lực sử dụng công nghệ số đã dạy ông bà cách nhận biết các chiêu lừa đảo."
+    },
+    {
+      "term": "digital safety for children",
+      "partOfSpeech": "phrase",
+      "meaning": "an toàn số cho trẻ em",
+      "ipaUk": "/ˈdɪdʒɪtl ˈseɪfti fə(r) ˈtʃɪldrən/",
+      "ipaUs": "/ˈdɪdʒɪtl ˈseɪfti fər ˈtʃɪldrən/",
+      "example": "Schools teach digital safety for children alongside reading.",
+      "exampleTranslation": "Các trường dạy an toàn số cho trẻ em song song với việc đọc."
+    },
+    {
+      "term": "energy research",
+      "partOfSpeech": "phrase",
+      "meaning": "nghiên cứu năng lượng",
+      "ipaUk": "/ˈenədʒi rɪˈsɜːtʃ/",
+      "ipaUs": "/ˈenərdʒi ˈriːsɜːrtʃ/",
+      "example": "Energy research at the university produced a cheaper solar cell.",
+      "exampleTranslation": "Nghiên cứu năng lượng tại trường đại học đã tạo ra một loại pin mặt trời rẻ hơn."
+    },
+    {
+      "term": "energy storage",
+      "partOfSpeech": "phrase",
+      "meaning": "lưu trữ năng lượng",
+      "ipaUk": "/ˈenədʒi ˈstɔːrɪdʒ/",
+      "ipaUs": "/ˈenərdʒi ˈstɔːrɪdʒ/",
+      "example": "Home batteries provide energy storage for rooftop solar.",
+      "exampleTranslation": "Pin gia đình cung cấp khả năng lưu trữ năng lượng cho điện mặt trời trên mái nhà."
+    },
+    {
+      "term": "ethical technology",
+      "partOfSpeech": "phrase",
+      "meaning": "công nghệ có đạo đức",
+      "ipaUk": "/ˈeθɪkl tekˈnɒlədʒi/",
+      "ipaUs": "/ˈeθɪkl tekˈnɑːlədʒi/",
+      "example": "The lab pledged to build ethical technology that respects privacy.",
+      "exampleTranslation": "Phòng thí nghiệm cam kết xây dựng công nghệ có đạo đức, tôn trọng quyền riêng tư."
+    },
+    {
+      "term": "field studies",
+      "partOfSpeech": "phrase",
+      "meaning": "nghiên cứu thực địa",
+      "ipaUk": "/fiːld ˈstʌdiz/",
+      "ipaUs": "/fiːld ˈstʌdiz/",
+      "example": "Geography students spend a week on coastal field studies.",
+      "exampleTranslation": "Sinh viên địa lý dành một tuần cho các nghiên cứu thực địa ở vùng ven biển."
+    },
+    {
+      "term": "green technology",
+      "partOfSpeech": "phrase",
+      "meaning": "công nghệ xanh",
+      "ipaUk": "/ɡriːn tekˈnɒlədʒi/",
+      "ipaUs": "/ɡriːn tekˈnɑːlədʒi/",
+      "example": "Green technology turned the landfill's methane into electricity.",
+      "exampleTranslation": "Công nghệ xanh đã biến khí methane từ bãi rác thành điện."
+    },
+    {
+      "term": "laboratory safety",
+      "partOfSpeech": "phrase",
+      "meaning": "an toàn phòng thí nghiệm",
+      "ipaUk": "/ləˈbɒrətri ˈseɪfti/",
+      "ipaUs": "/ˈlæbrətɔːri ˈseɪfti/",
+      "example": "A spill drill reinforced laboratory safety rules.",
+      "exampleTranslation": "Một buổi diễn tập xử lý tràn hoá chất đã củng cố các quy tắc an toàn phòng thí nghiệm."
+    },
+    {
+      "term": "peer review",
+      "partOfSpeech": "phrase",
+      "meaning": "phản biện đồng cấp",
+      "ipaUk": "/pɪə(r) rɪˈvjuː/",
+      "ipaUs": "/pɪr rɪˈvjuː/",
+      "example": "The paper was withdrawn after peer review found errors.",
+      "exampleTranslation": "Bài báo đã bị rút lại sau khi phản biện đồng cấp phát hiện ra sai sót."
+    },
+    {
+      "term": "privacy protection",
+      "partOfSpeech": "phrase",
+      "meaning": "bảo vệ quyền riêng tư",
+      "ipaUk": "/ˈprɪvəsi prəˈtekʃn/",
+      "ipaUs": "/ˈpraɪvəsi prəˈtekʃn/",
+      "example": "Encryption is the backbone of privacy protection.",
+      "exampleTranslation": "Mã hoá là xương sống của việc bảo vệ quyền riêng tư."
+    },
+    {
+      "term": "public science education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục khoa học cho công chúng",
+      "ipaUk": "/ˈpʌblɪk ˈsaɪəns ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈpʌblɪk ˈsaɪəns ˌedʒuˈkeɪʃn/",
+      "example": "The observatory's open nights are public science education at its best.",
+      "exampleTranslation": "Những đêm mở cửa của đài thiên văn là hình mẫu của giáo dục khoa học cho công chúng."
+    },
+    {
+      "term": "public trust in science",
+      "partOfSpeech": "phrase",
+      "meaning": "niềm tin của công chúng vào khoa học",
+      "ipaUk": "/ˈpʌblɪk trʌst ɪn ˈsaɪəns/",
+      "ipaUs": "/ˈpʌblɪk trʌst ɪn ˈsaɪəns/",
+      "example": "Clear communication rebuilt public trust in science after the scare.",
+      "exampleTranslation": "Truyền thông rõ ràng đã xây dựng lại niềm tin của công chúng vào khoa học sau vụ hoảng loạn."
+    },
+    {
+      "term": "research ethics",
+      "partOfSpeech": "phrase",
+      "meaning": "đạo đức nghiên cứu",
+      "ipaUk": "/rɪˈsɜːtʃ ˈeθɪks/",
+      "ipaUs": "/ˈriːsɜːrtʃ ˈeθɪks/",
+      "example": "A review board enforces research ethics for every study.",
+      "exampleTranslation": "Một hội đồng thẩm định thực thi đạo đức nghiên cứu cho mọi công trình."
+    },
+    {
+      "term": "research funding",
+      "partOfSpeech": "phrase",
+      "meaning": "kinh phí nghiên cứu",
+      "ipaUk": "/rɪˈsɜːtʃ ˈfʌndɪŋ/",
+      "ipaUs": "/ˈriːsɜːrtʃ ˈfʌndɪŋ/",
+      "example": "A drop in research funding stalled the cancer project.",
+      "exampleTranslation": "Việc cắt giảm kinh phí nghiên cứu đã khiến dự án về ung thư bị đình trệ."
+    },
+    {
+      "term": "science communication",
+      "partOfSpeech": "phrase",
+      "meaning": "truyền thông khoa học",
+      "ipaUk": "/ˈsaɪəns kəˌmjuːnɪˈkeɪʃn/",
+      "ipaUs": "/ˈsaɪəns kəˌmjuːnɪˈkeɪʃn/",
+      "example": "Good science communication turned the study into plain advice.",
+      "exampleTranslation": "Truyền thông khoa học tốt đã biến nghiên cứu thành những lời khuyên dễ hiểu."
+    },
+    {
+      "term": "statistical training",
+      "partOfSpeech": "phrase",
+      "meaning": "đào tạo thống kê",
+      "ipaUk": "/stəˈtɪstɪkl ˈtreɪnɪŋ/",
+      "ipaUs": "/stəˈtɪstɪkl ˈtreɪnɪŋ/",
+      "example": "Statistical training helped the nurses read the trial data.",
+      "exampleTranslation": "Đào tạo thống kê đã giúp các y tá đọc được dữ liệu thử nghiệm."
+    }
+  ]
+}
