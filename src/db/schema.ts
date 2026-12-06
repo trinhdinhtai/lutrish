@@ -171,14 +171,20 @@ export const deck = pgTable(
 );
 
 /**
- * A Library Word: one meaning of an English term, shared by every Curated
- * Deck that lists it (ADR 0003). The Word Library holds one Word per term,
- * whatever its case, and part of speech; terms are kept with single spaces.
+ * A Word: one meaning of an English term. A Library Word (no `learnerId`)
+ * is shared by every Curated Deck that lists it (ADR 0003); the Word
+ * Library holds one Word per term, whatever its case, and part of speech.
+ * A Personal Word belongs to the Learner `learnerId`, who holds at most one
+ * per term and part of speech. Terms are kept with single spaces.
  */
 export const word = pgTable(
   "word",
   {
     id: uuid("id").primaryKey().defaultRandom(),
+    /** The Learner a Personal Word belongs to; null for a Library Word. */
+    learnerId: uuid("learner_id").references((): AnyPgColumn => learner.id, {
+      onDelete: "cascade",
+    }),
     term: text("term").notNull(),
     partOfSpeech: text("part_of_speech").notNull(),
     meaning: text("meaning").notNull(),
@@ -199,10 +205,12 @@ export const word = pgTable(
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
   },
   (t) => [
-    uniqueIndex("word_term_part_of_speech_unique").on(
-      sql`lower(${t.term})`,
-      t.partOfSpeech,
-    ),
+    uniqueIndex("word_term_part_of_speech_unique")
+      .on(sql`lower(${t.term})`, t.partOfSpeech)
+      .where(sql`${t.learnerId} is null`),
+    uniqueIndex("personal_word_unique")
+      .on(t.learnerId, sql`lower(${t.term})`, t.partOfSpeech)
+      .where(sql`${t.learnerId} is not null`),
   ],
 );
 
