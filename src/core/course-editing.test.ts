@@ -61,6 +61,14 @@ describe("Operator editing Courses", () => {
     expect(course.slug).toBe("moi-2");
   });
 
+  it("never gives a Course the slug of the Learner's own lists", async () => {
+    const { operator } = await withOperator();
+
+    const course = await operator.createCourse({ title: "Của tôi", levelScale: "cefr" });
+
+    expect(course.slug).toBe("cua-toi-2");
+  });
+
   it("makes a slug for a title with no letters", async () => {
     const { operator } = await withOperator();
 

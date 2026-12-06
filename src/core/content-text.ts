@@ -23,10 +23,11 @@ export function tidyTitle(title: string): string {
 }
 
 /**
- * Slugs the app's own pages use next to a Course's or Deck's slug, so no
- * Course or Deck may take them.
+ * Slugs the app's own pages use next to a Course's or Deck's slug, such as
+ * /tu-vung/cua-toi beside /tu-vung/[khoa-hoc], so no Course or Deck may
+ * take them.
  */
-const RESERVED_SLUGS = new Set(["moi"]);
+const RESERVED_SLUGS = new Set(["moi", "cua-toi"]);
 
 /**
  * `text` as an unaccented slug of lowercase letters, digits and dashes, as
