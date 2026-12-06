@@ -1,8 +1,9 @@
-import { and, asc, count, eq, gte, inArray, max, notExists, sql } from "drizzle-orm";
+import { and, asc, count, eq, gte, inArray, max, not, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { listDecks, type CuratedDeckSummary, type LibraryWord } from "./curated-deck";
 import { dueCountToday, getLearner, learnWord } from "./daily-review";
+import { knowsWord } from "./known-word";
 import { libraryWordFields } from "./library-word";
 import { markStudiedDay } from "./studied-day";
 import { startOfDay } from "./time";
@@ -115,17 +116,7 @@ export function learnSessions(deps: CoreDeps) {
         .where(
           and(
             eq(schema.deckWord.deckId, deck.id),
-            notExists(
-              db
-                .select()
-                .from(schema.card)
-                .where(
-                  and(
-                    eq(schema.card.learnerId, learnerId),
-                    eq(schema.card.wordId, schema.word.id),
-                  ),
-                ),
-            ),
+            not(knowsWord(learnerId, schema.word.id)),
           ),
         )
         // Unsorted Words in Deck order, then those put off, earliest first.
@@ -171,15 +162,11 @@ export function learnSessions(deps: CoreDeps) {
       const rows = await db
         .select({
           ...libraryWordFields,
-          card: schema.card.id,
+          known: knowsWord(learnerId, schema.word.id),
           putOff: schema.skippedWord.createdAt,
         })
         .from(schema.deckWord)
         .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
-        .leftJoin(
-          schema.card,
-          and(eq(schema.card.wordId, schema.word.id), eq(schema.card.learnerId, learnerId)),
-        )
         .leftJoin(
           schema.skippedWord,
           and(
@@ -189,10 +176,10 @@ export function learnSessions(deps: CoreDeps) {
         )
         .where(eq(schema.deckWord.deckId, deck.id))
         .orderBy(asc(schema.deckWord.position));
-      return rows.map(({ card, putOff, ...word }) => ({
+      return rows.map(({ known, putOff, ...word }) => ({
         ...word,
-        // A Card outranks having been put off before.
-        status: card ? "learned" : putOff ? "later" : "new",
+        // Having the Word outranks having put it off before.
+        status: known ? "learned" : putOff ? "later" : "new",
       }));
     },
 
@@ -284,7 +271,7 @@ export function learnSessions(deps: CoreDeps) {
         .select({
           slug: schema.deck.slug,
           wordCount: count(schema.deckWord.wordId),
-          learnedCount: count(schema.card.id),
+          learnedCount: sql<number>`count(*) filter (where ${knowsWord(learnerId, schema.deckWord.wordId)})`.mapWith(Number),
           skippedCount: count(schema.skippedWord.wordId),
           lastLearned: max(schema.card.createdAt),
           lastSkipped: max(schema.skippedWord.createdAt),
