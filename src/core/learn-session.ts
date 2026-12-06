@@ -4,7 +4,7 @@ import type { CoreDeps, Db, Learner } from ".";
 import { listDecks, type CuratedDeckSummary, type LibraryWord } from "./curated-deck";
 import { dueCountToday, getLearner, learnWord } from "./daily-review";
 import { knowsWord } from "./known-word";
-import { libraryWordFields } from "./library-word";
+import { checkLearnableWord, libraryWordFields } from "./library-word";
 import { markStudiedDay } from "./studied-day";
 import { startOfDay } from "./time";
 
@@ -190,6 +190,7 @@ export function learnSessions(deps: CoreDeps) {
      */
     async skipWord(learnerId: string, wordId: string): Promise<void> {
       const now = clock.now();
+      await checkLearnableWord(db, learnerId, wordId);
       await db
         .insert(schema.skippedWord)
         .values({ learnerId, wordId, createdAt: now })

@@ -16,6 +16,8 @@ export function knowsWord(learnerId: string, wordId: AnyPgColumn) {
     join "word" "personal"
       on lower("personal"."term") = lower("library"."term")
       and "personal"."part_of_speech" = "library"."part_of_speech"
-    where "library"."id" = ${wordId} and "personal"."learner_id" = ${learnerId}
+    where "library"."id" = ${wordId}
+          and "library"."learner_id" is null
+          and "personal"."learner_id" = ${learnerId}
   ))`;
 }

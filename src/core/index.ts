@@ -11,6 +11,7 @@ import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { wordAudios, type WordAudio } from "./word-audio";
+import { personalWords } from "./personal-word";
 import { wordLists } from "./word-list";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
@@ -45,6 +46,7 @@ export function createCore(deps: CoreDeps) {
     ...translations(deps),
     ...wordAudios(deps),
     ...wordLists({ db, clock }),
+    ...personalWords({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -193,3 +195,9 @@ export type {
   WordListSummary,
   WordListWord,
 } from "./word-list";
+export {
+  PersonalWordInputError,
+  PersonalWordNotFoundError,
+  WordExistsError,
+} from "./personal-word";
+export type { PersonalWordInput } from "./personal-word";

@@ -1,4 +1,4 @@
-import { and, eq, isNull, ne, sql } from "drizzle-orm";
+import { and, eq, isNull, ne, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
@@ -16,6 +16,18 @@ import {
 
 /** Only Library Words, not any Learner's Personal Words. */
 export const isLibraryWord = isNull(schema.word.learnerId);
+
+/** Words the Learner may see: Library Words and their own Personal Words. */
+export function visibleTo(learnerId: string) {
+  return or(isLibraryWord, eq(schema.word.learnerId, learnerId));
+}
+
+/** Throws unless the Word `wordId` is one the Learner may learn: see visibleTo. */
+export async function checkLearnableWord(q: Db, learnerId: string, wordId: string) {
+  if ((await q.$count(schema.word, and(eq(schema.word.id, wordId), visibleTo(learnerId)))) === 0) {
+    throw new Error(`No Word "${wordId}" the Learner may learn`);
+  }
+}
 
 /** The columns of a Library Word, as LibraryWord has them. */
 export const libraryWordFields = {
