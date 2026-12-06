@@ -1,0 +1,827 @@
+{
+  "slug": "ielts-c1-cong-viec",
+  "course": "ielts",
+  "level": "7.0-8.0",
+  "topic": "cong-viec",
+  "words": [
+    {
+      "term": "coordinate",
+      "partOfSpeech": "v",
+      "meaning": "phối hợp",
+      "ipaUk": "/kəʊˈɔːdɪneɪt/",
+      "ipaUs": "/koʊˈɔːrdɪneɪt/",
+      "example": "We need to coordinate our efforts to finish the project on time.",
+      "exampleTranslation": "Chúng ta cần phối hợp nỗ lực để hoàn thành dự án đúng hạn."
+    },
+    {
+      "term": "subsidy",
+      "partOfSpeech": "n",
+      "meaning": "trợ cấp",
+      "ipaUk": "/ˈsʌbsədi/",
+      "ipaUs": "/ˈsʌbsədi/",
+      "example": "The government provides a subsidy for farmers.",
+      "exampleTranslation": "Chính phủ cung cấp trợ cấp cho nông dân."
+    },
+    {
+      "term": "hierarchy",
+      "partOfSpeech": "n",
+      "meaning": "hệ thống phân cấp",
+      "ipaUk": "/ˈhaɪərɑːki/",
+      "ipaUs": "/ˈhaɪərɑːrki/",
+      "example": "She rose quickly through the company hierarchy.",
+      "exampleTranslation": "Cô ấy thăng tiến nhanh trong hệ thống cấp bậc của công ty."
+    },
+    {
+      "term": "successor",
+      "partOfSpeech": "n",
+      "meaning": "người kế nhiệm",
+      "ipaUk": "/səkˈsesə(r)/",
+      "ipaUs": "/səkˈsesər/",
+      "example": "She was appointed as his successor after he retired.",
+      "exampleTranslation": "Cô ấy được bổ nhiệm làm người kế nhiệm ông sau khi ông nghỉ hưu."
+    },
+    {
+      "term": "commodity",
+      "partOfSpeech": "n",
+      "meaning": "hàng hoá",
+      "ipaUk": "/kəˈmɒdəti/",
+      "ipaUs": "/kəˈmɑːdəti/",
+      "example": "Oil is a valuable commodity in the global market.",
+      "exampleTranslation": "Dầu mỏ là một loại hàng hoá có giá trị trên thị trường toàn cầu."
+    },
+    {
+      "term": "inspect",
+      "partOfSpeech": "v",
+      "meaning": "kiểm tra",
+      "ipaUk": "/ɪnˈspekt/",
+      "ipaUs": "/ɪnˈspekt/",
+      "example": "The officer will inspect the building.",
+      "exampleTranslation": "Viên chức sẽ kiểm tra toà nhà."
+    },
+    {
+      "term": "practitioner",
+      "partOfSpeech": "n",
+      "meaning": "người hành nghề",
+      "ipaUk": "/prækˈtɪʃənə(r)/",
+      "ipaUs": "/prækˈtɪʃənər/",
+      "example": "He is a medical practitioner.",
+      "exampleTranslation": "Ông ấy là một người hành nghề y."
+    },
+    {
+      "term": "administer",
+      "partOfSpeech": "v",
+      "meaning": "quản lý, điều hành",
+      "ipaUk": "/ədˈmɪnɪstə(r)/",
+      "ipaUs": "/ədˈmɪnɪstər/",
+      "example": "The fund is administered by the local council.",
+      "exampleTranslation": "Quỹ này do hội đồng địa phương quản lý."
+    },
+    {
+      "term": "administrative",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc hành chính",
+      "ipaUk": "/ədˈmɪnɪstrətɪv/",
+      "ipaUs": "/ədˈmɪnɪstreɪtɪv/",
+      "example": "She handles all administrative tasks in the office.",
+      "exampleTranslation": "Cô ấy xử lý tất cả các công việc hành chính trong văn phòng."
+    },
+    {
+      "term": "administrator",
+      "partOfSpeech": "n",
+      "meaning": "người quản lý hành chính",
+      "ipaUk": "/ədˈmɪnɪstreɪtə(r)/",
+      "ipaUs": "/ədˈmɪnɪstreɪtər/",
+      "example": "The school administrator handled the scheduling conflict efficiently.",
+      "exampleTranslation": "Quản trị viên của trường đã xử lý xung đột lịch trình một cách hiệu quả."
+    },
+    {
+      "term": "aide",
+      "partOfSpeech": "n",
+      "meaning": "trợ lý",
+      "ipaUk": "/eɪd/",
+      "ipaUs": "/eɪd/",
+      "example": "The president's aide scheduled the meeting.",
+      "exampleTranslation": "Trợ lý của tổng thống đã lên lịch cuộc họp."
+    },
+    {
+      "term": "appoint",
+      "partOfSpeech": "v",
+      "meaning": "bổ nhiệm",
+      "ipaUk": "/əˈpɔɪnt/",
+      "ipaUs": "/əˈpɔɪnt/",
+      "example": "They appointed a new manager for the department.",
+      "exampleTranslation": "Họ đã bổ nhiệm một quản lý mới cho bộ phận."
+    },
+    {
+      "term": "audit",
+      "partOfSpeech": "n",
+      "meaning": "kiểm toán",
+      "ipaUk": "/ˈɔːdɪt/",
+      "ipaUs": "/ˈɔːdɪt/",
+      "example": "The company undergoes an annual audit to ensure compliance.",
+      "exampleTranslation": "Công ty trải qua kiểm toán hàng năm để đảm bảo tuân thủ."
+    },
+    {
+      "term": "benchmark",
+      "partOfSpeech": "n",
+      "meaning": "tiêu chuẩn",
+      "ipaUk": "/ˈbentʃmɑːk/",
+      "ipaUs": "/ˈbentʃmɑːrk/",
+      "example": "This test is a benchmark for student performance.",
+      "exampleTranslation": "Bài kiểm tra này là tiêu chuẩn cho thành tích học sinh."
+    },
+    {
+      "term": "bonus",
+      "partOfSpeech": "n",
+      "meaning": "tiền thưởng",
+      "ipaUk": "/ˈbəʊnəs/",
+      "ipaUs": "/ˈboʊnəs/",
+      "example": "She received a bonus for her excellent work.",
+      "exampleTranslation": "Cô ấy nhận được tiền thưởng vì công việc xuất sắc."
+    },
+    {
+      "term": "boom",
+      "partOfSpeech": "n",
+      "meaning": "sự bùng nổ",
+      "ipaUk": "/buːm/",
+      "ipaUs": "/buːm/",
+      "example": "The economic boom created many jobs.",
+      "exampleTranslation": "Sự bùng nổ kinh tế đã tạo ra nhiều việc làm."
+    },
+    {
+      "term": "capability",
+      "partOfSpeech": "n",
+      "meaning": "năng lực",
+      "ipaUk": "/ˌkeɪpəˈbɪləti/",
+      "ipaUs": "/ˌkeɪpəˈbɪləti/",
+      "example": "The new software has the capability to process large datasets.",
+      "exampleTranslation": "Phần mềm mới có năng lực xử lý các tập dữ liệu lớn."
+    },
+    {
+      "term": "capitalism",
+      "partOfSpeech": "n",
+      "meaning": "chủ nghĩa tư bản",
+      "ipaUk": "/ˈkæpɪtəlɪzəm/",
+      "ipaUs": "/ˈkæpɪtəlɪzəm/",
+      "example": "Capitalism encourages competition and innovation.",
+      "exampleTranslation": "Chủ nghĩa tư bản khuyến khích cạnh tranh và đổi mới."
+    },
+    {
+      "term": "chamber",
+      "partOfSpeech": "n",
+      "meaning": "phòng họp",
+      "ipaUk": "/ˈtʃeɪmbə(r)/",
+      "ipaUs": "/ˈtʃeɪmbər/",
+      "example": "The council met in the chamber.",
+      "exampleTranslation": "Hội đồng đã họp trong phòng họp."
+    },
+    {
+      "term": "collaborate",
+      "partOfSpeech": "v",
+      "meaning": "cộng tác",
+      "ipaUk": "/kəˈlæbəreɪt/",
+      "ipaUs": "/kəˈlæbəreɪt/",
+      "example": "The two companies decided to collaborate on the project.",
+      "exampleTranslation": "Hai công ty quyết định cộng tác trong dự án."
+    },
+    {
+      "term": "collaboration",
+      "partOfSpeech": "n",
+      "meaning": "sự cộng tác",
+      "ipaUk": "/kəˌlæbəˈreɪʃn/",
+      "ipaUs": "/kəˌlæbəˈreɪʃn/",
+      "example": "Collaboration between departments improved efficiency.",
+      "exampleTranslation": "Sự cộng tác giữa các phòng ban đã cải thiện hiệu quả."
+    },
+    {
+      "term": "commerce",
+      "partOfSpeech": "n",
+      "meaning": "thương mại",
+      "ipaUk": "/ˈkɒmɜːs/",
+      "ipaUs": "/ˈkɑːmɜːrs/",
+      "example": "International commerce has increased in recent years.",
+      "exampleTranslation": "Thương mại quốc tế đã tăng trong những năm gần đây."
+    },
+    {
+      "term": "competence",
+      "partOfSpeech": "n",
+      "meaning": "năng lực",
+      "ipaUk": "/ˈkɒmpɪtəns/",
+      "ipaUs": "/ˈkɑːmpɪtəns/",
+      "example": "The job requires a high level of competence in English.",
+      "exampleTranslation": "Công việc đòi hỏi năng lực tiếng Anh cao."
+    },
+    {
+      "term": "competent",
+      "partOfSpeech": "adj",
+      "meaning": "có năng lực",
+      "ipaUk": "/ˈkɒmpɪtənt/",
+      "ipaUs": "/ˈkɑːmpɪtənt/",
+      "example": "She is a competent and experienced manager.",
+      "exampleTranslation": "Cô ấy là một người quản lý có năng lực và kinh nghiệm."
+    },
+    {
+      "term": "consultation",
+      "partOfSpeech": "n",
+      "meaning": "sự tham vấn, tư vấn",
+      "ipaUk": "/ˌkɒnslˈteɪʃn/",
+      "ipaUs": "/ˌkɑːnslˈteɪʃn/",
+      "example": "The consultation with the lawyer lasted an hour.",
+      "exampleTranslation": "Buổi tư vấn với luật sư kéo dài một giờ."
+    },
+    {
+      "term": "contractor",
+      "partOfSpeech": "n",
+      "meaning": "nhà thầu",
+      "ipaUk": "/kənˈtræktə(r)/",
+      "ipaUs": "/ˈkɑːntræktər/",
+      "example": "The contractor finished the renovation on time.",
+      "exampleTranslation": "Nhà thầu đã hoàn thành việc cải tạo đúng hạn."
+    },
+    {
+      "term": "contributor",
+      "partOfSpeech": "n",
+      "meaning": "cộng tác viên, người đóng góp",
+      "ipaUk": "/kənˈtrɪbjətə(r)/",
+      "ipaUs": "/kənˈtrɪbjətər/",
+      "example": "She is a regular contributor to the magazine.",
+      "exampleTranslation": "Cô ấy là cộng tác viên thường xuyên của tạp chí."
+    },
+    {
+      "term": "coordination",
+      "partOfSpeech": "n",
+      "meaning": "sự phối hợp",
+      "ipaUk": "/kəʊˌɔːdɪˈneɪʃn/",
+      "ipaUs": "/koʊˌɔːrdɪˈneɪʃn/",
+      "example": "Good coordination between departments is essential.",
+      "exampleTranslation": "Sự phối hợp tốt giữa các phòng ban là điều cần thiết."
+    },
+    {
+      "term": "coordinator",
+      "partOfSpeech": "n",
+      "meaning": "điều phối viên",
+      "ipaUk": "/kəʊˈɔːdɪneɪtə(r)/",
+      "ipaUs": "/koʊˈɔːrdɪneɪtər/",
+      "example": "She works as a project coordinator.",
+      "exampleTranslation": "Cô ấy làm điều phối viên dự án."
+    },
+    {
+      "term": "counterpart",
+      "partOfSpeech": "n",
+      "meaning": "bên tương ứng",
+      "ipaUk": "/ˈkaʊntəpɑːt/",
+      "ipaUs": "/ˈkaʊntərpɑːrt/",
+      "example": "The foreign minister met with his French counterpart.",
+      "exampleTranslation": "Bộ trưởng ngoại giao đã gặp người đồng cấp Pháp của mình."
+    },
+    {
+      "term": "decision-making",
+      "partOfSpeech": "n",
+      "meaning": "ra quyết định",
+      "ipaUk": "/dɪˈsɪʒn meɪkɪŋ/",
+      "ipaUs": "/dɪˈsɪʒn meɪkɪŋ/",
+      "example": "Good decision-making is essential for a leader.",
+      "exampleTranslation": "Việc ra quyết định tốt là điều cần thiết cho một nhà lãnh đạo."
+    },
+    {
+      "term": "deploy",
+      "partOfSpeech": "v",
+      "meaning": "triển khai",
+      "ipaUk": "/dɪˈplɔɪ/",
+      "ipaUs": "/dɪˈplɔɪ/",
+      "example": "The government deployed troops to the area.",
+      "exampleTranslation": "Chính phủ đã triển khai quân tới khu vực này."
+    },
+    {
+      "term": "deployment",
+      "partOfSpeech": "n",
+      "meaning": "sự triển khai",
+      "ipaUk": "/dɪˈplɔɪmənt/",
+      "ipaUs": "/dɪˈplɔɪmənt/",
+      "example": "The deployment of troops was completed on schedule.",
+      "exampleTranslation": "Việc triển khai quân đội đã hoàn thành đúng kế hoạch."
+    },
+    {
+      "term": "deputy",
+      "partOfSpeech": "n",
+      "meaning": "phó, người thay thế",
+      "ipaUk": "/ˈdepjuti/",
+      "ipaUs": "/ˈdepjuti/",
+      "example": "The deputy manager will take over while the boss is away.",
+      "exampleTranslation": "Phó giám đốc sẽ tiếp quản khi sếp đi vắng."
+    },
+    {
+      "term": "designate",
+      "partOfSpeech": "v",
+      "meaning": "chỉ định",
+      "ipaUk": "/ˈdezɪɡneɪt/",
+      "ipaUs": "/ˈdezɪɡneɪt/",
+      "example": "The manager designated her as the team leader.",
+      "exampleTranslation": "Người quản lý đã chỉ định cô ấy làm trưởng nhóm."
+    },
+    {
+      "term": "discharge",
+      "partOfSpeech": "v",
+      "meaning": "cho xuất ngũ, cho thôi phục vụ",
+      "ipaUk": "/dɪsˈtʃɑːdʒ/",
+      "ipaUs": "/dɪsˈtʃɑːrdʒ/",
+      "example": "He was discharged from the army after being injured.",
+      "exampleTranslation": "Anh ấy được cho xuất ngũ sau khi bị thương."
+    },
+    {
+      "term": "dismissal",
+      "partOfSpeech": "n",
+      "meaning": "sự sa thải",
+      "ipaUk": "/dɪsˈmɪsl/",
+      "ipaUs": "/dɪsˈmɪsl/",
+      "example": "His dismissal was unexpected.",
+      "exampleTranslation": "Sự sa thải của anh ấy thật bất ngờ."
+    },
+    {
+      "term": "earnings",
+      "partOfSpeech": "n",
+      "meaning": "thu nhập, tiền lương",
+      "ipaUk": "/ˈɜːnɪŋz/",
+      "ipaUs": "/ˈɜːrnɪŋz/",
+      "example": "His earnings have increased since he changed jobs.",
+      "exampleTranslation": "Thu nhập của anh ấy đã tăng từ khi đổi việc."
+    },
+    {
+      "term": "efficiency",
+      "partOfSpeech": "n",
+      "meaning": "hiệu suất",
+      "ipaUk": "/ɪˈfɪʃnsi/",
+      "ipaUs": "/ɪˈfɪʃnsi/",
+      "example": "Improving energy efficiency can save money and protect the environment.",
+      "exampleTranslation": "Cải thiện hiệu suất năng lượng có thể tiết kiệm tiền và bảo vệ môi trường."
+    },
+    {
+      "term": "enterprise",
+      "partOfSpeech": "n",
+      "meaning": "doanh nghiệp, công ty",
+      "ipaUk": "/ˈentəpraɪz/",
+      "ipaUs": "/ˈentərpraɪz/",
+      "example": "She started a small enterprise selling handmade crafts.",
+      "exampleTranslation": "Cô ấy bắt đầu một doanh nghiệp nhỏ bán đồ thủ công."
+    },
+    {
+      "term": "establishment",
+      "partOfSpeech": "n",
+      "meaning": "cơ sở, tổ chức",
+      "ipaUk": "/ɪˈstæblɪʃmənt/",
+      "ipaUs": "/ɪˈstæblɪʃmənt/",
+      "example": "The hotel is a comfortable establishment.",
+      "exampleTranslation": "Khách sạn là một cơ sở tiện nghi."
+    },
+    {
+      "term": "expenditure",
+      "partOfSpeech": "n",
+      "meaning": "sự chi tiêu",
+      "ipaUk": "/ɪkˈspendɪtʃə(r)/",
+      "ipaUs": "/ɪkˈspendɪtʃər/",
+      "example": "The government's expenditure on healthcare has increased significantly.",
+      "exampleTranslation": "Chi tiêu của chính phủ cho y tế đã tăng đáng kể."
+    },
+    {
+      "term": "franchise",
+      "partOfSpeech": "n",
+      "meaning": "nhượng quyền",
+      "ipaUk": "/ˈfræntʃaɪz/",
+      "ipaUs": "/ˈfræntʃaɪz/",
+      "example": "They opened a fast-food franchise in the city centre.",
+      "exampleTranslation": "Họ mở một nhượng quyền thức ăn nhanh ở trung tâm thành phố."
+    },
+    {
+      "term": "handling",
+      "partOfSpeech": "n",
+      "meaning": "sự xử lý, điều khiển",
+      "ipaUk": "/ˈhændlɪŋ/",
+      "ipaUs": "/ˈhændlɪŋ/",
+      "example": "The government was criticised for its handling of the crisis.",
+      "exampleTranslation": "Chính phủ bị chỉ trích vì cách xử lý cuộc khủng hoảng."
+    },
+    {
+      "term": "implementation",
+      "partOfSpeech": "n",
+      "meaning": "sự thực hiện, triển khai",
+      "ipaUk": "/ˌɪmplɪmenˈteɪʃn/",
+      "ipaUs": "/ˌɪmplɪmenˈteɪʃn/",
+      "example": "The implementation of the new system will take six months.",
+      "exampleTranslation": "Việc triển khai hệ thống mới sẽ mất sáu tháng."
+    },
+    {
+      "term": "inspection",
+      "partOfSpeech": "n",
+      "meaning": "sự kiểm tra",
+      "ipaUk": "/ɪnˈspekʃn/",
+      "ipaUs": "/ɪnˈspekʃn/",
+      "example": "The school had an inspection last week.",
+      "exampleTranslation": "Tuần trước trường đã có một đợt thanh tra."
+    },
+    {
+      "term": "marketplace",
+      "partOfSpeech": "n",
+      "meaning": "thị trường cạnh tranh",
+      "ipaUk": "/ˈmɑːkɪtpleɪs/",
+      "ipaUs": "/ˈmɑːrkɪtpleɪs/",
+      "example": "The company must adapt to survive in the global marketplace.",
+      "exampleTranslation": "Công ty phải thích nghi để tồn tại trong thị trường toàn cầu."
+    },
+    {
+      "term": "memo",
+      "partOfSpeech": "n",
+      "meaning": "bản ghi nhớ",
+      "ipaUk": "/ˈmeməʊ/",
+      "ipaUs": "/ˈmemoʊ/",
+      "example": "She sent a memo to all staff about the new policy.",
+      "exampleTranslation": "Cô ấy đã gửi một bản ghi nhớ cho tất cả nhân viên về chính sách mới."
+    },
+    {
+      "term": "mentor",
+      "partOfSpeech": "n",
+      "meaning": "người cố vấn",
+      "ipaUk": "/ˈmentɔː(r)/",
+      "ipaUs": "/ˈmentɔːr/",
+      "example": "My mentor helped me develop my career.",
+      "exampleTranslation": "Người cố vấn của tôi đã giúp tôi phát triển sự nghiệp."
+    },
+    {
+      "term": "merchant",
+      "partOfSpeech": "n",
+      "meaning": "thương nhân",
+      "ipaUk": "/ˈmɜːtʃənt/",
+      "ipaUs": "/ˈmɜːrtʃənt/",
+      "example": "The merchant sold spices from Asia.",
+      "exampleTranslation": "Người thương nhân bán gia vị từ châu Á."
+    },
+    {
+      "term": "merger",
+      "partOfSpeech": "n",
+      "meaning": "sự sáp nhập",
+      "ipaUk": "/ˈmɜːdʒə(r)/",
+      "ipaUs": "/ˈmɜːrdʒər/",
+      "example": "The merger created the largest bank in the country.",
+      "exampleTranslation": "Sự sáp nhập đã tạo ra ngân hàng lớn nhất trong nước."
+    },
+    {
+      "term": "mining",
+      "partOfSpeech": "n",
+      "meaning": "khai thác mỏ",
+      "ipaUk": "/ˈmaɪnɪŋ/",
+      "ipaUs": "/ˈmaɪnɪŋ/",
+      "example": "Mining is a major industry in this region.",
+      "exampleTranslation": "Khai thác mỏ là một ngành công nghiệp chính ở khu vực này."
+    },
+    {
+      "term": "monopoly",
+      "partOfSpeech": "n",
+      "meaning": "độc quyền",
+      "ipaUk": "/məˈnɒpəli/",
+      "ipaUs": "/məˈnɑːpəli/",
+      "example": "The company has a monopoly on internet services in this area.",
+      "exampleTranslation": "Công ty độc quyền dịch vụ internet ở khu vực này."
+    },
+    {
+      "term": "niche",
+      "partOfSpeech": "n",
+      "meaning": "vị trí phù hợp",
+      "ipaUk": "/niːʃ/",
+      "ipaUs": "/niːʃ/",
+      "example": "She found her niche in the marketing department.",
+      "exampleTranslation": "Cô ấy tìm được vai trò phù hợp trong phòng tiếp thị."
+    },
+    {
+      "term": "operational",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc hoạt động",
+      "ipaUk": "/ˌɒpəˈreɪʃənl/",
+      "ipaUs": "/ˌɑːpəˈreɪʃənl/",
+      "example": "The company has had some operational problems.",
+      "exampleTranslation": "Công ty đã gặp một số vấn đề trong vận hành."
+    },
+    {
+      "term": "organisational",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc tổ chức",
+      "ipaUk": "/ˌɔːɡənaɪˈzeɪʃənl/",
+      "ipaUs": "/ˌɔːrɡənəˈzeɪʃənl/",
+      "example": "We need to improve organisational efficiency.",
+      "exampleTranslation": "Chúng ta cần cải thiện hiệu quả tổ chức."
+    },
+    {
+      "term": "outlet",
+      "partOfSpeech": "n",
+      "meaning": "cửa hàng (của một hãng)",
+      "ipaUk": "/ˈaʊtlet/",
+      "ipaUs": "/ˈaʊtlet/",
+      "example": "She bought a dress at the factory outlet.",
+      "exampleTranslation": "Cô ấy đã mua một chiếc váy ở cửa hàng giảm giá của nhà máy."
+    },
+    {
+      "term": "oversee",
+      "partOfSpeech": "v",
+      "meaning": "giám sát",
+      "ipaUk": "/ˌəʊvəˈsiː/",
+      "ipaUs": "/ˌoʊvərˈsiː/",
+      "example": "The manager oversees the entire production process.",
+      "exampleTranslation": "Người quản lý giám sát toàn bộ quy trình sản xuất."
+    },
+    {
+      "term": "peasant",
+      "partOfSpeech": "n",
+      "meaning": "nông dân",
+      "ipaUk": "/ˈpeznt/",
+      "ipaUs": "/ˈpeznt/",
+      "example": "In the past, peasants worked the land for the lord.",
+      "exampleTranslation": "Ngày xưa, nông dân làm việc trên đất cho lãnh chúa."
+    },
+    {
+      "term": "personnel",
+      "partOfSpeech": "n",
+      "meaning": "nhân sự",
+      "ipaUk": "/ˌpɜːsəˈnel/",
+      "ipaUs": "/ˌpɜːrsəˈnel/",
+      "example": "The company is hiring new personnel.",
+      "exampleTranslation": "Công ty đang tuyển dụng nhân sự mới."
+    },
+    {
+      "term": "portfolio",
+      "partOfSpeech": "n",
+      "meaning": "cặp tài liệu",
+      "ipaUk": "/pɔːtˈfəʊliəʊ/",
+      "ipaUs": "/pɔːrtˈfoʊlioʊ/",
+      "example": "She carried her portfolio to the art exhibition.",
+      "exampleTranslation": "Cô ấy mang cặp tài liệu đến triển lãm nghệ thuật."
+    },
+    {
+      "term": "predecessor",
+      "partOfSpeech": "n",
+      "meaning": "người tiền nhiệm",
+      "ipaUk": "/ˈpriːdəsesə(r)/",
+      "ipaUs": "/ˈpredəsesər/",
+      "example": "The new manager is more experienced than his predecessor.",
+      "exampleTranslation": "Người quản lý mới có nhiều kinh nghiệm hơn người tiền nhiệm."
+    },
+    {
+      "term": "privatisation",
+      "partOfSpeech": "n",
+      "meaning": "tư nhân hoá",
+      "ipaUk": "/ˌpraɪvətaɪˈzeɪʃn/",
+      "ipaUs": "/ˌpraɪvətəˈzeɪʃn/",
+      "example": "The privatisation of state-owned enterprises sparked debate.",
+      "exampleTranslation": "Việc tư nhân hoá các doanh nghiệp nhà nước đã gây ra tranh luận."
+    },
+    {
+      "term": "productive",
+      "partOfSpeech": "adj",
+      "meaning": "có năng suất cao",
+      "ipaUk": "/prəˈdʌktɪv/",
+      "ipaUs": "/prəˈdʌktɪv/",
+      "example": "She is a very productive worker.",
+      "exampleTranslation": "Cô ấy là một công nhân rất có năng suất."
+    },
+    {
+      "term": "productivity",
+      "partOfSpeech": "n",
+      "meaning": "năng suất",
+      "ipaUk": "/ˌprɒdʌkˈtɪvəti/",
+      "ipaUs": "/ˌproʊdʌkˈtɪvəti/",
+      "example": "The new system improved productivity in the office.",
+      "exampleTranslation": "Hệ thống mới đã cải thiện năng suất trong văn phòng."
+    },
+    {
+      "term": "profitable",
+      "partOfSpeech": "adj",
+      "meaning": "có lợi nhuận",
+      "ipaUk": "/ˈprɒfɪtəbl/",
+      "ipaUs": "/ˈprɑːfɪtəbl/",
+      "example": "The business became profitable after two years.",
+      "exampleTranslation": "Doanh nghiệp trở nên có lợi nhuận sau hai năm."
+    },
+    {
+      "term": "proposition",
+      "partOfSpeech": "n",
+      "meaning": "đề nghị, kiến nghị",
+      "ipaUk": "/ˌprɒpəˈzɪʃn/",
+      "ipaUs": "/ˌprɑːpəˈzɪʃn/",
+      "example": "His proposition for a new business venture was well received.",
+      "exampleTranslation": "Đề nghị của anh ấy về một dự án kinh doanh mới đã được đón nhận tốt."
+    },
+    {
+      "term": "quota",
+      "partOfSpeech": "n",
+      "meaning": "hạn ngạch",
+      "ipaUk": "/ˈkwəʊtə/",
+      "ipaUs": "/ˈkwoʊtə/",
+      "example": "Each country has an import quota for certain goods.",
+      "exampleTranslation": "Mỗi quốc gia có một hạn ngạch nhập khẩu cho một số hàng hoá nhất định."
+    },
+    {
+      "term": "ranking",
+      "partOfSpeech": "n",
+      "meaning": "xếp hạng",
+      "ipaUk": "/ˈræŋkɪŋ/",
+      "ipaUs": "/ˈræŋkɪŋ/",
+      "example": "The team has risen to third place in the world rankings.",
+      "exampleTranslation": "Đội đã vươn lên vị trí thứ ba trên bảng xếp hạng thế giới."
+    },
+    {
+      "term": "resignation",
+      "partOfSpeech": "n",
+      "meaning": "sự từ chức",
+      "ipaUk": "/ˌrezɪɡˈneɪʃn/",
+      "ipaUs": "/ˌrezɪɡˈneɪʃn/",
+      "example": "Her resignation was accepted by the board of directors.",
+      "exampleTranslation": "Đơn từ chức của cô ấy đã được hội đồng quản trị chấp nhận."
+    },
+    {
+      "term": "sack",
+      "partOfSpeech": "v",
+      "meaning": "sa thải",
+      "ipaUk": "/sæk/",
+      "ipaUs": "/sæk/",
+      "example": "He was sacked for stealing.",
+      "exampleTranslation": "Anh ta bị sa thải vì ăn cắp."
+    },
+    {
+      "term": "shareholder",
+      "partOfSpeech": "n",
+      "meaning": "cổ đông",
+      "ipaUk": "/ˈʃeəhəʊldə(r)/",
+      "ipaUs": "/ˈʃerhoʊldər/",
+      "example": "The shareholders voted to approve the merger.",
+      "exampleTranslation": "Các cổ đông đã bỏ phiếu thông qua việc sáp nhập."
+    },
+    {
+      "term": "specialised",
+      "partOfSpeech": "adj",
+      "meaning": "chuyên biệt",
+      "ipaUk": "/ˈspeʃəlaɪzd/",
+      "ipaUs": "/ˈspeʃəlaɪzd/",
+      "example": "This is a highly specialised field of research.",
+      "exampleTranslation": "Đây là một lĩnh vực nghiên cứu có tính chuyên biệt cao."
+    },
+    {
+      "term": "strategic",
+      "partOfSpeech": "adj",
+      "meaning": "chiến lược",
+      "ipaUk": "/strəˈtiːdʒɪk/",
+      "ipaUs": "/strəˈtiːdʒɪk/",
+      "example": "We need a strategic plan for growth.",
+      "exampleTranslation": "Chúng ta cần một kế hoạch chiến lược để phát triển."
+    },
+    {
+      "term": "supervise",
+      "partOfSpeech": "v",
+      "meaning": "giám sát",
+      "ipaUk": "/ˈsuːpəvaɪz/",
+      "ipaUs": "/ˈsuːpərvaɪz/",
+      "example": "She supervises a team of ten people.",
+      "exampleTranslation": "Cô ấy giám sát một nhóm mười người."
+    },
+    {
+      "term": "supervision",
+      "partOfSpeech": "n",
+      "meaning": "sự giám sát",
+      "ipaUk": "/ˌsuːpəˈvɪʒn/",
+      "ipaUs": "/ˌsuːpərˈvɪʒn/",
+      "example": "The project is under my supervision.",
+      "exampleTranslation": "Dự án đang dưới sự giám sát của tôi."
+    },
+    {
+      "term": "supervisor",
+      "partOfSpeech": "n",
+      "meaning": "người giám sát",
+      "ipaUk": "/ˈsuːpəvaɪzə(r)/",
+      "ipaUs": "/ˈsuːpərvaɪzər/",
+      "example": "My supervisor approved my leave request.",
+      "exampleTranslation": "Người giám sát của tôi đã phê duyệt đơn xin nghỉ phép."
+    },
+    {
+      "term": "suspension",
+      "partOfSpeech": "n",
+      "meaning": "sự đình chỉ",
+      "ipaUk": "/səˈspenʃn/",
+      "ipaUs": "/səˈspenʃn/",
+      "example": "The player was given a three-match suspension.",
+      "exampleTranslation": "Cầu thủ bị treo giò ba trận."
+    },
+    {
+      "term": "tenure",
+      "partOfSpeech": "n",
+      "meaning": "nhiệm kỳ",
+      "ipaUk": "/ˈtenjə(r)/",
+      "ipaUs": "/ˈtenjər/",
+      "example": "During his four-year tenure as mayor, the city changed a great deal.",
+      "exampleTranslation": "Trong nhiệm kỳ thị trưởng bốn năm của ông, thành phố đã thay đổi rất nhiều."
+    },
+    {
+      "term": "trustee",
+      "partOfSpeech": "n",
+      "meaning": "người được uỷ thác",
+      "ipaUk": "/trʌˈstiː/",
+      "ipaUs": "/trʌˈstiː/",
+      "example": "The trustee managed the funds for the charity.",
+      "exampleTranslation": "Người được uỷ thác đã quản lý quỹ cho tổ chức từ thiện."
+    },
+    {
+      "term": "turnover",
+      "partOfSpeech": "n",
+      "meaning": "doanh thu",
+      "ipaUk": "/ˈtɜːnəʊvə(r)/",
+      "ipaUs": "/ˈtɜːrnoʊvər/",
+      "example": "The company's turnover increased by 10% this year.",
+      "exampleTranslation": "Doanh thu của công ty đã tăng 10% trong năm nay."
+    },
+    {
+      "term": "venture",
+      "partOfSpeech": "n",
+      "meaning": "dự án mạo hiểm",
+      "ipaUk": "/ˈventʃə(r)/",
+      "ipaUs": "/ˈventʃər/",
+      "example": "Starting a new business is a risky venture.",
+      "exampleTranslation": "Bắt đầu một doanh nghiệp mới là một dự án mạo hiểm."
+    },
+    {
+      "term": "warehouse",
+      "partOfSpeech": "n",
+      "meaning": "nhà kho",
+      "ipaUk": "/ˈweəhaʊs/",
+      "ipaUs": "/ˈwerhaʊs/",
+      "example": "The goods are stored in a warehouse before being sent to shops.",
+      "exampleTranslation": "Hàng hoá được lưu trữ trong nhà kho trước khi chuyển đến các cửa hàng."
+    },
+    {
+      "term": "employee retention",
+      "partOfSpeech": "phrase",
+      "meaning": "khả năng giữ chân nhân viên",
+      "ipaUk": "/ɪmˈplɔɪiː rɪˈtenʃn/",
+      "ipaUs": "/ɪmˈplɔɪiː rɪˈtenʃn/",
+      "example": "Flexible hours improved employee retention at the call centre.",
+      "exampleTranslation": "Giờ làm linh hoạt đã cải thiện khả năng giữ chân nhân viên tại trung tâm chăm sóc khách hàng."
+    },
+    {
+      "term": "inclusive employment",
+      "partOfSpeech": "phrase",
+      "meaning": "việc làm hoà nhập",
+      "ipaUk": "/ɪnˈkluːsɪv ɪmˈplɔɪmənt/",
+      "ipaUs": "/ɪnˈkluːsɪv ɪmˈplɔɪmənt/",
+      "example": "Quiet workspaces support inclusive employment for autistic staff.",
+      "exampleTranslation": "Không gian làm việc yên tĩnh hỗ trợ việc làm hoà nhập cho nhân viên tự kỷ."
+    },
+    {
+      "term": "lifelong upskilling",
+      "partOfSpeech": "phrase",
+      "meaning": "nâng cao kỹ năng suốt đời",
+      "ipaUk": "/ˈlaɪflɒŋ ˈʌpskɪlɪŋ/",
+      "ipaUs": "/ˈlaɪflɔːŋ ˈʌpskɪlɪŋ/",
+      "example": "Automation makes lifelong upskilling a necessity, not a luxury.",
+      "exampleTranslation": "Tự động hoá khiến nâng cao kỹ năng suốt đời trở thành điều tất yếu, chứ không phải xa xỉ."
+    },
+    {
+      "term": "multinational",
+      "partOfSpeech": "n",
+      "meaning": "công ty đa quốc gia",
+      "ipaUk": "/ˌmʌltiˈnæʃnəl/",
+      "ipaUs": "/ˌmʌltiˈnæʃnəl/",
+      "example": "She works for a large multinational with offices in thirty countries.",
+      "exampleTranslation": "Cô ấy làm việc cho một công ty đa quốc gia lớn có văn phòng ở ba mươi nước."
+    },
+    {
+      "term": "stakeholder",
+      "partOfSpeech": "n",
+      "meaning": "bên liên quan (có quyền lợi)",
+      "ipaUk": "/ˈsteɪkhəʊldə(r)/",
+      "ipaUs": "/ˈsteɪkhoʊldər/",
+      "example": "The company must consider the interests of all its stakeholders, including employees and customers.",
+      "exampleTranslation": "Công ty phải cân nhắc lợi ích của mọi bên liên quan, kể cả nhân viên và khách hàng."
+    },
+    {
+      "term": "start-up",
+      "partOfSpeech": "n",
+      "meaning": "công ty khởi nghiệp",
+      "ipaUk": "/ˈstɑːt ʌp/",
+      "ipaUs": "/ˈstɑːrt ʌp/",
+      "example": "She left her job at the bank to set up a tech start-up.",
+      "exampleTranslation": "Cô ấy nghỉ việc ở ngân hàng để thành lập một công ty khởi nghiệp công nghệ."
+    },
+    {
+      "term": "work-family balance",
+      "partOfSpeech": "phrase",
+      "meaning": "cân bằng giữa công việc và gia đình",
+      "ipaUk": "/wɜːk ˈfæməli ˈbæləns/",
+      "ipaUs": "/wɜːrk ˈfæməli ˈbæləns/",
+      "example": "Flexible shifts gave nurses a better work-family balance.",
+      "exampleTranslation": "Ca làm việc linh hoạt mang lại cho y tá sự cân bằng giữa công việc và gia đình tốt hơn."
+    },
+    {
+      "term": "worker mobility",
+      "partOfSpeech": "phrase",
+      "meaning": "khả năng dịch chuyển của lao động",
+      "ipaUk": "/ˈwɜːkə(r) məʊˈbɪləti/",
+      "ipaUs": "/ˈwɜːrkər moʊˈbɪləti/",
+      "example": "Recognised qualifications improve worker mobility across borders.",
+      "exampleTranslation": "Bằng cấp được công nhận giúp cải thiện khả năng dịch chuyển của lao động qua biên giới."
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "slug": "ielts-c1-thien-nhien",
+  "course": "ielts",
+  "level": "7.0-8.0",
+  "topic": "thien-nhien",
+  "words": [
+    {
+      "term": "sustain",
+      "partOfSpeech": "v",
+      "meaning": "duy trì",
+      "ipaUk": "/səˈsteɪn/",
+      "ipaUs": "/səˈsteɪn/",
+      "example": "There is not enough water to sustain life on the planet.",
+      "exampleTranslation": "Không có đủ nước để duy trì sự sống trên hành tinh này."
+    },
+    {
+      "term": "aluminium",
+      "partOfSpeech": "n",
+      "meaning": "nhôm",
+      "ipaUk": "/ˌæljəˈmɪniəm/",
+      "ipaUs": "/ˌæljəˈmɪniəm/",
+      "example": "Aluminium is used to make cans and foil.",
+      "exampleTranslation": "Nhôm được dùng để làm lon và giấy bạc."
+    },
+    {
+      "term": "ash",
+      "partOfSpeech": "n",
+      "meaning": "tro",
+      "ipaUk": "/æʃ/",
+      "ipaUs": "/æʃ/",
+      "example": "The fire left only ash.",
+      "exampleTranslation": "Ngọn lửa chỉ để lại tro."
+    },
+    {
+      "term": "bay",
+      "partOfSpeech": "n",
+      "meaning": "vịnh",
+      "ipaUk": "/beɪ/",
+      "ipaUs": "/beɪ/",
+      "example": "The ship sailed into the calm bay.",
+      "exampleTranslation": "Con tàu đi vào vịnh yên tĩnh."
+    },
+    {
+      "term": "beam",
+      "partOfSpeech": "n",
+      "meaning": "tia sáng",
+      "ipaUk": "/biːm/",
+      "ipaUs": "/biːm/",
+      "example": "A beam of light shone through the window.",
+      "exampleTranslation": "Một tia sáng chiếu qua cửa sổ."
+    },
+    {
+      "term": "beast",
+      "partOfSpeech": "n",
+      "meaning": "con thú",
+      "ipaUk": "/biːst/",
+      "ipaUs": "/biːst/",
+      "example": "The lion is often called the king of beasts.",
+      "exampleTranslation": "Sư tử thường được gọi là vua của các loài thú."
+    },
+    {
+      "term": "breed",
+      "partOfSpeech": "n",
+      "meaning": "giống (động vật)",
+      "ipaUk": "/briːd/",
+      "ipaUs": "/briːd/",
+      "example": "This is a rare breed of dog.",
+      "exampleTranslation": "Đây là một giống chó hiếm."
+    },
+    {
+      "term": "cattle",
+      "partOfSpeech": "n",
+      "meaning": "bò (gia súc)",
+      "ipaUk": "/ˈkætl/",
+      "ipaUs": "/ˈkætl/",
+      "example": "The farmer keeps cattle for milk and meat.",
+      "exampleTranslation": "Người nông dân nuôi bò để lấy sữa và thịt."
+    },
+    {
+      "term": "coastal",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc bờ biển",
+      "ipaUk": "/ˈkəʊstl/",
+      "ipaUs": "/ˈkoʊstl/",
+      "example": "The coastal town attracts many tourists every summer.",
+      "exampleTranslation": "Thị trấn ven biển thu hút nhiều khách du lịch mỗi mùa hè."
+    },
+    {
+      "term": "conserve",
+      "partOfSpeech": "v",
+      "meaning": "bảo tồn, giữ gìn",
+      "ipaUk": "/kənˈsɜːv/",
+      "ipaUs": "/kənˈsɜːrv/",
+      "example": "We must conserve our natural resources for future generations.",
+      "exampleTranslation": "Chúng ta phải bảo tồn tài nguyên thiên nhiên cho các thế hệ tương lai."
+    },
+    {
+      "term": "copper",
+      "partOfSpeech": "n",
+      "meaning": "đồng",
+      "ipaUk": "/ˈkɒpə(r)/",
+      "ipaUs": "/ˈkɑːpər/",
+      "example": "The statue is made of copper.",
+      "exampleTranslation": "Bức tượng được làm bằng đồng."
+    },
+    {
+      "term": "cultivate",
+      "partOfSpeech": "v",
+      "meaning": "trồng trọt",
+      "ipaUk": "/ˈkʌltɪveɪt/",
+      "ipaUs": "/ˈkʌltɪveɪt/",
+      "example": "Farmers cultivate rice in the wet season.",
+      "exampleTranslation": "Nông dân trồng lúa vào mùa mưa."
+    },
+    {
+      "term": "dam",
+      "partOfSpeech": "n",
+      "meaning": "đập",
+      "ipaUk": "/dæm/",
+      "ipaUs": "/dæm/",
+      "example": "The dam holds back the river water.",
+      "exampleTranslation": "Con đập ngăn nước sông lại."
+    },
+    {
+      "term": "debris",
+      "partOfSpeech": "n",
+      "meaning": "mảnh vỡ",
+      "ipaUk": "/ˈdebriː/",
+      "ipaUs": "/dəˈbriː/",
+      "example": "After the explosion, debris was scattered everywhere.",
+      "exampleTranslation": "Sau vụ nổ, các mảnh vỡ vương vãi khắp nơi."
+    },
+    {
+      "term": "echo",
+      "partOfSpeech": "n",
+      "meaning": "tiếng vang",
+      "ipaUk": "/ˈekəʊ/",
+      "ipaUs": "/ˈekoʊ/",
+      "example": "We heard the echo of our voices in the cave.",
+      "exampleTranslation": "Chúng tôi nghe thấy tiếng vọng của giọng mình trong hang."
+    },
+    {
+      "term": "ecological",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc sinh thái",
+      "ipaUk": "/ˌiːkəˈlɒdʒɪkl/",
+      "ipaUs": "/ˌiːkəˈlɑːdʒɪkl/",
+      "example": "The ecological balance of the forest is fragile.",
+      "exampleTranslation": "Sự cân bằng sinh thái của khu rừng rất mong manh."
+    },
+    {
+      "term": "horizon",
+      "partOfSpeech": "n",
+      "meaning": "đường chân trời",
+      "ipaUk": "/həˈraɪzn/",
+      "ipaUs": "/həˈraɪzn/",
+      "example": "The sun sank below the horizon.",
+      "exampleTranslation": "Mặt trời lặn xuống dưới đường chân trời."
+    },
+    {
+      "term": "horn",
+      "partOfSpeech": "n",
+      "meaning": "sừng",
+      "ipaUk": "/hɔːn/",
+      "ipaUs": "/hɔːrn/",
+      "example": "The bull has sharp horns.",
+      "exampleTranslation": "Con bò đực có cặp sừng sắc nhọn."
+    },
+    {
+      "term": "log",
+      "partOfSpeech": "n",
+      "meaning": "khúc gỗ, thân cây đổ",
+      "ipaUk": "/lɒɡ/",
+      "ipaUs": "/lɔːɡ/",
+      "example": "They sat on a log by the campfire.",
+      "exampleTranslation": "Họ ngồi trên một khúc gỗ bên đống lửa trại."
+    },
+    {
+      "term": "marine",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc biển",
+      "ipaUk": "/məˈriːn/",
+      "ipaUs": "/məˈriːn/",
+      "example": "The marine ecosystem is very diverse.",
+      "exampleTranslation": "Hệ sinh thái biển rất đa dạng."
+    },
+    {
+      "term": "nest",
+      "partOfSpeech": "n",
+      "meaning": "tổ chim",
+      "ipaUk": "/nest/",
+      "ipaUs": "/nest/",
+      "example": "The bird built a nest in the tree.",
+      "exampleTranslation": "Con chim đã xây tổ trên cây."
+    },
+    {
+      "term": "patch",
+      "partOfSpeech": "n",
+      "meaning": "mảnh đất, vùng nhỏ",
+      "ipaUk": "/pætʃ/",
+      "ipaUs": "/pætʃ/",
+      "example": "We found a patch of wildflowers in the forest.",
+      "exampleTranslation": "Chúng tôi tìm thấy một vùng hoa dại trong rừng."
+    },
+    {
+      "term": "pipeline",
+      "partOfSpeech": "n",
+      "meaning": "đường ống dẫn",
+      "ipaUk": "/ˈpaɪplaɪn/",
+      "ipaUs": "/ˈpaɪplaɪn/",
+      "example": "The pipeline carries oil across the desert.",
+      "exampleTranslation": "Đường ống dẫn dầu băng qua sa mạc."
+    },
+    {
+      "term": "pond",
+      "partOfSpeech": "n",
+      "meaning": "ao",
+      "ipaUk": "/pɒnd/",
+      "ipaUs": "/pɑːnd/",
+      "example": "The children like to feed the ducks in the pond.",
+      "exampleTranslation": "Lũ trẻ thích cho vịt ăn trong ao."
+    },
+    {
+      "term": "predator",
+      "partOfSpeech": "n",
+      "meaning": "động vật săn mồi",
+      "ipaUk": "/ˈpredətə(r)/",
+      "ipaUs": "/ˈpredətər/",
+      "example": "Lions are powerful predators.",
+      "exampleTranslation": "Sư tử là những động vật săn mồi mạnh mẽ."
+    },
+    {
+      "term": "preservation",
+      "partOfSpeech": "n",
+      "meaning": "sự bảo tồn",
+      "ipaUk": "/ˌprezəˈveɪʃn/",
+      "ipaUs": "/ˌprezərˈveɪʃn/",
+      "example": "The preservation of historic buildings is important.",
+      "exampleTranslation": "Việc bảo tồn các toà nhà lịch sử là quan trọng."
+    },
+    {
+      "term": "prey",
+      "partOfSpeech": "n",
+      "meaning": "con mồi",
+      "ipaUk": "/preɪ/",
+      "ipaUs": "/preɪ/",
+      "example": "The lion chased its prey across the savanna.",
+      "exampleTranslation": "Con sư tử đuổi theo con mồi trên thảo nguyên."
+    },
+    {
+      "term": "ray",
+      "partOfSpeech": "n",
+      "meaning": "tia",
+      "ipaUk": "/reɪ/",
+      "ipaUs": "/reɪ/",
+      "example": "A ray of sunlight shone through the window.",
+      "exampleTranslation": "Một tia nắng chiếu qua cửa sổ."
+    },
+    {
+      "term": "reproduction",
+      "partOfSpeech": "n",
+      "meaning": "sự sinh sản",
+      "ipaUk": "/ˌriːprəˈdʌkʃn/",
+      "ipaUs": "/ˌriːprəˈdʌkʃn/",
+      "example": "Sexual reproduction involves two parents.",
+      "exampleTranslation": "Sinh sản hữu tính liên quan đến hai bố mẹ."
+    },
+    {
+      "term": "stem",
+      "partOfSpeech": "n",
+      "meaning": "thân cây",
+      "ipaUk": "/stem/",
+      "ipaUs": "/stem/",
+      "example": "The stem of the rose has thorns.",
+      "exampleTranslation": "Thân cây hoa hồng có gai."
+    },
+    {
+      "term": "summit",
+      "partOfSpeech": "n",
+      "meaning": "đỉnh núi",
+      "ipaUk": "/ˈsʌmɪt/",
+      "ipaUs": "/ˈsʌmɪt/",
+      "example": "They reached the summit after a long climb.",
+      "exampleTranslation": "Họ đã lên đến đỉnh sau một chuyến leo dài."
+    },
+    {
+      "term": "terrain",
+      "partOfSpeech": "n",
+      "meaning": "địa hình",
+      "ipaUk": "/təˈreɪn/",
+      "ipaUs": "/təˈreɪn/",
+      "example": "The terrain was rocky and difficult to cross.",
+      "exampleTranslation": "Địa hình đầy đá và khó vượt qua."
+    },
+    {
+      "term": "tide",
+      "partOfSpeech": "n",
+      "meaning": "thuỷ triều",
+      "ipaUk": "/taɪd/",
+      "ipaUs": "/taɪd/",
+      "example": "The tide is high this morning.",
+      "exampleTranslation": "Sáng nay thuỷ triều lên cao."
+    },
+    {
+      "term": "timber",
+      "partOfSpeech": "n",
+      "meaning": "cây lấy gỗ, gỗ",
+      "ipaUk": "/ˈtɪmbə(r)/",
+      "ipaUs": "/ˈtɪmbər/",
+      "example": "They cut down timber for construction.",
+      "exampleTranslation": "Họ chặt gỗ để xây dựng."
+    },
+    {
+      "term": "toxic",
+      "partOfSpeech": "adj",
+      "meaning": "độc hại",
+      "ipaUk": "/ˈtɒksɪk/",
+      "ipaUs": "/ˈtɑːksɪk/",
+      "example": "The factory released toxic chemicals into the river.",
+      "exampleTranslation": "Nhà máy đã thải hoá chất độc hại ra sông."
+    },
+    {
+      "term": "weed",
+      "partOfSpeech": "n",
+      "meaning": "cỏ dại",
+      "ipaUk": "/wiːd/",
+      "ipaUs": "/wiːd/",
+      "example": "He spent the afternoon pulling weeds from the garden.",
+      "exampleTranslation": "Anh ấy dành cả buổi chiều để nhổ cỏ dại trong vườn."
+    },
+    {
+      "term": "air quality monitoring",
+      "partOfSpeech": "phrase",
+      "meaning": "theo dõi chất lượng không khí",
+      "ipaUk": "/eə(r) ˈkwɒləti ˈmɒnɪtərɪŋ/",
+      "ipaUs": "/er ˈkwɑːləti ˈmɑːnətərɪŋ/",
+      "example": "Air quality monitoring stations alert schools on smoggy days.",
+      "exampleTranslation": "Các trạm theo dõi chất lượng không khí cảnh báo cho trường học vào những ngày nhiều khói bụi."
+    },
+    {
+      "term": "biodiversity",
+      "partOfSpeech": "n",
+      "meaning": "đa dạng sinh học",
+      "ipaUk": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "ipaUs": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+      "example": "The destruction of forests is a major threat to biodiversity.",
+      "exampleTranslation": "Việc phá rừng là mối đe doạ lớn đối với đa dạng sinh học."
+    },
+    {
+      "term": "biodiversity conservation",
+      "partOfSpeech": "phrase",
+      "meaning": "bảo tồn đa dạng sinh học",
+      "ipaUk": "/ˌbaɪəʊdaɪˈvɜːsəti ˌkɒnsəˈveɪʃn/",
+      "ipaUs": "/ˌbaɪoʊdaɪˈvɜːrsəti ˌkɑːnsərˈveɪʃn/",
+      "example": "The wetland reserve is a model of biodiversity conservation.",
+      "exampleTranslation": "Khu bảo tồn đất ngập nước là hình mẫu của việc bảo tồn đa dạng sinh học."
+    },
+    {
+      "term": "carbon footprint",
+      "partOfSpeech": "n",
+      "meaning": "dấu chân cacbon",
+      "ipaUk": "/ˌkɑːbən ˈfʊtprɪnt/",
+      "ipaUs": "/ˌkɑːrbən ˈfʊtprɪnt/",
+      "example": "Flying less is one way to reduce your carbon footprint.",
+      "exampleTranslation": "Đi máy bay ít hơn là một cách để giảm dấu chân cacbon của bạn."
+    },
+    {
+      "term": "clean transport fuel",
+      "partOfSpeech": "phrase",
+      "meaning": "nhiên liệu sạch cho giao thông",
+      "ipaUk": "/kliːn ˈtrænspɔːt ˈfjuːəl/",
+      "ipaUs": "/kliːn ˈtrænspɔːrt ˈfjuːəl/",
+      "example": "Buses here run on clean transport fuels made from waste oil.",
+      "exampleTranslation": "Xe buýt ở đây chạy bằng nhiên liệu sạch cho giao thông làm từ dầu thải."
+    },
+    {
+      "term": "climate resilience",
+      "partOfSpeech": "phrase",
+      "meaning": "khả năng thích ứng với khí hậu",
+      "ipaUk": "/ˈklaɪmət rɪˈzɪliəns/",
+      "ipaUs": "/ˈklaɪmət rɪˈzɪliəns/",
+      "example": "Mangrove belts give coastal towns real climate resilience.",
+      "exampleTranslation": "Những dải rừng ngập mặn mang lại khả năng thích ứng khí hậu thực sự cho các thị trấn ven biển."
+    },
+    {
+      "term": "climate-smart agriculture",
+      "partOfSpeech": "phrase",
+      "meaning": "nông nghiệp thích ứng với khí hậu",
+      "ipaUk": "/ˈklaɪmət smɑːt ˈæɡrɪkʌltʃə(r)/",
+      "ipaUs": "/ˈklaɪmət smɑːrt ˈæɡrɪkʌltʃər/",
+      "example": "Drip irrigation is central to climate-smart agriculture in dry regions.",
+      "exampleTranslation": "Tưới nhỏ giọt là cốt lõi của nông nghiệp thích ứng với khí hậu ở những vùng khô hạn."
+    },
+    {
+      "term": "community energy",
+      "partOfSpeech": "phrase",
+      "meaning": "năng lượng cộng đồng",
+      "ipaUk": "/kəˈmjuːnəti ˈenədʒi/",
+      "ipaUs": "/kəˈmjuːnəti ˈenərdʒi/",
+      "example": "The village wind turbine is a community energy project.",
+      "exampleTranslation": "Tua-bin gió của làng là một dự án năng lượng cộng đồng."
+    },
+    {
+      "term": "deforestation",
+      "partOfSpeech": "n",
+      "meaning": "nạn phá rừng",
+      "ipaUk": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+      "ipaUs": "/ˌdiːˌfɔːrɪˈsteɪʃn/",
+      "example": "Deforestation is destroying the habitats of many animals.",
+      "exampleTranslation": "Nạn phá rừng đang huỷ hoại môi trường sống của nhiều loài động vật."
+    },
+    {
+      "term": "demand management",
+      "partOfSpeech": "phrase",
+      "meaning": "quản lý nhu cầu năng lượng",
+      "ipaUk": "/dɪˈmɑːnd ˈmænɪdʒmənt/",
+      "ipaUs": "/dɪˈmænd ˈmænɪdʒmənt/",
+      "example": "Off-peak pricing is a simple form of demand management.",
+      "exampleTranslation": "Giá điện ngoài giờ cao điểm là một hình thức quản lý nhu cầu đơn giản."
+    },
+    {
+      "term": "disaster preparedness",
+      "partOfSpeech": "phrase",
+      "meaning": "công tác chuẩn bị ứng phó thiên tai",
+      "ipaUk": "/dɪˈzɑːstə(r) prɪˈpeərɪdnɪs/",
+      "ipaUs": "/dɪˈzæstər priˈperədnəs/",
+      "example": "Annual drills are the heart of the town's disaster preparedness.",
+      "exampleTranslation": "Các cuộc diễn tập hằng năm là trọng tâm trong công tác chuẩn bị ứng phó thiên tai của thị trấn."
+    },
+    {
+      "term": "ecosystem",
+      "partOfSpeech": "n",
+      "meaning": "hệ sinh thái",
+      "ipaUk": "/ˈiːkəʊsɪstəm/",
+      "ipaUs": "/ˈiːkoʊsɪstəm/",
+      "example": "Pollution can seriously damage the delicate ecosystem of a coral reef.",
+      "exampleTranslation": "Ô nhiễm có thể gây hại nghiêm trọng cho hệ sinh thái mong manh của một rạn san hô."
+    },
+    {
+      "term": "emit",
+      "partOfSpeech": "v",
+      "meaning": "phát ra, thải ra",
+      "ipaUk": "/iˈmɪt/",
+      "ipaUs": "/iˈmɪt/",
+      "example": "Power stations emit large amounts of carbon dioxide.",
+      "exampleTranslation": "Các nhà máy điện thải ra một lượng lớn khí CO2."
+    },
+    {
+      "term": "extinction",
+      "partOfSpeech": "n",
+      "meaning": "sự tuyệt chủng",
+      "ipaUk": "/ɪkˈstɪŋkʃn/",
+      "ipaUs": "/ɪkˈstɪŋkʃn/",
+      "example": "Hunting has driven several species to extinction.",
+      "exampleTranslation": "Nạn săn bắn đã khiến một số loài bị tuyệt chủng."
+    },
+    {
+      "term": "forest restoration",
+      "partOfSpeech": "phrase",
+      "meaning": "phục hồi rừng",
+      "ipaUk": "/ˈfɒrɪst ˌrestəˈreɪʃn/",
+      "ipaUs": "/ˈfɔːrɪst ˌrestəˈreɪʃn/",
+      "example": "Forest restoration brought songbirds back to the valley.",
+      "exampleTranslation": "Việc phục hồi rừng đã mang chim hót trở lại thung lũng."
+    },
+    {
+      "term": "landfill",
+      "partOfSpeech": "n",
+      "meaning": "bãi chôn lấp rác",
+      "ipaUk": "/ˈlændfɪl/",
+      "ipaUs": "/ˈlændfɪl/",
+      "example": "The city's largest landfill will be full within five years.",
+      "exampleTranslation": "Bãi chôn lấp rác lớn nhất của thành phố sẽ đầy trong vòng năm năm nữa."
+    },
+    {
+      "term": "low-carbon heating",
+      "partOfSpeech": "phrase",
+      "meaning": "hệ thống sưởi phát thải thấp",
+      "ipaUk": "/ləʊ ˈkɑːbən ˈhiːtɪŋ/",
+      "ipaUs": "/loʊ ˈkɑːrbən ˈhiːtɪŋ/",
+      "example": "Heat pumps brought low-carbon heating to the estate.",
+      "exampleTranslation": "Máy bơm nhiệt đã mang hệ thống sưởi phát thải thấp đến khu dân cư."
+    },
+    {
+      "term": "low-emission zone",
+      "partOfSpeech": "phrase",
+      "meaning": "khu vực phát thải thấp",
+      "ipaUk": "/ləʊ ɪˈmɪʃn zəʊn/",
+      "ipaUs": "/loʊ ɪˈmɪʃn zoʊn/",
+      "example": "Low-emission zones cut roadside pollution in the city centre.",
+      "exampleTranslation": "Các khu vực phát thải thấp giúp giảm ô nhiễm ven đường ở trung tâm thành phố."
+    },
+    {
+      "term": "pollutant",
+      "partOfSpeech": "n",
+      "meaning": "chất gây ô nhiễm",
+      "ipaUk": "/pəˈluːtənt/",
+      "ipaUs": "/pəˈluːtənt/",
+      "example": "Cars release harmful pollutants into the air.",
+      "exampleTranslation": "Ô tô thải các chất gây ô nhiễm độc hại vào không khí."
+    },
+    {
+      "term": "protected landscapes",
+      "partOfSpeech": "phrase",
+      "meaning": "cảnh quan được bảo vệ",
+      "ipaUk": "/prəˈtektɪd ˈlændskeɪps/",
+      "ipaUs": "/prəˈtektɪd ˈlændskeɪps/",
+      "example": "Grazing is limited within the protected landscapes of the uplands.",
+      "exampleTranslation": "Việc chăn thả bị hạn chế trong các cảnh quan được bảo vệ ở vùng cao."
+    },
+    {
+      "term": "public energy investment",
+      "partOfSpeech": "phrase",
+      "meaning": "đầu tư công vào năng lượng",
+      "ipaUk": "/ˈpʌblɪk ˈenədʒi ɪnˈvestmənt/",
+      "ipaUs": "/ˈpʌblɪk ˈenərdʒi ɪnˈvestmənt/",
+      "example": "Public energy investment funded the offshore wind farm.",
+      "exampleTranslation": "Đầu tư công vào năng lượng đã tài trợ cho trang trại điện gió ngoài khơi."
+    },
+    {
+      "term": "rural electrification",
+      "partOfSpeech": "phrase",
+      "meaning": "điện khí hoá nông thôn",
+      "ipaUk": "/ˈrʊərəl ɪˌlektrɪfɪˈkeɪʃn/",
+      "ipaUs": "/ˈrʊrəl ɪˌlektrɪfɪˈkeɪʃn/",
+      "example": "Solar mini-grids sped up rural electrification.",
+      "exampleTranslation": "Các lưới điện mặt trời nhỏ đã đẩy nhanh quá trình điện khí hoá nông thôn."
+    },
+    {
+      "term": "smart grid",
+      "partOfSpeech": "phrase",
+      "meaning": "lưới điện thông minh",
+      "ipaUk": "/smɑːt ɡrɪd/",
+      "ipaUs": "/smɑːrt ɡrɪd/",
+      "example": "Smart grids balance solar supply with evening demand.",
+      "exampleTranslation": "Lưới điện thông minh cân bằng nguồn điện mặt trời với nhu cầu sử dụng vào buổi tối."
+    },
+    {
+      "term": "sustainability",
+      "partOfSpeech": "n",
+      "meaning": "tính bền vững",
+      "ipaUk": "/səˌsteɪnəˈbɪləti/",
+      "ipaUs": "/səˌsteɪnəˈbɪləti/",
+      "example": "The company is committed to sustainability and uses only recycled packaging.",
+      "exampleTranslation": "Công ty cam kết phát triển bền vững và chỉ dùng bao bì tái chế."
+    }
+  ]
+}

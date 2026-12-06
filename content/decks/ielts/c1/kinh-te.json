@@ -1,0 +1,341 @@
+{
+  "slug": "ielts-c1-kinh-te",
+  "course": "ielts",
+  "level": "7.0-8.0",
+  "topic": "kinh-te",
+  "words": [
+    {
+      "term": "compensate",
+      "partOfSpeech": "v",
+      "meaning": "bồi thường, đền bù",
+      "ipaUk": "/ˈkɒmpenseɪt/",
+      "ipaUs": "/ˈkɑːmpenseɪt/",
+      "example": "The company will compensate the victims for their losses.",
+      "exampleTranslation": "Công ty sẽ bồi thường thiệt hại cho các nạn nhân."
+    },
+    {
+      "term": "allocate",
+      "partOfSpeech": "v",
+      "meaning": "phân bổ",
+      "ipaUk": "/ˈæləkeɪt/",
+      "ipaUs": "/ˈæləkeɪt/",
+      "example": "The government will allocate funds for education.",
+      "exampleTranslation": "Chính phủ sẽ phân bổ ngân sách cho giáo dục."
+    },
+    {
+      "term": "allocation",
+      "partOfSpeech": "n",
+      "meaning": "sự phân bổ",
+      "ipaUk": "/ˌæləˈkeɪʃn/",
+      "ipaUs": "/ˌæləˈkeɪʃn/",
+      "example": "The allocation of funds was delayed.",
+      "exampleTranslation": "Việc phân bổ ngân sách đã bị trì hoãn."
+    },
+    {
+      "term": "allowance",
+      "partOfSpeech": "n",
+      "meaning": "khoản trợ cấp",
+      "ipaUk": "/əˈlaʊəns/",
+      "ipaUs": "/əˈlaʊəns/",
+      "example": "He receives a monthly allowance.",
+      "exampleTranslation": "Anh ấy nhận được một khoản trợ cấp hàng tháng."
+    },
+    {
+      "term": "beneficiary",
+      "partOfSpeech": "n",
+      "meaning": "người thụ hưởng",
+      "ipaUk": "/ˌbenɪˈfɪʃəri/",
+      "ipaUs": "/ˌbenɪˈfɪʃieri/",
+      "example": "She is the main beneficiary of her uncle's will.",
+      "exampleTranslation": "Cô ấy là người thụ hưởng chính trong di chúc của chú mình."
+    },
+    {
+      "term": "buck",
+      "partOfSpeech": "n",
+      "meaning": "đô la (Mỹ, Úc, New Zealand) hoặc rand (Nam Phi) hoặc rupee (Ấn Độ)",
+      "ipaUk": "/bʌk/",
+      "ipaUs": "/bʌk/",
+      "example": "It costs ten bucks.",
+      "exampleTranslation": "Nó có giá mười đô la."
+    },
+    {
+      "term": "capitalist",
+      "partOfSpeech": "adj",
+      "meaning": "tư bản chủ nghĩa",
+      "ipaUk": "/ˈkæpɪtəlɪst/",
+      "ipaUs": "/ˈkæpɪtəlɪst/",
+      "example": "The country adopted a capitalist economic model.",
+      "exampleTranslation": "Quốc gia này đã áp dụng mô hình kinh tế tư bản chủ nghĩa."
+    },
+    {
+      "term": "cargo",
+      "partOfSpeech": "n",
+      "meaning": "hàng hoá",
+      "ipaUk": "/ˈkɑːɡəʊ/",
+      "ipaUs": "/ˈkɑːrɡoʊ/",
+      "example": "The ship is carrying a cargo of rice.",
+      "exampleTranslation": "Con tàu đang chở một lô hàng gạo."
+    },
+    {
+      "term": "compensation",
+      "partOfSpeech": "n",
+      "meaning": "sự bồi thường",
+      "ipaUk": "/ˌkɒmpenˈseɪʃn/",
+      "ipaUs": "/ˌkɑːmpenˈseɪʃn/",
+      "example": "He received compensation for the accident injuries.",
+      "exampleTranslation": "Anh ấy đã nhận được tiền bồi thường cho những thương tích do tai nạn."
+    },
+    {
+      "term": "costly",
+      "partOfSpeech": "adj",
+      "meaning": "đắt đỏ",
+      "ipaUk": "/ˈkɒstli/",
+      "ipaUs": "/ˈkɔːstli/",
+      "example": "Buying a new car can be costly.",
+      "exampleTranslation": "Mua một chiếc xe mới có thể đắt đỏ."
+    },
+    {
+      "term": "deficit",
+      "partOfSpeech": "n",
+      "meaning": "thâm hụt",
+      "ipaUk": "/ˈdefɪsɪt/",
+      "ipaUs": "/ˈdefɪsɪt/",
+      "example": "The country has a large trade deficit.",
+      "exampleTranslation": "Đất nước có thâm hụt thương mại lớn."
+    },
+    {
+      "term": "fundraising",
+      "partOfSpeech": "n",
+      "meaning": "gây quỹ",
+      "ipaUk": "/ˈfʌndreɪzɪŋ/",
+      "ipaUs": "/ˈfʌndreɪzɪŋ/",
+      "example": "The charity organised a fundraising event to support local schools.",
+      "exampleTranslation": "Tổ chức từ thiện đã tổ chức một sự kiện gây quỹ để hỗ trợ các trường học địa phương."
+    },
+    {
+      "term": "gross",
+      "partOfSpeech": "adj",
+      "meaning": "tổng, gộp (trước khi trừ)",
+      "ipaUk": "/ɡrəʊs/",
+      "ipaUs": "/ɡroʊs/",
+      "example": "Her gross salary is £30,000 a year.",
+      "exampleTranslation": "Lương gộp của cô ấy là 30.000 bảng một năm."
+    },
+    {
+      "term": "incur",
+      "partOfSpeech": "v",
+      "meaning": "gánh chịu, chịu",
+      "ipaUk": "/ɪnˈkɜː(r)/",
+      "ipaUs": "/ɪnˈkɜːr/",
+      "example": "The company incurred significant losses last year.",
+      "exampleTranslation": "Công ty đã gánh chịu những khoản lỗ đáng kể vào năm ngoái."
+    },
+    {
+      "term": "merge",
+      "partOfSpeech": "v",
+      "meaning": "hợp nhất",
+      "ipaUk": "/mɜːdʒ/",
+      "ipaUs": "/mɜːrdʒ/",
+      "example": "The two companies decided to merge.",
+      "exampleTranslation": "Hai công ty đã quyết định hợp nhất."
+    },
+    {
+      "term": "non-profit",
+      "partOfSpeech": "adj",
+      "meaning": "phi lợi nhuận",
+      "ipaUk": "/ˌnɒn ˈprɒfɪt/",
+      "ipaUs": "/ˌnɑːn ˈprɑːfɪt/",
+      "example": "She works for a non-profit organisation.",
+      "exampleTranslation": "Cô ấy làm việc cho một tổ chức phi lợi nhuận."
+    },
+    {
+      "term": "offering",
+      "partOfSpeech": "n",
+      "meaning": "sản phẩm, dịch vụ",
+      "ipaUk": "/ˈɒfərɪŋ/",
+      "ipaUs": "/ˈɔːfərɪŋ/",
+      "example": "The company's latest offering is a new smartphone.",
+      "exampleTranslation": "Sản phẩm mới nhất của công ty là một chiếc điện thoại thông minh."
+    },
+    {
+      "term": "premium",
+      "partOfSpeech": "n",
+      "meaning": "phí bảo hiểm",
+      "ipaUk": "/ˈpriːmiəm/",
+      "ipaUs": "/ˈpriːmiəm/",
+      "example": "I pay a monthly premium for my health insurance.",
+      "exampleTranslation": "Tôi trả phí bảo hiểm hàng tháng cho bảo hiểm sức khoẻ."
+    },
+    {
+      "term": "proceeds",
+      "partOfSpeech": "n",
+      "meaning": "tiền thu được",
+      "ipaUk": "/ˈprəʊsiːdz/",
+      "ipaUs": "/ˈproʊsiːdz/",
+      "example": "The proceeds from the concert will go to charity.",
+      "exampleTranslation": "Tiền thu được từ buổi hoà nhạc sẽ được chuyển cho từ thiện."
+    },
+    {
+      "term": "prosperity",
+      "partOfSpeech": "n",
+      "meaning": "sự thịnh vượng",
+      "ipaUk": "/prɒˈsperəti/",
+      "ipaUs": "/prɑːˈsperəti/",
+      "example": "The country enjoyed a period of peace and prosperity.",
+      "exampleTranslation": "Đất nước đã trải qua một thời kỳ hoà bình và thịnh vượng."
+    },
+    {
+      "term": "rental",
+      "partOfSpeech": "n",
+      "meaning": "tiền thuê, sự cho thuê",
+      "ipaUk": "/ˈrentl/",
+      "ipaUs": "/ˈrentl/",
+      "example": "The rental for the flat is due on the first of the month.",
+      "exampleTranslation": "Tiền thuê căn hộ phải trả vào ngày đầu tháng."
+    },
+    {
+      "term": "soar",
+      "partOfSpeech": "v",
+      "meaning": "tăng vọt",
+      "ipaUk": "/sɔː(r)/",
+      "ipaUs": "/sɔːr/",
+      "example": "House prices have soared this year.",
+      "exampleTranslation": "Giá nhà đã tăng vọt trong năm nay."
+    },
+    {
+      "term": "stake",
+      "partOfSpeech": "n",
+      "meaning": "cổ phần, phần vốn góp",
+      "ipaUk": "/steɪk/",
+      "ipaUs": "/steɪk/",
+      "example": "He has a stake in the company.",
+      "exampleTranslation": "Anh ấy có cổ phần trong công ty."
+    },
+    {
+      "term": "surplus",
+      "partOfSpeech": "n",
+      "meaning": "thặng dư",
+      "ipaUk": "/ˈsɜːpləs/",
+      "ipaUs": "/ˈsɜːrplʌs/",
+      "example": "The country has a trade surplus.",
+      "exampleTranslation": "Quốc gia này có thặng dư thương mại."
+    },
+    {
+      "term": "taxpayer",
+      "partOfSpeech": "n",
+      "meaning": "người nộp thuế",
+      "ipaUk": "/ˈtækspeɪə(r)/",
+      "ipaUs": "/ˈtækspeɪər/",
+      "example": "Every taxpayer must file a return.",
+      "exampleTranslation": "Mỗi người nộp thuế phải khai báo thuế."
+    },
+    {
+      "term": "trademark",
+      "partOfSpeech": "n",
+      "meaning": "nhãn hiệu",
+      "ipaUk": "/ˈtreɪdmɑːk/",
+      "ipaUs": "/ˈtreɪdmɑːrk/",
+      "example": "The company registered its trademark to protect the brand.",
+      "exampleTranslation": "Công ty đã đăng ký nhãn hiệu để bảo vệ thương hiệu."
+    },
+    {
+      "term": "transaction",
+      "partOfSpeech": "n",
+      "meaning": "giao dịch",
+      "ipaUk": "/trænˈzækʃn/",
+      "ipaUs": "/trænˈzækʃn/",
+      "example": "The bank processes many transactions every day.",
+      "exampleTranslation": "Ngân hàng xử lý nhiều giao dịch mỗi ngày."
+    },
+    {
+      "term": "withdrawal",
+      "partOfSpeech": "n",
+      "meaning": "sự rút tiền",
+      "ipaUk": "/wɪðˈdrɔːəl/",
+      "ipaUs": "/wɪðˈdrɔːəl/",
+      "example": "You can make withdrawals from any cash machine.",
+      "exampleTranslation": "Bạn có thể rút tiền ở bất kỳ máy rút tiền nào."
+    },
+    {
+      "term": "yield",
+      "partOfSpeech": "n",
+      "meaning": "sản lượng, lợi nhuận",
+      "ipaUk": "/jiːld/",
+      "ipaUs": "/jiːld/",
+      "example": "The farm's yield of wheat increased this year.",
+      "exampleTranslation": "Sản lượng lúa mì của trang trại tăng năm nay."
+    },
+    {
+      "term": "break the bank",
+      "partOfSpeech": "phrase",
+      "meaning": "tốn quá nhiều tiền",
+      "ipaUk": "/breɪk ðə bæŋk/",
+      "ipaUs": "/breɪk ðə bæŋk/",
+      "example": "Buying a new car won't break the bank if you save up.",
+      "exampleTranslation": "Mua một chiếc xe mới sẽ không tốn quá nhiều tiền nếu bạn tiết kiệm."
+    },
+    {
+      "term": "community finance",
+      "partOfSpeech": "phrase",
+      "meaning": "tài chính cộng đồng",
+      "ipaUk": "/kəˈmjuːnəti ˈfaɪnæns/",
+      "ipaUs": "/kəˈmjuːnəti ˈfaɪnæns/",
+      "example": "A community finance fund lends to stallholders the banks refuse.",
+      "exampleTranslation": "Một quỹ tài chính cộng đồng cho các chủ sạp hàng bị ngân hàng từ chối vay vốn."
+    },
+    {
+      "term": "digital trade",
+      "partOfSpeech": "phrase",
+      "meaning": "thương mại số",
+      "ipaUk": "/ˈdɪdʒɪtl treɪd/",
+      "ipaUs": "/ˈdɪdʒɪtl treɪd/",
+      "example": "Small exporters depend on digital trade platforms to reach buyers.",
+      "exampleTranslation": "Các nhà xuất khẩu nhỏ phụ thuộc vào nền tảng thương mại số để tiếp cận người mua."
+    },
+    {
+      "term": "financial literacy",
+      "partOfSpeech": "phrase",
+      "meaning": "hiểu biết tài chính",
+      "ipaUk": "/faɪˈnænʃl ˈlɪtərəsi/",
+      "ipaUs": "/faɪˈnænʃl ˈlɪtərəsi/",
+      "example": "A financial literacy course taught teenagers to budget.",
+      "exampleTranslation": "Một khoá học hiểu biết tài chính đã dạy thanh thiếu niên cách lập ngân sách."
+    },
+    {
+      "term": "housing finance",
+      "partOfSpeech": "phrase",
+      "meaning": "tài chính nhà ở",
+      "ipaUk": "/ˈhaʊzɪŋ ˈfaɪnæns/",
+      "ipaUs": "/ˈhaʊzɪŋ ˈfaɪnæns/",
+      "example": "Reformed housing finance let young couples get a first mortgage.",
+      "exampleTranslation": "Tài chính nhà ở được cải cách đã giúp các cặp vợ chồng trẻ có được khoản vay mua nhà đầu tiên."
+    },
+    {
+      "term": "market transparency",
+      "partOfSpeech": "phrase",
+      "meaning": "tính minh bạch của thị trường",
+      "ipaUk": "/ˈmɑːkɪt trænsˈpærənsi/",
+      "ipaUs": "/ˈmɑːrkɪt trænsˈpærənsi/",
+      "example": "Posting all bids online improved market transparency.",
+      "exampleTranslation": "Việc đăng tất cả các hồ sơ dự thầu lên mạng đã cải thiện tính minh bạch của thị trường."
+    },
+    {
+      "term": "smallholder support",
+      "partOfSpeech": "phrase",
+      "meaning": "hỗ trợ nông hộ nhỏ",
+      "ipaUk": "/ˈsmɔːlhəʊldə(r) səˈpɔːt/",
+      "ipaUs": "/ˈsmɔːlhoʊldər səˈpɔːrt/",
+      "example": "Crop insurance is a key form of smallholder support.",
+      "exampleTranslation": "Bảo hiểm cây trồng là một hình thức hỗ trợ nông hộ nhỏ quan trọng."
+    },
+    {
+      "term": "supply-chain transparency",
+      "partOfSpeech": "phrase",
+      "meaning": "tính minh bạch của chuỗi cung ứng",
+      "ipaUk": "/səˈplaɪ tʃeɪn trænsˈpærənsi/",
+      "ipaUs": "/səˈplaɪ tʃeɪn trænsˈpærənsi/",
+      "example": "Supply-chain transparency let buyers trace the cotton to its farm.",
+      "exampleTranslation": "Tính minh bạch của chuỗi cung ứng cho phép người mua truy xuất bông về tận trang trại."
+    }
+  ]
+}
