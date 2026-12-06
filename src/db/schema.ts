@@ -286,6 +286,53 @@ export const skippedWord = pgTable(
   (t) => [primaryKey({ columns: [t.learnerId, t.wordId] })],
 );
 
+/**
+ * A Word List: a Learner's own list of Words. Every Learner has exactly one
+ * `saved` list, "Đã lưu", which cannot be renamed or deleted, and up to
+ * MAX_WORD_LISTS `custom` ones; `seq` orders them as created.
+ */
+export const wordList = pgTable(
+  "word_list",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    kind: text("kind", { enum: ["saved", "custom"] }).notNull(),
+    name: text("name").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    index("word_list_learner_id_idx").on(t.learnerId),
+    uniqueIndex("word_list_saved_unique")
+      .on(t.learnerId)
+      .where(sql`${t.kind} = 'saved'`),
+  ],
+);
+
+/**
+ * A Word in a Word List. It only refers to the Word: taking it out leaves
+ * the Learner's Card alone. `seq` orders the Words as saved.
+ */
+export const wordListWord = pgTable(
+  "word_list_word",
+  {
+    listId: uuid("list_id")
+      .notNull()
+      .references(() => wordList.id, { onDelete: "cascade" }),
+    wordId: uuid("word_id")
+      .notNull()
+      .references(() => word.id, { onDelete: "cascade" }),
+    seq: bigint("seq", { mode: "number" }).generatedAlwaysAsIdentity(),
+    savedAt: timestamp("saved_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.listId, t.wordId] }),
+    index("word_list_word_word_id_idx").on(t.wordId),
+  ],
+);
+
 /** One rating of a Card, with its FSRS state before and after. */
 export const reviewLog = pgTable(
   "review_log",
