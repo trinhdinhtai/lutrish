@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import { and, eq, inArray, isNotNull, isNull, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
+import { isLibraryWord } from "./library-word";
 import type { Accent, CoreDeps } from ".";
 
 /** Says an English term aloud with TTS. */
@@ -48,6 +49,7 @@ export function wordAudios({ db, wordAudio }: CoreDeps) {
         and(
           eq(sql`lower(${schema.word.term})`, term.toLowerCase()),
           isNotNull(column),
+          isLibraryWord,
         ),
       )
       .limit(1);
@@ -75,6 +77,8 @@ export function wordAudios({ db, wordAudio }: CoreDeps) {
         .where(
           and(
             or(isNull(schema.word.audioUk), isNull(schema.word.audioUs)),
+            // Personal Words have no audio for now.
+            isLibraryWord,
             wordIds === undefined ? undefined : inArray(schema.word.id, wordIds),
           ),
         );
