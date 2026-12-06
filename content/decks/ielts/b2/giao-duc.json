@@ -1,0 +1,431 @@
+{
+  "slug": "ielts-b2-giao-duc",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "giao-duc",
+  "words": [
+    {
+      "term": "institute",
+      "partOfSpeech": "n",
+      "meaning": "viện, học viện",
+      "ipaUk": "/ˈɪnstɪtjuːt/",
+      "ipaUs": "/ˈɪnstɪtuːt/",
+      "example": "She works at a research institute.",
+      "exampleTranslation": "Cô ấy làm việc tại một viện nghiên cứu."
+    },
+    {
+      "term": "philosophy",
+      "partOfSpeech": "n",
+      "meaning": "triết học",
+      "ipaUk": "/fəˈlɒsəfi/",
+      "ipaUs": "/fəˈlɑːsəfi/",
+      "example": "She studied philosophy at Oxford.",
+      "exampleTranslation": "Cô ấy học triết học ở Oxford."
+    },
+    {
+      "term": "psychology",
+      "partOfSpeech": "n",
+      "meaning": "tâm lý học",
+      "ipaUk": "/saɪˈkɒlədʒi/",
+      "ipaUs": "/saɪˈkɑːlədʒi/",
+      "example": "She is studying psychology at university.",
+      "exampleTranslation": "Cô ấy đang học tâm lý học ở trường đại học."
+    },
+    {
+      "term": "cite",
+      "partOfSpeech": "v",
+      "meaning": "trích dẫn",
+      "ipaUk": "/saɪt/",
+      "ipaUs": "/saɪt/",
+      "example": "She cited a famous study to support her argument.",
+      "exampleTranslation": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình."
+    },
+    {
+      "term": "thesis",
+      "partOfSpeech": "n",
+      "meaning": "luận văn, luận án",
+      "ipaUk": "/ˈθiːsɪs/",
+      "ipaUs": "/ˈθiːsɪs/",
+      "example": "She is writing her PhD thesis on climate change.",
+      "exampleTranslation": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu."
+    },
+    {
+      "term": "certificate",
+      "partOfSpeech": "n",
+      "meaning": "chứng chỉ",
+      "ipaUk": "/səˈtɪfɪkət/",
+      "ipaUs": "/sərˈtɪfɪkət/",
+      "example": "She received a certificate for completing the course.",
+      "exampleTranslation": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học."
+    },
+    {
+      "term": "discipline",
+      "partOfSpeech": "n",
+      "meaning": "kỷ luật",
+      "ipaUk": "/ˈdɪsəplɪn/",
+      "ipaUs": "/ˈdɪsəplɪn/",
+      "example": "The school is known for its strict discipline.",
+      "exampleTranslation": "Trường này nổi tiếng với kỷ luật nghiêm khắc."
+    },
+    {
+      "term": "examination",
+      "partOfSpeech": "n",
+      "meaning": "kỳ thi, bài kiểm tra",
+      "ipaUk": "/ɪɡˌzæmɪˈneɪʃn/",
+      "ipaUs": "/ɪɡˌzæmɪˈneɪʃn/",
+      "example": "She passed the examination with high marks.",
+      "exampleTranslation": "Cô ấy đã vượt qua kỳ thi với điểm cao."
+    },
+    {
+      "term": "curriculum",
+      "partOfSpeech": "n",
+      "meaning": "chương trình giảng dạy",
+      "ipaUk": "/kəˈrɪkjələm/",
+      "ipaUs": "/kəˈrɪkjələm/",
+      "example": "The school updated its curriculum to include digital skills.",
+      "exampleTranslation": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số."
+    },
+    {
+      "term": "economics",
+      "partOfSpeech": "n",
+      "meaning": "kinh tế học",
+      "ipaUk": "/ˌiːkəˈnɒmɪks/",
+      "ipaUs": "/ˌiːkəˈnɑːmɪks/",
+      "example": "She is studying economics at university.",
+      "exampleTranslation": "Cô ấy đang học kinh tế học tại trường đại học."
+    },
+    {
+      "term": "elementary",
+      "partOfSpeech": "adj",
+      "meaning": "cơ bản",
+      "ipaUk": "/ˌelɪˈmentri/",
+      "ipaUs": "/ˌelɪˈmentri/",
+      "example": "She has an elementary understanding of physics.",
+      "exampleTranslation": "Cô ấy có hiểu biết cơ bản về vật lý."
+    },
+    {
+      "term": "pupil",
+      "partOfSpeech": "n",
+      "meaning": "học sinh",
+      "ipaUk": "/ˈpjuːpl/",
+      "ipaUs": "/ˈpjuːpl/",
+      "example": "The pupil raised her hand to answer the question.",
+      "exampleTranslation": "Cô học sinh giơ tay để trả lời câu hỏi."
+    },
+    {
+      "term": "inspector",
+      "partOfSpeech": "n",
+      "meaning": "thanh tra viên",
+      "ipaUk": "/ɪnˈspektə(r)/",
+      "ipaUs": "/ɪnˈspektər/",
+      "example": "The inspector visited the school to check the facilities.",
+      "exampleTranslation": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất."
+    },
+    {
+      "term": "notebook",
+      "partOfSpeech": "n",
+      "meaning": "sổ ghi chép",
+      "ipaUk": "/ˈnəʊtbʊk/",
+      "ipaUs": "/ˈnoʊtbʊk/",
+      "example": "He always carries a notebook to write down ideas.",
+      "exampleTranslation": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng."
+    },
+    {
+      "term": "peer",
+      "partOfSpeech": "n",
+      "meaning": "bạn cùng trang lứa",
+      "ipaUk": "/pɪə(r)/",
+      "ipaUs": "/pɪr/",
+      "example": "She enjoys spending time with her peers at school.",
+      "exampleTranslation": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường."
+    },
+    {
+      "term": "revision",
+      "partOfSpeech": "n",
+      "meaning": "sự sửa đổi",
+      "ipaUk": "/rɪˈvɪʒn/",
+      "ipaUs": "/rɪˈvɪʒn/",
+      "example": "He made some minor revisions to the report.",
+      "exampleTranslation": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo."
+    },
+    {
+      "term": "scholar",
+      "partOfSpeech": "n",
+      "meaning": "học giả",
+      "ipaUk": "/ˈskɒlə(r)/",
+      "ipaUs": "/ˈskɑːlər/",
+      "example": "She is a leading scholar in ancient history.",
+      "exampleTranslation": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại."
+    },
+    {
+      "term": "scholarship",
+      "partOfSpeech": "n",
+      "meaning": "học bổng",
+      "ipaUk": "/ˈskɒləʃɪp/",
+      "ipaUs": "/ˈskɑːlərʃɪp/",
+      "example": "She received a scholarship to study abroad.",
+      "exampleTranslation": "Cô ấy đã nhận được học bổng để du học."
+    },
+    {
+      "term": "seminar",
+      "partOfSpeech": "n",
+      "meaning": "hội thảo",
+      "ipaUk": "/ˈsemɪnɑː(r)/",
+      "ipaUs": "/ˈsemɪnɑːr/",
+      "example": "We attended a seminar on climate change.",
+      "exampleTranslation": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu."
+    },
+    {
+      "term": "specialise",
+      "partOfSpeech": "v",
+      "meaning": "chuyên về",
+      "ipaUk": "/ˈspeʃəlaɪz/",
+      "ipaUs": "/ˈspeʃəlaɪz/",
+      "example": "She specialises in environmental law.",
+      "exampleTranslation": "Cô ấy chuyên về luật môi trường."
+    },
+    {
+      "term": "textbook",
+      "partOfSpeech": "n",
+      "meaning": "sách giáo khoa",
+      "ipaUk": "/ˈtekstbʊk/",
+      "ipaUs": "/ˈtekstbʊk/",
+      "example": "I need to buy a new textbook for my maths class.",
+      "exampleTranslation": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán."
+    },
+    {
+      "term": "academic achievement",
+      "partOfSpeech": "phrase",
+      "meaning": "thành tích học tập",
+      "ipaUk": "/ˌækəˈdemɪk əˈtʃiːvmənt/",
+      "ipaUs": "/ˌækəˈdemɪk əˈtʃiːvmənt/",
+      "example": "His academic achievement was recognised with an award.",
+      "exampleTranslation": "Thành tích học tập của anh ấy đã được công nhận bằng một giải thưởng."
+    },
+    {
+      "term": "learning outcome",
+      "partOfSpeech": "phrase",
+      "meaning": "kết quả học tập",
+      "ipaUk": "/ˈlɜːnɪŋ ˈaʊtkʌm/",
+      "ipaUs": "/ˈlɜːrnɪŋ ˈaʊtkʌm/",
+      "example": "The learning outcomes were assessed through a test.",
+      "exampleTranslation": "Kết quả học tập được đánh giá qua bài kiểm tra."
+    },
+    {
+      "term": "lifelong learning",
+      "partOfSpeech": "phrase",
+      "meaning": "học tập suốt đời",
+      "ipaUk": "/ˈlaɪflɒŋ ˈlɜːnɪŋ/",
+      "ipaUs": "/ˈlaɪflɔːŋ ˈlɜːrnɪŋ/",
+      "example": "Lifelong learning is essential in today's world.",
+      "exampleTranslation": "Học tập suốt đời là cần thiết trong thế giới ngày nay."
+    },
+    {
+      "term": "accessible education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục dễ tiếp cận",
+      "ipaUk": "/əkˈsesəbl ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/əkˈsesəbl ˌedʒuˈkeɪʃn/",
+      "example": "Night classes make accessible education possible for working parents.",
+      "exampleTranslation": "Các lớp học buổi tối giúp những phụ huynh đi làm có thể tiếp cận giáo dục."
+    },
+    {
+      "term": "boarding school",
+      "partOfSpeech": "n",
+      "meaning": "trường nội trú",
+      "ipaUk": "/ˈbɔːdɪŋ skuːl/",
+      "ipaUs": "/ˈbɔːrdɪŋ skuːl/",
+      "example": "He was sent to boarding school at the age of eleven.",
+      "exampleTranslation": "Cậu ấy được gửi vào trường nội trú năm mười một tuổi."
+    },
+    {
+      "term": "civic education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục công dân",
+      "ipaUk": "/ˈsɪvɪk ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈsɪvɪk ˌedʒuˈkeɪʃn/",
+      "example": "Civic education classes teach students how local budgets work.",
+      "exampleTranslation": "Các lớp giáo dục công dân dạy học sinh cách ngân sách địa phương vận hành."
+    },
+    {
+      "term": "coursework",
+      "partOfSpeech": "n",
+      "meaning": "bài làm tính điểm trong khoá học",
+      "ipaUk": "/ˈkɔːswɜːk/",
+      "ipaUs": "/ˈkɔːrswɜːrk/",
+      "example": "Coursework counts for 40 per cent of the final mark.",
+      "exampleTranslation": "Các bài làm trong khoá học chiếm 40 phần trăm điểm tổng kết."
+    },
+    {
+      "term": "cultural education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục văn hoá",
+      "ipaUk": "/ˈkʌltʃərəl ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈkʌltʃərəl ˌedʒuˈkeɪʃn/",
+      "example": "Cultural education trips take pupils to the old quarter's craft houses.",
+      "exampleTranslation": "Các chuyến đi giáo dục văn hoá đưa học sinh đến những nhà làm nghề ở khu phố cổ."
+    },
+    {
+      "term": "curriculum reform",
+      "partOfSpeech": "phrase",
+      "meaning": "cải cách chương trình học",
+      "ipaUk": "/kəˈrɪkjələm rɪˈfɔːm/",
+      "ipaUs": "/kəˈrɪkjələm rɪˈfɔːrm/",
+      "example": "Curriculum reform added coding from the third year of primary school.",
+      "exampleTranslation": "Cải cách chương trình học đã đưa môn lập trình vào từ lớp ba."
+    },
+    {
+      "term": "diploma",
+      "partOfSpeech": "n",
+      "meaning": "văn bằng, bằng",
+      "ipaUk": "/dɪˈpləʊmə/",
+      "ipaUs": "/dɪˈploʊmə/",
+      "example": "She has a diploma in nursing.",
+      "exampleTranslation": "Cô ấy có bằng điều dưỡng."
+    },
+    {
+      "term": "early childhood education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục mầm non",
+      "ipaUk": "/ˈɜːli ˈtʃaɪldhʊd ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈɜːrli ˈtʃaɪldhʊd ˌedʒuˈkeɪʃn/",
+      "example": "Early childhood education narrows the gap before school even starts.",
+      "exampleTranslation": "Giáo dục mầm non thu hẹp khoảng cách ngay cả trước khi trẻ bắt đầu đi học."
+    },
+    {
+      "term": "educational content",
+      "partOfSpeech": "phrase",
+      "meaning": "nội dung giáo dục",
+      "ipaUk": "/ˌedʒuˈkeɪʃənl ˈkɒntent/",
+      "ipaUs": "/ˌedʒuˈkeɪʃənl ˈkɑːntent/",
+      "example": "The channel produces free educational content for exam revision.",
+      "exampleTranslation": "Kênh này sản xuất nội dung giáo dục miễn phí để ôn thi."
+    },
+    {
+      "term": "environmental education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục môi trường",
+      "ipaUk": "/ɪnˌvaɪrənˈmentl ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ɪnˌvaɪrənˈmentl ˌedʒuˈkeɪʃn/",
+      "example": "Field trips make environmental education stick.",
+      "exampleTranslation": "Các chuyến đi thực địa giúp giáo dục môi trường trở nên dễ nhớ."
+    },
+    {
+      "term": "equal access to education",
+      "partOfSpeech": "phrase",
+      "meaning": "cơ hội tiếp cận giáo dục bình đẳng",
+      "ipaUk": "/ˈiːkwəl ˈækses tə ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈiːkwəl ˈækses tə ˌedʒuˈkeɪʃn/",
+      "example": "Free buses gave village girls equal access to education.",
+      "exampleTranslation": "Xe buýt miễn phí đã cho các em gái ở nông thôn cơ hội tiếp cận giáo dục bình đẳng."
+    },
+    {
+      "term": "graduation",
+      "partOfSpeech": "n",
+      "meaning": "sự tốt nghiệp",
+      "ipaUk": "/ˌɡrædʒuˈeɪʃn/",
+      "ipaUs": "/ˌɡrædʒuˈeɪʃn/",
+      "example": "What are you going to do after graduation?",
+      "exampleTranslation": "Bạn định làm gì sau khi tốt nghiệp?"
+    },
+    {
+      "term": "hit the books",
+      "partOfSpeech": "phrase",
+      "meaning": "bắt đầu học nghiêm túc",
+      "ipaUk": "/hɪt ðə bʊks/",
+      "ipaUs": "/hɪt ðə bʊks/",
+      "example": "I need to hit the books before my final exam.",
+      "exampleTranslation": "Tôi cần bắt đầu học nghiêm túc trước kỳ thi cuối kỳ."
+    },
+    {
+      "term": "human rights education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục quyền con người",
+      "ipaUk": "/ˈhjuːmən raɪts ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈhjuːmən raɪts ˌedʒuˈkeɪʃn/",
+      "example": "Human rights education is woven through the citizenship class.",
+      "exampleTranslation": "Giáo dục quyền con người được lồng ghép xuyên suốt tiết học công dân."
+    },
+    {
+      "term": "inclusive education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục hoà nhập",
+      "ipaUk": "/ɪnˈkluːsɪv ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ɪnˈkluːsɪv ˌedʒuˈkeɪʃn/",
+      "example": "Inclusive education keeps disabled pupils in mainstream classes.",
+      "exampleTranslation": "Giáo dục hoà nhập giúp học sinh khuyết tật được học trong các lớp học thông thường."
+    },
+    {
+      "term": "pass with flying colours",
+      "partOfSpeech": "phrase",
+      "meaning": "vượt qua với kết quả xuất sắc",
+      "ipaUk": "/pɑːs wɪð ˈflaɪɪŋ ˈkʌləz/",
+      "ipaUs": "/pæs wɪð ˈflaɪɪŋ ˈkʌlərz/",
+      "example": "She passed the entrance exam with flying colours.",
+      "exampleTranslation": "Cô ấy đã vượt qua kỳ thi tuyển sinh với kết quả xuất sắc."
+    },
+    {
+      "term": "prison education",
+      "partOfSpeech": "phrase",
+      "meaning": "giáo dục trong trại giam",
+      "ipaUk": "/ˈprɪzn ˌedʒuˈkeɪʃn/",
+      "ipaUs": "/ˈprɪzn ˌedʒuˈkeɪʃn/",
+      "example": "Prison education cut reoffending among the young inmates.",
+      "exampleTranslation": "Giáo dục trong trại giam đã giảm tỷ lệ tái phạm ở các tù nhân trẻ."
+    },
+    {
+      "term": "remote learning",
+      "partOfSpeech": "phrase",
+      "meaning": "học từ xa",
+      "ipaUk": "/rɪˈməʊt ˈlɜːnɪŋ/",
+      "ipaUs": "/rɪˈmoʊt ˈlɜːrnɪŋ/",
+      "example": "Remote learning kept classes going through the lockdown.",
+      "exampleTranslation": "Học từ xa giúp các lớp học tiếp tục diễn ra suốt thời gian phong toả."
+    },
+    {
+      "term": "state school",
+      "partOfSpeech": "n",
+      "meaning": "trường công lập",
+      "ipaUk": "/ˈsteɪt skuːl/",
+      "ipaUs": "/ˈsteɪt skuːl/",
+      "example": "Most children in Britain go to state schools.",
+      "exampleTranslation": "Phần lớn trẻ em ở Anh học trường công lập."
+    },
+    {
+      "term": "student debt",
+      "partOfSpeech": "phrase",
+      "meaning": "nợ học phí của sinh viên",
+      "ipaUk": "/ˈstjuːdnt det/",
+      "ipaUs": "/ˈstuːdnt det/",
+      "example": "Graduates leave with student debt that delays buying a home.",
+      "exampleTranslation": "Sinh viên tốt nghiệp ra trường với khoản nợ học phí khiến việc mua nhà bị trì hoãn."
+    },
+    {
+      "term": "student engagement",
+      "partOfSpeech": "phrase",
+      "meaning": "mức độ tham gia của người học",
+      "ipaUk": "/ˈstjuːdnt ɪnˈɡeɪdʒmənt/",
+      "ipaUs": "/ˈstuːdnt ɪnˈɡeɪdʒmənt/",
+      "example": "Group projects lifted student engagement in science.",
+      "exampleTranslation": "Các dự án nhóm đã nâng cao mức độ tham gia của người học trong môn khoa học."
+    },
+    {
+      "term": "tuition fees",
+      "partOfSpeech": "phrase",
+      "meaning": "học phí",
+      "ipaUk": "/tjuˈɪʃn fiːz/",
+      "ipaUs": "/tuˈɪʃn fiːz/",
+      "example": "Rising tuition fees priced some students out of university.",
+      "exampleTranslation": "Học phí tăng cao khiến một số sinh viên không thể theo học đại học."
+    },
+    {
+      "term": "tutor",
+      "partOfSpeech": "n",
+      "meaning": "gia sư",
+      "ipaUk": "/ˈtjuːtə(r)/",
+      "ipaUs": "/ˈtuːtər/",
+      "example": "His parents paid for a private tutor to help him with maths.",
+      "exampleTranslation": "Bố mẹ cậu ấy thuê một gia sư riêng để kèm cậu học toán."
+    }
+  ]
+}

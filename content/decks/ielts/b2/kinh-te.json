@@ -1,0 +1,386 @@
+{
+  "slug": "ielts-b2-kinh-te",
+  "course": "ielts",
+  "level": "5.5-6.5",
+  "topic": "kinh-te",
+  "words": [
+    {
+      "term": "distribute",
+      "partOfSpeech": "v",
+      "meaning": "phân phối",
+      "ipaUk": "/dɪˈstrɪbjuːt/",
+      "ipaUs": "/dɪˈstrɪbjuːt/",
+      "example": "The charity distributes food to homeless people.",
+      "exampleTranslation": "Tổ chức từ thiện phân phối thức ăn cho người vô gia cư."
+    },
+    {
+      "term": "sum",
+      "partOfSpeech": "n",
+      "meaning": "số tiền",
+      "ipaUk": "/sʌm/",
+      "ipaUs": "/sʌm/",
+      "example": "He paid a large sum for the car.",
+      "exampleTranslation": "Anh ấy đã trả một số tiền lớn cho chiếc xe."
+    },
+    {
+      "term": "decline",
+      "partOfSpeech": "n",
+      "meaning": "sự suy giảm",
+      "ipaUk": "/dɪˈklaɪn/",
+      "ipaUs": "/dɪˈklaɪn/",
+      "example": "There has been a decline in the number of students this year.",
+      "exampleTranslation": "Số lượng sinh viên năm nay đã suy giảm."
+    },
+    {
+      "term": "affordable",
+      "partOfSpeech": "adj",
+      "meaning": "giá cả phải chăng",
+      "ipaUk": "/əˈfɔːdəbl/",
+      "ipaUs": "/əˈfɔːrdəbl/",
+      "example": "They found an affordable flat in the city centre.",
+      "exampleTranslation": "Họ tìm được một căn hộ giá phải chăng ở trung tâm thành phố."
+    },
+    {
+      "term": "asset",
+      "partOfSpeech": "n",
+      "meaning": "tài sản",
+      "ipaUk": "/ˈæset/",
+      "ipaUs": "/ˈæset/",
+      "example": "Her language skills are a great asset to the company.",
+      "exampleTranslation": "Kỹ năng ngoại ngữ của cô ấy là một tài sản quý đối với công ty."
+    },
+    {
+      "term": "auction",
+      "partOfSpeech": "n",
+      "meaning": "buổi đấu giá",
+      "ipaUk": "/ˈɔːkʃn/",
+      "ipaUs": "/ˈɔːkʃn/",
+      "example": "The painting was sold at auction for a million dollars.",
+      "exampleTranslation": "Bức tranh đã được bán tại buổi đấu giá với giá một triệu đô la."
+    },
+    {
+      "term": "bid",
+      "partOfSpeech": "v",
+      "meaning": "trả giá",
+      "ipaUk": "/bɪd/",
+      "ipaUs": "/bɪd/",
+      "example": "She bid £500 for the antique vase.",
+      "exampleTranslation": "Cô ấy trả giá 500 bảng cho chiếc bình cổ."
+    },
+    {
+      "term": "boost",
+      "partOfSpeech": "v",
+      "meaning": "thúc đẩy, tăng cường",
+      "ipaUk": "/buːst/",
+      "ipaUs": "/buːst/",
+      "example": "The new policy boosted the economy.",
+      "exampleTranslation": "Chính sách mới đã thúc đẩy nền kinh tế."
+    },
+    {
+      "term": "distribution",
+      "partOfSpeech": "n",
+      "meaning": "sự phân bố, sự phân phối",
+      "ipaUk": "/ˌdɪstrɪˈbjuːʃn/",
+      "ipaUs": "/ˌdɪstrɪˈbjuːʃn/",
+      "example": "The distribution of resources was unfair.",
+      "exampleTranslation": "Sự phân phối tài nguyên không công bằng."
+    },
+    {
+      "term": "consumption",
+      "partOfSpeech": "n",
+      "meaning": "sự tiêu thụ",
+      "ipaUk": "/kənˈsʌmpʃn/",
+      "ipaUs": "/kənˈsʌmpʃn/",
+      "example": "The consumption of fast food has increased recently.",
+      "exampleTranslation": "Việc tiêu thụ thức ăn nhanh đã tăng gần đây."
+    },
+    {
+      "term": "fortune",
+      "partOfSpeech": "n",
+      "meaning": "tài sản lớn",
+      "ipaUk": "/ˈfɔːtʃuːn/",
+      "ipaUs": "/ˈfɔːrtʃən/",
+      "example": "He inherited a fortune from his grandfather.",
+      "exampleTranslation": "Anh ấy thừa kế một tài sản lớn từ ông nội."
+    },
+    {
+      "term": "dealer",
+      "partOfSpeech": "n",
+      "meaning": "người buôn bán",
+      "ipaUk": "/ˈdiːlə(r)/",
+      "ipaUs": "/ˈdiːlər/",
+      "example": "The car dealer showed us several models.",
+      "exampleTranslation": "Người buôn bán xe hơi đã cho chúng tôi xem vài mẫu xe."
+    },
+    {
+      "term": "deposit",
+      "partOfSpeech": "n",
+      "meaning": "tiền đặt cọc",
+      "ipaUk": "/dɪˈpɒzɪt/",
+      "ipaUs": "/dɪˈpɑːzɪt/",
+      "example": "We paid a deposit to secure the flat.",
+      "exampleTranslation": "Chúng tôi đã trả tiền đặt cọc để giữ căn hộ."
+    },
+    {
+      "term": "owe",
+      "partOfSpeech": "v",
+      "meaning": "nợ",
+      "ipaUk": "/əʊ/",
+      "ipaUs": "/oʊ/",
+      "example": "I still owe him ten pounds.",
+      "exampleTranslation": "Tôi vẫn còn nợ anh ấy mười bảng."
+    },
+    {
+      "term": "saving",
+      "partOfSpeech": "n",
+      "meaning": "sự tiết kiệm",
+      "ipaUk": "/ˈseɪvɪŋ/",
+      "ipaUs": "/ˈseɪvɪŋ/",
+      "example": "The new system resulted in significant cost savings.",
+      "exampleTranslation": "Hệ thống mới đã mang lại sự tiết kiệm chi phí đáng kể."
+    },
+    {
+      "term": "lottery",
+      "partOfSpeech": "n",
+      "meaning": "xổ số",
+      "ipaUk": "/ˈlɒtəri/",
+      "ipaUs": "/ˈlɑːtəri/",
+      "example": "He won a million pounds in the lottery.",
+      "exampleTranslation": "Anh ấy đã trúng một triệu bảng từ xổ số."
+    },
+    {
+      "term": "wealth",
+      "partOfSpeech": "n",
+      "meaning": "sự giàu có",
+      "ipaUk": "/welθ/",
+      "ipaUs": "/welθ/",
+      "example": "He gained great wealth from his business.",
+      "exampleTranslation": "Ông ấy đã có được sự giàu có lớn từ việc kinh doanh."
+    },
+    {
+      "term": "wealthy",
+      "partOfSpeech": "adj",
+      "meaning": "giàu có",
+      "ipaUk": "/ˈwelθi/",
+      "ipaUs": "/ˈwelθi/",
+      "example": "She comes from a wealthy family.",
+      "exampleTranslation": "Cô ấy xuất thân từ một gia đình giàu có."
+    },
+    {
+      "term": "sponsorship",
+      "partOfSpeech": "n",
+      "meaning": "sự tài trợ",
+      "ipaUk": "/ˈspɒnsəʃɪp/",
+      "ipaUs": "/ˈspɑːnsərʃɪp/",
+      "example": "The team secured sponsorship from a major corporation.",
+      "exampleTranslation": "Đội đã nhận được tài trợ từ một tập đoàn lớn."
+    },
+    {
+      "term": "trading",
+      "partOfSpeech": "n",
+      "meaning": "giao dịch, buôn bán",
+      "ipaUk": "/ˈtreɪdɪŋ/",
+      "ipaUs": "/ˈtreɪdɪŋ/",
+      "example": "Trading on the stock exchange was heavy today.",
+      "exampleTranslation": "Hôm nay giao dịch trên sàn chứng khoán diễn ra sôi động."
+    },
+    {
+      "term": "withdraw",
+      "partOfSpeech": "v",
+      "meaning": "rút (tiền)",
+      "ipaUk": "/wɪðˈdrɔː/",
+      "ipaUs": "/wɪðˈdrɔː/",
+      "example": "I need to withdraw some money from the cash machine.",
+      "exampleTranslation": "Tôi cần rút ít tiền từ máy rút tiền."
+    },
+    {
+      "term": "make ends meet",
+      "partOfSpeech": "phrase",
+      "meaning": "đủ sống",
+      "ipaUk": "/meɪk endz miːt/",
+      "ipaUs": "/meɪk endz miːt/",
+      "example": "With rising prices, it's hard to make ends meet.",
+      "exampleTranslation": "Với giá cả tăng cao, thật khó để đủ sống."
+    },
+    {
+      "term": "economic stability",
+      "partOfSpeech": "phrase",
+      "meaning": "ổn định kinh tế",
+      "ipaUk": "/ˌiːkəˈnɒmɪk stəˈbɪləti/",
+      "ipaUs": "/ˌiːkəˈnɑːmɪk stəˈbɪləti/",
+      "example": "Economic stability attracts foreign investment.",
+      "exampleTranslation": "Ổn định kinh tế thu hút đầu tư nước ngoài."
+    },
+    {
+      "term": "affordable credit",
+      "partOfSpeech": "phrase",
+      "meaning": "nguồn tín dụng có chi phí phù hợp",
+      "ipaUk": "/əˈfɔːdəbl ˈkredɪt/",
+      "ipaUs": "/əˈfɔːrdəbl ˈkredɪt/",
+      "example": "Village cooperatives offer affordable credit to small farmers.",
+      "exampleTranslation": "Các hợp tác xã trong làng cung cấp nguồn tín dụng có chi phí phù hợp cho các hộ nông dân nhỏ."
+    },
+    {
+      "term": "bread and butter",
+      "partOfSpeech": "phrase",
+      "meaning": "nguồn thu nhập hoặc hoạt động chính",
+      "ipaUk": "/bred ənd ˈbʌtə(r)/",
+      "ipaUs": "/bred ənd ˈbʌtər/",
+      "example": "Fresh produce is the farm's bread and butter.",
+      "exampleTranslation": "Rau quả tươi là nguồn thu nhập chính của trang trại."
+    },
+    {
+      "term": "consumer awareness",
+      "partOfSpeech": "phrase",
+      "meaning": "nhận thức của người tiêu dùng",
+      "ipaUk": "/kənˈsjuːmə(r) əˈweənəs/",
+      "ipaUs": "/kənˈsuːmər əˈwernəs/",
+      "example": "Labelling laws improved consumer awareness of added sugar.",
+      "exampleTranslation": "Luật dán nhãn đã nâng cao nhận thức của người tiêu dùng về lượng đường thêm vào."
+    },
+    {
+      "term": "consumer protection",
+      "partOfSpeech": "phrase",
+      "meaning": "bảo vệ người tiêu dùng",
+      "ipaUk": "/kənˈsjuːmə(r) prəˈtekʃn/",
+      "ipaUs": "/kənˈsuːmər prəˈtekʃn/",
+      "example": "Consumer protection rules forced the airline to refund fares.",
+      "exampleTranslation": "Các quy định bảo vệ người tiêu dùng buộc hãng hàng không phải hoàn lại tiền vé."
+    },
+    {
+      "term": "fair competition",
+      "partOfSpeech": "phrase",
+      "meaning": "cạnh tranh công bằng",
+      "ipaUk": "/feə(r) ˌkɒmpəˈtɪʃn/",
+      "ipaUs": "/fer ˌkɑːmpəˈtɪʃn/",
+      "example": "Breaking up the monopoly restored fair competition.",
+      "exampleTranslation": "Việc phá vỡ thế độc quyền đã khôi phục lại cạnh tranh công bằng."
+    },
+    {
+      "term": "fair trade",
+      "partOfSpeech": "phrase",
+      "meaning": "thương mại công bằng",
+      "ipaUk": "/feə(r) treɪd/",
+      "ipaUs": "/fer treɪd/",
+      "example": "The café sells only fair trade coffee from growers' cooperatives.",
+      "exampleTranslation": "Quán cà phê chỉ bán cà phê thương mại công bằng từ các hợp tác xã trồng trọt."
+    },
+    {
+      "term": "household savings",
+      "partOfSpeech": "phrase",
+      "meaning": "tiết kiệm hộ gia đình",
+      "ipaUk": "/ˈhaʊshəʊld ˈseɪvɪŋz/",
+      "ipaUs": "/ˈhaʊshoʊld ˈseɪvɪŋz/",
+      "example": "Rising prices ate into the family's household savings.",
+      "exampleTranslation": "Giá cả tăng cao đã làm hao hụt khoản tiết kiệm của hộ gia đình."
+    },
+    {
+      "term": "income security",
+      "partOfSpeech": "phrase",
+      "meaning": "sự ổn định thu nhập",
+      "ipaUk": "/ˈɪnkʌm sɪˈkjʊərəti/",
+      "ipaUs": "/ˈɪnkʌm sɪˈkjʊrəti/",
+      "example": "Pensions give retirees a measure of income security.",
+      "exampleTranslation": "Lương hưu mang lại cho người nghỉ hưu một mức độ ổn định thu nhập."
+    },
+    {
+      "term": "industrial efficiency",
+      "partOfSpeech": "phrase",
+      "meaning": "hiệu suất công nghiệp",
+      "ipaUk": "/ɪnˈdʌstriəl ɪˈfɪʃnsi/",
+      "ipaUs": "/ɪnˈdʌstriəl ɪˈfɪʃnsi/",
+      "example": "Waste-heat recovery boosted the plant's industrial efficiency.",
+      "exampleTranslation": "Việc thu hồi nhiệt thải đã nâng cao hiệu suất công nghiệp của nhà máy."
+    },
+    {
+      "term": "innovation grants",
+      "partOfSpeech": "phrase",
+      "meaning": "quỹ tài trợ đổi mới",
+      "ipaUk": "/ˌɪnəˈveɪʃn ɡrɑːnts/",
+      "ipaUs": "/ˌɪnəˈveɪʃn ɡrænts/",
+      "example": "Innovation grants helped the workshop patent its design.",
+      "exampleTranslation": "Quỹ tài trợ đổi mới đã giúp xưởng này đăng ký bằng sáng chế cho thiết kế của mình."
+    },
+    {
+      "term": "local enterprise",
+      "partOfSpeech": "phrase",
+      "meaning": "doanh nghiệp địa phương",
+      "ipaUk": "/ˈləʊkl ˈentəpraɪz/",
+      "ipaUs": "/ˈloʊkl ˈentərpraɪz/",
+      "example": "A tax break nurtured local enterprise on the high street.",
+      "exampleTranslation": "Một chính sách ưu đãi thuế đã thúc đẩy doanh nghiệp địa phương phát triển trên tuyến phố chính."
+    },
+    {
+      "term": "price stability",
+      "partOfSpeech": "phrase",
+      "meaning": "ổn định giá cả",
+      "ipaUk": "/praɪs stəˈbɪləti/",
+      "ipaUs": "/praɪs stəˈbɪləti/",
+      "example": "The grain board aims to maintain price stability for staples.",
+      "exampleTranslation": "Uỷ ban ngũ cốc đặt mục tiêu duy trì ổn định giá cả cho các mặt hàng thiết yếu."
+    },
+    {
+      "term": "public investment",
+      "partOfSpeech": "phrase",
+      "meaning": "đầu tư công",
+      "ipaUk": "/ˈpʌblɪk ɪnˈvestmənt/",
+      "ipaUs": "/ˈpʌblɪk ɪnˈvestmənt/",
+      "example": "Public investment in rail revived the coastal towns.",
+      "exampleTranslation": "Đầu tư công vào đường sắt đã làm hồi sinh các thị trấn ven biển."
+    },
+    {
+      "term": "responsible investment",
+      "partOfSpeech": "phrase",
+      "meaning": "đầu tư có trách nhiệm",
+      "ipaUk": "/rɪˈspɒnsəbl ɪnˈvestmənt/",
+      "ipaUs": "/rɪˈspɑːnsəbl ɪnˈvestmənt/",
+      "example": "The pension fund shifted towards responsible investment.",
+      "exampleTranslation": "Quỹ hưu trí đã chuyển hướng sang đầu tư có trách nhiệm."
+    },
+    {
+      "term": "responsible spending",
+      "partOfSpeech": "phrase",
+      "meaning": "chi tiêu có trách nhiệm",
+      "ipaUk": "/rɪˈspɒnsəbl ˈspendɪŋ/",
+      "ipaUs": "/rɪˈspɑːnsəbl ˈspendɪŋ/",
+      "example": "A weekly budget taught the students responsible spending.",
+      "exampleTranslation": "Một ngân sách hằng tuần đã dạy các học sinh cách chi tiêu có trách nhiệm."
+    },
+    {
+      "term": "rural cooperative",
+      "partOfSpeech": "phrase",
+      "meaning": "hợp tác xã nông thôn",
+      "ipaUk": "/ˈrʊərəl kəʊˈɒpərətɪv/",
+      "ipaUs": "/ˈrʊrəl koʊˈɑːpərətɪv/",
+      "example": "Rural cooperatives pool machinery the farmers can't buy alone.",
+      "exampleTranslation": "Các hợp tác xã nông thôn góp chung máy móc mà từng nông dân không thể tự mua."
+    },
+    {
+      "term": "sustainable growth",
+      "partOfSpeech": "phrase",
+      "meaning": "tăng trưởng bền vững",
+      "ipaUk": "/səˈsteɪnəbl ɡrəʊθ/",
+      "ipaUs": "/səˈsteɪnəbl ɡroʊθ/",
+      "example": "The city aimed for sustainable growth, not just more towers.",
+      "exampleTranslation": "Thành phố hướng tới tăng trưởng bền vững, chứ không chỉ là nhiều toà nhà cao tầng hơn."
+    },
+    {
+      "term": "tighten your belt",
+      "partOfSpeech": "phrase",
+      "meaning": "cắt giảm chi tiêu",
+      "ipaUk": "/ˈtaɪtn jɔː(r) belt/",
+      "ipaUs": "/ˈtaɪtn jʊr belt/",
+      "example": "Households may need to tighten their belts.",
+      "exampleTranslation": "Các hộ gia đình có thể cần phải cắt giảm chi tiêu."
+    },
+    {
+      "term": "transparent budgeting",
+      "partOfSpeech": "phrase",
+      "meaning": "lập ngân sách minh bạch",
+      "ipaUk": "/trænsˈpærənt ˈbʌdʒɪtɪŋ/",
+      "ipaUs": "/trænsˈpærənt ˈbʌdʒɪtɪŋ/",
+      "example": "Transparent budgeting let residents see every ward's spending.",
+      "exampleTranslation": "Việc lập ngân sách minh bạch cho phép cư dân thấy được chi tiêu của từng phường."
+    }
+  ]
+}
