@@ -48,6 +48,12 @@ export default function Home() {
           </div>
         ))}
       </section>
+
+      <footer className="mt-auto border-t pt-6 text-sm text-muted-foreground">
+        <Link href="/chinh-sach-quyen-rieng-tu" className="hover:text-foreground">
+          Chính sách quyền riêng tư
+        </Link>
+      </footer>
     </main>
   );
 }

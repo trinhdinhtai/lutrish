@@ -30,6 +30,13 @@ export default function SignInPage() {
           <SignInForm />
         </CardContent>
       </Card>
+      <p className="max-w-sm text-center text-sm text-muted-foreground">
+        Khi đăng nhập, bạn đồng ý với{" "}
+        <Link href="/chinh-sach-quyen-rieng-tu" className="underline underline-offset-4">
+          chính sách quyền riêng tư
+        </Link>{" "}
+        của Lutrish.
+      </p>
     </main>
   );
 }
