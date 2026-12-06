@@ -330,10 +330,20 @@ describe("Curated Deck import", () => {
       "ielts-b2-do-thi": "5.5-6.5: 41",
       "ielts-b2-du-lich": "5.5-6.5: 47",
       "ielts-b2-giao-duc": "5.5-6.5: 47",
+      "ielts-b2-hanh-dong": "5.5-6.5: 104",
+      "ielts-b2-khai-niem": "5.5-6.5: 103",
+      "ielts-b2-khoa-hoc": "5.5-6.5: 82",
       "ielts-b2-kinh-te": "5.5-6.5: 42",
+      "ielts-b2-ngu-phap": "5.5-6.5: 10",
       "ielts-b2-nha-cua": "5.5-6.5: 42",
       "ielts-b2-suc-khoe": "5.5-6.5: 83",
+      "ielts-b2-the-thao": "5.5-6.5: 24",
       "ielts-b2-thien-nhien": "5.5-6.5: 69",
+      "ielts-b2-thoi-gian": "5.5-6.5: 94",
+      "ielts-b2-tinh-chat": "5.5-6.5: 159",
+      "ielts-b2-truyen-thong": "5.5-6.5: 70",
+      "ielts-b2-van-hoa": "5.5-6.5: 61",
+      "ielts-b2-xa-hoi": "5.5-6.5: 182",
     });
 
     /** The number of Decks and of Words in them at a TOEIC level. */
