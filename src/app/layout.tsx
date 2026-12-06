@@ -1,6 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
+import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
+import { THEME_COLOR } from "./manifest";
 
 // Designed for Vietnamese: diacritics sit cleanly at every weight.
 const beVietnamPro = Be_Vietnam_Pro({
@@ -21,6 +23,12 @@ const bricolage = Bricolage_Grotesque({
 export const metadata: Metadata = {
   title: "Lutrish",
   description: "Học từ vựng tiếng Anh công việc bằng lặp lại ngắt quãng",
+  // Added to the home screen on iOS, Lutrish opens full screen like an app.
+  appleWebApp: { capable: true, title: "Lutrish", statusBarStyle: "default" },
+};
+
+export const viewport: Viewport = {
+  themeColor: THEME_COLOR,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -29,7 +37,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="vi"
       className={`${beVietnamPro.variable} ${bricolage.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <OfflineNotice />
+        <RegisterServiceWorker />
+      </body>
     </html>
   );
 }

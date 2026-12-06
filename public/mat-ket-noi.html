@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d7480" />
+    <title>Mất kết nối · Lutrish</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        color: #1f3038;
+        background: #f7f9fa;
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: max(1.5rem, env(safe-area-inset-top)) 1.5rem max(1.5rem, env(safe-area-inset-bottom));
+        box-sizing: border-box;
+      }
+      main {
+        max-width: 22rem;
+        text-align: center;
+      }
+      svg {
+        width: 4.5rem;
+        height: 4.5rem;
+      }
+      h1 {
+        margin: 1.25rem 0 0.5rem;
+        font-size: 1.25rem;
+        font-weight: 600;
+      }
+      p {
+        margin: 0;
+        line-height: 1.6;
+        color: #55666e;
+      }
+      button {
+        margin-top: 1.5rem;
+        padding: 0.625rem 1.25rem;
+        border: 0;
+        border-radius: 0.625rem;
+        font: inherit;
+        font-weight: 500;
+        color: #fff;
+        background: #0d7480;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <!-- The logo, inline: nothing else can be fetched without a connection. -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#0d7480"/>
+        <circle cx="10" cy="27" r="5.5" fill="#8a4c27"/>
+        <circle cx="54" cy="27" r="5.5" fill="#8a4c27"/>
+        <ellipse cx="32" cy="37" rx="26" ry="20" fill="#a8653a"/>
+        <path d="M32 31C37 31 39 34 42 34C49 34 54 38 54 44C54 52 45 57 32 57C19 57 10 52 10 44C10 38 15 34 22 34C25 34 27 31 32 31Z" fill="#f6d7ae"/>
+        <ellipse cx="22" cy="33" rx="7.5" ry="8.5" fill="#fff"/>
+        <ellipse cx="42" cy="33" rx="7.5" ry="8.5" fill="#fff"/>
+        <circle cx="24" cy="34" r="5" fill="#2a1a12"/>
+        <circle cx="40" cy="34" r="5" fill="#2a1a12"/>
+        <circle cx="25.5" cy="32" r="1.8" fill="#fff"/>
+        <circle cx="41.5" cy="32" r="1.8" fill="#fff"/>
+        <path d="M27.5 42C27.5 40 36.5 40 36.5 42C36.5 45 33.5 46.5 32 46.5C30.5 46.5 27.5 45 27.5 42Z" fill="#2a1a12"/>
+        <path d="M27 48.5Q32 48 37 48.5Q36 53 32 53Q28 53 27 48.5Z" fill="#7a2230"/>
+      </svg>
+      <h1>Bạn đang không có mạng</h1>
+      <p>Lutrish cần kết nối Internet để học. Hãy bật Wi‑Fi hoặc dữ liệu di động rồi thử lại.</p>
+      <button type="button" onclick="location.reload()">Thử lại</button>
+    </main>
+    <script>
+      // Back online: load the page the Learner was opening.
+      addEventListener("online", () => location.reload());
+    </script>
+  </body>
+</html>
