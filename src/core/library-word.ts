@@ -1,4 +1,4 @@
-import { and, eq, ne, sql } from "drizzle-orm";
+import { and, eq, isNull, ne, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
@@ -13,6 +13,21 @@ import {
   PARTS_OF_SPEECH,
   type LibraryWordInput,
 } from "./curated-deck-file";
+
+/** Only Library Words, not any Learner's Personal Words. */
+export const isLibraryWord = isNull(schema.word.learnerId);
+
+/** Words the Learner may see: Library Words and their own Personal Words. */
+export function visibleTo(learnerId: string) {
+  return or(isLibraryWord, eq(schema.word.learnerId, learnerId));
+}
+
+/** Throws unless the Word `wordId` is one the Learner may learn: see visibleTo. */
+export async function checkLearnableWord(q: Db, learnerId: string, wordId: string) {
+  if ((await q.$count(schema.word, and(eq(schema.word.id, wordId), visibleTo(learnerId)))) === 0) {
+    throw new Error(`No Word "${wordId}" the Learner may learn`);
+  }
+}
 
 /** The columns of a Library Word, as LibraryWord has them. */
 export const libraryWordFields = {
@@ -115,6 +130,7 @@ export async function sameLibraryWord(
       and(
         eq(sql`lower(${schema.word.term})`, normalizeTerm(term).toLowerCase()),
         eq(schema.word.partOfSpeech, partOfSpeech),
+        isLibraryWord,
         exceptId === undefined ? undefined : ne(schema.word.id, exceptId),
       ),
     );
@@ -141,7 +157,7 @@ export function libraryWordEditing(deps: CoreDeps) {
       const [word] = await db
         .select(libraryWordFields)
         .from(schema.word)
-        .where(eq(schema.word.id, id));
+        .where(and(eq(schema.word.id, id), isLibraryWord));
       if (!word) return null;
       const [decks, hasCards] = await Promise.all([
         decksListingWord(deps, id),
@@ -171,7 +187,7 @@ export function libraryWordEditing(deps: CoreDeps) {
           audioUs: sql`case when ${termChanged} then null else ${schema.word.audioUs} end`,
           updatedAt: clock.now(),
         })
-        .where(eq(schema.word.id, id))
+        .where(and(eq(schema.word.id, id), isLibraryWord))
         .returning({ id: schema.word.id })
         .catch(async (error: unknown) => {
           // Another Word got the same term and part of speech just now.
@@ -192,7 +208,7 @@ export function libraryWordEditing(deps: CoreDeps) {
         const [word] = await tx
           .select({ id: schema.word.id })
           .from(schema.word)
-          .where(eq(schema.word.id, id))
+          .where(and(eq(schema.word.id, id), isLibraryWord))
           .for("update");
         if (!word) return;
         if ((await tx.$count(schema.card, eq(schema.card.wordId, id))) > 0) {

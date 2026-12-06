@@ -15,6 +15,7 @@ import {
   type ContentFile,
   type LibraryWordInput,
 } from "./curated-deck-file";
+import { knowsWord } from "./known-word";
 import { libraryWordFields, sameLibraryWord } from "./library-word";
 
 /**
@@ -354,14 +355,13 @@ export function curatedDecks(deps: CoreDeps) {
         .from(schema.deck)
         .innerJoin(schema.course, eq(schema.course.id, schema.deck.courseId))
         .innerJoin(schema.deckWord, eq(schema.deckWord.deckId, schema.deck.id))
-        .innerJoin(
-          schema.card,
+        .where(
           and(
-            eq(schema.card.wordId, schema.deckWord.wordId),
-            eq(schema.card.learnerId, learnerId),
+            eq(schema.deck.kind, "curated"),
+            publishedDecks(filter),
+            knowsWord(learnerId, schema.deckWord.wordId),
           ),
         )
-        .where(and(eq(schema.deck.kind, "curated"), publishedDecks(filter)))
         .groupBy(schema.deck.id);
       return Object.fromEntries(rows.map((r) => [r.slug!, r.learned]));
     },

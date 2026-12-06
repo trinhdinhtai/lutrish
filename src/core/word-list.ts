@@ -3,7 +3,8 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import type { LibraryWord } from "./curated-deck";
-import { libraryWordFields } from "./library-word";
+import { knowsWord } from "./known-word";
+import { libraryWordFields, visibleTo } from "./library-word";
 
 /** The name of the list every Learner always has. */
 export const SAVED_LIST_NAME = "Đã lưu";
@@ -47,8 +48,11 @@ export class WordListNotFoundError extends Error {
   }
 }
 
-/** A Word in a Word List, and whether the Learner has a Card for it. */
-export type WordListWord = LibraryWord & { learned: boolean };
+/**
+ * A Word in a Word List: whether it is one of the Learner's Personal Words,
+ * and whether they have a Card for it.
+ */
+export type WordListWord = LibraryWord & { personal: boolean; learned: boolean };
 
 /** A Word List of a Learner with its Words, newest saved first. */
 export type WordListDetails = {
@@ -58,10 +62,10 @@ export type WordListDetails = {
   words: WordListWord[];
 };
 
-const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+export const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 /** The Learner's list `listId`, or null when it is not theirs or does not exist. */
-async function ownList(q: Db, learnerId: string, listId: string) {
+export async function ownList(q: Db, learnerId: string, listId: string) {
   // An id from a URL may be anything; the database only takes UUIDs.
   if (!UUID.test(listId)) return null;
   const [list] = await q
@@ -90,7 +94,7 @@ async function customList(q: Db, learnerId: string, listId: string) {
   return list;
 }
 
-/** Thrown when a Word to save is not in the Word Library. */
+/** Thrown when a Word to save is neither a Library Word nor one of the Learner's own. */
 export class WordNotFoundError extends Error {
   constructor() {
     super("There is no such Word");
@@ -98,10 +102,20 @@ export class WordNotFoundError extends Error {
   }
 }
 
-/** Throws WordNotFoundError unless `wordId` is a Word's. */
-async function checkWord(q: Db, wordId: string) {
+/**
+ * Throws WordNotFoundError unless `wordId` is a Library Word or a Personal
+ * Word of the Learner `learnerId`: no one saves another Learner's Word.
+ */
+async function checkWord(q: Db, learnerId: string, wordId: string) {
   const found =
-    UUID.test(wordId) && (await q.$count(schema.word, eq(schema.word.id, wordId))) > 0;
+    UUID.test(wordId) &&
+    (await q.$count(
+      schema.word,
+      and(
+        eq(schema.word.id, wordId),
+        visibleTo(learnerId),
+      ),
+    )) > 0;
   if (!found) throw new WordNotFoundError();
 }
 
@@ -202,20 +216,20 @@ export function wordLists({ db, clock }: CoreDeps) {
       const list = await ownList(db, learnerId, listId);
       if (!list) return null;
       const rows = await db
-        .select({ ...libraryWordFields, card: schema.card.id })
+        .select({
+          ...libraryWordFields,
+          owner: schema.word.learnerId,
+          learned: knowsWord(learnerId, schema.word.id),
+        })
         .from(schema.wordListWord)
         .innerJoin(schema.word, eq(schema.word.id, schema.wordListWord.wordId))
-        .leftJoin(
-          schema.card,
-          and(eq(schema.card.wordId, schema.word.id), eq(schema.card.learnerId, learnerId)),
-        )
         .where(eq(schema.wordListWord.listId, list.id))
         .orderBy(desc(schema.wordListWord.seq));
       return {
         id: list.id,
         name: list.name,
         saved: list.kind === "saved",
-        words: rows.map(({ card, ...word }) => ({ ...word, learned: card !== null })),
+        words: rows.map(({ owner, ...word }) => ({ ...word, personal: owner !== null })),
       };
     },
 
@@ -225,7 +239,7 @@ export function wordLists({ db, clock }: CoreDeps) {
      * WordListNotFoundError when the Learner has no such list.
      */
     async saveWord(learnerId: string, wordId: string, listId?: string): Promise<void> {
-      await checkWord(db, wordId);
+      await checkWord(db, learnerId, wordId);
       const now = clock.now();
       const target = listId ?? (await savedListId(db, learnerId, now));
       if (!(await ownList(db, learnerId, target))) throw new WordListNotFoundError();
@@ -246,7 +260,7 @@ export function wordLists({ db, clock }: CoreDeps) {
       name: string,
     ): Promise<{ listId: string; fellBack: boolean }> {
       // Checked first, so a Word that cannot be saved leaves no empty list.
-      await checkWord(db, wordId);
+      await checkWord(db, learnerId, wordId);
       const full = (await ownListCount(db, learnerId)) >= MAX_WORD_LISTS;
       let listId: string;
       let fellBack = false;

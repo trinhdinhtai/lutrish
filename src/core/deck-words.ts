@@ -4,6 +4,7 @@ import type { CoreDeps, Db } from ".";
 import type { LibraryWord } from "./curated-deck";
 import type { LibraryWordInput } from "./curated-deck-file";
 import {
+  isLibraryWord,
   LibraryWordExistsError,
   libraryWordFields,
   sameLibraryWord,
@@ -74,6 +75,12 @@ export function deckWordEditing({ db, clock }: CoreDeps) {
      */
     addWordToDeck: (slug: string, wordId: string) =>
       db.transaction(async (tx) => {
+        const library = await tx.$count(
+          schema.word,
+          and(eq(schema.word.id, wordId), isLibraryWord),
+        );
+        // A Deck lists Library Words only, never a Learner's Personal Word.
+        if (library === 0) throw new Error(`No Library Word "${wordId}"`);
         await appendWord(tx, slug, await deckId(tx, slug, true), wordId);
       }),
 

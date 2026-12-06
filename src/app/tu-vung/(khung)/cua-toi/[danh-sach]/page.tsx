@@ -8,6 +8,7 @@ import { requireLearner } from "@/server/session";
 import { partOfSpeechLabel, SAVED_LIST_SLUG, wordListPath } from "@/app/tu-vung-labels";
 import { wordListOf } from "@/app/tu-vung/word-list-of";
 import { RemoveWordButton, WordListMenu } from "@/app/tu-vung/word-list-controls";
+import { AddPersonalWordButton, PersonalWordMenu } from "@/app/tu-vung/personal-word-controls";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
 import { WordsSkeleton } from "@/components/loading";
@@ -48,13 +49,17 @@ async function WordListWords({ params }: { params: Props["params"] }) {
             <span className="tabular-nums">{learned}</span> đã học
           </p>
         </div>
-        {!list.saved && <WordListMenu list={list} />}
+        <div className="flex shrink-0 items-center gap-2">
+          <AddPersonalWordButton listId={list.id} />
+          {!list.saved && <WordListMenu list={list} />}
+        </div>
       </header>
 
       {list.words.length === 0 ? (
         <p className="text-muted-foreground">
           Danh sách chưa có từ nào. Mở một bộ từ và bấm biểu tượng dấu trang
-          cạnh một từ để lưu vào đây.
+          cạnh một từ để lưu vào đây, hoặc bấm “Thêm từ” để tự thêm từ thư
+          viện chưa có.
         </p>
       ) : (
         <ol className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
@@ -86,6 +91,11 @@ function WordRow({
           <span className="text-sm text-muted-foreground italic">
             {partOfSpeechLabel(word.partOfSpeech)}
           </span>
+          {word.personal && (
+            <Badge variant="secondary" className="self-center">
+              Tự thêm
+            </Badge>
+          )}
         </p>
         <div className="-my-1 flex items-center gap-1 text-sm text-muted-foreground">
           <Ipa word={word} accent={accent} />
@@ -104,6 +114,7 @@ function WordRow({
         </Badge>
       )}
       <RemoveWordButton listId={listId} word={word} />
+      {word.personal && <PersonalWordMenu word={word} />}
     </li>
   );
 }

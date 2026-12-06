@@ -41,7 +41,7 @@ Danh sách riêng của một **Learner**, chứa tham chiếu tới Word: Libra
 Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm phiên âm IPA và audio phát âm giọng Anh lẫn giọng Mỹ, câu ví dụ. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
 
 - **Library Word** — Word chuẩn trong **Word Library**, dùng chung, Learner chỉ đọc. Learner chỉ gặp Library Word trong bộ khi nó nằm ở ít nhất một Curated Deck đã đăng; Từ điển thì tra được mọi Library Word. Library Word đã có Card của ai đó thì chỉ sửa được, không xoá được.
-- **Personal Word** — Word do một Learner tự thêm khi thư viện chưa có, riêng tư và chỉ Learner đó sửa được. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
+- **Personal Word** (**Từ tự thêm**) — Word do một Learner tự thêm khi thư viện chưa có, riêng tư và chỉ Learner đó sửa được. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
 
 _Tránh_: Curated Word.
 
@@ -56,7 +56,7 @@ _Tránh_: dùng "từ" khi ý là Card — "từ đến hạn" thực chất là
 
 ## Word đã học
 
-**Word** đã được đưa vào học, tức đã thành **Card** của Learner.
+**Word** đã được đưa vào học, tức đã thành **Card** của Learner. Một Library Word cũng tính là đã học khi Learner có Personal Word cùng từ và loại từ.
 
 _Tránh_: từ đã thuộc, từ đã giới thiệu.
 
