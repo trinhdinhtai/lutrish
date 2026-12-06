@@ -18,6 +18,7 @@ import { deckAt } from "@/app/tu-vung/deck-at";
 import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
+import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
 import { WordsSkeleton } from "@/components/loading";
 import { TOPIC_ICONS } from "../../../topic-icons";
 
@@ -69,6 +70,14 @@ async function DeckWords({ params }: { params: Props["params"] }) {
   const { deck } = found;
   const words = await core.deckWordsFor(learner.id, deck.slug);
   if (!words) notFound();
+  const [lists, holding] = await Promise.all([
+    core.wordLists(learner.id),
+    core.listsHoldingWords(
+      learner.id,
+      words.map((w) => w.id),
+    ),
+  ]);
+  const listChoices = lists.map(({ id, name }) => ({ id, name }));
 
   const counts = Object.fromEntries(
     STATUS_ORDER.map((status) => [status, words.filter((w) => w.status === status).length]),
@@ -135,7 +144,14 @@ async function DeckWords({ params }: { params: Props["params"] }) {
       ) : (
         <ol className="flex flex-col divide-y rounded-2xl bg-card ring-1 ring-foreground/10">
           {words.map((word) => (
-            <WordRow key={word.id} word={word} accent={learner.accent} />
+            <WordRow
+              key={word.id}
+              word={word}
+              accent={learner.accent}
+              save={
+                <SaveWordMenu word={word} lists={listChoices} holding={holding[word.id] ?? []} />
+              }
+            />
           ))}
         </ol>
       )}
@@ -143,9 +159,18 @@ async function DeckWords({ params }: { params: Props["params"] }) {
   );
 }
 
-function WordRow({ word, accent }: { word: DeckWord; accent: Accent }) {
+function WordRow({
+  word,
+  accent,
+  save,
+}: {
+  word: DeckWord;
+  accent: Accent;
+  /** The menu that saves the Word to the Learner's lists. */
+  save: ReactNode;
+}) {
   return (
-    <li className="flex items-start gap-4 px-5 py-4">
+    <li className="flex items-start gap-3 py-4 pr-3 pl-5">
       <div className="flex min-w-0 flex-1 flex-col gap-1">
         <p className="flex flex-wrap items-baseline gap-x-2">
           <span lang="en" className="font-medium break-words">
@@ -164,6 +189,7 @@ function WordRow({ word, accent }: { word: DeckWord; accent: Accent }) {
       <StatusBadge status={word.status} className="mt-0.5 shrink-0">
         {STATUSES[word.status].label}
       </StatusBadge>
+      {save}
     </li>
   );
 }
