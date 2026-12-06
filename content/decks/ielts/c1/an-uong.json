@@ -1,0 +1,143 @@
+{
+  "slug": "ielts-c1-an-uong",
+  "course": "ielts",
+  "level": "7.0-8.0",
+  "topic": "an-uong",
+  "words": [
+    {
+      "term": "agricultural",
+      "partOfSpeech": "adj",
+      "meaning": "thuộc nông nghiệp",
+      "ipaUk": "/ˌæɡrɪˈkʌltʃərəl/",
+      "ipaUs": "/ˌæɡrɪˈkʌltʃərəl/",
+      "example": "The country's economy is mainly agricultural.",
+      "exampleTranslation": "Nền kinh tế của đất nước chủ yếu là nông nghiệp."
+    },
+    {
+      "term": "appetite",
+      "partOfSpeech": "n",
+      "meaning": "cảm giác thèm ăn",
+      "ipaUk": "/ˈæpɪtaɪt/",
+      "ipaUs": "/ˈæpɪtaɪt/",
+      "example": "After the long walk, I had a huge appetite.",
+      "exampleTranslation": "Sau chuyến đi bộ dài, tôi có cảm giác thèm ăn rất lớn."
+    },
+    {
+      "term": "blend",
+      "partOfSpeech": "v",
+      "meaning": "trộn lẫn",
+      "ipaUk": "/blend/",
+      "ipaUs": "/blend/",
+      "example": "Blend the ingredients until smooth.",
+      "exampleTranslation": "Trộn các nguyên liệu cho đến khi mịn."
+    },
+    {
+      "term": "cater",
+      "partOfSpeech": "v",
+      "meaning": "cung cấp, phục vụ",
+      "ipaUk": "/ˈkeɪtə(r)/",
+      "ipaUs": "/ˈkeɪtər/",
+      "example": "The hotel caters for weddings and conferences.",
+      "exampleTranslation": "Khách sạn phục vụ cho các đám cưới và hội nghị."
+    },
+    {
+      "term": "cocktail",
+      "partOfSpeech": "n",
+      "meaning": "rượu cocktail",
+      "ipaUk": "/ˈkɒkteɪl/",
+      "ipaUs": "/ˈkɑːkteɪl/",
+      "example": "He ordered a cocktail at the bar.",
+      "exampleTranslation": "Anh ấy gọi một ly cocktail tại quầy bar."
+    },
+    {
+      "term": "dip",
+      "partOfSpeech": "v",
+      "meaning": "nhúng, chấm",
+      "ipaUk": "/dɪp/",
+      "ipaUs": "/dɪp/",
+      "example": "She dipped the brush into the paint.",
+      "exampleTranslation": "Cô ấy nhúng cọ vào sơn."
+    },
+    {
+      "term": "fibre",
+      "partOfSpeech": "n",
+      "meaning": "chất xơ",
+      "ipaUk": "/ˈfaɪbə(r)/",
+      "ipaUs": "/ˈfaɪbər/",
+      "example": "Eating enough fibre is important for digestion.",
+      "exampleTranslation": "Ăn đủ chất xơ rất quan trọng cho tiêu hoá."
+    },
+    {
+      "term": "grind",
+      "partOfSpeech": "v",
+      "meaning": "nghiền, xay",
+      "ipaUk": "/ɡraɪnd/",
+      "ipaUs": "/ɡraɪnd/",
+      "example": "She grinds coffee beans every morning.",
+      "exampleTranslation": "Cô ấy xay hạt cà phê mỗi sáng."
+    },
+    {
+      "term": "harvest",
+      "partOfSpeech": "n",
+      "meaning": "vụ thu hoạch, sự thu hoạch",
+      "ipaUk": "/ˈhɑːvɪst/",
+      "ipaUs": "/ˈhɑːrvɪst/",
+      "example": "The farmers were busy with the harvest.",
+      "exampleTranslation": "Những người nông dân đang bận rộn với vụ thu hoạch."
+    },
+    {
+      "term": "stir",
+      "partOfSpeech": "v",
+      "meaning": "khuấy",
+      "ipaUk": "/stɜː(r)/",
+      "ipaUs": "/stɜːr/",
+      "example": "Stir the soup gently.",
+      "exampleTranslation": "Khuấy súp nhẹ nhàng."
+    },
+    {
+      "term": "suck",
+      "partOfSpeech": "v",
+      "meaning": "hút, mút",
+      "ipaUk": "/sʌk/",
+      "ipaUs": "/sʌk/",
+      "example": "The baby sucked on the bottle eagerly.",
+      "exampleTranslation": "Đứa bé háo hức mút bình sữa."
+    },
+    {
+      "term": "cold-chain storage",
+      "partOfSpeech": "phrase",
+      "meaning": "bảo quản theo chuỗi lạnh",
+      "ipaUk": "/kəʊld tʃeɪn ˈstɔːrɪdʒ/",
+      "ipaUs": "/koʊld tʃeɪn ˈstɔːrɪdʒ/",
+      "example": "Cold-chain storage keeps vaccines potent on the journey upcountry.",
+      "exampleTranslation": "Bảo quản theo chuỗi lạnh giữ vắc-xin còn hiệu lực trên chặng đường lên vùng xa."
+    },
+    {
+      "term": "food security",
+      "partOfSpeech": "phrase",
+      "meaning": "an ninh lương thực",
+      "ipaUk": "/fuːd sɪˈkjʊərəti/",
+      "ipaUs": "/fuːd sɪˈkjʊrəti/",
+      "example": "Grain reserves underpin the region's food security.",
+      "exampleTranslation": "Dự trữ ngũ cốc là nền tảng cho an ninh lương thực của khu vực."
+    },
+    {
+      "term": "local food systems",
+      "partOfSpeech": "phrase",
+      "meaning": "hệ thống thực phẩm địa phương",
+      "ipaUk": "/ˈləʊkl fuːd ˈsɪstəmz/",
+      "ipaUs": "/ˈloʊkl fuːd ˈsɪstəmz/",
+      "example": "Farmers' markets strengthen local food systems.",
+      "exampleTranslation": "Chợ nông sản củng cố hệ thống thực phẩm địa phương."
+    },
+    {
+      "term": "water-efficient farming",
+      "partOfSpeech": "phrase",
+      "meaning": "canh tác tiết kiệm nước",
+      "ipaUk": "/ˈwɔːtə(r) ɪˈfɪʃnt ˈfɑːmɪŋ/",
+      "ipaUs": "/ˈwɔːtər ɪˈfɪʃnt ˈfɑːrmɪŋ/",
+      "example": "Water-efficient farming kept the crop alive through the drought.",
+      "exampleTranslation": "Canh tác tiết kiệm nước đã giữ cho cây trồng sống sót qua đợt hạn hán."
+    }
+  ]
+}
