@@ -84,3 +84,14 @@ export function learnPath(deck: Parameters<typeof deckPath>[0]) {
 export function practicePath(deck: Parameters<typeof deckPath>[0]) {
   return `${deckPath(deck)}/luyen-lai`;
 }
+
+/** The Learner's own Word Lists (Từ vựng của tôi): /tu-vung/cua-toi. */
+export const MY_LISTS_PATH = "/tu-vung/cua-toi";
+
+/** The path segment of "Đã lưu", which every Learner has. */
+export const SAVED_LIST_SLUG = "da-luu";
+
+/** A Word List's page: /tu-vung/cua-toi/da-luu for Đã lưu, else by the list's id. */
+export function wordListPath(list: { id: string; saved: boolean }) {
+  return `${MY_LISTS_PATH}/${list.saved ? SAVED_LIST_SLUG : list.id}`;
+}

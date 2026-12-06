@@ -11,6 +11,7 @@ import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { wordAudios, type WordAudio } from "./word-audio";
+import { wordLists } from "./word-list";
 
 export type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
 
@@ -43,6 +44,7 @@ export function createCore(deps: CoreDeps) {
     ...topics({ db, clock }),
     ...translations(deps),
     ...wordAudios(deps),
+    ...wordLists({ db, clock }),
 
     /** Returns the user's Learner, creating it with defaults on first sign-in. */
     async ensureLearner(userId: string): Promise<Learner> {
@@ -176,3 +178,18 @@ export type {
   DeckState,
   ImportSummary,
 } from "./curated-deck";
+export {
+  MAX_WORD_LIST_NAME,
+  MAX_WORD_LISTS,
+  SAVED_LIST_NAME,
+  SavedListError,
+  WordListLimitError,
+  WordListNameError,
+  WordListNotFoundError,
+  WordNotFoundError,
+} from "./word-list";
+export type {
+  WordListDetails,
+  WordListSummary,
+  WordListWord,
+} from "./word-list";
