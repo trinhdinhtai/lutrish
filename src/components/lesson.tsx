@@ -12,12 +12,17 @@ import {
   type ReactNode,
 } from "react";
 import {
+  ArrowLeftRight,
   Check,
   CircleCheck,
   CircleX,
   Keyboard,
   Lightbulb,
+  ListChecks,
+  PenLine,
+  RefreshCcw,
   X,
+  type LucideIcon,
 } from "lucide-react";
 import {
   AlertDialog,
@@ -62,10 +67,18 @@ import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 /** What each round is called. */
 const ROUND_NAMES: Record<Round, string> = {
-  choice: "Quiz",
-  reverse: "Quiz ngược",
+  choice: "Trắc nghiệm",
+  reverse: "Trắc nghiệm ngược",
   write: "Viết lại",
   flip: "Lật thẻ",
+};
+
+/** Each round's icon, beside its name: pick from a list, the other way round, write, turn over. */
+const ROUND_ICONS: Record<Round, LucideIcon> = {
+  choice: ListChecks,
+  reverse: ArrowLeftRight,
+  write: PenLine,
+  flip: RefreshCcw,
 };
 
 /**
@@ -119,7 +132,7 @@ function KeyHint({ children }: { children: ReactNode }) {
 
 /** The lesson's keys, by round, as Phím tắt lists them. */
 const SHORTCUTS: { title: string; keys: { key: string; does: string }[] }[] = [
-  { title: "Quiz, Quiz ngược", keys: [{ key: "1 – 4", does: "Chọn đáp án" }] },
+  { title: "Trắc nghiệm, Trắc nghiệm ngược", keys: [{ key: "A – D", does: "Chọn đáp án" }] },
   {
     title: "Lật thẻ",
     keys: [
@@ -260,21 +273,25 @@ export function LessonProgress({ step, rounds }: { step: Step; rounds: readonly 
     <div className="flex flex-col gap-2">
       {rounds.length > 1 && (
         <ol className="flex flex-wrap gap-1.5 text-xs" aria-label="Các bước của bài">
-          {rounds.map((round, i) => (
-            <li
-              key={round}
-              aria-current={i === step.roundIndex ? "step" : undefined}
-              className={cn(
-                "inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium",
-                i < step.roundIndex && "bg-primary/10 text-primary",
-                i === step.roundIndex && "bg-primary text-primary-foreground",
-                i > step.roundIndex && "bg-muted text-muted-foreground",
-              )}
-            >
-              {i < step.roundIndex && <Check aria-hidden className="size-3" />}
-              {ROUND_NAMES[round]}
-            </li>
-          ))}
+          {rounds.map((round, i) => {
+            // A round done shows a check in place of its icon.
+            const Icon = i < step.roundIndex ? Check : ROUND_ICONS[round];
+            return (
+              <li
+                key={round}
+                aria-current={i === step.roundIndex ? "step" : undefined}
+                className={cn(
+                  "inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium",
+                  i < step.roundIndex && "bg-primary/10 text-primary",
+                  i === step.roundIndex && "bg-primary text-primary-foreground",
+                  i > step.roundIndex && "bg-muted text-muted-foreground",
+                )}
+              >
+                <Icon aria-hidden className="size-3.5" />
+                {ROUND_NAMES[round]}
+              </li>
+            );
+          })}
         </ol>
       )}
       <Progress
