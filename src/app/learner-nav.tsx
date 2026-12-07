@@ -7,7 +7,6 @@ import {
   ChartColumn,
   House,
   Languages,
-  Layers,
   Library,
   type LucideIcon,
 } from "lucide-react";
@@ -33,14 +32,6 @@ type NavItem = {
 
 const ITEMS: NavItem[] = [
   { href: "/", label: "Trang chủ", short: "Trang chủ", icon: House, matches: (p) => p === "/" },
-  {
-    href: "/tu-vung/on-tap",
-    label: "Ôn tập",
-    short: "Ôn tập",
-    icon: Layers,
-    matches: (p) => p.startsWith("/tu-vung/on-tap"),
-    soon: true,
-  },
   {
     href: "/tu-vung",
     label: "Từ vựng",
@@ -140,7 +131,7 @@ function TabBarItems({ pathname }: { pathname: string | null }) {
       aria-label="Điều hướng"
       className="fixed inset-x-0 bottom-0 z-20 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
     >
-      <ul className="mx-auto grid max-w-lg grid-cols-5">
+      <ul className="mx-auto grid max-w-lg grid-cols-4">
         {ITEMS.map((item) => {
           if (item.soon) {
             return (
