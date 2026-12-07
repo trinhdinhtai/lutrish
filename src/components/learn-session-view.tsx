@@ -37,17 +37,32 @@ import {
   WordFace,
 } from "@/components/lesson";
 import { playFeedback } from "@/components/feedback-sound";
-import { finishLessonAction, markWordKnownAction, skipWordAction } from "./actions";
+import { finishLessonAction, markWordKnownAction, skipWordAction } from "@/app/tu-vung/learn-actions";
 
+
+/** What the session says of where its Words come from. */
+const SOURCES = {
+  deck: {
+    back: "Về các chủ đề",
+    allSorted: "Đã phân loại hết từ của bộ này",
+    allLearned: "Bạn đã học mọi từ của bộ này. Hãy chọn một chủ đề khác.",
+  },
+  list: {
+    back: "Về danh sách",
+    allSorted: "Đã phân loại hết từ của danh sách này",
+    allLearned: "Bạn đã học mọi từ của danh sách này.",
+  },
+};
 
 /**
- * A Learn Session: the Learner sorts the Deck's Words into Học, Biết rồi
+ * A Learn Session: the Learner sorts the Words of a Deck or a Word List into Học, Biết rồi
  * and Để sau, which puts a Word at the end of the queue; once LESSON_SIZE
  * Words are picked for Học, a lesson on them
  * starts in the chosen mode, and its end makes them Cards.
  */
 export function LearnSessionView({
   mode,
+  source,
   deckName,
   backHref,
   words,
@@ -57,12 +72,15 @@ export function LearnSessionView({
   accent,
 }: {
   mode: LessonMode;
+  /** Whether the Words are a Curated Deck's or a Word List's. */
+  source: keyof typeof SOURCES;
+  /** The name of the Deck's Topic, or of the Word List. */
   deckName: string;
-  /** The level page the Deck is on, to leave the session for. */
+  /** The page to leave the session for: the Deck's level page, or the list. */
   backHref: string;
-  /** The Words still to sort: unsorted ones in Deck order, then those put off. */
+  /** The Words still to sort: unsorted ones in order, then those put off. */
   words: LibraryWord[];
-  /** Every Word of the Deck, for the wrong options in a Quiz. */
+  /** Every Word of the Deck or list, for the wrong options in a Quiz. */
   pool: LibraryWord[];
   newWordsLeftToday: number;
   /** Whether so many Cards are due that the Learner should review first. */
@@ -83,6 +101,7 @@ export function LearnSessionView({
   /** The Word whose meaning the Learner has uncovered; another Word starts covered. */
   const [revealedId, setRevealedId] = useState<string | null>(null);
 
+  const text = SOURCES[source];
   const word = queue[0] as LibraryWord | undefined;
   const canPick = picked.length < leftToday;
   const revealed = word !== undefined && revealedId === word.id;
@@ -224,7 +243,7 @@ export function LearnSessionView({
               className: "h-11 px-6",
             })}
           >
-            Về các chủ đề
+            {text.back}
           </Link>
         </div>
       </Message>,
@@ -237,7 +256,7 @@ export function LearnSessionView({
       picked.length > 0 ? (
         <Message
           icon={<Check />}
-          title="Đã phân loại hết từ của bộ này"
+          title={text.allSorted}
           description={`Bạn đã chọn ${picked.length} từ để học.`}
         >
           <Button size="lg" className="h-11 px-6" onClick={() => start(picked)}>
@@ -248,10 +267,10 @@ export function LearnSessionView({
         <Message
           icon={<CircleCheck />}
           title="Không còn từ mới"
-          description="Bạn đã học mọi từ của bộ này. Hãy chọn một chủ đề khác."
+          description={text.allLearned}
         >
           <Link href={backHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
-            Về các chủ đề
+            {text.back}
           </Link>
         </Message>
       ),

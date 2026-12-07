@@ -25,13 +25,26 @@ import {
 } from "@/components/lesson";
 import { playFeedback } from "@/components/feedback-sound";
 
+/** What practice says of where its Words come from. */
+const SOURCES = {
+  deck: {
+    back: "Về các chủ đề",
+    nothingLearned: "Hãy học các từ của chủ đề này trước, rồi quay lại luyện.",
+  },
+  list: {
+    back: "Về danh sách",
+    nothingLearned: "Hãy học các từ của danh sách này trước, rồi quay lại luyện.",
+  },
+};
+
 /**
- * Luyện lại on a Curated Deck: lessons of LESSON_SIZE of its Words, in Deck
- * order, run as in a Learn Session but saving nothing, so no Card and no
- * review schedule changes.
+ * Luyện lại on a Curated Deck or a Word List: lessons of LESSON_SIZE of its
+ * Words, in order, run as in a Learn Session but saving nothing, so no
+ * Card and no review schedule changes.
  */
 export function PracticeView({
   mode,
+  source,
   deckName,
   backHref,
   words,
@@ -39,12 +52,15 @@ export function PracticeView({
   accent,
 }: {
   mode: LessonMode;
+  /** Whether the Words are a Curated Deck's or a Word List's. */
+  source: keyof typeof SOURCES;
+  /** The name of the Deck's Topic, or of the Word List. */
   deckName: string;
-  /** The level page the Deck is on, to leave for. */
+  /** The page to leave for: the Deck's level page, or the list. */
   backHref: string;
-  /** The Words to practice, in Deck order. */
+  /** The Words to practice, in Deck or list order. */
   words: LibraryWord[];
-  /** Every Word of the Deck, for the wrong options in a Quiz. */
+  /** Every Word of the Deck or list, for the wrong options in a Quiz. */
   pool: LibraryWord[];
   accent: Accent;
 }) {
@@ -79,6 +95,7 @@ export function PracticeView({
     }
   }
 
+  const text = SOURCES[source];
   const step = lesson && currentStep(lesson);
   const body = step ? (
     <LessonStep key={answers} step={step} words={pool} pending={false} onAnswer={onAnswer} />
@@ -87,6 +104,7 @@ export function PracticeView({
       results={finished}
       pool={pool}
       backHref={backHref}
+      backLabel={text.back}
       next={from + LESSON_SIZE < words.length ? from + LESSON_SIZE : null}
       onContinue={begin}
     />
@@ -94,10 +112,10 @@ export function PracticeView({
     <Message
       icon={<CircleCheck />}
       title="Chưa có từ để luyện"
-      description="Hãy học các từ của chủ đề này trước, rồi quay lại luyện."
+      description={text.nothingLearned}
     >
       <Link href={backHref} className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
-        Về các chủ đề
+        {text.back}
       </Link>
     </Message>
   );
@@ -123,12 +141,14 @@ function Finished({
   results,
   pool,
   backHref,
+  backLabel,
   next,
   onContinue,
 }: {
   results: LessonResult[];
   pool: LibraryWord[];
   backHref: string;
+  backLabel: string;
   /** Where the next lesson starts, or null after the last Words. */
   next: number | null;
   onContinue: (start: number) => void;
@@ -154,7 +174,7 @@ function Finished({
           href={backHref}
           className={buttonVariants({ variant: "outline", size: "lg", className: "h-11 px-6" })}
         >
-          Về các chủ đề
+          {backLabel}
         </Link>
       </div>
     </Message>

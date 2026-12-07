@@ -8,7 +8,7 @@ import { deckAt } from "@/app/tu-vung/deck-at";
 import { PageSkeleton } from "@/components/loading";
 import { lessonMode } from "@/lib/lesson";
 import { FreshOnVisit } from "@/components/fresh-on-visit";
-import { PracticeView } from "./practice-view";
+import { PracticeView } from "@/components/practice-view";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]/luyen-lai">;
 
@@ -53,6 +53,7 @@ async function Practice({
       <PracticeView
         key={mode}
         mode={mode}
+        source="deck"
         deckName={deck.topic.name}
         backHref={bandPath(deck.course.slug, deck.level)}
         words={words}
