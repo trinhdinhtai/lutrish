@@ -14,6 +14,7 @@ import {
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { SidebarNav, TabBar } from "./learner-nav";
+import { profilePath } from "./nguoi-hoc/profile-path";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
 
 /**
@@ -100,10 +101,11 @@ async function DueBadge() {
 
 /** Who is signed in, as the menu of their account. */
 async function Account({ compact = false }: { compact?: boolean }) {
-  const { user } = await requireLearner();
+  const { user, learner } = await requireLearner();
   return (
     <UserMenu
       user={{ name: user.name, email: user.email, image: user.image }}
+      profileHref={profilePath(learner.id)}
       compact={compact}
     />
   );

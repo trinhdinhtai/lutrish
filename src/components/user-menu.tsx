@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { ChevronsUpDown, LogOut, Settings } from "lucide-react";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { ChevronsUpDown, LogOut, Settings, UserRound } from "lucide-react";
+import { LearnerAvatar } from "@/components/learner-avatar";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -19,37 +19,34 @@ import { cn } from "@/lib/utils";
 
 export type MenuUser = { name: string; email: string; image?: string | null };
 
-/** What to call the user: their name, or failing that the start of their email. */
+/**
+ * What to call the user: their name, or failing that the start of their
+ * email. Only for the Learner's own menu; others see learnerDisplayName,
+ * which never uses the email.
+ */
 function displayName(user: MenuUser) {
   return user.name.trim() || user.email.split("@")[0];
 }
 
-/**
- * One letter for the avatar: a Vietnamese name ends with the given name,
- * so "Trịnh Đình Tài" is T.
- */
-function initial(user: MenuUser) {
-  const words = displayName(user).split(/\s+/);
-  return (words[words.length - 1][0] ?? "?").toLocaleUpperCase("vi");
-}
-
 function UserAvatar({ user, className }: { user: MenuUser; className?: string }) {
-  return (
-    <Avatar className={className}>
-      {user.image && <AvatarImage src={user.image} alt="" />}
-      <AvatarFallback className="bg-secondary font-medium text-secondary-foreground">
-        {initial(user)}
-      </AvatarFallback>
-    </Avatar>
-  );
+  return <LearnerAvatar name={user.name} image={user.image} className={className} />;
 }
 
 /**
- * The signed-in account and what belongs to it, Cài đặt and Đăng xuất, in
- * one menu: in the sidebar a row with the avatar, name and email; on phones
- * the avatar alone, at the top right.
+ * The signed-in account and what belongs to it, Hồ sơ của tôi, Cài đặt and
+ * Đăng xuất, in one menu: in the sidebar a row with the avatar, name and
+ * email; on phones the avatar alone, at the top right.
  */
-export function UserMenu({ user, compact = false }: { user: MenuUser; compact?: boolean }) {
+export function UserMenu({
+  user,
+  profileHref,
+  compact = false,
+}: {
+  user: MenuUser;
+  /** Where the Learner's own Profile is. */
+  profileHref: string;
+  compact?: boolean;
+}) {
   const router = useRouter();
   const [signingOut, setSigningOut] = useState(false);
   const name = displayName(user);
@@ -100,6 +97,10 @@ export function UserMenu({ user, compact = false }: { user: MenuUser; compact?: 
           </DropdownMenuLabel>
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
+        <DropdownMenuItem render={<Link href={profileHref} />} className="gap-2 px-2 py-1.5">
+          <UserRound aria-hidden />
+          Hồ sơ của tôi
+        </DropdownMenuItem>
         <DropdownMenuItem render={<Link href="/hoc/cai-dat" />} className="gap-2 px-2 py-1.5">
           <Settings aria-hidden />
           Cài đặt

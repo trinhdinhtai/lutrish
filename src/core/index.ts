@@ -6,6 +6,7 @@ import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { learnSessions } from "./learn-session";
 import { operators } from "./operator";
+import { profiles } from "./profile";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
@@ -43,6 +44,7 @@ export function createCore(deps: CoreDeps) {
     ...curatedDecks({ db, clock }),
     ...dailyReviews({ db, clock }),
     ...learnSessions({ db, clock }),
+    ...profiles({ db, clock }),
     ...progresses({ db, clock }),
     ...operators(deps),
     ...topics({ db, clock }),
@@ -144,6 +146,8 @@ export type {
   Side,
 } from "./passage";
 export type { Progress } from "./progress";
+export { learnerDisplayName, NAMELESS_LEARNER } from "./learner-name";
+export type { Profile } from "./profile";
 export type { Topic } from "./topic";
 export type {
   AudioRun,
