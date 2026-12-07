@@ -112,7 +112,7 @@ Tỉ lệ Rating trong **Daily Review** 30 ngày gần nhất không phải Quê
 
 ## Mastery Tier (Bậc ghi nhớ)
 
-Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dưới 3 ngày, bậc 2 từ 3 đến 7 ngày, bậc 3 từ 7 đến 21 ngày, bậc 4 từ 21 đến 60 ngày, bậc 5 từ 60 ngày trở lên. Card ở bậc 5 gọi là **đã thuộc**.
+Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dưới 3 ngày, bậc 2 từ 3 đến 7 ngày, bậc 3 từ 7 đến 21 ngày, bậc 4 từ 21 đến 60 ngày, bậc 5 từ 60 ngày trở lên. Card ở bậc 5 gọi là **đã thành thạo**. Card chưa vào lịch ôn (còn ở các bước học hoặc học lại ngắn) là **đang học**; Card trong lịch ôn ở bậc 1–4 là **đang ôn tập**.
 
 ## Studied Day (Ngày đã học)
 

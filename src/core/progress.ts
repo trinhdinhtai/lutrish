@@ -11,6 +11,9 @@ const FORECAST_DAYS = 7;
 /** How many days back accuracy looks, so it follows the Learner's memory now. */
 const ACCURACY_DAYS = 30;
 
+/** A Card waiting this many days or more is đã thành thạo (Mastery Tier 5). */
+const MASTERED_DAYS = 60;
+
 /** How the Learner is getting on overall. */
 export type Progress = {
   streak: number;
@@ -22,6 +25,12 @@ export type Progress = {
   learnedWordCount: number;
   /** Cards that fall due on each of the next days, from tomorrow. */
   forecast: { day: string; dueCount: number }[];
+  /**
+   * The Learner's Cards by how far along they are: đang học, still in
+   * FSRS's short learning or relearning steps; đang ôn tập, on the review
+   * schedule; đã thành thạo, waiting `MASTERED_DAYS` days or more.
+   */
+  cardStates: { learning: number; reviewing: number; mastered: number };
   /** Ratings made in Ôn tập, ever: not those of lessons or Biết rồi. */
   reviewCount: number;
   /**
@@ -59,6 +68,20 @@ async function forecastOf(q: Db, learner: Learner, now: Date) {
   return days.map((day) => ({ day, dueCount: dueCounts.get(day)! }));
 }
 
+/** How many of the Learner's Cards are in each of `Progress["cardStates"]`. */
+async function cardStatesOf(q: Db, learner: Learner) {
+  const review = sql`${schema.card.state} = 2`;
+  const [row] = await q
+    .select({
+      learning: sql<number>`count(*) filter (where not ${review})`.mapWith(Number),
+      reviewing: sql<number>`count(*) filter (where ${review} and ${schema.card.scheduledDays} < ${MASTERED_DAYS})`.mapWith(Number),
+      mastered: sql<number>`count(*) filter (where ${review} and ${schema.card.scheduledDays} >= ${MASTERED_DAYS})`.mapWith(Number),
+    })
+    .from(schema.card)
+    .where(eq(schema.card.learnerId, learner.id));
+  return row;
+}
+
 /** The Learner's Ôn tập Ratings, ever and lately, and their accuracy. */
 async function reviewStatsOf(q: Db, learner: Learner, now: Date) {
   const since = new Date(now.getTime() - ACCURACY_DAYS * 24 * 60 * 60 * 1000);
@@ -88,23 +111,26 @@ export function progresses({ db, clock }: CoreDeps) {
     /**
      * The Learner's Streak, whether they have studied today, how many Cards
      * are due today and in the coming days, how many Words they have
-     * learned, and how often and how well they review them.
+     * learned, how far along their Cards are, and how often and how well
+     * they review them.
      */
     async progress(learnerId: string): Promise<Progress> {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
 
-      const [streak, dueToday, forecast, reviewStats, [{ learnedWordCount }]] = await Promise.all([
-        streakOf(db, learner, now),
-        dueCountToday(db, learner, now),
-        forecastOf(db, learner, now),
-        reviewStatsOf(db, learner, now),
-        db
-          .select({ learnedWordCount: count() })
-          .from(schema.card)
-          .where(eq(schema.card.learnerId, learnerId)),
-      ]);
-      return { ...streak, dueToday, learnedWordCount, forecast, ...reviewStats };
+      const [streak, dueToday, forecast, reviewStats, cardStates, [{ learnedWordCount }]] =
+        await Promise.all([
+          streakOf(db, learner, now),
+          dueCountToday(db, learner, now),
+          forecastOf(db, learner, now),
+          reviewStatsOf(db, learner, now),
+          cardStatesOf(db, learner),
+          db
+            .select({ learnedWordCount: count() })
+            .from(schema.card)
+            .where(eq(schema.card.learnerId, learnerId)),
+        ]);
+      return { ...streak, dueToday, learnedWordCount, forecast, cardStates, ...reviewStats };
     },
   };
 }

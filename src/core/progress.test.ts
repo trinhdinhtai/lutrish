@@ -269,6 +269,33 @@ describe("Progress", () => {
     expect(await core.progress(learner.id)).toMatchObject({ reviewCount: 20, accuracy: 1 });
   });
 
+  it("sorts the Cards into đang học, đang ôn tập and đã thành thạo", async () => {
+    const { core, learner, learn } = await setup({ due: 0 });
+
+    await learn(2, "missed");
+    await learn(3, "remembered");
+
+    expect((await core.progress(learner.id)).cardStates).toEqual({
+      learning: 2,
+      reviewing: 3,
+      mastered: 0,
+    });
+  });
+
+  it("counts a Card as đã thành thạo once it waits 60 days or more", async () => {
+    const { core, learner, rate } = await setup({ due: 1 });
+    expect((await core.progress(learner.id)).cardStates).toMatchObject({ mastered: 0 });
+
+    // Months overdue and still Quá dễ: the next wait stretches well past 60 days.
+    await rate(1, "easy");
+
+    expect((await core.progress(learner.id)).cardStates).toEqual({
+      learning: 0,
+      reviewing: 0,
+      mastered: 1,
+    });
+  });
+
   it("forecasts the Cards due on each of the next 7 days", async () => {
     const { core, clock, learner, learn } = await setup({ due: 0 });
     // On a new Word, Đã nhớ waits about 4.8 days and Quá dễ about 54.
