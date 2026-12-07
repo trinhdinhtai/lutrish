@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useTransition } from "react";
+import { Fragment, useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import type { Accent, Rating, ReviewItem } from "@/core";
@@ -54,6 +54,8 @@ function Card({ item }: { item: ReviewItem }) {
   const [flipped, setFlipped] = useState(false);
   /** Whether the Card turns with a flip; off for the reset after a rating. */
   const [animate, setAnimate] = useState(false);
+  /** Ratings made of this Card, so it says the Word again when it comes straight back. */
+  const [showings, setShowings] = useState(0);
   const [pending, startTransition] = useTransition();
   const { word } = item;
 
@@ -69,6 +71,7 @@ function Card({ item }: { item: ReviewItem }) {
       // The same Card can come straight back: start face down at once, so
       // its answer never shows on the way round.
       setAnimate(false);
+      setShowings((n) => n + 1);
       setFlipped(false);
     });
   }
@@ -92,10 +95,12 @@ function Card({ item }: { item: ReviewItem }) {
     return () => window.removeEventListener("keydown", onKeyDown);
   });
 
-  // The Word as a Learn Session shows it: part of speech, term, both accents.
-  const wordFace = (
+  // The Word as a Learn Session shows it: term and both accents. The front
+  // says it aloud as the Card comes up, as a lesson does, and leaves the part
+  // of speech to the back, so it gives nothing away.
+  const wordFace = (back: boolean) => (
     <div className={onTop}>
-      <WordFace word={word} />
+      <WordFace word={word} partOfSpeech={back} autoPlay={!back} />
     </div>
   );
 
@@ -123,7 +128,7 @@ function Card({ item }: { item: ReviewItem }) {
             className={cn(face, "items-center justify-center px-5 py-8 sm:px-8")}
           >
             <FlipButton label="Lật thẻ" />
-            {wordFace}
+            <Fragment key={showings}>{wordFace(false)}</Fragment>
           </section>
           {/* Two halves, like a Learn Session's card: the Word, then what it means. */}
           <section
@@ -134,7 +139,7 @@ function Card({ item }: { item: ReviewItem }) {
           >
             <FlipButton label="Lật lại mặt trước" />
             <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
-              {wordFace}
+              {wordFace(true)}
             </div>
             <div className={cn(onTop, "flex flex-1 flex-col justify-center border-t px-5 py-5 sm:px-8 sm:py-6")}>
               <WordBack word={word} />
