@@ -589,11 +589,11 @@ function QuizStep({
                 className={cn(
                   // Full height, so two options on one row match.
                   "h-full min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
-                  // On the card's own white, not the page's grey, so each option
-                  // stands up as something to press.
+                  // A grey of their own, apart from both the page and the
+                  // question's white card; a hover tints them with the primary.
                   !showRight &&
                     !showWrong &&
-                    "border-foreground/10 bg-card hover:border-primary/40 hover:bg-card dark:border-foreground/15 dark:bg-card dark:hover:bg-card",
+                    "border-transparent bg-secondary hover:border-primary/30 hover:bg-primary/10 hover:text-foreground dark:border-transparent dark:bg-secondary dark:hover:bg-primary/15",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
                   // The rest step back, leaving the right and the wrong pick side by side.
@@ -604,7 +604,7 @@ function QuizStep({
                   aria-hidden
                   className={cn(
                     // A keycap, as the Rating keys in Ôn tập: the option's key.
-                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-foreground/70 shadow-[0_1px_0_0] shadow-foreground/15 ring-1 ring-foreground/15",
+                    "grid size-7 shrink-0 place-items-center rounded-lg bg-background text-xs font-semibold text-foreground/70 shadow-[0_1px_0_0] shadow-foreground/15 ring-1 ring-foreground/15",
                     showRight && "bg-primary text-primary-foreground shadow-none ring-0",
                     showWrong && "bg-destructive text-white shadow-none ring-0",
                   )}
