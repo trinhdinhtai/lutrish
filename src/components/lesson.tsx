@@ -12,12 +12,17 @@ import {
   type ReactNode,
 } from "react";
 import {
+  ArrowLeftRight,
   Check,
   CircleCheck,
   CircleX,
   Keyboard,
   Lightbulb,
+  ListChecks,
+  PenLine,
+  RefreshCcw,
   X,
+  type LucideIcon,
 } from "lucide-react";
 import {
   AlertDialog,
@@ -62,10 +67,18 @@ import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 /** What each round is called. */
 const ROUND_NAMES: Record<Round, string> = {
-  choice: "Quiz",
-  reverse: "Quiz ngược",
+  choice: "Trắc nghiệm",
+  reverse: "Trắc nghiệm ngược",
   write: "Viết lại",
   flip: "Lật thẻ",
+};
+
+/** Each round's icon, beside its name: pick from a list, the other way round, write, turn over. */
+const ROUND_ICONS: Record<Round, LucideIcon> = {
+  choice: ListChecks,
+  reverse: ArrowLeftRight,
+  write: PenLine,
+  flip: RefreshCcw,
 };
 
 /**
@@ -119,7 +132,7 @@ function KeyHint({ children }: { children: ReactNode }) {
 
 /** The lesson's keys, by round, as Phím tắt lists them. */
 const SHORTCUTS: { title: string; keys: { key: string; does: string }[] }[] = [
-  { title: "Quiz, Quiz ngược", keys: [{ key: "1 – 4", does: "Chọn đáp án" }] },
+  { title: "Trắc nghiệm, Trắc nghiệm ngược", keys: [{ key: "A – D", does: "Chọn đáp án" }] },
   {
     title: "Lật thẻ",
     keys: [
@@ -260,21 +273,25 @@ export function LessonProgress({ step, rounds }: { step: Step; rounds: readonly 
     <div className="flex flex-col gap-2">
       {rounds.length > 1 && (
         <ol className="flex flex-wrap gap-1.5 text-xs" aria-label="Các bước của bài">
-          {rounds.map((round, i) => (
-            <li
-              key={round}
-              aria-current={i === step.roundIndex ? "step" : undefined}
-              className={cn(
-                "inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium",
-                i < step.roundIndex && "bg-primary/10 text-primary",
-                i === step.roundIndex && "bg-primary text-primary-foreground",
-                i > step.roundIndex && "bg-muted text-muted-foreground",
-              )}
-            >
-              {i < step.roundIndex && <Check aria-hidden className="size-3" />}
-              {ROUND_NAMES[round]}
-            </li>
-          ))}
+          {rounds.map((round, i) => {
+            // A round done shows a check in place of its icon.
+            const Icon = i < step.roundIndex ? Check : ROUND_ICONS[round];
+            return (
+              <li
+                key={round}
+                aria-current={i === step.roundIndex ? "step" : undefined}
+                className={cn(
+                  "inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-medium",
+                  i < step.roundIndex && "bg-primary/10 text-primary",
+                  i === step.roundIndex && "bg-primary text-primary-foreground",
+                  i > step.roundIndex && "bg-muted text-muted-foreground",
+                )}
+              >
+                <Icon aria-hidden className="size-3.5" />
+                {ROUND_NAMES[round]}
+              </li>
+            );
+          })}
         </ol>
       )}
       <Progress
@@ -486,6 +503,10 @@ function Feedback({ correct, children }: { correct: boolean; children: ReactNode
   );
 }
 
+/** A key on a button, in the button's own colour: the Quiz options' A–D and the Rating keys in Ôn tập. */
+export const keycap =
+  "bg-background/80 font-semibold text-current shadow-[0_1px_0_0] shadow-current/20 ring-1 ring-current/25";
+
 const OPTION_KEYS = ["A", "B", "C", "D"];
 
 /** How long a right answer stays marked before the next question: the pop, then a beat to see it. */
@@ -561,7 +582,8 @@ function QuizStep({
   return (
     <>
       {/* Compact from sm, with the options two by two, so a missed question fits a desktop screen unscrolled. */}
-      <section className={cn(card, "sm:py-8")}>
+      {/* It fills the height, as a Review Card does, so the options sit low, near the thumb. */}
+      <section className={cn(card, "flex-1 sm:py-8")}>
         {/* Quiz says the Word as its card shows; Quiz ngược, whose card is the meaning, only once answered. */}
         {reverse ? <MeaningFace word={word} /> : <WordFace word={word} autoPlay />}
         {missed && (
@@ -587,23 +609,25 @@ function QuizStep({
                 onClick={() => pick(option)}
                 className={cn(
                   // Full height, so two options on one row match.
-                  "h-full min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
+                  // Paper on the frost page, as DESIGN.md sets a card apart: a
+                  // 1px hairline, mist on hover, and the Button's own 1px press.
+                  "h-full min-h-14 w-full justify-start gap-3 rounded-xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
+                  !showRight && !showWrong && "bg-card dark:bg-card",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
-                  // The rest step back, leaving the right and the wrong pick side by side.
-                  chosen !== null && !showRight && !showWrong && "disabled:opacity-50",
+                  // After a miss the rest step back, leaving the right and the wrong pick side by side.
+                  // Not after a right pick: the next question follows at once, and dimming
+                  // the rest only to light them again with it reads as a flicker.
+                  missed && !showRight && !showWrong && "disabled:opacity-50",
                 )}
               >
-                <span
+                {/* The option's letter, as the Rating keys in Ôn tập; the key picks it too. */}
+                <Kbd
                   aria-hidden
-                  className={cn(
-                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-muted-foreground",
-                    showRight && "bg-primary text-primary-foreground",
-                    showWrong && "bg-destructive text-white",
-                  )}
+                  className={cn(keycap, "size-6 shrink-0")}
                 >
-                  {showRight ? <Check className="size-4" /> : showWrong ? <X className="size-4" /> : OPTION_KEYS[i]}
-                </span>
+                  {OPTION_KEYS[i]}
+                </Kbd>
                 <span className="flex flex-1 flex-col gap-0.5">
                   <span lang={reverse ? "en" : undefined}>{label(option)}</span>
                   {/* What the wrong pick really is, so the two Words stay apart. */}
@@ -619,6 +643,9 @@ function QuizStep({
                     </span>
                   )}
                 </span>
+                {/* The mark once answered. */}
+                {showRight && <Check aria-hidden className="size-5" />}
+                {showWrong && <X aria-hidden className="size-5" />}
                 {showRight && <span className="sr-only">Đúng</span>}
                 {showWrong && <span className="sr-only">Sai</span>}
               </Button>
@@ -626,26 +653,26 @@ function QuizStep({
           );
         })}
       </ul>
+      {/* The marked options say it on screen; this says it to screen readers.
+          Out of the flow (sr-only is absolute), so it adds no gap: a right pick
+          must not shorten the card above in the moment before the next question. */}
       {chosen !== null && (
-        <div className="flex flex-col gap-3">
-          {/* The marked options say it on screen; this says it to screen readers. */}
-          <p role="status" className="sr-only">
-            {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
-          </p>
-          {missed && (
-            <Button
-              size="lg"
-              className="h-12"
-              autoFocus
-              aria-keyshortcuts="Enter"
-              disabled={pending}
-              onClick={() => onAnswer(false)}
-            >
-              Tiếp tục
-              <KeyHint>Enter</KeyHint>
-            </Button>
-          )}
-        </div>
+        <p role="status" className="sr-only">
+          {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
+        </p>
+      )}
+      {missed && (
+        <Button
+          size="lg"
+          className="h-12"
+          autoFocus
+          aria-keyshortcuts="Enter"
+          disabled={pending}
+          onClick={() => onAnswer(false)}
+        >
+          Tiếp tục
+          <KeyHint>Enter</KeyHint>
+        </Button>
       )}
     </>
   );
@@ -733,7 +760,7 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
             type="button"
             variant="outline"
             size="lg"
-            className="h-12"
+            className="h-12 bg-card hover:bg-muted dark:bg-card"
             disabled={pending || shown.revealedAll}
             onClick={() => setRevealed((r) => r + 1)}
           >
@@ -839,7 +866,7 @@ function FlipStep({ word, pending, onAnswer }: StepProps) {
         <div className="grid grid-cols-2 gap-2" role="group" aria-label="Tự chấm">
           <Button
             variant="outline"
-            className="h-14 border-destructive/40 text-base text-destructive hover:bg-destructive/10 hover:text-destructive"
+            className="h-14 border-destructive/40 bg-card text-base dark:bg-card text-destructive hover:bg-destructive/10 hover:text-destructive"
             aria-keyshortcuts="1"
             disabled={pending}
             onClick={() => onAnswer(false)}

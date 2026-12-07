@@ -4,7 +4,7 @@ import { Fragment, useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import type { Accent, Rating, ReviewItem } from "@/core";
-import { AccentContext, WordBack, WordFace } from "@/components/lesson";
+import { AccentContext, keycap, WordBack, WordFace } from "@/components/lesson";
 import { formatInterval } from "@/core/interval";
 import { cn } from "@/lib/utils";
 import { rateAction } from "./actions";
@@ -172,7 +172,7 @@ function Card({ item }: { item: ReviewItem }) {
               {/* Its key, for those with a keyboard. */}
               <Kbd
                 aria-hidden
-                className="hidden bg-background/80 font-semibold text-current shadow-[0_1px_0_0] shadow-current/20 ring-1 ring-current/25 sm:inline-flex"
+                className={cn(keycap, "hidden sm:inline-flex")}
               >
                 {i + 1}
               </Kbd>
