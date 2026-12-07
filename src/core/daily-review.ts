@@ -6,7 +6,7 @@ import { checkLearnableWord } from "./library-word";
 import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
 
-/** A Learner's self-assessments after flipping a Card: Quên / Khó / Được / Dễ. */
+/** A Learner's self-assessments after flipping a Card: Quên rồi / Mơ hồ / Đã nhớ / Quá dễ. */
 export const RATINGS = ["again", "hard", "good", "easy"] as const;
 export type Rating = (typeof RATINGS)[number];
 
@@ -166,18 +166,64 @@ export async function getLearner(db: Db, learnerId: string) {
   return learner;
 }
 
+const MINUTE = 60_000;
+const DAY = 24 * 60 * MINUTE;
+
+/**
+ * When a Card comes back by Rating on its first Daily Review and while it
+ * is (re)learning: 10 phút, 1 ngày, 2 ngày, 1 tuần.
+ */
+const FIRST_REVIEW_INTERVALS: Record<Rating, number> = {
+  again: 10 * MINUTE,
+  hard: DAY,
+  good: 2 * DAY,
+  easy: 7 * DAY,
+};
+
+/**
+ * The FSRS state of `card` after the Learner rates it `rating` at `now`.
+ * On its first Daily Review, and on every review while it is learning or
+ * relearning, a Card waits a fixed FIRST_REVIEW_INTERVALS: rated Quên rồi
+ * it stays learning, otherwise it goes to review. FSRS still updates its
+ * memory model (stability, difficulty) as usual, and alone schedules every
+ * review in between.
+ */
+async function reviewed(
+  card: FsrsState & { cardId: string },
+  rating: Rating,
+  now: Date,
+): Promise<FsrsState> {
+  const fsrs = await getScheduler();
+  const after = fsrsState(fsrs.review({ card, grade: fsrsGrades[rating], now }).card);
+  // Its first Daily Review, or any review while it is (re)learning: a Card
+  // rated Quên rồi keeps these waits until it is rated otherwise.
+  if (card.reps !== 1 && card.scheduleStatus !== "learning") return after;
+
+  const interval = FIRST_REVIEW_INTERVALS[rating];
+  const dueAt = new Date(now.getTime() + interval);
+  if (rating === "again") return { ...after, dueAt };
+  return {
+    ...after,
+    dueAt,
+    scheduleStatus: "review",
+    state: 2,
+    learningStep: 0,
+    scheduledDays: interval / DAY,
+  };
+}
+
 /** How long each Rating of `card` at `now` would put off its next review. */
 async function previewIntervals(
   card: FsrsState & { cardId: string },
   now: Date,
 ): Promise<Record<Rating, number>> {
-  const fsrs = await getScheduler();
-  return Object.fromEntries(
-    RATINGS.map((rating) => {
-      const { dueAt } = fsrs.review({ card, grade: fsrsGrades[rating], now }).card;
-      return [rating, dueAt.getTime() - now.getTime()];
+  const entries = await Promise.all(
+    RATINGS.map(async (rating) => {
+      const { dueAt } = await reviewed(card, rating, now);
+      return [rating, dueAt.getTime() - now.getTime()] as const;
     }),
-  ) as Record<Rating, number>;
+  );
+  return Object.fromEntries(entries) as Record<Rating, number>;
 }
 
 /** A row with a Word's fields as the item Daily Review shows. */
@@ -306,7 +352,6 @@ export function dailyReviews({ db, clock }: CoreDeps) {
      */
     async rate(learnerId: string, wordId: string, rating: Rating): Promise<void> {
       const now = clock.now();
-      const fsrs = await getScheduler();
 
       await db.transaction(async (tx) => {
         // Locking the Learner serializes their Ratings, so racing requests
@@ -330,13 +375,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           );
 
         const before = fsrsState(card);
-        const after = fsrsState(
-          fsrs.review({
-            card: { ...before, cardId: card.id },
-            grade: fsrsGrades[rating],
-            now,
-          }).card,
-        );
+        const after = await reviewed({ ...before, cardId: card.id }, rating, now);
         await tx.update(schema.card).set(after).where(eq(schema.card.id, card.id));
         const [log] = await tx
           .insert(schema.reviewLog)

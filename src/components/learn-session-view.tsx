@@ -303,7 +303,7 @@ export function LearnSessionView({
         aria-label="Từ cần phân loại"
         className={cn(card, "flex-1 gap-0 overflow-hidden p-0 sm:p-0")}
       >
-        <div className="relative flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
+        <div className="relative flex w-full flex-1 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
           <div className="absolute top-2 right-2">
             <SaveWordMenu word={word} lists={lists} holding={holding[word.id] ?? []} />
           </div>
@@ -314,7 +314,7 @@ export function LearnSessionView({
          * Learner's own recall; Học waits for it too, as no lesson round
          * shows the Card before asking.
          */}
-        <div className="relative flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-8 sm:px-8">
+        <div className="relative flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-5 sm:px-8 sm:py-6">
           {/* Keyed by Word, so the next Word starts covered rather than fading into it. */}
           <div
             key={word.id}
@@ -347,10 +347,15 @@ export function LearnSessionView({
         </p>
       )}
 
-      <div className="sticky bottom-0 -mx-4 flex flex-col gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
+      <div className="sticky bottom-0 -mx-4 -mb-6 flex flex-col gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
+        {/*
+         * Three weights for three choices: Học, the one that moves on, is
+         * solid; Biết rồi a soft tint of it; Để sau, only putting off, a
+         * quiet grey.
+         */}
         <div className="grid grid-cols-[1fr_1fr_1.4fr] gap-2" role="group" aria-label="Phân loại từ">
           <Button
-            variant="ghost"
+            variant="secondary"
             className="h-14 text-base text-muted-foreground"
             disabled={pending}
             onClick={() => saveChoice("later")}
@@ -359,8 +364,8 @@ export function LearnSessionView({
             Để sau
           </Button>
           <Button
-            variant="outline"
-            className="h-14 text-base"
+            variant="ghost"
+            className="h-14 bg-primary/10 text-base text-primary hover:bg-primary/15 hover:text-primary disabled:bg-primary/5"
             disabled={pending || !revealed}
             title={revealed ? undefined : "Xem nghĩa trước để chắc bạn biết từ này"}
             onClick={() => saveChoice("known")}
