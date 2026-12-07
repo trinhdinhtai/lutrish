@@ -486,8 +486,6 @@ function Feedback({ correct, children }: { correct: boolean; children: ReactNode
   );
 }
 
-const OPTION_KEYS = ["A", "B", "C", "D"];
-
 /** How long a right answer stays marked before the next question: the pop, then a beat to see it. */
 const RIGHT_PAUSE_MS = 700;
 
@@ -590,7 +588,7 @@ function QuizStep({
                   // Full height, so two options on one row match.
                   // Paper on the frost page, as DESIGN.md sets a card apart: a
                   // 1px hairline, mist on hover, and the Button's own 1px press.
-                  "h-full min-h-14 w-full justify-start gap-3 rounded-xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
+                  "h-full min-h-14 w-full justify-between gap-3 rounded-xl px-4 py-3 text-left text-base whitespace-normal disabled:opacity-100",
                   !showRight && !showWrong && "bg-card dark:bg-card",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
@@ -598,18 +596,7 @@ function QuizStep({
                   chosen !== null && !showRight && !showWrong && "disabled:opacity-50",
                 )}
               >
-                <span
-                  aria-hidden
-                  className={cn(
-                    // Mist on the white option; white once hovering turns the option mist.
-                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-muted-foreground group-hover/button:bg-card",
-                    showRight && "bg-primary text-primary-foreground",
-                    showWrong && "bg-destructive text-white",
-                  )}
-                >
-                  {showRight ? <Check className="size-4" /> : showWrong ? <X className="size-4" /> : OPTION_KEYS[i]}
-                </span>
-                <span className="flex flex-1 flex-col gap-0.5">
+                <span className="flex flex-col gap-0.5">
                   <span lang={reverse ? "en" : undefined}>{label(option)}</span>
                   {/* What the wrong pick really is, so the two Words stay apart. */}
                   {showWrong && (
@@ -624,6 +611,21 @@ function QuizStep({
                     </span>
                   )}
                 </span>
+                {/* The marks once answered; before, the option's key, as the Rating keys in Ôn tập. */}
+                {showRight ? (
+                  <Check aria-hidden className="size-5" />
+                ) : showWrong ? (
+                  <X aria-hidden className="size-5" />
+                ) : (
+                  chosen === null && (
+                    <Kbd
+                      aria-hidden
+                      className="hidden bg-background/80 font-semibold shadow-[0_1px_0_0] shadow-foreground/10 ring-1 ring-foreground/15 sm:inline-flex"
+                    >
+                      {i + 1}
+                    </Kbd>
+                  )
+                )}
                 {showRight && <span className="sr-only">Đúng</span>}
                 {showWrong && <span className="sr-only">Sai</span>}
               </Button>
