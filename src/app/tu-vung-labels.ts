@@ -95,3 +95,13 @@ export const SAVED_LIST_SLUG = "da-luu";
 export function wordListPath(list: { id: string; saved: boolean }) {
   return `${MY_LISTS_PATH}/${list.saved ? SAVED_LIST_SLUG : list.id}`;
 }
+
+/** Where a Word List's new Words are learned: /tu-vung/cua-toi/da-luu/hoc. */
+export function wordListLearnPath(list: { id: string; saved: boolean }) {
+  return `${wordListPath(list)}/hoc`;
+}
+
+/** Where a Word List's learned Words are practiced (Luyện lại): …/da-luu/luyen-lai. */
+export function wordListPracticePath(list: { id: string; saved: boolean }) {
+  return `${wordListPath(list)}/luyen-lai`;
+}

@@ -17,7 +17,7 @@ import {
   levelOfSlug,
   practicePath,
 } from "@/app/tu-vung-labels";
-import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
+import { LearnModeDialog } from "@/components/learn-mode-dialog";
 import { deckProgress } from "@/app/tu-vung/deck-progress";
 import { TOPIC_ICONS } from "../../topic-icons";
 import { TOPIC_GRID, TopicsSkeleton } from "@/components/loading";

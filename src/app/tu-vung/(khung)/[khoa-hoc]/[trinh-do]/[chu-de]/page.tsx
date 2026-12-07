@@ -15,7 +15,7 @@ import {
   practicePath,
 } from "@/app/tu-vung-labels";
 import { deckAt } from "@/app/tu-vung/deck-at";
-import { LearnModeDialog } from "@/app/tu-vung/learn-mode-dialog";
+import { LearnModeDialog } from "@/components/learn-mode-dialog";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
 import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";

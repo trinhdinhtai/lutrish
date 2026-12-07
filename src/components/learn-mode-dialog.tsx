@@ -59,9 +59,9 @@ const DESCRIPTIONS = {
 };
 
 /**
- * A Curated Deck as something to click: it opens a dialog to choose how to
- * learn its new Words, Ghi nhớ sâu or Học nhanh với Flashcard, or, once
- * every Word is learned, how to practice them (Luyện lại). With
+ * A Curated Deck or a Word List as something to click: it opens a dialog
+ * to choose how to learn its new Words, Ghi nhớ sâu or Học nhanh với
+ * Flashcard, or how to practice the learned ones (Luyện lại). With
  * `listHref` it also leads to the Deck's list of Words. On phones and
  * upright tablets the choice is a drawer from the bottom instead.
  */
@@ -69,15 +69,19 @@ export function LearnModeDialog({
   topicName,
   href,
   practice = false,
+  description = DESCRIPTIONS[practice ? "practice" : "learn"],
   listHref,
   className,
   children,
 }: {
+  /** The name of the Deck's Topic, or of the Word List. */
   topicName: string;
-  /** The Deck's Learn Session page, or with `practice` its Luyện lại page. */
+  /** The Learn Session page, or with `practice` the Luyện lại page. */
   href: string;
-  /** Whether the Learner has learned every Word, so the Deck is practiced. */
+  /** Whether the choice is how to practice learned Words, not learn new ones. */
   practice?: boolean;
+  /** What the dialog says above its choices, when not a Deck's. */
+  description?: string;
   /** The Deck's page listing its Words, when the dialog should lead there. */
   listHref?: string;
   /** Classes of the clickable Deck. */
@@ -103,7 +107,6 @@ export function LearnModeDialog({
   const touch = useTouchLayout();
 
   const name = (mode: LessonMode) => (practice ? MODES[mode].practiceName : MODES[mode].learnName);
-  const description = DESCRIPTIONS[practice ? "practice" : "learn"];
 
   const choices = (
     <>
