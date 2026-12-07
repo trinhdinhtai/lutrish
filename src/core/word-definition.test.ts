@@ -102,6 +102,46 @@ describe("Filling the Definitions of Library Words with AI", () => {
     expect((await definitions()).memo).toEqual(["a short note", "ghi chú ngắn"]);
   });
 
+  it("asks about only the first `limit` Words", async () => {
+    const { writer, batches } = fakeWriter();
+    const { core } = await setup(writer);
+
+    expect(await core.fillLibraryWordDefinitions({ limit: 1 })).toMatchObject({ filled: 1 });
+    expect(await core.fillLibraryWordDefinitions({ limit: 0 })).toMatchObject({ filled: 0 });
+    expect(batches.map((b) => b.map((r) => r.term))).toEqual([["agenda"]]);
+  });
+
+  it("copies Definitions written elsewhere into the Library Words missing them, by term and part of speech", async () => {
+    const { writer, batches } = fakeWriter();
+    const { core, signUp, definitions } = await setup(writer);
+    const learner = await core.ensureLearner(await signUp("lan@example.com"));
+    const list = await core.createWordList(learner.id, "Công việc");
+    await core.addPersonalWord(learner.id, list, { term: "onboarding", partOfSpeech: "n", meaning: "hội nhập" });
+    const define = (term: string, definition: string, definitionTranslation = `nghĩa: ${definition}`) => ({
+      term,
+      partOfSpeech: "n",
+      definition,
+      definitionTranslation,
+    });
+
+    const run = await core.copyLibraryWordDefinitions([
+      define(" Agenda ", " a list  of topics "),
+      define("memo", "something else"),
+      define("onboarding", "settling in"),
+      define("minutes", "b".repeat(201)),
+    ]);
+
+    expect(run).toEqual({ filled: 1, problems: ["minutes (n): definition must be at most 200 characters"], costUsd: 0 });
+    expect(await definitions()).toEqual({
+      agenda: ["a list of topics", "nghĩa: a list of topics"],
+      minutes: ["", ""],
+      memo: ["a short note", "ghi chú ngắn"],
+    });
+    const [personal] = (await core.wordList(learner.id, list))!.words;
+    expect(personal.definition).toBe("");
+    expect(batches).toEqual([]);
+  });
+
   it("never touches a Personal Word", async () => {
     const { writer, batches } = fakeWriter();
     const { core, signUp } = await setup(writer);
