@@ -38,12 +38,18 @@ Danh sách riêng của một **Learner**, chứa tham chiếu tới Word: Libra
 
 ## Word (Từ)
 
-Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm phiên âm IPA và audio phát âm giọng Anh lẫn giọng Mỹ, câu ví dụ. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
+Nội dung cần học, ứng với **một nghĩa**: từ tiếng Anh + loại từ + nghĩa tiếng Việt, kèm **Definition**, phiên âm IPA và audio phát âm giọng Anh lẫn giọng Mỹ, câu ví dụ. "book (n)" và "book (v)" là hai Word khác nhau. Word là nội dung, không mang tiến độ của ai.
 
-- **Library Word** — Word chuẩn trong **Word Library**, dùng chung, Learner chỉ đọc. Learner chỉ gặp Library Word trong bộ khi nó nằm ở ít nhất một Curated Deck đã đăng; Từ điển thì tra được mọi Library Word. Library Word đã có Card của ai đó thì chỉ sửa được, không xoá được.
-- **Personal Word** (**Từ tự thêm**) — Word do một Learner tự thêm khi thư viện chưa có, riêng tư và chỉ Learner đó sửa được. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
+- **Library Word** — Word chuẩn trong **Word Library**, dùng chung, Learner chỉ đọc. Library Word luôn có Definition. Learner chỉ gặp Library Word trong bộ khi nó nằm ở ít nhất một Curated Deck đã đăng; Từ điển thì tra được mọi Library Word. Library Word đã có Card của ai đó thì chỉ sửa được, không xoá được.
+- **Personal Word** (**Từ tự thêm**) — Word do một Learner tự thêm khi thư viện chưa có, riêng tư và chỉ Learner đó sửa được. Definition là tuỳ chọn. Hai Learner cùng thêm một từ là hai Personal Word khác nhau. Nếu sau này thư viện có Library Word cùng từ và loại từ, Learn Session coi Learner đã học Library Word đó. Xoá Personal Word thì xoá luôn Card của nó.
 
 _Tránh_: Curated Word.
+
+## Definition (Định nghĩa)
+
+Câu giải thích nghĩa của một **Word** theo kiểu từ điển, gồm một câu tiếng Anh và bản dịch sát sang tiếng Việt, ví dụ "bank (n)": *an organization where people keep money and can borrow money* / *tổ chức nơi mọi người gửi tiền và vay tiền*. Definition bổ sung cho nghĩa tiếng Việt chứ không thay nó; nghĩa tiếng Việt là cách gọi ngắn gọn ("ngân hàng").
+
+_Tránh_: dùng "nghĩa" khi ý là Definition.
 
 ## Card (Thẻ)
 
