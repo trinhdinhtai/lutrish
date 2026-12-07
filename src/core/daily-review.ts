@@ -166,18 +166,61 @@ export async function getLearner(db: Db, learnerId: string) {
   return learner;
 }
 
+const MINUTE = 60_000;
+const DAY = 24 * 60 * MINUTE;
+
+/**
+ * When a Card comes back after its first Daily Review, by Rating: 10 phút,
+ * 1 ngày, 2 ngày, 1 tuần. After that FSRS alone schedules it.
+ */
+const FIRST_REVIEW_INTERVALS: Record<Rating, number> = {
+  again: 10 * MINUTE,
+  hard: DAY,
+  good: 2 * DAY,
+  easy: 7 * DAY,
+};
+
+/**
+ * The FSRS state of `card` after the Learner rates it `rating` at `now`.
+ * A Card's first Daily Review (its only review so far was the Learn
+ * Session's) waits a fixed FIRST_REVIEW_INTERVALS: rated Quên rồi it stays
+ * in its learning steps, otherwise it graduates to review. FSRS still
+ * updates its memory model (stability, difficulty) as usual.
+ */
+async function reviewed(
+  card: FsrsState & { cardId: string },
+  rating: Rating,
+  now: Date,
+): Promise<FsrsState> {
+  const fsrs = await getScheduler();
+  const after = fsrsState(fsrs.review({ card, grade: fsrsGrades[rating], now }).card);
+  if (card.reps !== 1) return after;
+
+  const interval = FIRST_REVIEW_INTERVALS[rating];
+  const dueAt = new Date(now.getTime() + interval);
+  if (rating === "again") return { ...after, dueAt };
+  return {
+    ...after,
+    dueAt,
+    scheduleStatus: "review",
+    state: 2,
+    learningStep: 0,
+    scheduledDays: interval / DAY,
+  };
+}
+
 /** How long each Rating of `card` at `now` would put off its next review. */
 async function previewIntervals(
   card: FsrsState & { cardId: string },
   now: Date,
 ): Promise<Record<Rating, number>> {
-  const fsrs = await getScheduler();
-  return Object.fromEntries(
-    RATINGS.map((rating) => {
-      const { dueAt } = fsrs.review({ card, grade: fsrsGrades[rating], now }).card;
-      return [rating, dueAt.getTime() - now.getTime()];
+  const entries = await Promise.all(
+    RATINGS.map(async (rating) => {
+      const { dueAt } = await reviewed(card, rating, now);
+      return [rating, dueAt.getTime() - now.getTime()] as const;
     }),
-  ) as Record<Rating, number>;
+  );
+  return Object.fromEntries(entries) as Record<Rating, number>;
 }
 
 /** A row with a Word's fields as the item Daily Review shows. */
@@ -306,7 +349,6 @@ export function dailyReviews({ db, clock }: CoreDeps) {
      */
     async rate(learnerId: string, wordId: string, rating: Rating): Promise<void> {
       const now = clock.now();
-      const fsrs = await getScheduler();
 
       await db.transaction(async (tx) => {
         // Locking the Learner serializes their Ratings, so racing requests
@@ -330,13 +372,7 @@ export function dailyReviews({ db, clock }: CoreDeps) {
           );
 
         const before = fsrsState(card);
-        const after = fsrsState(
-          fsrs.review({
-            card: { ...before, cardId: card.id },
-            grade: fsrsGrades[rating],
-            now,
-          }).card,
-        );
+        const after = await reviewed({ ...before, cardId: card.id }, rating, now);
         await tx.update(schema.card).set(after).where(eq(schema.card.id, card.id));
         const [log] = await tx
           .insert(schema.reviewLog)

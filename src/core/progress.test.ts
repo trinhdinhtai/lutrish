@@ -283,10 +283,15 @@ describe("Progress", () => {
   });
 
   it("counts a Card as đã thành thạo once it waits 60 days or more", async () => {
-    const { core, learner, rate } = await setup({ due: 1 });
+    const { core, clock, learner, rate } = await setup({ due: 1 });
     expect((await core.progress(learner.id)).cardStates).toMatchObject({ mastered: 0 });
 
-    // Months overdue and still Quá dễ: the next wait stretches well past 60 days.
+    // The first Daily Review of a Card waits a fixed week at most.
+    await rate(1, "easy");
+    expect((await core.progress(learner.id)).cardStates).toMatchObject({ mastered: 0 });
+
+    // Then Quá dễ again, a week on: the next wait stretches past 60 days.
+    clock.set(new Date(morning.getTime() + 7 * 24 * 60 * 60_000));
     await rate(1, "easy");
 
     expect((await core.progress(learner.id)).cardStates).toEqual({
