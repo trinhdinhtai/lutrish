@@ -10,7 +10,7 @@ import {
   VocabularyBreadcrumb,
 } from "../../vocabulary-breadcrumb";
 
-type Props = PageProps<"/tu-vung/cua-toi/[danh-sach]">;
+type Props = PageProps<"/tu-vung/so-tay/[danh-sach]">;
 
 /** Từ vựng › Sổ tay từ vựng › the list. */
 export default function WordListBar({ params }: Props) {

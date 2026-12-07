@@ -21,7 +21,7 @@ import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
 import { WordsSkeleton } from "@/components/loading";
 
-type Props = PageProps<"/tu-vung/cua-toi/[danh-sach]">;
+type Props = PageProps<"/tu-vung/so-tay/[danh-sach]">;
 
 export const metadata: Metadata = { title: "Danh sách từ · Lutrish" };
 
@@ -41,7 +41,7 @@ async function WordListWords({ params }: { params: Props["params"] }) {
   const segment = (await params)["danh-sach"];
   const list = await wordListOf(learner.id, segment);
   if (!list) notFound();
-  // Đã lưu has one address, /tu-vung/cua-toi/da-luu, not its id as well.
+  // Đã lưu has one address, /tu-vung/so-tay/da-luu, not its id as well.
   if (list.saved && segment !== SAVED_LIST_SLUG) redirect(wordListPath(list));
   const learned = list.words.filter((w) => w.learned).length;
 

@@ -10,7 +10,7 @@ import { lessonMode } from "@/lib/lesson";
 import { FreshOnVisit } from "@/components/fresh-on-visit";
 import { PracticeView } from "@/components/practice-view";
 
-type Props = PageProps<"/tu-vung/cua-toi/[danh-sach]/luyen-lai">;
+type Props = PageProps<"/tu-vung/so-tay/[danh-sach]/luyen-lai">;
 
 export const metadata: Metadata = { title: "Luyện lại · Danh sách từ · Lutrish" };
 

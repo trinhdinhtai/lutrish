@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
       { source: "/learn/review", destination: "/tu-vung/on-tap", permanent: true },
       // Ôn tập moved into Từ vựng, the only part of the app it reviews.
       { source: "/hoc/on-tap", destination: "/tu-vung/on-tap", permanent: true },
+      // Từ vựng của tôi became Sổ tay từ vựng.
+      { source: "/tu-vung/cua-toi/:path*", destination: "/tu-vung/so-tay/:path*", permanent: true },
       { source: "/learn/progress", destination: "/hoc/tien-do", permanent: true },
       { source: "/learn", destination: "/", permanent: true },
       // Trang chủ, once Hôm nay, moved from /hoc to /.
