@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ChevronRight, CircleCheck, Play } from "lucide-react";
-import { buttonVariants } from "@/components/ui/button";
+import { ChevronRight, CircleCheck, Play, RotateCcw, type LucideIcon } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import type { DeckInProgress, Progress as LearnerProgress } from "@/core";
@@ -29,7 +28,7 @@ export function TodayPanel({
 
   return (
     <section aria-labelledby="thong-ke-hoc-tap" className={cn(panel, "md:grid-cols-2")}>
-      <div className="flex flex-col gap-4 p-5 sm:p-6">
+      <div className="flex min-w-0 flex-col gap-4 p-5 sm:p-6">
         <h2 id="thong-ke-hoc-tap" className="font-medium">
           Thống kê học tập
         </h2>
@@ -50,17 +49,7 @@ export function TodayPanel({
             }
           />
         </dl>
-        {due ? (
-          <Link
-            href="/tu-vung/on-tap"
-            className={buttonVariants({
-              size: "lg",
-              className: "h-11 w-full sm:w-auto sm:self-start sm:px-8",
-            })}
-          >
-            Ôn {dueToday} thẻ
-          </Link>
-        ) : (
+        {!due && (
           <p className="flex items-start gap-2 text-sm">
             <CircleCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
             <span>
@@ -71,7 +60,29 @@ export function TodayPanel({
             </span>
           </p>
         )}
-        {resume && <Resume deck={resume} primary={!due} />}
+        {(due || resume) && (
+          <div className="mt-auto flex flex-col gap-2">
+            {due && (
+              <ActionRow
+                href="/tu-vung/on-tap"
+                primary
+                icon={RotateCcw}
+                title="Ôn tập ngay"
+                count={`${count(dueToday)} thẻ`}
+              />
+            )}
+            {resume && (
+              <ActionRow
+                href={learnPath(resume)}
+                primary={!due}
+                icon={Play}
+                title={`Học tiếp: ${resume.topic.name}`}
+                detail={`${resume.course.title} ${levelLabel(resume.course.levelScale, resume.level)}`}
+                count={`${resume.learnedCount}/${resume.wordCount} từ`}
+              />
+            )}
+          </div>
+        )}
       </div>
       <CardStates progress={progress} />
     </section>
@@ -138,33 +149,49 @@ function CardStates({ progress }: { progress: LearnerProgress }) {
 }
 
 /**
- * The Deck the Learner is part way through, straight into its Learn
- * Session, at the foot of Thống kê học tập. With nothing due, learning on
- * is the one thing to do today, so it stands out.
+ * A full-width way onward at the foot of Thống kê học tập: Ôn tập when
+ * Cards are due, and the Deck the Learner is part way through. The one
+ * to do first today is primary; both share one shape so they stack evenly.
  */
-function Resume({ deck, primary }: { deck: DeckInProgress; primary: boolean }) {
+function ActionRow({
+  href,
+  primary,
+  icon: Icon,
+  title,
+  detail,
+  count,
+}: {
+  href: string;
+  primary: boolean;
+  icon: LucideIcon;
+  title: string;
+  detail?: string;
+  count: string;
+}) {
   return (
     <Link
-      href={learnPath(deck)}
+      href={href}
       className={cn(
-        "mt-auto flex min-w-0 items-center gap-3 rounded-xl px-4 py-3 text-sm outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50",
+        "flex min-h-12 min-w-0 items-center gap-3 rounded-xl px-4 py-3 text-sm outline-none transition-colors focus-visible:ring-3 focus-visible:ring-ring/50",
         primary
           ? "bg-primary text-primary-foreground hover:bg-primary/90"
           : "ring-1 ring-foreground/10 hover:bg-muted/60",
       )}
     >
-      <Play aria-hidden className={cn("size-4 shrink-0", !primary && "text-primary")} />
+      <Icon aria-hidden className={cn("size-4 shrink-0", !primary && "text-primary")} />
       <span className="min-w-0 flex-1 truncate">
-        <span className="font-medium">Học tiếp: {deck.topic.name}</span>
-        <span className={primary ? "opacity-80" : "text-muted-foreground"}>
-          {" · "}
-          {deck.course.title} {levelLabel(deck.course.levelScale, deck.level)}
-        </span>
+        <span className="font-medium">{title}</span>
+        {detail && (
+          <span className={primary ? "opacity-80" : "text-muted-foreground"}>
+            {" · "}
+            {detail}
+          </span>
+        )}
       </span>
       <span
         className={cn("shrink-0 tabular-nums", primary ? "opacity-80" : "text-muted-foreground")}
       >
-        {deck.learnedCount}/{deck.wordCount} từ
+        {count}
       </span>
       <ChevronRight aria-hidden className="size-4 shrink-0 opacity-70" />
     </Link>
@@ -178,7 +205,7 @@ export function TodayPanelSkeleton() {
       <div className="flex flex-col gap-4 p-5 sm:p-6">
         <Skeleton className="h-5 w-32" />
         <Skeleton className="h-14 w-full" />
-        <Skeleton className="h-11 w-full sm:w-36" />
+        <Skeleton className="h-12 w-full rounded-xl" />
       </div>
       <div className="hidden flex-col gap-4 border-l p-5 sm:p-6 md:flex">
         <Skeleton className="h-5 w-36" />
