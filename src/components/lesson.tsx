@@ -598,8 +598,10 @@ function QuizStep({
                   !showRight && !showWrong && "bg-card dark:bg-card",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
-                  // The rest step back, leaving the right and the wrong pick side by side.
-                  chosen !== null && !showRight && !showWrong && "disabled:opacity-50",
+                  // After a miss the rest step back, leaving the right and the wrong pick side by side.
+                  // Not after a right pick: the next question follows at once, and dimming
+                  // the rest only to light them again with it reads as a flicker.
+                  missed && !showRight && !showWrong && "disabled:opacity-50",
                 )}
               >
                 {/* The option's letter, as the Rating keys in Ôn tập; the key picks it too. */}
@@ -634,26 +636,26 @@ function QuizStep({
           );
         })}
       </ul>
+      {/* The marked options say it on screen; this says it to screen readers.
+          Out of the flow (sr-only is absolute), so it adds no gap: a right pick
+          must not shorten the card above in the moment before the next question. */}
       {chosen !== null && (
-        <div className="flex flex-col gap-3">
-          {/* The marked options say it on screen; this says it to screen readers. */}
-          <p role="status" className="sr-only">
-            {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
-          </p>
-          {missed && (
-            <Button
-              size="lg"
-              className="h-12"
-              autoFocus
-              aria-keyshortcuts="Enter"
-              disabled={pending}
-              onClick={() => onAnswer(false)}
-            >
-              Tiếp tục
-              <KeyHint>Enter</KeyHint>
-            </Button>
-          )}
-        </div>
+        <p role="status" className="sr-only">
+          {correct ? "Đúng" : `Chưa đúng, đáp án là ${label(word)}`}
+        </p>
+      )}
+      {missed && (
+        <Button
+          size="lg"
+          className="h-12"
+          autoFocus
+          aria-keyshortcuts="Enter"
+          disabled={pending}
+          onClick={() => onAnswer(false)}
+        >
+          Tiếp tục
+          <KeyHint>Enter</KeyHint>
+        </Button>
       )}
     </>
   );
