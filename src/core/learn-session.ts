@@ -1,4 +1,4 @@
-import { and, asc, count, eq, gte, inArray, max, not, sql } from "drizzle-orm";
+import { and, asc, count, desc, eq, gte, inArray, max, not, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db, Learner } from ".";
 import { listDecks, type CuratedDeckSummary, type LibraryWord } from "./curated-deck";
@@ -7,6 +7,7 @@ import { knowsWord } from "./known-word";
 import { checkLearnableWord, libraryWordFields } from "./library-word";
 import { markStudiedDay } from "./studied-day";
 import { startOfDay } from "./time";
+import { ownList } from "./word-list";
 
 /** The New Word Limit: Words a Learner may learn through Học each day. */
 export const NEW_WORD_LIMIT = 200;
@@ -14,11 +15,14 @@ export const NEW_WORD_LIMIT = 200;
 /** Over this many Cards due, the Learner is reminded to review before learning more. */
 export const OVERLOAD_DUE_COUNT = 100;
 
-/** A Learn Session on a Curated Deck: the Words the Learner can still sort. */
+/**
+ * A Learn Session on a Curated Deck or a Word List: the Words the Learner
+ * can still sort.
+ */
 export type LearnSession = {
   /**
-   * Words with no Card of the Learner's: unsorted ones in Deck order, then
-   * those they put off (Để sau), earliest first.
+   * Words with no Card of the Learner's: unsorted ones in Deck or list
+   * order, then those they put off (Để sau), earliest first.
    */
   words: LibraryWord[];
   /** How many more Words the Learner may learn through Học today. */
@@ -89,6 +93,27 @@ export type DeckInProgress = CuratedDeckSummary & {
   leftCount: number;
 };
 
+/** Joins the Learner's Để sau of each Word, if they put it off. */
+function putOffBy(learnerId: string) {
+  return and(
+    eq(schema.skippedWord.learnerId, learnerId),
+    eq(schema.skippedWord.wordId, schema.word.id),
+  );
+}
+
+/** Unsorted Words first, then those put off, earliest first. */
+const putOffLast = [sql`${schema.skippedWord.createdAt} is not null`, asc(schema.skippedWord.createdAt)];
+
+/** A Learn Session on `words`, with the Learner's room for new Words today. */
+async function sessionOn(q: Db, learnerId: string, now: Date, words: LibraryWord[]): Promise<LearnSession> {
+  const learner = await getLearner(q, learnerId);
+  const [left, dueCount] = await Promise.all([
+    newWordsLeftToday(q, learner, now),
+    dueCountToday(q, learner, now),
+  ]);
+  return { words, newWordsLeftToday: left, dueCount };
+}
+
 export function learnSessions(deps: CoreDeps) {
   const { db, clock } = deps;
   return {
@@ -99,37 +124,42 @@ export function learnSessions(deps: CoreDeps) {
     async learnSession(learnerId: string, slug: string): Promise<LearnSession | null> {
       const deck = await publishedCuratedDeck(db, slug);
       if (!deck) return null;
-      const now = clock.now();
-      const learner = await getLearner(db, learnerId);
-
       const words = await db
         .select(libraryWordFields)
         .from(schema.deckWord)
         .innerJoin(schema.word, eq(schema.word.id, schema.deckWord.wordId))
-        .leftJoin(
-          schema.skippedWord,
-          and(
-            eq(schema.skippedWord.learnerId, learnerId),
-            eq(schema.skippedWord.wordId, schema.word.id),
-          ),
-        )
+        .leftJoin(schema.skippedWord, putOffBy(learnerId))
         .where(
           and(
             eq(schema.deckWord.deckId, deck.id),
             not(knowsWord(learnerId, schema.word.id)),
           ),
         )
-        // Unsorted Words in Deck order, then those put off, earliest first.
-        .orderBy(
-          sql`${schema.skippedWord.createdAt} is not null`,
-          asc(schema.skippedWord.createdAt),
-          asc(schema.deckWord.position),
-        );
-      const [left, dueCount] = await Promise.all([
-        newWordsLeftToday(db, learner, now),
-        dueCountToday(db, learner, now),
-      ]);
-      return { words, newWordsLeftToday: left, dueCount };
+        .orderBy(...putOffLast, asc(schema.deckWord.position));
+      return sessionOn(db, learnerId, clock.now(), words);
+    },
+
+    /**
+     * The Learn Session of the Learner on their Word List `listId`, as on a
+     * Curated Deck but newest saved first, or null when they have no such
+     * list.
+     */
+    async wordListLearnSession(learnerId: string, listId: string): Promise<LearnSession | null> {
+      const list = await ownList(db, learnerId, listId);
+      if (!list) return null;
+      const words = await db
+        .select(libraryWordFields)
+        .from(schema.wordListWord)
+        .innerJoin(schema.word, eq(schema.word.id, schema.wordListWord.wordId))
+        .leftJoin(schema.skippedWord, putOffBy(learnerId))
+        .where(
+          and(
+            eq(schema.wordListWord.listId, list.id),
+            not(knowsWord(learnerId, schema.word.id)),
+          ),
+        )
+        .orderBy(...putOffLast, desc(schema.wordListWord.seq));
+      return sessionOn(db, learnerId, clock.now(), words);
     },
 
     /**
@@ -150,6 +180,24 @@ export function learnSessions(deps: CoreDeps) {
         )
         .where(eq(schema.deckWord.deckId, deck.id))
         .orderBy(asc(schema.deckWord.position));
+    },
+
+    /**
+     * Luyện lại (Practice) on the Learner's Word List `listId`: the Words of
+     * it the list shows as learned, newest saved first, or null when they
+     * have no such list. Like practiceWords, it records nothing.
+     */
+    async wordListPracticeWords(learnerId: string, listId: string): Promise<LibraryWord[] | null> {
+      const list = await ownList(db, learnerId, listId);
+      if (!list) return null;
+      return db
+        .select(libraryWordFields)
+        .from(schema.wordListWord)
+        .innerJoin(schema.word, eq(schema.word.id, schema.wordListWord.wordId))
+        .where(
+          and(eq(schema.wordListWord.listId, list.id), knowsWord(learnerId, schema.word.id)),
+        )
+        .orderBy(desc(schema.wordListWord.seq));
     },
 
     /**
