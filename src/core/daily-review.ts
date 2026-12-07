@@ -29,6 +29,10 @@ export type ReviewWord = {
   audioUs: string | null;
   example: string;
   exampleTranslation: string;
+  /** The Definition in English; empty when the Word has none. */
+  definition: string;
+  /** The Definition in Vietnamese; empty when the Word has none. */
+  definitionTranslation: string;
 };
 
 /**
@@ -82,6 +86,8 @@ const wordFields = {
   audioUs: schema.word.audioUs,
   example: schema.word.example,
   exampleTranslation: schema.word.exampleTranslation,
+  definition: schema.word.definition,
+  definitionTranslation: schema.word.definitionTranslation,
 };
 
 let scheduler: Promise<DefaultScheduler<"FSRS-7">> | undefined;
@@ -192,6 +198,8 @@ function reviewItem(
       audioUs: row.audioUs,
       example: row.example,
       exampleTranslation: row.exampleTranslation,
+      definition: row.definition,
+      definitionTranslation: row.definitionTranslation,
     },
   };
 }

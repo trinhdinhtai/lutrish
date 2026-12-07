@@ -91,6 +91,8 @@ describe("Daily Review", () => {
           ipaUs: "/meeting1-us/",
           audioUk: null,
           audioUs: null,
+          definition: "",
+          definitionTranslation: "",
           example: "This is the meeting1.",
           exampleTranslation: "Đây là meeting1.",
         },

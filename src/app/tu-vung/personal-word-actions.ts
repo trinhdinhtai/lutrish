@@ -2,6 +2,7 @@
 
 import { refresh } from "next/cache";
 import {
+  DEFINITION_MAX_LENGTH,
   PersonalWordInputError,
   PersonalWordNotFoundError,
   WordExistsError,
@@ -29,10 +30,13 @@ export type PersonalWordFormState = {
   values?: PersonalWordInput;
 };
 
-const FIELD_NAMES = {
-  term: "từ",
-  partOfSpeech: "loại từ",
-  meaning: "nghĩa",
+/** What each field is called, and what is wrong when it is refused. */
+const FIELD_ERRORS = {
+  term: { name: "từ", tooLong: false },
+  partOfSpeech: { name: "loại từ", tooLong: false },
+  meaning: { name: "nghĩa", tooLong: false },
+  definition: { name: "định nghĩa tiếng Anh", tooLong: true },
+  definitionTranslation: { name: "định nghĩa tiếng Việt", tooLong: true },
 } as const;
 
 function checkId(id: unknown): asserts id is string {
@@ -52,14 +56,27 @@ function inputFrom(formData: FormData): PersonalWordInput {
     ipaUs: text("ipaUs"),
     example: text("example"),
     exampleTranslation: text("exampleTranslation"),
+    definition: text("definition"),
+    definitionTranslation: text("definitionTranslation"),
   };
 }
 
 /** What to tell the Learner when a Personal Word could not be written. */
 function stateFor(error: unknown): PersonalWordFormState {
   if (error instanceof PersonalWordInputError) {
-    const fields = error.fields.map((f) => FIELD_NAMES[f]).join(", ");
-    return { error: `Hãy nhập ${fields}.` };
+    const fields = error.fields.map((f) => FIELD_ERRORS[f]);
+    const names = (tooLong: boolean) =>
+      fields.filter((f) => f.tooLong === tooLong).map((f) => f.name).join(", ");
+    const missing = names(false);
+    const tooLong = names(true);
+    return {
+      error: [
+        missing && `Hãy nhập ${missing}.`,
+        tooLong && `Hãy rút gọn ${tooLong}, tối đa ${DEFINITION_MAX_LENGTH} ký tự.`,
+      ]
+        .filter(Boolean)
+        .join(" "),
+    };
   }
   if (error instanceof WordExistsError) {
     const { id, term, partOfSpeech, meaning } = error.word;

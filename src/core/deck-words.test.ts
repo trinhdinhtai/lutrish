@@ -70,6 +70,8 @@ describe("Operator managing the Words of a Curated Deck", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
+      definition: "",
+      definitionTranslation: "",
     });
   });
 
@@ -90,6 +92,8 @@ describe("Operator managing the Words of a Curated Deck", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
+      definition: "",
+      definitionTranslation: "",
     });
     expect(await operator.findLibraryWord("agenda", "v")).toBeNull();
     expect(await operator.findLibraryWord("schedule", "n")).toBeNull();
@@ -110,6 +114,8 @@ describe("Operator managing the Words of a Curated Deck", () => {
       ...wordInput("schedule"),
       audioUk: null,
       audioUs: null,
+      definition: "",
+      definitionTranslation: "",
       term: "set up",
       partOfSpeech: "phrasal verb",
       meaning: "sắp xếp",

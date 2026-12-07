@@ -9,7 +9,7 @@ import { ownList, UUID, WordListNotFoundError } from "./word-list";
 
 /**
  * A Personal Word as a Learner writes it: the term, part of speech and
- * meaning are needed; IPA and the example may be left out.
+ * meaning are needed; IPA, the example and the Definition may be left out.
  */
 export type PersonalWordInput = {
   term: string;
@@ -19,14 +19,19 @@ export type PersonalWordInput = {
   ipaUs?: string;
   example?: string;
   exampleTranslation?: string;
+  definition?: string;
+  definitionTranslation?: string;
 };
 
 /**
- * Thrown when a Personal Word has a blank term or meaning, or a part of
- * speech that is not one of PARTS_OF_SPEECH.
+ * Thrown when a Personal Word has a blank term or meaning, a part of
+ * speech that is not one of PARTS_OF_SPEECH, or a Definition longer than
+ * DEFINITION_MAX_LENGTH.
  */
 export class PersonalWordInputError extends Error {
-  constructor(readonly fields: ("term" | "partOfSpeech" | "meaning")[]) {
+  constructor(
+    readonly fields: ("term" | "partOfSpeech" | "meaning" | "definition" | "definitionTranslation")[],
+  ) {
     super(`A Personal Word needs a valid ${fields.join(", ")}`);
     this.name = "PersonalWordInputError";
   }
@@ -55,7 +60,17 @@ export class PersonalWordNotFoundError extends Error {
   }
 }
 
-const OPTIONAL_FIELDS = ["ipaUk", "ipaUs", "example", "exampleTranslation"] as const;
+const OPTIONAL_FIELDS = [
+  "ipaUk",
+  "ipaUs",
+  "example",
+  "exampleTranslation",
+  "definition",
+  "definitionTranslation",
+] as const;
+
+/** The most characters a Definition may have, in each language. */
+export const DEFINITION_MAX_LENGTH = 200;
 
 /** `input` tidied as by tidyLine. Throws PersonalWordInputError for what is missing or wrong. */
 function tidyPersonalWord(input: PersonalWordInput) {
@@ -69,6 +84,9 @@ function tidyPersonalWord(input: PersonalWordInput) {
   if (!word.term) bad.push("term");
   if (!PARTS_OF_SPEECH.includes(word.partOfSpeech)) bad.push("partOfSpeech");
   if (!word.meaning) bad.push("meaning");
+  for (const field of ["definition", "definitionTranslation"] as const) {
+    if (word[field].length > DEFINITION_MAX_LENGTH) bad.push(field);
+  }
   if (bad.length > 0) throw new PersonalWordInputError(bad);
   return word;
 }
