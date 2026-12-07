@@ -8,7 +8,7 @@ import { requireLearner } from "@/server/session";
 import { CourseBands, bandsOf } from "./course-bands";
 import { BandsSkeleton } from "@/components/loading";
 import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
-import { TodayPanel } from "@/components/today-panel";
+import { TodayPanel, TodayPanelSkeleton } from "@/components/today-panel";
 
 export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
@@ -31,7 +31,7 @@ export default function VocabularyPage() {
           Sổ tay từ vựng
         </Link>
       </header>
-      <Suspense>
+      <Suspense fallback={<TodayPanelSkeleton />}>
         <Today />
       </Suspense>
       <Suspense fallback={<BandsSkeleton />}>
