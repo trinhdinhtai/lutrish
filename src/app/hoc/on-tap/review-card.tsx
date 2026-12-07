@@ -68,7 +68,7 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
                 {partOfSpeechLabel(word.partOfSpeech)}
               </span>
             </p>
-            <p className="text-2xl font-medium">{word.meaning}</p>
+            <p className="w-full text-left text-2xl font-medium text-pretty">{word.meaning}</p>
             <div className="flex w-full flex-col gap-3">
               <WordDefinition word={word} />
               <ExampleBox word={word} />
