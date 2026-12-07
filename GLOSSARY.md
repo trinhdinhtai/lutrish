@@ -10,6 +10,28 @@ Người dùng có tài khoản, học từ vựng trong ứng dụng. Đối t�
 
 _Tránh_: người dùng, user.
 
+## Friendship (Bạn bè)
+
+Quan hệ hai chiều giữa hai **Learner**: A là bạn của B thì B cũng là bạn của A. Friendship ra đời khi một **Friend Request** được chấp nhận và mất khi một trong hai bên huỷ kết bạn; bên kia không được báo.
+
+_Tránh_: follow, theo dõi.
+
+## Friend Request (Lời mời kết bạn)
+
+Lời mời một chiều, từ người gửi tới người nhận, đang chờ trả lời. Người nhận chấp nhận thì thành **Friendship**; từ chối thì lời mời mất và người gửi không được báo, nhưng phải đợi 7 ngày mới mời lại được người đó. Người gửi thu hồi được lời mời đang chờ. Nếu người nhận cũng mời lại người gửi, coi như đã chấp nhận.
+
+## Relationship Status (Trạng thái quan hệ)
+
+Quan hệ giữa Learner đang xem và một Learner khác, nhìn từ phía người đang xem: **chưa là bạn**, **đã gửi lời mời**, **đang chờ mình chấp nhận** hoặc **đã là bạn**.
+
+## Profile (Hồ sơ)
+
+Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Streak** và số **Word đã học**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner không có tên thì hiện là "Người học Lutrish" và không tìm được theo tên.
+
+## Notification (Thông báo)
+
+Tin trong app báo cho một **Learner** về việc liên quan tới họ, ví dụ có Friend Request mới hay Friend Request của họ được chấp nhận. Notification chưa đọc cho tới khi Learner mở danh sách thông báo. Notification báo Friend Request mới sẽ mất khi lời mời đó không còn chờ.
+
 ## Operator (Người vận hành)
 
 Người soạn, duyệt và đăng nội dung dùng chung (**Library Word**, **Course**, **Curated Deck**, **Passage**) cho mọi **Learner**.
