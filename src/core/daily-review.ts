@@ -170,8 +170,8 @@ const MINUTE = 60_000;
 const DAY = 24 * 60 * MINUTE;
 
 /**
- * When a Card comes back after its first Daily Review, by Rating: 10 phút,
- * 1 ngày, 2 ngày, 1 tuần. After that FSRS alone schedules it.
+ * When a Card comes back by Rating on its first Daily Review and while it
+ * is (re)learning: 10 phút, 1 ngày, 2 ngày, 1 tuần.
  */
 const FIRST_REVIEW_INTERVALS: Record<Rating, number> = {
   again: 10 * MINUTE,
@@ -182,10 +182,11 @@ const FIRST_REVIEW_INTERVALS: Record<Rating, number> = {
 
 /**
  * The FSRS state of `card` after the Learner rates it `rating` at `now`.
- * A Card's first Daily Review (its only review so far was the Learn
- * Session's) waits a fixed FIRST_REVIEW_INTERVALS: rated Quên rồi it stays
- * in its learning steps, otherwise it graduates to review. FSRS still
- * updates its memory model (stability, difficulty) as usual.
+ * On its first Daily Review, and on every review while it is learning or
+ * relearning, a Card waits a fixed FIRST_REVIEW_INTERVALS: rated Quên rồi
+ * it stays learning, otherwise it goes to review. FSRS still updates its
+ * memory model (stability, difficulty) as usual, and alone schedules every
+ * review in between.
  */
 async function reviewed(
   card: FsrsState & { cardId: string },
@@ -194,7 +195,9 @@ async function reviewed(
 ): Promise<FsrsState> {
   const fsrs = await getScheduler();
   const after = fsrsState(fsrs.review({ card, grade: fsrsGrades[rating], now }).card);
-  if (card.reps !== 1) return after;
+  // Its first Daily Review, or any review while it is (re)learning: a Card
+  // rated Quên rồi keeps these waits until it is rated otherwise.
+  if (card.reps !== 1 && card.scheduleStatus !== "learning") return after;
 
   const interval = FIRST_REVIEW_INTERVALS[rating];
   const dueAt = new Date(now.getTime() + interval);

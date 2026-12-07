@@ -260,16 +260,42 @@ describe("Daily Review", () => {
       },
     );
 
-    it("leaves a Card rated Quên rồi first in relearning, and the next review to FSRS", async () => {
+    it("keeps a Card rated Quên rồi on the same waits, however often, until it graduates", async () => {
       const { core, clock, learner, learn, rateNext, waitUntilDue, wordIds } = await setup();
       await learn(["meeting1"], "remembered");
       await waitUntilDue("meeting1");
+
+      for (let i = 0; i < 3; i++) {
+        await rateNext("again");
+        const history = await core.reviewHistory(learner.id, wordIds.get("meeting1")!);
+        expect(history.at(-1)!.after.scheduleStatus).toBe("learning");
+        clock.set(history.at(-1)!.after.dueAt);
+        expect((await core.dailyReview(learner.id)).next!.intervals).toEqual(firstIntervals);
+      }
+    });
+
+    it("offers the same waits to a Word missed in its lesson", async () => {
+      const { core, clock, learner, learn, rateNext, waitUntilDue } = await setup();
+      await learn(["meeting1"], "missed");
+      await waitUntilDue("meeting1");
+      await rateNext("again");
+      clock.set(new Date(clock.now().getTime() + 10 * minute));
+
+      expect((await core.dailyReview(learner.id)).next!.intervals).toEqual(firstIntervals);
+    });
+
+    it("offers the same waits again to a Card that lapses later on", async () => {
+      const { core, clock, learner, learn, rateNext, waitUntilDue, wordIds } = await setup();
+      await learn(["meeting1"], "remembered");
+      await waitUntilDue("meeting1");
+      await rateNext("good");
+      await waitUntilDue("meeting1");
+      expect((await core.dailyReview(learner.id)).next!.intervals).not.toEqual(firstIntervals);
       await rateNext("again");
 
-      const [, first] = await core.reviewHistory(learner.id, wordIds.get("meeting1")!);
-      expect(first.after.scheduleStatus).not.toBe("review");
-      clock.set(first.after.dueAt);
-      expect((await core.dailyReview(learner.id)).next!.intervals).not.toEqual(firstIntervals);
+      const history = await core.reviewHistory(learner.id, wordIds.get("meeting1")!);
+      clock.set(history.at(-1)!.after.dueAt);
+      expect((await core.dailyReview(learner.id)).next!.intervals).toEqual(firstIntervals);
     });
 
     it("graduates a Card rated Mơ hồ, Đã nhớ or Quá dễ first, then lets FSRS take over", async () => {
