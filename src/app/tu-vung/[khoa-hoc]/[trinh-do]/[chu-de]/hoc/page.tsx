@@ -48,6 +48,10 @@ async function Learn({
   const { deck } = found;
   const session = await core.learnSession(learner.id, deck.slug);
   if (!session) notFound();
+  const [lists, holding] = await Promise.all([
+    core.wordLists(learner.id),
+    core.listsHoldingWords(learner.id, session.words.map((w) => w.id)),
+  ]);
 
   return (
     <FreshOnVisit>
@@ -62,6 +66,8 @@ async function Learn({
         newWordsLeftToday={session.newWordsLeftToday}
         overloaded={session.dueCount > OVERLOAD_DUE_COUNT}
         accent={learner.accent}
+        lists={lists.map(({ id, name }) => ({ id, name }))}
+        holding={holding}
       />
     </FreshOnVisit>
   );

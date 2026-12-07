@@ -38,6 +38,7 @@ import {
 } from "@/components/lesson";
 import { playFeedback } from "@/components/feedback-sound";
 import { finishLessonAction, markWordKnownAction, skipWordAction } from "@/app/tu-vung/learn-actions";
+import { SaveWordMenu } from "@/app/tu-vung/word-list-controls";
 
 
 /** What the session says of where its Words come from. */
@@ -70,6 +71,8 @@ export function LearnSessionView({
   newWordsLeftToday,
   overloaded,
   accent,
+  lists,
+  holding,
 }: {
   mode: LessonMode;
   /** Whether the Words are a Curated Deck's or a Word List's. */
@@ -86,6 +89,10 @@ export function LearnSessionView({
   /** Whether so many Cards are due that the Learner should review first. */
   overloaded: boolean;
   accent: Accent;
+  /** The Learner's Word Lists, to save the Word shown to. */
+  lists: { id: string; name: string }[];
+  /** For each Word, the ids of the lists that hold it now. */
+  holding: Record<string, string[]>;
 }) {
   /** The Words still to sort this visit; the first is shown. */
   const [queue, setQueue] = useState(words);
@@ -296,7 +303,10 @@ export function LearnSessionView({
         aria-label="Từ cần phân loại"
         className={cn(card, "flex-1 gap-0 overflow-hidden p-0 sm:p-0")}
       >
-        <div className="flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
+        <div className="relative flex w-full flex-1 flex-col items-center justify-center px-5 py-8 sm:px-8">
+          <div className="absolute top-2 right-2">
+            <SaveWordMenu word={word} lists={lists} holding={holding[word.id] ?? []} />
+          </div>
           <WordFace word={word} autoPlay />
         </div>
         {/*

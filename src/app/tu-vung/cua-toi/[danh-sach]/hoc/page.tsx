@@ -38,6 +38,10 @@ async function Learn({ params, searchParams }: Pick<Props, "params" | "searchPar
   if (list.saved && segment !== SAVED_LIST_SLUG) redirect(wordListLearnPath(list));
   const session = await core.wordListLearnSession(learner.id, list.id);
   if (!session) notFound();
+  const [lists, holding] = await Promise.all([
+    core.wordLists(learner.id),
+    core.listsHoldingWords(learner.id, session.words.map((w) => w.id)),
+  ]);
 
   return (
     <FreshOnVisit>
@@ -52,6 +56,8 @@ async function Learn({ params, searchParams }: Pick<Props, "params" | "searchPar
         newWordsLeftToday={session.newWordsLeftToday}
         overloaded={session.dueCount > OVERLOAD_DUE_COUNT}
         accent={learner.accent}
+        lists={lists.map(({ id, name }) => ({ id, name }))}
+        holding={holding}
       />
     </FreshOnVisit>
   );
