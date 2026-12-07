@@ -142,48 +142,49 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
         </div>
       </div>
 
-      {flipped ? (
-        <div className="grid grid-cols-4 gap-2" role="group" aria-label="Tự chấm">
-          {ratings.map(({ rating, label }, i) => (
-            <Button
-              key={rating}
-              aria-label={`${label}, ôn lại sau ${formatInterval(item.intervals[rating])}`}
-              aria-keyshortcuts={String(i + 1)}
-              variant={rating === "again" ? "destructive" : "secondary"}
-              disabled={pending}
-              onClick={() => rate(rating)}
-              className="relative h-14 flex-col gap-0 text-base"
-            >
+      {/* The ratings keep their place face down too, hidden, so nothing
+          jumps when the Card turns. */}
+      <div
+        className={cn("grid grid-cols-4 gap-2", !flipped && "invisible")}
+        role="group"
+        aria-label="Tự chấm"
+        aria-hidden={!flipped}
+        inert={!flipped}
+      >
+        {ratings.map(({ rating, label }, i) => (
+          <Button
+            key={rating}
+            aria-label={`${label}, ôn lại sau ${formatInterval(item.intervals[rating])}`}
+            aria-keyshortcuts={String(i + 1)}
+            variant={rating === "again" ? "destructive" : "secondary"}
+            disabled={pending}
+            onClick={() => rate(rating)}
+            className="h-16 flex-col items-stretch justify-center gap-1 rounded-xl px-2 text-left sm:px-3"
+          >
+            <span className="flex items-center justify-between gap-1">
+              <span className="text-[13px] font-semibold whitespace-nowrap sm:text-sm">{label}</span>
               {/* Its key, for those with a keyboard. */}
-              <Kbd aria-hidden className="absolute top-1.5 left-1.5 hidden sm:inline-flex">
+              <Kbd
+                aria-hidden
+                className="hidden bg-background/70 text-current opacity-70 sm:inline-flex"
+              >
                 {i + 1}
               </Kbd>
-              {label}
-              <span className="text-xs font-normal opacity-75 tabular-nums">
-                {formatInterval(item.intervals[rating])}
-              </span>
-            </Button>
-          ))}
-        </div>
-      ) : (
-        // Where the ratings will be, so nothing jumps when the Card turns.
-        <p className="flex h-14 items-center justify-center gap-1.5 text-sm text-muted-foreground">
-          <span className="sm:hidden">Chạm vào thẻ để lật thẻ</span>
-          <span className="hidden items-center gap-1.5 sm:flex">
-            Click hoặc ấn <Kbd>Space</Kbd> để lật thẻ
-          </span>
-        </p>
-      )}
+            </span>
+            <span className="text-xs font-normal opacity-70 tabular-nums">
+              {formatInterval(item.intervals[rating])}
+            </span>
+          </Button>
+        ))}
+      </div>
 
-      {/* With the Card turned, how to turn it back, for those with a keyboard. */}
-      {flipped && (
-        <p
-          aria-hidden
-          className="-mt-1 hidden items-center justify-center gap-1.5 text-xs text-muted-foreground sm:flex"
-        >
-          Click hoặc ấn <Kbd>Space</Kbd> để lật lại
-        </p>
-      )}
+      {/* How to turn the Card, one line in one size whichever face is up. */}
+      <p className="-mt-1 flex items-center justify-center gap-1.5 text-sm text-muted-foreground">
+        <span className="sm:hidden">Chạm vào thẻ để {flipped ? "lật lại" : "lật thẻ"}</span>
+        <span className="hidden items-center gap-1.5 sm:flex">
+          Click hoặc ấn <Kbd>Space</Kbd> để {flipped ? "lật lại" : "lật thẻ"}
+        </span>
+      </p>
     </div>
   );
 }
