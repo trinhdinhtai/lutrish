@@ -588,6 +588,11 @@ function QuizStep({
                 className={cn(
                   // Full height, so two options on one row match.
                   "h-full min-h-14 w-full justify-start gap-3 rounded-2xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
+                  // On the card's own white, not the page's grey, so each option
+                  // stands up as something to press.
+                  !showRight &&
+                    !showWrong &&
+                    "border-foreground/10 bg-card shadow-xs hover:border-primary/40 hover:bg-card dark:bg-card dark:hover:bg-card",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
                   // The rest step back, leaving the right and the wrong pick side by side.
