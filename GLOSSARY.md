@@ -98,6 +98,11 @@ Số Word mới tối đa một Learner đưa vào học mỗi ngày: 200, cố 
 
 Phiên ôn các Card đến hạn trong ngày. Daily Review không đưa Word mới vào học; việc đó thuộc về **Learn Session**.
 
+Daily Review chia thành từng **lượt** tối đa 20 Card. Hết một lượt, Learner xem tổng kết rồi chọn ôn tiếp hay dừng. Có hai kiểu hỏi:
+
+- **Ôn nhanh** — lật thẻ: hiện từ tiếng Anh, Learner nhớ nghĩa (Anh → Việt) rồi tự chấm.
+- **Ôn sâu** — Learner gõ lại từ tiếng Anh (Việt → Anh) hoặc nghe rồi viết.
+
 ## Rating (Tự chấm)
 
 Đánh giá cho một lượt ôn Card: **Quên rồi / Mơ hồ / Đã nhớ / Quá dễ**. Rating quyết định lần ôn tiếp theo của Card. Ở Ôn sâu, app gợi ý Rating theo câu trả lời: sai hoặc hiện đáp án là Quên rồi, dùng gợi ý là Mơ hồ.
