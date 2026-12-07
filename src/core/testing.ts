@@ -10,6 +10,7 @@ import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 import type { WordAudio } from "./word-audio";
+import type { DefinitionWriter } from "./word-definition";
 
 /** A clock tests can move forward. */
 export type TestClock = Clock & { set(date: Date): void };
@@ -32,10 +33,12 @@ export async function createTestCore({
   now,
   passageWriter,
   wordAudio,
+  definitionWriter,
 }: {
   now: Date;
   passageWriter?: PassageWriter;
   wordAudio?: WordAudio;
+  definitionWriter?: DefinitionWriter;
 }) {
   defaultTopics = 0;
   const db = drizzle({ client: new PGlite(), schema });
@@ -61,7 +64,7 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
-  const core = createCore({ db, clock, passageWriter, wordAudio });
+  const core = createCore({ db, clock, passageWriter, wordAudio, definitionWriter });
 
   /** The actions of a new Operator account, for tests that need content set up. */
   async function signInOperator() {
