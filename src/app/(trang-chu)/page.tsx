@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import {
   ChevronRight,
+  CircleCheck,
   Flame,
   Library,
   Shuffle,
@@ -11,7 +12,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { Progress as LearnerProgress } from "@/core";
+import type { DailyReview, Progress as LearnerProgress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
@@ -31,7 +32,10 @@ export default function TodayPage() {
 
 async function Today() {
   const { user, learner } = await requireLearner();
-  const progress = await core.progress(learner.id);
+  const [review, progress] = await Promise.all([
+    core.dailyReview(learner.id),
+    core.progress(learner.id),
+  ]);
 
   return (
     <div className="flex w-full max-w-5xl flex-col gap-6">
@@ -42,12 +46,18 @@ async function Today() {
 
       {/*
         DOM order is the phone order (today, then the Streak, then the rest);
-        from lg the Streak moves to a column on the right. Ôn tập and its
-        forecast are left out until they are finished.
+        from lg the Streak moves to a column on the right.
       */}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8 lg:gap-y-10">
         <div className="lg:col-start-1">
-          <FirstWords />
+          {progress.learnedWordCount > 0 ? (
+            <ReviewToday
+              review={review}
+              dueTomorrow={progress.forecast[0]?.dueCount ?? 0}
+            />
+          ) : (
+            <FirstWords />
+          )}
         </div>
 
         <aside
@@ -69,7 +79,62 @@ async function Today() {
   );
 }
 
-/** The way to new Words. */
+/** The one place to start today's study: Daily Review, or why there is none. */
+function ReviewToday({
+  review,
+  dueTomorrow,
+}: {
+  review: DailyReview;
+  dueTomorrow: number;
+}) {
+  return (
+    <section
+      aria-labelledby="on-tap-hom-nay"
+      className={`${panel} flex flex-col gap-6 p-5 sm:p-7`}
+    >
+      <h2 id="on-tap-hom-nay" className="font-medium">
+        Ôn tập hôm nay
+      </h2>
+      <dl className="flex gap-10 sm:gap-14">
+        <Figure label="Thẻ đến hạn" value={review.dueCount} />
+      </dl>
+      {review.next ? (
+        <Link
+          href="/hoc/on-tap"
+          className={buttonVariants({
+            size: "lg",
+            className: "h-11 w-full sm:w-auto sm:self-start sm:px-8",
+          })}
+        >
+          Bắt đầu ôn tập
+        </Link>
+      ) : (
+        <p className="flex items-start gap-2 text-sm">
+          <CircleCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
+          <span>
+            Bạn đã ôn hết thẻ hôm nay.{" "}
+            <span className="text-muted-foreground">
+              {dueTomorrow > 0
+                ? `Ngày mai có ${dueTomorrow} thẻ đến hạn.`
+                : "Hẹn gặp lại ngày mai!"}
+            </span>
+          </span>
+        </p>
+      )}
+    </section>
+  );
+}
+
+function Figure({ label, value }: { label: string; value: number }) {
+  return (
+    <div className="flex flex-col gap-1">
+      <dt className="text-sm text-muted-foreground">{label}</dt>
+      <dd className="text-4xl font-semibold tracking-tight tabular-nums">{value}</dd>
+    </div>
+  );
+}
+
+/** For a Learner with no Card yet: the way to their first new Words. */
 function FirstWords() {
   return (
     <section
@@ -81,7 +146,8 @@ function FirstWords() {
           Bắt đầu học từ mới
         </h2>
         <p className="max-w-prose text-sm text-muted-foreground">
-          Chọn một bộ từ của Lutrish rồi chọn những từ bạn muốn học.
+          Chọn một bộ từ của Lutrish rồi chọn những từ bạn muốn học. Từ đã học sẽ
+          được nhắc ôn lại đúng lúc sắp quên.
         </p>
       </div>
       <Link href="/tu-vung" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
