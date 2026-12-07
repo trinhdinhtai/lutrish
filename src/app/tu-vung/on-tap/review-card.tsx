@@ -166,7 +166,7 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
               {/* Its key, for those with a keyboard. */}
               <Kbd
                 aria-hidden
-                className="hidden h-6 min-w-6 rounded-md bg-background text-sm font-semibold text-current shadow-[0_2px_0_0] shadow-foreground/15 ring-1 ring-foreground/15 sm:inline-flex"
+                className="hidden bg-background/50 text-current opacity-80 ring-1 ring-current/15 sm:inline-flex"
               >
                 {i + 1}
               </Kbd>
