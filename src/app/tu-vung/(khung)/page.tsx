@@ -15,9 +15,6 @@ export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 export default function VocabularyPage() {
   return (
     <div className="@container flex w-full flex-col gap-8">
-      <Suspense>
-        <Today />
-      </Suspense>
       <header className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="flex flex-col gap-2">
           <h1 className="text-2xl font-semibold tracking-tight">Từ vựng</h1>
@@ -34,6 +31,9 @@ export default function VocabularyPage() {
           Sổ tay từ vựng
         </Link>
       </header>
+      <Suspense>
+        <Today />
+      </Suspense>
       <Suspense fallback={<BandsSkeleton />}>
         <CourseList />
       </Suspense>
