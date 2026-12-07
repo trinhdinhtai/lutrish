@@ -11,7 +11,9 @@
       "ipaUk": "/bɑː(r)/",
       "ipaUs": "/bɑːr/",
       "example": "We met at a bar after work.",
-      "exampleTranslation": "Chúng tôi gặp nhau ở một quán rượu sau giờ làm."
+      "exampleVi": "Chúng tôi gặp nhau ở một quán rượu sau giờ làm.",
+      "definition": "a place where you can buy and drink alcoholic drinks",
+      "definitionVi": "nơi bạn có thể mua và uống các loại đồ uống có cồn"
     },
     {
       "term": "bean",
@@ -20,7 +22,9 @@
       "ipaUk": "/biːn/",
       "ipaUs": "/biːn/",
       "example": "I like to eat green beans with my dinner.",
-      "exampleTranslation": "Tôi thích ăn đậu que vào bữa tối."
+      "exampleVi": "Tôi thích ăn đậu que vào bữa tối.",
+      "definition": "a seed from a climbing plant that is cooked and eaten as food",
+      "definitionVi": "hạt từ một loài cây leo được nấu chín và ăn như thực phẩm"
     },
     {
       "term": "beef",
@@ -29,7 +33,9 @@
       "ipaUk": "/biːf/",
       "ipaUs": "/biːf/",
       "example": "We had beef for dinner last night.",
-      "exampleTranslation": "Tối qua chúng tôi đã ăn thịt bò."
+      "exampleVi": "Tối qua chúng tôi đã ăn thịt bò.",
+      "definition": "the meat from a cow used as food",
+      "definitionVi": "thịt từ con bò được dùng làm thức ăn"
     },
     {
       "term": "biscuit",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈbɪskɪt/",
       "ipaUs": "/ˈbɪskɪt/",
       "example": "I ate a biscuit with my tea.",
-      "exampleTranslation": "Tôi đã ăn một chiếc bánh quy với trà."
+      "exampleVi": "Tôi đã ăn một chiếc bánh quy với trà.",
+      "definition": "a small, flat, dry and crisp sweet baked cake",
+      "definitionVi": "một loại bánh nướng ngọt nhỏ, phẳng, khô và giòn"
     },
     {
       "term": "boil",
@@ -47,7 +55,9 @@
       "ipaUk": "/bɔɪl/",
       "ipaUs": "/bɔɪl/",
       "example": "The water is boiling.",
-      "exampleTranslation": "Nước đang sôi."
+      "exampleVi": "Nước đang sôi.",
+      "definition": "to become hot enough to produce bubbles and turn into steam",
+      "definitionVi": "trở nên đủ nóng để sủi bọt và biến thành hơi nước"
     },
     {
       "term": "chef",
@@ -56,7 +66,9 @@
       "ipaUk": "/ʃef/",
       "ipaUs": "/ʃef/",
       "example": "The chef prepared a delicious meal for the guests.",
-      "exampleTranslation": "Đầu bếp đã chuẩn bị một bữa ăn ngon cho khách."
+      "exampleVi": "Đầu bếp đã chuẩn bị một bữa ăn ngon cho khách.",
+      "definition": "a skilled and trained person who cooks food in a restaurant",
+      "definitionVi": "người có kỹ năng và được đào tạo nấu ăn trong một nhà hàng"
     },
     {
       "term": "chip",
@@ -65,7 +77,9 @@
       "ipaUk": "/tʃɪp/",
       "ipaUs": "/tʃɪp/",
       "example": "I'd like a portion of chips with my fish.",
-      "exampleTranslation": "Tôi muốn một phần khoai tây chiên với cá."
+      "exampleVi": "Tôi muốn một phần khoai tây chiên với cá.",
+      "definition": "a long thin piece of potato fried in hot oil",
+      "definitionVi": "một miếng khoai tây dài và mỏng được chiên trong dầu nóng"
     },
     {
       "term": "cooker",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkʊkə(r)/",
       "ipaUs": "/ˈkʊkər/",
       "example": "We bought a new electric cooker for the kitchen.",
-      "exampleTranslation": "Chúng tôi đã mua một cái bếp điện mới cho nhà bếp."
+      "exampleVi": "Chúng tôi đã mua một cái bếp điện mới cho nhà bếp.",
+      "definition": "a large piece of kitchen equipment used for heating and preparing food",
+      "definitionVi": "thiết bị nhà bếp lớn dùng để làm nóng và chuẩn bị thức ăn"
     },
     {
       "term": "farming",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈfɑːmɪŋ/",
       "ipaUs": "/ˈfɑːrmɪŋ/",
       "example": "Farming is hard work.",
-      "exampleTranslation": "Nghề nông là công việc vất vả."
+      "exampleVi": "Nghề nông là công việc vất vả.",
+      "definition": "the activity of growing crops and raising animals for food",
+      "definitionVi": "hoạt động trồng trọt hoa màu và chăn nuôi động vật để lấy thực phẩm"
     },
     {
       "term": "feed",
@@ -92,7 +110,9 @@
       "ipaUk": "/fiːd/",
       "ipaUs": "/fiːd/",
       "example": "I feed my cat every morning.",
-      "exampleTranslation": "Tôi cho mèo ăn mỗi sáng."
+      "exampleVi": "Tôi cho mèo ăn mỗi sáng.",
+      "definition": "to give food to a person or animal",
+      "definitionVi": "cho một người hoặc con vật ăn thức ăn"
     },
     {
       "term": "fork",
@@ -101,7 +121,9 @@
       "ipaUk": "/fɔːk/",
       "ipaUs": "/fɔːrk/",
       "example": "Please use a fork to eat your salad.",
-      "exampleTranslation": "Làm ơn dùng nĩa để ăn salad."
+      "exampleVi": "Làm ơn dùng nĩa để ăn salad.",
+      "definition": "a tool with several points used for lifting food to your mouth",
+      "definitionVi": "dụng cụ có nhiều đầu nhọn dùng để đưa thức ăn vào miệng"
     },
     {
       "term": "fresh",
@@ -110,7 +132,9 @@
       "ipaUk": "/freʃ/",
       "ipaUs": "/freʃ/",
       "example": "I bought some fresh bread from the bakery.",
-      "exampleTranslation": "Tôi đã mua một ít bánh mì tươi từ tiệm bánh."
+      "exampleVi": "Tôi đã mua một ít bánh mì tươi từ tiệm bánh.",
+      "definition": "describes food recently made, picked, or gathered, not frozen or old",
+      "definitionVi": "chỉ thức ăn mới làm, mới hái hoặc mới thu hoạch, không đông lạnh hay cũ"
     },
     {
       "term": "jam",
@@ -119,7 +143,9 @@
       "ipaUk": "/dʒæm/",
       "ipaUs": "/dʒæm/",
       "example": "I like to spread jam on my toast for breakfast.",
-      "exampleTranslation": "Tôi thích phết mứt lên bánh mì nướng vào bữa sáng."
+      "exampleVi": "Tôi thích phết mứt lên bánh mì nướng vào bữa sáng.",
+      "definition": "a sweet, thick food made by boiling fruit with sugar",
+      "definitionVi": "món ăn ngọt và sệt làm bằng cách đun hoa quả với đường"
     },
     {
       "term": "lemon",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈlemən/",
       "ipaUs": "/ˈlemən/",
       "example": "She added a slice of lemon to her tea.",
-      "exampleTranslation": "Cô ấy thêm một lát chanh vào trà."
+      "exampleVi": "Cô ấy thêm một lát chanh vào trà.",
+      "definition": "a yellow citrus fruit with sour juice",
+      "definitionVi": "loại quả có múi màu vàng với nước cốt chua"
     },
     {
       "term": "nut",
@@ -137,7 +165,9 @@
       "ipaUk": "/nʌt/",
       "ipaUs": "/nʌt/",
       "example": "I eat a handful of nuts every day.",
-      "exampleTranslation": "Mỗi ngày tôi ăn một nắm hạt."
+      "exampleVi": "Mỗi ngày tôi ăn một nắm hạt.",
+      "definition": "a dry fruit with a hard shell and a seed inside that you can eat",
+      "definitionVi": "quả khô có lớp vỏ cứng và hạt bên trong có thể ăn được"
     },
     {
       "term": "oil",
@@ -146,7 +176,9 @@
       "ipaUk": "/ɔɪl/",
       "ipaUs": "/ɔɪl/",
       "example": "We cook with vegetable oil.",
-      "exampleTranslation": "Chúng tôi nấu ăn bằng dầu thực vật."
+      "exampleVi": "Chúng tôi nấu ăn bằng dầu thực vật.",
+      "definition": "a thick liquid obtained from plants or seeds and used in cooking",
+      "definitionVi": "chất lỏng đặc thu được từ thực vật hoặc hạt dùng trong nấu ăn"
     },
     {
       "term": "oven",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈʌvn/",
       "ipaUs": "/ˈʌvn/",
       "example": "She baked a cake in the oven.",
-      "exampleTranslation": "Cô ấy đã nướng một chiếc bánh trong lò nướng."
+      "exampleVi": "Cô ấy đã nướng một chiếc bánh trong lò nướng.",
+      "definition": "an enclosed box-like space used for baking or roasting food",
+      "definitionVi": "không gian kín hình hộp dùng để nướng bánh hoặc nướng thức ăn"
     },
     {
       "term": "plate",
@@ -164,7 +198,9 @@
       "ipaUk": "/pleɪt/",
       "ipaUs": "/pleɪt/",
       "example": "She put the sandwich on a plate.",
-      "exampleTranslation": "Cô ấy đặt bánh sandwich lên một chiếc đĩa."
+      "exampleVi": "Cô ấy đặt bánh sandwich lên một chiếc đĩa.",
+      "definition": "a flat, round dish from which food is eaten or served",
+      "definitionVi": "đĩa phẳng, tròn dùng để đựng hoặc dọn thức ăn"
     },
     {
       "term": "pub",
@@ -173,7 +209,9 @@
       "ipaUk": "/pʌb/",
       "ipaUs": "/pʌb/",
       "example": "They went to the pub for a drink.",
-      "exampleTranslation": "Họ đã đến quán rượu để uống một ly."
+      "exampleVi": "Họ đã đến quán rượu để uống một ly.",
+      "definition": "a British building where people meet to have alcoholic drinks and eat",
+      "definitionVi": "tòa nhà ở Anh nơi mọi người gặp gỡ để uống đồ uống có cồn và ăn uống"
     },
     {
       "term": "recipe",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈresəpi/",
       "ipaUs": "/ˈresəpi/",
       "example": "I followed a simple recipe to make a cake.",
-      "exampleTranslation": "Tôi đã làm theo một công thức đơn giản để làm bánh."
+      "exampleVi": "Tôi đã làm theo một công thức đơn giản để làm bánh.",
+      "definition": "a set of instructions that tells you how to cook a dish",
+      "definitionVi": "tập hợp các hướng dẫn chỉ cho bạn cách nấu một món ăn"
     },
     {
       "term": "sauce",
@@ -191,7 +231,9 @@
       "ipaUk": "/sɔːs/",
       "ipaUs": "/sɔːs/",
       "example": "I like pasta with tomato sauce.",
-      "exampleTranslation": "Tôi thích mì ống với nước sốt cà chua."
+      "exampleVi": "Tôi thích mì ống với nước sốt cà chua.",
+      "definition": "a thick liquid added to food to give it extra flavour",
+      "definitionVi": "chất lỏng sánh đặc được thêm vào món ăn để tăng thêm hương vị"
     },
     {
       "term": "serve",
@@ -200,7 +242,9 @@
       "ipaUk": "/sɜːv/",
       "ipaUs": "/sɜːrv/",
       "example": "The waiter served the food quickly.",
-      "exampleTranslation": "Người phục vụ mang đồ ăn ra nhanh chóng."
+      "exampleVi": "Người phục vụ mang đồ ăn ra nhanh chóng.",
+      "definition": "to give food and drink to people in a restaurant or at a table",
+      "definitionVi": "mang đồ ăn và thức uống cho mọi người trong nhà hàng hoặc tại bàn"
     },
     {
       "term": "spoon",
@@ -209,7 +253,9 @@
       "ipaUk": "/spuːn/",
       "ipaUs": "/spuːn/",
       "example": "Please put a spoon next to the plate.",
-      "exampleTranslation": "Làm ơn đặt một cái thìa bên cạnh đĩa."
+      "exampleVi": "Làm ơn đặt một cái thìa bên cạnh đĩa.",
+      "definition": "an object with a round end and a handle, used for eating or mixing food",
+      "definitionVi": "đồ dùng có một đầu tròn và tay cầm, dùng để ăn hoặc trộn thức ăn"
     },
     {
       "term": "sweet",
@@ -218,7 +264,9 @@
       "ipaUk": "/swiːt/",
       "ipaUs": "/swiːt/",
       "example": "This cake is very sweet.",
-      "exampleTranslation": "Cái bánh này rất ngọt."
+      "exampleVi": "Cái bánh này rất ngọt.",
+      "definition": "having a taste like sugar or honey",
+      "definitionVi": "có vị như đường hoặc mật ong"
     },
     {
       "term": "taste",
@@ -227,7 +275,9 @@
       "ipaUk": "/teɪst/",
       "ipaUs": "/teɪst/",
       "example": "The soup has a salty taste.",
-      "exampleTranslation": "Món súp có vị mặn."
+      "exampleVi": "Món súp có vị mặn.",
+      "definition": "the flavour that food or drink has in your mouth",
+      "definitionVi": "hương vị mà đồ ăn hoặc thức uống tạo ra trong miệng bạn"
     }
   ]
 }

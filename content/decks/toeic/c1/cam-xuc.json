@@ -11,7 +11,9 @@
       "ipaUk": "/ˈlɪbərəl/",
       "ipaUs": "/ˈlɪbərəl/",
       "example": "She has a liberal attitude towards parenting.",
-      "exampleTranslation": "Cô ấy có quan điểm cởi mở trong việc nuôi dạy con cái."
+      "exampleVi": "Cô ấy có quan điểm cởi mở trong việc nuôi dạy con cái.",
+      "definition": "willing to understand and accept beliefs or behaviors different from one's own",
+      "definitionVi": "sẵn sàng thấu hiểu và chấp nhận những niềm tin hoặc hành vi khác biệt"
     },
     {
       "term": "motive",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈməʊtɪv/",
       "ipaUs": "/ˈmoʊtɪv/",
       "example": "The detective tried to find the motive for the crime.",
-      "exampleTranslation": "Thám tử đã cố gắng tìm động cơ của tội ác."
+      "exampleVi": "Thám tử đã cố gắng tìm động cơ của tội ác.",
+      "definition": "a reason for doing something",
+      "definitionVi": "lý do để làm một việc gì đó"
     },
     {
       "term": "rational",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈræʃnəl/",
       "ipaUs": "/ˈræʃnəl/",
       "example": "We need to make a rational decision based on facts.",
-      "exampleTranslation": "Chúng ta cần đưa ra quyết định hợp lý dựa trên sự thật."
+      "exampleVi": "Chúng ta cần đưa ra quyết định hợp lý dựa trên sự thật.",
+      "definition": "based on reason and facts rather than emotions",
+      "definitionVi": "dựa trên lý lẽ và sự thật thay vì cảm xúc"
     },
     {
       "term": "manipulate",
@@ -38,7 +44,9 @@
       "ipaUk": "/məˈnɪpjuleɪt/",
       "ipaUs": "/məˈnɪpjuleɪt/",
       "example": "She knows how to manipulate people to get what she wants.",
-      "exampleTranslation": "Cô ta biết cách thao túng người khác để đạt được điều mình muốn."
+      "exampleVi": "Cô ta biết cách thao túng người khác để đạt được điều mình muốn.",
+      "definition": "to control or influence someone or something in a clever or dishonest way",
+      "definitionVi": "kiểm soát hoặc gây ảnh hưởng đến ai đó một cách khôn khéo hoặc gian dối"
     },
     {
       "term": "passive",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈpæsɪv/",
       "ipaUs": "/ˈpæsɪv/",
       "example": "He remained passive during the discussion.",
-      "exampleTranslation": "Anh ấy vẫn thụ động trong suốt cuộc thảo luận."
+      "exampleVi": "Anh ấy vẫn thụ động trong suốt cuộc thảo luận.",
+      "definition": "accepting what happens without trying to change anything or take action",
+      "definitionVi": "chấp nhận những gì xảy ra mà không cố gắng thay đổi hay hành động"
     },
     {
       "term": "integrity",
@@ -56,7 +66,9 @@
       "ipaUk": "/ɪnˈteɡrəti/",
       "ipaUs": "/ɪnˈteɡrəti/",
       "example": "She is known for her integrity and honesty.",
-      "exampleTranslation": "Cô ấy được biết đến với sự chính trực và trung thực."
+      "exampleVi": "Cô ấy được biết đến với sự chính trực và trung thực.",
+      "definition": "the quality of being honest and having strong moral principles",
+      "definitionVi": "phẩm chất trung thực và có các nguyên tắc đạo đức mạnh mẽ"
     },
     {
       "term": "persist",
@@ -65,7 +77,9 @@
       "ipaUk": "/pəˈsɪst/",
       "ipaUs": "/pərˈsɪst/",
       "example": "He persisted in asking questions even though nobody answered.",
-      "exampleTranslation": "Anh ấy cứ tiếp tục hỏi dù không ai trả lời."
+      "exampleVi": "Anh ấy cứ tiếp tục hỏi dù không ai trả lời.",
+      "definition": "to continue doing something even though it is difficult or people oppose it",
+      "definitionVi": "tiếp tục làm điều gì đó dù gặp khó khăn hoặc bị người khác phản đối"
     },
     {
       "term": "affection",
@@ -74,7 +88,9 @@
       "ipaUk": "/əˈfekʃn/",
       "ipaUs": "/əˈfekʃn/",
       "example": "She has a deep affection for her grandparents.",
-      "exampleTranslation": "Cô ấy có tình cảm sâu sắc với ông bà."
+      "exampleVi": "Cô ấy có tình cảm sâu sắc với ông bà.",
+      "definition": "a feeling of liking or caring about someone or something",
+      "definitionVi": "cảm giác yêu thích hoặc quan tâm đến ai đó hoặc điều gì đó"
     },
     {
       "term": "alert",
@@ -83,7 +99,9 @@
       "ipaUk": "/əˈlɜːt/",
       "ipaUs": "/əˈlɜːrt/",
       "example": "Stay alert while driving at night.",
-      "exampleTranslation": "Hãy cảnh giác khi lái xe vào ban đêm."
+      "exampleVi": "Hãy cảnh giác khi lái xe vào ban đêm.",
+      "definition": "watching carefully and ready to notice any danger or problem",
+      "definitionVi": "quan sát cẩn thận và sẵn sàng nhận ra bất kỳ mối nguy hiểm nào"
     },
     {
       "term": "appealing",
@@ -92,7 +110,9 @@
       "ipaUk": "/əˈpiːlɪŋ/",
       "ipaUs": "/əˈpiːlɪŋ/",
       "example": "The idea of working abroad is very appealing to her.",
-      "exampleTranslation": "Ý tưởng làm việc ở nước ngoài rất hấp dẫn đối với cô ấy."
+      "exampleVi": "Ý tưởng làm việc ở nước ngoài rất hấp dẫn đối với cô ấy.",
+      "definition": "attractive or interesting",
+      "definitionVi": "hấp dẫn hoặc thú vị"
     },
     {
       "term": "appreciation",
@@ -101,7 +121,9 @@
       "ipaUk": "/əˌpriːʃiˈeɪʃn/",
       "ipaUs": "/əˌpriːʃiˈeɪʃn/",
       "example": "She has a deep appreciation of art.",
-      "exampleTranslation": "Cô ấy rất biết thưởng thức nghệ thuật."
+      "exampleVi": "Cô ấy rất biết thưởng thức nghệ thuật.",
+      "definition": "the ability to understand and enjoy the good qualities of something",
+      "definitionVi": "khả năng hiểu và thưởng thức những phẩm chất tốt đẹp của thứ gì đó"
     },
     {
       "term": "aspiration",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˌæspəˈreɪʃn/",
       "ipaUs": "/ˌæspəˈreɪʃn/",
       "example": "Her aspiration is to become a doctor.",
-      "exampleTranslation": "Khát vọng của cô ấy là trở thành bác sĩ."
+      "exampleVi": "Khát vọng của cô ấy là trở thành bác sĩ.",
+      "definition": "a strong desire to achieve something important",
+      "definitionVi": "mong muốn mạnh mẽ để đạt được một điều gì đó quan trọng"
     },
     {
       "term": "aspire",
@@ -119,7 +143,9 @@
       "ipaUk": "/əˈspaɪə(r)/",
       "ipaUs": "/əˈspaɪər/",
       "example": "He aspires to be a great leader.",
-      "exampleTranslation": "Anh ấy khao khát trở thành một nhà lãnh đạo vĩ đại."
+      "exampleVi": "Anh ấy khao khát trở thành một nhà lãnh đạo vĩ đại.",
+      "definition": "to have a strong hope or wish to achieve something",
+      "definitionVi": "có một niềm hy vọng hoặc mong ước mạnh mẽ để đạt được điều gì đó"
     },
     {
       "term": "beloved",
@@ -128,7 +154,9 @@
       "ipaUk": "/bɪˈlʌvɪd/",
       "ipaUs": "/bɪˈlʌvɪd/",
       "example": "She is my beloved grandmother.",
-      "exampleTranslation": "Bà là người bà yêu quý của tôi."
+      "exampleVi": "Bà là người bà yêu quý của tôi.",
+      "definition": "loved very much by someone",
+      "definitionVi": "được ai đó yêu thương rất nhiều"
     },
     {
       "term": "boast",
@@ -137,7 +165,9 @@
       "ipaUk": "/bəʊst/",
       "ipaUs": "/boʊst/",
       "example": "He's always boasting about his expensive car.",
-      "exampleTranslation": "Anh ta lúc nào cũng khoe khoang về chiếc xe đắt tiền của mình."
+      "exampleVi": "Anh ta lúc nào cũng khoe khoang về chiếc xe đắt tiền của mình.",
+      "definition": "to speak too proudly about what one has done or what one owns",
+      "definitionVi": "nói một cách quá tự hào về những gì mình đã làm hoặc sở hữu"
     },
     {
       "term": "burden",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈbɜːdn/",
       "ipaUs": "/ˈbɜːrdn/",
       "example": "She didn't want to be a burden on her children.",
-      "exampleTranslation": "Bà không muốn trở thành gánh nặng cho con cái."
+      "exampleVi": "Bà không muốn trở thành gánh nặng cho con cái.",
+      "definition": "a difficult problem or heavy duty that causes worry or hard work",
+      "definitionVi": "một vấn đề khó khăn hoặc trách nhiệm nặng nề gây lo lắng và vất vả"
     },
     {
       "term": "caution",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈkɔːʃn/",
       "ipaUs": "/ˈkɔːʃn/",
       "example": "He drove with caution on the icy road.",
-      "exampleTranslation": "Anh ấy lái xe một cách thận trọng trên con đường băng giá."
+      "exampleVi": "Anh ấy lái xe một cách thận trọng trên con đường băng giá.",
+      "definition": "care that you take in order to avoid danger or mistakes",
+      "definitionVi": "sự cẩn thận bạn thực hiện để tránh nguy hiểm hoặc sai lầm"
     },
     {
       "term": "cautious",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈkɔːʃəs/",
       "ipaUs": "/ˈkɔːʃəs/",
       "example": "She is cautious about sharing personal information.",
-      "exampleTranslation": "Cô ấy thận trọng khi chia sẻ thông tin cá nhân."
+      "exampleVi": "Cô ấy thận trọng khi chia sẻ thông tin cá nhân.",
+      "definition": "taking great care to avoid risks or danger",
+      "definitionVi": "rất cẩn thận để tránh rủi ro hoặc nguy hiểm"
     },
     {
       "term": "charm",
@@ -173,7 +209,9 @@
       "ipaUk": "/tʃɑːm/",
       "ipaUs": "/tʃɑːrm/",
       "example": "She has a lot of charm.",
-      "exampleTranslation": "Cô ấy có nhiều sức quyến rũ."
+      "exampleVi": "Cô ấy có nhiều sức quyến rũ.",
+      "definition": "a power of pleasing people and making them like you",
+      "definitionVi": "sức hút làm hài lòng người khác và khiến họ yêu mến bạn"
     },
     {
       "term": "compassion",
@@ -182,7 +220,9 @@
       "ipaUk": "/kəmˈpæʃn/",
       "ipaUs": "/kəmˈpæʃn/",
       "example": "She showed great compassion for the homeless.",
-      "exampleTranslation": "Cô ấy thể hiện lòng trắc ẩn sâu sắc đối với những người vô gia cư."
+      "exampleVi": "Cô ấy thể hiện lòng trắc ẩn sâu sắc đối với những người vô gia cư.",
+      "definition": "a strong feeling of sympathy for people who are suffering and a desire to help them",
+      "definitionVi": "cảm giác thương cảm sâu sắc cho người đau khổ và mong muốn giúp đỡ họ"
     },
     {
       "term": "compelling",
@@ -191,7 +231,9 @@
       "ipaUk": "/kəmˈpelɪŋ/",
       "ipaUs": "/kəmˈpelɪŋ/",
       "example": "The book is a compelling story of love and loss.",
-      "exampleTranslation": "Cuốn sách là một câu chuyện cuốn hút về tình yêu và mất mát."
+      "exampleVi": "Cuốn sách là một câu chuyện cuốn hút về tình yêu và mất mát.",
+      "definition": "holding one's attention because it is exciting, interesting, or convincing",
+      "definitionVi": "thu hút sự chú ý vì nó thú vị, lôi cuốn hoặc thuyết phục"
     },
     {
       "term": "confront",
@@ -200,7 +242,9 @@
       "ipaUk": "/kənˈfrʌnt/",
       "ipaUs": "/kənˈfrʌnt/",
       "example": "She decided to confront her fear of heights.",
-      "exampleTranslation": "Cô ấy quyết định đối mặt với nỗi sợ độ cao."
+      "exampleVi": "Cô ấy quyết định đối mặt với nỗi sợ độ cao.",
+      "definition": "to face and deal with a difficult situation or person directly",
+      "definitionVi": "đối diện và giải quyết trực tiếp một tình huống hoặc con người khó khăn"
     },
     {
       "term": "congratulate",
@@ -209,7 +253,9 @@
       "ipaUk": "/kənˈɡrætʃəleɪt/",
       "ipaUs": "/kənˈɡrætʃəleɪt/",
       "example": "I want to congratulate you on your promotion.",
-      "exampleTranslation": "Tôi muốn chúc mừng bạn về sự thăng chức."
+      "exampleVi": "Tôi muốn chúc mừng bạn về sự thăng chức.",
+      "definition": "to praise someone and express pleasure because of their success or good luck",
+      "definitionVi": "khen ngợi ai đó và bày tỏ niềm vui vì sự thành công hoặc may mắn của họ"
     },
     {
       "term": "conscience",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈkɒnʃəns/",
       "ipaUs": "/ˈkɑːnʃəns/",
       "example": "His conscience troubled him after he told a lie.",
-      "exampleTranslation": "Lương tâm anh ấy cắn rứt sau khi nói dối."
+      "exampleVi": "Lương tâm anh ấy cắn rứt sau khi nói dối.",
+      "definition": "the part of the mind that tells you whether your actions are right or wrong",
+      "definitionVi": "phần tâm trí cho bạn biết hành động của mình là đúng hay sai"
     },
     {
       "term": "consciousness",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈkɒnʃəsnəs/",
       "ipaUs": "/ˈkɑːnʃəsnəs/",
       "example": "He lost consciousness after the fall.",
-      "exampleTranslation": "Anh ấy bất tỉnh sau cú ngã."
+      "exampleVi": "Anh ấy bất tỉnh sau cú ngã.",
+      "definition": "the state of being awake and able to see, hear, and think",
+      "definitionVi": "trạng thái tỉnh táo và có thể nhìn, nghe cũng như suy nghĩ"
     },
     {
       "term": "contempt",
@@ -236,7 +286,9 @@
       "ipaUk": "/kənˈtempt/",
       "ipaUs": "/kənˈtempt/",
       "example": "He showed contempt for the rules by breaking them openly.",
-      "exampleTranslation": "Anh ta thể hiện sự khinh miệt đối với các quy tắc bằng cách công khai phá vỡ chúng."
+      "exampleVi": "Anh ta thể hiện sự khinh miệt đối với các quy tắc bằng cách công khai phá vỡ chúng.",
+      "definition": "a strong feeling that someone or something does not deserve any respect",
+      "definitionVi": "cảm giác mạnh mẽ rằng ai đó hoặc điều gì đó không xứng đáng được tôn trọng"
     },
     {
       "term": "cooperative",
@@ -245,7 +297,9 @@
       "ipaUk": "/kəʊˈɒpərətɪv/",
       "ipaUs": "/koʊˈɑːpərətɪv/",
       "example": "She is a very cooperative team member.",
-      "exampleTranslation": "Cô ấy là một thành viên nhóm rất có tinh thần hợp tác."
+      "exampleVi": "Cô ấy là một thành viên nhóm rất có tinh thần hợp tác.",
+      "definition": "willing to work together with others and help them",
+      "definitionVi": "sẵn lòng làm việc cùng với người khác và giúp đỡ họ"
     },
     {
       "term": "curiosity",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˌkjʊəriˈɒsəti/",
       "ipaUs": "/ˌkjʊriˈɑːsəti/",
       "example": "His curiosity led him to explore the old house.",
-      "exampleTranslation": "Tính tò mò đã khiến anh ấy khám phá ngôi nhà cũ."
+      "exampleVi": "Tính tò mò đã khiến anh ấy khám phá ngôi nhà cũ.",
+      "definition": "a strong desire to know or learn about something",
+      "definitionVi": "khao khát mạnh mẽ muốn biết hoặc học hỏi về điều gì đó"
     },
     {
       "term": "cynical",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈsɪnɪkl/",
       "ipaUs": "/ˈsɪnɪkl/",
       "example": "He has a cynical view of politics.",
-      "exampleTranslation": "Anh ấy có cái nhìn hoài nghi về chính trị."
+      "exampleVi": "Anh ấy có cái nhìn hoài nghi về chính trị.",
+      "definition": "believing that people are only interested in themselves and are not sincere",
+      "definitionVi": "tin rằng mọi người chỉ nghĩ đến bản thân và không thật lòng"
     },
     {
       "term": "decisive",
@@ -272,7 +330,9 @@
       "ipaUk": "/dɪˈsaɪsɪv/",
       "ipaUs": "/dɪˈsaɪsɪv/",
       "example": "He played a decisive role in the negotiations.",
-      "exampleTranslation": "Anh ấy đóng vai trò quyết định trong các cuộc đàm phán."
+      "exampleVi": "Anh ấy đóng vai trò quyết định trong các cuộc đàm phán.",
+      "definition": "having a very important effect on the final result of something",
+      "definitionVi": "có ảnh hưởng rất quan trọng đến kết quả cuối cùng của việc gì đó"
     },
     {
       "term": "dedicated",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈdedɪkeɪtɪd/",
       "ipaUs": "/ˈdedɪkeɪtɪd/",
       "example": "She is a dedicated teacher who always helps her students.",
-      "exampleTranslation": "Cô ấy là một giáo viên tận tâm, luôn giúp đỡ học sinh."
+      "exampleVi": "Cô ấy là một giáo viên tận tâm, luôn giúp đỡ học sinh.",
+      "definition": "working hard and giving a lot of time and care to something",
+      "definitionVi": "làm việc chăm chỉ và dành nhiều thời gian cùng sự quan tâm cho điều gì đó"
     },
     {
       "term": "dedication",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˌdedɪˈkeɪʃn/",
       "ipaUs": "/ˌdedɪˈkeɪʃn/",
       "example": "His dedication to the project was impressive.",
-      "exampleTranslation": "Sự cống hiến của anh ấy cho dự án thật ấn tượng."
+      "exampleVi": "Sự cống hiến của anh ấy cho dự án thật ấn tượng.",
+      "definition": "the willingness to give a lot of time and energy to something important",
+      "definitionVi": "sự sẵn lòng dành nhiều thời gian và năng lượng cho một điều quan trọng"
     },
     {
       "term": "desirable",
@@ -299,7 +363,9 @@
       "ipaUk": "/dɪˈzaɪərəbl/",
       "ipaUs": "/dɪˈzaɪərəbl/",
       "example": "A good education is a desirable goal for many people.",
-      "exampleTranslation": "Một nền giáo dục tốt là mục tiêu đáng mong muốn của nhiều người."
+      "exampleVi": "Một nền giáo dục tốt là mục tiêu đáng mong muốn của nhiều người.",
+      "definition": "worth having or wanting because it is good or useful",
+      "definitionVi": "đáng có hoặc đáng mong muốn vì nó tốt hoặc hữu ích"
     },
     {
       "term": "dignity",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈdɪɡnəti/",
       "ipaUs": "/ˈdɪɡnəti/",
       "example": "She accepted the criticism with dignity.",
-      "exampleTranslation": "Cô ấy đón nhận lời chỉ trích một cách đường hoàng."
+      "exampleVi": "Cô ấy đón nhận lời chỉ trích một cách đường hoàng.",
+      "definition": "a calm and serious manner that shows control and self-respect",
+      "definitionVi": "thái độ bình tĩnh và nghiêm túc thể hiện sự tự chủ và lòng tự trọng"
     },
     {
       "term": "dilemma",
@@ -317,7 +385,9 @@
       "ipaUk": "/dɪˈlemə/",
       "ipaUs": "/dɪˈlemə/",
       "example": "He faced a dilemma: tell the truth or protect his friend.",
-      "exampleTranslation": "Anh ấy đối mặt với tình thế tiến thoái lưỡng nan: nói sự thật hay bảo vệ bạn mình."
+      "exampleVi": "Anh ấy đối mặt với tình thế tiến thoái lưỡng nan: nói sự thật hay bảo vệ bạn mình.",
+      "definition": "a difficult situation where you have to choose between two or more things",
+      "definitionVi": "một tình huống khó khăn khi bạn phải lựa chọn giữa hai hoặc nhiều điều"
     },
     {
       "term": "disastrous",
@@ -326,7 +396,9 @@
       "ipaUk": "/dɪˈzɑːstrəs/",
       "ipaUs": "/dɪˈzæstrəs/",
       "example": "The war had disastrous effects on the economy.",
-      "exampleTranslation": "Chiến tranh có những ảnh hưởng thảm khốc đến nền kinh tế."
+      "exampleVi": "Chiến tranh có những ảnh hưởng thảm khốc đến nền kinh tế.",
+      "definition": "causing very serious harm, damage, or failure",
+      "definitionVi": "gây ra tổn hại, thiệt hại nghiêm trọng hoặc thất bại"
     },
     {
       "term": "distress",
@@ -335,7 +407,9 @@
       "ipaUk": "/dɪˈstres/",
       "ipaUs": "/dɪˈstres/",
       "example": "The news caused her great distress.",
-      "exampleTranslation": "Tin tức đó khiến cô ấy vô cùng đau khổ."
+      "exampleVi": "Tin tức đó khiến cô ấy vô cùng đau khổ.",
+      "definition": "a feeling of great sadness, pain, or worry",
+      "definitionVi": "cảm giác vô cùng buồn bã, đau khổ hoặc lo lắng"
     },
     {
       "term": "disturbing",
@@ -344,7 +418,9 @@
       "ipaUk": "/dɪˈstɜːbɪŋ/",
       "ipaUs": "/dɪˈstɜːrbɪŋ/",
       "example": "The documentary showed some disturbing images of war.",
-      "exampleTranslation": "Bộ phim tài liệu chiếu một số hình ảnh gây lo lắng về chiến tranh."
+      "exampleVi": "Bộ phim tài liệu chiếu một số hình ảnh gây lo lắng về chiến tranh.",
+      "definition": "making you feel worried, shocked, or upset",
+      "definitionVi": "làm cho bạn cảm thấy lo lắng, bàng hoàng hoặc buồn bã"
     },
     {
       "term": "dumb",
@@ -353,7 +429,9 @@
       "ipaUk": "/dʌm/",
       "ipaUs": "/dʌm/",
       "example": "That was a dumb mistake.",
-      "exampleTranslation": "Đó là một sai lầm ngớ ngẩn."
+      "exampleVi": "Đó là một sai lầm ngớ ngẩn.",
+      "definition": "silly or showing a lack of good sense",
+      "definitionVi": "ngớ ngẩn hoặc thể hiện sự thiếu suy nghĩ chín chắn"
     },
     {
       "term": "eager",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈiːɡə(r)/",
       "ipaUs": "/ˈiːɡər/",
       "example": "The children were eager to open their presents.",
-      "exampleTranslation": "Bọn trẻ háo hức mở quà."
+      "exampleVi": "Bọn trẻ háo hức mở quà.",
+      "definition": "very excited and wanting very much to do or have something",
+      "definitionVi": "rất hào hứng và rất muốn làm hoặc có được điều gì đó"
     },
     {
       "term": "ego",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈiːɡəʊ/",
       "ipaUs": "/ˈiːɡoʊ/",
       "example": "His ego was hurt when he lost the game.",
-      "exampleTranslation": "Cái tôi của anh ấy bị tổn thương khi thua trận."
+      "exampleVi": "Cái tôi của anh ấy bị tổn thương khi thua trận.",
+      "definition": "the opinion that you have of yourself and your own value",
+      "definitionVi": "cách bạn tự nhìn nhận bản thân và giá trị của chính mình"
     },
     {
       "term": "embarrassment",
@@ -380,7 +462,9 @@
       "ipaUk": "/ɪmˈbærəsmənt/",
       "ipaUs": "/ɪmˈbærəsmənt/",
       "example": "His face turned red with embarrassment.",
-      "exampleTranslation": "Mặt anh ấy đỏ lên vì xấu hổ."
+      "exampleVi": "Mặt anh ấy đỏ lên vì xấu hổ.",
+      "definition": "a feeling of being shy, awkward, or ashamed in front of others",
+      "definitionVi": "cảm giác ngượng ngùng, lúng túng hoặc xấu hổ trước mặt người khác"
     },
     {
       "term": "encouragement",
@@ -389,7 +473,9 @@
       "ipaUk": "/ɪnˈkʌrɪdʒmənt/",
       "ipaUs": "/ɪnˈkɜːrɪdʒmənt/",
       "example": "Her words of encouragement helped me succeed.",
-      "exampleTranslation": "Những lời khuyến khích của cô ấy đã giúp tôi thành công."
+      "exampleVi": "Những lời khuyến khích của cô ấy đã giúp tôi thành công.",
+      "definition": "words or actions that give someone hope, confidence, or support",
+      "definitionVi": "những lời nói hoặc hành động mang lại hy vọng, sự tự tin hoặc ủng hộ"
     },
     {
       "term": "encouraging",
@@ -398,7 +484,9 @@
       "ipaUk": "/ɪnˈkʌrɪdʒɪŋ/",
       "ipaUs": "/ɪnˈkɜːrɪdʒɪŋ/",
       "example": "The test results were encouraging.",
-      "exampleTranslation": "Kết quả kiểm tra thật đáng khích lệ."
+      "exampleVi": "Kết quả kiểm tra thật đáng khích lệ.",
+      "definition": "giving you hope that something will be good or successful",
+      "definitionVi": "mang lại cho bạn hy vọng rằng điều gì đó sẽ tốt đẹp hoặc thành công"
     },
     {
       "term": "endure",
@@ -407,7 +495,9 @@
       "ipaUk": "/ɪnˈdjʊə(r)/",
       "ipaUs": "/ɪnˈdʊr/",
       "example": "She had to endure a lot of pain after the surgery.",
-      "exampleTranslation": "Cô ấy phải chịu đựng rất nhiều đau đớn sau ca phẫu thuật."
+      "exampleVi": "Cô ấy phải chịu đựng rất nhiều đau đớn sau ca phẫu thuật.",
+      "definition": "to experience and deal with something difficult or painful without giving up",
+      "definitionVi": "trải qua và chịu đựng điều gì đó khó khăn hoặc đau đớn mà không từ bỏ"
     },
     {
       "term": "engaging",
@@ -416,7 +506,9 @@
       "ipaUk": "/ɪnˈɡeɪdʒɪŋ/",
       "ipaUs": "/ɪnˈɡeɪdʒɪŋ/",
       "example": "She told an engaging story that kept everyone interested.",
-      "exampleTranslation": "Cô ấy kể một câu chuyện lôi cuốn khiến mọi người đều thích thú."
+      "exampleVi": "Cô ấy kể một câu chuyện lôi cuốn khiến mọi người đều thích thú.",
+      "definition": "pleasant and holding your attention completely",
+      "definitionVi": "dễ chịu và thu hút trọn vẹn sự chú ý của bạn"
     },
     {
       "term": "enthusiast",
@@ -425,7 +517,9 @@
       "ipaUk": "/ɪnˈθjuːziæst/",
       "ipaUs": "/ɪnˈθuːziæst/",
       "example": "He is a car enthusiast and owns several vintage models.",
-      "exampleTranslation": "Anh ấy là một người đam mê xe hơi và sở hữu vài mẫu xe cổ."
+      "exampleVi": "Anh ấy là một người đam mê xe hơi và sở hữu vài mẫu xe cổ.",
+      "definition": "a person who is very interested in and excited about a particular subject",
+      "definitionVi": "người rất quan tâm và hào hứng với một chủ đề cụ thể"
     },
     {
       "term": "evoke",
@@ -434,7 +528,9 @@
       "ipaUk": "/ɪˈvəʊk/",
       "ipaUs": "/ɪˈvoʊk/",
       "example": "The old photograph evoked memories of her childhood.",
-      "exampleTranslation": "Bức ảnh cũ gợi lên những ký ức về tuổi thơ của cô ấy."
+      "exampleVi": "Bức ảnh cũ gợi lên những ký ức về tuổi thơ của cô ấy.",
+      "definition": "to bring a feeling, memory, or image into someone's mind",
+      "definitionVi": "gợi lên một cảm giác, ký ức hoặc hình ảnh trong tâm trí ai đó"
     },
     {
       "term": "favourable",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈfeɪvərəbl/",
       "ipaUs": "/ˈfeɪvərəbl/",
       "example": "The film received favourable reviews.",
-      "exampleTranslation": "Bộ phim nhận được những lời nhận xét tích cực."
+      "exampleVi": "Bộ phim nhận được những lời nhận xét tích cực.",
+      "definition": "showing that you like, support, or approve of something",
+      "definitionVi": "thể hiện rằng bạn thích, ủng hộ hoặc tán thành điều gì đó"
     },
     {
       "term": "fierce",
@@ -452,7 +550,9 @@
       "ipaUk": "/fɪəs/",
       "ipaUs": "/fɪrs/",
       "example": "The house was guarded by a fierce dog.",
-      "exampleTranslation": "Ngôi nhà được canh giữ bởi một con chó dữ."
+      "exampleVi": "Ngôi nhà được canh giữ bởi một con chó dữ.",
+      "definition": "angry, wild, and ready to attack",
+      "definitionVi": "giận dữ, hung dữ và sẵn sàng tấn công"
     },
     {
       "term": "frankly",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈfræŋkli/",
       "ipaUs": "/ˈfræŋkli/",
       "example": "Frankly, I don't think this plan will work.",
-      "exampleTranslation": "Thẳng thắn mà nói, tôi không nghĩ kế hoạch này sẽ hiệu quả."
+      "exampleVi": "Thẳng thắn mà nói, tôi không nghĩ kế hoạch này sẽ hiệu quả.",
+      "definition": "in an honest and direct way, even if it might upset someone",
+      "definitionVi": "một cách trung thực và thẳng thắn, ngay cả khi điều đó có thể làm ai khó chịu"
     },
     {
       "term": "frustrated",
@@ -470,7 +572,9 @@
       "ipaUk": "/frʌˈstreɪtɪd/",
       "ipaUs": "/ˈfrʌstreɪtɪd/",
       "example": "He felt frustrated when he couldn't solve the problem.",
-      "exampleTranslation": "Anh ấy cảm thấy bực bội khi không thể giải quyết vấn đề."
+      "exampleVi": "Anh ấy cảm thấy bực bội khi không thể giải quyết vấn đề.",
+      "definition": "feeling annoyed or upset because you cannot achieve what you want",
+      "definitionVi": "cảm thấy bực bội hoặc thất vọng vì không thể đạt được điều mình muốn"
     },
     {
       "term": "frustrating",
@@ -479,7 +583,9 @@
       "ipaUk": "/frʌˈstreɪtɪŋ/",
       "ipaUs": "/ˈfrʌstreɪtɪŋ/",
       "example": "The slow internet connection is frustrating.",
-      "exampleTranslation": "Kết nối internet chậm thật gây bực bội."
+      "exampleVi": "Kết nối internet chậm thật gây bực bội.",
+      "definition": "making you feel annoyed or impatient because you cannot achieve something",
+      "definitionVi": "khiến bạn thấy khó chịu hoặc mất kiên nhẫn vì không thể hoàn thành việc gì"
     },
     {
       "term": "frustration",
@@ -488,7 +594,9 @@
       "ipaUk": "/frʌˈstreɪʃn/",
       "ipaUs": "/frʌˈstreɪʃn/",
       "example": "She expressed her frustration with the long wait.",
-      "exampleTranslation": "Cô ấy bày tỏ sự bực bội với việc chờ đợi lâu."
+      "exampleVi": "Cô ấy bày tỏ sự bực bội với việc chờ đợi lâu.",
+      "definition": "the feeling of being annoyed or angry because of an inability to change a situation",
+      "definitionVi": "cảm giác khó chịu hoặc tức giận vì không thể thay đổi một tình huống"
     },
     {
       "term": "grief",
@@ -497,7 +605,9 @@
       "ipaUk": "/ɡriːf/",
       "ipaUs": "/ɡriːf/",
       "example": "She was overcome with grief after the accident.",
-      "exampleTranslation": "Cô ấy bị choáng ngợp bởi nỗi đau buồn sau vụ tai nạn."
+      "exampleVi": "Cô ấy bị choáng ngợp bởi nỗi đau buồn sau vụ tai nạn.",
+      "definition": "deep sadness, especially caused by the death of someone you love",
+      "definitionVi": "nỗi buồn sâu sắc, đặc biệt do sự qua đời của một người bạn yêu thương"
     },
     {
       "term": "grin",
@@ -506,7 +616,9 @@
       "ipaUk": "/ɡrɪn/",
       "ipaUs": "/ɡrɪn/",
       "example": "She grinned at me when she saw the surprise.",
-      "exampleTranslation": "Cô ấy cười toe toét với tôi khi thấy điều bất ngờ."
+      "exampleVi": "Cô ấy cười toe toét với tôi khi thấy điều bất ngờ.",
+      "definition": "to smile widely",
+      "definitionVi": "cười một nụ cười rộng mở"
     },
     {
       "term": "guilt",
@@ -515,7 +627,9 @@
       "ipaUk": "/ɡɪlt/",
       "ipaUs": "/ɡɪlt/",
       "example": "He felt a deep sense of guilt after lying to his friend.",
-      "exampleTranslation": "Anh ấy cảm thấy tội lỗi sâu sắc sau khi nói dối bạn mình."
+      "exampleVi": "Anh ấy cảm thấy tội lỗi sâu sắc sau khi nói dối bạn mình.",
+      "definition": "an unhappy feeling that you have done something wrong or bad",
+      "definitionVi": "cảm giác khó chịu khi nhận ra mình đã làm điều gì đó sai trái hoặc tồi tệ"
     },
     {
       "term": "hatred",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈheɪtrɪd/",
       "ipaUs": "/ˈheɪtrɪd/",
       "example": "Her eyes were full of hatred.",
-      "exampleTranslation": "Đôi mắt cô ấy đầy sự căm thù."
+      "exampleVi": "Đôi mắt cô ấy đầy sự căm thù.",
+      "definition": "a very strong feeling of not liking someone or something at all",
+      "definitionVi": "cảm xúc vô cùng mạnh mẽ về việc cực kỳ ghét ai đó hoặc điều gì đó"
     },
     {
       "term": "haunt",
@@ -533,7 +649,9 @@
       "ipaUk": "/hɔːnt/",
       "ipaUs": "/hɔːnt/",
       "example": "People say a ghost haunts this old house.",
-      "exampleTranslation": "Người ta nói rằng một con ma ám ảnh ngôi nhà cổ này."
+      "exampleVi": "Người ta nói rằng một con ma ám ảnh ngôi nhà cổ này.",
+      "definition": "to appear in a place repeatedly as a ghost",
+      "definitionVi": "xuất hiện ở một nơi nào đó nhiều lần dưới dạng một hồn ma"
     },
     {
       "term": "hopeful",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈhəʊpfl/",
       "ipaUs": "/ˈhoʊpfl/",
       "example": "She is hopeful about the future.",
-      "exampleTranslation": "Cô ấy đầy hy vọng về tương lai."
+      "exampleVi": "Cô ấy đầy hy vọng về tương lai.",
+      "definition": "believing that good things will happen in the future",
+      "definitionVi": "tin tưởng rằng những điều tốt đẹp sẽ xảy ra trong tương lai"
     },
     {
       "term": "hostile",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˈhɒstaɪl/",
       "ipaUs": "/ˈhɑːstl/",
       "example": "The hostile crowd shouted insults at the speaker.",
-      "exampleTranslation": "Đám đông thù địch la hét lăng mạ diễn giả."
+      "exampleVi": "Đám đông thù địch la hét lăng mạ diễn giả.",
+      "definition": "unfriendly and ready to argue or fight",
+      "definitionVi": "không thân thiện và sẵn sàng tranh cãi hoặc xung đột"
     },
     {
       "term": "hostility",
@@ -560,7 +682,9 @@
       "ipaUk": "/hɒˈstɪləti/",
       "ipaUs": "/hɑːˈstɪləti/",
       "example": "There was open hostility between the two groups.",
-      "exampleTranslation": "Có sự thù địch công khai giữa hai nhóm."
+      "exampleVi": "Có sự thù địch công khai giữa hai nhóm.",
+      "definition": "unfriendly feelings or behaviour towards someone",
+      "definitionVi": "cảm xúc hoặc hành vi không thân thiện đối với ai đó"
     },
     {
       "term": "humble",
@@ -569,7 +693,9 @@
       "ipaUk": "/ˈhʌmbl/",
       "ipaUs": "/ˈhʌmbl/",
       "example": "He remained humble despite his success.",
-      "exampleTranslation": "Anh ấy vẫn khiêm tốn dù thành công."
+      "exampleVi": "Anh ấy vẫn khiêm tốn dù thành công.",
+      "definition": "not proud and not thinking that you are better than other people",
+      "definitionVi": "không kiêu ngạo và không nghĩ rằng mình giỏi hơn người khác"
     },
     {
       "term": "idiot",
@@ -578,7 +704,9 @@
       "ipaUk": "/ˈɪdiət/",
       "ipaUs": "/ˈɪdiət/",
       "example": "He felt like an idiot after making that mistake.",
-      "exampleTranslation": "Anh ấy cảm thấy mình ngu ngốc sau khi phạm sai lầm đó."
+      "exampleVi": "Anh ấy cảm thấy mình ngu ngốc sau khi phạm sai lầm đó.",
+      "definition": "a very stupid person",
+      "definitionVi": "một người rất ngu ngốc"
     },
     {
       "term": "ignorance",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈɪɡnərəns/",
       "ipaUs": "/ˈɪɡnərəns/",
       "example": "His ignorance of the law was no excuse.",
-      "exampleTranslation": "Sự thiếu hiểu biết về luật pháp của anh ta không phải là lý do bào chữa."
+      "exampleVi": "Sự thiếu hiểu biết về luật pháp của anh ta không phải là lý do bào chữa.",
+      "definition": "a lack of knowledge or information about something",
+      "definitionVi": "sự thiếu hiểu biết hoặc thiếu thông tin về điều gì đó"
     },
     {
       "term": "inclined",
@@ -596,7 +726,9 @@
       "ipaUk": "/ɪnˈklaɪnd/",
       "ipaUs": "/ɪnˈklaɪnd/",
       "example": "I'm inclined to agree with you.",
-      "exampleTranslation": "Tôi có ý muốn đồng ý với bạn."
+      "exampleVi": "Tôi có ý muốn đồng ý với bạn.",
+      "definition": "likely to think, feel, or act in a certain way",
+      "definitionVi": "có xu hướng nghĩ, cảm nhận hoặc hành động theo một cách nhất định"
     },
     {
       "term": "indulge",
@@ -605,7 +737,9 @@
       "ipaUk": "/ɪnˈdʌldʒ/",
       "ipaUs": "/ɪnˈdʌldʒ/",
       "example": "She decided to indulge in a piece of chocolate cake after a long day.",
-      "exampleTranslation": "Cô ấy quyết định nuông chiều bản thân bằng một miếng bánh sô cô la sau một ngày dài."
+      "exampleVi": "Cô ấy quyết định nuông chiều bản thân bằng một miếng bánh sô cô la sau một ngày dài.",
+      "definition": "to allow yourself to have or do something that you enjoy",
+      "definitionVi": "cho phép bản thân tận hưởng hoặc làm điều gì đó mà bạn thích"
     },
     {
       "term": "infamous",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈɪnfəməs/",
       "ipaUs": "/ˈɪnfəməs/",
       "example": "The city is infamous for its high crime rate.",
-      "exampleTranslation": "Thành phố này khét tiếng vì tỷ lệ tội phạm cao."
+      "exampleVi": "Thành phố này khét tiếng vì tỷ lệ tội phạm cao.",
+      "definition": "well known for something bad or evil",
+      "definitionVi": "nổi tiếng vì điều gì đó tồi tệ hoặc xấu xa"
     },
     {
       "term": "inspiration",
@@ -623,7 +759,9 @@
       "ipaUk": "/ˌɪnspəˈreɪʃn/",
       "ipaUs": "/ˌɪnspəˈreɪʃn/",
       "example": "She found inspiration in nature.",
-      "exampleTranslation": "Cô ấy tìm thấy cảm hứng từ thiên nhiên."
+      "exampleVi": "Cô ấy tìm thấy cảm hứng từ thiên nhiên.",
+      "definition": "a feeling, person, or thing that gives you new and creative ideas",
+      "definitionVi": "cảm giác, con người hoặc sự vật mang lại cho bạn những ý tưởng mới mẻ và sáng tạo"
     },
     {
       "term": "instinct",
@@ -632,7 +770,9 @@
       "ipaUk": "/ˈɪnstɪŋkt/",
       "ipaUs": "/ˈɪnstɪŋkt/",
       "example": "Birds build nests by instinct.",
-      "exampleTranslation": "Chim xây tổ theo bản năng."
+      "exampleVi": "Chim xây tổ theo bản năng.",
+      "definition": "a natural ability or feeling that makes people or animals act in a certain way without thinking",
+      "definitionVi": "khả năng hoặc cảm xúc tự nhiên khiến người hay vật hành động theo cách nhất định mà không cần suy nghĩ"
     },
     {
       "term": "insult",
@@ -641,7 +781,9 @@
       "ipaUk": "/ˈɪnsʌlt/",
       "ipaUs": "/ˈɪnsʌlt/",
       "example": "His remarks were an insult to all women.",
-      "exampleTranslation": "Những lời nhận xét của anh ta là một sự xúc phạm đối với tất cả phụ nữ."
+      "exampleVi": "Những lời nhận xét của anh ta là một sự xúc phạm đối với tất cả phụ nữ.",
+      "definition": "a rude remark or action that offends someone",
+      "definitionVi": "lời nói hoặc hành động thô lỗ xúc phạm ai đó"
     },
     {
       "term": "intent",
@@ -650,7 +792,9 @@
       "ipaUk": "/ɪnˈtent/",
       "ipaUs": "/ɪnˈtent/",
       "example": "His intent was to help, but he only made things worse.",
-      "exampleTranslation": "Ý định của anh ấy là giúp đỡ, nhưng anh ấy chỉ làm mọi thứ tồi tệ hơn."
+      "exampleVi": "Ý định của anh ấy là giúp đỡ, nhưng anh ấy chỉ làm mọi thứ tồi tệ hơn.",
+      "definition": "what you plan or hope to achieve",
+      "definitionVi": "điều bạn dự định hoặc hy vọng đạt được"
     },
     {
       "term": "intriguing",
@@ -659,7 +803,9 @@
       "ipaUk": "/ɪnˈtriːɡɪŋ/",
       "ipaUs": "/ɪnˈtriːɡɪŋ/",
       "example": "The film had an intriguing plot.",
-      "exampleTranslation": "Bộ phim có một cốt truyện hấp dẫn."
+      "exampleVi": "Bộ phim có một cốt truyện hấp dẫn.",
+      "definition": "very interesting because of being unusual or mysterious",
+      "definitionVi": "rất thú vị vì khác thường hoặc bí ẩn"
     },
     {
       "term": "ironic",
@@ -668,7 +814,9 @@
       "ipaUk": "/aɪˈrɒnɪk/",
       "ipaUs": "/aɪˈrɑːnɪk/",
       "example": "His ironic comment made everyone laugh.",
-      "exampleTranslation": "Lời nhận xét mỉa mai của anh ấy khiến mọi người bật cười."
+      "exampleVi": "Lời nhận xét mỉa mai của anh ấy khiến mọi người bật cười.",
+      "definition": "showing that you really mean the opposite of what you say",
+      "definitionVi": "thể hiện rằng bạn thực sự muốn nói điều trái ngược với lời nói"
     },
     {
       "term": "ironically",
@@ -677,7 +825,9 @@
       "ipaUk": "/aɪˈrɒnɪkli/",
       "ipaUs": "/aɪˈrɑːnɪkli/",
       "example": "'Oh, great,' he said ironically, when it started to rain.",
-      "exampleTranslation": "'Ôi, tuyệt thật,' anh ta mỉa mai khi trời bắt đầu mưa."
+      "exampleVi": "'Ôi, tuyệt thật,' anh ta mỉa mai khi trời bắt đầu mưa.",
+      "definition": "in a way that shows you mean the opposite of what you are saying",
+      "definitionVi": "theo cách cho thấy bạn có ý ngược lại với những gì đang nói"
     },
     {
       "term": "irony",
@@ -686,7 +836,9 @@
       "ipaUk": "/ˈaɪrəni/",
       "ipaUs": "/ˈaɪrəni/",
       "example": "The irony of the situation made everyone laugh.",
-      "exampleTranslation": "Sự trớ trêu của tình huống khiến mọi người bật cười."
+      "exampleVi": "Sự trớ trêu của tình huống khiến mọi người bật cười.",
+      "definition": "a situation that is strange or funny because things happen in a way opposite to what is expected",
+      "definitionVi": "tình huống kỳ lạ hoặc buồn cười vì mọi việc diễn ra trái ngược với dự kiến"
     },
     {
       "term": "loyalty",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈlɔɪəlti/",
       "ipaUs": "/ˈlɔɪəlti/",
       "example": "His loyalty to the company was rewarded with a promotion.",
-      "exampleTranslation": "Lòng trung thành của anh ấy với công ty đã được đền đáp bằng một sự thăng chức."
+      "exampleVi": "Lòng trung thành của anh ấy với công ty đã được đền đáp bằng một sự thăng chức.",
+      "definition": "the quality of remaining faithful and supportive to a person, group, or belief",
+      "definitionVi": "phẩm chất luôn trung thành và ủng hộ một người, tổ chức hoặc niềm tin"
     },
     {
       "term": "manipulation",
@@ -704,7 +858,9 @@
       "ipaUk": "/məˌnɪpjuˈleɪʃn/",
       "ipaUs": "/məˌnɪpjuˈleɪʃn/",
       "example": "The manipulation of data can lead to false conclusions.",
-      "exampleTranslation": "Việc thao túng dữ liệu có thể dẫn đến những kết luận sai lầm."
+      "exampleVi": "Việc thao túng dữ liệu có thể dẫn đến những kết luận sai lầm.",
+      "definition": "the act of controlling or influencing someone or something cleverly or unfairly",
+      "definitionVi": "hành động kiểm soát hoặc gây ảnh hưởng khéo léo hay không công bằng lên ai đó hoặc điều gì"
     },
     {
       "term": "mercy",
@@ -713,7 +869,9 @@
       "ipaUk": "/ˈmɜːsi/",
       "ipaUs": "/ˈmɜːrsi/",
       "example": "The judge showed mercy to the young offender.",
-      "exampleTranslation": "Vị thẩm phán đã tỏ lòng thương xót với tội phạm trẻ tuổi."
+      "exampleVi": "Vị thẩm phán đã tỏ lòng thương xót với tội phạm trẻ tuổi.",
+      "definition": "kindness or forgiveness shown to someone whom you have the power to punish",
+      "definitionVi": "lòng tốt hoặc sự tha thứ dành cho người mà bạn có quyền trừng phạt"
     },
     {
       "term": "misery",
@@ -722,7 +880,9 @@
       "ipaUk": "/ˈmɪzəri/",
       "ipaUs": "/ˈmɪzəri/",
       "example": "The war brought misery to millions of people.",
-      "exampleTranslation": "Chiến tranh đã mang đến nỗi khổ cho hàng triệu người."
+      "exampleVi": "Chiến tranh đã mang đến nỗi khổ cho hàng triệu người.",
+      "definition": "a state of great unhappiness, suffering, or poverty",
+      "definitionVi": "tình trạng vô cùng bất hạnh, đau khổ hoặc nghèo khó"
     },
     {
       "term": "noble",
@@ -731,7 +891,9 @@
       "ipaUk": "/ˈnəʊbl/",
       "ipaUs": "/ˈnoʊbl/",
       "example": "He died for a noble cause.",
-      "exampleTranslation": "Ông ấy đã hy sinh vì một mục đích cao cả."
+      "exampleVi": "Ông ấy đã hy sinh vì một mục đích cao cả.",
+      "definition": "having or showing high moral qualities and ideals",
+      "definitionVi": "có hoặc thể hiện phẩm chất đạo đức và lý tưởng cao đẹp"
     },
     {
       "term": "objection",
@@ -740,7 +902,9 @@
       "ipaUk": "/əbˈdʒekʃn/",
       "ipaUs": "/əbˈdʒekʃn/",
       "example": "He raised an objection to the plan.",
-      "exampleTranslation": "Anh ấy đưa ra sự phản đối với kế hoạch."
+      "exampleVi": "Anh ấy đưa ra sự phản đối với kế hoạch.",
+      "definition": "a statement or feeling of disagreement or disapproval",
+      "definitionVi": "lời nói hoặc cảm giác không đồng ý hay phản bác"
     },
     {
       "term": "obsess",
@@ -749,7 +913,9 @@
       "ipaUk": "/əbˈses/",
       "ipaUs": "/əbˈses/",
       "example": "He obsesses over every detail of his work.",
-      "exampleTranslation": "Anh ấy ám ảnh về từng chi tiết công việc của mình."
+      "exampleVi": "Anh ấy ám ảnh về từng chi tiết công việc của mình.",
+      "definition": "to think about someone or something all the time in a way that is not normal",
+      "definitionVi": "liên tục nghĩ về ai đó hoặc điều gì một cách bất thường"
     },
     {
       "term": "obsession",
@@ -758,7 +924,9 @@
       "ipaUk": "/əbˈseʃn/",
       "ipaUs": "/əbˈseʃn/",
       "example": "Her obsession with cleanliness is well-known.",
-      "exampleTranslation": "Nỗi ám ảnh về sự sạch sẽ của cô ấy thì ai cũng biết."
+      "exampleVi": "Nỗi ám ảnh về sự sạch sẽ của cô ấy thì ai cũng biết.",
+      "definition": "a person or thing that you think about all the time and cannot stop",
+      "definitionVi": "người hoặc việc mà bạn không ngừng suy nghĩ đến và không thể dứt ra"
     },
     {
       "term": "optimism",
@@ -767,7 +935,9 @@
       "ipaUk": "/ˈɒptɪmɪzəm/",
       "ipaUs": "/ˈɑːptɪmɪzəm/",
       "example": "Her optimism helped her overcome difficulties.",
-      "exampleTranslation": "Sự lạc quan giúp cô ấy vượt qua khó khăn."
+      "exampleVi": "Sự lạc quan giúp cô ấy vượt qua khó khăn.",
+      "definition": "a feeling or belief that good things will happen in the future",
+      "definitionVi": "cảm giác hoặc niềm tin rằng những điều tốt đẹp sẽ xảy ra trong tương lai"
     },
     {
       "term": "orientation",
@@ -776,7 +946,9 @@
       "ipaUk": "/ˌɔːriənˈteɪʃn/",
       "ipaUs": "/ˌɔːriənˈteɪʃn/",
       "example": "The group has a strong left-wing political orientation.",
-      "exampleTranslation": "Nhóm này có khuynh hướng chính trị cánh tả rõ rệt."
+      "exampleVi": "Nhóm này có khuynh hướng chính trị cánh tả rõ rệt.",
+      "definition": "a person's basic beliefs, interests, or aims",
+      "definitionVi": "niềm tin, sở thích hoặc mục tiêu cơ bản của một người"
     },
     {
       "term": "outlook",
@@ -785,7 +957,9 @@
       "ipaUk": "/ˈaʊtlʊk/",
       "ipaUs": "/ˈaʊtlʊk/",
       "example": "He has a positive outlook on life.",
-      "exampleTranslation": "Anh ấy có quan điểm tích cực về cuộc sống."
+      "exampleVi": "Anh ấy có quan điểm tích cực về cuộc sống.",
+      "definition": "a person's general attitude toward life and the world",
+      "definitionVi": "thái độ chung của một người đối với cuộc sống và thế giới"
     },
     {
       "term": "outrage",
@@ -794,7 +968,9 @@
       "ipaUk": "/ˈaʊtreɪdʒ/",
       "ipaUs": "/ˈaʊtreɪdʒ/",
       "example": "The decision caused public outrage.",
-      "exampleTranslation": "Quyết định đó đã gây ra sự phẫn nộ trong công chúng."
+      "exampleVi": "Quyết định đó đã gây ra sự phẫn nộ trong công chúng.",
+      "definition": "a strong feeling of shock and anger",
+      "definitionVi": "cảm giác bàng hoàng và tức giận tột độ"
     },
     {
       "term": "overwhelm",
@@ -803,7 +979,9 @@
       "ipaUk": "/ˌəʊvəˈwelm/",
       "ipaUs": "/ˌoʊvərˈwelm/",
       "example": "She was overwhelmed by the support she received.",
-      "exampleTranslation": "Cô ấy bị choáng ngợp bởi sự ủng hộ nhận được."
+      "exampleVi": "Cô ấy bị choáng ngợp bởi sự ủng hộ nhận được.",
+      "definition": "to cause someone to feel such strong emotion that they cannot think clearly",
+      "definitionVi": "khiến ai đó cảm thấy xúc động mạnh đến mức không thể suy nghĩ rõ ràng"
     },
     {
       "term": "overwhelming",
@@ -812,7 +990,9 @@
       "ipaUk": "/ˌəʊvəˈwelmɪŋ/",
       "ipaUs": "/ˌoʊvərˈwelmɪŋ/",
       "example": "The evidence against him was overwhelming.",
-      "exampleTranslation": "Bằng chứng chống lại anh ta là áp đảo."
+      "exampleVi": "Bằng chứng chống lại anh ta là áp đảo.",
+      "definition": "very great in amount or strength, so that it is difficult to resist",
+      "definitionVi": "rất lớn về số lượng hoặc cường độ, đến mức khó có thể cưỡng lại"
     },
     {
       "term": "persistent",
@@ -821,7 +1001,9 @@
       "ipaUk": "/pəˈsɪstənt/",
       "ipaUs": "/pərˈsɪstənt/",
       "example": "She is a persistent student who never gives up.",
-      "exampleTranslation": "Cô ấy là một học sinh kiên trì, không bao giờ bỏ cuộc."
+      "exampleVi": "Cô ấy là một học sinh kiên trì, không bao giờ bỏ cuộc.",
+      "definition": "continuing to do something despite difficulties or opposition",
+      "definitionVi": "tiếp tục làm điều gì đó bất chấp khó khăn hay phản đối"
     },
     {
       "term": "provoke",
@@ -830,7 +1012,9 @@
       "ipaUk": "/prəˈvəʊk/",
       "ipaUs": "/prəˈvoʊk/",
       "example": "The decision provoked a storm of protest.",
-      "exampleTranslation": "Quyết định đó đã gây ra một làn sóng phản đối."
+      "exampleVi": "Quyết định đó đã gây ra một làn sóng phản đối.",
+      "definition": "to cause a particular reaction or feeling, especially anger",
+      "definitionVi": "gây ra một phản ứng hoặc cảm xúc cụ thể, đặc biệt là tức giận"
     },
     {
       "term": "rage",
@@ -839,7 +1023,9 @@
       "ipaUk": "/reɪdʒ/",
       "ipaUs": "/reɪdʒ/",
       "example": "He flew into a rage when he heard the news.",
-      "exampleTranslation": "Anh ấy nổi cơn thịnh nộ khi nghe tin."
+      "exampleVi": "Anh ấy nổi cơn thịnh nộ khi nghe tin.",
+      "definition": "a feeling of intense, violent anger",
+      "definitionVi": "cảm giác giận dữ dữ dội, tột cùng"
     },
     {
       "term": "realisation",
@@ -848,7 +1034,9 @@
       "ipaUk": "/ˌriːəlaɪˈzeɪʃn/",
       "ipaUs": "/ˌriːələˈzeɪʃn/",
       "example": "The realisation that he was wrong came too late.",
-      "exampleTranslation": "Sự nhận ra rằng anh ấy đã sai đến quá muộn."
+      "exampleVi": "Sự nhận ra rằng anh ấy đã sai đến quá muộn.",
+      "definition": "the moment you become aware of something or understand it clearly",
+      "definitionVi": "thời điểm bạn nhận thức được điều gì hoặc hiểu rõ nó"
     },
     {
       "term": "reassure",
@@ -857,7 +1045,9 @@
       "ipaUk": "/ˌriːəˈʃʊə(r)/",
       "ipaUs": "/ˌriːəˈʃʊr/",
       "example": "The doctor reassured her that the test was negative.",
-      "exampleTranslation": "Bác sĩ trấn an cô ấy rằng xét nghiệm âm tính."
+      "exampleVi": "Bác sĩ trấn an cô ấy rằng xét nghiệm âm tính.",
+      "definition": "to say or do something to remove someone's fears or doubts",
+      "definitionVi": "nói hoặc làm điều gì để xóa tan nỗi sợ hãi hoặc nghi ngờ của ai đó"
     },
     {
       "term": "rejection",
@@ -866,7 +1056,9 @@
       "ipaUk": "/rɪˈdʒekʃn/",
       "ipaUs": "/rɪˈdʒekʃn/",
       "example": "Her rejection of the job offer surprised everyone.",
-      "exampleTranslation": "Việc cô ấy từ chối lời mời làm việc khiến mọi người ngạc nhiên."
+      "exampleVi": "Việc cô ấy từ chối lời mời làm việc khiến mọi người ngạc nhiên.",
+      "definition": "the act of refusing to accept, use, or agree to something",
+      "definitionVi": "hành động từ chối chấp nhận, sử dụng hoặc đồng ý điều gì"
     },
     {
       "term": "reluctant",
@@ -875,7 +1067,9 @@
       "ipaUk": "/rɪˈlʌktənt/",
       "ipaUs": "/rɪˈlʌktənt/",
       "example": "She was reluctant to leave her hometown.",
-      "exampleTranslation": "Cô ấy miễn cưỡng rời khỏi quê hương."
+      "exampleVi": "Cô ấy miễn cưỡng rời khỏi quê hương.",
+      "definition": "not wanting to do something and perhaps slow to do it",
+      "definitionVi": "không muốn làm điều gì và có thể chần chừ khi thực hiện"
     },
     {
       "term": "revenge",
@@ -884,7 +1078,9 @@
       "ipaUk": "/rɪˈvendʒ/",
       "ipaUs": "/rɪˈvendʒ/",
       "example": "He sought revenge for the insult.",
-      "exampleTranslation": "Anh ta tìm cách trả thù cho sự xúc phạm."
+      "exampleVi": "Anh ta tìm cách trả thù cho sự xúc phạm.",
+      "definition": "something you do to hurt or punish someone who has hurt you",
+      "definitionVi": "hành động bạn làm để làm tổn thương hoặc trừng phạt kẻ đã hại mình"
     },
     {
       "term": "sceptical",
@@ -893,7 +1089,9 @@
       "ipaUk": "/ˈskeptɪkl/",
       "ipaUs": "/ˈskeptɪkl/",
       "example": "Many experts remain sceptical about the new treatment.",
-      "exampleTranslation": "Nhiều chuyên gia vẫn hoài nghi về phương pháp điều trị mới."
+      "exampleVi": "Nhiều chuyên gia vẫn hoài nghi về phương pháp điều trị mới.",
+      "definition": "doubting that something is true or useful",
+      "definitionVi": "nghi ngờ rằng điều gì đó là đúng hoặc hữu ích"
     },
     {
       "term": "sensitivity",
@@ -902,7 +1100,9 @@
       "ipaUk": "/ˌsensəˈtɪvəti/",
       "ipaUs": "/ˌsensəˈtɪvəti/",
       "example": "She showed great sensitivity to the feelings of others.",
-      "exampleTranslation": "Cô ấy rất tinh tế trước cảm xúc của người khác."
+      "exampleVi": "Cô ấy rất tinh tế trước cảm xúc của người khác.",
+      "definition": "the ability to understand other people's feelings and needs",
+      "definitionVi": "khả năng thấu hiểu cảm xúc và nhu cầu của người khác"
     },
     {
       "term": "sentiment",
@@ -911,7 +1111,9 @@
       "ipaUk": "/ˈsentɪmənt/",
       "ipaUs": "/ˈsentɪmənt/",
       "example": "Public sentiment is against the new law.",
-      "exampleTranslation": "Dư luận công chúng phản đối luật mới."
+      "exampleVi": "Dư luận công chúng phản đối luật mới.",
+      "definition": "a general attitude, opinion, or feeling about something",
+      "definitionVi": "thái độ, ý kiến hoặc cảm xúc chung về một điều gì đó"
     },
     {
       "term": "sigh",
@@ -920,7 +1122,9 @@
       "ipaUk": "/saɪ/",
       "ipaUs": "/saɪ/",
       "example": "She sighed with relief when she heard the news.",
-      "exampleTranslation": "Cô ấy thở phào nhẹ nhõm khi nghe tin."
+      "exampleVi": "Cô ấy thở phào nhẹ nhõm khi nghe tin.",
+      "definition": "to take a deep breath out that can be heard, showing tiredness, sadness, or relief",
+      "definitionVi": "thở ra một hơi dài thành tiếng, thể hiện sự mệt mỏi, buồn bã hoặc nhẹ nhõm"
     },
     {
       "term": "stun",
@@ -929,7 +1133,9 @@
       "ipaUk": "/stʌn/",
       "ipaUs": "/stʌn/",
       "example": "The blow on the head stunned him for a moment.",
-      "exampleTranslation": "Cú đánh vào đầu làm anh ta choáng váng trong giây lát."
+      "exampleVi": "Cú đánh vào đầu làm anh ta choáng váng trong giây lát.",
+      "definition": "to make someone unable to think clearly or react for a short time",
+      "definitionVi": "làm cho ai đó tạm thời không thể suy nghĩ thấu đáo hay phản ứng"
     },
     {
       "term": "supportive",
@@ -938,7 +1144,9 @@
       "ipaUk": "/səˈpɔːtɪv/",
       "ipaUs": "/səˈpɔːrtɪv/",
       "example": "My family is very supportive of my studies.",
-      "exampleTranslation": "Gia đình tôi rất ủng hộ việc học của tôi."
+      "exampleVi": "Gia đình tôi rất ủng hộ việc học của tôi.",
+      "definition": "giving help, encouragement, or sympathy to someone",
+      "definitionVi": "giúp đỡ, khích lệ hoặc thông cảm với ai đó"
     },
     {
       "term": "surge",
@@ -947,7 +1155,9 @@
       "ipaUk": "/sɜːdʒ/",
       "ipaUs": "/sɜːrdʒ/",
       "example": "She felt a surge of anger.",
-      "exampleTranslation": "Cô ấy cảm thấy cơn giận dâng trào."
+      "exampleVi": "Cô ấy cảm thấy cơn giận dâng trào.",
+      "definition": "a sudden, strong increase in a feeling",
+      "definitionVi": "sự gia tăng đột ngột và mạnh mẽ của một cảm xúc"
     },
     {
       "term": "suspicion",
@@ -956,7 +1166,9 @@
       "ipaUk": "/səˈspɪʃn/",
       "ipaUs": "/səˈspɪʃn/",
       "example": "He was arrested on suspicion of theft.",
-      "exampleTranslation": "Anh ta bị bắt vì nghi ngờ trộm cắp."
+      "exampleVi": "Anh ta bị bắt vì nghi ngờ trộm cắp.",
+      "definition": "a feeling that somebody may have done something wrong or dishonest",
+      "definitionVi": "cảm giác rằng ai đó có thể đã làm điều gì sai trái hoặc gian dối"
     },
     {
       "term": "suspicious",
@@ -965,7 +1177,9 @@
       "ipaUk": "/səˈspɪʃəs/",
       "ipaUs": "/səˈspɪʃəs/",
       "example": "The police became suspicious of his behaviour.",
-      "exampleTranslation": "Cảnh sát bắt đầu nghi ngờ hành vi của anh ta."
+      "exampleVi": "Cảnh sát bắt đầu nghi ngờ hành vi của anh ta.",
+      "definition": "feeling that someone has done something wrong, dishonest, or illegal",
+      "definitionVi": "cảm thấy ai đó đã làm điều gì sai trái, không trung thực hoặc bất hợp pháp"
     },
     {
       "term": "tempt",
@@ -974,7 +1188,9 @@
       "ipaUk": "/tempt/",
       "ipaUs": "/tempt/",
       "example": "The smell of fresh bread tempted him to enter the bakery.",
-      "exampleTranslation": "Mùi bánh mì mới nướng cám dỗ anh ấy bước vào tiệm bánh."
+      "exampleVi": "Mùi bánh mì mới nướng cám dỗ anh ấy bước vào tiệm bánh.",
+      "definition": "to make someone want to have or do something, especially something wrong or unwise",
+      "definitionVi": "khiến ai đó muốn có hoặc làm điều gì đó, đặc biệt là điều sai trái hoặc không khôn ngoan"
     },
     {
       "term": "tender",
@@ -983,7 +1199,9 @@
       "ipaUk": "/ˈtendə(r)/",
       "ipaUs": "/ˈtendər/",
       "example": "He gave her a tender kiss.",
-      "exampleTranslation": "Anh ấy trao cô một nụ hôn dịu dàng."
+      "exampleVi": "Anh ấy trao cô một nụ hôn dịu dàng.",
+      "definition": "showing gentle love, care, or kindness",
+      "definitionVi": "thể hiện tình yêu thương dịu dàng, sự chăm sóc hoặc lòng tốt"
     },
     {
       "term": "terrific",
@@ -992,7 +1210,9 @@
       "ipaUk": "/təˈrɪfɪk/",
       "ipaUs": "/təˈrɪfɪk/",
       "example": "We had a terrific time at the party.",
-      "exampleTranslation": "Chúng tôi đã có một khoảng thời gian tuyệt vời tại bữa tiệc."
+      "exampleVi": "Chúng tôi đã có một khoảng thời gian tuyệt vời tại bữa tiệc.",
+      "definition": "extremely good, exciting, or enjoyable",
+      "definitionVi": "cực kỳ tốt, thú vị hoặc thú vị"
     },
     {
       "term": "thankfully",
@@ -1001,7 +1221,9 @@
       "ipaUk": "/ˈθæŋkfəli/",
       "ipaUs": "/ˈθæŋkfəli/",
       "example": "Thankfully, the weather stayed nice.",
-      "exampleTranslation": "May mắn thay, thời tiết vẫn đẹp."
+      "exampleVi": "May mắn thay, thời tiết vẫn đẹp.",
+      "definition": "used to say that you are glad or relieved about a situation",
+      "definitionVi": "được dùng để nói rằng bạn vui mừng hoặc nhẹ nhõm về một tình huống"
     },
     {
       "term": "thoughtful",
@@ -1010,7 +1232,9 @@
       "ipaUk": "/ˈθɔːtfl/",
       "ipaUs": "/ˈθɔːtfl/",
       "example": "She looked thoughtful for a moment.",
-      "exampleTranslation": "Cô ấy trông trầm ngâm một lúc."
+      "exampleVi": "Cô ấy trông trầm ngâm một lúc.",
+      "definition": "quiet because you are thinking deeply about something",
+      "definitionVi": "trầm lặng vì bạn đang suy nghĩ sâu sắc về một điều gì đó"
     },
     {
       "term": "thrilled",
@@ -1019,7 +1243,9 @@
       "ipaUk": "/θrɪld/",
       "ipaUs": "/θrɪld/",
       "example": "She was thrilled to receive the award.",
-      "exampleTranslation": "Cô ấy rất phấn khích khi nhận giải thưởng."
+      "exampleVi": "Cô ấy rất phấn khích khi nhận giải thưởng.",
+      "definition": "extremely pleased and excited",
+      "definitionVi": "cực kỳ hài lòng và phấn khích"
     },
     {
       "term": "tolerance",
@@ -1028,7 +1254,9 @@
       "ipaUk": "/ˈtɒlərəns/",
       "ipaUs": "/ˈtɑːlərəns/",
       "example": "We need tolerance in society.",
-      "exampleTranslation": "Chúng ta cần lòng khoan dung trong xã hội."
+      "exampleVi": "Chúng ta cần lòng khoan dung trong xã hội.",
+      "definition": "the willingness to accept behaviours or beliefs that are different from your own",
+      "definitionVi": "sự sẵn lòng chấp nhận những hành vi hoặc niềm tin khác biệt với mình"
     },
     {
       "term": "tolerate",
@@ -1037,7 +1265,9 @@
       "ipaUk": "/ˈtɒləreɪt/",
       "ipaUs": "/ˈtɑːləreɪt/",
       "example": "The school will not tolerate bullying.",
-      "exampleTranslation": "Nhà trường sẽ không dung thứ cho hành vi bắt nạt."
+      "exampleVi": "Nhà trường sẽ không dung thứ cho hành vi bắt nạt.",
+      "definition": "to accept or allow something unpleasant to exist or happen without complaining",
+      "definitionVi": "chấp nhận hoặc cho phép điều khó chịu tồn tại hoặc xảy ra mà không phàn nàn"
     },
     {
       "term": "troubled",
@@ -1046,7 +1276,9 @@
       "ipaUk": "/ˈtrʌbld/",
       "ipaUs": "/ˈtrʌbld/",
       "example": "She looked troubled after hearing the news.",
-      "exampleTranslation": "Cô ấy trông có vẻ lo lắng sau khi nghe tin."
+      "exampleVi": "Cô ấy trông có vẻ lo lắng sau khi nghe tin.",
+      "definition": "worried, anxious, or having a lot of problems",
+      "definitionVi": "lo lắng, bồn chồn hoặc gặp nhiều khó khăn"
     },
     {
       "term": "vicious",
@@ -1055,7 +1287,9 @@
       "ipaUk": "/ˈvɪʃəs/",
       "ipaUs": "/ˈvɪʃəs/",
       "example": "The dog was vicious and attacked without warning.",
-      "exampleTranslation": "Con chó hung ác và tấn công mà không báo trước."
+      "exampleVi": "Con chó hung ác và tấn công mà không báo trước.",
+      "definition": "cruel, violent, and full of hate",
+      "definitionVi": "tàn nhẫn, bạo lực và đầy thù hận"
     },
     {
       "term": "willingness",
@@ -1064,7 +1298,9 @@
       "ipaUk": "/ˈwɪlɪŋnəs/",
       "ipaUs": "/ˈwɪlɪŋnəs/",
       "example": "His willingness to learn impressed the manager.",
-      "exampleTranslation": "Sự sẵn lòng học hỏi của anh ấy đã gây ấn tượng với người quản lý."
+      "exampleVi": "Sự sẵn lòng học hỏi của anh ấy đã gây ấn tượng với người quản lý.",
+      "definition": "the state of being happy and prepared to do something",
+      "definitionVi": "trạng thái vui vẻ và sẵn sàng làm một việc gì đó"
     },
     {
       "term": "wit",
@@ -1073,7 +1309,9 @@
       "ipaUk": "/wɪt/",
       "ipaUs": "/wɪt/",
       "example": "Her wit made everyone laugh.",
-      "exampleTranslation": "Sự hài hước của cô ấy khiến mọi người cười."
+      "exampleVi": "Sự hài hước của cô ấy khiến mọi người cười.",
+      "definition": "the ability to use words in a clever and funny way",
+      "definitionVi": "khả năng sử dụng từ ngữ một cách thông minh và hài hước"
     }
   ]
 }

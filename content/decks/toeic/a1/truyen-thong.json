@@ -11,7 +11,9 @@
       "ipaUk": "/tekst/",
       "ipaUs": "/tekst/",
       "example": "Please read the text on page 10.",
-      "exampleTranslation": "Vui lòng đọc văn bản ở trang 10."
+      "exampleVi": "Vui lòng đọc văn bản ở trang 10.",
+      "definition": "written or printed words, such as in a book or article",
+      "definitionVi": "những từ ngữ được viết hoặc in, chẳng hạn trong một cuốn sách hoặc bài báo"
     },
     {
       "term": "topic",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈtɒpɪk/",
       "ipaUs": "/ˈtɑːpɪk/",
       "example": "The teacher asked us to choose a topic for our project.",
-      "exampleTranslation": "Giáo viên yêu cầu chúng tôi chọn một chủ đề cho dự án."
+      "exampleVi": "Giáo viên yêu cầu chúng tôi chọn một chủ đề cho dự án.",
+      "definition": "a subject that people talk, write, or learn about",
+      "definitionVi": "một chủ đề mà mọi người nói, viết hoặc tìm hiểu về"
     },
     {
       "term": "chart",
@@ -29,7 +33,9 @@
       "ipaUk": "/tʃɑːt/",
       "ipaUs": "/tʃɑːrt/",
       "example": "The chart shows the weather patterns.",
-      "exampleTranslation": "Biểu đồ cho thấy các kiểu thời tiết."
+      "exampleVi": "Biểu đồ cho thấy các kiểu thời tiết.",
+      "definition": "a drawing or picture that shows information clearly",
+      "definitionVi": "một hình vẽ hoặc hình ảnh hiển thị thông tin rõ ràng"
     },
     {
       "term": "paragraph",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈpærəɡrɑːf/",
       "ipaUs": "/ˈpærəɡræf/",
       "example": "Write a short paragraph about your family.",
-      "exampleTranslation": "Viết một đoạn văn ngắn về gia đình bạn."
+      "exampleVi": "Viết một đoạn văn ngắn về gia đình bạn.",
+      "definition": "a short part of a text that begins on a new line and deals with one idea",
+      "definitionVi": "một phần ngắn của văn bản bắt đầu bằng dòng mới và đề cập đến một ý"
     },
     {
       "term": "advice",
@@ -47,7 +55,9 @@
       "ipaUk": "/ədˈvaɪs/",
       "ipaUs": "/ədˈvaɪs/",
       "example": "My mother gave me good advice about saving money.",
-      "exampleTranslation": "Mẹ tôi đã cho tôi lời khuyên hay về việc tiết kiệm tiền."
+      "exampleVi": "Mẹ tôi đã cho tôi lời khuyên hay về việc tiết kiệm tiền.",
+      "definition": "an opinion or suggestion about what someone should do",
+      "definitionVi": "một ý kiến hoặc gợi ý về việc ai đó nên làm gì"
     },
     {
       "term": "answer",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈɑːnsə(r)/",
       "ipaUs": "/ˈænsər/",
       "example": "She gave a clear answer to the question.",
-      "exampleTranslation": "Cô ấy đã đưa ra một câu trả lời rõ ràng cho câu hỏi."
+      "exampleVi": "Cô ấy đã đưa ra một câu trả lời rõ ràng cho câu hỏi.",
+      "definition": "something you say or write when someone asks you a question",
+      "definitionVi": "điều bạn nói hoặc viết khi ai đó hỏi bạn một câu hỏi"
     },
     {
       "term": "article",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈɑːtɪkl/",
       "ipaUs": "/ˈɑːrtɪkl/",
       "example": "I read an interesting article about space.",
-      "exampleTranslation": "Tôi đọc một bài báo thú vị về không gian."
+      "exampleVi": "Tôi đọc một bài báo thú vị về không gian.",
+      "definition": "a piece of writing about a subject in a newspaper or magazine",
+      "definitionVi": "một bài viết về một chủ đề trên báo hoặc tạp chí"
     },
     {
       "term": "ask",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɑːsk/",
       "ipaUs": "/æsk/",
       "example": "Can I ask you a question?",
-      "exampleTranslation": "Tôi có thể hỏi bạn một câu hỏi không?"
+      "exampleVi": "Tôi có thể hỏi bạn một câu hỏi không?",
+      "definition": "to speak to someone to get information or an answer",
+      "definitionVi": "nói chuyện với ai đó để lấy thông tin hoặc câu trả lời"
     },
     {
       "term": "book",
@@ -83,7 +99,9 @@
       "ipaUk": "/bʊk/",
       "ipaUs": "/bʊk/",
       "example": "I am reading a book about history.",
-      "exampleTranslation": "Tôi đang đọc một cuốn sách về lịch sử."
+      "exampleVi": "Tôi đang đọc một cuốn sách về lịch sử.",
+      "definition": "a set of printed pages joined together inside a cover",
+      "definitionVi": "tập hợp các trang in được đóng lại với nhau trong một cái bìa"
     },
     {
       "term": "call",
@@ -92,7 +110,9 @@
       "ipaUk": "/kɔːl/",
       "ipaUs": "/kɔːl/",
       "example": "They call their dog Max.",
-      "exampleTranslation": "Họ gọi con chó của họ là Max."
+      "exampleVi": "Họ gọi con chó của họ là Max.",
+      "definition": "to give a particular name to a person, animal, or thing",
+      "definitionVi": "đặt một cái tên cụ thể cho một người, con vật hoặc đồ vật"
     },
     {
       "term": "cd",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌsiː ˈdiː/",
       "ipaUs": "/ˌsiː ˈdiː/",
       "example": "I bought a new CD.",
-      "exampleTranslation": "Tôi đã mua một đĩa CD mới."
+      "exampleVi": "Tôi đã mua một đĩa CD mới.",
+      "definition": "a small plastic disc that stores music or computer data",
+      "definitionVi": "một đĩa nhựa nhỏ lưu trữ âm nhạc hoặc dữ liệu máy tính"
     },
     {
       "term": "conversation",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˌkɒnvəˈseɪʃn/",
       "ipaUs": "/ˌkɑːnvərˈseɪʃn/",
       "example": "We had a nice conversation over coffee.",
-      "exampleTranslation": "Chúng tôi đã có một cuộc trò chuyện vui vẻ bên tách cà phê."
+      "exampleVi": "Chúng tôi đã có một cuộc trò chuyện vui vẻ bên tách cà phê.",
+      "definition": "a talk between two or more people",
+      "definitionVi": "một cuộc trò chuyện giữa hai hay nhiều người"
     },
     {
       "term": "describe",
@@ -119,7 +143,9 @@
       "ipaUk": "/dɪˈskraɪb/",
       "ipaUs": "/dɪˈskraɪb/",
       "example": "Can you describe the man you saw?",
-      "exampleTranslation": "Bạn có thể mô tả người đàn ông bạn đã thấy không?"
+      "exampleVi": "Bạn có thể mô tả người đàn ông bạn đã thấy không?",
+      "definition": "to say or write what someone or something is like",
+      "definitionVi": "nói hoặc viết về đặc điểm của một ai đó hay cái gì đó"
     },
     {
       "term": "description",
@@ -128,7 +154,9 @@
       "ipaUk": "/dɪˈskrɪpʃn/",
       "ipaUs": "/dɪˈskrɪpʃn/",
       "example": "He gave a detailed description of the suspect.",
-      "exampleTranslation": "Anh ta đã đưa ra một mô tả chi tiết về nghi phạm."
+      "exampleVi": "Anh ta đã đưa ra một mô tả chi tiết về nghi phạm.",
+      "definition": "a piece of writing or speech that tells what someone or something is like",
+      "definitionVi": "một bài viết hoặc lời nói cho biết một ai đó hay cái gì đó trông như thế nào"
     },
     {
       "term": "dialogue",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈdaɪəlɒɡ/",
       "ipaUs": "/ˈdaɪəlɔːɡ/",
       "example": "The students practised a short dialogue in English.",
-      "exampleTranslation": "Các học sinh đã thực hành một đoạn hội thoại ngắn bằng tiếng Anh."
+      "exampleVi": "Các học sinh đã thực hành một đoạn hội thoại ngắn bằng tiếng Anh.",
+      "definition": "a conversation between people in a book, play, or film",
+      "definitionVi": "một cuộc trò chuyện giữa các nhân vật trong sách, vở kịch hoặc bộ phim"
     },
     {
       "term": "discuss",
@@ -146,7 +176,9 @@
       "ipaUk": "/dɪˈskʌs/",
       "ipaUs": "/dɪˈskʌs/",
       "example": "We discuss our plans every morning.",
-      "exampleTranslation": "Chúng tôi thảo luận kế hoạch của mình mỗi sáng."
+      "exampleVi": "Chúng tôi thảo luận kế hoạch của mình mỗi sáng.",
+      "definition": "to talk about something with other people to share ideas",
+      "definitionVi": "nói về điều gì đó với người khác để chia sẻ ý kiến"
     },
     {
       "term": "dvd",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˌdiː viː ˈdiː/",
       "ipaUs": "/ˌdiː viː ˈdiː/",
       "example": "I bought a new DVD to watch tonight.",
-      "exampleTranslation": "Tôi đã mua một đĩa DVD mới để xem tối nay."
+      "exampleVi": "Tôi đã mua một đĩa DVD mới để xem tối nay.",
+      "definition": "a flat plastic disc used for storing and watching films",
+      "definitionVi": "một đĩa nhựa dẹt dùng để lưu trữ và xem phim"
     },
     {
       "term": "explain",
@@ -164,7 +198,9 @@
       "ipaUk": "/ɪkˈspleɪn/",
       "ipaUs": "/ɪkˈspleɪn/",
       "example": "Can you explain this word to me?",
-      "exampleTranslation": "Bạn có thể giải thích từ này cho tôi được không?"
+      "exampleVi": "Bạn có thể giải thích từ này cho tôi được không?",
+      "definition": "to make something clear or easy to understand by giving details",
+      "definitionVi": "làm cho điều gì đó rõ ràng hoặc dễ hiểu bằng cách đưa ra chi tiết"
     },
     {
       "term": "famous",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈfeɪməs/",
       "ipaUs": "/ˈfeɪməs/",
       "example": "She is a famous actress.",
-      "exampleTranslation": "Cô ấy là một nữ diễn viên nổi tiếng."
+      "exampleVi": "Cô ấy là một nữ diễn viên nổi tiếng.",
+      "definition": "known and recognized by many people",
+      "definitionVi": "được nhiều người biết đến và nhận diện"
     },
     {
       "term": "information",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˌɪnfəˈmeɪʃn/",
       "ipaUs": "/ˌɪnfərˈmeɪʃn/",
       "example": "I need more information about the course.",
-      "exampleTranslation": "Tôi cần thêm thông tin về khoá học."
+      "exampleVi": "Tôi cần thêm thông tin về khoá học.",
+      "definition": "facts or details about a person, thing, or event",
+      "definitionVi": "những sự thật hoặc chi tiết về một người, sự việc hoặc sự kiện"
     },
     {
       "term": "introduce",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˌɪntrəˈdjuːs/",
       "ipaUs": "/ˌɪntrəˈduːs/",
       "example": "Let me introduce my friend.",
-      "exampleTranslation": "Để tôi giới thiệu bạn tôi."
+      "exampleVi": "Để tôi giới thiệu bạn tôi.",
+      "definition": "to tell people each other's names when they meet for the first time",
+      "definitionVi": "nói cho mọi người biết tên của nhau khi họ gặp nhau lần đầu"
     },
     {
       "term": "language",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈlæŋɡwɪdʒ/",
       "ipaUs": "/ˈlæŋɡwɪdʒ/",
       "example": "English is a global language.",
-      "exampleTranslation": "Tiếng Anh là một ngôn ngữ toàn cầu."
+      "exampleVi": "Tiếng Anh là một ngôn ngữ toàn cầu.",
+      "definition": "a system of words and grammar used by people in a country to communicate",
+      "definitionVi": "hệ thống từ ngữ và ngữ pháp được mọi người ở một quốc gia dùng để giao tiếp"
     },
     {
       "term": "letter",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈletə(r)/",
       "ipaUs": "/ˈletər/",
       "example": "I received a letter from my friend.",
-      "exampleTranslation": "Tôi nhận được một lá thư từ bạn tôi."
+      "exampleVi": "Tôi nhận được một lá thư từ bạn tôi.",
+      "definition": "a written message on paper sent to another person",
+      "definitionVi": "một thông điệp bằng văn bản trên giấy được gửi đến người khác"
     },
     {
       "term": "list",
@@ -218,7 +264,9 @@
       "ipaUk": "/lɪst/",
       "ipaUs": "/lɪst/",
       "example": "I made a list of things to buy.",
-      "exampleTranslation": "Tôi đã lập một danh sách những thứ cần mua."
+      "exampleVi": "Tôi đã lập một danh sách những thứ cần mua.",
+      "definition": "a series of names or items written one below the other",
+      "definitionVi": "một loạt các tên hoặc mục được viết nối tiếp nhau từ trên xuống dưới"
     },
     {
       "term": "listen",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈlɪsn/",
       "ipaUs": "/ˈlɪsn/",
       "example": "Please listen carefully to the instructions.",
-      "exampleTranslation": "Hãy lắng nghe hướng dẫn một cách cẩn thận."
+      "exampleVi": "Hãy lắng nghe hướng dẫn một cách cẩn thận.",
+      "definition": "to pay attention to sounds that you can hear",
+      "definitionVi": "chú ý đến những âm thanh mà bạn có thể nghe thấy"
     },
     {
       "term": "magazine",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˌmæɡəˈziːn/",
       "ipaUs": "/ˈmæɡəziːn/",
       "example": "I read a fashion magazine every month.",
-      "exampleTranslation": "Tôi đọc một tạp chí thời trang mỗi tháng."
+      "exampleVi": "Tôi đọc một tạp chí thời trang mỗi tháng.",
+      "definition": "a thin book with paper covers that contains stories, pictures, and adverts",
+      "definitionVi": "một cuốn sách mỏng có bìa giấy chứa các bài báo, hình ảnh và quảng cáo"
     },
     {
       "term": "mean",
@@ -245,7 +297,9 @@
       "ipaUk": "/miːn/",
       "ipaUs": "/miːn/",
       "example": "What does this word mean?",
-      "exampleTranslation": "Từ này có nghĩa là gì?"
+      "exampleVi": "Từ này có nghĩa là gì?",
+      "definition": "to express or represent a particular idea or fact",
+      "definitionVi": "thể hiện hoặc đại diện cho một ý tưởng hay sự thật cụ thể"
     },
     {
       "term": "meaning",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈmiːnɪŋ/",
       "ipaUs": "/ˈmiːnɪŋ/",
       "example": "What is the meaning of this word?",
-      "exampleTranslation": "Nghĩa của từ này là gì?"
+      "exampleVi": "Nghĩa của từ này là gì?",
+      "definition": "the thing or idea that a word or sign represents",
+      "definitionVi": "điều hoặc ý tưởng mà một từ hoặc ký hiệu đại diện"
     },
     {
       "term": "message",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈmesɪdʒ/",
       "ipaUs": "/ˈmesɪdʒ/",
       "example": "I sent you a message this morning.",
-      "exampleTranslation": "Tôi đã gửi cho bạn một tin nhắn sáng nay."
+      "exampleVi": "Tôi đã gửi cho bạn một tin nhắn sáng nay.",
+      "definition": "a short piece of information sent from one person to another",
+      "definitionVi": "một mẩu thông tin ngắn được gửi từ người này sang người khác"
     },
     {
       "term": "name",
@@ -272,7 +330,9 @@
       "ipaUk": "/neɪm/",
       "ipaUs": "/neɪm/",
       "example": "My name is John.",
-      "exampleTranslation": "Tên tôi là John."
+      "exampleVi": "Tên tôi là John.",
+      "definition": "the word or words that a person, place, or thing is called by",
+      "definitionVi": "từ hoặc cụm từ mà một người, địa điểm hoặc đồ vật được gọi bằng"
     },
     {
       "term": "news",
@@ -281,7 +341,9 @@
       "ipaUk": "/njuːz/",
       "ipaUs": "/nuːz/",
       "example": "I watch the news every morning.",
-      "exampleTranslation": "Tôi xem tin tức mỗi sáng."
+      "exampleVi": "Tôi xem tin tức mỗi sáng.",
+      "definition": "new information about recent events reported on TV, radio, or online",
+      "definitionVi": "thông tin mới về các sự kiện gần đây được đưa tin trên TV, radio hoặc trực tuyến"
     },
     {
       "term": "newspaper",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈnjuːzpeɪpə(r)/",
       "ipaUs": "/ˈnuːzpeɪpər/",
       "example": "My grandfather reads the newspaper every day.",
-      "exampleTranslation": "Ông tôi đọc báo mỗi ngày."
+      "exampleVi": "Ông tôi đọc báo mỗi ngày.",
+      "definition": "large sheets of paper printed with news and published every day or week",
+      "definitionVi": "các tờ giấy lớn được in tin tức và phát hành mỗi ngày hoặc mỗi tuần"
     },
     {
       "term": "note",
@@ -299,7 +363,9 @@
       "ipaUk": "/nəʊt/",
       "ipaUs": "/noʊt/",
       "example": "I made a note of her phone number.",
-      "exampleTranslation": "Tôi đã ghi lại số điện thoại của cô ấy."
+      "exampleVi": "Tôi đã ghi lại số điện thoại của cô ấy.",
+      "definition": "a short piece of writing to help you remember something",
+      "definitionVi": "một mẩu ghi chép ngắn giúp bạn ghi nhớ điều gì đó"
     },
     {
       "term": "page",
@@ -308,7 +374,9 @@
       "ipaUk": "/peɪdʒ/",
       "ipaUs": "/peɪdʒ/",
       "example": "Please turn to page 10.",
-      "exampleTranslation": "Vui lòng mở trang 10."
+      "exampleVi": "Vui lòng mở trang 10.",
+      "definition": "one side of a sheet of paper in a book or magazine",
+      "definitionVi": "một mặt của một tờ giấy trong cuốn sách hoặc tạp chí"
     },
     {
       "term": "photo",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈfəʊtəʊ/",
       "ipaUs": "/ˈfoʊtoʊ/",
       "example": "She took a photo of the sunset.",
-      "exampleTranslation": "Cô ấy chụp một bức ảnh hoàng hôn."
+      "exampleVi": "Cô ấy chụp một bức ảnh hoàng hôn.",
+      "definition": "a picture made using a camera",
+      "definitionVi": "bức tranh hoặc hình ảnh được tạo ra bằng máy ảnh"
     },
     {
       "term": "photograph",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈfəʊtəɡrɑːf/",
       "ipaUs": "/ˈfoʊtəɡræf/",
       "example": "He hung a photograph on the wall.",
-      "exampleTranslation": "Anh ấy treo một bức ảnh lên tường."
+      "exampleVi": "Anh ấy treo một bức ảnh lên tường.",
+      "definition": "a picture produced by a camera using light on sensitive film or a digital sensor",
+      "definitionVi": "hình ảnh được tạo ra từ máy ảnh bằng ánh sáng trên phim hoặc cảm biến số"
     },
     {
       "term": "phrase",
@@ -335,7 +407,9 @@
       "ipaUk": "/freɪz/",
       "ipaUs": "/freɪz/",
       "example": "Can you repeat that phrase?",
-      "exampleTranslation": "Bạn có thể lặp lại cụm từ đó không?"
+      "exampleVi": "Bạn có thể lặp lại cụm từ đó không?",
+      "definition": "a group of words that has a particular meaning when used together",
+      "definitionVi": "một nhóm từ mang ý nghĩa cụ thể khi đi cùng nhau"
     },
     {
       "term": "post",
@@ -344,7 +418,9 @@
       "ipaUk": "/pəʊst/",
       "ipaUs": "/poʊst/",
       "example": "I sent the letter by post.",
-      "exampleTranslation": "Tôi đã gửi thư qua bưu điện."
+      "exampleVi": "Tôi đã gửi thư qua bưu điện.",
+      "definition": "the system of collecting and delivering letters and packages",
+      "definitionVi": "hệ thống thu gom và chuyển phát thư từ cùng bưu phẩm"
     },
     {
       "term": "programme",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈprəʊɡræm/",
       "ipaUs": "/ˈproʊɡræm/",
       "example": "The programme starts at 7 o'clock.",
-      "exampleTranslation": "Chương trình bắt đầu lúc 7 giờ."
+      "exampleVi": "Chương trình bắt đầu lúc 7 giờ.",
+      "definition": "a show broadcast on television or the radio",
+      "definitionVi": "một tiết mục được phát trên truyền hình hoặc đài phát thanh"
     },
     {
       "term": "question",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈkwestʃən/",
       "ipaUs": "/ˈkwestʃən/",
       "example": "Can I ask a question?",
-      "exampleTranslation": "Tôi có thể hỏi một câu hỏi không?"
+      "exampleVi": "Tôi có thể hỏi một câu hỏi không?",
+      "definition": "a sentence or phrase used to ask for information",
+      "definitionVi": "một câu hoặc cụm từ được dùng để yêu cầu thông tin"
     },
     {
       "term": "radio",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈreɪdiəʊ/",
       "ipaUs": "/ˈreɪdioʊ/",
       "example": "I listen to the radio every morning.",
-      "exampleTranslation": "Tôi nghe đài phát thanh mỗi sáng."
+      "exampleVi": "Tôi nghe đài phát thanh mỗi sáng.",
+      "definition": "an electronic device used to listen to sound broadcasts",
+      "definitionVi": "thiết bị điện tử dùng để nghe các chương trình phát thanh"
     },
     {
       "term": "read",
@@ -380,7 +462,9 @@
       "ipaUk": "/riːd/",
       "ipaUs": "/riːd/",
       "example": "I read a book every night before bed.",
-      "exampleTranslation": "Tôi đọc một cuốn sách mỗi tối trước khi ngủ."
+      "exampleVi": "Tôi đọc một cuốn sách mỗi tối trước khi ngủ.",
+      "definition": "to look at written words and understand their meaning",
+      "definitionVi": "nhìn vào các chữ viết và hiểu ý nghĩa của chúng"
     },
     {
       "term": "reader",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈriːdə(r)/",
       "ipaUs": "/ˈriːdər/",
       "example": "She is an avid reader of science fiction.",
-      "exampleTranslation": "Cô ấy là người rất mê đọc truyện khoa học viễn tưởng."
+      "exampleVi": "Cô ấy là người rất mê đọc truyện khoa học viễn tưởng.",
+      "definition": "a person who reads books or other written materials",
+      "definitionVi": "người đọc sách hoặc các tài liệu viết khác"
     },
     {
       "term": "reading",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˈriːdɪŋ/",
       "ipaUs": "/ˈriːdɪŋ/",
       "example": "She enjoys reading books in the evening.",
-      "exampleTranslation": "Cô ấy thích đọc sách vào buổi tối."
+      "exampleVi": "Cô ấy thích đọc sách vào buổi tối.",
+      "definition": "the activity of looking at and understanding written words",
+      "definitionVi": "hoạt động nhìn vào và hiểu các chữ viết"
     },
     {
       "term": "report",
@@ -407,7 +495,9 @@
       "ipaUk": "/rɪˈpɔːt/",
       "ipaUs": "/rɪˈpɔːrt/",
       "example": "I read a report about the storm in the newspaper.",
-      "exampleTranslation": "Tôi đọc một bản tin về cơn bão trên báo."
+      "exampleVi": "Tôi đọc một bản tin về cơn bão trên báo.",
+      "definition": "a written or spoken description of an event or situation",
+      "definitionVi": "bản mô tả bằng văn bản hoặc lời nói về một sự kiện hay tình huống"
     },
     {
       "term": "say",
@@ -416,7 +506,9 @@
       "ipaUk": "/seɪ/",
       "ipaUs": "/seɪ/",
       "example": "She said hello to me.",
-      "exampleTranslation": "Cô ấy nói xin chào với tôi."
+      "exampleVi": "Cô ấy nói xin chào với tôi.",
+      "definition": "to speak words in order to share information or express a thought",
+      "definitionVi": "phát ra lời nói nhằm chia sẻ thông tin hoặc bày tỏ suy nghĩ"
     },
     {
       "term": "send",
@@ -425,7 +517,9 @@
       "ipaUk": "/send/",
       "ipaUs": "/send/",
       "example": "I send a letter to my friend every month.",
-      "exampleTranslation": "Tôi gửi một lá thư cho bạn tôi mỗi tháng."
+      "exampleVi": "Tôi gửi một lá thư cho bạn tôi mỗi tháng.",
+      "definition": "to cause a letter, message, or package to go somewhere",
+      "definitionVi": "chuyển một lá thư, tin nhắn hoặc bưu kiện đến nơi nào đó"
     },
     {
       "term": "sentence",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈsentəns/",
       "ipaUs": "/ˈsentəns/",
       "example": "Please write a complete sentence.",
-      "exampleTranslation": "Hãy viết một câu hoàn chỉnh."
+      "exampleVi": "Hãy viết một câu hoàn chỉnh.",
+      "definition": "a group of words that expresses a complete thought, usually containing a subject and a verb",
+      "definitionVi": "nhóm từ diễn đạt một ý trọn vẹn, thường chứa chủ ngữ và động từ"
     },
     {
       "term": "sound",
@@ -443,7 +539,9 @@
       "ipaUk": "/saʊnd/",
       "ipaUs": "/saʊnd/",
       "example": "I could hear the sound of waves crashing on the shore.",
-      "exampleTranslation": "Tôi có thể nghe thấy âm thanh của sóng vỗ bờ."
+      "exampleVi": "Tôi có thể nghe thấy âm thanh của sóng vỗ bờ.",
+      "definition": "something that you can hear",
+      "definitionVi": "thứ mà bạn có thể nghe thấy"
     },
     {
       "term": "speak",
@@ -452,7 +550,9 @@
       "ipaUk": "/spiːk/",
       "ipaUs": "/spiːk/",
       "example": "Can I speak to you for a minute?",
-      "exampleTranslation": "Tôi nói chuyện với bạn một lát được không?"
+      "exampleVi": "Tôi nói chuyện với bạn một lát được không?",
+      "definition": "to say words using your voice to talk to someone",
+      "definitionVi": "phát ra từ ngữ bằng giọng nói để trò chuyện với ai đó"
     },
     {
       "term": "spell",
@@ -461,7 +561,9 @@
       "ipaUk": "/spel/",
       "ipaUs": "/spel/",
       "example": "Can you spell your name for me?",
-      "exampleTranslation": "Bạn có thể đánh vần tên của bạn cho tôi không?"
+      "exampleVi": "Bạn có thể đánh vần tên của bạn cho tôi không?",
+      "definition": "to name or write the letters of a word in the correct order",
+      "definitionVi": "nêu hoặc viết các chữ cái của một từ theo đúng thứ tự"
     },
     {
       "term": "statement",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈsteɪtmənt/",
       "ipaUs": "/ˈsteɪtmənt/",
       "example": "He made a statement about the incident.",
-      "exampleTranslation": "Anh ấy đã đưa ra một lời phát biểu về vụ việc."
+      "exampleVi": "Anh ấy đã đưa ra một lời phát biểu về vụ việc.",
+      "definition": "something that you say or write formally to express an opinion or fact",
+      "definitionVi": "điều bạn nói hoặc viết một cách trang trọng để bày tỏ ý kiến hay sự thật"
     },
     {
       "term": "story",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈstɔːri/",
       "ipaUs": "/ˈstɔːri/",
       "example": "She told a funny story.",
-      "exampleTranslation": "Cô ấy kể một câu chuyện hài hước."
+      "exampleVi": "Cô ấy kể một câu chuyện hài hước.",
+      "definition": "a description of real or imaginary events told to entertain people",
+      "definitionVi": "bản kể về những sự việc có thật hoặc tưởng tượng nhằm giúp giải trí"
     },
     {
       "term": "subject",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈsʌbdʒɪkt/",
       "ipaUs": "/ˈsʌbdʒɪkt/",
       "example": "The subject of the lecture was climate change.",
-      "exampleTranslation": "Chủ đề của bài giảng là biến đổi khí hậu."
+      "exampleVi": "Chủ đề của bài giảng là biến đổi khí hậu.",
+      "definition": "the thing or topic being discussed, studied, or written about",
+      "definitionVi": "chủ đề hoặc vấn đề đang được thảo luận, học tập hay viết về"
     },
     {
       "term": "talk",
@@ -497,7 +605,9 @@
       "ipaUk": "/tɔːk/",
       "ipaUs": "/tɔːk/",
       "example": "We talked about the weather.",
-      "exampleTranslation": "Chúng tôi nói chuyện về thời tiết."
+      "exampleVi": "Chúng tôi nói chuyện về thời tiết.",
+      "definition": "to say words aloud to exchange thoughts and ideas with others",
+      "definitionVi": "nói to thành tiếng để trao đổi suy nghĩ và ý tưởng với người khác"
     },
     {
       "term": "television",
@@ -506,7 +616,9 @@
       "ipaUk": "/ˈtelɪvɪʒn/",
       "ipaUs": "/ˈtelɪvɪʒn/",
       "example": "We watch television in the evening.",
-      "exampleTranslation": "Chúng tôi xem tivi vào buổi tối."
+      "exampleVi": "Chúng tôi xem tivi vào buổi tối.",
+      "definition": "a piece of electrical equipment with a screen for watching moving pictures and listening to sound",
+      "definitionVi": "thiết bị điện có màn hình dùng để xem hình ảnh chuyển động và nghe âm thanh"
     },
     {
       "term": "tell",
@@ -515,7 +627,9 @@
       "ipaUk": "/tel/",
       "ipaUs": "/tel/",
       "example": "Please tell me your name.",
-      "exampleTranslation": "Hãy cho tôi biết tên của bạn."
+      "exampleVi": "Hãy cho tôi biết tên của bạn.",
+      "definition": "to give information, explain something, or relate a story to someone",
+      "definitionVi": "cung cấp thông tin, giải thích điều gì đó hoặc kể chuyện cho ai nghe"
     },
     {
       "term": "thank",
@@ -524,7 +638,9 @@
       "ipaUk": "/θæŋk/",
       "ipaUs": "/θæŋk/",
       "example": "I want to thank you for your help.",
-      "exampleTranslation": "Tôi muốn cảm ơn bạn vì sự giúp đỡ."
+      "exampleVi": "Tôi muốn cảm ơn bạn vì sự giúp đỡ.",
+      "definition": "to tell someone that you are grateful for something they gave or did",
+      "definitionVi": "nói với ai đó rằng bạn biết ơn vì điều họ đã tặng hoặc làm"
     },
     {
       "term": "title",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈtaɪtl/",
       "ipaUs": "/ˈtaɪtl/",
       "example": "What is the title of the book?",
-      "exampleTranslation": "Tên của cuốn sách là gì?"
+      "exampleVi": "Tên của cuốn sách là gì?",
+      "definition": "the name given to a book, movie, painting, or other piece of work",
+      "definitionVi": "tên đặt cho một cuốn sách, bộ phim, bức tranh hoặc tác phẩm khác"
     },
     {
       "term": "tv",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˌtiː ˈviː/",
       "ipaUs": "/ˌtiː ˈviː/",
       "example": "I watch TV every evening.",
-      "exampleTranslation": "Tôi xem tivi mỗi tối."
+      "exampleVi": "Tôi xem tivi mỗi tối.",
+      "definition": "a device with a screen used to receive and watch broadcast programmes",
+      "definitionVi": "thiết bị có màn hình dùng để nhận và xem các chương trình phát sóng"
     },
     {
       "term": "word",
@@ -551,7 +671,9 @@
       "ipaUk": "/wɜːd/",
       "ipaUs": "/wɜːrd/",
       "example": "I don't understand this word.",
-      "exampleTranslation": "Tôi không hiểu từ này."
+      "exampleVi": "Tôi không hiểu từ này.",
+      "definition": "a single unit of language with meaning, spoken or written",
+      "definitionVi": "một đơn vị ngôn ngữ đơn lẻ mang ý nghĩa, được nói hoặc viết"
     },
     {
       "term": "write",
@@ -560,7 +682,9 @@
       "ipaUk": "/raɪt/",
       "ipaUs": "/raɪt/",
       "example": "I write in my diary every night.",
-      "exampleTranslation": "Tôi viết vào nhật ký mỗi tối."
+      "exampleVi": "Tôi viết vào nhật ký mỗi tối.",
+      "definition": "to produce words, letters, or numbers on a surface using a pen or pencil",
+      "definitionVi": "tạo ra từ ngữ, chữ cái hoặc chữ số trên bề mặt bằng bút"
     },
     {
       "term": "writer",
@@ -569,7 +693,9 @@
       "ipaUk": "/ˈraɪtə(r)/",
       "ipaUs": "/ˈraɪtər/",
       "example": "The writer is working on a new novel.",
-      "exampleTranslation": "Nhà văn đang viết một cuốn tiểu thuyết mới."
+      "exampleVi": "Nhà văn đang viết một cuốn tiểu thuyết mới.",
+      "definition": "a person whose job is creating books, articles, or other text",
+      "definitionVi": "người có công việc là sáng tác sách, bài báo hoặc các văn bản khác"
     },
     {
       "term": "writing",
@@ -578,7 +704,9 @@
       "ipaUk": "/ˈraɪtɪŋ/",
       "ipaUs": "/ˈraɪtɪŋ/",
       "example": "I find writing much harder than speaking.",
-      "exampleTranslation": "Tôi thấy viết khó hơn nói nhiều."
+      "exampleVi": "Tôi thấy viết khó hơn nói nhiều.",
+      "definition": "the skill or activity of creating texts or books",
+      "definitionVi": "kỹ năng hoặc hoạt động sáng tác các bài viết hay sách"
     }
   ]
 }

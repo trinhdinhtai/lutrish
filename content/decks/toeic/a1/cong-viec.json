@@ -11,7 +11,9 @@
       "ipaUk": "/dʒɒb/",
       "ipaUs": "/dʒɑːb/",
       "example": "My brother has a new job at a bank.",
-      "exampleTranslation": "Anh trai tôi có công việc mới ở một ngân hàng."
+      "exampleVi": "Anh trai tôi có công việc mới ở một ngân hàng.",
+      "definition": "the regular paid work that someone does",
+      "definitionVi": "công việc được trả lương thường xuyên mà một người làm"
     },
     {
       "term": "team",
@@ -20,7 +22,9 @@
       "ipaUk": "/tiːm/",
       "ipaUs": "/tiːm/",
       "example": "Our team won the football match.",
-      "exampleTranslation": "Đội của chúng tôi đã thắng trận bóng đá."
+      "exampleVi": "Đội của chúng tôi đã thắng trận bóng đá.",
+      "definition": "a group of people who play a sport or do an activity together",
+      "definitionVi": "nhóm người cùng chơi một môn thể thao hoặc làm một hoạt động cùng nhau"
     },
     {
       "term": "bank",
@@ -29,7 +33,9 @@
       "ipaUk": "/bæŋk/",
       "ipaUs": "/bæŋk/",
       "example": "I need to go to the bank to withdraw money.",
-      "exampleTranslation": "Tôi cần đến ngân hàng để rút tiền."
+      "exampleVi": "Tôi cần đến ngân hàng để rút tiền.",
+      "definition": "a business that keeps and lends money",
+      "definitionVi": "cơ sở kinh doanh giữ và cho vay tiền"
     },
     {
       "term": "bill",
@@ -38,7 +44,9 @@
       "ipaUk": "/bɪl/",
       "ipaUs": "/bɪl/",
       "example": "Can I have the bill, please?",
-      "exampleTranslation": "Làm ơn cho tôi xin hoá đơn."
+      "exampleVi": "Làm ơn cho tôi xin hoá đơn.",
+      "definition": "a piece of paper that shows how much money you must pay for goods or services",
+      "definitionVi": "tờ giấy ghi rõ số tiền bạn phải trả cho hàng hóa hoặc dịch vụ"
     },
     {
       "term": "business",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈbɪznəs/",
       "ipaUs": "/ˈbɪznəs/",
       "example": "She runs a small business.",
-      "exampleTranslation": "Cô ấy điều hành một doanh nghiệp nhỏ."
+      "exampleVi": "Cô ấy điều hành một doanh nghiệp nhỏ.",
+      "definition": "an organization that makes or sells goods or services to earn money",
+      "definitionVi": "tổ chức sản xuất hoặc bán hàng hóa, dịch vụ để kiếm tiền"
     },
     {
       "term": "buy",
@@ -56,7 +66,9 @@
       "ipaUk": "/baɪ/",
       "ipaUs": "/baɪ/",
       "example": "I want to buy a new book.",
-      "exampleTranslation": "Tôi muốn mua một cuốn sách mới."
+      "exampleVi": "Tôi muốn mua một cuốn sách mới.",
+      "definition": "to get something by paying money for it",
+      "definitionVi": "có được thứ gì đó bằng cách trả tiền mua"
     },
     {
       "term": "career",
@@ -65,7 +77,9 @@
       "ipaUk": "/kəˈrɪə(r)/",
       "ipaUs": "/kəˈrɪr/",
       "example": "He has a successful career in medicine.",
-      "exampleTranslation": "Anh ấy có một sự nghiệp thành công trong ngành y."
+      "exampleVi": "Anh ấy có một sự nghiệp thành công trong ngành y.",
+      "definition": "a job or series of jobs that you do during your working life",
+      "definitionVi": "nghề nghiệp hoặc chuỗi công việc bạn làm trong suốt cuộc đời đi làm"
     },
     {
       "term": "company",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkʌmpəni/",
       "ipaUs": "/ˈkʌmpəni/",
       "example": "She works for a big company.",
-      "exampleTranslation": "Cô ấy làm việc cho một công ty lớn."
+      "exampleVi": "Cô ấy làm việc cho một công ty lớn.",
+      "definition": "a business organization that makes or sells goods or services",
+      "definitionVi": "tổ chức kinh doanh sản xuất hoặc bán hàng hóa hay dịch vụ"
     },
     {
       "term": "cost",
@@ -83,7 +99,9 @@
       "ipaUk": "/kɒst/",
       "ipaUs": "/kɔːst/",
       "example": "The cost of living has risen.",
-      "exampleTranslation": "Chi phí sinh hoạt đã tăng."
+      "exampleVi": "Chi phí sinh hoạt đã tăng.",
+      "definition": "the amount of money needed to buy, do, or make something",
+      "definitionVi": "số tiền cần thiết để mua, làm hoặc sản xuất thứ gì đó"
     },
     {
       "term": "customer",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈkʌstəmə(r)/",
       "ipaUs": "/ˈkʌstəmər/",
       "example": "The customer bought a new phone.",
-      "exampleTranslation": "Khách hàng đã mua một chiếc điện thoại mới."
+      "exampleVi": "Khách hàng đã mua một chiếc điện thoại mới.",
+      "definition": "a person who buys goods or services from a shop or business",
+      "definitionVi": "người mua hàng hóa hoặc dịch vụ từ một cửa hàng hay doanh nghiệp"
     },
     {
       "term": "interview",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈɪntəvjuː/",
       "ipaUs": "/ˈɪntərvjuː/",
       "example": "I have a job interview tomorrow.",
-      "exampleTranslation": "Ngày mai tôi có một cuộc phỏng vấn xin việc."
+      "exampleVi": "Ngày mai tôi có một cuộc phỏng vấn xin việc.",
+      "definition": "a formal meeting where someone is asked questions to see if they are suitable for a job",
+      "definitionVi": "buổi gặp chính thức nơi ai đó được hỏi để xem họ có hợp với công việc không"
     },
     {
       "term": "meeting",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈmiːtɪŋ/",
       "ipaUs": "/ˈmiːtɪŋ/",
       "example": "We have a meeting at 10 o'clock.",
-      "exampleTranslation": "Chúng tôi có một cuộc họp lúc 10 giờ."
+      "exampleVi": "Chúng tôi có một cuộc họp lúc 10 giờ.",
+      "definition": "an event where people come together to discuss things",
+      "definitionVi": "sự kiện nơi mọi người tập hợp lại để thảo luận các vấn đề"
     },
     {
       "term": "money",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈmʌni/",
       "ipaUs": "/ˈmʌni/",
       "example": "I need some money to buy lunch.",
-      "exampleTranslation": "Tôi cần một ít tiền để mua bữa trưa."
+      "exampleVi": "Tôi cần một ít tiền để mua bữa trưa.",
+      "definition": "the coins or paper notes used to buy things",
+      "definitionVi": "tiền xu hoặc tiền giấy được dùng để mua đồ"
     },
     {
       "term": "office",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈɒfɪs/",
       "ipaUs": "/ˈɑːfɪs/",
       "example": "I work in an office in the city centre.",
-      "exampleTranslation": "Tôi làm việc ở một văn phòng trong trung tâm thành phố."
+      "exampleVi": "Tôi làm việc ở một văn phòng trong trung tâm thành phố.",
+      "definition": "a room or building where people sit at desks and do business or clerical tasks",
+      "definitionVi": "căn phòng hoặc tòa nhà nơi mọi người ngồi làm việc bàn giấy hay kinh doanh"
     },
     {
       "term": "pay",
@@ -137,7 +165,9 @@
       "ipaUk": "/peɪ/",
       "ipaUs": "/peɪ/",
       "example": "I pay the rent every month.",
-      "exampleTranslation": "Tôi trả tiền thuê nhà mỗi tháng."
+      "exampleVi": "Tôi trả tiền thuê nhà mỗi tháng.",
+      "definition": "to give money to someone for goods, services, or debt",
+      "definitionVi": "đưa tiền cho ai đó để nhận hàng hóa, dịch vụ hoặc trả nợ"
     },
     {
       "term": "price",
@@ -146,7 +176,9 @@
       "ipaUk": "/praɪs/",
       "ipaUs": "/praɪs/",
       "example": "The price of milk is two dollars.",
-      "exampleTranslation": "Giá sữa là hai đô la."
+      "exampleVi": "Giá sữa là hai đô la.",
+      "definition": "the amount of money for which something is sold",
+      "definitionVi": "số tiền mà một món đồ được bán ra"
     },
     {
       "term": "product",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈprɒdʌkt/",
       "ipaUs": "/ˈprɑːdʌkt/",
       "example": "This store sells many different products.",
-      "exampleTranslation": "Cửa hàng này bán nhiều sản phẩm khác nhau."
+      "exampleVi": "Cửa hàng này bán nhiều sản phẩm khác nhau.",
+      "definition": "something that is made to be sold",
+      "definitionVi": "thứ được làm ra để đem bán"
     },
     {
       "term": "sell",
@@ -164,7 +198,9 @@
       "ipaUk": "/sel/",
       "ipaUs": "/sel/",
       "example": "They sell fresh fruit at the market.",
-      "exampleTranslation": "Họ bán trái cây tươi ở chợ."
+      "exampleVi": "Họ bán trái cây tươi ở chợ.",
+      "definition": "to give something to someone in exchange for money",
+      "definitionVi": "đưa thứ gì đó cho ai để đổi lấy tiền"
     },
     {
       "term": "skill",
@@ -173,7 +209,9 @@
       "ipaUk": "/skɪl/",
       "ipaUs": "/skɪl/",
       "example": "She has great skill in painting.",
-      "exampleTranslation": "Cô ấy có kỹ năng tuyệt vời trong hội hoạ."
+      "exampleVi": "Cô ấy có kỹ năng tuyệt vời trong hội hoạ.",
+      "definition": "the ability to do an activity well because of practice",
+      "definitionVi": "khả năng làm tốt một việc nhờ vào luyện tập"
     },
     {
       "term": "work",
@@ -182,7 +220,9 @@
       "ipaUk": "/wɜːk/",
       "ipaUs": "/wɜːrk/",
       "example": "I work in an office.",
-      "exampleTranslation": "Tôi làm việc trong một văn phòng."
+      "exampleVi": "Tôi làm việc trong một văn phòng.",
+      "definition": "to do a job to earn money",
+      "definitionVi": "làm công việc để kiếm tiền"
     },
     {
       "term": "worker",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈwɜːkə(r)/",
       "ipaUs": "/ˈwɜːrkər/",
       "example": "The worker is building a house.",
-      "exampleTranslation": "Người công nhân đang xây một ngôi nhà."
+      "exampleVi": "Người công nhân đang xây một ngôi nhà.",
+      "definition": "a person who does a job, especially using their hands",
+      "definitionVi": "người làm việc, đặc biệt là người lao động tay chân"
     }
   ]
 }

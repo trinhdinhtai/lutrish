@@ -11,7 +11,9 @@
       "ipaUk": "/dɪˈspaɪt/",
       "ipaUs": "/dɪˈspaɪt/",
       "example": "Despite the rain, we went out.",
-      "exampleTranslation": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+      "exampleVi": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài.",
+      "definition": "used to show that something happens without being stopped by something else",
+      "definitionVi": "dùng để chỉ điều gì đó xảy ra mà không bị ngăn cản bởi điều khác"
     },
     {
       "term": "plus",
@@ -20,7 +22,9 @@
       "ipaUk": "/plʌs/",
       "ipaUs": "/plʌs/",
       "example": "Two plus three equals five.",
-      "exampleTranslation": "Hai cộng ba bằng năm."
+      "exampleVi": "Hai cộng ba bằng năm.",
+      "definition": "added to another number or amount",
+      "definitionVi": "được cộng thêm vào một số hoặc số lượng khác"
     },
     {
       "term": "nor",
@@ -29,7 +33,9 @@
       "ipaUk": "/nɔː(r)/",
       "ipaUs": "/nɔːr/",
       "example": "He doesn't like tea, nor does he like coffee.",
-      "exampleTranslation": "Anh ấy không thích trà, cũng không thích cà phê."
+      "exampleVi": "Anh ấy không thích trà, cũng không thích cà phê.",
+      "definition": "used after a negative statement to introduce another negative statement",
+      "definitionVi": "dùng sau một câu phủ định để giới thiệu thêm một ý phủ định khác"
     },
     {
       "term": "ours",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈaʊəz/",
       "ipaUs": "/ˈaʊərz/",
       "example": "That car is ours.",
-      "exampleTranslation": "Chiếc xe đó là của chúng tôi."
+      "exampleVi": "Chiếc xe đó là của chúng tôi.",
+      "definition": "the thing or things that belong to the speaker and one or more others",
+      "definitionVi": "vật hoặc những vật thuộc về người nói và một hoặc nhiều người khác"
     },
     {
       "term": "plenty",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈplenti/",
       "ipaUs": "/ˈplenti/",
       "example": "There is plenty of food for everyone.",
-      "exampleTranslation": "Có nhiều thức ăn cho mọi người."
+      "exampleVi": "Có nhiều thức ăn cho mọi người.",
+      "definition": "a large amount or number of something, as much as needed",
+      "definitionVi": "một lượng lớn hoặc nhiều thứ gì đó, nhiều như mức cần thiết"
     },
     {
       "term": "theirs",
@@ -56,7 +66,9 @@
       "ipaUk": "/ðeəz/",
       "ipaUs": "/ðerz/",
       "example": "That car is theirs.",
-      "exampleTranslation": "Chiếc xe đó là của họ."
+      "exampleVi": "Chiếc xe đó là của họ.",
+      "definition": "the thing or things that belong to people who have already been mentioned",
+      "definitionVi": "vật hoặc những vật thuộc về những người đã được nhắc đến trước đó"
     },
     {
       "term": "though",
@@ -65,7 +77,9 @@
       "ipaUk": "/ðəʊ/",
       "ipaUs": "/ðoʊ/",
       "example": "Though it was raining, we went out.",
-      "exampleTranslation": "Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài."
+      "exampleVi": "Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài.",
+      "definition": "used to connect two facts when the second makes the first seem surprising",
+      "definitionVi": "dùng để nối hai sự việc khi sự việc thứ hai khiến việc thứ nhất có vẻ bất ngờ"
     },
     {
       "term": "throughout",
@@ -74,7 +88,9 @@
       "ipaUk": "/θruːˈaʊt/",
       "ipaUs": "/θruːˈaʊt/",
       "example": "The news spread throughout the country.",
-      "exampleTranslation": "Tin tức lan truyền khắp cả nước."
+      "exampleVi": "Tin tức lan truyền khắp cả nước.",
+      "definition": "in every part of a place or area",
+      "definitionVi": "ở khắp mọi nơi của một địa điểm hoặc khu vực"
     },
     {
       "term": "till",
@@ -83,7 +99,9 @@
       "ipaUk": "/tɪl/",
       "ipaUs": "/tɪl/",
       "example": "Wait till I come back.",
-      "exampleTranslation": "Đợi cho đến khi tôi quay lại."
+      "exampleVi": "Đợi cho đến khi tôi quay lại.",
+      "definition": "up to the point in time when something happens",
+      "definitionVi": "cho đến thời điểm mà một việc gì đó diễn ra"
     },
     {
       "term": "unless",
@@ -92,7 +110,9 @@
       "ipaUk": "/ənˈles/",
       "ipaUs": "/ənˈles/",
       "example": "You won't pass the exam unless you study harder.",
-      "exampleTranslation": "Bạn sẽ không qua được kỳ thi trừ khi bạn học chăm chỉ hơn."
+      "exampleVi": "Bạn sẽ không qua được kỳ thi trừ khi bạn học chăm chỉ hơn.",
+      "definition": "used to say that something can only happen if another thing happens first",
+      "definitionVi": "dùng để nói rằng điều gì chỉ có thể xảy ra nếu điều khác xảy ra trước"
     },
     {
       "term": "unlike",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌʌnˈlaɪk/",
       "ipaUs": "/ˌʌnˈlaɪk/",
       "example": "Unlike his brother, he is very outgoing.",
-      "exampleTranslation": "Không giống anh trai mình, anh ấy rất hướng ngoại."
+      "exampleVi": "Không giống anh trai mình, anh ấy rất hướng ngoại.",
+      "definition": "different from someone or something",
+      "definitionVi": "khác với ai đó hoặc cái gì đó"
     },
     {
       "term": "upon",
@@ -110,7 +132,9 @@
       "ipaUk": "/əˈpɒn/",
       "ipaUs": "/əˈpɑːn/",
       "example": "Upon arrival, please check in at the front desk.",
-      "exampleTranslation": "Khi đến nơi, vui lòng làm thủ tục tại quầy lễ tân."
+      "exampleVi": "Khi đến nơi, vui lòng làm thủ tục tại quầy lễ tân.",
+      "definition": "at the time of or immediately after an event",
+      "definitionVi": "vào lúc hoặc ngay sau khi một sự kiện diễn ra"
     },
     {
       "term": "whatever",
@@ -119,7 +143,9 @@
       "ipaUk": "/wɒtˈevə(r)/",
       "ipaUs": "/wətˈevər/",
       "example": "You can choose whatever you like.",
-      "exampleTranslation": "Bạn có thể chọn bất cứ cái gì bạn thích."
+      "exampleVi": "Bạn có thể chọn bất cứ cái gì bạn thích.",
+      "definition": "any thing or everything that is possible or chosen",
+      "definitionVi": "bất cứ thứ gì hoặc mọi thứ có thể hoặc được chọn"
     },
     {
       "term": "whenever",
@@ -128,7 +154,9 @@
       "ipaUk": "/wenˈevə(r)/",
       "ipaUs": "/wenˈevər/",
       "example": "You can call me whenever you need help.",
-      "exampleTranslation": "Bạn có thể gọi tôi bất cứ khi nào bạn cần giúp đỡ."
+      "exampleVi": "Bạn có thể gọi tôi bất cứ khi nào bạn cần giúp đỡ.",
+      "definition": "at any time that something happens",
+      "definitionVi": "vào bất kỳ lúc nào một điều gì đó diễn ra"
     },
     {
       "term": "whether",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈweðə(r)/",
       "ipaUs": "/ˈweðər/",
       "example": "I don't know whether she will come.",
-      "exampleTranslation": "Tôi không biết liệu cô ấy có đến không."
+      "exampleVi": "Tôi không biết liệu cô ấy có đến không.",
+      "definition": "used to show a choice or doubt between two possibilities",
+      "definitionVi": "dùng để biểu thị sự lựa chọn hoặc nghi ngờ giữa hai khả năng"
     },
     {
       "term": "within",
@@ -146,7 +176,9 @@
       "ipaUk": "/wɪˈðɪn/",
       "ipaUs": "/wɪˈðɪn/",
       "example": "You should receive a reply within a week.",
-      "exampleTranslation": "Bạn sẽ nhận được phản hồi trong vòng một tuần."
+      "exampleVi": "Bạn sẽ nhận được phản hồi trong vòng một tuần.",
+      "definition": "before the end of a particular period of time",
+      "definitionVi": "trước khi kết thúc một khoảng thời gian cụ thể"
     }
   ]
 }

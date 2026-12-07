@@ -11,7 +11,9 @@
       "ipaUk": "/bɒnd/",
       "ipaUs": "/bɑːnd/",
       "example": "They formed a strong bond.",
-      "exampleTranslation": "Họ đã hình thành một mối liên kết mạnh mẽ."
+      "exampleVi": "Họ đã hình thành một mối liên kết mạnh mẽ.",
+      "definition": "a close connection or relationship that joins people together",
+      "definitionVi": "mối liên kết hoặc mối quan hệ gần gũi gắn kết mọi người lại với nhau"
     },
     {
       "term": "alien",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈeɪliən/",
       "ipaUs": "/ˈeɪliən/",
       "example": "He is an alien and needs a work permit.",
-      "exampleTranslation": "Anh ấy là người nước ngoài và cần giấy phép lao động."
+      "exampleVi": "Anh ấy là người nước ngoài và cần giấy phép lao động.",
+      "definition": "a person who is living in a country that is not their own",
+      "definitionVi": "người đang sống tại một đất nước không phải của mình"
     },
     {
       "term": "ancestor",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈænsestə(r)/",
       "ipaUs": "/ˈænsestər/",
       "example": "My ancestors came from Ireland.",
-      "exampleTranslation": "Tổ tiên của tôi đến từ Ireland."
+      "exampleVi": "Tổ tiên của tôi đến từ Ireland.",
+      "definition": "a person in your family who lived a long time before you",
+      "definitionVi": "người trong gia đình bạn đã sống từ rất lâu trước bạn"
     },
     {
       "term": "elderly",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈeldəli/",
       "ipaUs": "/ˈeldərli/",
       "example": "The elderly woman walked slowly across the street.",
-      "exampleTranslation": "Người phụ nữ cao tuổi đi chậm qua đường."
+      "exampleVi": "Người phụ nữ cao tuổi đi chậm qua đường.",
+      "definition": "a polite word used to describe someone who is old",
+      "definitionVi": "từ lịch sự dùng để miêu tả một người đã già"
     },
     {
       "term": "fellow",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈfeləʊ/",
       "ipaUs": "/ˈfeloʊ/",
       "example": "She had lunch with her fellow students.",
-      "exampleTranslation": "Cô ấy ăn trưa cùng các bạn học."
+      "exampleVi": "Cô ấy ăn trưa cùng các bạn học.",
+      "definition": "used to describe people who share the same situation, job, or interests",
+      "definitionVi": "dùng để miêu tả những người có chung hoàn cảnh, công việc hoặc sở thích"
     },
     {
       "term": "cute",
@@ -56,7 +66,9 @@
       "ipaUk": "/kjuːt/",
       "ipaUs": "/kjuːt/",
       "example": "The puppy is so cute with its big eyes.",
-      "exampleTranslation": "Chú chó con thật dễ thương với đôi mắt to."
+      "exampleVi": "Chú chó con thật dễ thương với đôi mắt to.",
+      "definition": "attractive and pleasant in a sweet or charming way",
+      "definitionVi": "thu hút và dễ chịu theo cách ngọt ngào hoặc đáng yêu"
     },
     {
       "term": "fool",
@@ -65,7 +77,9 @@
       "ipaUk": "/fuːl/",
       "ipaUs": "/fuːl/",
       "example": "Don't be such a fool!",
-      "exampleTranslation": "Đừng ngốc nghếch như vậy!"
+      "exampleVi": "Đừng ngốc nghếch như vậy!",
+      "definition": "a person who behaves without good sense or judgment",
+      "definitionVi": "người hành xử thiếu khôn ngoan hoặc thiếu suy xét"
     },
     {
       "term": "genius",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈdʒiːniəs/",
       "ipaUs": "/ˈdʒiːniəs/",
       "example": "Leonardo da Vinci was a genius in both art and science.",
-      "exampleTranslation": "Leonardo da Vinci là một thiên tài trong cả nghệ thuật và khoa học."
+      "exampleVi": "Leonardo da Vinci là một thiên tài trong cả nghệ thuật và khoa học.",
+      "definition": "a person with exceptional ability or great natural talent in a particular area",
+      "definitionVi": "người có năng lực vượt trội hoặc tài năng thiên bẩm lớn trong một lĩnh vực"
     },
     {
       "term": "gorgeous",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈɡɔːdʒəs/",
       "ipaUs": "/ˈɡɔːrdʒəs/",
       "example": "She looked gorgeous in that dress.",
-      "exampleTranslation": "Cô ấy trông thật lộng lẫy trong chiếc váy đó."
+      "exampleVi": "Cô ấy trông thật lộng lẫy trong chiếc váy đó.",
+      "definition": "extremely attractive, beautiful, or delightful to look at",
+      "definitionVi": "cực kỳ thu hút, xinh đẹp hoặc thú vị khi nhìn vào"
     },
     {
       "term": "inherit",
@@ -92,7 +110,9 @@
       "ipaUk": "/ɪnˈherɪt/",
       "ipaUs": "/ɪnˈherɪt/",
       "example": "She will inherit the house from her grandmother.",
-      "exampleTranslation": "Cô ấy sẽ thừa kế ngôi nhà từ bà của mình."
+      "exampleVi": "Cô ấy sẽ thừa kế ngôi nhà từ bà của mình.",
+      "definition": "to receive money, property, or title from someone after they die",
+      "definitionVi": "nhận tiền bạc, tài sản hoặc tước hiệu từ ai đó sau khi họ qua đời"
     },
     {
       "term": "self",
@@ -101,7 +121,9 @@
       "ipaUk": "/self/",
       "ipaUs": "/self/",
       "example": "He is trying to find his true self.",
-      "exampleTranslation": "Anh ấy đang cố gắng tìm ra bản thân thật sự của mình."
+      "exampleVi": "Anh ấy đang cố gắng tìm ra bản thân thật sự của mình.",
+      "definition": "the particular character or qualities that make a person who they are",
+      "definitionVi": "tính cách hoặc phẩm chất riêng biệt làm nên bản chất của một người"
     },
     {
       "term": "mate",
@@ -110,7 +132,9 @@
       "ipaUk": "/meɪt/",
       "ipaUs": "/meɪt/",
       "example": "He is my work mate.",
-      "exampleTranslation": "Anh ấy là đồng nghiệp của tôi."
+      "exampleVi": "Anh ấy là đồng nghiệp của tôi.",
+      "definition": "a friend or someone you work or spend time with",
+      "definitionVi": "một người bạn hoặc người làm việc, dành thời gian cùng bạn"
     },
     {
       "term": "membership",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈmembəʃɪp/",
       "ipaUs": "/ˈmembərʃɪp/",
       "example": "Membership of the gym costs £50 per month.",
-      "exampleTranslation": "Phí hội viên phòng tập là 50 bảng mỗi tháng."
+      "exampleVi": "Phí hội viên phòng tập là 50 bảng mỗi tháng.",
+      "definition": "the state of belonging to a club, group, or organization",
+      "definitionVi": "tình trạng là một thành viên của câu lạc bộ, hội nhóm hoặc tổ chức"
     },
     {
       "term": "naked",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈneɪkɪd/",
       "ipaUs": "/ˈneɪkɪd/",
       "example": "The baby was naked after his bath.",
-      "exampleTranslation": "Đứa bé trần truồng sau khi tắm."
+      "exampleVi": "Đứa bé trần truồng sau khi tắm.",
+      "definition": "not wearing any clothes",
+      "definitionVi": "không mặc bất kỳ quần áo nào"
     },
     {
       "term": "romance",
@@ -137,7 +165,9 @@
       "ipaUk": "/rəʊˈmæns/",
       "ipaUs": "/ˈroʊmæns/",
       "example": "Their romance began in Paris.",
-      "exampleTranslation": "Chuyện tình của họ bắt đầu ở Paris."
+      "exampleVi": "Chuyện tình của họ bắt đầu ở Paris.",
+      "definition": "a close, loving relationship between two people",
+      "definitionVi": "mối quan hệ gần gũi, yêu thương giữa hai người"
     },
     {
       "term": "seeker",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈsiːkə(r)/",
       "ipaUs": "/ˈsiːkər/",
       "example": "He is a seeker of truth.",
-      "exampleTranslation": "Anh ấy là một người tìm kiếm sự thật."
+      "exampleVi": "Anh ấy là một người tìm kiếm sự thật.",
+      "definition": "a person who tries to find or obtain something",
+      "definitionVi": "người cố gắng tìm kiếm hoặc đạt được điều gì đó"
     },
     {
       "term": "settler",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈsetlə(r)/",
       "ipaUs": "/ˈsetlər/",
       "example": "The settlers built a small village near the river.",
-      "exampleTranslation": "Những người định cư đã xây dựng một ngôi làng nhỏ gần sông."
+      "exampleVi": "Những người định cư đã xây dựng một ngôi làng nhỏ gần sông.",
+      "definition": "a person who arrives in a new country or area to live there permanently",
+      "definitionVi": "người đến một đất nước hoặc vùng đất mới để sinh sống lâu dài"
     },
     {
       "term": "sexy",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈseksi/",
       "ipaUs": "/ˈseksi/",
       "example": "She wore a sexy dress to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy gợi cảm đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy gợi cảm đến bữa tiệc.",
+      "definition": "sexually attractive or exciting",
+      "definitionVi": "hấp dẫn hoặc lôi cuốn về mặt tình dục"
     },
     {
       "term": "survivor",
@@ -173,7 +209,9 @@
       "ipaUk": "/səˈvaɪvə(r)/",
       "ipaUs": "/sərˈvaɪvər/",
       "example": "She was the only survivor of the crash.",
-      "exampleTranslation": "Cô ấy là người sống sót duy nhất sau vụ tai nạn."
+      "exampleVi": "Cô ấy là người sống sót duy nhất sau vụ tai nạn.",
+      "definition": "a person who continues to live after a dangerous accident, war, or illness",
+      "definitionVi": "người vẫn tiếp tục sống sau một tai nạn nguy hiểm, chiến tranh hoặc bệnh tật"
     },
     {
       "term": "teens",
@@ -182,7 +220,9 @@
       "ipaUk": "/tiːnz/",
       "ipaUs": "/tiːnz/",
       "example": "She is in her teens.",
-      "exampleTranslation": "Cô ấy đang ở tuổi thiếu niên."
+      "exampleVi": "Cô ấy đang ở tuổi thiếu niên.",
+      "definition": "the years of a person's life between the ages of 13 and 19",
+      "definitionVi": "những năm tháng trong cuộc đời một người từ 13 đến 19 tuổi"
     }
   ]
 }

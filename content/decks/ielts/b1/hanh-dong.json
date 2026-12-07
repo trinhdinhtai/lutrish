@@ -11,7 +11,9 @@
       "ipaUk": "/əˈkɜː(r)/",
       "ipaUs": "/əˈkɜːr/",
       "example": "Accidents can occur at any time.",
-      "exampleTranslation": "Tai nạn có thể xảy ra bất cứ lúc nào."
+      "exampleVi": "Tai nạn có thể xảy ra bất cứ lúc nào.",
+      "definition": "to happen or take place",
+      "definitionVi": "xảy ra hoặc diễn ra"
     },
     {
       "term": "require",
@@ -20,7 +22,9 @@
       "ipaUk": "/rɪˈkwaɪə(r)/",
       "ipaUs": "/rɪˈkwaɪər/",
       "example": "This job requires a lot of patience.",
-      "exampleTranslation": "Công việc này đòi hỏi nhiều kiên nhẫn."
+      "exampleVi": "Công việc này đòi hỏi nhiều kiên nhẫn.",
+      "definition": "to need something or make something necessary",
+      "definitionVi": "cần điều gì đó hoặc khiến cho điều gì đó trở nên cần thiết"
     },
     {
       "term": "assist",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈsɪst/",
       "ipaUs": "/əˈsɪst/",
       "example": "She assists her colleagues with the project.",
-      "exampleTranslation": "Cô ấy giúp đỡ đồng nghiệp với dự án."
+      "exampleVi": "Cô ấy giúp đỡ đồng nghiệp với dự án.",
+      "definition": "to help someone by doing part of their work or giving support",
+      "definitionVi": "giúp đỡ ai đó bằng cách làm một phần việc hoặc hỗ trợ họ"
     },
     {
       "term": "locate",
@@ -38,7 +44,9 @@
       "ipaUk": "/ləʊˈkeɪt/",
       "ipaUs": "/ˈloʊkeɪt/",
       "example": "We need to locate the nearest hospital.",
-      "exampleTranslation": "Chúng tôi cần xác định vị trí bệnh viện gần nhất."
+      "exampleVi": "Chúng tôi cần xác định vị trí bệnh viện gần nhất.",
+      "definition": "to find the exact position or place of someone or something",
+      "definitionVi": "tìm ra vị trí chính xác của ai đó hoặc vật gì đó"
     },
     {
       "term": "concentrate",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkɒnsntreɪt/",
       "ipaUs": "/ˈkɑːnsntreɪt/",
       "example": "I need to concentrate on my homework.",
-      "exampleTranslation": "Tôi cần tập trung vào bài tập về nhà."
+      "exampleVi": "Tôi cần tập trung vào bài tập về nhà.",
+      "definition": "to direct all your attention and thoughts towards one thing",
+      "definitionVi": "hướng toàn bộ sự chú ý và suy nghĩ của bạn vào một việc duy nhất"
     },
     {
       "term": "reject",
@@ -56,7 +66,9 @@
       "ipaUk": "/rɪˈdʒekt/",
       "ipaUs": "/rɪˈdʒekt/",
       "example": "She decided to reject the job offer.",
-      "exampleTranslation": "Cô ấy quyết định từ chối lời mời làm việc."
+      "exampleVi": "Cô ấy quyết định từ chối lời mời làm việc.",
+      "definition": "to say no to an offer, idea, or suggestion",
+      "definitionVi": "từ chối một lời đề nghị, ý tưởng hoặc kiến nghị"
     },
     {
       "term": "attach",
@@ -65,7 +77,9 @@
       "ipaUk": "/əˈtætʃ/",
       "ipaUs": "/əˈtætʃ/",
       "example": "Please attach the file to your email.",
-      "exampleTranslation": "Vui lòng đính kèm tệp vào email của bạn."
+      "exampleVi": "Vui lòng đính kèm tệp vào email của bạn.",
+      "definition": "to join or connect one thing to another, such as a file to an electronic note",
+      "definitionVi": "gắn hoặc nối thứ này vào thứ khác, chẳng hạn đính tệp vào thư điện tử"
     },
     {
       "term": "confirm",
@@ -74,7 +88,9 @@
       "ipaUk": "/kənˈfɜːm/",
       "ipaUs": "/kənˈfɜːrm/",
       "example": "Please confirm your email address.",
-      "exampleTranslation": "Vui lòng xác nhận địa chỉ email của bạn."
+      "exampleVi": "Vui lòng xác nhận địa chỉ email của bạn.",
+      "definition": "to state or prove that something is true or correct",
+      "definitionVi": "tuyên bố hoặc chứng minh điều gì đó là đúng sự thật hay chính xác"
     },
     {
       "term": "release",
@@ -83,7 +99,9 @@
       "ipaUk": "/rɪˈliːs/",
       "ipaUs": "/rɪˈliːs/",
       "example": "The police released the suspect after questioning.",
-      "exampleTranslation": "Cảnh sát đã thả nghi phạm sau khi thẩm vấn."
+      "exampleVi": "Cảnh sát đã thả nghi phạm sau khi thẩm vấn.",
+      "definition": "to let someone or something go free from confinement or control",
+      "definitionVi": "cho phép ai đó hoặc vật gì được tự do khỏi nơi giam giữ hay sự kiểm soát"
     },
     {
       "term": "survive",
@@ -92,7 +110,9 @@
       "ipaUk": "/səˈvaɪv/",
       "ipaUs": "/sərˈvaɪv/",
       "example": "He survived the accident.",
-      "exampleTranslation": "Anh ấy đã sống sót sau vụ tai nạn."
+      "exampleVi": "Anh ấy đã sống sót sau vụ tai nạn.",
+      "definition": "to continue to live after an accident, illness, or difficult event",
+      "definitionVi": "tiếp tục sống sót sau một tai nạn, bệnh tật hoặc sự kiện gian nan"
     },
     {
       "term": "admit",
@@ -101,7 +121,9 @@
       "ipaUk": "/ədˈmɪt/",
       "ipaUs": "/ədˈmɪt/",
       "example": "He admitted that he had made a mistake.",
-      "exampleTranslation": "Anh ấy thừa nhận rằng mình đã mắc lỗi."
+      "exampleVi": "Anh ấy thừa nhận rằng mình đã mắc lỗi.",
+      "definition": "to agree, often unwillingly, that something bad or wrong is true",
+      "definitionVi": "thừa nhận, thường là miễn cưỡng, rằng một điều xấu hoặc sai trái là có thật"
     },
     {
       "term": "attract",
@@ -110,7 +132,9 @@
       "ipaUk": "/əˈtrækt/",
       "ipaUs": "/əˈtrækt/",
       "example": "The festival attracts thousands of visitors.",
-      "exampleTranslation": "Lễ hội thu hút hàng nghìn du khách."
+      "exampleVi": "Lễ hội thu hút hàng nghìn du khách.",
+      "definition": "to make people want to come to a place or be interested in something",
+      "definitionVi": "làm cho mọi người muốn đến một nơi hoặc quan tâm đến điều gì đó"
     },
     {
       "term": "bend",
@@ -119,7 +143,9 @@
       "ipaUk": "/bend/",
       "ipaUs": "/bend/",
       "example": "She bent down to pick up the pen.",
-      "exampleTranslation": "Cô ấy cúi xuống nhặt cây bút."
+      "exampleVi": "Cô ấy cúi xuống nhặt cây bút.",
+      "definition": "to move the top part of your body downwards or forwards",
+      "definitionVi": "di chuyển phần trên của cơ thể bạn cúi xuống hoặc hướng về phía trước"
     },
     {
       "term": "bother",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈbɒðə(r)/",
       "ipaUs": "/ˈbɑːðər/",
       "example": "Don't bother to call me back – it's not important.",
-      "exampleTranslation": "Không cần mất công gọi lại cho tôi đâu, chuyện không quan trọng."
+      "exampleVi": "Không cần mất công gọi lại cho tôi đâu, chuyện không quan trọng.",
+      "definition": "to make the effort to do something",
+      "definitionVi": "bỏ công sức hoặc chịu khó để làm một việc gì đó"
     },
     {
       "term": "combine",
@@ -137,7 +165,9 @@
       "ipaUk": "/kəmˈbaɪn/",
       "ipaUs": "/kəmˈbaɪn/",
       "example": "We need to combine our efforts to finish the project.",
-      "exampleTranslation": "Chúng ta cần kết hợp nỗ lực để hoàn thành dự án."
+      "exampleVi": "Chúng ta cần kết hợp nỗ lực để hoàn thành dự án.",
+      "definition": "to join or mix two or more things together",
+      "definitionVi": "kết hợp hoặc hòa trộn hai hay nhiều thứ lại với nhau"
     },
     {
       "term": "determine",
@@ -146,7 +176,9 @@
       "ipaUk": "/dɪˈtɜːmɪn/",
       "ipaUs": "/dɪˈtɜːrmɪn/",
       "example": "We need to determine the cause of the problem.",
-      "exampleTranslation": "Chúng ta cần xác định nguyên nhân của vấn đề."
+      "exampleVi": "Chúng ta cần xác định nguyên nhân của vấn đề.",
+      "definition": "to discover the facts about something or calculate it precisely",
+      "definitionVi": "khám phá ra sự thật về điều gì đó hoặc tính toán nó một cách chính xác"
     },
     {
       "term": "divide",
@@ -155,7 +187,9 @@
       "ipaUk": "/dɪˈvaɪd/",
       "ipaUs": "/dɪˈvaɪd/",
       "example": "We divided the pizza into eight slices.",
-      "exampleTranslation": "Chúng tôi chia chiếc bánh pizza thành tám miếng."
+      "exampleVi": "Chúng tôi chia chiếc bánh pizza thành tám miếng.",
+      "definition": "to separate something into two or more parts",
+      "definitionVi": "tách rời một thứ gì đó thành hai hoặc nhiều phần"
     },
     {
       "term": "effort",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈefət/",
       "ipaUs": "/ˈefərt/",
       "example": "She put a lot of effort into her studies.",
-      "exampleTranslation": "Cô ấy đã nỗ lực rất nhiều vào việc học."
+      "exampleVi": "Cô ấy đã nỗ lực rất nhiều vào việc học.",
+      "definition": "the physical or mental energy needed to do something",
+      "definitionVi": "năng lượng thể chất hoặc tinh thần cần dùng để hoàn thành việc gì đó"
     },
     {
       "term": "entry",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈentri/",
       "ipaUs": "/ˈentri/",
       "example": "Entry to the building is restricted after 8 p.m.",
-      "exampleTranslation": "Việc vào toà nhà bị hạn chế sau 8 giờ tối."
+      "exampleVi": "Việc vào toà nhà bị hạn chế sau 8 giờ tối.",
+      "definition": "the act of coming or going into a place",
+      "definitionVi": "hành động đi vào hoặc bước chân vào một địa điểm"
     },
     {
       "term": "escape",
@@ -182,7 +220,9 @@
       "ipaUk": "/ɪˈskeɪp/",
       "ipaUs": "/ɪˈskeɪp/",
       "example": "The prisoner escaped from jail.",
-      "exampleTranslation": "Tù nhân đã trốn thoát khỏi nhà tù."
+      "exampleVi": "Tù nhân đã trốn thoát khỏi nhà tù.",
+      "definition": "to get away from a dangerous or unpleasant place or situation",
+      "definitionVi": "thoát khỏi một nơi hoặc tình huống nguy hiểm, khó chịu"
     },
     {
       "term": "examine",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɪɡˈzæmɪn/",
       "ipaUs": "/ɪɡˈzæmɪn/",
       "example": "The committee will examine the proposal carefully.",
-      "exampleTranslation": "Uỷ ban sẽ xem xét đề xuất một cách cẩn thận."
+      "exampleVi": "Uỷ ban sẽ xem xét đề xuất một cách cẩn thận.",
+      "definition": "to look at something very carefully to learn more about it",
+      "definitionVi": "nhìn kỹ điều gì đó để tìm hiểu thêm về nó"
     },
     {
       "term": "explode",
@@ -200,7 +242,9 @@
       "ipaUk": "/ɪkˈspləʊd/",
       "ipaUs": "/ɪkˈsploʊd/",
       "example": "The bomb exploded in the middle of the street.",
-      "exampleTranslation": "Quả bom đã nổ giữa đường phố."
+      "exampleVi": "Quả bom đã nổ giữa đường phố.",
+      "definition": "to burst loudly with sudden force and cause damage",
+      "definitionVi": "vỡ tung phát ra tiếng lớn với lực bất ngờ và gây thiệt hại"
     },
     {
       "term": "explosion",
@@ -209,7 +253,9 @@
       "ipaUk": "/ɪkˈspləʊʒn/",
       "ipaUs": "/ɪkˈsploʊʒn/",
       "example": "The explosion was heard miles away.",
-      "exampleTranslation": "Vụ nổ đã được nghe thấy từ cách xa hàng dặm."
+      "exampleVi": "Vụ nổ đã được nghe thấy từ cách xa hàng dặm.",
+      "definition": "a sudden and violent burst that makes a very loud noise",
+      "definitionVi": "một sự nổ tung bất ngờ và dữ dội tạo ra tiếng ồn rất lớn"
     },
     {
       "term": "fasten",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈfɑːsn/",
       "ipaUs": "/ˈfæsn/",
       "example": "Please fasten your seatbelt.",
-      "exampleTranslation": "Vui lòng thắt dây an toàn."
+      "exampleVi": "Vui lòng thắt dây an toàn.",
+      "definition": "to join together the two sides of something, such as a belt",
+      "definitionVi": "nối hai đầu của vật gì đó lại với nhau, chẳng hạn như dây an toàn"
     },
     {
       "term": "flow",
@@ -227,7 +275,9 @@
       "ipaUk": "/fləʊ/",
       "ipaUs": "/floʊ/",
       "example": "The river flows gently through the valley.",
-      "exampleTranslation": "Dòng sông chảy nhẹ nhàng qua thung lũng."
+      "exampleVi": "Dòng sông chảy nhẹ nhàng qua thung lũng.",
+      "definition": "to move in a smooth and continuous way, like water",
+      "definitionVi": "chuyển động một cách êm đềm và liên tục, giống như nước"
     },
     {
       "term": "gather",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈɡæðə(r)/",
       "ipaUs": "/ˈɡæðər/",
       "example": "A crowd gathered in the square.",
-      "exampleTranslation": "Một đám đông tụ tập ở quảng trường."
+      "exampleVi": "Một đám đông tụ tập ở quảng trường.",
+      "definition": "to come together in one place to form a group",
+      "definitionVi": "tụ lại cùng một nơi để tạo thành một nhóm"
     },
     {
       "term": "hang",
@@ -245,7 +297,9 @@
       "ipaUk": "/hæŋ/",
       "ipaUs": "/hæŋ/",
       "example": "The picture hangs on the wall.",
-      "exampleTranslation": "Bức tranh treo trên tường."
+      "exampleVi": "Bức tranh treo trên tường.",
+      "definition": "to be fixed to a higher place with the lower part free",
+      "definitionVi": "được gắn ở một vị trí cao với phần dưới lơ lửng tự do"
     },
     {
       "term": "hurry",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈhʌri/",
       "ipaUs": "/ˈhɜːri/",
       "example": "We need to hurry or we'll miss the bus.",
-      "exampleTranslation": "Chúng ta cần nhanh lên nếu không sẽ lỡ xe buýt."
+      "exampleVi": "Chúng ta cần nhanh lên nếu không sẽ lỡ xe buýt.",
+      "definition": "to move or act quickly because you do not have much time",
+      "definitionVi": "di chuyển hoặc hành động nhanh vì bạn không có nhiều thời gian"
     },
     {
       "term": "intend",
@@ -263,7 +319,9 @@
       "ipaUk": "/ɪnˈtend/",
       "ipaUs": "/ɪnˈtend/",
       "example": "I intend to finish this report by tomorrow.",
-      "exampleTranslation": "Tôi dự định hoàn thành báo cáo này vào ngày mai."
+      "exampleVi": "Tôi dự định hoàn thành báo cáo này vào ngày mai.",
+      "definition": "to have something in your mind as a plan or purpose",
+      "definitionVi": "có điều gì đó trong tâm trí như một kế hoạch hoặc mục đích"
     },
     {
       "term": "lay",
@@ -272,7 +330,9 @@
       "ipaUk": "/leɪ/",
       "ipaUs": "/leɪ/",
       "example": "Please lay the book on the table.",
-      "exampleTranslation": "Làm ơn đặt cuốn sách lên bàn."
+      "exampleVi": "Làm ơn đặt cuốn sách lên bàn.",
+      "definition": "to put something down gently and carefully in a flat position",
+      "definitionVi": "đặt một vật gì đó xuống nhẹ nhàng và cẩn thận ở tư thế nằm ngang"
     },
     {
       "term": "prove",
@@ -281,7 +341,9 @@
       "ipaUk": "/pruːv/",
       "ipaUs": "/pruːv/",
       "example": "He tried to prove his innocence in court.",
-      "exampleTranslation": "Anh ấy cố gắng chứng minh sự vô tội của mình trước toà."
+      "exampleVi": "Anh ấy cố gắng chứng minh sự vô tội của mình trước toà.",
+      "definition": "to show that something is true by using facts or evidence",
+      "definitionVi": "cho thấy điều gì đó là sự thật bằng cách dùng chứng cứ hay sự kiện"
     },
     {
       "term": "reflect",
@@ -290,7 +352,9 @@
       "ipaUk": "/rɪˈflekt/",
       "ipaUs": "/rɪˈflekt/",
       "example": "The trees were reflected in the lake.",
-      "exampleTranslation": "Hàng cây phản chiếu trên mặt hồ."
+      "exampleVi": "Hàng cây phản chiếu trên mặt hồ.",
+      "definition": "to show the image of somebody or something on a shiny surface",
+      "definitionVi": "chiếu hình ảnh của ai đó hoặc vật gì trên một bề mặt sáng bóng"
     },
     {
       "term": "relate",
@@ -299,7 +363,9 @@
       "ipaUk": "/rɪˈleɪt/",
       "ipaUs": "/rɪˈleɪt/",
       "example": "The report relates rising crime to unemployment.",
-      "exampleTranslation": "Bản báo cáo liên hệ tình trạng tội phạm gia tăng với nạn thất nghiệp."
+      "exampleVi": "Bản báo cáo liên hệ tình trạng tội phạm gia tăng với nạn thất nghiệp.",
+      "definition": "to show a connection between two or more things",
+      "definitionVi": "chỉ ra mối liên hệ giữa hai hoặc nhiều điều với nhau"
     },
     {
       "term": "remain",
@@ -308,7 +374,9 @@
       "ipaUk": "/rɪˈmeɪn/",
       "ipaUs": "/rɪˈmeɪn/",
       "example": "She remained silent.",
-      "exampleTranslation": "Cô ấy vẫn im lặng."
+      "exampleVi": "Cô ấy vẫn im lặng.",
+      "definition": "to continue to be in the same state or condition",
+      "definitionVi": "tiếp tục ở trong cùng một trạng thái hay tình trạng"
     },
     {
       "term": "represent",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˌreprɪˈzent/",
       "ipaUs": "/ˌreprɪˈzent/",
       "example": "The painting represents a beautiful landscape.",
-      "exampleTranslation": "Bức tranh thể hiện một phong cảnh đẹp."
+      "exampleVi": "Bức tranh thể hiện một phong cảnh đẹp.",
+      "definition": "to show or describe something in a picture, sign, or symbol",
+      "definitionVi": "thể hiện hoặc miêu tả điều gì đó qua tranh ảnh, dấu hiệu hoặc biểu tượng"
     },
     {
       "term": "roll",
@@ -326,7 +396,9 @@
       "ipaUk": "/rəʊl/",
       "ipaUs": "/roʊl/",
       "example": "The ball rolled down the hill.",
-      "exampleTranslation": "Quả bóng lăn xuống đồi."
+      "exampleVi": "Quả bóng lăn xuống đồi.",
+      "definition": "to move along a surface by turning over and over",
+      "definitionVi": "di chuyển dọc theo bề mặt bằng cách lăn tròn liên tục"
     },
     {
       "term": "set",
@@ -335,7 +407,9 @@
       "ipaUk": "/set/",
       "ipaUs": "/set/",
       "example": "She set the table for dinner.",
-      "exampleTranslation": "Cô ấy đã dọn bàn ăn tối."
+      "exampleVi": "Cô ấy đã dọn bàn ăn tối.",
+      "definition": "to put things like plates and knives on a table for a meal",
+      "definitionVi": "bày các đồ như đĩa và dao nĩa lên bàn ăn"
     },
     {
       "term": "shine",
@@ -344,7 +418,9 @@
       "ipaUk": "/ʃaɪn/",
       "ipaUs": "/ʃaɪn/",
       "example": "The sun shines brightly in the summer.",
-      "exampleTranslation": "Mặt trời chiếu sáng rực rỡ vào mùa hè."
+      "exampleVi": "Mặt trời chiếu sáng rực rỡ vào mùa hè.",
+      "definition": "to send out or produce bright light",
+      "definitionVi": "phát ra ánh sáng rực rỡ"
     },
     {
       "term": "sink",
@@ -353,7 +429,9 @@
       "ipaUk": "/sɪŋk/",
       "ipaUs": "/sɪŋk/",
       "example": "The boat began to sink slowly.",
-      "exampleTranslation": "Con thuyền bắt đầu chìm từ từ."
+      "exampleVi": "Con thuyền bắt đầu chìm từ từ.",
+      "definition": "to go down below the surface of water or soft ground",
+      "definitionVi": "đi xuống dưới bề mặt nước hoặc nền đất mềm"
     },
     {
       "term": "spread",
@@ -362,7 +440,9 @@
       "ipaUk": "/spred/",
       "ipaUs": "/spred/",
       "example": "The news spread quickly through the town.",
-      "exampleTranslation": "Tin tức lan truyền nhanh chóng khắp thị trấn."
+      "exampleVi": "Tin tức lan truyền nhanh chóng khắp thị trấn.",
+      "definition": "to reach or affect more people or a larger area",
+      "definitionVi": "chạm đến hoặc ảnh hưởng tới nhiều người hơn hoặc một khu vực rộng hơn"
     },
     {
       "term": "stick",
@@ -371,7 +451,9 @@
       "ipaUk": "/stɪk/",
       "ipaUs": "/stɪk/",
       "example": "I stuck the poster on the wall.",
-      "exampleTranslation": "Tôi đã dán tấm áp phích lên tường."
+      "exampleVi": "Tôi đã dán tấm áp phích lên tường.",
+      "definition": "to attach one thing to another using glue or tape",
+      "definitionVi": "gắn một vật vào vật khác bằng cách sử dụng keo hoặc băng dính"
     },
     {
       "term": "tend",
@@ -380,7 +462,9 @@
       "ipaUk": "/tend/",
       "ipaUs": "/tend/",
       "example": "People tend to eat more in winter.",
-      "exampleTranslation": "Mọi người có xu hướng ăn nhiều hơn vào mùa đông."
+      "exampleVi": "Mọi người có xu hướng ăn nhiều hơn vào mùa đông.",
+      "definition": "to be likely to behave in a particular way or to often do something",
+      "definitionVi": "có khả năng cư xử theo một cách cụ thể hoặc hay làm điều gì đó"
     }
   ]
 }

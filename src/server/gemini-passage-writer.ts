@@ -7,15 +7,7 @@ import {
   type SentencePair,
   type Written,
 } from "@/core";
-
-const MODEL = "gemini-3.8-flash";
-
-/**
- * Gemini 3.8 Flash's standard price in USD per million tokens; thinking
- * tokens are billed as output. The lower launch price ends on 2026-12-31,
- * so estimates use this one.
- */
-const PRICE = { input: 1.5, output: 7.5 };
+import { GEMINI_MODEL, GEMINI_PRICE, geminiCost } from "./gemini";
 
 /**
  * Rough token counts behind the estimate. They are guesses: compare them
@@ -42,18 +34,6 @@ Every text is about everyday work in a Vietnamese company or one working with fo
 The English is natural and correct, and fits the CEFR level asked for: vocabulary and grammar a learner at that level can read.
 The Vietnamese is how a Vietnamese office worker would really say or write the same thing: natural, not word-for-word. Use Vietnamese words where they are usual ("cuộc họp", "hạn chót"), but keep English loanwords that offices use as they are ("email", "deadline", "KPI") when a Vietnamese word would sound stiff.`;
 
-function cost(usage: {
-  promptTokenCount?: number;
-  candidatesTokenCount?: number;
-  thoughtsTokenCount?: number;
-}): number {
-  const output =
-    (usage.candidatesTokenCount ?? 0) + (usage.thoughtsTokenCount ?? 0);
-  return (
-    ((usage.promptTokenCount ?? 0) * PRICE.input + output * PRICE.output) / 1e6
-  );
-}
-
 function describe(brief: PassageBrief): string {
   return `CEFR level: ${brief.level}. Topic: ${brief.topic}.`;
 }
@@ -73,7 +53,7 @@ export function createGeminiPassageWriter(apiKey: string): PassageWriter {
     read: (json: unknown) => T[] | null,
   ): Promise<Written<T[]>> {
     const response = await ai.models.generateContent({
-      model: MODEL,
+      model: GEMINI_MODEL,
       contents: prompt,
       config: {
         systemInstruction: SYSTEM,
@@ -91,7 +71,7 @@ export function createGeminiPassageWriter(apiKey: string): PassageWriter {
     }
     return {
       result: read(json) ?? [],
-      costUsd: cost(response.usageMetadata ?? {}),
+      costUsd: geminiCost(response.usageMetadata ?? {}),
     };
   }
 
@@ -103,7 +83,7 @@ export function createGeminiPassageWriter(apiKey: string): PassageWriter {
         ESTIMATE.thinking +
         count * ESTIMATE.planOutputPerScenario +
         count * (ESTIMATE.thinking + pairs * ESTIMATE.outputPerPair);
-      return (input * PRICE.input + output * PRICE.output) / 1e6;
+      return (input * GEMINI_PRICE.input + output * GEMINI_PRICE.output) / 1e6;
     },
 
     planScenarios(brief) {

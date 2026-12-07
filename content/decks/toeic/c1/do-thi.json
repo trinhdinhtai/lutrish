@@ -11,7 +11,9 @@
       "ipaUk": "/rɪˈzaɪd/",
       "ipaUs": "/rɪˈzaɪd/",
       "example": "They reside in a small village in the countryside.",
-      "exampleTranslation": "Họ cư trú tại một ngôi làng nhỏ ở vùng quê."
+      "exampleVi": "Họ cư trú tại một ngôi làng nhỏ ở vùng quê.",
+      "definition": "to live in a particular place permanently or for a long time",
+      "definitionVi": "sống ở một nơi cụ thể lâu dài hoặc trong một thời gian dài"
     },
     {
       "term": "erect",
@@ -20,7 +22,9 @@
       "ipaUk": "/ɪˈrekt/",
       "ipaUs": "/ɪˈrekt/",
       "example": "They plan to erect a new building in the town centre.",
-      "exampleTranslation": "Họ dự định dựng một toà nhà mới ở trung tâm thành phố."
+      "exampleVi": "Họ dự định dựng một toà nhà mới ở trung tâm thành phố.",
+      "definition": "to build or put up a structure such as a building, wall, or monument",
+      "definitionVi": "xây dựng hoặc dựng lên một công trình như toà nhà, bức tường hoặc tượng đài"
     },
     {
       "term": "homeland",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈhəʊmlænd/",
       "ipaUs": "/ˈhoʊmlænd/",
       "example": "He missed his homeland after years abroad.",
-      "exampleTranslation": "Anh ấy nhớ quê hương sau nhiều năm ở nước ngoài."
+      "exampleVi": "Anh ấy nhớ quê hương sau nhiều năm ở nước ngoài.",
+      "definition": "the country where you were born or where you feel you belong",
+      "definitionVi": "quốc gia nơi bạn sinh ra hoặc nơi bạn cảm thấy mình thuộc về"
     },
     {
       "term": "mainland",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈmeɪnlænd/",
       "ipaUs": "/ˈmeɪnlænd/",
       "example": "They took a ferry from the island to the mainland.",
-      "exampleTranslation": "Họ đi phà từ đảo vào đất liền."
+      "exampleVi": "Họ đi phà từ đảo vào đất liền.",
+      "definition": "the largest part of a country, rather than its surrounding islands",
+      "definitionVi": "phần đất lớn nhất của một quốc gia, thay vì các đảo bao quanh nó"
     },
     {
       "term": "municipal",
@@ -47,7 +55,9 @@
       "ipaUk": "/mjuːˈnɪsɪpl/",
       "ipaUs": "/mjuːˈnɪsɪpl/",
       "example": "The municipal government is responsible for local parks.",
-      "exampleTranslation": "Chính quyền đô thị chịu trách nhiệm về các công viên địa phương."
+      "exampleVi": "Chính quyền đô thị chịu trách nhiệm về các công viên địa phương.",
+      "definition": "connected with the local government of a city, town, or district",
+      "definitionVi": "liên quan đến chính quyền địa phương của một thành phố, thị trấn hoặc quận huyện"
     },
     {
       "term": "neighbouring",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈneɪbərɪŋ/",
       "ipaUs": "/ˈneɪbərɪŋ/",
       "example": "They visited the neighbouring towns during their trip.",
-      "exampleTranslation": "Họ đã thăm các thị trấn lân cận trong chuyến đi."
+      "exampleVi": "Họ đã thăm các thị trấn lân cận trong chuyến đi.",
+      "definition": "located near or next to another place",
+      "definitionVi": "nằm gần hoặc ở ngay bên cạnh một nơi khác"
     },
     {
       "term": "pathway",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈpɑːθweɪ/",
       "ipaUs": "/ˈpæθweɪ/",
       "example": "The pathway leads to the garden.",
-      "exampleTranslation": "Lối đi dẫn đến khu vườn."
+      "exampleVi": "Lối đi dẫn đến khu vườn.",
+      "definition": "a narrow track or path designed for people to walk on",
+      "definitionVi": "một lối đi hẹp dành cho người đi bộ"
     },
     {
       "term": "province",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈprɒvɪns/",
       "ipaUs": "/ˈprɑːvɪns/",
       "example": "She lives in a small province in the north.",
-      "exampleTranslation": "Cô ấy sống ở một tỉnh nhỏ ở phía bắc."
+      "exampleVi": "Cô ấy sống ở một tỉnh nhỏ ở phía bắc.",
+      "definition": "one of the main administrative divisions of a country",
+      "definitionVi": "một trong các đơn vị hành chính chính của một quốc gia"
     },
     {
       "term": "provincial",
@@ -83,7 +99,9 @@
       "ipaUk": "/prəˈvɪnʃl/",
       "ipaUs": "/prəˈvɪnʃl/",
       "example": "The provincial government announced new policies.",
-      "exampleTranslation": "Chính quyền tỉnh đã công bố các chính sách mới."
+      "exampleVi": "Chính quyền tỉnh đã công bố các chính sách mới.",
+      "definition": "relating to an administrative area outside the capital city of a country",
+      "definitionVi": "liên quan đến một khu vực hành chính nằm ngoài thủ đô của một quốc gia"
     },
     {
       "term": "reconstruction",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˌriːkənˈstrʌkʃn/",
       "ipaUs": "/ˌriːkənˈstrʌkʃn/",
       "example": "The reconstruction of the bridge took two years.",
-      "exampleTranslation": "Việc tái thiết cây cầu mất hai năm."
+      "exampleVi": "Việc tái thiết cây cầu mất hai năm.",
+      "definition": "the activity of building something again after it has been damaged or destroyed",
+      "definitionVi": "hoạt động xây dựng lại thứ gì đó sau khi nó đã bị hư hại hoặc phá huỷ"
     },
     {
       "term": "residence",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈrezɪdəns/",
       "ipaUs": "/ˈrezɪdəns/",
       "example": "Please write your place of residence on the form.",
-      "exampleTranslation": "Vui lòng ghi nơi cư trú của bạn vào mẫu đơn."
+      "exampleVi": "Vui lòng ghi nơi cư trú của bạn vào mẫu đơn.",
+      "definition": "a house or other place where someone lives",
+      "definitionVi": "một ngôi nhà hoặc nơi chốn khác mà một người sinh sống"
     },
     {
       "term": "situated",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈsɪtʃueɪtɪd/",
       "ipaUs": "/ˈsɪtʃueɪtɪd/",
       "example": "The hotel is situated near the beach.",
-      "exampleTranslation": "Khách sạn toạ lạc gần bãi biển."
+      "exampleVi": "Khách sạn toạ lạc gần bãi biển.",
+      "definition": "placed or located in a particular position",
+      "definitionVi": "được đặt hoặc toạ lạc ở một vị trí cụ thể"
     },
     {
       "term": "suburban",
@@ -119,7 +143,9 @@
       "ipaUk": "/səˈbɜːbən/",
       "ipaUs": "/səˈbɜːrbən/",
       "example": "Suburban life is often quieter than city life.",
-      "exampleTranslation": "Cuộc sống ngoại ô thường yên tĩnh hơn cuộc sống thành phố."
+      "exampleVi": "Cuộc sống ngoại ô thường yên tĩnh hơn cuộc sống thành phố.",
+      "definition": "in or related to an area where people live outside the centre of a city",
+      "definitionVi": "ở hoặc liên quan đến khu vực nơi mọi người sinh sống bên ngoài trung tâm thành phố"
     }
   ]
 }

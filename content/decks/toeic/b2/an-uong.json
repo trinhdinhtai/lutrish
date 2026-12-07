@@ -11,7 +11,9 @@
       "ipaUk": "/ˈbɪtə(r)/",
       "ipaUs": "/ˈbɪtər/",
       "example": "The medicine tastes bitter.",
-      "exampleTranslation": "Thuốc có vị đắng."
+      "exampleVi": "Thuốc có vị đắng.",
+      "definition": "having a strong, sharp, unpleasant taste, like black coffee without sugar",
+      "definitionVi": "có vị mạnh, sắc, khó chịu, giống như cà phê đen không đường"
     },
     {
       "term": "chop",
@@ -20,7 +22,9 @@
       "ipaUk": "/tʃɒp/",
       "ipaUs": "/tʃɑːp/",
       "example": "She chopped the onions finely.",
-      "exampleTranslation": "Cô ấy băm nhỏ hành tây."
+      "exampleVi": "Cô ấy băm nhỏ hành tây.",
+      "definition": "to cut something into smaller pieces using a knife or sharp tool",
+      "definitionVi": "cắt thứ gì đó thành những miếng nhỏ hơn bằng dao hoặc dụng cụ sắc"
     },
     {
       "term": "dairy",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈdeəri/",
       "ipaUs": "/ˈderi/",
       "example": "The store sells dairy products like milk and cheese.",
-      "exampleTranslation": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai."
+      "exampleVi": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai.",
+      "definition": "foods that are made from milk, such as butter, cheese, and yogurt",
+      "definitionVi": "các loại thực phẩm được làm từ sữa, chẳng hạn như bơ, phô mai và sữa chua"
     },
     {
       "term": "flavour",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈfleɪvə(r)/",
       "ipaUs": "/ˈfleɪvər/",
       "example": "I love the flavour of chocolate ice cream.",
-      "exampleTranslation": "Tôi thích hương vị kem sô cô la."
+      "exampleVi": "Tôi thích hương vị kem sô cô la.",
+      "definition": "the particular taste of food or drink in your mouth",
+      "definitionVi": "mùi vị cụ thể của thức ăn hoặc đồ uống trong miệng của bạn"
     },
     {
       "term": "grocery",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈɡrəʊsəri/",
       "ipaUs": "/ˈɡroʊsəri/",
       "example": "I need to buy groceries for the week.",
-      "exampleTranslation": "Tôi cần mua hàng tạp hoá cho tuần này."
+      "exampleVi": "Tôi cần mua hàng tạp hoá cho tuần này.",
+      "definition": "food and other items that you buy to use in the house",
+      "definitionVi": "thực phẩm và các đồ dùng khác mà bạn mua để sử dụng trong nhà"
     },
     {
       "term": "herb",
@@ -56,7 +66,9 @@
       "ipaUk": "/hɜːb/",
       "ipaUs": "/ɜːrb/",
       "example": "Basil is a common herb used in cooking.",
-      "exampleTranslation": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn."
+      "exampleVi": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn.",
+      "definition": "a plant whose leaves, flowers, or seeds are used to add taste to food or make medicine",
+      "definitionVi": "loài thực vật có lá, hoa hoặc hạt dùng để tạo hương vị cho món ăn hoặc làm thuốc"
     },
     {
       "term": "raw",
@@ -65,7 +77,9 @@
       "ipaUk": "/rɔː/",
       "ipaUs": "/rɔː/",
       "example": "Sushi is made with raw fish.",
-      "exampleTranslation": "Sushi được làm từ cá sống."
+      "exampleVi": "Sushi được làm từ cá sống.",
+      "definition": "not cooked, or in a natural state without being heated",
+      "definitionVi": "chưa được nấu chín, hoặc ở trạng thái tự nhiên không qua gia nhiệt"
     },
     {
       "term": "organic",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɔːˈɡænɪk/",
       "ipaUs": "/ɔːrˈɡænɪk/",
       "example": "I prefer organic vegetables.",
-      "exampleTranslation": "Tôi thích rau hữu cơ hơn."
+      "exampleVi": "Tôi thích rau hữu cơ hơn.",
+      "definition": "produced without using artificial chemicals or pesticides",
+      "definitionVi": "được sản xuất mà không sử dụng hóa chất nhân tạo hoặc thuốc trừ sâu"
     },
     {
       "term": "protein",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈprəʊtiːn/",
       "ipaUs": "/ˈproʊtiːn/",
       "example": "Eggs are a good source of protein.",
-      "exampleTranslation": "Trứng là nguồn protein tốt."
+      "exampleVi": "Trứng là nguồn protein tốt.",
+      "definition": "a substance found in food such as meat, eggs, and beans, which helps bodies grow",
+      "definitionVi": "chất có trong thực phẩm như thịt, trứng và đậu, giúp cơ thể phát triển"
     },
     {
       "term": "spice",
@@ -92,7 +110,9 @@
       "ipaUk": "/spaɪs/",
       "ipaUs": "/spaɪs/",
       "example": "She added some spice to the soup to give it more flavour.",
-      "exampleTranslation": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn."
+      "exampleVi": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn.",
+      "definition": "a dried part of a plant used to give food a strong, pleasant taste or smell",
+      "definitionVi": "phần thực vật phơi khô dùng để mang lại hương vị hoặc mùi thơm mạnh mẽ cho món ăn"
     },
     {
       "term": "swallow",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈswɒləʊ/",
       "ipaUs": "/ˈswɑːloʊ/",
       "example": "He swallowed the pill with a glass of water.",
-      "exampleTranslation": "Anh ấy nuốt viên thuốc với một cốc nước."
+      "exampleVi": "Anh ấy nuốt viên thuốc với một cốc nước.",
+      "definition": "to move food or liquid down your throat into your stomach",
+      "definitionVi": "đưa thức ăn hoặc chất lỏng qua cổ họng xuống dạ dày của bạn"
     },
     {
       "term": "wheat",
@@ -110,7 +132,9 @@
       "ipaUk": "/wiːt/",
       "ipaUs": "/wiːt/",
       "example": "Farmers harvest wheat in the summer.",
-      "exampleTranslation": "Nông dân thu hoạch lúa mì vào mùa hè."
+      "exampleVi": "Nông dân thu hoạch lúa mì vào mùa hè.",
+      "definition": "a plant with grain that is used to make flour for bread and pasta",
+      "definitionVi": "cây có hạt dùng để làm bột mì làm bánh mì và mì ống"
     }
   ]
 }

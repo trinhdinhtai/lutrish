@@ -11,7 +11,9 @@
       "ipaUk": "/aɪˈdentɪfaɪ/",
       "ipaUs": "/aɪˈdentɪfaɪ/",
       "example": "Can you identify the man in this photo?",
-      "exampleTranslation": "Bạn có thể nhận dạng người đàn ông trong bức ảnh này không?"
+      "exampleVi": "Bạn có thể nhận dạng người đàn ông trong bức ảnh này không?",
+      "definition": "to recognize someone or something and say who or what they are",
+      "definitionVi": "nhận ra ai đó hoặc thứ gì đó và nói họ hoặc nó là ai, là gì"
     },
     {
       "term": "involve",
@@ -20,7 +22,9 @@
       "ipaUk": "/ɪnˈvɒlv/",
       "ipaUs": "/ɪnˈvɑːlv/",
       "example": "The job involves a lot of travel.",
-      "exampleTranslation": "Công việc này bao gồm nhiều chuyến đi."
+      "exampleVi": "Công việc này bao gồm nhiều chuyến đi.",
+      "definition": "to include something as a necessary part or result",
+      "definitionVi": "bao gồm điều gì đó như một phần hoặc kết quả cần thiết"
     },
     {
       "term": "achieve",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈtʃiːv/",
       "ipaUs": "/əˈtʃiːv/",
       "example": "She worked hard and achieved good grades this term.",
-      "exampleTranslation": "Cô ấy học chăm chỉ và đạt điểm cao trong học kỳ này."
+      "exampleVi": "Cô ấy học chăm chỉ và đạt điểm cao trong học kỳ này.",
+      "definition": "to succeed in getting something good, usually after working hard",
+      "definitionVi": "thành công có được điều gì tốt đẹp, thường sau khi làm việc chăm chỉ"
     },
     {
       "term": "affect",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈfekt/",
       "ipaUs": "/əˈfekt/",
       "example": "The weather can affect your mood.",
-      "exampleTranslation": "Thời tiết có thể ảnh hưởng đến tâm trạng của bạn."
+      "exampleVi": "Thời tiết có thể ảnh hưởng đến tâm trạng của bạn.",
+      "definition": "to cause a change in someone or something",
+      "definitionVi": "gây ra sự thay đổi ở ai đó hoặc điều gì đó"
     },
     {
       "term": "remove",
@@ -47,7 +55,9 @@
       "ipaUk": "/rɪˈmuːv/",
       "ipaUs": "/rɪˈmuːv/",
       "example": "The police removed the protesters from the building.",
-      "exampleTranslation": "Cảnh sát đã đưa những người biểu tình ra khỏi toà nhà."
+      "exampleVi": "Cảnh sát đã đưa những người biểu tình ra khỏi toà nhà.",
+      "definition": "to take someone or something away from a place",
+      "definitionVi": "đưa ai đó hoặc thứ gì đó rời khỏi một nơi"
     },
     {
       "term": "accept",
@@ -56,7 +66,9 @@
       "ipaUk": "/əkˈsept/",
       "ipaUs": "/əkˈsept/",
       "example": "I accept your invitation to the party.",
-      "exampleTranslation": "Tôi chấp nhận lời mời dự tiệc của bạn."
+      "exampleVi": "Tôi chấp nhận lời mời dự tiệc của bạn.",
+      "definition": "to agree to take or receive something that is offered",
+      "definitionVi": "đồng ý lấy hoặc nhận thứ gì đó được đưa ra"
     },
     {
       "term": "act",
@@ -65,7 +77,9 @@
       "ipaUk": "/ækt/",
       "ipaUs": "/ækt/",
       "example": "We must act quickly to solve the problem.",
-      "exampleTranslation": "Chúng ta phải hành động nhanh chóng để giải quyết vấn đề."
+      "exampleVi": "Chúng ta phải hành động nhanh chóng để giải quyết vấn đề.",
+      "definition": "to do something, especially to solve a problem or deal with a situation",
+      "definitionVi": "làm điều gì đó, đặc biệt để giải quyết vấn đề hoặc xử lý một tình huống"
     },
     {
       "term": "allow",
@@ -74,7 +88,9 @@
       "ipaUk": "/əˈlaʊ/",
       "ipaUs": "/əˈlaʊ/",
       "example": "My parents allow me to stay up late.",
-      "exampleTranslation": "Bố mẹ tôi cho phép tôi thức khuya."
+      "exampleVi": "Bố mẹ tôi cho phép tôi thức khuya.",
+      "definition": "to give someone permission to do something",
+      "definitionVi": "cho phép ai đó làm một điều gì đó"
     },
     {
       "term": "appear",
@@ -83,7 +99,9 @@
       "ipaUk": "/əˈpɪə(r)/",
       "ipaUs": "/əˈpɪr/",
       "example": "A rainbow appeared after the rain.",
-      "exampleTranslation": "Một cầu vồng xuất hiện sau cơn mưa."
+      "exampleVi": "Một cầu vồng xuất hiện sau cơn mưa.",
+      "definition": "to start to be seen or to arrive somewhere suddenly",
+      "definitionVi": "bắt đầu được nhìn thấy hoặc bất ngờ đến một nơi nào đó"
     },
     {
       "term": "avoid",
@@ -92,7 +110,9 @@
       "ipaUk": "/əˈvɔɪd/",
       "ipaUs": "/əˈvɔɪd/",
       "example": "She avoids eating fast food to stay healthy.",
-      "exampleTranslation": "Cô ấy tránh ăn đồ ăn nhanh để giữ sức khoẻ."
+      "exampleVi": "Cô ấy tránh ăn đồ ăn nhanh để giữ sức khoẻ.",
+      "definition": "to stay away from someone or something, or try not to do something",
+      "definitionVi": "tránh xa ai đó hoặc thứ gì đó, hoặc cố gắng không làm điều gì"
     },
     {
       "term": "burn",
@@ -101,7 +121,9 @@
       "ipaUk": "/bɜːn/",
       "ipaUs": "/bɜːrn/",
       "example": "The fire burned brightly.",
-      "exampleTranslation": "Ngọn lửa cháy sáng."
+      "exampleVi": "Ngọn lửa cháy sáng.",
+      "definition": "to produce flames and heat, or to be destroyed by fire",
+      "definitionVi": "tạo ra ngọn lửa và nhiệt, hoặc bị lửa phá hủy"
     },
     {
       "term": "catch",
@@ -110,7 +132,9 @@
       "ipaUk": "/kætʃ/",
       "ipaUs": "/kætʃ/",
       "example": "She caught the ball with one hand.",
-      "exampleTranslation": "Cô ấy bắt bóng bằng một tay."
+      "exampleVi": "Cô ấy bắt bóng bằng một tay.",
+      "definition": "to take hold of something that is moving through the air",
+      "definitionVi": "chụp lấy hoặc giữ lấy thứ gì đó đang bay trong không khí"
     },
     {
       "term": "collect",
@@ -119,7 +143,9 @@
       "ipaUk": "/kəˈlekt/",
       "ipaUs": "/kəˈlekt/",
       "example": "She collects stamps from different countries.",
-      "exampleTranslation": "Cô ấy sưu tầm tem từ các quốc gia khác nhau."
+      "exampleVi": "Cô ấy sưu tầm tem từ các quốc gia khác nhau.",
+      "definition": "to find and keep a group of similar things as a hobby",
+      "definitionVi": "tìm kiếm và giữ lại một nhóm đồ vật tương tự nhau như một sở thích"
     },
     {
       "term": "consider",
@@ -128,7 +154,9 @@
       "ipaUk": "/kənˈsɪdə(r)/",
       "ipaUs": "/kənˈsɪdər/",
       "example": "Please consider my proposal before you decide.",
-      "exampleTranslation": "Vui lòng xem xét đề xuất của tôi trước khi bạn quyết định."
+      "exampleVi": "Vui lòng xem xét đề xuất của tôi trước khi bạn quyết định.",
+      "definition": "to think about something carefully before making a choice or decision",
+      "definitionVi": "nghĩ kỹ về điều gì đó trước khi đưa ra lựa chọn hoặc quyết định"
     },
     {
       "term": "contain",
@@ -137,7 +165,9 @@
       "ipaUk": "/kənˈteɪn/",
       "ipaUs": "/kənˈteɪn/",
       "example": "This box contains old photographs.",
-      "exampleTranslation": "Chiếc hộp này chứa những bức ảnh cũ."
+      "exampleVi": "Chiếc hộp này chứa những bức ảnh cũ.",
+      "definition": "to have something inside or as part of itself",
+      "definitionVi": "có thứ gì đó bên trong hoặc là một phần của chính nó"
     },
     {
       "term": "continue",
@@ -146,7 +176,9 @@
       "ipaUk": "/kənˈtɪnjuː/",
       "ipaUs": "/kənˈtɪnjuː/",
       "example": "Please continue reading the book.",
-      "exampleTranslation": "Xin hãy tiếp tục đọc cuốn sách."
+      "exampleVi": "Xin hãy tiếp tục đọc cuốn sách.",
+      "definition": "to keep doing something without stopping, or to start again after a pause",
+      "definitionVi": "tiếp tục làm điều gì đó mà không dừng lại, hoặc bắt đầu lại sau khi tạm dừng"
     },
     {
       "term": "cover",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈkʌvə(r)/",
       "ipaUs": "/ˈkʌvər/",
       "example": "She covered the table with a cloth.",
-      "exampleTranslation": "Cô ấy phủ một tấm vải lên bàn."
+      "exampleVi": "Cô ấy phủ một tấm vải lên bàn.",
+      "definition": "to put something over or on top of another thing to protect or hide it",
+      "definitionVi": "đặt thứ gì đó lên trên một vật khác để bảo vệ hoặc che giấu nó"
     },
     {
       "term": "develop",
@@ -164,7 +198,9 @@
       "ipaUk": "/dɪˈveləp/",
       "ipaUs": "/dɪˈveləp/",
       "example": "Children develop quickly when they are young.",
-      "exampleTranslation": "Trẻ em phát triển nhanh khi chúng còn nhỏ."
+      "exampleVi": "Trẻ em phát triển nhanh khi chúng còn nhỏ.",
+      "definition": "to grow, change, or become more advanced over time",
+      "definitionVi": "lớn lên, thay đổi hoặc trở nên tiên tiến hơn theo thời gian"
     },
     {
       "term": "disappear",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˌdɪsəˈpɪə(r)/",
       "ipaUs": "/ˌdɪsəˈpɪr/",
       "example": "The sun disappeared behind a cloud.",
-      "exampleTranslation": "Mặt trời biến mất sau một đám mây."
+      "exampleVi": "Mặt trời biến mất sau một đám mây.",
+      "definition": "to go somewhere where you cannot be seen, or stop existing",
+      "definitionVi": "đi đến nơi không thể nhìn thấy được, hoặc không còn tồn tại nữa"
     },
     {
       "term": "drop",
@@ -182,7 +220,9 @@
       "ipaUk": "/drɒp/",
       "ipaUs": "/drɑːp/",
       "example": "Be careful not to drop the glass.",
-      "exampleTranslation": "Cẩn thận đừng làm rơi cái cốc."
+      "exampleVi": "Cẩn thận đừng làm rơi cái cốc.",
+      "definition": "to let something fall by accident or on purpose",
+      "definitionVi": "để thứ gì đó rơi xuống do vô tình hoặc cố ý"
     },
     {
       "term": "enter",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈentə(r)/",
       "ipaUs": "/ˈentər/",
       "example": "Please knock before you enter the room.",
-      "exampleTranslation": "Vui lòng gõ cửa trước khi bạn bước vào phòng."
+      "exampleVi": "Vui lòng gõ cửa trước khi bạn bước vào phòng.",
+      "definition": "to come or go into a place or building",
+      "definitionVi": "đi hoặc bước vào trong một địa điểm hoặc tòa nhà"
     },
     {
       "term": "fail",
@@ -200,7 +242,9 @@
       "ipaUk": "/feɪl/",
       "ipaUs": "/feɪl/",
       "example": "I failed my driving test.",
-      "exampleTranslation": "Tôi đã thất bại bài kiểm tra lái xe."
+      "exampleVi": "Tôi đã thất bại bài kiểm tra lái xe.",
+      "definition": "to not succeed in passing an exam or test",
+      "definitionVi": "không thành công trong việc vượt qua một kỳ thi hoặc bài kiểm tra"
     },
     {
       "term": "hide",
@@ -209,7 +253,9 @@
       "ipaUk": "/haɪd/",
       "ipaUs": "/haɪd/",
       "example": "She hides her diary under the bed.",
-      "exampleTranslation": "Cô ấy giấu nhật ký dưới gầm giường."
+      "exampleVi": "Cô ấy giấu nhật ký dưới gầm giường.",
+      "definition": "to put something in a place where it cannot easily be seen or found",
+      "definitionVi": "đặt thứ gì đó ở nơi không dễ nhìn thấy hoặc tìm thấy"
     },
     {
       "term": "hit",
@@ -218,7 +264,9 @@
       "ipaUk": "/hɪt/",
       "ipaUs": "/hɪt/",
       "example": "He hit the ball with the bat.",
-      "exampleTranslation": "Anh ấy đánh quả bóng bằng gậy."
+      "exampleVi": "Anh ấy đánh quả bóng bằng gậy.",
+      "definition": "to touch someone or something quickly and with a lot of force",
+      "definitionVi": "va vào ai đó hoặc vật gì đó thật nhanh và với lực mạnh"
     },
     {
       "term": "hold",
@@ -227,7 +275,9 @@
       "ipaUk": "/həʊld/",
       "ipaUs": "/hoʊld/",
       "example": "She held the baby in her arms.",
-      "exampleTranslation": "Cô ấy bế em bé trong vòng tay."
+      "exampleVi": "Cô ấy bế em bé trong vòng tay.",
+      "definition": "to carry or support something using your hands or arms",
+      "definitionVi": "mang hoặc giữ vật gì đó bằng bàn tay hoặc cánh tay"
     },
     {
       "term": "increase",
@@ -236,7 +286,9 @@
       "ipaUk": "/ɪnˈkriːs/",
       "ipaUs": "/ɪnˈkriːs/",
       "example": "The price of food has increased.",
-      "exampleTranslation": "Giá thực phẩm đã tăng lên."
+      "exampleVi": "Giá thực phẩm đã tăng lên.",
+      "definition": "to make or become larger in number, amount, or price",
+      "definitionVi": "làm cho hoặc trở nên lớn hơn về số lượng, mức độ hoặc giá cả"
     },
     {
       "term": "jump",
@@ -245,7 +297,9 @@
       "ipaUk": "/dʒʌmp/",
       "ipaUs": "/dʒʌmp/",
       "example": "The cat jumped onto the table.",
-      "exampleTranslation": "Con mèo nhảy lên bàn."
+      "exampleVi": "Con mèo nhảy lên bàn.",
+      "definition": "to push yourself off the ground into the air using your legs and feet",
+      "definitionVi": "dùng chân đẩy cơ thể rời khỏi mặt đất lên không trung"
     },
     {
       "term": "knock",
@@ -254,7 +308,9 @@
       "ipaUk": "/nɒk/",
       "ipaUs": "/nɑːk/",
       "example": "Please knock before you enter.",
-      "exampleTranslation": "Vui lòng gõ cửa trước khi vào."
+      "exampleVi": "Vui lòng gõ cửa trước khi vào.",
+      "definition": "to hit a door with your hand to get someone's attention",
+      "definitionVi": "dùng tay đập vào cửa để gây sự chú ý của ai đó"
     },
     {
       "term": "lift",
@@ -263,7 +319,9 @@
       "ipaUk": "/lɪft/",
       "ipaUs": "/lɪft/",
       "example": "She lifted the box onto the shelf.",
-      "exampleTranslation": "Cô ấy nâng cái hộp lên kệ."
+      "exampleVi": "Cô ấy nâng cái hộp lên kệ.",
+      "definition": "to move something to a higher position",
+      "definitionVi": "di chuyển vật gì đó lên vị trí cao hơn"
     },
     {
       "term": "notice",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈnəʊtɪs/",
       "ipaUs": "/ˈnoʊtɪs/",
       "example": "I noticed a strange sound.",
-      "exampleTranslation": "Tôi nhận thấy một âm thanh lạ."
+      "exampleVi": "Tôi nhận thấy một âm thanh lạ.",
+      "definition": "to see, hear, or become aware of someone or something",
+      "definitionVi": "nhìn thấy, nghe thấy hoặc nhận thức được ai đó hoặc vật gì đó"
     },
     {
       "term": "offer",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈɒfə(r)/",
       "ipaUs": "/ˈɔːfər/",
       "example": "She offered me a cup of tea.",
-      "exampleTranslation": "Cô ấy mời tôi một tách trà."
+      "exampleVi": "Cô ấy mời tôi một tách trà.",
+      "definition": "to ask someone if they would like to have something or if they need help",
+      "definitionVi": "hỏi ai đó xem họ có muốn nhận thứ gì hoặc có cần giúp đỡ không"
     },
     {
       "term": "pick",
@@ -290,7 +352,9 @@
       "ipaUk": "/pɪk/",
       "ipaUs": "/pɪk/",
       "example": "She picked the red dress for the party.",
-      "exampleTranslation": "Cô ấy đã chọn chiếc váy đỏ cho bữa tiệc."
+      "exampleVi": "Cô ấy đã chọn chiếc váy đỏ cho bữa tiệc.",
+      "definition": "to choose someone or something from a group",
+      "definitionVi": "lựa chọn ai đó hoặc vật gì đó từ một nhóm"
     },
     {
       "term": "prevent",
@@ -299,7 +363,9 @@
       "ipaUk": "/prɪˈvent/",
       "ipaUs": "/prɪˈvent/",
       "example": "Seat belts help prevent injuries in car accidents.",
-      "exampleTranslation": "Dây an toàn giúp ngăn chặn thương tích trong tai nạn xe hơi."
+      "exampleVi": "Dây an toàn giúp ngăn chặn thương tích trong tai nạn xe hơi.",
+      "definition": "to stop something from happening or someone from doing something",
+      "definitionVi": "ngăn không cho điều gì xảy ra hoặc ngăn ai đó làm việc gì"
     },
     {
       "term": "protect",
@@ -308,7 +374,9 @@
       "ipaUk": "/prəˈtekt/",
       "ipaUs": "/prəˈtekt/",
       "example": "Parents protect their children from danger.",
-      "exampleTranslation": "Cha mẹ bảo vệ con cái khỏi nguy hiểm."
+      "exampleVi": "Cha mẹ bảo vệ con cái khỏi nguy hiểm.",
+      "definition": "to keep someone or something safe from harm, injury, or damage",
+      "definitionVi": "giữ cho ai đó hoặc vật gì đó an toàn khỏi bị tổn hại, thương tích hoặc hư hỏng"
     },
     {
       "term": "provide",
@@ -317,7 +385,9 @@
       "ipaUk": "/prəˈvaɪd/",
       "ipaUs": "/prəˈvaɪd/",
       "example": "The school provides students with books.",
-      "exampleTranslation": "Trường cung cấp sách cho học sinh."
+      "exampleVi": "Trường cung cấp sách cho học sinh.",
+      "definition": "to give something to someone who needs it",
+      "definitionVi": "đưa thứ gì đó cho người đang cần"
     },
     {
       "term": "pull",
@@ -326,7 +396,9 @@
       "ipaUk": "/pʊl/",
       "ipaUs": "/pʊl/",
       "example": "He pulled the door open.",
-      "exampleTranslation": "Anh ấy kéo cửa mở ra."
+      "exampleVi": "Anh ấy kéo cửa mở ra.",
+      "definition": "to hold something firmly and move it towards yourself",
+      "definitionVi": "cầm chắc vật gì đó và di chuyển nó về phía mình"
     },
     {
       "term": "push",
@@ -335,7 +407,9 @@
       "ipaUk": "/pʊʃ/",
       "ipaUs": "/pʊʃ/",
       "example": "She pushed the pushchair up the hill.",
-      "exampleTranslation": "Cô ấy đẩy xe nôi lên đồi."
+      "exampleVi": "Cô ấy đẩy xe nôi lên đồi.",
+      "definition": "to use force to move something away from you",
+      "definitionVi": "dùng lực để di chuyển vật gì đó ra xa bạn"
     },
     {
       "term": "raise",
@@ -344,7 +418,9 @@
       "ipaUk": "/reɪz/",
       "ipaUs": "/reɪz/",
       "example": "She raised her hand to ask a question.",
-      "exampleTranslation": "Cô ấy giơ tay lên để hỏi một câu hỏi."
+      "exampleVi": "Cô ấy giơ tay lên để hỏi một câu hỏi.",
+      "definition": "to move something to a higher position or level",
+      "definitionVi": "di chuyển vật gì đó lên vị trí hoặc mức độ cao hơn"
     },
     {
       "term": "reach",
@@ -353,7 +429,9 @@
       "ipaUk": "/riːtʃ/",
       "ipaUs": "/riːtʃ/",
       "example": "We reached the hotel at midnight.",
-      "exampleTranslation": "Chúng tôi đến khách sạn lúc nửa đêm."
+      "exampleVi": "Chúng tôi đến khách sạn lúc nửa đêm.",
+      "definition": "to arrive at a place after traveling",
+      "definitionVi": "đến một địa điểm sau chuyến đi"
     },
     {
       "term": "receive",
@@ -362,7 +440,9 @@
       "ipaUk": "/rɪˈsiːv/",
       "ipaUs": "/rɪˈsiːv/",
       "example": "I received a letter from my friend.",
-      "exampleTranslation": "Tôi đã nhận được một lá thư từ bạn tôi."
+      "exampleVi": "Tôi đã nhận được một lá thư từ bạn tôi.",
+      "definition": "to get or be given something",
+      "definitionVi": "được cho hoặc nhận lấy thứ gì đó"
     },
     {
       "term": "recognise",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈrekəɡnaɪz/",
       "ipaUs": "/ˈrekəɡnaɪz/",
       "example": "I didn't recognise her with her new haircut.",
-      "exampleTranslation": "Tôi đã không nhận ra cô ấy với kiểu tóc mới."
+      "exampleVi": "Tôi đã không nhận ra cô ấy với kiểu tóc mới.",
+      "definition": "to know who someone is because you have seen them before",
+      "definitionVi": "biết ai đó là ai vì bạn đã từng gặp họ trước đây"
     },
     {
       "term": "recommend",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˌrekəˈmend/",
       "ipaUs": "/ˌrekəˈmend/",
       "example": "I recommend this restaurant for its excellent food.",
-      "exampleTranslation": "Tôi giới thiệu nhà hàng này vì đồ ăn tuyệt vời."
+      "exampleVi": "Tôi giới thiệu nhà hàng này vì đồ ăn tuyệt vời.",
+      "definition": "to advise that a particular thing is good or should be chosen",
+      "definitionVi": "khuyên rằng một điều gì đó là tốt hoặc nên được lựa chọn"
     },
     {
       "term": "reduce",
@@ -389,7 +473,9 @@
       "ipaUk": "/rɪˈdjuːs/",
       "ipaUs": "/rɪˈduːs/",
       "example": "We need to reduce the amount of sugar in our diet.",
-      "exampleTranslation": "Chúng ta cần giảm lượng đường trong chế độ ăn uống."
+      "exampleVi": "Chúng ta cần giảm lượng đường trong chế độ ăn uống.",
+      "definition": "to make something smaller in size, amount, or price",
+      "definitionVi": "làm cho thứ gì đó nhỏ hơn về kích thước, số lượng hoặc giá cả"
     },
     {
       "term": "refuse",
@@ -398,7 +484,9 @@
       "ipaUk": "/rɪˈfjuːz/",
       "ipaUs": "/rɪˈfjuːz/",
       "example": "He refused to answer the question.",
-      "exampleTranslation": "Anh ấy từ chối trả lời câu hỏi."
+      "exampleVi": "Anh ấy từ chối trả lời câu hỏi.",
+      "definition": "to say firmly that you will not do or accept something",
+      "definitionVi": "nói một cách dứt khoát rằng bạn sẽ không làm hoặc không chấp nhận điều gì"
     },
     {
       "term": "replace",
@@ -407,7 +495,9 @@
       "ipaUk": "/rɪˈpleɪs/",
       "ipaUs": "/rɪˈpleɪs/",
       "example": "I need to replace the batteries.",
-      "exampleTranslation": "Tôi cần thay pin."
+      "exampleVi": "Tôi cần thay pin.",
+      "definition": "to put something new in the place of something old, broken, or used",
+      "definitionVi": "đặt một thứ mới vào vị trí của thứ đã cũ, hỏng hoặc đã qua sử dụng"
     },
     {
       "term": "rise",
@@ -416,7 +506,9 @@
       "ipaUk": "/raɪz/",
       "ipaUs": "/raɪz/",
       "example": "The sun rises in the east.",
-      "exampleTranslation": "Mặt trời mọc ở phía đông."
+      "exampleVi": "Mặt trời mọc ở phía đông.",
+      "definition": "to move upwards or appear above the horizon",
+      "definitionVi": "di chuyển lên trên hoặc xuất hiện phía trên đường chân trời"
     },
     {
       "term": "save",
@@ -425,7 +517,9 @@
       "ipaUk": "/seɪv/",
       "ipaUs": "/seɪv/",
       "example": "The firefighter saved the child from the burning building.",
-      "exampleTranslation": "Lính cứu hoả đã cứu đứa trẻ khỏi toà nhà đang cháy."
+      "exampleVi": "Lính cứu hoả đã cứu đứa trẻ khỏi toà nhà đang cháy.",
+      "definition": "to rescue someone from harm or danger",
+      "definitionVi": "giải cứu ai đó khỏi bị hại hoặc nguy hiểm"
     },
     {
       "term": "search",
@@ -434,7 +528,9 @@
       "ipaUk": "/sɜːtʃ/",
       "ipaUs": "/sɜːrtʃ/",
       "example": "I searched my room for my keys.",
-      "exampleTranslation": "Tôi đã tìm chìa khoá trong phòng của mình."
+      "exampleVi": "Tôi đã tìm chìa khoá trong phòng của mình.",
+      "definition": "to look carefully in a place to find someone or something",
+      "definitionVi": "tìm kiếm kỹ lưỡng ở một nơi để tìm ai đó hoặc vật gì đó"
     },
     {
       "term": "shake",
@@ -443,7 +539,9 @@
       "ipaUk": "/ʃeɪk/",
       "ipaUs": "/ʃeɪk/",
       "example": "Shake the bottle before opening.",
-      "exampleTranslation": "Lắc chai trước khi mở."
+      "exampleVi": "Lắc chai trước khi mở.",
+      "definition": "to move something quickly up and down or from side to side",
+      "definitionVi": "di chuyển vật gì đó nhanh chóng lên xuống hoặc từ bên này sang bên kia"
     },
     {
       "term": "shut",
@@ -452,7 +550,9 @@
       "ipaUk": "/ʃʌt/",
       "ipaUs": "/ʃʌt/",
       "example": "Please shut the door.",
-      "exampleTranslation": "Làm ơn đóng cửa lại."
+      "exampleVi": "Làm ơn đóng cửa lại.",
+      "definition": "to move something so that it covers an opening",
+      "definitionVi": "di chuyển vật gì đó để nó che kín một lối mở"
     },
     {
       "term": "solve",
@@ -461,7 +561,9 @@
       "ipaUk": "/sɒlv/",
       "ipaUs": "/sɑːlv/",
       "example": "Can you solve this maths problem?",
-      "exampleTranslation": "Bạn có thể giải bài toán này không?"
+      "exampleVi": "Bạn có thể giải bài toán này không?",
+      "definition": "to find the correct answer or an effective way to deal with a problem",
+      "definitionVi": "tìm ra câu trả lời đúng hoặc cách hiệu quả để giải quyết một vấn đề"
     },
     {
       "term": "step",
@@ -470,7 +572,9 @@
       "ipaUk": "/step/",
       "ipaUs": "/step/",
       "example": "Take a step forward.",
-      "exampleTranslation": "Bước lên phía trước một bước."
+      "exampleVi": "Bước lên phía trước một bước.",
+      "definition": "the movement you make by lifting your foot and putting it down in a new place",
+      "definitionVi": "chuyển động bạn thực hiện bằng cách nhấc chân lên và đặt xuống một vị trí mới"
     },
     {
       "term": "succeed",
@@ -479,7 +583,9 @@
       "ipaUk": "/səkˈsiːd/",
       "ipaUs": "/səkˈsiːd/",
       "example": "She worked hard and succeeded.",
-      "exampleTranslation": "Cô ấy làm việc chăm chỉ và đã thành công."
+      "exampleVi": "Cô ấy làm việc chăm chỉ và đã thành công.",
+      "definition": "to achieve the result that you wanted",
+      "definitionVi": "đạt được kết quả mà bạn mong muốn"
     },
     {
       "term": "support",
@@ -488,7 +594,9 @@
       "ipaUk": "/səˈpɔːt/",
       "ipaUs": "/səˈpɔːrt/",
       "example": "My parents support my decision to study abroad.",
-      "exampleTranslation": "Bố mẹ tôi ủng hộ quyết định đi du học của tôi."
+      "exampleVi": "Bố mẹ tôi ủng hộ quyết định đi du học của tôi.",
+      "definition": "to agree with an idea or help someone achieve their goal",
+      "definitionVi": "đồng ý với một ý tưởng hoặc giúp ai đó đạt được mục tiêu của họ"
     },
     {
       "term": "throw",
@@ -497,7 +605,9 @@
       "ipaUk": "/θrəʊ/",
       "ipaUs": "/θroʊ/",
       "example": "He throws the ball to his friend.",
-      "exampleTranslation": "Anh ấy ném quả bóng cho bạn mình."
+      "exampleVi": "Anh ấy ném quả bóng cho bạn mình.",
+      "definition": "to send something through the air by moving your arm and releasing it from your hand",
+      "definitionVi": "ném vật gì đó vào không trung bằng cách cử động cánh tay và buông khỏi bàn tay"
     },
     {
       "term": "tool",
@@ -506,7 +616,9 @@
       "ipaUk": "/tuːl/",
       "ipaUs": "/tuːl/",
       "example": "A hammer is a useful tool.",
-      "exampleTranslation": "Búa là một dụng cụ hữu ích."
+      "exampleVi": "Búa là một dụng cụ hữu ích.",
+      "definition": "an instrument that you hold in your hand to do a piece of work",
+      "definitionVi": "một dụng cụ mà bạn cầm trên tay để làm việc"
     },
     {
       "term": "touch",
@@ -515,7 +627,9 @@
       "ipaUk": "/tʌtʃ/",
       "ipaUs": "/tʌtʃ/",
       "example": "She touched the cat gently.",
-      "exampleTranslation": "Cô ấy chạm nhẹ vào con mèo."
+      "exampleVi": "Cô ấy chạm nhẹ vào con mèo.",
+      "definition": "to put your hand or fingers on something",
+      "definitionVi": "đặt bàn tay hoặc ngón tay của bạn lên vật gì đó"
     },
     {
       "term": "track",
@@ -524,7 +638,9 @@
       "ipaUk": "/træk/",
       "ipaUs": "/træk/",
       "example": "We walked along a narrow track through the forest.",
-      "exampleTranslation": "Chúng tôi đi dọc theo một con đường mòn hẹp xuyên qua khu rừng."
+      "exampleVi": "Chúng tôi đi dọc theo một con đường mòn hẹp xuyên qua khu rừng.",
+      "definition": "a rough path made by people or animals walking along it",
+      "definitionVi": "một lối đi mòn do người hoặc động vật đi lại tạo thành"
     }
   ]
 }

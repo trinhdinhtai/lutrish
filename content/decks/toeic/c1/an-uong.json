@@ -11,7 +11,9 @@
       "ipaUk": "/ˌæɡrɪˈkʌltʃərəl/",
       "ipaUs": "/ˌæɡrɪˈkʌltʃərəl/",
       "example": "The country's economy is mainly agricultural.",
-      "exampleTranslation": "Nền kinh tế của đất nước chủ yếu là nông nghiệp."
+      "exampleVi": "Nền kinh tế của đất nước chủ yếu là nông nghiệp.",
+      "definition": "connected with farming or the keeping of animals for food",
+      "definitionVi": "liên quan đến việc trồng trọt hoặc chăn nuôi động vật lấy thực phẩm"
     },
     {
       "term": "appetite",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈæpɪtaɪt/",
       "ipaUs": "/ˈæpɪtaɪt/",
       "example": "After the long walk, I had a huge appetite.",
-      "exampleTranslation": "Sau chuyến đi bộ dài, tôi có cảm giác thèm ăn rất lớn."
+      "exampleVi": "Sau chuyến đi bộ dài, tôi có cảm giác thèm ăn rất lớn.",
+      "definition": "the natural desire to eat food",
+      "definitionVi": "cảm giác thèm ăn tự nhiên"
     },
     {
       "term": "blend",
@@ -29,7 +33,9 @@
       "ipaUk": "/blend/",
       "ipaUs": "/blend/",
       "example": "Blend the ingredients until smooth.",
-      "exampleTranslation": "Trộn các nguyên liệu cho đến khi mịn."
+      "exampleVi": "Trộn các nguyên liệu cho đến khi mịn.",
+      "definition": "to mix two or more things together so that they combine completely",
+      "definitionVi": "trộn hai hoặc nhiều thứ lại với nhau để chúng hòa quyện hoàn toàn"
     },
     {
       "term": "cater",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈkeɪtə(r)/",
       "ipaUs": "/ˈkeɪtər/",
       "example": "The hotel caters for weddings and conferences.",
-      "exampleTranslation": "Khách sạn phục vụ cho các đám cưới và hội nghị."
+      "exampleVi": "Khách sạn phục vụ cho các đám cưới và hội nghị.",
+      "definition": "to provide food and drink for a group of people at an event",
+      "definitionVi": "cung cấp thức ăn và đồ uống cho một nhóm người tại một sự kiện"
     },
     {
       "term": "cocktail",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkɒkteɪl/",
       "ipaUs": "/ˈkɑːkteɪl/",
       "example": "He ordered a cocktail at the bar.",
-      "exampleTranslation": "Anh ấy gọi một ly cocktail tại quầy bar."
+      "exampleVi": "Anh ấy gọi một ly cocktail tại quầy bar.",
+      "definition": "an alcoholic drink made by mixing different drinks together",
+      "definitionVi": "đồ uống có cồn được pha trộn từ nhiều loại thức uống khác nhau"
     },
     {
       "term": "dip",
@@ -56,7 +66,9 @@
       "ipaUk": "/dɪp/",
       "ipaUs": "/dɪp/",
       "example": "She dipped the brush into the paint.",
-      "exampleTranslation": "Cô ấy nhúng cọ vào sơn."
+      "exampleVi": "Cô ấy nhúng cọ vào sơn.",
+      "definition": "to put something into a liquid for a short time and then take it out again",
+      "definitionVi": "nhúng thứ gì đó vào chất lỏng trong thời gian ngắn rồi lấy ra"
     },
     {
       "term": "fibre",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈfaɪbə(r)/",
       "ipaUs": "/ˈfaɪbər/",
       "example": "Eating enough fibre is important for digestion.",
-      "exampleTranslation": "Ăn đủ chất xơ rất quan trọng cho tiêu hoá."
+      "exampleVi": "Ăn đủ chất xơ rất quan trọng cho tiêu hoá.",
+      "definition": "the part of food that helps food pass through the body",
+      "definitionVi": "phần thực phẩm giúp thức ăn di chuyển qua cơ thể"
     },
     {
       "term": "grind",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɡraɪnd/",
       "ipaUs": "/ɡraɪnd/",
       "example": "She grinds coffee beans every morning.",
-      "exampleTranslation": "Cô ấy xay hạt cà phê mỗi sáng."
+      "exampleVi": "Cô ấy xay hạt cà phê mỗi sáng.",
+      "definition": "to break something into very small pieces or powder by pressing it hard",
+      "definitionVi": "nghiền thứ gì đó thành những mảnh rất nhỏ hoặc bột bằng cách ép mạnh"
     },
     {
       "term": "harvest",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈhɑːvɪst/",
       "ipaUs": "/ˈhɑːrvɪst/",
       "example": "The farmers were busy with the harvest.",
-      "exampleTranslation": "Những người nông dân đang bận rộn với vụ thu hoạch."
+      "exampleVi": "Những người nông dân đang bận rộn với vụ thu hoạch.",
+      "definition": "the time of year when crops are cut and gathered from fields",
+      "definitionVi": "khoảng thời gian trong năm khi cây trồng được thu gom từ đồng ruộng"
     },
     {
       "term": "stir",
@@ -92,7 +110,9 @@
       "ipaUk": "/stɜː(r)/",
       "ipaUs": "/stɜːr/",
       "example": "Stir the soup gently.",
-      "exampleTranslation": "Khuấy súp nhẹ nhàng."
+      "exampleVi": "Khuấy súp nhẹ nhàng.",
+      "definition": "to move a liquid or other substance around using a spoon or object",
+      "definitionVi": "đảo quanh một chất lỏng hoặc chất khác bằng thìa hoặc vật dụng"
     },
     {
       "term": "suck",
@@ -101,7 +121,9 @@
       "ipaUk": "/sʌk/",
       "ipaUs": "/sʌk/",
       "example": "The baby sucked on the bottle eagerly.",
-      "exampleTranslation": "Đứa bé háo hức mút bình sữa."
+      "exampleVi": "Đứa bé háo hức mút bình sữa.",
+      "definition": "to draw liquid or air into the mouth by using the lips and tongue",
+      "definitionVi": "hút chất lỏng hoặc không khí vào miệng bằng môi và lưỡi"
     }
   ]
 }

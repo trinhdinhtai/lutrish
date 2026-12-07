@@ -11,7 +11,9 @@
       "ipaUk": "/ˈdeɪtə/",
       "ipaUs": "/ˈdeɪtə/",
       "example": "The computer stores a lot of data.",
-      "exampleTranslation": "Máy tính lưu trữ rất nhiều dữ liệu."
+      "exampleVi": "Máy tính lưu trữ rất nhiều dữ liệu.",
+      "definition": "facts or numbers collected together to be examined or used by a computer",
+      "definitionVi": "thông tin hoặc số liệu được thu thập để xem xét hoặc máy tính sử dụng"
     },
     {
       "term": "method",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈmeθəd/",
       "ipaUs": "/ˈmeθəd/",
       "example": "What is the best method to learn English?",
-      "exampleTranslation": "Phương pháp tốt nhất để học tiếng Anh là gì?"
+      "exampleVi": "Phương pháp tốt nhất để học tiếng Anh là gì?",
+      "definition": "a particular way of doing something, especially a planned one",
+      "definitionVi": "cách thức cụ thể để làm điều gì đó, đặc biệt là theo kế hoạch"
     },
     {
       "term": "technology",
@@ -29,7 +33,9 @@
       "ipaUk": "/tekˈnɒlədʒi/",
       "ipaUs": "/tekˈnɑːlədʒi/",
       "example": "Modern technology makes life easier.",
-      "exampleTranslation": "Công nghệ hiện đại làm cho cuộc sống dễ dàng hơn."
+      "exampleVi": "Công nghệ hiện đại làm cho cuộc sống dễ dàng hơn.",
+      "definition": "scientific knowledge used to create machines, equipment, and systems",
+      "definitionVi": "kiến thức khoa học được ứng dụng để tạo ra máy móc, thiết bị và hệ thống"
     },
     {
       "term": "code",
@@ -38,7 +44,9 @@
       "ipaUk": "/kəʊd/",
       "ipaUs": "/koʊd/",
       "example": "The message was written in code.",
-      "exampleTranslation": "Thông điệp được viết bằng mật mã."
+      "exampleVi": "Thông điệp được viết bằng mật mã.",
+      "definition": "a system of words, letters, or symbols used to keep messages secret",
+      "definitionVi": "hệ thống từ ngữ, chữ cái hoặc biểu tượng dùng để giữ bí mật thông điệp"
     },
     {
       "term": "predict",
@@ -47,7 +55,9 @@
       "ipaUk": "/prɪˈdɪkt/",
       "ipaUs": "/prɪˈdɪkt/",
       "example": "They predict rain for tomorrow.",
-      "exampleTranslation": "Họ dự đoán ngày mai có mưa."
+      "exampleVi": "Họ dự đoán ngày mai có mưa.",
+      "definition": "to say what you think will happen in the future",
+      "definitionVi": "nói ra điều bạn nghĩ sẽ xảy ra trong tương lai"
     },
     {
       "term": "network",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈnetwɜːk/",
       "ipaUs": "/ˈnetwɜːrk/",
       "example": "The internet is a global network of computers.",
-      "exampleTranslation": "Internet là một mạng lưới máy tính toàn cầu."
+      "exampleVi": "Internet là một mạng lưới máy tính toàn cầu.",
+      "definition": "a system of connected computers or devices that can share information",
+      "definitionVi": "hệ thống các máy tính hoặc thiết bị kết nối với nhau để chia sẻ thông tin"
     },
     {
       "term": "intelligent",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɪnˈtelɪdʒənt/",
       "ipaUs": "/ɪnˈtelɪdʒənt/",
       "example": "She is an intelligent student who always gets good grades.",
-      "exampleTranslation": "Cô ấy là một học sinh thông minh luôn đạt điểm cao."
+      "exampleVi": "Cô ấy là một học sinh thông minh luôn đạt điểm cao.",
+      "definition": "having a great ability to learn, understand, and think clearly",
+      "definitionVi": "có khả năng tốt trong việc học hỏi, thấu hiểu và suy nghĩ rành mạch"
     },
     {
       "term": "device",
@@ -74,7 +88,9 @@
       "ipaUk": "/dɪˈvaɪs/",
       "ipaUs": "/dɪˈvaɪs/",
       "example": "My phone is a useful device for communication.",
-      "exampleTranslation": "Điện thoại của tôi là một thiết bị hữu ích cho việc liên lạc."
+      "exampleVi": "Điện thoại của tôi là một thiết bị hữu ích cho việc liên lạc.",
+      "definition": "an object or piece of equipment made to do a special job",
+      "definitionVi": "vật dụng hoặc thiết bị được tạo ra để thực hiện một công việc cụ thể"
     },
     {
       "term": "app",
@@ -83,7 +99,9 @@
       "ipaUk": "/æp/",
       "ipaUs": "/æp/",
       "example": "I downloaded a new app to learn English.",
-      "exampleTranslation": "Tôi đã tải một ứng dụng mới để học tiếng Anh."
+      "exampleVi": "Tôi đã tải một ứng dụng mới để học tiếng Anh.",
+      "definition": "a computer program designed to do a specific job on a phone or computer",
+      "definitionVi": "chương trình máy tính được thiết kế để làm công việc cụ thể trên điện thoại hoặc máy tính"
     },
     {
       "term": "connect",
@@ -92,7 +110,9 @@
       "ipaUk": "/kəˈnekt/",
       "ipaUs": "/kəˈnekt/",
       "example": "Please connect the printer to the computer.",
-      "exampleTranslation": "Vui lòng kết nối máy in với máy tính."
+      "exampleVi": "Vui lòng kết nối máy in với máy tính.",
+      "definition": "to join two or more things together",
+      "definitionVi": "nối hai hoặc nhiều thứ lại với nhau"
     },
     {
       "term": "digital",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈdɪdʒɪtl/",
       "ipaUs": "/ˈdɪdʒɪtl/",
       "example": "She uses a digital camera to take photos.",
-      "exampleTranslation": "Cô ấy sử dụng máy ảnh kỹ thuật số để chụp ảnh."
+      "exampleVi": "Cô ấy sử dụng máy ảnh kỹ thuật số để chụp ảnh.",
+      "definition": "using or relating to computer technology and electronic signals",
+      "definitionVi": "sử dụng hoặc liên quan đến công nghệ máy tính và tín hiệu điện tử"
     },
     {
       "term": "discover",
@@ -110,7 +132,9 @@
       "ipaUk": "/dɪˈskʌvə(r)/",
       "ipaUs": "/dɪˈskʌvər/",
       "example": "Who discovered penicillin?",
-      "exampleTranslation": "Ai đã phát hiện ra penicillin?"
+      "exampleVi": "Ai đã phát hiện ra penicillin?",
+      "definition": "to find or learn about something for the first time",
+      "definitionVi": "tìm ra hoặc biết về điều gì đó lần đầu tiên"
     },
     {
       "term": "discovery",
@@ -119,7 +143,9 @@
       "ipaUk": "/dɪˈskʌvəri/",
       "ipaUs": "/dɪˈskʌvəri/",
       "example": "The discovery of electricity changed the world.",
-      "exampleTranslation": "Sự khám phá ra điện đã thay đổi thế giới."
+      "exampleVi": "Sự khám phá ra điện đã thay đổi thế giới.",
+      "definition": "the act of finding something that was not known before",
+      "definitionVi": "hành động tìm thấy thứ gì đó chưa từng được biết đến trước đây"
     },
     {
       "term": "download",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˌdaʊnˈləʊd/",
       "ipaUs": "/ˌdaʊnˈloʊd/",
       "example": "I need to download the file from the website.",
-      "exampleTranslation": "Tôi cần tải tệp từ trang web xuống."
+      "exampleVi": "Tôi cần tải tệp từ trang web xuống.",
+      "definition": "to copy information or programs from the internet to your device",
+      "definitionVi": "sao chép thông tin hoặc chương trình từ internet vào thiết bị của bạn"
     },
     {
       "term": "electric",
@@ -137,7 +165,9 @@
       "ipaUk": "/ɪˈlektrɪk/",
       "ipaUs": "/ɪˈlektrɪk/",
       "example": "I bought an electric car.",
-      "exampleTranslation": "Tôi đã mua một chiếc xe chạy bằng điện."
+      "exampleVi": "Tôi đã mua một chiếc xe chạy bằng điện.",
+      "definition": "powered by or producing electricity",
+      "definitionVi": "chạy bằng hoặc tạo ra điện"
     },
     {
       "term": "electrical",
@@ -146,7 +176,9 @@
       "ipaUk": "/ɪˈlektrɪkl/",
       "ipaUs": "/ɪˈlektrɪkl/",
       "example": "He is studying electrical engineering.",
-      "exampleTranslation": "Anh ấy đang học kỹ thuật điện."
+      "exampleVi": "Anh ấy đang học kỹ thuật điện.",
+      "definition": "connected with or relating to electricity",
+      "definitionVi": "liên quan đến hoặc gắn liền với điện"
     },
     {
       "term": "electronic",
@@ -155,7 +187,9 @@
       "ipaUk": "/ɪˌlekˈtrɒnɪk/",
       "ipaUs": "/ɪˌlekˈtrɑːnɪk/",
       "example": "I have an electronic watch.",
-      "exampleTranslation": "Tôi có một chiếc đồng hồ điện tử."
+      "exampleVi": "Tôi có một chiếc đồng hồ điện tử.",
+      "definition": "having small parts like microchips that control electric currents",
+      "definitionVi": "có các bộ phận nhỏ như vi mạch để điều khiển dòng điện"
     },
     {
       "term": "engine",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈendʒɪn/",
       "ipaUs": "/ˈendʒɪn/",
       "example": "The car has a powerful engine.",
-      "exampleTranslation": "Chiếc xe có một động cơ mạnh mẽ."
+      "exampleVi": "Chiếc xe có một động cơ mạnh mẽ.",
+      "definition": "a machine that uses energy from fuel to produce movement",
+      "definitionVi": "cỗ máy sử dụng năng lượng từ nhiên liệu để tạo ra chuyển động"
     },
     {
       "term": "engineer",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˌendʒɪˈnɪə(r)/",
       "ipaUs": "/ˌendʒɪˈnɪr/",
       "example": "My brother is an engineer at a tech company.",
-      "exampleTranslation": "Anh trai tôi là một kỹ sư tại một công ty công nghệ."
+      "exampleVi": "Anh trai tôi là một kỹ sư tại một công ty công nghệ.",
+      "definition": "a person whose job is to design, build, or repair machines or structures",
+      "definitionVi": "người có công việc thiết kế, xây dựng hoặc sửa chữa máy móc hay công trình"
     },
     {
       "term": "experiment",
@@ -182,7 +220,9 @@
       "ipaUk": "/ɪkˈsperɪmənt/",
       "ipaUs": "/ɪkˈsperɪmənt/",
       "example": "The students conducted an experiment in the science lab.",
-      "exampleTranslation": "Các học sinh đã tiến hành một thí nghiệm trong phòng thí nghiệm khoa học."
+      "exampleVi": "Các học sinh đã tiến hành một thí nghiệm trong phòng thí nghiệm khoa học.",
+      "definition": "a scientific test done to find out how something works or if an idea is true",
+      "definitionVi": "cuộc thử nghiệm khoa học nhằm tìm hiểu cách hoạt động hoặc kiểm chứng ý tưởng"
     },
     {
       "term": "invent",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɪnˈvent/",
       "ipaUs": "/ɪnˈvent/",
       "example": "Thomas Edison invented the light bulb.",
-      "exampleTranslation": "Thomas Edison đã phát minh ra bóng đèn."
+      "exampleVi": "Thomas Edison đã phát minh ra bóng đèn.",
+      "definition": "to create or design something that has never existed before",
+      "definitionVi": "tạo ra hoặc thiết kế một thứ chưa từng tồn tại trước đây"
     },
     {
       "term": "invention",
@@ -200,7 +242,9 @@
       "ipaUk": "/ɪnˈvenʃn/",
       "ipaUs": "/ɪnˈvenʃn/",
       "example": "The telephone is a great invention.",
-      "exampleTranslation": "Điện thoại là một phát minh vĩ đại."
+      "exampleVi": "Điện thoại là một phát minh vĩ đại.",
+      "definition": "a new thing or device that has been designed and made for the first time",
+      "definitionVi": "vật thể hoặc thiết bị mới được thiết kế và chế tạo lần đầu tiên"
     },
     {
       "term": "lab",
@@ -209,7 +253,9 @@
       "ipaUk": "/læb/",
       "ipaUs": "/læb/",
       "example": "The students are working in the lab.",
-      "exampleTranslation": "Các sinh viên đang làm việc trong phòng thí nghiệm."
+      "exampleVi": "Các sinh viên đang làm việc trong phòng thí nghiệm.",
+      "definition": "a room or building equipped for scientific work or research",
+      "definitionVi": "căn phòng hoặc tòa nhà được trang bị để làm việc hay nghiên cứu khoa học"
     },
     {
       "term": "laptop",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈlæptɒp/",
       "ipaUs": "/ˈlæptɑːp/",
       "example": "She uses her laptop for work every day.",
-      "exampleTranslation": "Cô ấy sử dụng máy tính xách tay để làm việc mỗi ngày."
+      "exampleVi": "Cô ấy sử dụng máy tính xách tay để làm việc mỗi ngày.",
+      "definition": "a small, flat computer that can be easily carried around",
+      "definitionVi": "máy tính nhỏ, phẳng và có thể dễ dàng mang theo người"
     },
     {
       "term": "metal",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈmetl/",
       "ipaUs": "/ˈmetl/",
       "example": "Gold is a precious metal.",
-      "exampleTranslation": "Vàng là một kim loại quý."
+      "exampleVi": "Vàng là một kim loại quý.",
+      "definition": "a hard, shiny solid substance such as iron, gold, or silver",
+      "definitionVi": "chất rắn, cứng và sáng bóng như sắt, vàng hoặc bạc"
     },
     {
       "term": "mobile",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈməʊbaɪl/",
       "ipaUs": "/ˈmoʊbl/",
       "example": "She uses a mobile phone to stay in touch with her family.",
-      "exampleTranslation": "Cô ấy sử dụng điện thoại di động để giữ liên lạc với gia đình."
+      "exampleVi": "Cô ấy sử dụng điện thoại di động để giữ liên lạc với gia đình.",
+      "definition": "describes something that is easy to move or carry around",
+      "definitionVi": "mô tả thứ gì đó dễ dàng di chuyển hoặc mang theo bên mình"
     },
     {
       "term": "print",
@@ -245,7 +297,9 @@
       "ipaUk": "/prɪnt/",
       "ipaUs": "/prɪnt/",
       "example": "Please print the document for me.",
-      "exampleTranslation": "Làm ơn in tài liệu cho tôi."
+      "exampleVi": "Làm ơn in tài liệu cho tôi.",
+      "definition": "to produce words or images on paper using a machine",
+      "definitionVi": "tạo ra chữ hoặc hình ảnh trên giấy bằng một cỗ máy"
     },
     {
       "term": "printer",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈprɪntə(r)/",
       "ipaUs": "/ˈprɪntər/",
       "example": "I need a new printer for my computer.",
-      "exampleTranslation": "Tôi cần một máy in mới cho máy tính của mình."
+      "exampleVi": "Tôi cần một máy in mới cho máy tính của mình.",
+      "definition": "a machine connected to a computer that puts text or pictures onto paper",
+      "definitionVi": "máy kết nối với máy tính để đưa văn bản hoặc hình ảnh lên giấy"
     },
     {
       "term": "program",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈprəʊɡræm/",
       "ipaUs": "/ˈproʊɡræm/",
       "example": "She wrote a program to sort the data.",
-      "exampleTranslation": "Cô ấy viết một chương trình để sắp xếp dữ liệu."
+      "exampleVi": "Cô ấy viết một chương trình để sắp xếp dữ liệu.",
+      "definition": "a set of instructions that makes a computer perform a particular task",
+      "definitionVi": "tập hợp các chỉ dẫn giúp máy tính thực hiện một tác vụ cụ thể"
     },
     {
       "term": "screen",
@@ -272,7 +330,9 @@
       "ipaUk": "/skriːn/",
       "ipaUs": "/skriːn/",
       "example": "She stared at the computer screen all day.",
-      "exampleTranslation": "Cô ấy nhìn chằm chằm vào màn hình máy tính cả ngày."
+      "exampleVi": "Cô ấy nhìn chằm chằm vào màn hình máy tính cả ngày.",
+      "definition": "the flat surface on a computer, television, or phone where images appear",
+      "definitionVi": "bề mặt phẳng trên máy tính, tivi hoặc điện thoại nơi hình ảnh hiển thị"
     },
     {
       "term": "smartphone",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈsmɑːtfəʊn/",
       "ipaUs": "/ˈsmɑːrtfoʊn/",
       "example": "I use my smartphone to check emails.",
-      "exampleTranslation": "Tôi dùng điện thoại thông minh để kiểm tra email."
+      "exampleVi": "Tôi dùng điện thoại thông minh để kiểm tra email.",
+      "definition": "a mobile phone that can connect to the internet and run software applications",
+      "definitionVi": "điện thoại di động có thể kết nối internet và chạy các ứng dụng phần mềm"
     },
     {
       "term": "system",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈsɪstəm/",
       "ipaUs": "/ˈsɪstəm/",
       "example": "The solar system has eight planets.",
-      "exampleTranslation": "Hệ mặt trời có tám hành tinh."
+      "exampleVi": "Hệ mặt trời có tám hành tinh.",
+      "definition": "a set of connected parts that work together as a whole",
+      "definitionVi": "tập hợp các bộ phận liên kết với nhau để hoạt động như một thể thống nhất"
     },
     {
       "term": "tablet",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈtæblət/",
       "ipaUs": "/ˈtæblət/",
       "example": "She uses her tablet to read e-books.",
-      "exampleTranslation": "Cô ấy dùng máy tính bảng để đọc sách điện tử."
+      "exampleVi": "Cô ấy dùng máy tính bảng để đọc sách điện tử.",
+      "definition": "a small, flat mobile computer with a touch screen",
+      "definitionVi": "máy tính di động nhỏ, phẳng và có màn hình cảm ứng"
     },
     {
       "term": "user",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈjuːzə(r)/",
       "ipaUs": "/ˈjuːzər/",
       "example": "The app has millions of users.",
-      "exampleTranslation": "Ứng dụng có hàng triệu người dùng."
+      "exampleVi": "Ứng dụng có hàng triệu người dùng.",
+      "definition": "a person who uses a particular service, machine, or software",
+      "definitionVi": "người sử dụng một dịch vụ, máy móc hoặc phần mềm cụ thể"
     },
     {
       "term": "web",
@@ -317,7 +385,9 @@
       "ipaUk": "/web/",
       "ipaUs": "/web/",
       "example": "I found the information on the web.",
-      "exampleTranslation": "Tôi tìm thấy thông tin trên mạng."
+      "exampleVi": "Tôi tìm thấy thông tin trên mạng.",
+      "definition": "the system of connected internet pages that people can view online",
+      "definitionVi": "hệ thống các trang mạng liên kết mà mọi người có thể xem trực tuyến"
     }
   ]
 }

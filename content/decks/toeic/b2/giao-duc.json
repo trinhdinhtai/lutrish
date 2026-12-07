@@ -11,7 +11,9 @@
       "ipaUk": "/ˈɪnstɪtjuːt/",
       "ipaUs": "/ˈɪnstɪtuːt/",
       "example": "She works at a research institute.",
-      "exampleTranslation": "Cô ấy làm việc tại một viện nghiên cứu."
+      "exampleVi": "Cô ấy làm việc tại một viện nghiên cứu.",
+      "definition": "an organization set up for scientific, educational, or professional work",
+      "definitionVi": "tổ chức được thành lập nhằm phục vụ công việc nghiên cứu khoa học, giáo dục hoặc chuyên môn"
     },
     {
       "term": "philosophy",
@@ -20,7 +22,9 @@
       "ipaUk": "/fəˈlɒsəfi/",
       "ipaUs": "/fəˈlɑːsəfi/",
       "example": "She studied philosophy at Oxford.",
-      "exampleTranslation": "Cô ấy học triết học ở Oxford."
+      "exampleVi": "Cô ấy học triết học ở Oxford.",
+      "definition": "the study of the basic nature of knowledge, reality, and human existence",
+      "definitionVi": "ngành nghiên cứu về bản chất nền tảng của tri thức, thực tại và sự tồn tại của con người"
     },
     {
       "term": "psychology",
@@ -29,7 +33,9 @@
       "ipaUk": "/saɪˈkɒlədʒi/",
       "ipaUs": "/saɪˈkɑːlədʒi/",
       "example": "She is studying psychology at university.",
-      "exampleTranslation": "Cô ấy đang học tâm lý học ở trường đại học."
+      "exampleVi": "Cô ấy đang học tâm lý học ở trường đại học.",
+      "definition": "the scientific study of the human mind and how it influences behaviour",
+      "definitionVi": "ngành khoa học nghiên cứu về tâm trí con người và cách nó tác động đến hành vi"
     },
     {
       "term": "cite",
@@ -38,7 +44,9 @@
       "ipaUk": "/saɪt/",
       "ipaUs": "/saɪt/",
       "example": "She cited a famous study to support her argument.",
-      "exampleTranslation": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình."
+      "exampleVi": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình.",
+      "definition": "to mention words or ideas from a book or text as an example or proof",
+      "definitionVi": "dẫn lại từ ngữ hoặc ý tưởng từ một cuốn sách hay văn bản để làm ví dụ hoặc bằng chứng"
     },
     {
       "term": "thesis",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈθiːsɪs/",
       "ipaUs": "/ˈθiːsɪs/",
       "example": "She is writing her PhD thesis on climate change.",
-      "exampleTranslation": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu."
+      "exampleVi": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu.",
+      "definition": "a long piece of formal writing based on original research for a university degree",
+      "definitionVi": "bài viết học thuật dài dựa trên nghiên cứu độc lập để nhận bằng đại học hoặc sau đại học"
     },
     {
       "term": "certificate",
@@ -56,7 +66,9 @@
       "ipaUk": "/səˈtɪfɪkət/",
       "ipaUs": "/sərˈtɪfɪkət/",
       "example": "She received a certificate for completing the course.",
-      "exampleTranslation": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học."
+      "exampleVi": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học.",
+      "definition": "an official paper stating that you have completed a course or passed a test",
+      "definitionVi": "văn bản chính thức xác nhận bạn đã hoàn thành một khóa học hoặc vượt qua bài kiểm tra"
     },
     {
       "term": "discipline",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈdɪsəplɪn/",
       "ipaUs": "/ˈdɪsəplɪn/",
       "example": "The school is known for its strict discipline.",
-      "exampleTranslation": "Trường này nổi tiếng với kỷ luật nghiêm khắc."
+      "exampleVi": "Trường này nổi tiếng với kỷ luật nghiêm khắc.",
+      "definition": "the practice of training people to follow rules and behave correctly",
+      "definitionVi": "việc rèn luyện con người tuân theo các quy tắc và cư xử đúng mực"
     },
     {
       "term": "examination",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɪɡˌzæmɪˈneɪʃn/",
       "ipaUs": "/ɪɡˌzæmɪˈneɪʃn/",
       "example": "She passed the examination with high marks.",
-      "exampleTranslation": "Cô ấy đã vượt qua kỳ thi với điểm cao."
+      "exampleVi": "Cô ấy đã vượt qua kỳ thi với điểm cao.",
+      "definition": "a formal test of a person's knowledge or ability in a subject",
+      "definitionVi": "bài kiểm tra chính thức về kiến thức hoặc năng lực của một người trong một môn học"
     },
     {
       "term": "curriculum",
@@ -83,7 +99,9 @@
       "ipaUk": "/kəˈrɪkjələm/",
       "ipaUs": "/kəˈrɪkjələm/",
       "example": "The school updated its curriculum to include digital skills.",
-      "exampleTranslation": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số."
+      "exampleVi": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số.",
+      "definition": "the group of subjects and topics taught by a school or university",
+      "definitionVi": "tập hợp các môn học và chủ đề được giảng dạy tại một trường học hoặc đại học"
     },
     {
       "term": "economics",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˌiːkəˈnɒmɪks/",
       "ipaUs": "/ˌiːkəˈnɑːmɪks/",
       "example": "She is studying economics at university.",
-      "exampleTranslation": "Cô ấy đang học kinh tế học tại trường đại học."
+      "exampleVi": "Cô ấy đang học kinh tế học tại trường đại học.",
+      "definition": "the study of how money, goods, and services are produced and used",
+      "definitionVi": "ngành học nghiên cứu cách tiền bạc, hàng hóa và dịch vụ được tạo ra và tiêu dùng"
     },
     {
       "term": "elementary",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌelɪˈmentri/",
       "ipaUs": "/ˌelɪˈmentri/",
       "example": "She has an elementary understanding of physics.",
-      "exampleTranslation": "Cô ấy có hiểu biết cơ bản về vật lý."
+      "exampleVi": "Cô ấy có hiểu biết cơ bản về vật lý.",
+      "definition": "having or involving only the simplest and most basic facts or skills",
+      "definitionVi": "chỉ gồm hoặc liên quan đến những kiến thức, kỹ năng đơn giản và cơ bản nhất"
     },
     {
       "term": "pupil",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈpjuːpl/",
       "ipaUs": "/ˈpjuːpl/",
       "example": "The pupil raised her hand to answer the question.",
-      "exampleTranslation": "Cô học sinh giơ tay để trả lời câu hỏi."
+      "exampleVi": "Cô học sinh giơ tay để trả lời câu hỏi.",
+      "definition": "a child or young person who is being taught in a school",
+      "definitionVi": "đứa trẻ hoặc người trẻ tuổi đang được dạy dỗ tại trường học"
     },
     {
       "term": "inspector",
@@ -119,7 +143,9 @@
       "ipaUk": "/ɪnˈspektə(r)/",
       "ipaUs": "/ɪnˈspektər/",
       "example": "The inspector visited the school to check the facilities.",
-      "exampleTranslation": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất."
+      "exampleVi": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất.",
+      "definition": "an official whose job is to check that rules are obeyed and standards are met",
+      "definitionVi": "người có thẩm quyền với nhiệm vụ kiểm tra xem các quy tắc và tiêu chuẩn có được tuân thủ hay không"
     },
     {
       "term": "notebook",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈnəʊtbʊk/",
       "ipaUs": "/ˈnoʊtbʊk/",
       "example": "He always carries a notebook to write down ideas.",
-      "exampleTranslation": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng."
+      "exampleVi": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng.",
+      "definition": "a small book with empty pages used for writing notes in",
+      "definitionVi": "một cuốn sách nhỏ có các trang giấy trắng dùng để viết ghi chú"
     },
     {
       "term": "peer",
@@ -137,7 +165,9 @@
       "ipaUk": "/pɪə(r)/",
       "ipaUs": "/pɪr/",
       "example": "She enjoys spending time with her peers at school.",
-      "exampleTranslation": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường."
+      "exampleVi": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường.",
+      "definition": "a person who is the same age or has the same social position as you",
+      "definitionVi": "người cùng tuổi hoặc có cùng vị trí xã hội với bạn"
     },
     {
       "term": "revision",
@@ -146,7 +176,9 @@
       "ipaUk": "/rɪˈvɪʒn/",
       "ipaUs": "/rɪˈvɪʒn/",
       "example": "He made some minor revisions to the report.",
-      "exampleTranslation": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo."
+      "exampleVi": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo.",
+      "definition": "a change made to a piece of writing or a plan to correct or improve it",
+      "definitionVi": "sự thay đổi đối với một bài viết hoặc kế hoạch nhằm sửa chữa hay cải thiện"
     },
     {
       "term": "scholar",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈskɒlə(r)/",
       "ipaUs": "/ˈskɑːlər/",
       "example": "She is a leading scholar in ancient history.",
-      "exampleTranslation": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại."
+      "exampleVi": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại.",
+      "definition": "a person who has studied a subject a lot and knows a great deal about it",
+      "definitionVi": "người đã nghiên cứu kỹ và có hiểu biết sâu rộng về một lĩnh vực"
     },
     {
       "term": "scholarship",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈskɒləʃɪp/",
       "ipaUs": "/ˈskɑːlərʃɪp/",
       "example": "She received a scholarship to study abroad.",
-      "exampleTranslation": "Cô ấy đã nhận được học bổng để du học."
+      "exampleVi": "Cô ấy đã nhận được học bổng để du học.",
+      "definition": "an amount of money given by an organisation to help pay for a student's study",
+      "definitionVi": "khoản tiền do một tổ chức cấp để giúp chi trả cho việc học của sinh viên"
     },
     {
       "term": "seminar",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈsemɪnɑː(r)/",
       "ipaUs": "/ˈsemɪnɑːr/",
       "example": "We attended a seminar on climate change.",
-      "exampleTranslation": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu."
+      "exampleVi": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu.",
+      "definition": "a meeting of a group of people to study or discuss a particular subject",
+      "definitionVi": "cuộc họp của một nhóm người nhằm nghiên cứu hoặc thảo luận về một chủ đề"
     },
     {
       "term": "specialise",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈspeʃəlaɪz/",
       "ipaUs": "/ˈspeʃəlaɪz/",
       "example": "She specialises in environmental law.",
-      "exampleTranslation": "Cô ấy chuyên về luật môi trường."
+      "exampleVi": "Cô ấy chuyên về luật môi trường.",
+      "definition": "to spend most of your time studying or doing one particular subject or activity",
+      "definitionVi": "dành phần lớn thời gian để nghiên cứu hoặc làm một môn hay hoạt động cụ thể"
     },
     {
       "term": "textbook",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈtekstbʊk/",
       "ipaUs": "/ˈtekstbʊk/",
       "example": "I need to buy a new textbook for my maths class.",
-      "exampleTranslation": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán."
+      "exampleVi": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán.",
+      "definition": "a book that gives information about a subject and is used by students",
+      "definitionVi": "sách cung cấp kiến thức về một môn học và được học sinh, sinh viên sử dụng"
     }
   ]
 }

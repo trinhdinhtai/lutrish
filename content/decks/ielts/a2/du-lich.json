@@ -11,7 +11,9 @@
       "ipaUk": "/ˈsaɪkl/",
       "ipaUs": "/ˈsaɪkl/",
       "example": "The shop sells cycles and cycling equipment.",
-      "exampleTranslation": "Cửa hàng bán xe đạp và đồ dùng đạp xe."
+      "exampleVi": "Cửa hàng bán xe đạp và đồ dùng đạp xe.",
+      "definition": "a vehicle with two wheels that you ride by pushing foot pedals",
+      "definitionVi": "phương tiện có hai bánh mà bạn lái bằng cách đạp bàn đạp"
     },
     {
       "term": "transport",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈtrænspɔːt/",
       "ipaUs": "/ˈtrænspɔːrt/",
       "example": "Public transport is convenient.",
-      "exampleTranslation": "Giao thông công cộng rất tiện lợi."
+      "exampleVi": "Giao thông công cộng rất tiện lợi.",
+      "definition": "a system or method of carrying people or goods from one place to another",
+      "definitionVi": "hệ thống hoặc phương thức vận chuyển người hoặc hàng hóa từ nơi này sang nơi khác"
     },
     {
       "term": "abroad",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈbrɔːd/",
       "ipaUs": "/əˈbrɔːd/",
       "example": "She wants to study abroad.",
-      "exampleTranslation": "Cô ấy muốn đi du học."
+      "exampleVi": "Cô ấy muốn đi du học.",
+      "definition": "in or to another country",
+      "definitionVi": "ở hoặc đến một quốc gia khác"
     },
     {
       "term": "vehicle",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈviːəkl/",
       "ipaUs": "/ˈviːəkl/",
       "example": "The road is closed to all vehicles.",
-      "exampleTranslation": "Con đường cấm mọi phương tiện qua lại."
+      "exampleVi": "Con đường cấm mọi phương tiện qua lại.",
+      "definition": "a machine such as a car, bus, or truck used for carrying people or things on roads",
+      "definitionVi": "máy móc như xe hơi, xe buýt hoặc xe tải dùng để chở người hoặc đồ vật trên đường"
     },
     {
       "term": "route",
@@ -47,7 +55,9 @@
       "ipaUk": "/ruːt/",
       "ipaUs": "/ruːt/",
       "example": "We took a different route to school.",
-      "exampleTranslation": "Chúng tôi đi một tuyến đường khác đến trường."
+      "exampleVi": "Chúng tôi đi một tuyến đường khác đến trường.",
+      "definition": "a particular way or road between places",
+      "definitionVi": "đường đi hoặc lộ trình cụ thể giữa các địa điểm"
     },
     {
       "term": "accident",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈæksɪdənt/",
       "ipaUs": "/ˈæksɪdənt/",
       "example": "He had an accident on his way to work.",
-      "exampleTranslation": "Anh ấy gặp tai nạn trên đường đi làm."
+      "exampleVi": "Anh ấy gặp tai nạn trên đường đi làm.",
+      "definition": "an unpleasant event that happens by chance and causes damage or injury",
+      "definitionVi": "sự việc không may xảy ra tình cờ và gây ra hư hỏng hoặc thương tích"
     },
     {
       "term": "public transport",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈpʌblɪk ˈtrænspɔːt/",
       "ipaUs": "/ˈpʌblɪk ˈtrænspɔːrt/",
       "example": "I usually take public transport to work.",
-      "exampleTranslation": "Tôi thường đi làm bằng giao thông công cộng."
+      "exampleVi": "Tôi thường đi làm bằng giao thông công cộng.",
+      "definition": "buses, trains, and other travel systems used by everyone",
+      "definitionVi": "xe buýt, tàu hỏa và các hệ thống đi lại khác dành cho tất cả mọi người"
     },
     {
       "term": "adventure",
@@ -74,7 +88,9 @@
       "ipaUk": "/ədˈventʃə(r)/",
       "ipaUs": "/ədˈventʃər/",
       "example": "They went on an adventure to explore the jungle.",
-      "exampleTranslation": "Họ đã tham gia một cuộc phiêu lưu để khám phá khu rừng."
+      "exampleVi": "Họ đã tham gia một cuộc phiêu lưu để khám phá khu rừng.",
+      "definition": "an exciting, unusual, or dangerous journey or experience",
+      "definitionVi": "chuyến đi hoặc trải nghiệm thú vị, khác lạ hoặc nguy hiểm"
     },
     {
       "term": "airline",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈeəlaɪn/",
       "ipaUs": "/ˈerlaɪn/",
       "example": "Which airline did you fly with?",
-      "exampleTranslation": "Bạn đã bay với hãng hàng không nào?"
+      "exampleVi": "Bạn đã bay với hãng hàng không nào?",
+      "definition": "a company that provides regular flights for passengers or goods",
+      "definitionVi": "công ty cung cấp các chuyến bay thường kỳ cho hành khách hoặc hàng hóa"
     },
     {
       "term": "bridge",
@@ -92,7 +110,9 @@
       "ipaUk": "/brɪdʒ/",
       "ipaUs": "/brɪdʒ/",
       "example": "We walked across the bridge to the other side.",
-      "exampleTranslation": "Chúng tôi đi bộ qua cầu sang phía bên kia."
+      "exampleVi": "Chúng tôi đi bộ qua cầu sang phía bên kia.",
+      "definition": "a structure built over a river, road, or railway so people or cars can cross",
+      "definitionVi": "công trình được xây bắc qua sông, đường bộ hoặc đường sắt để người hay xe cộ qua lại"
     },
     {
       "term": "camp",
@@ -101,7 +121,9 @@
       "ipaUk": "/kæmp/",
       "ipaUs": "/kæmp/",
       "example": "We set up a camp near the lake.",
-      "exampleTranslation": "Chúng tôi dựng trại gần hồ."
+      "exampleVi": "Chúng tôi dựng trại gần hồ.",
+      "definition": "a place where people stay outdoors in tents for a short time",
+      "definitionVi": "nơi mọi người ở ngoài trời trong lều trại trong thời gian ngắn"
     },
     {
       "term": "camping",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈkæmpɪŋ/",
       "ipaUs": "/ˈkæmpɪŋ/",
       "example": "We went camping in the mountains.",
-      "exampleTranslation": "Chúng tôi đã đi cắm trại trên núi."
+      "exampleVi": "Chúng tôi đã đi cắm trại trên núi.",
+      "definition": "the activity of staying outdoors in a tent for a holiday",
+      "definitionVi": "hoạt động nghỉ ngơi ngoài trời trong lều cho kỳ nghỉ"
     },
     {
       "term": "castle",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈkɑːsl/",
       "ipaUs": "/ˈkæsl/",
       "example": "The castle stands on a hill.",
-      "exampleTranslation": "Lâu đài nằm trên một ngọn đồi."
+      "exampleVi": "Lâu đài nằm trên một ngọn đồi.",
+      "definition": "a large strong building built in the past to protect people from attack",
+      "definitionVi": "tòa nhà lớn kiên cố được xây dựng trong quá khứ nhằm bảo vệ mọi người khỏi bị tấn công"
     },
     {
       "term": "cross",
@@ -128,7 +154,9 @@
       "ipaUk": "/krɒs/",
       "ipaUs": "/krɔːs/",
       "example": "We crossed the street carefully.",
-      "exampleTranslation": "Chúng tôi băng qua đường một cách cẩn thận."
+      "exampleVi": "Chúng tôi băng qua đường một cách cẩn thận.",
+      "definition": "to go from one side of something to the other",
+      "definitionVi": "đi từ bên này sang bên kia của một cái gì đó"
     },
     {
       "term": "direct",
@@ -137,7 +165,9 @@
       "ipaUk": "/dəˈrekt/",
       "ipaUs": "/dəˈrekt/",
       "example": "We took a direct flight to Paris.",
-      "exampleTranslation": "Chúng tôi đã đi chuyến bay trực tiếp đến Paris."
+      "exampleVi": "Chúng tôi đã đi chuyến bay trực tiếp đến Paris.",
+      "definition": "going straight to a place without stopping or changing direction",
+      "definitionVi": "đi thẳng đến một nơi mà không dừng lại hay đổi hướng"
     },
     {
       "term": "direction",
@@ -146,7 +176,9 @@
       "ipaUk": "/dəˈrekʃn/",
       "ipaUs": "/dəˈrekʃn/",
       "example": "Which direction is the station?",
-      "exampleTranslation": "Nhà ga ở hướng nào?"
+      "exampleVi": "Nhà ga ở hướng nào?",
+      "definition": "the way or line along which someone or something moves or points",
+      "definitionVi": "đường hoặc hướng mà ai đó hoặc thứ gì đó di chuyển hay nhắm tới"
     },
     {
       "term": "driving",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈdraɪvɪŋ/",
       "ipaUs": "/ˈdraɪvɪŋ/",
       "example": "Driving in heavy traffic can be stressful.",
-      "exampleTranslation": "Việc lái xe trong giao thông đông đúc có thể gây căng thẳng."
+      "exampleVi": "Việc lái xe trong giao thông đông đúc có thể gây căng thẳng.",
+      "definition": "the activity of controlling and moving a road vehicle like a car",
+      "definitionVi": "hoạt động điều khiển và vận hành phương tiện giao thông như xe hơi"
     },
     {
       "term": "foreign",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈfɒrən/",
       "ipaUs": "/ˈfɔːrən/",
       "example": "She speaks two foreign languages.",
-      "exampleTranslation": "Cô ấy nói hai ngoại ngữ."
+      "exampleVi": "Cô ấy nói hai ngoại ngữ.",
+      "definition": "belonging to or coming from another country",
+      "definitionVi": "thuộc về hoặc đến từ một đất nước khác"
     },
     {
       "term": "guide",
@@ -173,7 +209,9 @@
       "ipaUk": "/ɡaɪd/",
       "ipaUs": "/ɡaɪd/",
       "example": "The tour guide showed us the ancient ruins.",
-      "exampleTranslation": "Hướng dẫn viên du lịch đã chỉ cho chúng tôi những tàn tích cổ."
+      "exampleVi": "Hướng dẫn viên du lịch đã chỉ cho chúng tôi những tàn tích cổ.",
+      "definition": "a person who shows tourists around places of interest",
+      "definitionVi": "người dẫn khách du lịch đi tham quan các địa điểm nổi tiếng"
     },
     {
       "term": "lorry",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈlɒri/",
       "ipaUs": "/ˈlɔːri/",
       "example": "The lorry delivered fresh vegetables to the market.",
-      "exampleTranslation": "Chiếc xe tải đã giao rau tươi đến chợ."
+      "exampleVi": "Chiếc xe tải đã giao rau tươi đến chợ.",
+      "definition": "a large heavy motor vehicle used for carrying goods",
+      "definitionVi": "xe cơ giới lớn và nặng dùng để chở hàng hóa"
     },
     {
       "term": "lost",
@@ -191,7 +231,9 @@
       "ipaUk": "/lɒst/",
       "ipaUs": "/lɔːst/",
       "example": "The lost child was crying for his mother.",
-      "exampleTranslation": "Đứa trẻ bị lạc đang khóc đòi mẹ."
+      "exampleVi": "Đứa trẻ bị lạc đang khóc đòi mẹ.",
+      "definition": "not knowing where you are or which way to go",
+      "definitionVi": "không biết mình đang ở đâu hoặc phải đi theo hướng nào"
     },
     {
       "term": "motorcycle",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈməʊtəsaɪkl/",
       "ipaUs": "/ˈmoʊtərsaɪkl/",
       "example": "He rides his motorcycle to work every day.",
-      "exampleTranslation": "Anh ấy đi xe máy đến nơi làm việc mỗi ngày."
+      "exampleVi": "Anh ấy đi xe máy đến nơi làm việc mỗi ngày.",
+      "definition": "a vehicle with two wheels powered by an engine",
+      "definitionVi": "phương tiện hai bánh chạy bằng động cơ"
     },
     {
       "term": "pack",
@@ -209,7 +253,9 @@
       "ipaUk": "/pæk/",
       "ipaUs": "/pæk/",
       "example": "I need to pack my suitcase for the trip.",
-      "exampleTranslation": "Tôi cần thu dọn va li cho chuyến đi."
+      "exampleVi": "Tôi cần thu dọn va li cho chuyến đi.",
+      "definition": "to put clothes and other things into a bag, case, or box",
+      "definitionVi": "xếp quần áo và các đồ dùng khác vào túi xách, va li hoặc hộp"
     },
     {
       "term": "parking",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈpɑːkɪŋ/",
       "ipaUs": "/ˈpɑːrkɪŋ/",
       "example": "Parking is free on Sundays.",
-      "exampleTranslation": "Đỗ xe miễn phí vào Chủ nhật."
+      "exampleVi": "Đỗ xe miễn phí vào Chủ nhật.",
+      "definition": "the act of stopping a car or other vehicle and leaving it in a place",
+      "definitionVi": "hành động dừng xe hơi hoặc xe khác và để nó lại tại một nơi"
     },
     {
       "term": "passenger",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈpæsɪndʒə(r)/",
       "ipaUs": "/ˈpæsɪndʒər/",
       "example": "The passenger got on the bus.",
-      "exampleTranslation": "Hành khách đã lên xe buýt."
+      "exampleVi": "Hành khách đã lên xe buýt.",
+      "definition": "a person who is travelling in a vehicle but is not driving it",
+      "definitionVi": "người đang di chuyển trên một phương tiện nhưng không phải là người lái"
     },
     {
       "term": "petrol",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈpetrəl/",
       "ipaUs": "/ˈpetrəl/",
       "example": "The car needs petrol.",
-      "exampleTranslation": "Chiếc xe cần xăng."
+      "exampleVi": "Chiếc xe cần xăng.",
+      "definition": "a liquid fuel used to power cars and other motor vehicles",
+      "definitionVi": "nhiên liệu dạng lỏng dùng để chạy xe hơi và các loại xe cơ giới khác"
     },
     {
       "term": "pilot",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈpaɪlət/",
       "ipaUs": "/ˈpaɪlət/",
       "example": "The pilot landed the plane safely.",
-      "exampleTranslation": "Phi công đã hạ cánh máy bay an toàn."
+      "exampleVi": "Phi công đã hạ cánh máy bay an toàn.",
+      "definition": "a person who flies an aeroplane",
+      "definitionVi": "người điều khiển máy bay"
     },
     {
       "term": "platform",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈplætfɔːm/",
       "ipaUs": "/ˈplætfɔːrm/",
       "example": "The train for London will depart from platform 3.",
-      "exampleTranslation": "Tàu đi London sẽ khởi hành từ sân ga số 3."
+      "exampleVi": "Tàu đi London sẽ khởi hành từ sân ga số 3.",
+      "definition": "a raised flat area at a train station where people get on or off trains",
+      "definitionVi": "khu vực bằng phẳng nâng cao tại ga tàu nơi mọi người lên hoặc xuống tàu"
     },
     {
       "term": "railway",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈreɪlweɪ/",
       "ipaUs": "/ˈreɪlweɪ/",
       "example": "The railway connects the two cities.",
-      "exampleTranslation": "Đường sắt kết nối hai thành phố."
+      "exampleVi": "Đường sắt kết nối hai thành phố.",
+      "definition": "the tracks with metal rails on which trains travel",
+      "definitionVi": "đường ray bằng kim loại mà tàu hỏa chạy trên đó"
     },
     {
       "term": "sail",
@@ -272,7 +330,9 @@
       "ipaUk": "/seɪl/",
       "ipaUs": "/seɪl/",
       "example": "They sailed across the ocean.",
-      "exampleTranslation": "Họ đã đi thuyền qua đại dương."
+      "exampleVi": "Họ đã đi thuyền qua đại dương.",
+      "definition": "to travel on water in a boat or ship",
+      "definitionVi": "di chuyển trên mặt nước bằng thuyền hoặc tàu thuỷ"
     },
     {
       "term": "ship",
@@ -281,7 +341,9 @@
       "ipaUk": "/ʃɪp/",
       "ipaUs": "/ʃɪp/",
       "example": "The ship sailed across the ocean.",
-      "exampleTranslation": "Con tàu đã đi qua đại dương."
+      "exampleVi": "Con tàu đã đi qua đại dương.",
+      "definition": "a large boat for travelling on water, especially across oceans",
+      "definitionVi": "thuyền lớn dùng để đi lại trên nước, đặc biệt là vượt đại dương"
     },
     {
       "term": "tour",
@@ -290,7 +352,9 @@
       "ipaUk": "/tʊə(r)/",
       "ipaUs": "/tʊr/",
       "example": "Last summer we went on a tour of Italy, visiting Rome, Florence and Venice.",
-      "exampleTranslation": "Mùa hè năm ngoái chúng tôi đi du lịch một vòng nước Ý, ghé thăm Rome, Florence và Venice."
+      "exampleVi": "Mùa hè năm ngoái chúng tôi đi du lịch một vòng nước Ý, ghé thăm Rome, Florence và Venice.",
+      "definition": "a journey to visit several places, usually for pleasure",
+      "definitionVi": "chuyến đi thăm nhiều nơi, thường là để giải trí"
     },
     {
       "term": "tourism",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈtʊərɪzəm/",
       "ipaUs": "/ˈtʊrɪzəm/",
       "example": "Tourism is important for the local economy.",
-      "exampleTranslation": "Du lịch rất quan trọng đối với nền kinh tế địa phương."
+      "exampleVi": "Du lịch rất quan trọng đối với nền kinh tế địa phương.",
+      "definition": "the business of providing services for people travelling on holiday",
+      "definitionVi": "ngành kinh doanh cung cấp dịch vụ cho những người đi du lịch"
     },
     {
       "term": "traveller",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈtrævələ(r)/",
       "ipaUs": "/ˈtrævələr/",
       "example": "The traveller checked into a hotel.",
-      "exampleTranslation": "Người đi du lịch nhận phòng khách sạn."
+      "exampleVi": "Người đi du lịch nhận phòng khách sạn.",
+      "definition": "someone who is making a journey or who often travels",
+      "definitionVi": "người đang thực hiện một chuyến đi hoặc người hay đi du lịch"
     },
     {
       "term": "truck",
@@ -317,7 +385,9 @@
       "ipaUk": "/trʌk/",
       "ipaUs": "/trʌk/",
       "example": "The truck delivered the furniture.",
-      "exampleTranslation": "Chiếc xe tải đã giao đồ nội thất."
+      "exampleVi": "Chiếc xe tải đã giao đồ nội thất.",
+      "definition": "a large road vehicle used for carrying heavy loads",
+      "definitionVi": "phương tiện đường bộ cỡ lớn dùng để chở đồ nặng"
     },
     {
       "term": "van",
@@ -326,7 +396,9 @@
       "ipaUk": "/væn/",
       "ipaUs": "/væn/",
       "example": "They rented a van to move the furniture.",
-      "exampleTranslation": "Họ thuê một chiếc xe tải nhỏ để chuyển đồ đạc."
+      "exampleVi": "Họ thuê một chiếc xe tải nhỏ để chuyển đồ đạc.",
+      "definition": "a medium-sized road vehicle used especially for carrying things",
+      "definitionVi": "phương tiện đường bộ cỡ vừa được dùng chủ yếu để chở đồ đạc"
     },
     {
       "term": "view",
@@ -335,7 +407,9 @@
       "ipaUk": "/vjuː/",
       "ipaUs": "/vjuː/",
       "example": "The view from the top of the hill is beautiful.",
-      "exampleTranslation": "Quang cảnh từ đỉnh đồi rất đẹp."
+      "exampleVi": "Quang cảnh từ đỉnh đồi rất đẹp.",
+      "definition": "the area that can be seen from a particular position",
+      "definitionVi": "khu vực có thể nhìn thấy từ một vị trí nhất định"
     },
     {
       "term": "wheel",
@@ -344,7 +418,9 @@
       "ipaUk": "/wiːl/",
       "ipaUs": "/wiːl/",
       "example": "The car has four wheels.",
-      "exampleTranslation": "Chiếc xe có bốn bánh xe."
+      "exampleVi": "Chiếc xe có bốn bánh xe.",
+      "definition": "a round object that turns around a centre to make a vehicle move",
+      "definitionVi": "vật tròn quay quanh một tâm để làm cho xe cộ di chuyển"
     }
   ]
 }

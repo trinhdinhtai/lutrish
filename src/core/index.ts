@@ -11,6 +11,7 @@ import type { PassageWriter } from "./passage-writer";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { wordAudios, type WordAudio } from "./word-audio";
+import { wordDefinitions, type DefinitionWriter } from "./word-definition";
 import { personalWords } from "./personal-word";
 import { wordLists } from "./word-list";
 
@@ -25,6 +26,8 @@ export type CoreDeps = {
   passageWriter?: PassageWriter;
   /** Speaks and stores Word audio; missing when no TTS is set up. */
   wordAudio?: WordAudio;
+  /** Writes Word Definitions with AI; missing when no AI is set up. */
+  definitionWriter?: DefinitionWriter;
 };
 
 export type Learner = typeof schema.learner.$inferSelect;
@@ -45,6 +48,7 @@ export function createCore(deps: CoreDeps) {
     ...topics({ db, clock }),
     ...translations(deps),
     ...wordAudios(deps),
+    ...wordDefinitions(deps),
     ...wordLists({ db, clock }),
     ...personalWords({ db, clock }),
 
@@ -76,7 +80,8 @@ export function createCore(deps: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
-export type { ContentFile, LibraryWordInput } from "./curated-deck-file";
+export type { ContentFile, DeckFileWord, LibraryWordInput } from "./curated-deck-file";
+export { deckFileWord, wordFromDeckFile } from "./curated-deck-file";
 export {
   DEFINITION_FIELDS,
   DEFINITION_MAX_LENGTH,
@@ -205,3 +210,19 @@ export {
   WordExistsError,
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
+export {
+  askedAbout,
+  checkDefinitionAnswers,
+  DEFINITION_BATCH_SIZE,
+  definitionBatches,
+  failedBatch,
+  writeDefinitionsInBatches,
+} from "./word-definition";
+export type {
+  Definition,
+  DefinitionAnswer,
+  DefinitionRequest,
+  DefinitionRun,
+  DefinitionWriter,
+} from "./word-definition";
+export { sameWordKey } from "./curated-deck-file";

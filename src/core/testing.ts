@@ -5,11 +5,16 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Accent, type Clock } from ".";
-import type { ContentFile } from "./curated-deck-file";
+import {
+  deckFileWord,
+  type ContentFile,
+  type LibraryWordInput,
+} from "./curated-deck-file";
 import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 import type { WordAudio } from "./word-audio";
+import type { DefinitionWriter } from "./word-definition";
 
 /** A clock tests can move forward. */
 export type TestClock = Clock & { set(date: Date): void };
@@ -32,10 +37,12 @@ export async function createTestCore({
   now,
   passageWriter,
   wordAudio,
+  definitionWriter,
 }: {
   now: Date;
   passageWriter?: PassageWriter;
   wordAudio?: WordAudio;
+  definitionWriter?: DefinitionWriter;
 }) {
   defaultTopics = 0;
   const db = drizzle({ client: new PGlite(), schema });
@@ -61,7 +68,7 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
-  const core = createCore({ db, clock, passageWriter, wordAudio });
+  const core = createCore({ db, clock, passageWriter, wordAudio, definitionWriter });
 
   /** The actions of a new Operator account, for tests that need content set up. */
   async function signInOperator() {
@@ -129,17 +136,26 @@ export function deckFile(
 ): ContentFile {
   const n = VOCABULARY_TOPICS.length;
   const topic = VOCABULARY_TOPICS[n - 1 - (defaultTopics++ % n)].key;
+  const content = {
+    slug,
+    course: "toeic",
+    level: "550-784",
+    topic,
+    words: terms.map((term) => wordInput(term)),
+    ...overrides,
+  };
   return {
     source: `decks/${slug}.json`,
-    content: {
-      slug,
-      course: "toeic",
-      level: "550-784",
-      topic,
-      words: terms.map((term) => wordInput(term)),
-      ...overrides,
-    },
+    content: { ...content, words: inDeckFile(content.words as object[]) },
   };
+}
+
+/**
+ * Words given as LibraryWordInput, as a deck file writes them (see
+ * deckFileWord); anything else in them, right or wrong, is kept.
+ */
+export function inDeckFile(words: object[]): unknown[] {
+  return words.map((w) => deckFileWord(w as LibraryWordInput));
 }
 
 type WriteBrief = Parameters<PassageWriter["writePassage"]>[0];

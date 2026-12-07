@@ -11,7 +11,9 @@
       "ipaUk": "/rɪˈsɜːtʃ/",
       "ipaUs": "/ˈriːsɜːrtʃ/",
       "example": "She does research at the university.",
-      "exampleTranslation": "Cô ấy làm nghiên cứu tại trường đại học."
+      "exampleVi": "Cô ấy làm nghiên cứu tại trường đại học.",
+      "definition": "the detailed study of a subject to discover new facts about it",
+      "definitionVi": "việc nghiên cứu chi tiết một chủ đề nhằm khám phá các dữ kiện mới về nó"
     },
     {
       "term": "lecture",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈlektʃə(r)/",
       "ipaUs": "/ˈlektʃər/",
       "example": "The professor gave a lecture on history.",
-      "exampleTranslation": "Giáo sư đã giảng một bài về lịch sử."
+      "exampleVi": "Giáo sư đã giảng một bài về lịch sử.",
+      "definition": "a formal talk given to a group of people to teach them about a subject",
+      "definitionVi": "buổi nói chuyện trang trọng trước một nhóm người nhằm giảng dạy về một chủ đề"
     },
     {
       "term": "biology",
@@ -29,7 +33,9 @@
       "ipaUk": "/baɪˈɒlədʒi/",
       "ipaUs": "/baɪˈɑːlədʒi/",
       "example": "I study biology at school.",
-      "exampleTranslation": "Tôi học môn sinh học ở trường."
+      "exampleVi": "Tôi học môn sinh học ở trường.",
+      "definition": "the scientific study of living things, such as plants and animals",
+      "definitionVi": "ngành nghiên cứu khoa học về sinh vật sống, như thực vật và động vật"
     },
     {
       "term": "chemistry",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈkemɪstri/",
       "ipaUs": "/ˈkemɪstri/",
       "example": "She studies chemistry at university.",
-      "exampleTranslation": "Cô ấy học hoá học ở trường đại học."
+      "exampleVi": "Cô ấy học hoá học ở trường đại học.",
+      "definition": "the scientific study of substances and how they react with each other",
+      "definitionVi": "ngành nghiên cứu khoa học về các chất và cách chúng phản ứng với nhau"
     },
     {
       "term": "education",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˌedʒuˈkeɪʃn/",
       "example": "Education is important for children.",
-      "exampleTranslation": "Giáo dục rất quan trọng đối với trẻ em."
+      "exampleVi": "Giáo dục rất quan trọng đối với trẻ em.",
+      "definition": "the process of teaching and learning, especially in schools or colleges",
+      "definitionVi": "quá trình dạy và học, đặc biệt là ở trường học hoặc trường đại học"
     },
     {
       "term": "essay",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈeseɪ/",
       "ipaUs": "/ˈeseɪ/",
       "example": "She wrote an essay about climate change.",
-      "exampleTranslation": "Cô ấy đã viết một bài luận về biến đổi khí hậu."
+      "exampleVi": "Cô ấy đã viết một bài luận về biến đổi khí hậu.",
+      "definition": "a short piece of writing on a particular subject, usually done by a student",
+      "definitionVi": "một bài viết ngắn về một chủ đề cụ thể, thường do học sinh sinh viên làm"
     },
     {
       "term": "instruction",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɪnˈstrʌkʃn/",
       "ipaUs": "/ɪnˈstrʌkʃn/",
       "example": "Please read the instructions carefully before using the machine.",
-      "exampleTranslation": "Vui lòng đọc kỹ hướng dẫn trước khi sử dụng máy."
+      "exampleVi": "Vui lòng đọc kỹ hướng dẫn trước khi sử dụng máy.",
+      "definition": "information or directions telling someone how to do or use something",
+      "definitionVi": "thông tin hoặc hướng dẫn chỉ cho ai đó cách làm hoặc sử dụng thứ gì đó"
     },
     {
       "term": "instructor",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɪnˈstrʌktə(r)/",
       "ipaUs": "/ɪnˈstrʌktər/",
       "example": "The driving instructor taught me how to parallel park.",
-      "exampleTranslation": "Người hướng dẫn lái xe đã dạy tôi cách đỗ xe song song."
+      "exampleVi": "Người hướng dẫn lái xe đã dạy tôi cách đỗ xe song song.",
+      "definition": "a person whose job is to teach a practical skill or sport",
+      "definitionVi": "người có công việc là dạy một kỹ năng thực tế hoặc môn thể thao"
     },
     {
       "term": "knowledge",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈnɒlɪdʒ/",
       "ipaUs": "/ˈnɑːlɪdʒ/",
       "example": "He has a lot of knowledge about history.",
-      "exampleTranslation": "Anh ấy có nhiều kiến thức về lịch sử."
+      "exampleVi": "Anh ấy có nhiều kiến thức về lịch sử.",
+      "definition": "the information, skills, and understanding that you have gained through experience or study",
+      "definitionVi": "thông tin, kỹ năng và hiểu biết mà bạn có được qua kinh nghiệm hoặc học tập"
     },
     {
       "term": "learning",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈlɜːnɪŋ/",
       "ipaUs": "/ˈlɜːrnɪŋ/",
       "example": "Learning a new language is fun.",
-      "exampleTranslation": "Việc học một ngôn ngữ mới rất thú vị."
+      "exampleVi": "Việc học một ngôn ngữ mới rất thú vị.",
+      "definition": "the process of getting new knowledge or skills through study or practice",
+      "definitionVi": "quá trình tiếp thu kiến thức hoặc kỹ năng mới thông qua học tập hoặc thực hành"
     },
     {
       "term": "mathematics",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌmæθəˈmætɪks/",
       "ipaUs": "/ˌmæθəˈmætɪks/",
       "example": "Mathematics is my favourite subject.",
-      "exampleTranslation": "Toán học là môn học yêu thích của tôi."
+      "exampleVi": "Toán học là môn học yêu thích của tôi.",
+      "definition": "the science of numbers, shapes, and amounts",
+      "definitionVi": "khoa học về các con số, hình dạng và số lượng"
     },
     {
       "term": "maths",
@@ -110,7 +132,9 @@
       "ipaUk": "/mæθs/",
       "ipaUs": "/mæθs/",
       "example": "I have maths class every Monday.",
-      "exampleTranslation": "Tôi có lớp toán mỗi thứ Hai."
+      "exampleVi": "Tôi có lớp toán mỗi thứ Hai.",
+      "definition": "the study of numbers, shapes, and calculations taught in schools",
+      "definitionVi": "môn học về các con số, hình dạng và phép tính được dạy ở trường học"
     },
     {
       "term": "pass",
@@ -119,7 +143,9 @@
       "ipaUk": "/pɑːs/",
       "ipaUs": "/pæs/",
       "example": "He passed the driving test last week.",
-      "exampleTranslation": "Anh ấy đã đỗ kỳ thi lái xe tuần trước."
+      "exampleVi": "Anh ấy đã đỗ kỳ thi lái xe tuần trước.",
+      "definition": "to successfully finish an exam or test with a good result",
+      "definitionVi": "hoàn thành thành công một kỳ thi hoặc bài kiểm tra với kết quả tốt"
     },
     {
       "term": "physics",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈfɪzɪks/",
       "ipaUs": "/ˈfɪzɪks/",
       "example": "I enjoy studying physics at school.",
-      "exampleTranslation": "Tôi thích học vật lý ở trường."
+      "exampleVi": "Tôi thích học vật lý ở trường.",
+      "definition": "the scientific study of matter and energy, such as heat, light, and sound",
+      "definitionVi": "ngành nghiên cứu khoa học về vật chất và năng lượng, như nhiệt, ánh sáng và âm thanh"
     },
     {
       "term": "professor",
@@ -137,7 +165,9 @@
       "ipaUk": "/prəˈfesə(r)/",
       "ipaUs": "/prəˈfesər/",
       "example": "The professor gave an interesting lecture.",
-      "exampleTranslation": "Vị giáo sư đã có một bài giảng thú vị."
+      "exampleVi": "Vị giáo sư đã có một bài giảng thú vị.",
+      "definition": "a university teacher of the highest rank",
+      "definitionVi": "một giảng viên đại học có học hàm cao nhất"
     },
     {
       "term": "researcher",
@@ -146,7 +176,9 @@
       "ipaUk": "/rɪˈsɜːtʃə(r)/",
       "ipaUs": "/ˈriːsɜːrtʃər/",
       "example": "The researcher works in a laboratory.",
-      "exampleTranslation": "Nhà nghiên cứu làm việc trong phòng thí nghiệm."
+      "exampleVi": "Nhà nghiên cứu làm việc trong phòng thí nghiệm.",
+      "definition": "a person who studies a subject carefully to discover new facts or information",
+      "definitionVi": "người nghiên cứu kỹ lưỡng một chủ đề để khám phá ra các sự thật hoặc thông tin mới"
     },
     {
       "term": "teaching",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈtiːtʃɪŋ/",
       "ipaUs": "/ˈtiːtʃɪŋ/",
       "example": "Teaching is a rewarding profession.",
-      "exampleTranslation": "Việc dạy học là một nghề bổ ích."
+      "exampleVi": "Việc dạy học là một nghề bổ ích.",
+      "definition": "the job or activity of helping students learn in a school or college",
+      "definitionVi": "công việc hoặc hoạt động giúp học sinh học tập tại trường học hoặc trường đại học"
     },
     {
       "term": "term",
@@ -164,7 +198,9 @@
       "ipaUk": "/tɜːm/",
       "ipaUs": "/tɜːrm/",
       "example": "The school term starts in September.",
-      "exampleTranslation": "Học kỳ bắt đầu vào tháng Chín."
+      "exampleVi": "Học kỳ bắt đầu vào tháng Chín.",
+      "definition": "one of the periods into which a school or university year is divided",
+      "definitionVi": "một trong các giai đoạn mà năm học ở trường phổ thông hoặc đại học được chia ra"
     }
   ]
 }

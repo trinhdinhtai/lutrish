@@ -11,7 +11,9 @@
       "ipaUk": "/ɪnˈtɜːprət/",
       "ipaUs": "/ɪnˈtɜːrprət/",
       "example": "We need to interpret the results carefully.",
-      "exampleTranslation": "Chúng ta cần diễn giải kết quả một cách cẩn thận."
+      "exampleVi": "Chúng ta cần diễn giải kết quả một cách cẩn thận.",
+      "definition": "to explain or understand the meaning of something",
+      "definitionVi": "giải thích hoặc hiểu ý nghĩa của một điều gì đó"
     },
     {
       "term": "emphasis",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈemfəsɪs/",
       "ipaUs": "/ˈemfəsɪs/",
       "example": "The teacher put emphasis on grammar.",
-      "exampleTranslation": "Giáo viên nhấn mạnh vào ngữ pháp."
+      "exampleVi": "Giáo viên nhấn mạnh vào ngữ pháp.",
+      "definition": "special importance or attention given to something",
+      "definitionVi": "tầm quan trọng hoặc sự chú ý đặc biệt dành cho điều gì đó"
     },
     {
       "term": "illustrate",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈɪləstreɪt/",
       "ipaUs": "/ˈɪləstreɪt/",
       "example": "The teacher used a chart to illustrate the process.",
-      "exampleTranslation": "Giáo viên đã dùng biểu đồ để minh hoạ quy trình."
+      "exampleVi": "Giáo viên đã dùng biểu đồ để minh hoạ quy trình.",
+      "definition": "to make the meaning of something clearer by giving examples or pictures",
+      "definitionVi": "làm cho ý nghĩa của điều gì đó rõ ràng hơn bằng cách đưa ra ví dụ hoặc hình ảnh"
     },
     {
       "term": "imply",
@@ -38,7 +44,9 @@
       "ipaUk": "/ɪmˈplaɪ/",
       "ipaUs": "/ɪmˈplaɪ/",
       "example": "His silence implied consent.",
-      "exampleTranslation": "Sự im lặng của anh ấy ngụ ý đồng ý."
+      "exampleVi": "Sự im lặng của anh ấy ngụ ý đồng ý.",
+      "definition": "to suggest that something is true without saying it directly",
+      "definitionVi": "gợi ý rằng điều gì đó là đúng mà không nói ra trực tiếp"
     },
     {
       "term": "interact",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˌɪntərˈækt/",
       "ipaUs": "/ˌɪntərˈækt/",
       "example": "Children learn to interact with others at school.",
-      "exampleTranslation": "Trẻ em học cách tương tác với người khác ở trường."
+      "exampleVi": "Trẻ em học cách tương tác với người khác ở trường.",
+      "definition": "to communicate or spend time with other people",
+      "definitionVi": "giao tiếp hoặc dành thời gian cùng người khác"
     },
     {
       "term": "draft",
@@ -56,7 +66,9 @@
       "ipaUk": "/drɑːft/",
       "ipaUs": "/dræft/",
       "example": "She is working on the first draft of her essay.",
-      "exampleTranslation": "Cô ấy đang viết bản nháp đầu tiên của bài luận."
+      "exampleVi": "Cô ấy đang viết bản nháp đầu tiên của bài luận.",
+      "definition": "a piece of writing or a plan that is not yet in its finished form",
+      "definitionVi": "một bài viết hoặc kế hoạch vẫn chưa ở dạng hoàn chỉnh"
     },
     {
       "term": "expose",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɪkˈspəʊz/",
       "ipaUs": "/ɪkˈspoʊz/",
       "example": "The report exposed the corruption in the government.",
-      "exampleTranslation": "Bản báo cáo đã phơi bày sự tham nhũng trong chính phủ."
+      "exampleVi": "Bản báo cáo đã phơi bày sự tham nhũng trong chính phủ.",
+      "definition": "to make known something hidden or dishonest",
+      "definitionVi": "làm lộ ra điều gì đó bị che giấu hoặc không trung thực"
     },
     {
       "term": "margin",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈmɑːdʒɪn/",
       "ipaUs": "/ˈmɑːrdʒɪn/",
       "example": "Please write your notes in the margin.",
-      "exampleTranslation": "Vui lòng viết ghi chú của bạn vào lề giấy."
+      "exampleVi": "Vui lòng viết ghi chú của bạn vào lề giấy.",
+      "definition": "the empty space at the sides, top, or bottom of a written or printed page",
+      "definitionVi": "phần khoảng trống ở các cạnh, đầu hoặc cuối của một trang viết hoặc trang in"
     },
     {
       "term": "edit",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈedɪt/",
       "ipaUs": "/ˈedɪt/",
       "example": "She edits articles for the school newspaper.",
-      "exampleTranslation": "Cô ấy chỉnh sửa các bài báo cho tờ báo của trường."
+      "exampleVi": "Cô ấy chỉnh sửa các bài báo cho tờ báo của trường.",
+      "definition": "to make changes and correct mistakes in a text before it is printed",
+      "definitionVi": "chỉnh sửa và sửa các lỗi sai trong văn bản trước khi đem in"
     },
     {
       "term": "reveal",
@@ -92,7 +110,9 @@
       "ipaUk": "/rɪˈviːl/",
       "ipaUs": "/rɪˈviːl/",
       "example": "The report revealed some surprising facts.",
-      "exampleTranslation": "Báo cáo đã tiết lộ một số sự thật đáng ngạc nhiên."
+      "exampleVi": "Báo cáo đã tiết lộ một số sự thật đáng ngạc nhiên.",
+      "definition": "to make people know something that was previously secret or unknown",
+      "definitionVi": "làm cho mọi người biết một điều trước đó còn bí mật hoặc chưa được biết tới"
     },
     {
       "term": "extract",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈekstrækt/",
       "ipaUs": "/ˈekstrækt/",
       "example": "The teacher read an extract from the novel.",
-      "exampleTranslation": "Giáo viên đọc một đoạn trích từ cuốn tiểu thuyết."
+      "exampleVi": "Giáo viên đọc một đoạn trích từ cuốn tiểu thuyết.",
+      "definition": "a short part taken from a book, speech, or piece of music",
+      "definitionVi": "một phần ngắn được trích từ một cuốn sách, bài phát biểu hoặc bản nhạc"
     },
     {
       "term": "publication",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˌpʌblɪˈkeɪʃn/",
       "ipaUs": "/ˌpʌblɪˈkeɪʃn/",
       "example": "The publication of the book was delayed.",
-      "exampleTranslation": "Việc xuất bản cuốn sách đã bị trì hoãn."
+      "exampleVi": "Việc xuất bản cuốn sách đã bị trì hoãn.",
+      "definition": "the process of preparing and printing a book, magazine, or article for people to buy",
+      "definitionVi": "quá trình chuẩn bị và in ấn một cuốn sách, tạp chí hoặc bài báo để mọi người mua"
     },
     {
       "term": "clarify",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈklærəfaɪ/",
       "ipaUs": "/ˈklærəfaɪ/",
       "example": "Could you clarify your statement?",
-      "exampleTranslation": "Bạn có thể làm rõ tuyên bố của mình không?"
+      "exampleVi": "Bạn có thể làm rõ tuyên bố của mình không?",
+      "definition": "to make something easier to understand by explaining it clearly",
+      "definitionVi": "làm cho điều gì đó dễ hiểu hơn bằng cách giải thích rõ ràng"
     },
     {
       "term": "accent",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈæksent/",
       "ipaUs": "/ˈæksent/",
       "example": "She speaks English with a French accent.",
-      "exampleTranslation": "Cô ấy nói tiếng Anh với giọng Pháp."
+      "exampleVi": "Cô ấy nói tiếng Anh với giọng Pháp.",
+      "definition": "the way people in a particular area or country pronounce words",
+      "definitionVi": "cách mà người dân ở một khu vực hoặc quốc gia cụ thể phát âm từ ngữ"
     },
     {
       "term": "apology",
@@ -137,7 +165,9 @@
       "ipaUk": "/əˈpɒlədʒi/",
       "ipaUs": "/əˈpɑːlədʒi/",
       "example": "She wrote a letter of apology to her friend.",
-      "exampleTranslation": "Cô ấy đã viết một lá thư xin lỗi gửi cho bạn mình."
+      "exampleVi": "Cô ấy đã viết một lá thư xin lỗi gửi cho bạn mình.",
+      "definition": "a statement saying that you are sorry for doing something wrong",
+      "definitionVi": "lời nói hoặc văn bản thể hiện rằng bạn xin lỗi vì đã làm sai điều gì"
     },
     {
       "term": "beg",
@@ -146,7 +176,9 @@
       "ipaUk": "/beɡ/",
       "ipaUs": "/beɡ/",
       "example": "He had to beg for money on the street.",
-      "exampleTranslation": "Anh ấy phải van xin tiền trên phố."
+      "exampleVi": "Anh ấy phải van xin tiền trên phố.",
+      "definition": "to ask someone for food or money in a very desperate way",
+      "definitionVi": "xin ai đó thức ăn hoặc tiền bạc một cách vô cùng khẩn thiết"
     },
     {
       "term": "broadcast",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈbrɔːdkɑːst/",
       "ipaUs": "/ˈbrɔːdkæst/",
       "example": "The news is broadcast at 6 p.m.",
-      "exampleTranslation": "Tin tức được phát sóng lúc 6 giờ tối."
+      "exampleVi": "Tin tức được phát sóng lúc 6 giờ tối.",
+      "definition": "to send out programmes on television or radio",
+      "definitionVi": "truyền tải các chương trình trên truyền hình hoặc radio"
     },
     {
       "term": "broadcaster",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈbrɔːdkɑːstə(r)/",
       "ipaUs": "/ˈbrɔːdkæstər/",
       "example": "The broadcaster interviewed the prime minister.",
-      "exampleTranslation": "Người dẫn chương trình đã phỏng vấn thủ tướng."
+      "exampleVi": "Người dẫn chương trình đã phỏng vấn thủ tướng.",
+      "definition": "a person who speaks or presents programmes on radio or television",
+      "definitionVi": "người nói hoặc dẫn dắt các chương trình trên radio hoặc truyền hình"
     },
     {
       "term": "critic",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈkrɪtɪk/",
       "ipaUs": "/ˈkrɪtɪk/",
       "example": "The critic wrote a review of the new film.",
-      "exampleTranslation": "Nhà phê bình đã viết một bài đánh giá về bộ phim mới."
+      "exampleVi": "Nhà phê bình đã viết một bài đánh giá về bộ phim mới.",
+      "definition": "a person who gives opinions about books, films, or art as a job",
+      "definitionVi": "người đưa ra ý kiến đánh giá về sách, phim ảnh hoặc nghệ thuật như một nghề nghiệp"
     },
     {
       "term": "critical",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈkrɪtɪkl/",
       "ipaUs": "/ˈkrɪtɪkl/",
       "example": "She is very critical of her own work.",
-      "exampleTranslation": "Cô ấy rất phê phán công việc của chính mình."
+      "exampleVi": "Cô ấy rất phê phán công việc của chính mình.",
+      "definition": "showing that you think someone or something is bad or wrong",
+      "definitionVi": "thể hiện rằng bạn cho rằng ai đó hoặc điều gì đó là tệ hoặc sai"
     },
     {
       "term": "criticism",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈkrɪtɪsɪzəm/",
       "ipaUs": "/ˈkrɪtɪsɪzəm/",
       "example": "He received a lot of criticism for his decision.",
-      "exampleTranslation": "Anh ấy đã nhận được nhiều sự phê bình vì quyết định của mình."
+      "exampleVi": "Anh ấy đã nhận được nhiều sự phê bình vì quyết định của mình.",
+      "definition": "the act of saying what is wrong or bad about someone or something",
+      "definitionVi": "hành động nói ra những điểm sai hoặc dở về ai đó hay điều gì đó"
     },
     {
       "term": "criticise",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈkrɪtɪsaɪz/",
       "ipaUs": "/ˈkrɪtɪsaɪz/",
       "example": "She criticised the plan for being too expensive.",
-      "exampleTranslation": "Cô ấy chỉ trích kế hoạch vì quá tốn kém."
+      "exampleVi": "Cô ấy chỉ trích kế hoạch vì quá tốn kém.",
+      "definition": "to say what you think is wrong or bad with someone or something",
+      "definitionVi": "chỉ ra những điều bạn cho là sai hoặc không tốt ở ai đó hoặc việc gì đó"
     },
     {
       "term": "clip",
@@ -209,7 +253,9 @@
       "ipaUk": "/klɪp/",
       "ipaUs": "/klɪp/",
       "example": "They showed a clip from the new film.",
-      "exampleTranslation": "Họ chiếu một đoạn phim ngắn từ bộ phim mới."
+      "exampleVi": "Họ chiếu một đoạn phim ngắn từ bộ phim mới.",
+      "definition": "a short piece of a film, video, or radio programme",
+      "definitionVi": "một đoạn ngắn trích từ một bộ phim, video hoặc chương trình phát thanh"
     },
     {
       "term": "edition",
@@ -218,7 +264,9 @@
       "ipaUk": "/ɪˈdɪʃn/",
       "ipaUs": "/ɪˈdɪʃn/",
       "example": "I have the latest edition of that textbook.",
-      "exampleTranslation": "Tôi có ấn bản mới nhất của cuốn sách giáo khoa đó."
+      "exampleVi": "Tôi có ấn bản mới nhất của cuốn sách giáo khoa đó.",
+      "definition": "a particular form in which a book or magazine is printed and published",
+      "definitionVi": "một hình thức cụ thể mà một cuốn sách hoặc tạp chí được in và phát hành"
     },
     {
       "term": "emphasise",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈemfəsaɪz/",
       "ipaUs": "/ˈemfəsaɪz/",
       "example": "I want to emphasise the importance of teamwork.",
-      "exampleTranslation": "Tôi muốn nhấn mạnh tầm quan trọng của làm việc nhóm."
+      "exampleVi": "Tôi muốn nhấn mạnh tầm quan trọng của làm việc nhóm.",
+      "definition": "to give special attention or importance to something",
+      "definitionVi": "dành sự chú ý hoặc tầm quan trọng đặc biệt cho điều gì đó"
     },
     {
       "term": "excuse",
@@ -236,7 +286,9 @@
       "ipaUk": "/ɪkˈskjuːs/",
       "ipaUs": "/ɪkˈskjuːs/",
       "example": "He made an excuse for being late.",
-      "exampleTranslation": "Anh ấy đưa ra lý do cho việc đến muộn."
+      "exampleVi": "Anh ấy đưa ra lý do cho việc đến muộn.",
+      "definition": "a reason that you give to explain why you did something wrong",
+      "definitionVi": "lý do bạn đưa ra để giải thích tại sao mình lại làm sai điều gì đó"
     },
     {
       "term": "convey",
@@ -245,7 +297,9 @@
       "ipaUk": "/kənˈveɪ/",
       "ipaUs": "/kənˈveɪ/",
       "example": "She tried to convey her feelings through the letter.",
-      "exampleTranslation": "Cô ấy cố gắng truyền đạt cảm xúc của mình qua lá thư."
+      "exampleVi": "Cô ấy cố gắng truyền đạt cảm xúc của mình qua lá thư.",
+      "definition": "to communicate thoughts, feelings, or ideas to someone",
+      "definitionVi": "truyền đạt suy nghĩ, cảm xúc hoặc ý tưởng đến ai đó"
     },
     {
       "term": "coverage",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈkʌvərɪdʒ/",
       "ipaUs": "/ˈkʌvərɪdʒ/",
       "example": "The media coverage of the event was extensive.",
-      "exampleTranslation": "Sự đưa tin của truyền thông về sự kiện rất rộng rãi."
+      "exampleVi": "Sự đưa tin của truyền thông về sự kiện rất rộng rãi.",
+      "definition": "the reporting of news or events on television, radio, or in newspapers",
+      "definitionVi": "việc đưa tin tức hoặc sự kiện trên truyền hình, radio hoặc báo chí"
     },
     {
       "term": "critically",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈkrɪtɪkli/",
       "ipaUs": "/ˈkrɪtɪkli/",
       "example": "She looked at the painting critically.",
-      "exampleTranslation": "Cô ấy nhìn bức tranh một cách phê phán."
+      "exampleVi": "Cô ấy nhìn bức tranh một cách phê phán.",
+      "definition": "in a way that carefully looks for faults or expresses disapproval",
+      "definitionVi": "theo cách xem xét cẩn thận để tìm lỗi hoặc bày tỏ sự không đồng tình"
     },
     {
       "term": "cue",
@@ -272,7 +330,9 @@
       "ipaUk": "/kjuː/",
       "ipaUs": "/kjuː/",
       "example": "The actor waited for his cue to enter the stage.",
-      "exampleTranslation": "Diễn viên chờ tín hiệu để bước vào sân khấu."
+      "exampleVi": "Diễn viên chờ tín hiệu để bước vào sân khấu.",
+      "definition": "a word, sound, or action that tells an actor to say or do something",
+      "definitionVi": "một từ, âm thanh hoặc hành động báo hiệu cho diễn viên cần nói hoặc làm điều gì"
     },
     {
       "term": "illustration",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˌɪləˈstreɪʃn/",
       "ipaUs": "/ˌɪləˈstreɪʃn/",
       "example": "The book has beautiful illustrations on every page.",
-      "exampleTranslation": "Cuốn sách có những bức tranh minh hoạ đẹp ở mỗi trang."
+      "exampleVi": "Cuốn sách có những bức tranh minh hoạ đẹp ở mỗi trang.",
+      "definition": "a drawing or picture in a book or magazine",
+      "definitionVi": "bản vẽ hoặc hình ảnh trong một cuốn sách hoặc tạp chí"
     },
     {
       "term": "inform",
@@ -290,7 +352,9 @@
       "ipaUk": "/ɪnˈfɔːm/",
       "ipaUs": "/ɪnˈfɔːrm/",
       "example": "Please inform the team about the meeting time.",
-      "exampleTranslation": "Vui lòng thông báo cho nhóm về thời gian họp."
+      "exampleVi": "Vui lòng thông báo cho nhóm về thời gian họp.",
+      "definition": "to give someone information or tell them about facts",
+      "definitionVi": "cung cấp cho ai đó thông tin hoặc nói cho họ biết về các sự thật"
     },
     {
       "term": "interrupt",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˌɪntəˈrʌpt/",
       "ipaUs": "/ˌɪntəˈrʌpt/",
       "example": "Please don't interrupt me while I'm speaking.",
-      "exampleTranslation": "Xin đừng làm gián đoạn tôi khi tôi đang nói."
+      "exampleVi": "Xin đừng làm gián đoạn tôi khi tôi đang nói.",
+      "definition": "to stop someone from speaking or working by saying or doing something",
+      "definitionVi": "khiến ai đó phải dừng nói hoặc làm việc bằng cách nói hay làm điều gì chen vào"
     },
     {
       "term": "editorial",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˌedɪˈtɔːriəl/",
       "ipaUs": "/ˌedɪˈtɔːriəl/",
       "example": "The editorial team worked late to finish the magazine.",
-      "exampleTranslation": "Nhóm biên tập đã làm việc muộn để hoàn thành tạp chí."
+      "exampleVi": "Nhóm biên tập đã làm việc muộn để hoàn thành tạp chí.",
+      "definition": "connected with the work of preparing text for publication",
+      "definitionVi": "liên quan đến công việc chuẩn bị bài viết để xuất bản"
     },
     {
       "term": "fame",
@@ -317,7 +385,9 @@
       "ipaUk": "/feɪm/",
       "ipaUs": "/feɪm/",
       "example": "She achieved fame as a singer.",
-      "exampleTranslation": "Cô ấy đạt được danh tiếng như một ca sĩ."
+      "exampleVi": "Cô ấy đạt được danh tiếng như một ca sĩ.",
+      "definition": "the state of being known about by many people",
+      "definitionVi": "tình trạng được nhiều người biết đến"
     },
     {
       "term": "outline",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈaʊtlaɪn/",
       "ipaUs": "/ˈaʊtlaɪn/",
       "example": "She gave me a brief outline of the plan.",
-      "exampleTranslation": "Cô ấy đưa cho tôi một phác thảo ngắn gọn về kế hoạch."
+      "exampleVi": "Cô ấy đưa cho tôi một phác thảo ngắn gọn về kế hoạch.",
+      "definition": "a short description of the main facts or ideas of something",
+      "definitionVi": "bản mô tả ngắn gọn về các sự việc hoặc ý chính của điều gì đó"
     },
     {
       "term": "forum",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈfɔːrəm/",
       "ipaUs": "/ˈfɔːrəm/",
       "example": "The online forum helped me solve the problem.",
-      "exampleTranslation": "Diễn đàn trực tuyến đã giúp tôi giải quyết vấn đề."
+      "exampleVi": "Diễn đàn trực tuyến đã giúp tôi giải quyết vấn đề.",
+      "definition": "a place or website where people can discuss topics and share ideas",
+      "definitionVi": "nơi hoặc trang mạng nơi mọi người có thể thảo luận và chia sẻ ý kiến"
     },
     {
       "term": "gesture",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈdʒestʃə(r)/",
       "ipaUs": "/ˈdʒestʃər/",
       "example": "He made a gesture of greeting with his hand.",
-      "exampleTranslation": "Anh ấy làm cử chỉ chào bằng tay."
+      "exampleVi": "Anh ấy làm cử chỉ chào bằng tay.",
+      "definition": "a movement of the hand, arm, or head to show a feeling or idea",
+      "definitionVi": "chuyển động của tay, cánh tay hoặc đầu để thể hiện cảm xúc hoặc ý kiến"
     },
     {
       "term": "remark",
@@ -353,7 +429,9 @@
       "ipaUk": "/rɪˈmɑːk/",
       "ipaUs": "/rɪˈmɑːrk/",
       "example": "She made a rude remark about his clothes.",
-      "exampleTranslation": "Cô ấy đã đưa ra một lời nhận xét thô lỗ về quần áo của anh ấy."
+      "exampleVi": "Cô ấy đã đưa ra một lời nhận xét thô lỗ về quần áo của anh ấy.",
+      "definition": "something that you say or write to give an opinion",
+      "definitionVi": "điều bạn nói hoặc viết để đưa ra nhận xét hay ý kiến"
     },
     {
       "term": "info",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈɪnfəʊ/",
       "ipaUs": "/ˈɪnfoʊ/",
       "example": "Can you give me more info about the event?",
-      "exampleTranslation": "Bạn có thể cho tôi thêm thông tin về sự kiện không?"
+      "exampleVi": "Bạn có thể cho tôi thêm thông tin về sự kiện không?",
+      "definition": "facts or details told to someone about a person, thing, or event",
+      "definitionVi": "sự thật hoặc chi tiết được kể cho ai đó về một người, sự việc hoặc sự kiện"
     },
     {
       "term": "ink",
@@ -371,7 +451,9 @@
       "ipaUk": "/ɪŋk/",
       "ipaUs": "/ɪŋk/",
       "example": "The printer is out of ink.",
-      "exampleTranslation": "Máy in hết mực rồi."
+      "exampleVi": "Máy in hết mực rồi.",
+      "definition": "a colored liquid used for writing, drawing, or printing",
+      "definitionVi": "chất lỏng có màu dùng để viết, vẽ hoặc in ấn"
     },
     {
       "term": "interaction",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˌɪntərˈækʃn/",
       "ipaUs": "/ˌɪntərˈækʃn/",
       "example": "There is a lot of interaction between students in this class.",
-      "exampleTranslation": "Học sinh trong lớp này tương tác với nhau rất nhiều."
+      "exampleVi": "Học sinh trong lớp này tương tác với nhau rất nhiều.",
+      "definition": "the process of communicating with or reacting to other people",
+      "definitionVi": "quá trình giao tiếp hoặc phản hồi lẫn nhau giữa mọi người"
     },
     {
       "term": "interpretation",
@@ -389,7 +473,9 @@
       "ipaUk": "/ɪnˌtɜːprəˈteɪʃn/",
       "ipaUs": "/ɪnˌtɜːrprəˈteɪʃn/",
       "example": "His interpretation of the poem was unique.",
-      "exampleTranslation": "Sự diễn giải bài thơ của anh ấy rất độc đáo."
+      "exampleVi": "Sự diễn giải bài thơ của anh ấy rất độc đáo.",
+      "definition": "an explanation or understanding of the meaning of something",
+      "definitionVi": "lời giải thích hoặc cách hiểu về ý nghĩa của điều gì đó"
     },
     {
       "term": "silence",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˈsaɪləns/",
       "ipaUs": "/ˈsaɪləns/",
       "example": "The silence in the library was complete.",
-      "exampleTranslation": "Sự im lặng trong thư viện là hoàn toàn."
+      "exampleVi": "Sự im lặng trong thư viện là hoàn toàn.",
+      "definition": "a state or period without any sound",
+      "definitionVi": "trạng thái hoặc khoảng thời gian không có bất kỳ âm thanh nào"
     },
     {
       "term": "journalism",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈdʒɜːnəlɪzəm/",
       "ipaUs": "/ˈdʒɜːrnəlɪzəm/",
       "example": "He studied journalism to become a reporter.",
-      "exampleTranslation": "Anh ấy học báo chí để trở thành phóng viên."
+      "exampleVi": "Anh ấy học báo chí để trở thành phóng viên.",
+      "definition": "the work of collecting, writing, and presenting news for newspapers, radio, or TV",
+      "definitionVi": "công việc thu thập, viết và đưa tin cho báo chí, đài phát thanh hoặc truyền hình"
     },
     {
       "term": "literally",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˈlɪtərəli/",
       "ipaUs": "/ˈlɪtərəli/",
       "example": "I literally ran all the way to the station.",
-      "exampleTranslation": "Tôi thực sự đã chạy suốt quãng đường đến ga."
+      "exampleVi": "Tôi thực sự đã chạy suốt quãng đường đến ga.",
+      "definition": "used to emphasize that something is completely true and actually happened",
+      "definitionVi": "dùng để nhấn mạnh rằng điều gì đó hoàn toàn có thật và đã thực sự xảy ra"
     },
     {
       "term": "tone",
@@ -425,7 +517,9 @@
       "ipaUk": "/təʊn/",
       "ipaUs": "/toʊn/",
       "example": "I didn't like the tone of his voice.",
-      "exampleTranslation": "Tôi không thích giọng điệu của anh ta."
+      "exampleVi": "Tôi không thích giọng điệu của anh ta.",
+      "definition": "the quality or character of a voice that shows how someone feels",
+      "definitionVi": "tính chất hoặc nét đặc trưng của giọng nói thể hiện cảm xúc của ai đó"
     },
     {
       "term": "metaphor",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈmetəfə(r)/",
       "ipaUs": "/ˈmetəfər/",
       "example": "Time is a thief is a common metaphor.",
-      "exampleTranslation": "Thời gian là kẻ trộm là một ẩn dụ phổ biến."
+      "exampleVi": "Thời gian là kẻ trộm là một ẩn dụ phổ biến.",
+      "definition": "an expression that describes something by comparing it directly to something else",
+      "definitionVi": "cách diễn đạt mô tả một điều bằng cách so sánh trực tiếp với một điều khác"
     },
     {
       "term": "whisper",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈwɪspə(r)/",
       "ipaUs": "/ˈwɪspər/",
       "example": "She whispered a secret in my ear.",
-      "exampleTranslation": "Cô ấy thì thầm một bí mật vào tai tôi."
+      "exampleVi": "Cô ấy thì thầm một bí mật vào tai tôi.",
+      "definition": "to speak very quietly using your breath rather than your full voice",
+      "definitionVi": "nói rất nhỏ bằng cách dùng hơi thở thay vì giọng bình thường"
     },
     {
       "term": "publicity",
@@ -452,7 +550,9 @@
       "ipaUk": "/pʌbˈlɪsəti/",
       "ipaUs": "/pʌbˈlɪsəti/",
       "example": "The event received a lot of publicity.",
-      "exampleTranslation": "Sự kiện này được báo chí, truyền hình chú ý rất nhiều."
+      "exampleVi": "Sự kiện này được báo chí, truyền hình chú ý rất nhiều.",
+      "definition": "the attention that someone or something gets from newspapers, TV, or the internet",
+      "definitionVi": "sự chú ý mà ai đó hoặc điều gì đó nhận được từ báo đài hoặc internet"
     },
     {
       "term": "publishing",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈpʌblɪʃɪŋ/",
       "ipaUs": "/ˈpʌblɪʃɪŋ/",
       "example": "He works in publishing.",
-      "exampleTranslation": "Anh ấy làm việc trong ngành xuất bản."
+      "exampleVi": "Anh ấy làm việc trong ngành xuất bản.",
+      "definition": "the business of producing and selling books, magazines, or newspapers",
+      "definitionVi": "ngành kinh doanh sản xuất và phát hành sách, tạp chí hoặc báo chí"
     },
     {
       "term": "reporting",
@@ -470,7 +572,9 @@
       "ipaUk": "/rɪˈpɔːtɪŋ/",
       "ipaUs": "/rɪˈpɔːrtɪŋ/",
       "example": "The newspaper is famous for its accurate reporting.",
-      "exampleTranslation": "Tờ báo nổi tiếng vì đưa tin chính xác."
+      "exampleVi": "Tờ báo nổi tiếng vì đưa tin chính xác.",
+      "definition": "the activity of gathering and presenting news stories",
+      "definitionVi": "hoạt động thu thập và trình bày các bản tin thời sự"
     },
     {
       "term": "slogan",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈsləʊɡən/",
       "ipaUs": "/ˈsloʊɡən/",
       "example": "The company's slogan is 'Just Do It'.",
-      "exampleTranslation": "Khẩu hiệu của công ty là 'Just Do It'."
+      "exampleVi": "Khẩu hiệu của công ty là 'Just Do It'.",
+      "definition": "a short and easily remembered phrase used in advertising or politics",
+      "definitionVi": "cụm từ ngắn gọn, dễ nhớ dùng trong quảng cáo hoặc chính trị"
     },
     {
       "term": "spokesman",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈspəʊksmən/",
       "ipaUs": "/ˈspoʊksmən/",
       "example": "The company spokesman announced the new product launch.",
-      "exampleTranslation": "Người phát ngôn của công ty đã công bố việc ra mắt sản phẩm mới."
+      "exampleVi": "Người phát ngôn của công ty đã công bố việc ra mắt sản phẩm mới.",
+      "definition": "a man who is chosen to speak officially for a group or organization",
+      "definitionVi": "người đàn ông được chọn để phát biểu chính thức cho một nhóm hoặc tổ chức"
     },
     {
       "term": "spokesperson",
@@ -497,7 +605,9 @@
       "ipaUk": "/ˈspəʊkspɜːsn/",
       "ipaUs": "/ˈspoʊkspɜːrsn/",
       "example": "A spokesperson for the government gave a statement to the press.",
-      "exampleTranslation": "Một người phát ngôn của chính phủ đã đưa ra tuyên bố với báo chí."
+      "exampleVi": "Một người phát ngôn của chính phủ đã đưa ra tuyên bố với báo chí.",
+      "definition": "a person who speaks officially for a group, business, or government",
+      "definitionVi": "người đại diện phát biểu chính thức cho một nhóm, doanh nghiệp hoặc chính phủ"
     },
     {
       "term": "spokeswoman",
@@ -506,7 +616,9 @@
       "ipaUk": "/ˈspəʊkswʊmən/",
       "ipaUs": "/ˈspoʊkswʊmən/",
       "example": "The spokeswoman for the charity explained their mission clearly.",
-      "exampleTranslation": "Nữ phát ngôn viên của tổ chức từ thiện đã giải thích rõ ràng sứ mệnh của họ."
+      "exampleVi": "Nữ phát ngôn viên của tổ chức từ thiện đã giải thích rõ ràng sứ mệnh của họ.",
+      "definition": "a woman who is chosen to speak officially for a group or organization",
+      "definitionVi": "người phụ nữ được chọn để phát biểu chính thức cho một nhóm hoặc tổ chức"
     },
     {
       "term": "tap",
@@ -515,7 +627,9 @@
       "ipaUk": "/tæp/",
       "ipaUs": "/tæp/",
       "example": "She tapped me on the shoulder.",
-      "exampleTranslation": "Cô ấy gõ nhẹ vào vai tôi."
+      "exampleVi": "Cô ấy gõ nhẹ vào vai tôi.",
+      "definition": "to hit someone or something quickly and lightly",
+      "definitionVi": "gõ hoặc chạm vào ai đó hoặc vật gì đó một cách nhanh và nhẹ"
     },
     {
       "term": "usage",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈjuːsɪdʒ/",
       "ipaUs": "/ˈjuːsɪdʒ/",
       "example": "The usage of this word has changed over time.",
-      "exampleTranslation": "Cách dùng từ này đã thay đổi theo thời gian."
+      "exampleVi": "Cách dùng từ này đã thay đổi theo thời gian.",
+      "definition": "the way in which words or phrases are typically spoken or written",
+      "definitionVi": "cách thức mà từ ngữ thường được nói hoặc viết trong ngôn ngữ"
     },
     {
       "term": "critical thinking",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈkrɪtɪkl ˈθɪŋkɪŋ/",
       "ipaUs": "/ˈkrɪtɪkl ˈθɪŋkɪŋ/",
       "example": "Critical thinking is an essential skill for students.",
-      "exampleTranslation": "Tư duy phản biện là một kỹ năng thiết yếu cho sinh viên."
+      "exampleVi": "Tư duy phản biện là một kỹ năng thiết yếu cho sinh viên.",
+      "definition": "the ability to analyze facts carefully and form a clear judgment",
+      "definitionVi": "khả năng phân tích sự việc cẩn thận và đưa ra nhận định rõ ràng"
     },
     {
       "term": "accessible information",
@@ -542,7 +660,9 @@
       "ipaUk": "/əkˈsesəbl ˌɪnfəˈmeɪʃn/",
       "ipaUs": "/əkˈsesəbl ˌɪnfərˈmeɪʃn/",
       "example": "Councils must publish accessible information in plain language.",
-      "exampleTranslation": "Các hội đồng phải công bố thông tin dễ tiếp cận bằng ngôn ngữ đơn giản."
+      "exampleVi": "Các hội đồng phải công bố thông tin dễ tiếp cận bằng ngôn ngữ đơn giản.",
+      "definition": "knowledge or facts provided in a way that is easy to reach and understand",
+      "definitionVi": "kiến thức hoặc sự việc được cung cấp sao cho dễ tiếp cận và dễ hiểu"
     },
     {
       "term": "audience research",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˈɔːdiəns rɪˈsɜːtʃ/",
       "ipaUs": "/ˈɔːdiəns ˈriːsɜːrtʃ/",
       "example": "Audience research showed teenagers watch news mainly on their phones.",
-      "exampleTranslation": "Nghiên cứu công chúng cho thấy thanh thiếu niên chủ yếu xem tin tức trên điện thoại."
+      "exampleVi": "Nghiên cứu công chúng cho thấy thanh thiếu niên chủ yếu xem tin tức trên điện thoại.",
+      "definition": "the study of the people who read, watch, or listen to media content",
+      "definitionVi": "nghiên cứu về những người đọc, xem hoặc nghe các nội dung truyền thông"
     },
     {
       "term": "ethical reporting",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈeθɪkl rɪˈpɔːtɪŋ/",
       "ipaUs": "/ˈeθɪkl rɪˈpɔːrtɪŋ/",
       "example": "Ethical reporting meant withholding the victims' names.",
-      "exampleTranslation": "Đưa tin có đạo đức nghĩa là không nêu tên các nạn nhân."
+      "exampleVi": "Đưa tin có đạo đức nghĩa là không nêu tên các nạn nhân.",
+      "definition": "the practice of sharing news honestly, fairly, and with moral standards",
+      "definitionVi": "việc chia sẻ tin tức một cách trung thực, công bằng và có đạo đức"
     },
     {
       "term": "fact checking",
@@ -569,7 +693,9 @@
       "ipaUk": "/fækt ˈtʃekɪŋ/",
       "ipaUs": "/fækt ˈtʃekɪŋ/",
       "example": "A dedicated fact checking desk reviews every election claim.",
-      "exampleTranslation": "Một bộ phận chuyên kiểm chứng thông tin xem xét mọi tuyên bố trong cuộc bầu cử."
+      "exampleVi": "Một bộ phận chuyên kiểm chứng thông tin xem xét mọi tuyên bố trong cuộc bầu cử.",
+      "definition": "the process of checking whether information is true and accurate",
+      "definitionVi": "quá trình kiểm tra xem thông tin có đúng sự thật và chính xác hay không"
     },
     {
       "term": "go viral",
@@ -578,7 +704,9 @@
       "ipaUk": "/ɡəʊ ˈvaɪrəl/",
       "ipaUs": "/ɡoʊ ˈvaɪrəl/",
       "example": "A misleading clip can go viral within hours.",
-      "exampleTranslation": "Một đoạn clip gây hiểu lầm có thể lan truyền rất nhanh trong vài giờ."
+      "exampleVi": "Một đoạn clip gây hiểu lầm có thể lan truyền rất nhanh trong vài giờ.",
+      "definition": "to spread very quickly over the internet or social networks",
+      "definitionVi": "lan truyền cực kỳ nhanh chóng trên internet hoặc mạng xã hội"
     },
     {
       "term": "independent media",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˌɪndɪˈpendənt ˈmiːdiə/",
       "ipaUs": "/ˌɪndɪˈpendənt ˈmiːdiə/",
       "example": "Independent media exposed the procurement scandal.",
-      "exampleTranslation": "Truyền thông độc lập đã phanh phui vụ bê bối mua sắm công."
+      "exampleVi": "Truyền thông độc lập đã phanh phui vụ bê bối mua sắm công.",
+      "definition": "news sources that are free from government or corporate control",
+      "definitionVi": "các nguồn tin tức không chịu sự kiểm soát của chính phủ hay doanh nghiệp"
     },
     {
       "term": "local journalism",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˈləʊkl ˈdʒɜːnəlɪzəm/",
       "ipaUs": "/ˈloʊkl ˈdʒɜːrnəlɪzəm/",
       "example": "Local journalism uncovered the contaminated water supply.",
-      "exampleTranslation": "Báo chí địa phương đã phát hiện nguồn nước bị ô nhiễm."
+      "exampleVi": "Báo chí địa phương đã phát hiện nguồn nước bị ô nhiễm.",
+      "definition": "the reporting of news that focuses on a particular town or area",
+      "definitionVi": "việc đưa tin tức tập trung vào một thị trấn hoặc khu vực cụ thể"
     },
     {
       "term": "make headlines",
@@ -605,7 +737,9 @@
       "ipaUk": "/meɪk ˈhedlaɪnz/",
       "ipaUs": "/meɪk ˈhedlaɪnz/",
       "example": "The policy change made headlines nationwide.",
-      "exampleTranslation": "Thay đổi chính sách đã trở thành tin nổi bật trên toàn quốc."
+      "exampleVi": "Thay đổi chính sách đã trở thành tin nổi bật trên toàn quốc.",
+      "definition": "to become important or famous news in newspapers, TV, or websites",
+      "definitionVi": "trở thành tin tức quan trọng hoặc nổi bật trên báo chí, truyền hình hay mạng"
     },
     {
       "term": "media literacy",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈmiːdiə ˈlɪtərəsi/",
       "ipaUs": "/ˈmiːdiə ˈlɪtərəsi/",
       "example": "Media literacy lessons help students spot a doctored photo.",
-      "exampleTranslation": "Các bài học về năng lực tiếp nhận truyền thông giúp học sinh phát hiện một bức ảnh đã bị chỉnh sửa."
+      "exampleVi": "Các bài học về năng lực tiếp nhận truyền thông giúp học sinh phát hiện một bức ảnh đã bị chỉnh sửa.",
+      "definition": "the skill of understanding, analyzing, and judging media messages",
+      "definitionVi": "kỹ năng thấu hiểu, phân tích và đánh giá các thông điệp truyền thông"
     },
     {
       "term": "responsible advertising",
@@ -623,7 +759,9 @@
       "ipaUk": "/rɪˈspɒnsəbl ˈædvətaɪzɪŋ/",
       "ipaUs": "/rɪˈspɑːnsəbl ˈædvərtaɪzɪŋ/",
       "example": "Responsible advertising rules ban junk-food ads before nine.",
-      "exampleTranslation": "Các quy định về quảng cáo có trách nhiệm cấm quảng cáo đồ ăn vặt trước chín giờ."
+      "exampleVi": "Các quy định về quảng cáo có trách nhiệm cấm quảng cáo đồ ăn vặt trước chín giờ.",
+      "definition": "the promotion of products in a fair, honest, and harmless way",
+      "definitionVi": "việc quảng bá sản phẩm một cách công bằng, trung thực và không gây hại"
     },
     {
       "term": "spread like wildfire",
@@ -632,7 +770,9 @@
       "ipaUk": "/spred laɪk ˈwaɪldfaɪə(r)/",
       "ipaUs": "/spred laɪk ˈwaɪldfaɪər/",
       "example": "False rumours can spread like wildfire online.",
-      "exampleTranslation": "Tin đồn sai lệch có thể lan truyền cực nhanh trên mạng."
+      "exampleVi": "Tin đồn sai lệch có thể lan truyền cực nhanh trên mạng.",
+      "definition": "to become known by a lot of people very quickly",
+      "definitionVi": "được rất nhiều người biết đến trong một thời gian cực kỳ ngắn"
     }
   ]
 }

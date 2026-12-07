@@ -11,7 +11,9 @@
       "ipaUk": "/ˌəʊvəˈsiːz/",
       "ipaUs": "/ˌoʊvərˈsiːz/",
       "example": "She wants to work overseas after graduation.",
-      "exampleTranslation": "Cô ấy muốn làm việc ở nước ngoài sau khi tốt nghiệp."
+      "exampleVi": "Cô ấy muốn làm việc ở nước ngoài sau khi tốt nghiệp.",
+      "definition": "in or to a country across the sea",
+      "definitionVi": "ở hoặc tới một quốc gia bên kia biển"
     },
     {
       "term": "aircraft",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈeəkrɑːft/",
       "ipaUs": "/ˈerkræft/",
       "example": "The aircraft landed safely.",
-      "exampleTranslation": "Chiếc máy bay đã hạ cánh an toàn."
+      "exampleVi": "Chiếc máy bay đã hạ cánh an toàn.",
+      "definition": "any vehicle that can fly, such as an aeroplane or helicopter",
+      "definitionVi": "bất kỳ phương tiện nào có thể bay, chẳng hạn như máy bay hoặc trực thăng"
     },
     {
       "term": "booking",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈbʊkɪŋ/",
       "ipaUs": "/ˈbʊkɪŋ/",
       "example": "I made a booking for a hotel room.",
-      "exampleTranslation": "Tôi đã đặt trước một phòng khách sạn."
+      "exampleVi": "Tôi đã đặt trước một phòng khách sạn.",
+      "definition": "an arrangement to hold a seat, room, or ticket for someone to use later",
+      "definitionVi": "sự sắp xếp để giữ chỗ ngồi, phòng hoặc vé cho ai đó sử dụng sau"
     },
     {
       "term": "cabin",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈkæbɪn/",
       "ipaUs": "/ˈkæbɪn/",
       "example": "We stayed in a small cabin on the ship.",
-      "exampleTranslation": "Chúng tôi ở trong một buồng nhỏ trên tàu."
+      "exampleVi": "Chúng tôi ở trong một buồng nhỏ trên tàu.",
+      "definition": "a small room where you sleep on a ship",
+      "definitionVi": "căn phòng nhỏ nơi bạn ngủ trên tàu thủy"
     },
     {
       "term": "crash",
@@ -47,7 +55,9 @@
       "ipaUk": "/kræʃ/",
       "ipaUs": "/kræʃ/",
       "example": "He was injured in a car crash.",
-      "exampleTranslation": "Anh ấy bị thương trong một vụ tai nạn xe hơi."
+      "exampleVi": "Anh ấy bị thương trong một vụ tai nạn xe hơi.",
+      "definition": "an accident in which a vehicle hits something and is damaged",
+      "definitionVi": "tai nạn trong đó một phương tiện đâm vào vật gì đó và bị hư hỏng"
     },
     {
       "term": "crew",
@@ -56,7 +66,9 @@
       "ipaUk": "/kruː/",
       "ipaUs": "/kruː/",
       "example": "The ship's crew prepared for departure.",
-      "exampleTranslation": "Thuỷ thủ đoàn chuẩn bị cho tàu khởi hành."
+      "exampleVi": "Thuỷ thủ đoàn chuẩn bị cho tàu khởi hành.",
+      "definition": "the group of people who work on and operate a ship or plane",
+      "definitionVi": "nhóm người làm việc và vận hành một con tàu hoặc máy bay"
     },
     {
       "term": "delay",
@@ -65,7 +77,9 @@
       "ipaUk": "/dɪˈleɪ/",
       "ipaUs": "/dɪˈleɪ/",
       "example": "The heavy rain delayed the train.",
-      "exampleTranslation": "Mưa lớn đã làm trì hoãn chuyến tàu."
+      "exampleVi": "Mưa lớn đã làm trì hoãn chuyến tàu.",
+      "definition": "to make something happen later than planned or expected",
+      "definitionVi": "làm cho điều gì đó xảy ra muộn hơn so với kế hoạch hoặc dự kiến"
     },
     {
       "term": "exploration",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˌekspləˈreɪʃn/",
       "ipaUs": "/ˌekspləˈreɪʃn/",
       "example": "Space exploration has led to many discoveries.",
-      "exampleTranslation": "Sự thám hiểm không gian đã dẫn đến nhiều khám phá."
+      "exampleVi": "Sự thám hiểm không gian đã dẫn đến nhiều khám phá.",
+      "definition": "the act of travelling through an unfamiliar area to learn about it",
+      "definitionVi": "hành động đi qua một khu vực xa lạ để tìm hiểu về nó"
     },
     {
       "term": "cruise",
@@ -83,7 +99,9 @@
       "ipaUk": "/kruːz/",
       "ipaUs": "/kruːz/",
       "example": "They went on a cruise around the Caribbean islands.",
-      "exampleTranslation": "Họ đã đi một chuyến du ngoạn trên biển quanh các đảo Caribe."
+      "exampleVi": "Họ đã đi một chuyến du ngoạn trên biển quanh các đảo Caribe.",
+      "definition": "a holiday on a large ship where you visit several places",
+      "definitionVi": "kỳ nghỉ trên tàu lớn nơi bạn ghé thăm nhiều địa điểm"
     },
     {
       "term": "deck",
@@ -92,7 +110,9 @@
       "ipaUk": "/dek/",
       "ipaUs": "/dek/",
       "example": "We sat on the deck and watched the sunset.",
-      "exampleTranslation": "Chúng tôi ngồi trên boong tàu và ngắm hoàng hôn."
+      "exampleVi": "Chúng tôi ngồi trên boong tàu và ngắm hoàng hôn.",
+      "definition": "the flat, outside floor of a ship",
+      "definitionVi": "sàn phẳng ngoài trời của tàu thủy"
     },
     {
       "term": "depart",
@@ -101,7 +121,9 @@
       "ipaUk": "/dɪˈpɑːt/",
       "ipaUs": "/dɪˈpɑːrt/",
       "example": "The train will depart from platform 3 in ten minutes.",
-      "exampleTranslation": "Tàu sẽ khởi hành từ sân ga số 3 trong mười phút nữa."
+      "exampleVi": "Tàu sẽ khởi hành từ sân ga số 3 trong mười phút nữa.",
+      "definition": "to leave a place, especially at the start of a journey",
+      "definitionVi": "rời khỏi một nơi, đặc biệt là khi bắt đầu một chuyến đi"
     },
     {
       "term": "fare",
@@ -110,7 +132,9 @@
       "ipaUk": "/feə(r)/",
       "ipaUs": "/fer/",
       "example": "The bus fare is £2.",
-      "exampleTranslation": "Giá vé xe buýt là 2 bảng."
+      "exampleVi": "Giá vé xe buýt là 2 bảng.",
+      "definition": "the money you pay to travel by bus, train, taxi, or plane",
+      "definitionVi": "số tiền bạn trả để đi lại bằng xe buýt, tàu hỏa, taxi hoặc máy bay"
     },
     {
       "term": "harbour",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈhɑːbə(r)/",
       "ipaUs": "/ˈhɑːrbər/",
       "example": "The ship entered the harbour at dawn.",
-      "exampleTranslation": "Con tàu vào bến cảng lúc bình minh."
+      "exampleVi": "Con tàu vào bến cảng lúc bình minh.",
+      "definition": "an area of water next to the coast where ships can stay safe from bad weather",
+      "definitionVi": "vùng nước cạnh bờ biển nơi tàu bè có thể trú ẩn an toàn trước thời tiết xấu"
     },
     {
       "term": "helmet",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈhelmɪt/",
       "ipaUs": "/ˈhelmɪt/",
       "example": "You must wear a helmet when riding a bike.",
-      "exampleTranslation": "Bạn phải đội mũ bảo hiểm khi đi xe đạp."
+      "exampleVi": "Bạn phải đội mũ bảo hiểm khi đi xe đạp.",
+      "definition": "a hard hat that you wear to protect your head",
+      "definitionVi": "chiếc mũ cứng bạn đội để bảo vệ đầu mình"
     },
     {
       "term": "highway",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈhaɪweɪ/",
       "ipaUs": "/ˈhaɪweɪ/",
       "example": "We took the highway to get to the city faster.",
-      "exampleTranslation": "Chúng tôi đi xa lộ để đến thành phố nhanh hơn."
+      "exampleVi": "Chúng tôi đi xa lộ để đến thành phố nhanh hơn.",
+      "definition": "a wide main road used for fast travel between towns and cities",
+      "definitionVi": "tuyến đường chính rộng lớn dùng để di chuyển nhanh giữa các thị trấn và thành phố"
     },
     {
       "term": "reserve",
@@ -146,7 +176,9 @@
       "ipaUk": "/rɪˈzɜːv/",
       "ipaUs": "/rɪˈzɜːrv/",
       "example": "We reserved a table for two at the restaurant.",
-      "exampleTranslation": "Chúng tôi đã đặt trước một bàn cho hai người ở nhà hàng."
+      "exampleVi": "Chúng tôi đã đặt trước một bàn cho hai người ở nhà hàng.",
+      "definition": "to ask for a seat, room, or table to be kept for you to use later",
+      "definitionVi": "yêu cầu giữ chỗ ngồi, phòng hoặc bàn để bạn sử dụng sau"
     },
     {
       "term": "resort",
@@ -155,7 +187,9 @@
       "ipaUk": "/rɪˈzɔːt/",
       "ipaUs": "/rɪˈzɔːrt/",
       "example": "We spent our holiday at a beautiful beach resort.",
-      "exampleTranslation": "Chúng tôi đã dành kỳ nghỉ tại một khu nghỉ dưỡng bãi biển tuyệt đẹp."
+      "exampleVi": "Chúng tôi đã dành kỳ nghỉ tại một khu nghỉ dưỡng bãi biển tuyệt đẹp.",
+      "definition": "a place where people go to relax and spend their holidays",
+      "definitionVi": "nơi mọi người đến để thư giãn và tận hưởng kỳ nghỉ của mình"
     },
     {
       "term": "jet",
@@ -164,7 +198,9 @@
       "ipaUk": "/dʒet/",
       "ipaUs": "/dʒet/",
       "example": "The jet flew across the ocean.",
-      "exampleTranslation": "Chiếc máy bay phản lực bay qua đại dương."
+      "exampleVi": "Chiếc máy bay phản lực bay qua đại dương.",
+      "definition": "a fast plane powered by special engines that push it forward with hot gas",
+      "definitionVi": "máy bay tốc độ cao chạy bằng động cơ đặc biệt đẩy nó về phía trước bằng luồng khí nóng"
     },
     {
       "term": "landing",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈlændɪŋ/",
       "ipaUs": "/ˈlændɪŋ/",
       "example": "The plane made a smooth landing.",
-      "exampleTranslation": "Máy bay đã hạ cánh êm ái."
+      "exampleVi": "Máy bay đã hạ cánh êm ái.",
+      "definition": "the action of bringing a plane or other flying vehicle down onto the ground",
+      "definitionVi": "hành động đưa máy bay hoặc phương tiện bay khác xuống mặt đất"
     },
     {
       "term": "lane",
@@ -182,7 +220,9 @@
       "ipaUk": "/leɪn/",
       "ipaUs": "/leɪn/",
       "example": "They walked down the narrow lane.",
-      "exampleTranslation": "Họ đi bộ dọc theo con đường nhỏ hẹp."
+      "exampleVi": "Họ đi bộ dọc theo con đường nhỏ hẹp.",
+      "definition": "a narrow road, especially in the countryside",
+      "definitionVi": "con đường hẹp, đặc biệt là ở vùng nông thôn"
     },
     {
       "term": "tunnel",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈtʌnl/",
       "ipaUs": "/ˈtʌnl/",
       "example": "The train entered a long tunnel.",
-      "exampleTranslation": "Tàu hoả đi vào một đường hầm dài."
+      "exampleVi": "Tàu hoả đi vào một đường hầm dài.",
+      "definition": "a long passage built underground or through a hill for cars or trains to travel through",
+      "definitionVi": "đoạn đường dài được xây dưới lòng đất hoặc xuyên qua đồi để xe cộ hoặc tàu hoả đi qua"
     },
     {
       "term": "monument",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈmɒnjumənt/",
       "ipaUs": "/ˈmɑːnjumənt/",
       "example": "The monument honours the soldiers who died in the war.",
-      "exampleTranslation": "Tượng đài tôn vinh những người lính đã hy sinh trong chiến tranh."
+      "exampleVi": "Tượng đài tôn vinh những người lính đã hy sinh trong chiến tranh.",
+      "definition": "a statue or building built to help people remember an important person or event",
+      "definitionVi": "bức tượng hoặc công trình được xây dựng để giúp mọi người tưởng nhớ một nhân vật hoặc sự kiện quan trọng"
     },
     {
       "term": "navigation",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˌnævɪˈɡeɪʃn/",
       "ipaUs": "/ˌnævɪˈɡeɪʃn/",
       "example": "Good navigation is essential for sailing.",
-      "exampleTranslation": "Điều hướng tốt là cần thiết cho việc chèo thuyền."
+      "exampleVi": "Điều hướng tốt là cần thiết cho việc chèo thuyền.",
+      "definition": "the act of directing or planning the route of a ship, plane, or car",
+      "definitionVi": "hành động điều khiển hoặc lên kế hoạch đường đi cho tàu thuyền, máy bay hoặc ô tô"
     },
     {
       "term": "overnight",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˌəʊvəˈnaɪt/",
       "ipaUs": "/ˌoʊvərˈnaɪt/",
       "example": "They stayed overnight at a small hotel.",
-      "exampleTranslation": "Họ ở lại qua đêm tại một khách sạn nhỏ."
+      "exampleVi": "Họ ở lại qua đêm tại một khách sạn nhỏ.",
+      "definition": "during or for the night",
+      "definitionVi": "trong suốt hoặc kéo dài cả đêm"
     },
     {
       "term": "rail",
@@ -227,7 +275,9 @@
       "ipaUk": "/reɪl/",
       "ipaUs": "/reɪl/",
       "example": "Hold the rail while walking down the stairs.",
-      "exampleTranslation": "Hãy vịn thanh chắn khi đi xuống cầu thang."
+      "exampleVi": "Hãy vịn thanh chắn khi đi xuống cầu thang.",
+      "definition": "a bar fixed along a wall or stairs that you hold for support",
+      "definitionVi": "thanh chắn gắn dọc theo tường hoặc cầu thang để bạn bám vào làm điểm tựa"
     },
     {
       "term": "terminal",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈtɜːmɪnl/",
       "ipaUs": "/ˈtɜːrmɪnl/",
       "example": "We waited at the terminal for our flight.",
-      "exampleTranslation": "Chúng tôi chờ ở nhà ga cho chuyến bay."
+      "exampleVi": "Chúng tôi chờ ở nhà ga cho chuyến bay.",
+      "definition": "a large building at an airport, port, or station where passengers arrive and leave",
+      "definitionVi": "tòa nhà lớn tại sân bay, cảng hoặc ga nơi hành khách đến và đi"
     },
     {
       "term": "transportation",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˌtrænspɔːˈteɪʃn/",
       "ipaUs": "/ˌtrænspərˈteɪʃn/",
       "example": "Public transportation is essential in big cities.",
-      "exampleTranslation": "Giao thông công cộng rất cần thiết ở các thành phố lớn."
+      "exampleVi": "Giao thông công cộng rất cần thiết ở các thành phố lớn.",
+      "definition": "a system of vehicles such as buses and trains used for moving people or goods",
+      "definitionVi": "hệ thống các phương tiện như xe buýt và tàu hoả dùng để chở người hoặc hàng hóa"
     },
     {
       "term": "visa",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈviːzə/",
       "ipaUs": "/ˈviːzə/",
       "example": "She applied for a visa to travel to the United States.",
-      "exampleTranslation": "Cô ấy đã nộp đơn xin thị thực để đi du lịch Hoa Kỳ."
+      "exampleVi": "Cô ấy đã nộp đơn xin thị thực để đi du lịch Hoa Kỳ.",
+      "definition": "an official mark or paper in a passport that allows a person to enter a country",
+      "definitionVi": "dấu hoặc giấy tờ chính thức trong hộ chiếu cho phép một người nhập cảnh vào một quốc gia"
     },
     {
       "term": "wander",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈwɒndə(r)/",
       "ipaUs": "/ˈwɑːndər/",
       "example": "He likes to wander through the streets of the old town.",
-      "exampleTranslation": "Anh ấy thích lang thang qua các con phố của khu phố cổ."
+      "exampleVi": "Anh ấy thích lang thang qua các con phố của khu phố cổ.",
+      "definition": "to walk slowly around an area without having a clear direction or purpose",
+      "definitionVi": "đi dạo chậm rãi quanh một khu vực mà không có hướng đi hay mục đích rõ ràng"
     },
     {
       "term": "off the beaten track",
@@ -272,7 +330,9 @@
       "ipaUk": "/ɒf ðə ˈbiːtn træk/",
       "ipaUs": "/ɔːf ðə ˈbiːtn træk/",
       "example": "We found a lovely little village off the beaten track.",
-      "exampleTranslation": "Chúng tôi tìm thấy một ngôi làng nhỏ xinh xắn ở nơi hẻo lánh."
+      "exampleVi": "Chúng tôi tìm thấy một ngôi làng nhỏ xinh xắn ở nơi hẻo lánh.",
+      "definition": "in a place far away from where most people live or visit",
+      "definitionVi": "ở một nơi xa xôi, cách xa nơi nhiều người sinh sống hoặc ghé thăm"
     },
     {
       "term": "hit the road",
@@ -281,7 +341,9 @@
       "ipaUk": "/hɪt ðə rəʊd/",
       "ipaUs": "/hɪt ðə roʊd/",
       "example": "We should hit the road early tomorrow.",
-      "exampleTranslation": "Chúng ta nên lên đường sớm vào ngày mai."
+      "exampleVi": "Chúng ta nên lên đường sớm vào ngày mai.",
+      "definition": "to begin a journey by vehicle or on foot",
+      "definitionVi": "bắt đầu một chuyến đi bằng phương tiện giao thông hoặc đi bộ"
     },
     {
       "term": "accessible station",
@@ -290,7 +352,9 @@
       "ipaUk": "/əkˈsesəbl ˈsteɪʃn/",
       "ipaUs": "/əkˈsesəbl ˈsteɪʃn/",
       "example": "Lifts at accessible stations let wheelchair users travel independently.",
-      "exampleTranslation": "Thang máy tại các nhà ga dễ tiếp cận giúp người dùng xe lăn đi lại độc lập."
+      "exampleVi": "Thang máy tại các nhà ga dễ tiếp cận giúp người dùng xe lăn đi lại độc lập.",
+      "definition": "a train or bus stop designed so that people with disabilities can use it easily",
+      "definitionVi": "nhà ga xe lửa hoặc trạm xe buýt được thiết kế để người khuyết tật có thể sử dụng dễ dàng"
     },
     {
       "term": "car-sharing scheme",
@@ -299,7 +363,9 @@
       "ipaUk": "/kɑː(r) ˈʃeərɪŋ skiːm/",
       "ipaUs": "/kɑːr ˈʃerɪŋ skiːm/",
       "example": "Car-sharing schemes cut private car ownership among young city residents.",
-      "exampleTranslation": "Các mô hình dùng chung ô tô giúp giảm việc sở hữu xe riêng ở người trẻ thành thị."
+      "exampleVi": "Các mô hình dùng chung ô tô giúp giảm việc sở hữu xe riêng ở người trẻ thành thị.",
+      "definition": "an arrangement that allows members to rent and use cars for short periods",
+      "definitionVi": "mô hình cho phép các thành viên thuê và sử dụng ô tô trong những khoảng thời gian ngắn"
     },
     {
       "term": "commuter service",
@@ -308,7 +374,9 @@
       "ipaUk": "/kəˈmjuːtə(r) ˈsɜːvɪs/",
       "ipaUs": "/kəˈmjuːtər ˈsɜːrvɪs/",
       "example": "Earlier commuter services ease the crush at the central station.",
-      "exampleTranslation": "Các chuyến tàu sớm dành cho người đi làm giúp giảm cảnh chen chúc ở ga trung tâm."
+      "exampleVi": "Các chuyến tàu sớm dành cho người đi làm giúp giảm cảnh chen chúc ở ga trung tâm.",
+      "definition": "a regular travel system that carries people between their homes and workplaces",
+      "definitionVi": "hệ thống vận tải đều đặn chở mọi người đi lại giữa nhà và nơi làm việc"
     },
     {
       "term": "destination safety",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˌdestɪˈneɪʃn ˈseɪfti/",
       "ipaUs": "/ˌdestɪˈneɪʃn ˈseɪfti/",
       "example": "Clear signage improved destination safety for lone travellers.",
-      "exampleTranslation": "Biển chỉ dẫn rõ ràng đã cải thiện an toàn tại điểm đến cho khách đi một mình."
+      "exampleVi": "Biển chỉ dẫn rõ ràng đã cải thiện an toàn tại điểm đến cho khách đi một mình.",
+      "definition": "the state of being free from danger while visiting a particular place",
+      "definitionVi": "tình trạng không gặp nguy hiểm khi đến thăm một địa điểm nhất định"
     },
     {
       "term": "eco-friendly accommodation",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈiːkəʊ ˈfrendli əˌkɒməˈdeɪʃn/",
       "ipaUs": "/ˈiːkoʊ ˈfrendli əˌkɑːməˈdeɪʃn/",
       "example": "The lodge markets itself as eco-friendly accommodation.",
-      "exampleTranslation": "Nhà nghỉ này tự quảng bá là cơ sở lưu trú thân thiện với môi trường."
+      "exampleVi": "Nhà nghỉ này tự quảng bá là cơ sở lưu trú thân thiện với môi trường.",
+      "definition": "a place to stay that is built and operated to cause very little damage to nature",
+      "definitionVi": "nơi lưu trú được xây dựng và vận hành nhằm gây ra ít tổn hại nhất cho môi trường tự nhiên"
     },
     {
       "term": "electric vehicle",
@@ -335,7 +407,9 @@
       "ipaUk": "/ɪˈlektrɪk ˈviːəkl/",
       "ipaUs": "/ɪˈlektrɪk ˈviːəkl/",
       "example": "Tax breaks pushed electric vehicles into the mainstream.",
-      "exampleTranslation": "Ưu đãi thuế đã giúp xe điện trở nên phổ biến."
+      "exampleVi": "Ưu đãi thuế đã giúp xe điện trở nên phổ biến.",
+      "definition": "a vehicle that runs on electricity rather than petrol or diesel",
+      "definitionVi": "phương tiện hoạt động bằng năng lượng điện thay vì xăng hoặc dầu diesel"
     },
     {
       "term": "heritage tourism",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈherɪtɪdʒ ˈtʊərɪzəm/",
       "ipaUs": "/ˈherɪtɪdʒ ˈtʊrɪzəm/",
       "example": "Heritage tourism revived the abandoned mining town.",
-      "exampleTranslation": "Du lịch di sản đã làm hồi sinh thị trấn khai mỏ bị bỏ hoang."
+      "exampleVi": "Du lịch di sản đã làm hồi sinh thị trấn khai mỏ bị bỏ hoang.",
+      "definition": "travel that focuses on visiting places of historical or cultural importance",
+      "definitionVi": "hoạt động du lịch tập trung vào việc tham quan các địa điểm mang giá trị lịch sử hoặc văn hóa"
     },
     {
       "term": "local food tourism",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈləʊkl fuːd ˈtʊərɪzəm/",
       "ipaUs": "/ˈloʊkl fuːd ˈtʊrɪzəm/",
       "example": "Cooking classes anchor the region's local food tourism.",
-      "exampleTranslation": "Các lớp học nấu ăn là trụ cột của du lịch ẩm thực địa phương trong vùng."
+      "exampleVi": "Các lớp học nấu ăn là trụ cột của du lịch ẩm thực địa phương trong vùng.",
+      "definition": "travel focused on tasting, discovering, and enjoying dishes typical of an area",
+      "definitionVi": "chuyến đi tập trung vào việc nếm thử, khám phá và thưởng thức các món ăn đặc trưng của một vùng"
     },
     {
       "term": "pedestrian safety",
@@ -362,7 +440,9 @@
       "ipaUk": "/pəˈdestriən ˈseɪfti/",
       "ipaUs": "/pəˈdestriən ˈseɪfti/",
       "example": "Raised crossings improved pedestrian safety near the school.",
-      "exampleTranslation": "Lối sang đường nâng cao đã cải thiện an toàn cho người đi bộ gần trường học."
+      "exampleVi": "Lối sang đường nâng cao đã cải thiện an toàn cho người đi bộ gần trường học.",
+      "definition": "the condition of people walking on foot being protected from traffic accidents",
+      "definitionVi": "tình trạng người đi bộ được bảo đảm an toàn, tránh khỏi các tai nạn giao thông"
     },
     {
       "term": "rail investment",
@@ -371,7 +451,9 @@
       "ipaUk": "/reɪl ɪnˈvestmənt/",
       "ipaUs": "/reɪl ɪnˈvestmənt/",
       "example": "Rail investment cut the cross-country journey by an hour.",
-      "exampleTranslation": "Đầu tư vào đường sắt đã rút ngắn hành trình xuyên quốc gia đi một giờ."
+      "exampleVi": "Đầu tư vào đường sắt đã rút ngắn hành trình xuyên quốc gia đi một giờ.",
+      "definition": "money spent on building, fixing, or improving train systems and tracks",
+      "definitionVi": "tiền đầu tư vào việc xây dựng, sửa chữa hoặc nâng cấp các tuyến đường và hệ thống tàu hoả"
     },
     {
       "term": "responsible travel",
@@ -380,7 +462,9 @@
       "ipaUk": "/rɪˈspɒnsəbl ˈtrævl/",
       "ipaUs": "/rɪˈspɑːnsəbl ˈtrævl/",
       "example": "Carrying out your litter is basic responsible travel.",
-      "exampleTranslation": "Mang rác của mình về là việc cơ bản của du lịch có trách nhiệm."
+      "exampleVi": "Mang rác của mình về là việc cơ bản của du lịch có trách nhiệm.",
+      "definition": "the practice of visiting places while caring for the local nature, culture, and people",
+      "definitionVi": "thói quen đi du lịch kết hợp với việc giữ gìn thiên nhiên, tôn trọng văn hóa và con người bản địa"
     },
     {
       "term": "rural bus services",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈrʊərəl bʌs ˈsɜːvɪsɪz/",
       "ipaUs": "/ˈrʊrəl bʌs ˈsɜːrvəsəz/",
       "example": "Cuts to rural bus services stranded elderly villagers.",
-      "exampleTranslation": "Việc cắt giảm dịch vụ xe buýt nông thôn khiến người già trong làng bị mắc kẹt."
+      "exampleVi": "Việc cắt giảm dịch vụ xe buýt nông thôn khiến người già trong làng bị mắc kẹt.",
+      "definition": "regular public transport routes operating in countryside areas",
+      "definitionVi": "các tuyến vận tải hành khách công cộng hoạt động định kỳ ở các khu vực nông thôn"
     },
     {
       "term": "rural tourism",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˈrʊərəl ˈtʊərɪzəm/",
       "ipaUs": "/ˈrʊrəl ˈtʊrɪzəm/",
       "example": "Farm stays brought rural tourism to the quiet valley.",
-      "exampleTranslation": "Dịch vụ nghỉ tại nông trại đã mang du lịch nông thôn đến thung lũng yên tĩnh này."
+      "exampleVi": "Dịch vụ nghỉ tại nông trại đã mang du lịch nông thôn đến thung lũng yên tĩnh này.",
+      "definition": "travel that involves visiting the countryside or small farming communities",
+      "definitionVi": "hình thức du lịch với hoạt động ghé thăm các vùng đồng quê hoặc làng nông nghiệp"
     },
     {
       "term": "sustainable tourism",
@@ -407,7 +495,9 @@
       "ipaUk": "/səˈsteɪnəbl ˈtʊərɪzəm/",
       "ipaUs": "/səˈsteɪnəbl ˈtʊrɪzəm/",
       "example": "Visitor caps protect the reef under a sustainable tourism plan.",
-      "exampleTranslation": "Giới hạn số lượng du khách bảo vệ rạn san hô theo một kế hoạch du lịch bền vững."
+      "exampleVi": "Giới hạn số lượng du khách bảo vệ rạn san hô theo một kế hoạch du lịch bền vững.",
+      "definition": "travel planned to minimize damage to nature and benefit local communities long-term",
+      "definitionVi": "hoạt động du lịch giảm thiểu tác hại đến tự nhiên và mang lại lợi ích lâu dài cho cộng đồng"
     },
     {
       "term": "tourism revenue",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˈtʊərɪzəm ˈrevənjuː/",
       "ipaUs": "/ˈtʊrɪzəm ˈrevənuː/",
       "example": "Tourism revenue funded the restoration of the old fort.",
-      "exampleTranslation": "Doanh thu du lịch đã tài trợ cho việc trùng tu pháo đài cổ."
+      "exampleVi": "Doanh thu du lịch đã tài trợ cho việc trùng tu pháo đài cổ.",
+      "definition": "money that a country or business earns from people visiting for pleasure",
+      "definitionVi": "khoản tiền một quốc gia hoặc doanh nghiệp thu được từ du khách đến vui chơi nghỉ dưỡng"
     },
     {
       "term": "vehicle maintenance",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈviːəkl ˈmeɪntənəns/",
       "ipaUs": "/ˈviːəkl ˈmeɪntənəns/",
       "example": "Skipped vehicle maintenance caused the bus to break down.",
-      "exampleTranslation": "Việc bỏ qua bảo dưỡng phương tiện khiến chiếc xe buýt bị hỏng."
+      "exampleVi": "Việc bỏ qua bảo dưỡng phương tiện khiến chiếc xe buýt bị hỏng.",
+      "definition": "the regular care, checking, and repair work done to keep machines like cars working well",
+      "definitionVi": "hoạt động chăm sóc, kiểm tra và sửa chữa định kỳ để giữ cho ô tô và xe cộ hoạt động tốt"
     }
   ]
 }

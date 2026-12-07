@@ -11,7 +11,9 @@
       "ipaUk": "/ˈevɪdənt/",
       "ipaUs": "/ˈevɪdənt/",
       "example": "It was evident that she was unhappy with the decision.",
-      "exampleTranslation": "Rõ ràng là cô ấy không hài lòng với quyết định đó."
+      "exampleVi": "Rõ ràng là cô ấy không hài lòng với quyết định đó.",
+      "definition": "easy to see or understand",
+      "definitionVi": "dễ thấy hoặc dễ hiểu"
     },
     {
       "term": "significant",
@@ -20,7 +22,9 @@
       "ipaUk": "/sɪɡˈnɪfɪkənt/",
       "ipaUs": "/sɪɡˈnɪfɪkənt/",
       "example": "There is a significant difference between the two results.",
-      "exampleTranslation": "Có một sự khác biệt đáng kể giữa hai kết quả."
+      "exampleVi": "Có một sự khác biệt đáng kể giữa hai kết quả.",
+      "definition": "large or important enough to have an effect or be noticed",
+      "definitionVi": "đủ lớn hoặc quan trọng để tạo ra ảnh hưởng hoặc được chú ý"
     },
     {
       "term": "appropriate",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈprəʊpriət/",
       "ipaUs": "/əˈproʊpriət/",
       "example": "Is this film appropriate for children?",
-      "exampleTranslation": "Bộ phim này có phù hợp cho trẻ em không?"
+      "exampleVi": "Bộ phim này có phù hợp cho trẻ em không?",
+      "definition": "suitable or right for a particular person, situation, or purpose",
+      "definitionVi": "phù hợp hoặc đúng cho một người, tình huống, hoặc mục đích cụ thể"
     },
     {
       "term": "distinct",
@@ -38,7 +44,9 @@
       "ipaUk": "/dɪˈstɪŋkt/",
       "ipaUs": "/dɪˈstɪŋkt/",
       "example": "There is a distinct smell of coffee.",
-      "exampleTranslation": "Có một mùi cà phê rõ ràng."
+      "exampleVi": "Có một mùi cà phê rõ ràng.",
+      "definition": "easy to notice, hear, or see clearly",
+      "definitionVi": "dễ nhận thấy, nghe, hoặc nhìn thấy một cách rõ ràng"
     },
     {
       "term": "potential",
@@ -47,7 +55,9 @@
       "ipaUk": "/pəˈtenʃl/",
       "ipaUs": "/pəˈtenʃl/",
       "example": "We are looking for potential customers.",
-      "exampleTranslation": "Chúng tôi đang tìm kiếm khách hàng tiềm năng."
+      "exampleVi": "Chúng tôi đang tìm kiếm khách hàng tiềm năng.",
+      "definition": "that can develop into something or happen in the future",
+      "definitionVi": "có thể phát triển thành thứ gì đó hoặc xảy ra trong tương lai"
     },
     {
       "term": "secure",
@@ -56,7 +66,9 @@
       "ipaUk": "/sɪˈkjʊə(r)/",
       "ipaUs": "/sɪˈkjʊr/",
       "example": "She has a secure job with a good salary.",
-      "exampleTranslation": "Cô ấy có một công việc ổn định với mức lương tốt."
+      "exampleVi": "Cô ấy có một công việc ổn định với mức lương tốt.",
+      "definition": "not likely to be lost, harmed, or changed",
+      "definitionVi": "không có khả năng bị mất, bị tổn hại, hoặc thay đổi"
     },
     {
       "term": "constant",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈkɒnstənt/",
       "ipaUs": "/ˈkɑːnstənt/",
       "example": "The constant noise kept me awake.",
-      "exampleTranslation": "Tiếng ồn liên tục khiến tôi không ngủ được."
+      "exampleVi": "Tiếng ồn liên tục khiến tôi không ngủ được.",
+      "definition": "happening all the time or repeatedly without stopping",
+      "definitionVi": "xảy ra liên tục hoặc lặp đi lặp lại không ngừng"
     },
     {
       "term": "minor",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈmaɪnə(r)/",
       "ipaUs": "/ˈmaɪnər/",
       "example": "There were only minor injuries in the accident.",
-      "exampleTranslation": "Chỉ có những chấn thương nhỏ trong vụ tai nạn."
+      "exampleVi": "Chỉ có những chấn thương nhỏ trong vụ tai nạn.",
+      "definition": "not very large, important, or serious",
+      "definitionVi": "không quá lớn, quan trọng, hoặc nghiêm trọng"
     },
     {
       "term": "sufficient",
@@ -83,7 +99,9 @@
       "ipaUk": "/səˈfɪʃnt/",
       "ipaUs": "/səˈfɪʃnt/",
       "example": "We have sufficient food for the trip.",
-      "exampleTranslation": "Chúng tôi có đủ thức ăn cho chuyến đi."
+      "exampleVi": "Chúng tôi có đủ thức ăn cho chuyến đi.",
+      "definition": "as much as is needed for a particular purpose",
+      "definitionVi": "nhiều bằng mức cần thiết cho một mục đích cụ thể"
     },
     {
       "term": "valid",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈvælɪd/",
       "ipaUs": "/ˈvælɪd/",
       "example": "You need a valid passport to travel abroad.",
-      "exampleTranslation": "Bạn cần hộ chiếu hợp lệ để đi nước ngoài."
+      "exampleVi": "Bạn cần hộ chiếu hợp lệ để đi nước ngoài.",
+      "definition": "accepted by law or rules, usually because it is up to date",
+      "definitionVi": "được pháp luật hoặc quy định chấp nhận, thường vì còn thời hạn"
     },
     {
       "term": "adequate",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈædɪkwət/",
       "ipaUs": "/ˈædɪkwət/",
       "example": "The room was small but adequate for our needs.",
-      "exampleTranslation": "Căn phòng nhỏ nhưng đầy đủ cho nhu cầu của chúng tôi."
+      "exampleVi": "Căn phòng nhỏ nhưng đầy đủ cho nhu cầu của chúng tôi.",
+      "definition": "enough in quantity or of good enough quality for a particular need",
+      "definitionVi": "đủ về số lượng hoặc chất lượng cho một nhu cầu cụ thể"
     },
     {
       "term": "apparent",
@@ -110,7 +132,9 @@
       "ipaUk": "/əˈpærənt/",
       "ipaUs": "/əˈpærənt/",
       "example": "The solution became apparent after a few tests.",
-      "exampleTranslation": "Giải pháp trở nên rõ ràng sau vài thử nghiệm."
+      "exampleVi": "Giải pháp trở nên rõ ràng sau vài thử nghiệm.",
+      "definition": "easy to see, hear, or understand",
+      "definitionVi": "dễ nhìn thấy, nghe thấy, hoặc thấu hiểu"
     },
     {
       "term": "overall",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌəʊvərˈɔːl/",
       "ipaUs": "/ˌoʊvərˈɔːl/",
       "example": "Overall, the trip was a success.",
-      "exampleTranslation": "Nhìn chung, chuyến đi đã thành công."
+      "exampleVi": "Nhìn chung, chuyến đi đã thành công.",
+      "definition": "when considering everything; in general",
+      "definitionVi": "khi xem xét mọi khía cạnh; nhìn chung"
     },
     {
       "term": "principal",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈprɪnsəpl/",
       "ipaUs": "/ˈprɪnsəpl/",
       "example": "The principal reason for the delay was bad weather.",
-      "exampleTranslation": "Lý do chính cho sự chậm trễ là thời tiết xấu."
+      "exampleVi": "Lý do chính cho sự chậm trễ là thời tiết xấu.",
+      "definition": "most important; main",
+      "definitionVi": "quan trọng nhất; chính"
     },
     {
       "term": "equivalent",
@@ -137,7 +165,9 @@
       "ipaUk": "/ɪˈkwɪvələnt/",
       "ipaUs": "/ɪˈkwɪvələnt/",
       "example": "One mile is equivalent to 1.6 kilometres.",
-      "exampleTranslation": "Một dặm tương đương với 1,6 km."
+      "exampleVi": "Một dặm tương đương với 1,6 km.",
+      "definition": "equal in value, amount, meaning, or importance",
+      "definitionVi": "ngang bằng về giá trị, số lượng, ý nghĩa, hoặc tầm quan trọng"
     },
     {
       "term": "fundamental",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˌfʌndəˈmentl/",
       "ipaUs": "/ˌfʌndəˈmentl/",
       "example": "There are fundamental differences between the two plans.",
-      "exampleTranslation": "Có những khác biệt cơ bản giữa hai kế hoạch."
+      "exampleVi": "Có những khác biệt cơ bản giữa hai kế hoạch.",
+      "definition": "basic and forming the main part of something",
+      "definitionVi": "cơ bản và tạo nên phần chính của thứ gì đó"
     },
     {
       "term": "precise",
@@ -155,7 +187,9 @@
       "ipaUk": "/prɪˈsaɪs/",
       "ipaUs": "/prɪˈsaɪs/",
       "example": "We need precise measurements for the experiment.",
-      "exampleTranslation": "Chúng tôi cần các phép đo chính xác cho thí nghiệm."
+      "exampleVi": "Chúng tôi cần các phép đo chính xác cho thí nghiệm.",
+      "definition": "clear, accurate, and completely correct in every detail",
+      "definitionVi": "rõ ràng, chính xác, và hoàn toàn đúng trong từng chi tiết"
     },
     {
       "term": "prime",
@@ -164,7 +198,9 @@
       "ipaUk": "/praɪm/",
       "ipaUs": "/praɪm/",
       "example": "This is a prime example of modern architecture.",
-      "exampleTranslation": "Đây là một ví dụ điển hình của kiến trúc hiện đại."
+      "exampleVi": "Đây là một ví dụ điển hình của kiến trúc hiện đại.",
+      "definition": "main or most important",
+      "definitionVi": "chính yếu hoặc quan trọng nhất"
     },
     {
       "term": "stable",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈsteɪbl/",
       "ipaUs": "/ˈsteɪbl/",
       "example": "The patient's condition is stable.",
-      "exampleTranslation": "Tình trạng bệnh nhân ổn định."
+      "exampleVi": "Tình trạng bệnh nhân ổn định.",
+      "definition": "staying the same and not likely to change or get worse suddenly",
+      "definitionVi": "giữ nguyên và không có nguy cơ thay đổi hoặc xấu đi đột ngột"
     },
     {
       "term": "accurate",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈækjərət/",
       "ipaUs": "/ˈækjərət/",
       "example": "The witness gave an accurate description of the suspect.",
-      "exampleTranslation": "Nhân chứng đã đưa ra một mô tả chính xác về nghi phạm."
+      "exampleVi": "Nhân chứng đã đưa ra một mô tả chính xác về nghi phạm.",
+      "definition": "correct in all details and free from mistakes",
+      "definitionVi": "đúng trong mọi chi tiết và không có sai sót"
     },
     {
       "term": "exceed",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɪkˈsiːd/",
       "ipaUs": "/ɪkˈsiːd/",
       "example": "The cost should not exceed our budget.",
-      "exampleTranslation": "Chi phí không nên vượt quá ngân sách của chúng tôi."
+      "exampleVi": "Chi phí không nên vượt quá ngân sách của chúng tôi.",
+      "definition": "to be greater than a number, amount, or limit",
+      "definitionVi": "lớn hơn một con số, số lượng, hoặc giới hạn"
     },
     {
       "term": "flexible",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈfleksəbl/",
       "ipaUs": "/ˈfleksəbl/",
       "example": "My job has flexible working hours.",
-      "exampleTranslation": "Công việc của tôi có giờ làm linh hoạt."
+      "exampleVi": "Công việc của tôi có giờ làm linh hoạt.",
+      "definition": "able to change easily to suit new situations",
+      "definitionVi": "có thể dễ dàng thay đổi để thích ứng với tình huống mới"
     },
     {
       "term": "nevertheless",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˌnevəðəˈles/",
       "ipaUs": "/ˌnevərðəˈles/",
       "example": "It was raining; nevertheless, we went for a walk.",
-      "exampleTranslation": "Trời đang mưa; tuy nhiên, chúng tôi vẫn đi dạo."
+      "exampleVi": "Trời đang mưa; tuy nhiên, chúng tôi vẫn đi dạo.",
+      "definition": "in spite of what has just been mentioned",
+      "definitionVi": "bất chấp điều vừa mới được đề cập"
     },
     {
       "term": "comprehensive",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˌkɒmprɪˈhensɪv/",
       "ipaUs": "/ˌkɑːmprɪˈhensɪv/",
       "example": "The report provides a comprehensive analysis of the issue.",
-      "exampleTranslation": "Báo cáo cung cấp một phân tích toàn diện về vấn đề."
+      "exampleVi": "Báo cáo cung cấp một phân tích toàn diện về vấn đề.",
+      "definition": "including all or almost all parts, details, or facts of something",
+      "definitionVi": "bao gồm tất cả hoặc gần như tất cả các phần, chi tiết, hay sự việc của điều gì đó"
     },
     {
       "term": "identical",
@@ -227,7 +275,9 @@
       "ipaUk": "/aɪˈdentɪkl/",
       "ipaUs": "/aɪˈdentɪkl/",
       "example": "The two brothers look almost identical.",
-      "exampleTranslation": "Hai anh em trông gần như giống hệt nhau."
+      "exampleVi": "Hai anh em trông gần như giống hệt nhau.",
+      "definition": "exactly the same in every detail",
+      "definitionVi": "hoàn toàn giống nhau trong từng chi tiết"
     },
     {
       "term": "somewhat",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈsʌmwɒt/",
       "ipaUs": "/ˈsʌmwʌt/",
       "example": "The film was somewhat boring.",
-      "exampleTranslation": "Bộ phim hơi chán."
+      "exampleVi": "Bộ phim hơi chán.",
+      "definition": "to some degree; a little",
+      "definitionVi": "ở một mức độ nào đó; một chút"
     },
     {
       "term": "ultimate",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈʌltɪmət/",
       "ipaUs": "/ˈʌltɪmət/",
       "example": "Our ultimate destination is Paris.",
-      "exampleTranslation": "Điểm đến cuối cùng của chúng tôi là Paris."
+      "exampleVi": "Điểm đến cuối cùng của chúng tôi là Paris.",
+      "definition": "happening at the end of a long process; final",
+      "definitionVi": "xảy ra ở cuối một quá trình dài; cuối cùng"
     },
     {
       "term": "unique",
@@ -254,7 +308,9 @@
       "ipaUk": "/juˈniːk/",
       "ipaUs": "/juˈniːk/",
       "example": "Her unique style of painting made her famous.",
-      "exampleTranslation": "Phong cách vẽ độc nhất của cô ấy đã khiến cô nổi tiếng."
+      "exampleVi": "Phong cách vẽ độc nhất của cô ấy đã khiến cô nổi tiếng.",
+      "definition": "very special or the only one of its type",
+      "definitionVi": "rất đặc biệt hoặc là thứ duy nhất thuộc loại đó"
     },
     {
       "term": "visible",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈvɪzəbl/",
       "ipaUs": "/ˈvɪzəbl/",
       "example": "The stars are visible on a clear night.",
-      "exampleTranslation": "Những ngôi sao có thể nhìn thấy vào đêm quang đãng."
+      "exampleVi": "Những ngôi sao có thể nhìn thấy vào đêm quang đãng.",
+      "definition": "that can be seen or noticed",
+      "definitionVi": "có thể nhìn thấy hoặc nhận thấy được"
     },
     {
       "term": "absolute",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈæbsəluːt/",
       "ipaUs": "/ˈæbsəluːt/",
       "example": "He demanded absolute silence.",
-      "exampleTranslation": "Anh ta yêu cầu sự im lặng tuyệt đối."
+      "exampleVi": "Anh ta yêu cầu sự im lặng tuyệt đối.",
+      "definition": "complete and total, with no limit or doubt",
+      "definitionVi": "hoàn toàn và toàn bộ, không có giới hạn hay nghi ngờ"
     },
     {
       "term": "crucial",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈkruːʃl/",
       "ipaUs": "/ˈkruːʃl/",
       "example": "It is crucial to follow the safety rules.",
-      "exampleTranslation": "Việc tuân thủ các quy tắc an toàn là rất quan trọng."
+      "exampleVi": "Việc tuân thủ các quy tắc an toàn là rất quan trọng.",
+      "definition": "extremely important or necessary",
+      "definitionVi": "vô cùng quan trọng hoặc cần thiết"
     },
     {
       "term": "inevitable",
@@ -290,7 +352,9 @@
       "ipaUk": "/ɪnˈevɪtəbl/",
       "ipaUs": "/ɪnˈevɪtəbl/",
       "example": "Change is inevitable in life.",
-      "exampleTranslation": "Thay đổi là điều không thể tránh khỏi trong cuộc sống."
+      "exampleVi": "Thay đổi là điều không thể tránh khỏi trong cuộc sống.",
+      "definition": "certain to happen and impossible to avoid",
+      "definitionVi": "chắc chắn sẽ xảy ra và không thể tránh khỏi"
     },
     {
       "term": "visual",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈvɪʒuəl/",
       "ipaUs": "/ˈvɪʒuəl/",
       "example": "The film had stunning visual effects.",
-      "exampleTranslation": "Bộ phim có hiệu ứng hình ảnh tuyệt đẹp."
+      "exampleVi": "Bộ phim có hiệu ứng hình ảnh tuyệt đẹp.",
+      "definition": "connected with seeing or sight",
+      "definitionVi": "liên quan đến việc nhìn hoặc thị giác"
     },
     {
       "term": "widespread",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈwaɪdspred/",
       "ipaUs": "/ˈwaɪdspred/",
       "example": "There is widespread support for the new policy.",
-      "exampleTranslation": "Có sự ủng hộ rộng rãi cho chính sách mới."
+      "exampleVi": "Có sự ủng hộ rộng rãi cho chính sách mới.",
+      "definition": "existing or happening in many places or among many people",
+      "definitionVi": "tồn tại hoặc xảy ra ở nhiều nơi hoặc giữa nhiều người"
     },
     {
       "term": "so-called",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˌsəʊ ˈkɔːld/",
       "ipaUs": "/ˌsoʊ ˈkɔːld/",
       "example": "The so-called expert gave bad advice.",
-      "exampleTranslation": "Cái gọi là chuyên gia đã đưa ra lời khuyên tồi."
+      "exampleVi": "Cái gọi là chuyên gia đã đưa ra lời khuyên tồi.",
+      "definition": "used to show that a name given to someone or something is not suitable or true",
+      "definitionVi": "dùng để chỉ một cái tên gán cho ai đó hoặc thứ gì đó là không phù hợp hoặc không đúng"
     },
     {
       "term": "acceptable",
@@ -326,7 +396,9 @@
       "ipaUk": "/əkˈseptəbl/",
       "ipaUs": "/əkˈseptəbl/",
       "example": "Smoking in public places is no longer socially acceptable.",
-      "exampleTranslation": "Hút thuốc ở nơi công cộng không còn được xã hội chấp nhận nữa."
+      "exampleVi": "Hút thuốc ở nơi công cộng không còn được xã hội chấp nhận nữa.",
+      "definition": "good enough to be approved or considered suitable",
+      "definitionVi": "đủ tốt để được tán thành hoặc coi là phù hợp"
     },
     {
       "term": "accidentally",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˌæksɪˈdentəli/",
       "ipaUs": "/ˌæksɪˈdentəli/",
       "example": "I accidentally deleted the important file.",
-      "exampleTranslation": "Tôi vô tình xoá mất tập tin quan trọng."
+      "exampleVi": "Tôi vô tình xoá mất tập tin quan trọng.",
+      "definition": "by chance, without intending to",
+      "definitionVi": "một cách tình cờ, không có chủ ý"
     },
     {
       "term": "actual",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈæktʃuəl/",
       "ipaUs": "/ˈæktʃuəl/",
       "example": "The actual cost was higher than we expected.",
-      "exampleTranslation": "Chi phí thực tế cao hơn chúng tôi dự kiến."
+      "exampleVi": "Chi phí thực tế cao hơn chúng tôi dự kiến.",
+      "definition": "real and not imagined or estimated",
+      "definitionVi": "có thật và không phải là do tưởng tượng hay ước tính"
     },
     {
       "term": "additional",
@@ -353,7 +429,9 @@
       "ipaUk": "/əˈdɪʃənl/",
       "ipaUs": "/əˈdɪʃənl/",
       "example": "We need additional time to finish the project.",
-      "exampleTranslation": "Chúng tôi cần thêm thời gian để hoàn thành dự án."
+      "exampleVi": "Chúng tôi cần thêm thời gian để hoàn thành dự án.",
+      "definition": "added to what is already present",
+      "definitionVi": "được thêm vào những gì đã có sẵn"
     },
     {
       "term": "accuracy",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈækjərəsi/",
       "ipaUs": "/ˈækjərəsi/",
       "example": "The accuracy of the measurements is crucial for the experiment.",
-      "exampleTranslation": "Độ chính xác của các phép đo là rất quan trọng cho thí nghiệm."
+      "exampleVi": "Độ chính xác của các phép đo là rất quan trọng cho thí nghiệm.",
+      "definition": "the state of being correct or exact",
+      "definitionVi": "trạng thái đúng đắn hoặc chính xác"
     },
     {
       "term": "accurately",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈækjərətli/",
       "ipaUs": "/ˈækjərətli/",
       "example": "The machine can accurately measure the weight of each item.",
-      "exampleTranslation": "Máy có thể đo chính xác trọng lượng của từng món hàng."
+      "exampleVi": "Máy có thể đo chính xác trọng lượng của từng món hàng.",
+      "definition": "in a way that is correct and without errors",
+      "definitionVi": "theo cách đúng đắn và không có sai sót"
     },
     {
       "term": "adequately",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈædɪkwətli/",
       "ipaUs": "/ˈædɪkwətli/",
       "example": "The staff were adequately trained for the emergency.",
-      "exampleTranslation": "Nhân viên đã được đào tạo đầy đủ cho tình huống khẩn cấp."
+      "exampleVi": "Nhân viên đã được đào tạo đầy đủ cho tình huống khẩn cấp.",
+      "definition": "to a satisfactory level or enough for a particular purpose",
+      "definitionVi": "đến mức thỏa đáng hoặc đủ cho một mục đích cụ thể"
     },
     {
       "term": "apparently",
@@ -389,7 +473,9 @@
       "ipaUk": "/əˈpærəntli/",
       "ipaUs": "/əˈpærəntli/",
       "example": "Apparently, he didn't receive the message.",
-      "exampleTranslation": "Hình như anh ấy đã không nhận được tin nhắn."
+      "exampleVi": "Hình như anh ấy đã không nhận được tin nhắn.",
+      "definition": "used to say what seems to be true based on what you have heard or read",
+      "definitionVi": "dùng để nói điều có vẻ là đúng dựa trên những gì bạn nghe hoặc đọc được"
     },
     {
       "term": "altogether",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˌɔːltəˈɡeðə(r)/",
       "ipaUs": "/ˌɔːltəˈɡeðər/",
       "example": "I don't altogether agree with you.",
-      "exampleTranslation": "Tôi không hoàn toàn đồng ý với bạn."
+      "exampleVi": "Tôi không hoàn toàn đồng ý với bạn.",
+      "definition": "completely or in every way",
+      "definitionVi": "hoàn toàn hoặc về mọi mặt"
     },
     {
       "term": "basically",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈbeɪsɪkli/",
       "ipaUs": "/ˈbeɪsɪkli/",
       "example": "Basically, the problem is a lack of communication.",
-      "exampleTranslation": "Về cơ bản, vấn đề là thiếu giao tiếp."
+      "exampleVi": "Về cơ bản, vấn đề là thiếu giao tiếp.",
+      "definition": "in the most important or essential way",
+      "definitionVi": "về mặt quan trọng nhất hoặc cốt lõi nhất"
     },
     {
       "term": "appropriately",
@@ -416,7 +506,9 @@
       "ipaUk": "/əˈprəʊpriətli/",
       "ipaUs": "/əˈproʊpriətli/",
       "example": "She dressed appropriately for the formal event.",
-      "exampleTranslation": "Cô ấy ăn mặc phù hợp cho sự kiện trang trọng."
+      "exampleVi": "Cô ấy ăn mặc phù hợp cho sự kiện trang trọng.",
+      "definition": "in a way that is suitable for a particular situation",
+      "definitionVi": "theo cách thích hợp cho một tình huống cụ thể"
     },
     {
       "term": "bent",
@@ -425,7 +517,9 @@
       "ipaUk": "/bent/",
       "ipaUs": "/bent/",
       "example": "The fork was bent and couldn't be used.",
-      "exampleTranslation": "Cái nĩa bị cong và không thể dùng được."
+      "exampleVi": "Cái nĩa bị cong và không thể dùng được.",
+      "definition": "not straight because of being curved or folded",
+      "definitionVi": "không thẳng do bị uốn cong hoặc gấp lại"
     },
     {
       "term": "balanced",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈbælənst/",
       "ipaUs": "/ˈbælənst/",
       "example": "A balanced diet includes fruits and vegetables.",
-      "exampleTranslation": "Một chế độ ăn cân đối bao gồm trái cây và rau củ."
+      "exampleVi": "Một chế độ ăn cân đối bao gồm trái cây và rau củ.",
+      "definition": "having all parts in the right amounts or proportions",
+      "definitionVi": "có tất cả các phần với số lượng hoặc tỷ lệ hợp lý"
     },
     {
       "term": "barely",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈbeəli/",
       "ipaUs": "/ˈberli/",
       "example": "She barely passed the exam.",
-      "exampleTranslation": "Cô ấy suýt trượt kỳ thi."
+      "exampleVi": "Cô ấy suýt trượt kỳ thi.",
+      "definition": "only just, or almost not",
+      "definitionVi": "chỉ vừa mới đủ, hoặc hầu như không"
     },
     {
       "term": "characteristic",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˌkærəktəˈrɪstɪk/",
       "ipaUs": "/ˌkærəktəˈrɪstɪk/",
       "example": "Patience is a characteristic of a good teacher.",
-      "exampleTranslation": "Kiên nhẫn là một đặc điểm của một giáo viên tốt."
+      "exampleVi": "Kiên nhẫn là một đặc điểm của một giáo viên tốt.",
+      "definition": "a typical quality or feature that makes someone or something recognizable",
+      "definitionVi": "phẩm chất hoặc nét đặc trưng giúp nhận biết ai đó hoặc thứ gì đó"
     },
     {
       "term": "chief",
@@ -461,7 +561,9 @@
       "ipaUk": "/tʃiːf/",
       "ipaUs": "/tʃiːf/",
       "example": "The chief reason for his success is hard work.",
-      "exampleTranslation": "Lý do chính cho thành công của anh ấy là làm việc chăm chỉ."
+      "exampleVi": "Lý do chính cho thành công của anh ấy là làm việc chăm chỉ.",
+      "definition": "most important or main",
+      "definitionVi": "quan trọng nhất hoặc chủ yếu"
     },
     {
       "term": "beneficial",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˌbenɪˈfɪʃl/",
       "ipaUs": "/ˌbenɪˈfɪʃl/",
       "example": "Exercise is beneficial to your health.",
-      "exampleTranslation": "Tập thể dục có lợi cho sức khoẻ của bạn."
+      "exampleVi": "Tập thể dục có lợi cho sức khoẻ của bạn.",
+      "definition": "having a good or helpful effect",
+      "definitionVi": "mang lại tác động tốt hoặc có ích"
     },
     {
       "term": "closely",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈkləʊsli/",
       "ipaUs": "/ˈkloʊsli/",
       "example": "Listen closely to the instructions.",
-      "exampleTranslation": "Hãy lắng nghe kỹ hướng dẫn."
+      "exampleVi": "Hãy lắng nghe kỹ hướng dẫn.",
+      "definition": "with great attention or care",
+      "definitionVi": "với sự chú ý hoặc cẩn thận cao độ"
     },
     {
       "term": "commonly",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈkɒmənli/",
       "ipaUs": "/ˈkɑːmənli/",
       "example": "It is commonly known that exercise is good for health.",
-      "exampleTranslation": "Người ta thường biết rằng tập thể dục tốt cho sức khoẻ."
+      "exampleVi": "Người ta thường biết rằng tập thể dục tốt cho sức khoẻ.",
+      "definition": "usually or by most people",
+      "definitionVi": "thông thường hoặc bởi hầu hết mọi người"
     },
     {
       "term": "bound",
@@ -497,7 +605,9 @@
       "ipaUk": "/baʊnd/",
       "ipaUs": "/baʊnd/",
       "example": "He is bound to succeed.",
-      "exampleTranslation": "Anh ấy chắc chắn sẽ thành công."
+      "exampleVi": "Anh ấy chắc chắn sẽ thành công.",
+      "definition": "certain or extremely likely to happen",
+      "definitionVi": "chắc chắn hoặc rất có khả năng sẽ xảy ra"
     },
     {
       "term": "complicated",
@@ -506,7 +616,9 @@
       "ipaUk": "/ˈkɒmplɪkeɪtɪd/",
       "ipaUs": "/ˈkɑːmplɪkeɪtɪd/",
       "example": "The instructions were too complicated for me to follow.",
-      "exampleTranslation": "Các hướng dẫn quá phức tạp để tôi làm theo."
+      "exampleVi": "Các hướng dẫn quá phức tạp để tôi làm theo.",
+      "definition": "difficult to understand because of having many connected parts",
+      "definitionVi": "khó hiểu vì có nhiều phần liên kết với nhau"
     },
     {
       "term": "broadly",
@@ -515,7 +627,9 @@
       "ipaUk": "/ˈbrɔːdli/",
       "ipaUs": "/ˈbrɔːdli/",
       "example": "Broadly speaking, I agree with you.",
-      "exampleTranslation": "Nói chung, tôi đồng ý với bạn."
+      "exampleVi": "Nói chung, tôi đồng ý với bạn.",
+      "definition": "in a general way, without considering small details",
+      "definitionVi": "theo một cách chung chung, không xét đến các chi tiết nhỏ"
     },
     {
       "term": "consistent",
@@ -524,7 +638,9 @@
       "ipaUk": "/kənˈsɪstənt/",
       "ipaUs": "/kənˈsɪstənt/",
       "example": "He is a consistent performer in the team.",
-      "exampleTranslation": "Anh ấy là một người thể hiện nhất quán trong đội."
+      "exampleVi": "Anh ấy là một người thể hiện nhất quán trong đội.",
+      "definition": "always behaving or performing in a similar, especially good, way",
+      "definitionVi": "luôn cư xử hoặc thể hiện theo cách tương tự, đặc biệt là tốt"
     },
     {
       "term": "constantly",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈkɒnstəntli/",
       "ipaUs": "/ˈkɑːnstəntli/",
       "example": "He is constantly checking his phone.",
-      "exampleTranslation": "Anh ấy liên tục kiểm tra điện thoại."
+      "exampleVi": "Anh ấy liên tục kiểm tra điện thoại.",
+      "definition": "all the time or repeatedly",
+      "definitionVi": "suốt cả thời gian hoặc lặp đi lặp lại"
     },
     {
       "term": "decent",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈdiːsnt/",
       "ipaUs": "/ˈdiːsnt/",
       "example": "He wore a decent suit to the interview.",
-      "exampleTranslation": "Anh ấy mặc một bộ đồ tươm tất đến buổi phỏng vấn."
+      "exampleVi": "Anh ấy mặc một bộ đồ tươm tất đến buổi phỏng vấn.",
+      "definition": "of a good enough standard or quality to be polite and acceptable",
+      "definitionVi": "đạt tiêu chuẩn hoặc chất lượng đủ tốt để lịch sự và chấp nhận được"
     },
     {
       "term": "challenging",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˈtʃælɪndʒɪŋ/",
       "ipaUs": "/ˈtʃælɪndʒɪŋ/",
       "example": "The exam was very challenging.",
-      "exampleTranslation": "Bài kiểm tra rất khó."
+      "exampleVi": "Bài kiểm tra rất khó.",
+      "definition": "difficult in an interesting way that tests your ability",
+      "definitionVi": "khó khăn theo cách thú vị giúp thử thách khả năng của bạn"
     },
     {
       "term": "deeply",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈdiːpli/",
       "ipaUs": "/ˈdiːpli/",
       "example": "She was deeply moved by the story.",
-      "exampleTranslation": "Cô ấy đã vô cùng xúc động trước câu chuyện."
+      "exampleVi": "Cô ấy đã vô cùng xúc động trước câu chuyện.",
+      "definition": "very strongly or to a great degree",
+      "definitionVi": "rất mạnh mẽ hoặc ở mức độ rất lớn"
     },
     {
       "term": "deliberate",
@@ -569,7 +693,9 @@
       "ipaUk": "/dɪˈlɪbərət/",
       "ipaUs": "/dɪˈlɪbərət/",
       "example": "It was a deliberate decision to leave early.",
-      "exampleTranslation": "Đó là một quyết định cố ý để rời đi sớm."
+      "exampleVi": "Đó là một quyết định cố ý để rời đi sớm.",
+      "definition": "done on purpose, not by accident",
+      "definitionVi": "được làm có chủ đích, không phải do tình cờ"
     },
     {
       "term": "deliberately",
@@ -578,7 +704,9 @@
       "ipaUk": "/dɪˈlɪbərətli/",
       "ipaUs": "/dɪˈlɪbərətli/",
       "example": "She deliberately ignored his calls.",
-      "exampleTranslation": "Cô ấy cố ý phớt lờ các cuộc gọi của anh ta."
+      "exampleVi": "Cô ấy cố ý phớt lờ các cuộc gọi của anh ta.",
+      "definition": "on purpose, in a planned way",
+      "definitionVi": "có chủ ý, theo một cách có kế hoạch"
     },
     {
       "term": "detailed",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈdiːteɪld/",
       "ipaUs": "/ˈdiːteɪld/",
       "example": "She gave a detailed description of the event.",
-      "exampleTranslation": "Cô ấy đã đưa ra một mô tả chi tiết về sự kiện."
+      "exampleVi": "Cô ấy đã đưa ra một mô tả chi tiết về sự kiện.",
+      "definition": "giving a lot of information with many small facts",
+      "definitionVi": "cung cấp nhiều thông tin với nhiều chi tiết nhỏ"
     },
     {
       "term": "dramatic",
@@ -596,7 +726,9 @@
       "ipaUk": "/drəˈmætɪk/",
       "ipaUs": "/drəˈmætɪk/",
       "example": "There has been a dramatic increase in prices.",
-      "exampleTranslation": "Đã có sự tăng giá đột ngột và lớn lao."
+      "exampleVi": "Đã có sự tăng giá đột ngột và lớn lao.",
+      "definition": "sudden, very great, and often surprising",
+      "definitionVi": "đột ngột, rất lớn và thường gây bất ngờ"
     },
     {
       "term": "colourful",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈkʌləfl/",
       "ipaUs": "/ˈkʌlərfl/",
       "example": "The garden is very colourful in spring.",
-      "exampleTranslation": "Khu vườn rất sặc sỡ vào mùa xuân."
+      "exampleVi": "Khu vườn rất sặc sỡ vào mùa xuân.",
+      "definition": "having bright colors or a lot of different colors",
+      "definitionVi": "có màu sắc tươi sáng hoặc có nhiều màu sắc khác nhau"
     },
     {
       "term": "comparative",
@@ -614,7 +748,9 @@
       "ipaUk": "/kəmˈpærətɪv/",
       "ipaUs": "/kəmˈpærətɪv/",
       "example": "She is studying comparative literature at university.",
-      "exampleTranslation": "Cô ấy đang học văn học so sánh ở trường đại học."
+      "exampleVi": "Cô ấy đang học văn học so sánh ở trường đại học.",
+      "definition": "involving the examination of two or more things to see how they are similar or different",
+      "definitionVi": "liên quan đến việc xem xét hai hay nhiều thứ để xem chúng giống hoặc khác nhau ra sao"
     },
     {
       "term": "entirely",
@@ -623,7 +759,9 @@
       "ipaUk": "/ɪnˈtaɪəli/",
       "ipaUs": "/ɪnˈtaɪərli/",
       "example": "I am entirely satisfied with the results.",
-      "exampleTranslation": "Tôi hoàn toàn hài lòng với kết quả."
+      "exampleVi": "Tôi hoàn toàn hài lòng với kết quả.",
+      "definition": "in every way, with nothing left out",
+      "definitionVi": "về mọi mặt, không bỏ sót điều gì"
     },
     {
       "term": "considerably",
@@ -632,7 +770,9 @@
       "ipaUk": "/kənˈsɪdərəbli/",
       "ipaUs": "/kənˈsɪdərəbli/",
       "example": "The temperature dropped considerably overnight.",
-      "exampleTranslation": "Nhiệt độ giảm đáng kể qua đêm."
+      "exampleVi": "Nhiệt độ giảm đáng kể qua đêm.",
+      "definition": "by a large amount or to a significant degree",
+      "definitionVi": "với một lượng lớn hoặc ở mức độ đáng kể"
     },
     {
       "term": "consistently",
@@ -641,7 +781,9 @@
       "ipaUk": "/kənˈsɪstəntli/",
       "ipaUs": "/kənˈsɪstəntli/",
       "example": "She consistently arrives on time.",
-      "exampleTranslation": "Cô ấy luôn đến đúng giờ một cách nhất quán."
+      "exampleVi": "Cô ấy luôn đến đúng giờ một cách nhất quán.",
+      "definition": "in the same way over a period of time",
+      "definitionVi": "theo cùng một cách trong một khoảng thời gian"
     },
     {
       "term": "extraordinary",
@@ -650,7 +792,9 @@
       "ipaUk": "/ɪkˈstrɔːdnri/",
       "ipaUs": "/ɪkˈstrɔːrdəneri/",
       "example": "She has an extraordinary talent for music.",
-      "exampleTranslation": "Cô ấy có tài năng phi thường về âm nhạc."
+      "exampleVi": "Cô ấy có tài năng phi thường về âm nhạc.",
+      "definition": "very unusual, special, or surprising",
+      "definitionVi": "rất bất thường, đặc biệt hoặc gây bất ngờ"
     },
     {
       "term": "fully",
@@ -659,7 +803,9 @@
       "ipaUk": "/ˈfʊli/",
       "ipaUs": "/ˈfʊli/",
       "example": "I fully agree with your opinion.",
-      "exampleTranslation": "Tôi hoàn toàn đồng ý với ý kiến của bạn."
+      "exampleVi": "Tôi hoàn toàn đồng ý với ý kiến của bạn.",
+      "definition": "completely, or in every way possible",
+      "definitionVi": "hoàn toàn, hoặc bằng mọi cách có thể"
     },
     {
       "term": "grand",
@@ -668,7 +814,9 @@
       "ipaUk": "/ɡrænd/",
       "ipaUs": "/ɡrænd/",
       "example": "They live in a grand house by the lake.",
-      "exampleTranslation": "Họ sống trong một ngôi nhà lớn bên hồ."
+      "exampleVi": "Họ sống trong một ngôi nhà lớn bên hồ.",
+      "definition": "describes something that is large, impressive, and beautiful",
+      "definitionVi": "miêu tả thứ gì đó to lớn, ấn tượng và đẹp đẽ"
     },
     {
       "term": "dependent",
@@ -677,7 +825,9 @@
       "ipaUk": "/dɪˈpendənt/",
       "ipaUs": "/dɪˈpendənt/",
       "example": "The baby is completely dependent on its mother.",
-      "exampleTranslation": "Em bé hoàn toàn phụ thuộc vào mẹ."
+      "exampleVi": "Em bé hoàn toàn phụ thuộc vào mẹ.",
+      "definition": "needing somebody or something to help you or support you to survive",
+      "definitionVi": "cần ai đó hoặc cái gì đó giúp đỡ hoặc chu cấp để tồn tại"
     },
     {
       "term": "harmful",
@@ -686,7 +836,9 @@
       "ipaUk": "/ˈhɑːmfl/",
       "ipaUs": "/ˈhɑːrmfl/",
       "example": "Smoking is harmful to your health.",
-      "exampleTranslation": "Hút thuốc có hại cho sức khoẻ của bạn."
+      "exampleVi": "Hút thuốc có hại cho sức khoẻ của bạn.",
+      "definition": "causing hurt, damage, or injury to someone or something",
+      "definitionVi": "gây tổn thương, thiệt hại hoặc chấn thương cho ai đó hoặc cái gì"
     },
     {
       "term": "hollow",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈhɒləʊ/",
       "ipaUs": "/ˈhɑːloʊ/",
       "example": "The tree trunk was hollow.",
-      "exampleTranslation": "Thân cây bị rỗng."
+      "exampleVi": "Thân cây bị rỗng.",
+      "definition": "having an empty space or hole inside instead of being solid",
+      "definitionVi": "có khoảng trống hoặc lỗ hổng bên trong thay vì đặc ruột"
     },
     {
       "term": "increasingly",
@@ -704,7 +858,9 @@
       "ipaUk": "/ɪnˈkriːsɪŋli/",
       "ipaUs": "/ɪnˈkriːsɪŋli/",
       "example": "It is becoming increasingly difficult to find affordable housing.",
-      "exampleTranslation": "Việc tìm nhà ở giá phải chăng đang trở nên ngày càng khó khăn."
+      "exampleVi": "Việc tìm nhà ở giá phải chăng đang trở nên ngày càng khó khăn.",
+      "definition": "more and more over a period of time",
+      "definitionVi": "ngày càng nhiều hơn qua một khoảng thời gian"
     },
     {
       "term": "dominant",
@@ -713,7 +869,9 @@
       "ipaUk": "/ˈdɒmɪnənt/",
       "ipaUs": "/ˈdɑːmɪnənt/",
       "example": "The dominant theme of the novel is love.",
-      "exampleTranslation": "Chủ đề chiếm ưu thế của cuốn tiểu thuyết là tình yêu."
+      "exampleVi": "Chủ đề chiếm ưu thế của cuốn tiểu thuyết là tình yêu.",
+      "definition": "having more power, influence, or importance than others",
+      "definitionVi": "có nhiều sức mạnh, ảnh hưởng hoặc tầm quan trọng hơn những cái khác"
     },
     {
       "term": "dramatically",
@@ -722,7 +880,9 @@
       "ipaUk": "/drəˈmætɪkli/",
       "ipaUs": "/drəˈmætɪkli/",
       "example": "The situation improved dramatically.",
-      "exampleTranslation": "Tình hình đã cải thiện rõ rệt."
+      "exampleVi": "Tình hình đã cải thiện rõ rệt.",
+      "definition": "in a sudden, great, and very noticeable way",
+      "definitionVi": "theo một cách đột ngột, to lớn và rất dễ nhận thấy"
     },
     {
       "term": "intended",
@@ -731,7 +891,9 @@
       "ipaUk": "/ɪnˈtendɪd/",
       "ipaUs": "/ɪnˈtendɪd/",
       "example": "The intended outcome of the project was increased efficiency.",
-      "exampleTranslation": "Kết quả dự kiến của dự án là tăng hiệu quả."
+      "exampleVi": "Kết quả dự kiến của dự án là tăng hiệu quả.",
+      "definition": "planned or meant to be a certain way or to reach a particular result",
+      "definitionVi": "được lên kế hoạch hoặc định sẵn để theo cách nào đó hoặc đạt kết quả cụ thể"
     },
     {
       "term": "efficiently",
@@ -740,7 +902,9 @@
       "ipaUk": "/ɪˈfɪʃntli/",
       "ipaUs": "/ɪˈfɪʃntli/",
       "example": "The team worked efficiently to meet the deadline.",
-      "exampleTranslation": "Nhóm đã làm việc một cách hiệu quả để kịp hạn chót."
+      "exampleVi": "Nhóm đã làm việc một cách hiệu quả để kịp hạn chót.",
+      "definition": "in a way that works well without wasting time, energy, or money",
+      "definitionVi": "theo cách hoạt động tốt mà không lãng phí thời gian, năng lượng hay tiền bạc"
     },
     {
       "term": "largely",
@@ -749,7 +913,9 @@
       "ipaUk": "/ˈlɑːdʒli/",
       "ipaUs": "/ˈlɑːrdʒli/",
       "example": "The success was largely due to teamwork.",
-      "exampleTranslation": "Thành công phần lớn là nhờ làm việc nhóm."
+      "exampleVi": "Thành công phần lớn là nhờ làm việc nhóm.",
+      "definition": "mostly or mainly",
+      "definitionVi": "phần lớn hoặc chủ yếu"
     },
     {
       "term": "limited",
@@ -758,7 +924,9 @@
       "ipaUk": "/ˈlɪmɪtɪd/",
       "ipaUs": "/ˈlɪmɪtɪd/",
       "example": "We have a limited amount of time.",
-      "exampleTranslation": "Chúng tôi có một lượng thời gian hạn chế."
+      "exampleVi": "Chúng tôi có một lượng thời gian hạn chế.",
+      "definition": "kept within small boundaries or small in amount or number",
+      "definitionVi": "bị giữ trong giới hạn nhỏ hoặc có lượng hay số lượng ít"
     },
     {
       "term": "logical",
@@ -767,7 +935,9 @@
       "ipaUk": "/ˈlɒdʒɪkl/",
       "ipaUs": "/ˈlɑːdʒɪkl/",
       "example": "It is logical to check the facts first.",
-      "exampleTranslation": "Thật hợp lý khi kiểm tra sự thật trước."
+      "exampleVi": "Thật hợp lý khi kiểm tra sự thật trước.",
+      "definition": "making sense based on clear and sensible reasons",
+      "definitionVi": "hợp lý dựa trên những lý do rõ ràng và đúng đắn"
     },
     {
       "term": "loose",
@@ -776,7 +946,9 @@
       "ipaUk": "/luːs/",
       "ipaUs": "/luːs/",
       "example": "The screw was loose.",
-      "exampleTranslation": "Cái ốc vít bị lỏng."
+      "exampleVi": "Cái ốc vít bị lỏng.",
+      "definition": "not fixed tightly in place or not fitting closely",
+      "definitionVi": "không được gắn chặt tại chỗ hoặc không vừa khít"
     },
     {
       "term": "essentially",
@@ -785,7 +957,9 @@
       "ipaUk": "/ɪˈsenʃəli/",
       "ipaUs": "/ɪˈsenʃəli/",
       "example": "The two designs are essentially the same.",
-      "exampleTranslation": "Hai thiết kế về bản chất là giống nhau."
+      "exampleVi": "Hai thiết kế về bản chất là giống nhau.",
+      "definition": "when considering the most basic and important facts about something",
+      "definitionVi": "khi xét đến những sự thật cơ bản và quan trọng nhất về một điều gì đó"
     },
     {
       "term": "excessive",
@@ -794,7 +968,9 @@
       "ipaUk": "/ɪkˈsesɪv/",
       "ipaUs": "/ɪkˈsesɪv/",
       "example": "The noise was excessive and disturbed everyone.",
-      "exampleTranslation": "Tiếng ồn quá mức và làm phiền mọi người."
+      "exampleVi": "Tiếng ồn quá mức và làm phiền mọi người.",
+      "definition": "much more than is normal, necessary, or reasonable",
+      "definitionVi": "nhiều hơn mức bình thường, cần thiết hoặc hợp lý"
     },
     {
       "term": "exotic",
@@ -803,7 +979,9 @@
       "ipaUk": "/ɪɡˈzɒtɪk/",
       "ipaUs": "/ɪɡˈzɑːtɪk/",
       "example": "She loves exotic fruits like dragon fruit.",
-      "exampleTranslation": "Cô ấy thích các loại trái cây lạ như thanh long."
+      "exampleVi": "Cô ấy thích các loại trái cây lạ như thanh long.",
+      "definition": "unusual and interesting because it comes from a faraway country",
+      "definitionVi": "bất thường và thú vị vì đến từ một đất nước xa xôi"
     },
     {
       "term": "mixed",
@@ -812,7 +990,9 @@
       "ipaUk": "/mɪkst/",
       "ipaUs": "/mɪkst/",
       "example": "She had mixed feelings about moving to a new city.",
-      "exampleTranslation": "Cô ấy có cảm xúc lẫn lộn về việc chuyển đến một thành phố mới."
+      "exampleVi": "Cô ấy có cảm xúc lẫn lộn về việc chuyển đến một thành phố mới.",
+      "definition": "showing or having a combination of different feelings or types",
+      "definitionVi": "thể hiện hoặc mang sự kết hợp của nhiều cảm xúc hoặc thể loại khác nhau"
     },
     {
       "term": "extensive",
@@ -821,7 +1001,9 @@
       "ipaUk": "/ɪkˈstensɪv/",
       "ipaUs": "/ɪkˈstensɪv/",
       "example": "The library has an extensive collection of books.",
-      "exampleTranslation": "Thư viện có một bộ sưu tập sách rộng lớn."
+      "exampleVi": "Thư viện có một bộ sưu tập sách rộng lớn.",
+      "definition": "covering a large area or including a large amount of details",
+      "definitionVi": "bao phủ một khu vực rộng lớn hoặc chứa đựng nhiều chi tiết"
     },
     {
       "term": "extensively",
@@ -830,7 +1012,9 @@
       "ipaUk": "/ɪkˈstensɪvli/",
       "ipaUs": "/ɪkˈstensɪvli/",
       "example": "She has travelled extensively in Asia.",
-      "exampleTranslation": "Cô ấy đã đi rất nhiều nơi ở châu Á."
+      "exampleVi": "Cô ấy đã đi rất nhiều nơi ở châu Á.",
+      "definition": "in a way that covers a wide area or a great deal of something",
+      "definitionVi": "theo cách bao quát một khu vực rộng lớn hoặc rất nhiều thứ gì đó"
     },
     {
       "term": "mysterious",
@@ -839,7 +1023,9 @@
       "ipaUk": "/mɪˈstɪəriəs/",
       "ipaUs": "/mɪˈstɪriəs/",
       "example": "The old house had a mysterious atmosphere.",
-      "exampleTranslation": "Ngôi nhà cũ có bầu không khí bí ẩn."
+      "exampleVi": "Ngôi nhà cũ có bầu không khí bí ẩn.",
+      "definition": "strange and not known, understood, or explained",
+      "definitionVi": "xa lạ và không được biết đến, hiểu rõ hoặc giải thích được"
     },
     {
       "term": "fabulous",
@@ -848,7 +1034,9 @@
       "ipaUk": "/ˈfæbjələs/",
       "ipaUs": "/ˈfæbjələs/",
       "example": "We had a fabulous time at the party.",
-      "exampleTranslation": "Chúng tôi đã có một khoảng thời gian tuyệt vời tại bữa tiệc."
+      "exampleVi": "Chúng tôi đã có một khoảng thời gian tuyệt vời tại bữa tiệc.",
+      "definition": "extremely good, wonderful, or exciting",
+      "definitionVi": "cực kỳ tốt, tuyệt vời hoặc hào hứng"
     },
     {
       "term": "failed",
@@ -857,7 +1045,9 @@
       "ipaUk": "/feɪld/",
       "ipaUs": "/feɪld/",
       "example": "The failed experiment taught us a lot.",
-      "exampleTranslation": "Thí nghiệm không thành công đã dạy chúng tôi nhiều điều."
+      "exampleVi": "Thí nghiệm không thành công đã dạy chúng tôi nhiều điều.",
+      "definition": "not successful in doing what was intended",
+      "definitionVi": "không thành công trong việc làm những gì đã dự định"
     },
     {
       "term": "fake",
@@ -866,7 +1056,9 @@
       "ipaUk": "/feɪk/",
       "ipaUs": "/feɪk/",
       "example": "He was caught using a fake ID.",
-      "exampleTranslation": "Anh ta bị bắt khi sử dụng chứng minh thư giả."
+      "exampleVi": "Anh ta bị bắt khi sử dụng chứng minh thư giả.",
+      "definition": "not real or true, but made to look like the real thing to deceive",
+      "definitionVi": "không thật hoặc không đúng, mà được làm giống đồ thật để lừa dối"
     },
     {
       "term": "firmly",
@@ -875,7 +1067,9 @@
       "ipaUk": "/ˈfɜːmli/",
       "ipaUs": "/ˈfɜːrmli/",
       "example": "She held the rope firmly.",
-      "exampleTranslation": "Cô ấy nắm chặt sợi dây."
+      "exampleVi": "Cô ấy nắm chặt sợi dây.",
+      "definition": "in a strong, steady, and secure way",
+      "definitionVi": "theo một cách mạnh mẽ, vững vàng và chắc chắn"
     },
     {
       "term": "partly",
@@ -884,7 +1078,9 @@
       "ipaUk": "/ˈpɑːtli/",
       "ipaUs": "/ˈpɑːrtli/",
       "example": "The delay was partly due to bad weather.",
-      "exampleTranslation": "Sự chậm trễ một phần là do thời tiết xấu."
+      "exampleVi": "Sự chậm trễ một phần là do thời tiết xấu.",
+      "definition": "to some degree, but not completely",
+      "definitionVi": "ở một mức độ nào đó, nhưng không hoàn toàn"
     },
     {
       "term": "freely",
@@ -893,7 +1089,9 @@
       "ipaUk": "/ˈfriːli/",
       "ipaUs": "/ˈfriːli/",
       "example": "People can travel freely between the two countries.",
-      "exampleTranslation": "Người dân có thể đi lại tự do giữa hai nước."
+      "exampleVi": "Người dân có thể đi lại tự do giữa hai nước.",
+      "definition": "without being stopped, controlled, or limited by rules or obstacles",
+      "definitionVi": "mà không bị ngăn cản, kiểm soát hay giới hạn bởi quy tắc hoặc trở ngại"
     },
     {
       "term": "permanent",
@@ -902,7 +1100,9 @@
       "ipaUk": "/ˈpɜːmənənt/",
       "ipaUs": "/ˈpɜːrmənənt/",
       "example": "She is looking for a permanent job.",
-      "exampleTranslation": "Cô ấy đang tìm một công việc vĩnh viễn."
+      "exampleVi": "Cô ấy đang tìm một công việc vĩnh viễn.",
+      "definition": "lasting for a very long time or forever without changing",
+      "definitionVi": "kéo dài trong một thời gian rất dài hoặc mãi mãi mà không thay đổi"
     },
     {
       "term": "fundamentally",
@@ -911,7 +1111,9 @@
       "ipaUk": "/ˌfʌndəˈmentəli/",
       "ipaUs": "/ˌfʌndəˈmentəli/",
       "example": "The two approaches are fundamentally different.",
-      "exampleTranslation": "Hai cách tiếp cận về cơ bản là khác nhau."
+      "exampleVi": "Hai cách tiếp cận về cơ bản là khác nhau.",
+      "definition": "in a way that relates to the most basic nature of something",
+      "definitionVi": "theo cách liên quan đến bản chất cơ bản nhất của một thứ gì đó"
     },
     {
       "term": "plain",
@@ -920,7 +1122,9 @@
       "ipaUk": "/pleɪn/",
       "ipaUs": "/pleɪn/",
       "example": "She wore a plain dress to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy đơn giản đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy đơn giản đến bữa tiệc.",
+      "definition": "simple in design, with no pattern or extra decoration",
+      "definitionVi": "đơn giản trong thiết kế, không có hoa văn hay trang trí thêm"
     },
     {
       "term": "genuine",
@@ -929,7 +1133,9 @@
       "ipaUk": "/ˈdʒenjuɪn/",
       "ipaUs": "/ˈdʒenjuɪn/",
       "example": "This is a genuine leather bag.",
-      "exampleTranslation": "Đây là một chiếc túi da thật."
+      "exampleVi": "Đây là một chiếc túi da thật.",
+      "definition": "real and not made of artificial materials or copied from something else",
+      "definitionVi": "thật và không làm từ vật liệu nhân tạo hoặc sao chép từ thứ khác"
     },
     {
       "term": "greatly",
@@ -938,7 +1144,9 @@
       "ipaUk": "/ˈɡreɪtli/",
       "ipaUs": "/ˈɡreɪtli/",
       "example": "Her health has greatly improved.",
-      "exampleTranslation": "Sức khoẻ của cô ấy đã cải thiện rất nhiều."
+      "exampleVi": "Sức khoẻ của cô ấy đã cải thiện rất nhiều.",
+      "definition": "very much or to a large extent",
+      "definitionVi": "rất nhiều hoặc đến một mức độ lớn"
     },
     {
       "term": "pure",
@@ -947,7 +1155,9 @@
       "ipaUk": "/pjʊə(r)/",
       "ipaUs": "/pjʊr/",
       "example": "This bracelet is made of pure gold.",
-      "exampleTranslation": "Chiếc vòng tay này làm bằng vàng nguyên chất."
+      "exampleVi": "Chiếc vòng tay này làm bằng vàng nguyên chất.",
+      "definition": "not mixed with any other substance or material",
+      "definitionVi": "không bị pha lẫn với bất kỳ chất hoặc vật liệu nào khác"
     },
     {
       "term": "rapid",
@@ -956,7 +1166,9 @@
       "ipaUk": "/ˈræpɪd/",
       "ipaUs": "/ˈræpɪd/",
       "example": "The patient made a rapid recovery.",
-      "exampleTranslation": "Bệnh nhân đã hồi phục nhanh chóng."
+      "exampleVi": "Bệnh nhân đã hồi phục nhanh chóng.",
+      "definition": "happening or moving very fast in a short time",
+      "definitionVi": "xảy ra hoặc di chuyển rất nhanh trong một thời gian ngắn"
     },
     {
       "term": "rapidly",
@@ -965,7 +1177,9 @@
       "ipaUk": "/ˈræpɪdli/",
       "ipaUs": "/ˈræpɪdli/",
       "example": "The company expanded rapidly over the last decade.",
-      "exampleTranslation": "Công ty đã mở rộng nhanh chóng trong thập kỷ qua."
+      "exampleVi": "Công ty đã mở rộng nhanh chóng trong thập kỷ qua.",
+      "definition": "very quickly and in a short period of time",
+      "definitionVi": "rất nhanh chóng và trong một khoảng thời gian ngắn"
     },
     {
       "term": "hidden",
@@ -974,7 +1188,9 @@
       "ipaUk": "/ˈhɪdn/",
       "ipaUs": "/ˈhɪdn/",
       "example": "The treasure was hidden under the tree.",
-      "exampleTranslation": "Kho báu bị giấu dưới gốc cây."
+      "exampleVi": "Kho báu bị giấu dưới gốc cây.",
+      "definition": "placed out of sight so that people cannot easily find or notice it",
+      "definitionVi": "được đặt khuất tầm nhìn để mọi người không thể dễ dàng tìm thấy hoặc nhận ra"
     },
     {
       "term": "realistic",
@@ -983,7 +1199,9 @@
       "ipaUk": "/ˌriːəˈlɪstɪk/",
       "ipaUs": "/ˌriːəˈlɪstɪk/",
       "example": "We need a realistic plan to finish on time.",
-      "exampleTranslation": "Chúng ta cần một kế hoạch thực tế để hoàn thành đúng hạn."
+      "exampleVi": "Chúng ta cần một kế hoạch thực tế để hoàn thành đúng hạn.",
+      "definition": "sensible and accepting what is actually possible in a situation",
+      "definitionVi": "sáng suốt và chấp nhận những gì thực sự có thể xảy ra trong một tình huống"
     },
     {
       "term": "reasonable",
@@ -992,7 +1210,9 @@
       "ipaUk": "/ˈriːznəbl/",
       "ipaUs": "/ˈriːznəbl/",
       "example": "It's reasonable to expect some delays.",
-      "exampleTranslation": "Thật hợp lý khi mong đợi một số sự chậm trễ."
+      "exampleVi": "Thật hợp lý khi mong đợi một số sự chậm trễ.",
+      "definition": "fair, practical, and showing good common sense",
+      "definitionVi": "công bằng, thực tế và thể hiện nhận thức đúng đắn"
     },
     {
       "term": "relatively",
@@ -1001,7 +1221,9 @@
       "ipaUk": "/ˈrelətɪvli/",
       "ipaUs": "/ˈrelətɪvli/",
       "example": "The test was relatively easy.",
-      "exampleTranslation": "Bài kiểm tra tương đối dễ."
+      "exampleVi": "Bài kiểm tra tương đối dễ.",
+      "definition": "quite, when compared to other similar people or things",
+      "definitionVi": "khá là, khi so sánh với những người hoặc vật tương tự khác"
     },
     {
       "term": "incorrect",
@@ -1010,7 +1232,9 @@
       "ipaUk": "/ˌɪnkəˈrekt/",
       "ipaUs": "/ˌɪnkəˈrekt/",
       "example": "Your answer is incorrect; please try again.",
-      "exampleTranslation": "Câu trả lời của bạn không đúng; vui lòng thử lại."
+      "exampleVi": "Câu trả lời của bạn không đúng; vui lòng thử lại.",
+      "definition": "not right or containing errors",
+      "definitionVi": "không đúng hoặc chứa các lỗi sai"
     },
     {
       "term": "inevitably",
@@ -1019,7 +1243,9 @@
       "ipaUk": "/ɪnˈevɪtəbli/",
       "ipaUs": "/ɪnˈevɪtəbli/",
       "example": "Mistakes inevitably happen when you learn something new.",
-      "exampleTranslation": "Sai lầm không thể tránh khỏi xảy ra khi bạn học điều gì đó mới."
+      "exampleVi": "Sai lầm không thể tránh khỏi xảy ra khi bạn học điều gì đó mới.",
+      "definition": "in a way that is certain to happen and impossible to prevent",
+      "definitionVi": "theo cách chắc chắn sẽ xảy ra và không thể ngăn ngừa"
     },
     {
       "term": "severe",
@@ -1028,7 +1254,9 @@
       "ipaUk": "/sɪˈvɪə(r)/",
       "ipaUs": "/sɪˈvɪr/",
       "example": "The storm caused severe damage to the town.",
-      "exampleTranslation": "Cơn bão gây thiệt hại nghiêm trọng cho thị trấn."
+      "exampleVi": "Cơn bão gây thiệt hại nghiêm trọng cho thị trấn.",
+      "definition": "very bad, serious, or extreme",
+      "definitionVi": "rất tồi tệ, nghiêm trọng hoặc dữ dội"
     },
     {
       "term": "significantly",
@@ -1037,7 +1265,9 @@
       "ipaUk": "/sɪɡˈnɪfɪkəntli/",
       "ipaUs": "/sɪɡˈnɪfɪkəntli/",
       "example": "The temperature dropped significantly overnight.",
-      "exampleTranslation": "Nhiệt độ đã giảm đáng kể qua đêm."
+      "exampleVi": "Nhiệt độ đã giảm đáng kể qua đêm.",
+      "definition": "in a way that is large or important enough to be easily noticed",
+      "definitionVi": "ở mức độ đủ lớn hoặc quan trọng để dễ nhận thấy"
     },
     {
       "term": "slight",
@@ -1046,7 +1276,9 @@
       "ipaUk": "/slaɪt/",
       "ipaUs": "/slaɪt/",
       "example": "There is a slight chance of rain today.",
-      "exampleTranslation": "Hôm nay khả năng có mưa là rất nhỏ."
+      "exampleVi": "Hôm nay khả năng có mưa là rất nhỏ.",
+      "definition": "small in amount or degree",
+      "definitionVi": "nhỏ về số lượng hoặc mức độ"
     },
     {
       "term": "steady",
@@ -1055,7 +1287,9 @@
       "ipaUk": "/ˈstedi/",
       "ipaUs": "/ˈstedi/",
       "example": "The ladder is not steady; be careful.",
-      "exampleTranslation": "Cái thang không vững; hãy cẩn thận."
+      "exampleVi": "Cái thang không vững; hãy cẩn thận.",
+      "definition": "firmly fixed and not likely to move, shake, or fall",
+      "definitionVi": "được cố định chắc chắn và khó bị dịch chuyển, lung lay hay đổ"
     },
     {
       "term": "sticky",
@@ -1064,7 +1298,9 @@
       "ipaUk": "/ˈstɪki/",
       "ipaUs": "/ˈstɪki/",
       "example": "The tape is very sticky.",
-      "exampleTranslation": "Băng dính rất dính."
+      "exampleVi": "Băng dính rất dính.",
+      "definition": "made of or covered with a substance that easily attaches to other things",
+      "definitionVi": "làm từ hoặc phủ chất dễ bám dính vào các vật khác"
     },
     {
       "term": "stiff",
@@ -1073,7 +1309,9 @@
       "ipaUk": "/stɪf/",
       "ipaUs": "/stɪf/",
       "example": "My neck feels stiff after sleeping badly.",
-      "exampleTranslation": "Cổ tôi cảm thấy cứng sau khi ngủ không ngon."
+      "exampleVi": "Cổ tôi cảm thấy cứng sau khi ngủ không ngon.",
+      "definition": "feeling pain or difficulty when moving a part of your body",
+      "definitionVi": "cảm thấy đau hoặc khó cử động một bộ phận trên cơ thể"
     },
     {
       "term": "strict",
@@ -1082,7 +1320,9 @@
       "ipaUk": "/strɪkt/",
       "ipaUs": "/strɪkt/",
       "example": "The school has strict rules about uniforms.",
-      "exampleTranslation": "Trường có những quy định nghiêm ngặt về đồng phục."
+      "exampleVi": "Trường có những quy định nghiêm ngặt về đồng phục.",
+      "definition": "demanding that people obey rules completely",
+      "definitionVi": "đòi hỏi mọi người phải tuân thủ quy tắc một cách tuyệt đối"
     },
     {
       "term": "magnificent",
@@ -1091,7 +1331,9 @@
       "ipaUk": "/mæɡˈnɪfɪsnt/",
       "ipaUs": "/mæɡˈnɪfɪsnt/",
       "example": "The view from the mountain was magnificent.",
-      "exampleTranslation": "Quang cảnh từ ngọn núi thật tráng lệ."
+      "exampleVi": "Quang cảnh từ ngọn núi thật tráng lệ.",
+      "definition": "extremely beautiful, large, or impressive",
+      "definitionVi": "cực kỳ đẹp đẽ, to lớn hoặc ấn tượng"
     },
     {
       "term": "tough",
@@ -1100,7 +1342,9 @@
       "ipaUk": "/tʌf/",
       "ipaUs": "/tʌf/",
       "example": "It was a tough decision to make.",
-      "exampleTranslation": "Đó là một quyết định khó khăn để đưa ra."
+      "exampleVi": "Đó là một quyết định khó khăn để đưa ra.",
+      "definition": "difficult to do, deal with, or decide",
+      "definitionVi": "khó làm, khó giải quyết hoặc khó đưa ra quyết định"
     },
     {
       "term": "truly",
@@ -1109,7 +1353,9 @@
       "ipaUk": "/ˈtruːli/",
       "ipaUs": "/ˈtruːli/",
       "example": "I truly believe you can do it.",
-      "exampleTranslation": "Tôi thực sự tin rằng bạn có thể làm được."
+      "exampleVi": "Tôi thực sự tin rằng bạn có thể làm được.",
+      "definition": "sincerely and honestly, without doubt",
+      "definitionVi": "một cách chân thành và thật lòng, không hề nghi ngờ"
     },
     {
       "term": "ultimately",
@@ -1118,7 +1364,9 @@
       "ipaUk": "/ˈʌltɪmətli/",
       "ipaUs": "/ˈʌltɪmətli/",
       "example": "Ultimately, the decision is yours.",
-      "exampleTranslation": "Cuối cùng, quyết định là của bạn."
+      "exampleVi": "Cuối cùng, quyết định là của bạn.",
+      "definition": "at the end of a process or after considering everything",
+      "definitionVi": "ở cuối một quá trình hoặc sau khi đã cân nhắc mọi điều"
     },
     {
       "term": "unexpected",
@@ -1127,7 +1375,9 @@
       "ipaUk": "/ˌʌnɪkˈspektɪd/",
       "ipaUs": "/ˌʌnɪkˈspektɪd/",
       "example": "The unexpected rain ruined our picnic.",
-      "exampleTranslation": "Cơn mưa bất ngờ đã làm hỏng buổi dã ngoại của chúng tôi."
+      "exampleVi": "Cơn mưa bất ngờ đã làm hỏng buổi dã ngoại của chúng tôi.",
+      "definition": "happening without being anticipated or thought likely to occur",
+      "definitionVi": "xảy ra mà không được dự đoán trước hoặc không nghĩ là sẽ xảy đến"
     },
     {
       "term": "unknown",
@@ -1136,7 +1386,9 @@
       "ipaUk": "/ˌʌnˈnəʊn/",
       "ipaUs": "/ˌʌnˈnoʊn/",
       "example": "The cause of the accident remains unknown.",
-      "exampleTranslation": "Nguyên nhân của vụ tai nạn vẫn chưa được biết rõ."
+      "exampleVi": "Nguyên nhân của vụ tai nạn vẫn chưa được biết rõ.",
+      "definition": "not known, familiar, or identified",
+      "definitionVi": "không được biết đến, quen thuộc hoặc chưa được xác định"
     },
     {
       "term": "vital",
@@ -1145,7 +1397,9 @@
       "ipaUk": "/ˈvaɪtl/",
       "ipaUs": "/ˈvaɪtl/",
       "example": "Water is vital for all living things.",
-      "exampleTranslation": "Nước rất cần thiết cho mọi sinh vật sống."
+      "exampleVi": "Nước rất cần thiết cho mọi sinh vật sống.",
+      "definition": "extremely important and necessary for something to succeed or exist",
+      "definitionVi": "cực kỳ quan trọng và cần thiết để cái gì đó thành công hoặc tồn tại"
     },
     {
       "term": "widely",
@@ -1154,7 +1408,9 @@
       "ipaUk": "/ˈwaɪdli/",
       "ipaUs": "/ˈwaɪdli/",
       "example": "The news spread widely.",
-      "exampleTranslation": "Tin tức lan truyền rộng rãi."
+      "exampleVi": "Tin tức lan truyền rộng rãi.",
+      "definition": "by a large number of people or across a large area",
+      "definitionVi": "bởi một số lượng lớn người hoặc trên một phạm vi rộng"
     },
     {
       "term": "outstanding",
@@ -1163,7 +1419,9 @@
       "ipaUk": "/aʊtˈstændɪŋ/",
       "ipaUs": "/aʊtˈstændɪŋ/",
       "example": "She gave an outstanding performance in the play.",
-      "exampleTranslation": "Cô ấy đã có một màn trình diễn nổi bật trong vở kịch."
+      "exampleVi": "Cô ấy đã có một màn trình diễn nổi bật trong vở kịch.",
+      "definition": "much better than what is usual; excellent",
+      "definitionVi": "tốt hơn nhiều so với mức bình thường; xuất sắc"
     },
     {
       "term": "permanently",
@@ -1172,7 +1430,9 @@
       "ipaUk": "/ˈpɜːmənəntli/",
       "ipaUs": "/ˈpɜːrmənəntli/",
       "example": "The door was permanently locked.",
-      "exampleTranslation": "Cánh cửa đã bị khoá vĩnh viễn."
+      "exampleVi": "Cánh cửa đã bị khoá vĩnh viễn.",
+      "definition": "in a way that lasts forever or will not change",
+      "definitionVi": "theo cách kéo dài mãi mãi hoặc sẽ không thay đổi"
     },
     {
       "term": "potentially",
@@ -1181,7 +1441,9 @@
       "ipaUk": "/pəˈtenʃəli/",
       "ipaUs": "/pəˈtenʃəli/",
       "example": "This new drug could potentially cure the disease.",
-      "exampleTranslation": "Loại thuốc mới này có tiềm năng chữa khỏi bệnh."
+      "exampleVi": "Loại thuốc mới này có tiềm năng chữa khỏi bệnh.",
+      "definition": "in a way that is possible or could develop into reality",
+      "definitionVi": "theo cách có khả năng xảy ra hoặc có thể trở thành hiện thực"
     },
     {
       "term": "precious",
@@ -1190,7 +1452,9 @@
       "ipaUk": "/ˈpreʃəs/",
       "ipaUs": "/ˈpreʃəs/",
       "example": "Diamonds are precious stones.",
-      "exampleTranslation": "Kim cương là loại đá quý."
+      "exampleVi": "Kim cương là loại đá quý.",
+      "definition": "rare and having great monetary, personal, or emotional value",
+      "definitionVi": "hiếm và có giá trị lớn về tiền bạc, cá nhân hoặc tình cảm"
     },
     {
       "term": "precisely",
@@ -1199,7 +1463,9 @@
       "ipaUk": "/prɪˈsaɪsli/",
       "ipaUs": "/prɪˈsaɪsli/",
       "example": "The clock shows precisely 3 o'clock.",
-      "exampleTranslation": "Đồng hồ chỉ chính xác 3 giờ."
+      "exampleVi": "Đồng hồ chỉ chính xác 3 giờ.",
+      "definition": "clearly and correctly, without any error",
+      "definitionVi": "rõ ràng và đúng đắn, không có bất kỳ sai sót nào"
     },
     {
       "term": "predictable",
@@ -1208,7 +1474,9 @@
       "ipaUk": "/prɪˈdɪktəbl/",
       "ipaUs": "/prɪˈdɪktəbl/",
       "example": "The ending of the film was very predictable.",
-      "exampleTranslation": "Cái kết của bộ phim rất dễ đoán."
+      "exampleVi": "Cái kết của bộ phim rất dễ đoán.",
+      "definition": "able to be foreseen or guessed beforehand easily",
+      "definitionVi": "có thể thấy trước hoặc đoán biết trước một cách dễ dàng"
     },
     {
       "term": "primarily",
@@ -1217,7 +1485,9 @@
       "ipaUk": "/praɪˈmerəli/",
       "ipaUs": "/praɪˈmerəli/",
       "example": "The course is primarily for beginners.",
-      "exampleTranslation": "Khoá học chủ yếu dành cho người mới bắt đầu."
+      "exampleVi": "Khoá học chủ yếu dành cho người mới bắt đầu.",
+      "definition": "mainly or for the most part",
+      "definitionVi": "chủ yếu hoặc phần lớn"
     },
     {
       "term": "probable",
@@ -1226,7 +1496,9 @@
       "ipaUk": "/ˈprɒbəbl/",
       "ipaUs": "/ˈprɑːbəbl/",
       "example": "It is probable that they will arrive late.",
-      "exampleTranslation": "Có khả năng họ sẽ đến muộn."
+      "exampleVi": "Có khả năng họ sẽ đến muộn.",
+      "definition": "likely to happen or to be true",
+      "definitionVi": "có khả năng xảy ra hoặc có khả năng là thật"
     },
     {
       "term": "promising",
@@ -1235,7 +1507,9 @@
       "ipaUk": "/ˈprɒmɪsɪŋ/",
       "ipaUs": "/ˈprɑːmɪsɪŋ/",
       "example": "She is a promising young musician with a bright future.",
-      "exampleTranslation": "Cô ấy là một nhạc sĩ trẻ đầy hứa hẹn với tương lai tươi sáng."
+      "exampleVi": "Cô ấy là một nhạc sĩ trẻ đầy hứa hẹn với tương lai tươi sáng.",
+      "definition": "showing signs of future success or good results",
+      "definitionVi": "thể hiện những dấu hiệu của thành công hoặc kết quả tốt trong tương lai"
     },
     {
       "term": "purely",
@@ -1244,7 +1518,9 @@
       "ipaUk": "/ˈpjʊəli/",
       "ipaUs": "/ˈpjʊrli/",
       "example": "Her decision was based purely on logic, not emotion.",
-      "exampleTranslation": "Quyết định của cô ấy hoàn toàn dựa trên logic, không phải cảm xúc."
+      "exampleVi": "Quyết định của cô ấy hoàn toàn dựa trên logic, không phải cảm xúc.",
+      "definition": "completely and only, without anything else involved",
+      "definitionVi": "hoàn toàn và chỉ duy nhất, không liên quan đến điều gì khác"
     },
     {
       "term": "reasonably",
@@ -1253,7 +1529,9 @@
       "ipaUk": "/ˈriːznəbli/",
       "ipaUs": "/ˈriːznəbli/",
       "example": "The prices are reasonably low.",
-      "exampleTranslation": "Giá cả tương đối thấp."
+      "exampleVi": "Giá cả tương đối thấp.",
+      "definition": "to a satisfactory, acceptable, or moderate degree",
+      "definitionVi": "ở một mức độ thỏa đáng, chấp nhận được hoặc vừa phải"
     },
     {
       "term": "remarkable",
@@ -1262,7 +1540,9 @@
       "ipaUk": "/rɪˈmɑːkəbl/",
       "ipaUs": "/rɪˈmɑːrkəbl/",
       "example": "It is remarkable that she recovered so quickly.",
-      "exampleTranslation": "Thật đáng chú ý là cô ấy đã hồi phục nhanh như vậy."
+      "exampleVi": "Thật đáng chú ý là cô ấy đã hồi phục nhanh như vậy.",
+      "definition": "unusual or special in a way that makes people notice and admire it",
+      "definitionVi": "bất thường hoặc đặc biệt theo cách khiến mọi người chú ý và ngưỡng mộ"
     },
     {
       "term": "remarkably",
@@ -1271,7 +1551,9 @@
       "ipaUk": "/rɪˈmɑːkəbli/",
       "ipaUs": "/rɪˈmɑːrkəbli/",
       "example": "The team played remarkably well despite the pressure.",
-      "exampleTranslation": "Đội đã chơi một cách đáng chú ý dù có áp lực."
+      "exampleVi": "Đội đã chơi một cách đáng chú ý dù có áp lực.",
+      "definition": "in a way that is unusual, surprising, or worthy of attention",
+      "definitionVi": "theo cách khác thường, bất ngờ hoặc đáng được chú ý"
     },
     {
       "term": "risky",
@@ -1280,7 +1562,9 @@
       "ipaUk": "/ˈrɪski/",
       "ipaUs": "/ˈrɪski/",
       "example": "Investing in stocks can be risky.",
-      "exampleTranslation": "Đầu tư vào cổ phiếu có thể nguy hiểm."
+      "exampleVi": "Đầu tư vào cổ phiếu có thể nguy hiểm.",
+      "definition": "involving the possibility of danger, failure, or loss",
+      "definitionVi": "có liên quan đến khả năng xảy ra nguy hiểm, thất bại hoặc mất mát"
     },
     {
       "term": "severely",
@@ -1289,7 +1573,9 @@
       "ipaUk": "/sɪˈvɪəli/",
       "ipaUs": "/sɪˈvɪrli/",
       "example": "He was severely injured in the accident.",
-      "exampleTranslation": "Anh ấy bị thương nặng trong vụ tai nạn."
+      "exampleVi": "Anh ấy bị thương nặng trong vụ tai nạn.",
+      "definition": "very badly or to a very great degree",
+      "definitionVi": "rất nặng nề hoặc ở một mức độ rất lớn"
     },
     {
       "term": "somehow",
@@ -1298,7 +1584,9 @@
       "ipaUk": "/ˈsʌmhaʊ/",
       "ipaUs": "/ˈsʌmhaʊ/",
       "example": "Somehow, we managed to finish on time.",
-      "exampleTranslation": "Bằng cách nào đó, chúng tôi đã hoàn thành đúng hạn."
+      "exampleVi": "Bằng cách nào đó, chúng tôi đã hoàn thành đúng hạn.",
+      "definition": "in a way that is not known or explained",
+      "definitionVi": "theo một cách không rõ ràng hoặc không giải thích được"
     },
     {
       "term": "sophisticated",
@@ -1307,7 +1595,9 @@
       "ipaUk": "/səˈfɪstɪkeɪtɪd/",
       "ipaUs": "/səˈfɪstɪkeɪtɪd/",
       "example": "The software uses a sophisticated algorithm to analyse data.",
-      "exampleTranslation": "Phần mềm sử dụng một thuật toán phức tạp để phân tích dữ liệu."
+      "exampleVi": "Phần mềm sử dụng một thuật toán phức tạp để phân tích dữ liệu.",
+      "definition": "cleverly designed and complex in structure or operation",
+      "definitionVi": "được thiết kế khéo léo và phức tạp về cấu trúc hoặc cách vận hành"
     },
     {
       "term": "spare",
@@ -1316,7 +1606,9 @@
       "ipaUk": "/speə(r)/",
       "ipaUs": "/sper/",
       "example": "We have a spare room for guests.",
-      "exampleTranslation": "Chúng tôi có một phòng dư cho khách."
+      "exampleVi": "Chúng tôi có một phòng dư cho khách.",
+      "definition": "kept in addition to what is normally used, for emergency or extra use",
+      "definitionVi": "được giữ thêm bên cạnh những gì thường dùng, cho trường hợp khẩn cấp"
     },
     {
       "term": "spectacular",
@@ -1325,7 +1617,9 @@
       "ipaUk": "/spekˈtækjələ(r)/",
       "ipaUs": "/spekˈtækjələr/",
       "example": "The view from the mountain top was spectacular.",
-      "exampleTranslation": "Quang cảnh từ đỉnh núi thật ngoạn mục."
+      "exampleVi": "Quang cảnh từ đỉnh núi thật ngoạn mục.",
+      "definition": "very exciting, beautiful, and impressive to see",
+      "definitionVi": "rất lôi cuốn, đẹp đẽ và ấn tượng khi nhìn ngắm"
     },
     {
       "term": "steadily",
@@ -1334,7 +1628,9 @@
       "ipaUk": "/ˈstedəli/",
       "ipaUs": "/ˈstedəli/",
       "example": "Her English is improving steadily.",
-      "exampleTranslation": "Tiếng Anh của cô ấy đang tiến bộ đều đặn."
+      "exampleVi": "Tiếng Anh của cô ấy đang tiến bộ đều đặn.",
+      "definition": "happening gradually and at a continuous, regular rate",
+      "definitionVi": "diễn ra dần dần và ở một tốc độ liên tục, đều đặn"
     },
     {
       "term": "strictly",
@@ -1343,7 +1639,9 @@
       "ipaUk": "/ˈstrɪktli/",
       "ipaUs": "/ˈstrɪktli/",
       "example": "The rules must be strictly followed.",
-      "exampleTranslation": "Các quy tắc phải được tuân thủ một cách nghiêm ngặt."
+      "exampleVi": "Các quy tắc phải được tuân thủ một cách nghiêm ngặt.",
+      "definition": "in a way that must be followed completely and without exception",
+      "definitionVi": "theo cách phải được tuân theo hoàn toàn và không có ngoại lệ"
     },
     {
       "term": "stunning",
@@ -1352,7 +1650,9 @@
       "ipaUk": "/ˈstʌnɪŋ/",
       "ipaUs": "/ˈstʌnɪŋ/",
       "example": "She wore a stunning dress to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy tuyệt đẹp đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy tuyệt đẹp đến bữa tiệc.",
+      "definition": "extremely attractive or beautiful",
+      "definitionVi": "cực kỳ thu hút hoặc xinh đẹp"
     },
     {
       "term": "sufficiently",
@@ -1361,7 +1661,9 @@
       "ipaUk": "/səˈfɪʃntli/",
       "ipaUs": "/səˈfɪʃntli/",
       "example": "The room was sufficiently warm.",
-      "exampleTranslation": "Căn phòng đủ ấm."
+      "exampleVi": "Căn phòng đủ ấm.",
+      "definition": "to an amount or degree that is enough for a particular purpose",
+      "definitionVi": "đến một mức lượng hoặc cấp độ vừa đủ cho mục đích cụ thể"
     },
     {
       "term": "super",
@@ -1370,7 +1672,9 @@
       "ipaUk": "/ˈsuːpə(r)/",
       "ipaUs": "/ˈsuːpər/",
       "example": "That's a super idea!",
-      "exampleTranslation": "Đó là một ý tưởng tuyệt vời!"
+      "exampleVi": "Đó là một ý tưởng tuyệt vời!",
+      "definition": "extremely good, pleasant, or enjoyable",
+      "definitionVi": "cực kỳ tốt, dễ chịu hoặc thú vị"
     },
     {
       "term": "terribly",
@@ -1379,7 +1683,9 @@
       "ipaUk": "/ˈterəbli/",
       "ipaUs": "/ˈterəbli/",
       "example": "I'm terribly sorry for being late.",
-      "exampleTranslation": "Tôi rất xin lỗi vì đã đến muộn."
+      "exampleVi": "Tôi rất xin lỗi vì đã đến muộn.",
+      "definition": "very much or to an extreme degree",
+      "definitionVi": "rất nhiều hoặc ở một mức độ vô cùng lớn"
     },
     {
       "term": "thorough",
@@ -1388,7 +1694,9 @@
       "ipaUk": "/ˈθʌrə/",
       "ipaUs": "/ˈθɜːroʊ/",
       "example": "She did a thorough check of the document.",
-      "exampleTranslation": "Cô ấy đã kiểm tra kỹ lưỡng tài liệu."
+      "exampleVi": "Cô ấy đã kiểm tra kỹ lưỡng tài liệu.",
+      "definition": "doing something completely and with great care for every detail",
+      "definitionVi": "làm điều gì đó một cách toàn diện và cẩn thận đến từng chi tiết"
     },
     {
       "term": "thoroughly",
@@ -1397,7 +1705,9 @@
       "ipaUk": "/ˈθʌrəli/",
       "ipaUs": "/ˈθɜːrəli/",
       "example": "He cleaned the room thoroughly.",
-      "exampleTranslation": "Anh ấy đã dọn phòng một cách kỹ lưỡng."
+      "exampleVi": "Anh ấy đã dọn phòng một cách kỹ lưỡng.",
+      "definition": "in a very complete and careful way, paying attention to all details",
+      "definitionVi": "theo một cách rất cẩn thận và toàn diện, chú ý đến mọi chi tiết"
     },
     {
       "term": "universal",
@@ -1406,7 +1716,9 @@
       "ipaUk": "/ˌjuːnɪˈvɜːsl/",
       "ipaUs": "/ˌjuːnɪˈvɜːrsl/",
       "example": "Music is often considered a universal language.",
-      "exampleTranslation": "Âm nhạc thường được coi là một ngôn ngữ phổ quát."
+      "exampleVi": "Âm nhạc thường được coi là một ngôn ngữ phổ quát.",
+      "definition": "connected with or true for all people, things, or places in the world",
+      "definitionVi": "liên quan hoặc đúng với mọi người, mọi vật hoặc mọi nơi trên thế giới"
     },
     {
       "term": "urgent",
@@ -1415,7 +1727,9 @@
       "ipaUk": "/ˈɜːdʒənt/",
       "ipaUs": "/ˈɜːrdʒənt/",
       "example": "The patient needs urgent medical attention.",
-      "exampleTranslation": "Bệnh nhân cần được chăm sóc y tế khẩn cấp."
+      "exampleVi": "Bệnh nhân cần được chăm sóc y tế khẩn cấp.",
+      "definition": "needing immediate attention or action",
+      "definitionVi": "cần sự chú ý hoặc hành động ngay lập tức"
     },
     {
       "term": "useless",
@@ -1424,7 +1738,9 @@
       "ipaUk": "/ˈjuːsləs/",
       "ipaUs": "/ˈjuːsləs/",
       "example": "The broken phone is useless.",
-      "exampleTranslation": "Chiếc điện thoại hỏng thì vô dụng."
+      "exampleVi": "Chiếc điện thoại hỏng thì vô dụng.",
+      "definition": "not able to produce any useful result or help in any way",
+      "definitionVi": "không thể đem lại kết quả hữu ích nào hoặc không giúp ích được gì"
     },
     {
       "term": "weird",
@@ -1433,7 +1749,9 @@
       "ipaUk": "/wɪəd/",
       "ipaUs": "/wɪrd/",
       "example": "That's a weird noise coming from the engine.",
-      "exampleTranslation": "Đó là một tiếng ồn kỳ lạ phát ra từ động cơ."
+      "exampleVi": "Đó là một tiếng ồn kỳ lạ phát ra từ động cơ.",
+      "definition": "very strange and unusual, difficult to explain",
+      "definitionVi": "rất kỳ lạ và khác thường, khó giải thích"
     }
   ]
 }

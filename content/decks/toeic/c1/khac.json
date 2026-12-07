@@ -11,7 +11,9 @@
       "ipaUk": "/ˌɔːlˈbiːɪt/",
       "ipaUs": "/ˌɔːlˈbiːɪt/",
       "example": "He was making progress, albeit slowly.",
-      "exampleTranslation": "Anh ấy đang tiến bộ, mặc dù chậm."
+      "exampleVi": "Anh ấy đang tiến bộ, mặc dù chậm.",
+      "definition": "used to introduce a comment that makes a statement less strong; although",
+      "definitionVi": "dùng để mở đầu một nhận định làm giảm bớt mức độ; mặc dù"
     },
     {
       "term": "amid",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈmɪd/",
       "ipaUs": "/əˈmɪd/",
       "example": "Amid the chaos, she remained calm.",
-      "exampleTranslation": "Giữa sự hỗn loạn, cô ấy vẫn bình tĩnh."
+      "exampleVi": "Giữa sự hỗn loạn, cô ấy vẫn bình tĩnh.",
+      "definition": "in the middle of or surrounded by other things or events",
+      "definitionVi": "ở giữa hoặc được bao quanh bởi những thứ hay sự việc khác"
     },
     {
       "term": "beneath",
@@ -29,7 +33,9 @@
       "ipaUk": "/bɪˈniːθ/",
       "ipaUs": "/bɪˈniːθ/",
       "example": "The treasure was buried beneath the old tree.",
-      "exampleTranslation": "Kho báu được chôn dưới gốc cây cổ thụ."
+      "exampleVi": "Kho báu được chôn dưới gốc cây cổ thụ.",
+      "definition": "in or to a lower position than something, directly under it",
+      "definitionVi": "ở vị trí thấp hơn thứ gì đó, ngay bên dưới nó"
     },
     {
       "term": "versus",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈvɜːsəs/",
       "ipaUs": "/ˈvɜːrsəs/",
       "example": "The final match is Brazil versus Argentina.",
-      "exampleTranslation": "Trận chung kết là Brazil đấu với Argentina."
+      "exampleVi": "Trận chung kết là Brazil đấu với Argentina.",
+      "definition": "used to show two teams, people, or ideas opposing each other",
+      "definitionVi": "dùng để chỉ hai đội, người hoặc quan điểm đối đầu nhau"
     },
     {
       "term": "whilst",
@@ -47,7 +55,9 @@
       "ipaUk": "/waɪlst/",
       "ipaUs": "/waɪlst/",
       "example": "She read a book whilst waiting for the train.",
-      "exampleTranslation": "Cô ấy đọc sách trong khi chờ tàu."
+      "exampleVi": "Cô ấy đọc sách trong khi chờ tàu.",
+      "definition": "during the time that something else is happening",
+      "definitionVi": "trong khoảng thời gian mà một điều khác đang diễn ra"
     }
   ]
 }

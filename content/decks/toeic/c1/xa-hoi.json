@@ -11,7 +11,9 @@
       "ipaUk": "/kənˈsent/",
       "ipaUs": "/kənˈsent/",
       "example": "You must obtain consent from the parents before the trip.",
-      "exampleTranslation": "Bạn phải có được sự đồng ý của phụ huynh trước chuyến đi."
+      "exampleVi": "Bạn phải có được sự đồng ý của phụ huynh trước chuyến đi.",
+      "definition": "official permission or agreement to let something happen",
+      "definitionVi": "sự cho phép hoặc đồng ý chính thức để điều gì đó diễn ra"
     },
     {
       "term": "regime",
@@ -20,7 +22,9 @@
       "ipaUk": "/reɪˈʒiːm/",
       "ipaUs": "/reɪˈʒiːm/",
       "example": "The old regime was overthrown by the revolution.",
-      "exampleTranslation": "Chế độ cũ đã bị lật đổ bởi cuộc cách mạng."
+      "exampleVi": "Chế độ cũ đã bị lật đổ bởi cuộc cách mạng.",
+      "definition": "a particular system or method of government, especially an unfair or strict one",
+      "definitionVi": "hệ thống hoặc phương thức cai trị của chính phủ, đặc biệt là chế độ bất công hoặc nghiêm khắc"
     },
     {
       "term": "abolish",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈbɒlɪʃ/",
       "ipaUs": "/əˈbɑːlɪʃ/",
       "example": "The government decided to abolish the old law.",
-      "exampleTranslation": "Chính phủ quyết định bãi bỏ luật cũ."
+      "exampleVi": "Chính phủ quyết định bãi bỏ luật cũ.",
+      "definition": "to officially end a law, rule, or system",
+      "definitionVi": "chính thức bãi bỏ hoặc chấm dứt một điều luật, quy định hay hệ thống"
     },
     {
       "term": "amend",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈmend/",
       "ipaUs": "/əˈmend/",
       "example": "The contract was amended to include new terms.",
-      "exampleTranslation": "Hợp đồng đã được sửa đổi để bao gồm các điều khoản mới."
+      "exampleVi": "Hợp đồng đã được sửa đổi để bao gồm các điều khoản mới.",
+      "definition": "to make small changes to a text or a law to improve it",
+      "definitionVi": "chỉnh sửa đôi chút một văn bản hoặc điều luật để làm nó tốt hơn"
     },
     {
       "term": "enforce",
@@ -47,7 +55,9 @@
       "ipaUk": "/ɪnˈfɔːs/",
       "ipaUs": "/ɪnˈfɔːrs/",
       "example": "The police must enforce the law fairly.",
-      "exampleTranslation": "Cảnh sát phải thi hành luật một cách công bằng."
+      "exampleVi": "Cảnh sát phải thi hành luật một cách công bằng.",
+      "definition": "to make people obey a rule or law",
+      "definitionVi": "bắt buộc mọi người phải tuân theo một quy định hoặc đạo luật"
     },
     {
       "term": "cooperate",
@@ -56,7 +66,9 @@
       "ipaUk": "/kəʊˈɒpəreɪt/",
       "ipaUs": "/koʊˈɑːpəreɪt/",
       "example": "The two companies decided to cooperate on the project.",
-      "exampleTranslation": "Hai công ty đã quyết định hợp tác trong dự án."
+      "exampleVi": "Hai công ty đã quyết định hợp tác trong dự án.",
+      "definition": "to work together with someone else to achieve something",
+      "definitionVi": "làm việc cùng người khác để đạt được mục tiêu chung"
     },
     {
       "term": "initiate",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɪˈnɪʃieɪt/",
       "ipaUs": "/ɪˈnɪʃieɪt/",
       "example": "The company plans to initiate a new project.",
-      "exampleTranslation": "Công ty dự định khởi xướng một dự án mới."
+      "exampleVi": "Công ty dự định khởi xướng một dự án mới.",
+      "definition": "to make something begin",
+      "definitionVi": "làm cho một việc gì đó bắt đầu"
     },
     {
       "term": "ministry",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈmɪnɪstri/",
       "ipaUs": "/ˈmɪnɪstri/",
       "example": "She works at the Ministry of Education.",
-      "exampleTranslation": "Cô ấy làm việc tại Bộ Giáo dục."
+      "exampleVi": "Cô ấy làm việc tại Bộ Giáo dục.",
+      "definition": "a government department that is in charge of a specific area of public activity",
+      "definitionVi": "cơ quan chính phủ phụ trách một lĩnh vực hoạt động công cụ thể"
     },
     {
       "term": "advocate",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈædvəkət/",
       "ipaUs": "/ˈædvəkət/",
       "example": "She is a strong advocate for human rights.",
-      "exampleTranslation": "Cô ấy là một người ủng hộ mạnh mẽ cho nhân quyền."
+      "exampleVi": "Cô ấy là một người ủng hộ mạnh mẽ cho nhân quyền.",
+      "definition": "a person who publicly supports or speaks in favour of a policy or idea",
+      "definitionVi": "người công khai ủng hộ hoặc lên tiếng bênh vực cho một chính sách hoặc ý tưởng"
     },
     {
       "term": "ideology",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˌaɪdiˈɒlədʒi/",
       "ipaUs": "/ˌaɪdiˈɑːlədʒi/",
       "example": "His ideology was shaped by his early experiences.",
-      "exampleTranslation": "Hệ tư tưởng của ông ấy được hình thành từ những trải nghiệm ban đầu."
+      "exampleVi": "Hệ tư tưởng của ông ấy được hình thành từ những trải nghiệm ban đầu.",
+      "definition": "a set of beliefs or ideas that shapes how a group or political party thinks and acts",
+      "definitionVi": "tập hợp các niềm tin hoặc ý tưởng định hình cách nghĩ và hành động của một nhóm hoặc đảng phái"
     },
     {
       "term": "intervene",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌɪntəˈviːn/",
       "ipaUs": "/ˌɪntərˈviːn/",
       "example": "The teacher had to intervene to stop the fight.",
-      "exampleTranslation": "Giáo viên phải can thiệp để dừng cuộc đánh nhau."
+      "exampleVi": "Giáo viên phải can thiệp để dừng cuộc đánh nhau.",
+      "definition": "to become involved in a difficult situation in order to help or stop it",
+      "definitionVi": "xen vào một tình huống khó khăn để giúp đỡ hoặc ngăn chặn nó"
     },
     {
       "term": "behalf",
@@ -110,7 +132,9 @@
       "ipaUk": "/bɪˈhɑːf/",
       "ipaUs": "/bɪˈhæf/",
       "example": "I spoke on behalf of my team.",
-      "exampleTranslation": "Tôi đã phát biểu đại diện cho nhóm của mình."
+      "exampleVi": "Tôi đã phát biểu đại diện cho nhóm của mình.",
+      "definition": "as a representative of someone or to help them",
+      "definitionVi": "với tư cách là người đại diện cho ai đó hoặc để giúp đỡ họ"
     },
     {
       "term": "unify",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈjuːnɪfaɪ/",
       "ipaUs": "/ˈjuːnɪfaɪ/",
       "example": "The leader aimed to unify the divided nation.",
-      "exampleTranslation": "Nhà lãnh đạo nhằm mục đích thống nhất quốc gia bị chia rẽ."
+      "exampleVi": "Nhà lãnh đạo nhằm mục đích thống nhất quốc gia bị chia rẽ.",
+      "definition": "to join different people, parts, or things together to make one whole",
+      "definitionVi": "kết hợp nhiều người, bộ phận hoặc sự vật khác nhau lại thành một thể thống nhất"
     },
     {
       "term": "violate",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈvaɪəleɪt/",
       "ipaUs": "/ˈvaɪəleɪt/",
       "example": "He was fined for violating the traffic laws.",
-      "exampleTranslation": "Anh ta bị phạt vì vi phạm luật giao thông."
+      "exampleVi": "Anh ta bị phạt vì vi phạm luật giao thông.",
+      "definition": "to break or go against a rule, agreement, or someone's rights",
+      "definitionVi": "làm trái hoặc xâm phạm một quy tắc, thỏa thuận hay quyền của ai đó"
     },
     {
       "term": "invoke",
@@ -137,7 +165,9 @@
       "ipaUk": "/ɪnˈvəʊk/",
       "ipaUs": "/ɪnˈvoʊk/",
       "example": "They invoked a rarely used law to stop the construction.",
-      "exampleTranslation": "Họ viện dẫn một luật hiếm khi được sử dụng để ngăn chặn việc xây dựng."
+      "exampleVi": "Họ viện dẫn một luật hiếm khi được sử dụng để ngăn chặn việc xây dựng.",
+      "definition": "to mention a law, principle, or power to support an argument or action",
+      "definitionVi": "nêu ra một điều luật, nguyên tắc hoặc quyền hạn để chứng minh hoặc hành động"
     },
     {
       "term": "abuse",
@@ -146,7 +176,9 @@
       "ipaUk": "/əˈbjuːs/",
       "ipaUs": "/əˈbjuːs/",
       "example": "Drug abuse is a serious problem.",
-      "exampleTranslation": "Lạm dụng ma tuý là một vấn đề nghiêm trọng."
+      "exampleVi": "Lạm dụng ma tuý là một vấn đề nghiêm trọng.",
+      "definition": "the wrong, bad, or excessive use of something",
+      "definitionVi": "việc sử dụng sai trái, độc hại hoặc quá mức một thứ gì đó"
     },
     {
       "term": "accountability",
@@ -155,7 +187,9 @@
       "ipaUk": "/əˌkaʊntəˈbɪləti/",
       "ipaUs": "/əˌkaʊntəˈbɪləti/",
       "example": "The new policy increases the accountability of managers for their team's performance.",
-      "exampleTranslation": "Chính sách mới tăng cường trách nhiệm giải trình của các quản lý đối với hiệu suất của nhóm họ."
+      "exampleVi": "Chính sách mới tăng cường trách nhiệm giải trình của các quản lý đối với hiệu suất của nhóm họ.",
+      "definition": "the state of being responsible for decisions or actions and expected to explain them",
+      "definitionVi": "tình trạng phải chịu trách nhiệm về các quyết định hoặc hành động và có nghĩa vụ giải thích chúng"
     },
     {
       "term": "accountable",
@@ -164,7 +198,9 @@
       "ipaUk": "/əˈkaʊntəbl/",
       "ipaUs": "/əˈkaʊntəbl/",
       "example": "The CEO is accountable to the board for the company's financial results.",
-      "exampleTranslation": "Giám đốc điều hành phải chịu trách nhiệm trước hội đồng quản trị về kết quả tài chính của công ty."
+      "exampleVi": "Giám đốc điều hành phải chịu trách nhiệm trước hội đồng quản trị về kết quả tài chính của công ty.",
+      "definition": "expected to explain decisions and actions to other people and accept blame for mistakes",
+      "definitionVi": "có nghĩa vụ phải giải trình về quyết định, hành vi của mình và chịu trách nhiệm nếu mắc lỗi"
     },
     {
       "term": "accusation",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˌækjuˈzeɪʃn/",
       "ipaUs": "/ˌækjuˈzeɪʃn/",
       "example": "The accusation of theft was completely false.",
-      "exampleTranslation": "Sự buộc tội trộm cắp là hoàn toàn sai."
+      "exampleVi": "Sự buộc tội trộm cắp là hoàn toàn sai.",
+      "definition": "a statement saying that someone has done something wrong or illegal",
+      "definitionVi": "lời tuyên bố rằng ai đó đã làm điều gì sai trái hoặc phạm pháp"
     },
     {
       "term": "accused",
@@ -182,7 +220,9 @@
       "ipaUk": "/əˈkjuːzd/",
       "ipaUs": "/əˈkjuːzd/",
       "example": "The accused stood silently as the verdict was read.",
-      "exampleTranslation": "Bị cáo đứng im lặng khi bản án được đọc."
+      "exampleVi": "Bị cáo đứng im lặng khi bản án được đọc.",
+      "definition": "a person who is charged with a crime in a court",
+      "definitionVi": "người bị đưa ra tòa vì bị cáo buộc phạm tội"
     },
     {
       "term": "activist",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈæktɪvɪst/",
       "ipaUs": "/ˈæktɪvɪst/",
       "example": "The activist organised a protest for climate change.",
-      "exampleTranslation": "Nhà hoạt động đã tổ chức một cuộc biểu tình vì biến đổi khí hậu."
+      "exampleVi": "Nhà hoạt động đã tổ chức một cuộc biểu tình vì biến đổi khí hậu.",
+      "definition": "a person who takes active part in protests or campaigns to achieve political or social change",
+      "definitionVi": "người tích cực tham gia các cuộc biểu tình hoặc chiến dịch nhằm tạo ra thay đổi chính trị hoặc xã hội"
     },
     {
       "term": "aggression",
@@ -200,7 +242,9 @@
       "ipaUk": "/əˈɡreʃn/",
       "ipaUs": "/əˈɡreʃn/",
       "example": "The country's aggression led to war.",
-      "exampleTranslation": "Sự xâm lược của quốc gia đó đã dẫn đến chiến tranh."
+      "exampleVi": "Sự xâm lược của quốc gia đó đã dẫn đến chiến tranh.",
+      "definition": "violent behaviour or an attack by one country against another without good reason",
+      "definitionVi": "hành vi bạo lực hoặc cuộc tấn công vô cớ của một quốc gia nhằm vào nước khác"
     },
     {
       "term": "allegation",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˌæləˈɡeɪʃn/",
       "ipaUs": "/ˌæləˈɡeɪʃn/",
       "example": "The allegation was proven false.",
-      "exampleTranslation": "Lời cáo buộc đã được chứng minh là sai."
+      "exampleVi": "Lời cáo buộc đã được chứng minh là sai.",
+      "definition": "a claim that someone has done something illegal or wrong, made without giving proof",
+      "definitionVi": "lời khẳng định ai đó phạm pháp hoặc làm sai nhưng chưa có bằng chứng xác thực"
     },
     {
       "term": "allege",
@@ -218,7 +264,9 @@
       "ipaUk": "/əˈledʒ/",
       "ipaUs": "/əˈledʒ/",
       "example": "They allege that he stole the money.",
-      "exampleTranslation": "Họ cáo buộc rằng anh ta đã lấy trộm tiền."
+      "exampleVi": "Họ cáo buộc rằng anh ta đã lấy trộm tiền.",
+      "definition": "to say that someone has done something bad or illegal, but without giving proof",
+      "definitionVi": "cho rằng ai đó đã làm điều xấu hoặc phạm pháp mà không đưa ra chứng cứ"
     },
     {
       "term": "allegedly",
@@ -227,7 +275,9 @@
       "ipaUk": "/əˈledʒɪdli/",
       "ipaUs": "/əˈledʒɪdli/",
       "example": "He allegedly committed the crime.",
-      "exampleTranslation": "Anh ta bị cáo buộc là đã phạm tội."
+      "exampleVi": "Anh ta bị cáo buộc là đã phạm tội.",
+      "definition": "according to what people say, though there is no clear proof yet",
+      "definitionVi": "theo như lời người ta nói, dù vẫn chưa có bằng chứng rõ ràng"
     },
     {
       "term": "alliance",
@@ -236,7 +286,9 @@
       "ipaUk": "/əˈlaɪəns/",
       "ipaUs": "/əˈlaɪəns/",
       "example": "The two countries formed an alliance.",
-      "exampleTranslation": "Hai quốc gia đã thành lập một liên minh."
+      "exampleVi": "Hai quốc gia đã thành lập một liên minh.",
+      "definition": "an agreement between countries or groups to work together and protect each other",
+      "definitionVi": "thỏa thuận giữa các quốc gia hoặc tổ chức nhằm cùng hợp tác và bảo vệ lẫn nhau"
     },
     {
       "term": "ally",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈælaɪ/",
       "ipaUs": "/ˈælaɪ/",
       "example": "The US is a close ally of the UK.",
-      "exampleTranslation": "Mỹ là đồng minh thân cận của Anh."
+      "exampleVi": "Mỹ là đồng minh thân cận của Anh.",
+      "definition": "a country or person that joins with another to give support, especially during a conflict",
+      "definitionVi": "quốc gia hoặc cá nhân liên kết với bên khác để hỗ trợ nhau, đặc biệt là trong xung đột"
     },
     {
       "term": "ambassador",
@@ -254,7 +308,9 @@
       "ipaUk": "/æmˈbæsədə(r)/",
       "ipaUs": "/æmˈbæsədər/",
       "example": "The ambassador met with the president.",
-      "exampleTranslation": "Đại sứ đã gặp tổng thống."
+      "exampleVi": "Đại sứ đã gặp tổng thống.",
+      "definition": "an important official sent to another country to represent their government",
+      "definitionVi": "quan chức cấp cao được cử đến một quốc gia khác để đại diện cho chính phủ nước mình"
     },
     {
       "term": "amendment",
@@ -263,7 +319,9 @@
       "ipaUk": "/əˈmendmənt/",
       "ipaUs": "/əˈmendmənt/",
       "example": "The amendment was passed by Parliament.",
-      "exampleTranslation": "Bản sửa đổi đã được Quốc hội thông qua."
+      "exampleVi": "Bản sửa đổi đã được Quốc hội thông qua.",
+      "definition": "a formal change made to a law, agreement, or official document",
+      "definitionVi": "sự thay đổi chính thức được thực hiện đối với một đạo luật, hiệp định hoặc văn bản"
     },
     {
       "term": "assassination",
@@ -272,7 +330,9 @@
       "ipaUk": "/əˌsæsɪˈneɪʃn/",
       "ipaUs": "/əˌsæsɪˈneɪʃn/",
       "example": "The assassination shocked the nation.",
-      "exampleTranslation": "Vụ ám sát đã gây chấn động cả nước."
+      "exampleVi": "Vụ ám sát đã gây chấn động cả nước.",
+      "definition": "the murder of an important or famous person, usually for political reasons",
+      "definitionVi": "vụ sát hại một nhân vật quan trọng hoặc nổi tiếng, thường vì lý do chính trị"
     },
     {
       "term": "assault",
@@ -281,7 +341,9 @@
       "ipaUk": "/əˈsɔːlt/",
       "ipaUs": "/əˈsɔːlt/",
       "example": "He was charged with assault.",
-      "exampleTranslation": "Anh ta bị buộc tội tấn công."
+      "exampleVi": "Anh ta bị buộc tội tấn công.",
+      "definition": "a violent physical attack on someone",
+      "definitionVi": "hành vi tấn công thô bạo bằng bạo lực vào ai đó"
     },
     {
       "term": "assembly",
@@ -290,7 +352,9 @@
       "ipaUk": "/əˈsembli/",
       "ipaUs": "/əˈsembli/",
       "example": "The regional assembly meets every month.",
-      "exampleTranslation": "Hội đồng khu vực họp mỗi tháng."
+      "exampleVi": "Hội đồng khu vực họp mỗi tháng.",
+      "definition": "a group of people elected to meet regularly and make laws for a region or country",
+      "definitionVi": "nhóm người được bầu để họp định kỳ và thông qua các điều luật cho một khu vực hoặc đất nước"
     },
     {
       "term": "asylum",
@@ -299,7 +363,9 @@
       "ipaUk": "/əˈsaɪləm/",
       "ipaUs": "/əˈsaɪləm/",
       "example": "He applied for asylum after fleeing his country.",
-      "exampleTranslation": "Anh ấy xin tị nạn sau khi chạy khỏi đất nước."
+      "exampleVi": "Anh ấy xin tị nạn sau khi chạy khỏi đất nước.",
+      "definition": "protection given by a country to someone who had to leave their own country for safety",
+      "definitionVi": "sự bảo vệ mà một quốc gia dành cho người phải rời bỏ quê hương mình vì lý do an toàn"
     },
     {
       "term": "atrocity",
@@ -308,7 +374,9 @@
       "ipaUk": "/əˈtrɒsəti/",
       "ipaUs": "/əˈtrɑːsəti/",
       "example": "The war was marked by numerous atrocities.",
-      "exampleTranslation": "Cuộc chiến ấy đầy rẫy những hành động tàn bạo."
+      "exampleVi": "Cuộc chiến ấy đầy rẫy những hành động tàn bạo.",
+      "definition": "an extremely cruel and violent act, especially during a war",
+      "definitionVi": "hành động vô cùng tàn nhẫn và dã man, đặc biệt là trong chiến tranh"
     },
     {
       "term": "attorney",
@@ -317,7 +385,9 @@
       "ipaUk": "/əˈtɜːni/",
       "ipaUs": "/əˈtɜːrni/",
       "example": "The attorney presented a strong case in court.",
-      "exampleTranslation": "Luật sư đã trình bày một vụ kiện mạnh mẽ trước toà."
+      "exampleVi": "Luật sư đã trình bày một vụ kiện mạnh mẽ trước toà.",
+      "definition": "a lawyer, especially one qualified to act for clients in legal matters and in court",
+      "definitionVi": "luật sư, đặc biệt là người đủ tư cách đại diện cho thân chủ về mặt pháp lý và trước tòa"
     },
     {
       "term": "authorise",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈɔːθəraɪz/",
       "ipaUs": "/ˈɔːθəraɪz/",
       "example": "The manager authorised the payment.",
-      "exampleTranslation": "Người quản lý đã cho phép thanh toán."
+      "exampleVi": "Người quản lý đã cho phép thanh toán.",
+      "definition": "to give official permission for something to happen or be done",
+      "definitionVi": "cho phép chính thức để một điều gì đó diễn ra hoặc được thực hiện"
     },
     {
       "term": "autonomy",
@@ -335,7 +407,9 @@
       "ipaUk": "/ɔːˈtɒnəmi/",
       "ipaUs": "/ɔːˈtɑːnəmi/",
       "example": "The region was granted full autonomy by the central government.",
-      "exampleTranslation": "Khu vực đó đã được chính quyền trung ương trao quyền tự trị hoàn toàn."
+      "exampleVi": "Khu vực đó đã được chính quyền trung ương trao quyền tự trị hoàn toàn.",
+      "definition": "the right of a group or region to control its own affairs without outside interference",
+      "definitionVi": "quyền của một tổ chức hoặc vùng lãnh thổ được tự quản lý công việc của mình mà không bị can thiệp"
     },
     {
       "term": "backing",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈbækɪŋ/",
       "ipaUs": "/ˈbækɪŋ/",
       "example": "The project received financial backing from several investors.",
-      "exampleTranslation": "Dự án đã nhận được sự hỗ trợ tài chính từ một số nhà đầu tư."
+      "exampleVi": "Dự án đã nhận được sự hỗ trợ tài chính từ một số nhà đầu tư.",
+      "definition": "support or help given to a person, plan, or project, especially through money",
+      "definitionVi": "sự hỗ trợ dành cho một người, kế hoạch hoặc dự án, đặc biệt là về mặt tài chính"
     },
     {
       "term": "bail",
@@ -353,7 +429,9 @@
       "ipaUk": "/beɪl/",
       "ipaUs": "/beɪl/",
       "example": "The judge set bail at £10,000.",
-      "exampleTranslation": "Thẩm phán đặt mức tiền bảo lãnh là 10.000 bảng."
+      "exampleVi": "Thẩm phán đặt mức tiền bảo lãnh là 10.000 bảng.",
+      "definition": "money paid to a court so an arrested person can be freed until their trial",
+      "definitionVi": "khoản tiền nộp cho tòa án để một người bị bắt được tại ngoại cho đến ngày xét xử"
     },
     {
       "term": "ballot",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈbælət/",
       "ipaUs": "/ˈbælət/",
       "example": "The union held a ballot of its members on strike action.",
-      "exampleTranslation": "Công đoàn đã tổ chức cho các thành viên bỏ phiếu về việc đình công."
+      "exampleVi": "Công đoàn đã tổ chức cho các thành viên bỏ phiếu về việc đình công.",
+      "definition": "an occasion when people vote secretly on an issue or to choose a leader",
+      "definitionVi": "dịp mà mọi người bỏ phiếu kín về một vấn đề hoặc để chọn người lãnh đạo"
     },
     {
       "term": "battlefield",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈbætlfiːld/",
       "ipaUs": "/ˈbætlfiːld/",
       "example": "The battlefield was covered in fog after the fight.",
-      "exampleTranslation": "Chiến trường bị bao phủ bởi sương mù sau trận đánh."
+      "exampleVi": "Chiến trường bị bao phủ bởi sương mù sau trận đánh.",
+      "definition": "a place where a fight between armies takes place",
+      "definitionVi": "nơi diễn ra một cuộc giao chiến giữa các đội quân"
     },
     {
       "term": "breach",
@@ -380,7 +462,9 @@
       "ipaUk": "/briːtʃ/",
       "ipaUs": "/briːtʃ/",
       "example": "The company was sued for breach of contract.",
-      "exampleTranslation": "Công ty bị kiện vì vi phạm hợp đồng."
+      "exampleVi": "Công ty bị kiện vì vi phạm hợp đồng.",
+      "definition": "an act of breaking a law, rule, or agreement",
+      "definitionVi": "hành động phá vỡ một luật lệ, quy tắc hoặc thỏa thuận"
     },
     {
       "term": "brutal",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈbruːtl/",
       "ipaUs": "/ˈbruːtl/",
       "example": "The brutal attack shocked the entire community.",
-      "exampleTranslation": "Cuộc tấn công tàn bạo đã gây sốc cho toàn bộ cộng đồng."
+      "exampleVi": "Cuộc tấn công tàn bạo đã gây sốc cho toàn bộ cộng đồng.",
+      "definition": "cruel, violent, and showing no care for the feelings of others",
+      "definitionVi": "tàn nhẫn, bạo lực và không quan tâm đến cảm xúc của người khác"
     },
     {
       "term": "bureaucracy",
@@ -398,7 +484,9 @@
       "ipaUk": "/bjʊəˈrɒkrəsi/",
       "ipaUs": "/bjʊˈrɑːkrəsi/",
       "example": "The bureaucracy slowed down the approval process.",
-      "exampleTranslation": "Bộ máy quan liêu làm chậm quá trình phê duyệt."
+      "exampleVi": "Bộ máy quan liêu làm chậm quá trình phê duyệt.",
+      "definition": "a complicated system of official rules and ways of doing things that creates delays",
+      "definitionVi": "hệ thống phức tạp gồm các quy tắc và cách làm việc chính thức gây chậm trễ"
     },
     {
       "term": "cabinet",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈkæbɪnət/",
       "ipaUs": "/ˈkæbɪnət/",
       "example": "The cabinet met to discuss the crisis.",
-      "exampleTranslation": "Nội các đã họp để thảo luận về cuộc khủng hoảng."
+      "exampleVi": "Nội các đã họp để thảo luận về cuộc khủng hoảng.",
+      "definition": "a group of senior government ministers who make important decisions",
+      "definitionVi": "nhóm các bộ trưởng cấp cao của chính phủ đưa ra những quyết định quan trọng"
     },
     {
       "term": "casualty",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˈkæʒuəlti/",
       "ipaUs": "/ˈkæʒuəlti/",
       "example": "The explosion caused many casualties.",
-      "exampleTranslation": "Vụ nổ đã gây ra nhiều thương vong."
+      "exampleVi": "Vụ nổ đã gây ra nhiều thương vong.",
+      "definition": "a person who is injured or killed in an accident or a war",
+      "definitionVi": "người bị thương hoặc thiệt mạng trong một vụ tai nạn hoặc chiến tranh"
     },
     {
       "term": "cemetery",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈsemətri/",
       "ipaUs": "/ˈseməteri/",
       "example": "They visited the cemetery to pay respects to their ancestors.",
-      "exampleTranslation": "Họ đến thăm nghĩa trang để tỏ lòng kính trọng tổ tiên."
+      "exampleVi": "Họ đến thăm nghĩa trang để tỏ lòng kính trọng tổ tiên.",
+      "definition": "an area of ground where dead bodies are buried",
+      "definitionVi": "khu đất nơi chôn cất các thi thể người chết"
     },
     {
       "term": "chaos",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈkeɪɒs/",
       "ipaUs": "/ˈkeɪɑːs/",
       "example": "The room was in chaos after the party.",
-      "exampleTranslation": "Căn phòng hỗn loạn sau bữa tiệc."
+      "exampleVi": "Căn phòng hỗn loạn sau bữa tiệc.",
+      "definition": "a state of complete disorder and confusion",
+      "definitionVi": "tình trạng hoàn toàn mất trật tự và hỗn loạn"
     },
     {
       "term": "charter",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈtʃɑːtə(r)/",
       "ipaUs": "/ˈtʃɑːrtər/",
       "example": "The new charter protects the rights of patients.",
-      "exampleTranslation": "Bản hiến chương mới bảo vệ quyền lợi của bệnh nhân."
+      "exampleVi": "Bản hiến chương mới bảo vệ quyền lợi của bệnh nhân.",
+      "definition": "an official document describing the goals and rights of a group or organization",
+      "definitionVi": "văn bản chính thức mô tả các mục tiêu và quyền lợi của một tổ chức"
     },
     {
       "term": "citizenship",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈsɪtɪzənʃɪp/",
       "ipaUs": "/ˈsɪtɪzənʃɪp/",
       "example": "He applied for Canadian citizenship.",
-      "exampleTranslation": "Anh ấy đã nộp đơn xin quyền công dân Canada."
+      "exampleVi": "Anh ấy đã nộp đơn xin quyền công dân Canada.",
+      "definition": "the legal state of being a member of a country",
+      "definitionVi": "tư cách pháp lý của một người là thành viên của một quốc gia"
     },
     {
       "term": "civic",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈsɪvɪk/",
       "ipaUs": "/ˈsɪvɪk/",
       "example": "Voting is a civic duty.",
-      "exampleTranslation": "Bầu cử là một nghĩa vụ công dân."
+      "exampleVi": "Bầu cử là một nghĩa vụ công dân.",
+      "definition": "connected with a city or town, or the people who live in it",
+      "definitionVi": "liên quan đến một thành phố, thị trấn hoặc những người sống ở đó"
     },
     {
       "term": "civilian",
@@ -470,7 +572,9 @@
       "ipaUk": "/səˈvɪliən/",
       "ipaUs": "/səˈvɪliən/",
       "example": "The army tried to protect civilians during the conflict.",
-      "exampleTranslation": "Quân đội cố gắng bảo vệ thường dân trong cuộc xung đột."
+      "exampleVi": "Quân đội cố gắng bảo vệ thường dân trong cuộc xung đột.",
+      "definition": "a person who is not a member of the armed forces or the police",
+      "definitionVi": "người không thuộc lực lượng vũ trang hoặc cảnh sát"
     },
     {
       "term": "clash",
@@ -479,7 +583,9 @@
       "ipaUk": "/klæʃ/",
       "ipaUs": "/klæʃ/",
       "example": "There were violent clashes between police and protesters.",
-      "exampleTranslation": "Đã có những cuộc đụng độ bạo lực giữa cảnh sát và người biểu tình."
+      "exampleVi": "Đã có những cuộc đụng độ bạo lực giữa cảnh sát và người biểu tình.",
+      "definition": "a short fight between two groups of people",
+      "definitionVi": "cuộc chiến ngắn giữa hai nhóm người"
     },
     {
       "term": "coalition",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˌkəʊəˈlɪʃn/",
       "ipaUs": "/ˌkoʊəˈlɪʃn/",
       "example": "After the election, the two parties formed a coalition.",
-      "exampleTranslation": "Sau cuộc bầu cử, hai đảng đã thành lập chính phủ liên minh."
+      "exampleVi": "Sau cuộc bầu cử, hai đảng đã thành lập chính phủ liên minh.",
+      "definition": "the joining together of different political parties or groups for a shared goal",
+      "definitionVi": "sự liên kết giữa các đảng phái chính trị hoặc nhóm khác nhau vì mục tiêu chung"
     },
     {
       "term": "collective",
@@ -497,7 +605,9 @@
       "ipaUk": "/kəˈlektɪv/",
       "ipaUs": "/kəˈlektɪv/",
       "example": "The team made a collective decision to proceed.",
-      "exampleTranslation": "Nhóm đã đưa ra một quyết định tập thể để tiến hành."
+      "exampleVi": "Nhóm đã đưa ra một quyết định tập thể để tiến hành.",
+      "definition": "shared by all of the members of a group",
+      "definitionVi": "được chia sẻ bởi tất cả các thành viên trong một nhóm"
     },
     {
       "term": "colonial",
@@ -506,7 +616,9 @@
       "ipaUk": "/kəˈləʊniəl/",
       "ipaUs": "/kəˈloʊniəl/",
       "example": "The country gained independence from colonial rule.",
-      "exampleTranslation": "Đất nước giành được độc lập khỏi ách thống trị thuộc địa."
+      "exampleVi": "Đất nước giành được độc lập khỏi ách thống trị thuộc địa.",
+      "definition": "connected with a country that controls another country from far away",
+      "definitionVi": "liên quan đến một đất nước cai trị một nước khác từ xa"
     },
     {
       "term": "combat",
@@ -515,7 +627,9 @@
       "ipaUk": "/ˈkɒmbæt/",
       "ipaUs": "/ˈkɑːmbæt/",
       "example": "The soldiers were trained for hand-to-hand combat.",
-      "exampleTranslation": "Những người lính được huấn luyện để chiến đấu tay không."
+      "exampleVi": "Những người lính được huấn luyện để chiến đấu tay không.",
+      "definition": "fighting between armed forces during a war",
+      "definitionVi": "việc giao chiến giữa các lực lượng vũ trang trong thời gian chiến tranh"
     },
     {
       "term": "commissioner",
@@ -524,7 +638,9 @@
       "ipaUk": "/kəˈmɪʃənə(r)/",
       "ipaUs": "/kəˈmɪʃənər/",
       "example": "The commissioner attended the meeting.",
-      "exampleTranslation": "Uỷ viên đã tham dự cuộc họp."
+      "exampleVi": "Uỷ viên đã tham dự cuộc họp.",
+      "definition": "an official chosen to be in charge of a government department or committee",
+      "definitionVi": "viên chức được chọn để phụ trách một cơ quan hoặc ủy ban chính phủ"
     },
     {
       "term": "communist",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈkɒmjənɪst/",
       "ipaUs": "/ˈkɑːmjənɪst/",
       "example": "The country was governed by a communist party for decades.",
-      "exampleTranslation": "Đất nước bị cai trị bởi một đảng cộng sản trong nhiều thập kỷ."
+      "exampleVi": "Đất nước bị cai trị bởi một đảng cộng sản trong nhiều thập kỷ.",
+      "definition": "connected with a system where the government owns all property and businesses",
+      "definitionVi": "liên quan đến hệ thống nơi chính phủ sở hữu mọi tài sản và doanh nghiệp"
     },
     {
       "term": "compliance",
@@ -542,7 +660,9 @@
       "ipaUk": "/kəmˈplaɪəns/",
       "ipaUs": "/kəmˈplaɪəns/",
       "example": "The company's compliance with safety regulations is regularly checked.",
-      "exampleTranslation": "Sự tuân thủ các quy định an toàn của công ty được kiểm tra thường xuyên."
+      "exampleVi": "Sự tuân thủ các quy định an toàn của công ty được kiểm tra thường xuyên.",
+      "definition": "the state of obeying a rule, law, or order",
+      "definitionVi": "tình trạng tuân theo một quy tắc, luật lệ hoặc mệnh lệnh"
     },
     {
       "term": "comply",
@@ -551,7 +671,9 @@
       "ipaUk": "/kəmˈplaɪ/",
       "ipaUs": "/kəmˈplaɪ/",
       "example": "All visitors must comply with the museum's rules.",
-      "exampleTranslation": "Tất cả du khách phải tuân thủ các quy định của bảo tàng."
+      "exampleVi": "Tất cả du khách phải tuân thủ các quy định của bảo tàng.",
+      "definition": "to obey a particular rule, law, or request",
+      "definitionVi": "tuân theo một quy tắc, luật lệ hoặc yêu cầu cụ thể"
     },
     {
       "term": "compromise",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈkɒmprəmaɪz/",
       "ipaUs": "/ˈkɑːmprəmaɪz/",
       "example": "They reached a compromise after long negotiations.",
-      "exampleTranslation": "Họ đã đạt được một sự thoả hiệp sau những cuộc đàm phán dài."
+      "exampleVi": "Họ đã đạt được một sự thoả hiệp sau những cuộc đàm phán dài.",
+      "definition": "an agreement reached when both sides accept less than they originally wanted",
+      "definitionVi": "thỏa thuận đạt được khi hai bên chấp nhận ít hơn mong muốn ban đầu"
     },
     {
       "term": "concession",
@@ -569,7 +693,9 @@
       "ipaUk": "/kənˈseʃn/",
       "ipaUs": "/kənˈseʃn/",
       "example": "The company made several concessions to the workers' demands.",
-      "exampleTranslation": "Công ty đã đưa ra một số nhượng bộ trước yêu cầu của công nhân."
+      "exampleVi": "Công ty đã đưa ra một số nhượng bộ trước yêu cầu của công nhân.",
+      "definition": "something that you allow or give to someone in order to end an argument",
+      "definitionVi": "điều bạn cho phép hoặc nhường cho ai đó nhằm kết thúc một cuộc tranh cãi"
     },
     {
       "term": "condemn",
@@ -578,7 +704,9 @@
       "ipaUk": "/kənˈdem/",
       "ipaUs": "/kənˈdem/",
       "example": "The government condemned the violent protests.",
-      "exampleTranslation": "Chính phủ lên án các cuộc biểu tình bạo lực."
+      "exampleVi": "Chính phủ lên án các cuộc biểu tình bạo lực.",
+      "definition": "to say strongly and publicly that something is very bad or unacceptable",
+      "definitionVi": "tuyên bố mạnh mẽ và công khai rằng điều gì đó là rất xấu hoặc không thể chấp nhận"
     },
     {
       "term": "confession",
@@ -587,7 +715,9 @@
       "ipaUk": "/kənˈfeʃn/",
       "ipaUs": "/kənˈfeʃn/",
       "example": "Her confession surprised everyone in the room.",
-      "exampleTranslation": "Lời thú nhận của cô ấy khiến mọi người trong phòng ngạc nhiên."
+      "exampleVi": "Lời thú nhận của cô ấy khiến mọi người trong phòng ngạc nhiên.",
+      "definition": "a statement admitting that you have done something wrong or illegal",
+      "definitionVi": "lời tuyên bố thừa nhận rằng bạn đã làm điều gì đó sai trái hoặc phạm pháp"
     },
     {
       "term": "confrontation",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˌkɒnfrʌnˈteɪʃn/",
       "ipaUs": "/ˌkɑːnfrənˈteɪʃn/",
       "example": "The confrontation between the two leaders was tense.",
-      "exampleTranslation": "Cuộc đối đầu giữa hai nhà lãnh đạo rất căng thẳng."
+      "exampleVi": "Cuộc đối đầu giữa hai nhà lãnh đạo rất căng thẳng.",
+      "definition": "an angry or violent disagreement between people or groups",
+      "definitionVi": "sự bất đồng giận dữ hoặc gay gắt giữa những người hoặc nhóm với nhau"
     },
     {
       "term": "congressional",
@@ -605,7 +737,9 @@
       "ipaUk": "/kənˈɡreʃənl/",
       "ipaUs": "/kənˈɡreʃənl/",
       "example": "The congressional hearing was broadcast live.",
-      "exampleTranslation": "Phiên điều trần của quốc hội được phát trực tiếp."
+      "exampleVi": "Phiên điều trần của quốc hội được phát trực tiếp.",
+      "definition": "connected with the national law-making body of a country such as the US",
+      "definitionVi": "liên quan đến cơ quan lập pháp quốc gia của một nước như Hoa Kỳ"
     },
     {
       "term": "conquer",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈkɒŋkə(r)/",
       "ipaUs": "/ˈkɑːŋkər/",
       "example": "The army managed to conquer the enemy after a long battle.",
-      "exampleTranslation": "Quân đội đã chinh phục được kẻ thù sau một trận chiến dài."
+      "exampleVi": "Quân đội đã chinh phục được kẻ thù sau một trận chiến dài.",
+      "definition": "to take control of a country or city and its people by using military force",
+      "definitionVi": "kiểm soát một quốc gia hoặc thành phố cùng người dân ở đó bằng vũ lực quân sự"
     },
     {
       "term": "consensus",
@@ -623,7 +759,9 @@
       "ipaUk": "/kənˈsensəs/",
       "ipaUs": "/kənˈsensəs/",
       "example": "The committee reached a consensus on the new policy.",
-      "exampleTranslation": "Uỷ ban đã đạt được sự đồng thuận về chính sách mới."
+      "exampleVi": "Uỷ ban đã đạt được sự đồng thuận về chính sách mới.",
+      "definition": "an opinion that all people in a group agree with",
+      "definitionVi": "ý kiến mà tất cả mọi người trong một nhóm đều đồng ý"
     },
     {
       "term": "constituency",
@@ -632,7 +770,9 @@
       "ipaUk": "/kənˈstɪtʃuənsi/",
       "ipaUs": "/kənˈstɪtʃuənsi/",
       "example": "The MP visited her constituency last weekend.",
-      "exampleTranslation": "Nghị sĩ đã thăm khu vực bầu cử của bà ấy cuối tuần trước."
+      "exampleVi": "Nghị sĩ đã thăm khu vực bầu cử của bà ấy cuối tuần trước.",
+      "definition": "an area of a country that elects a politician to represent it",
+      "definitionVi": "khu vực của một quốc gia bầu ra một chính trị gia đại diện cho mình"
     },
     {
       "term": "constitution",
@@ -641,7 +781,9 @@
       "ipaUk": "/ˌkɒnstɪˈtjuːʃn/",
       "ipaUs": "/ˌkɑːnstɪˈtuːʃn/",
       "example": "The country adopted a new constitution in 1992.",
-      "exampleTranslation": "Quốc gia đã thông qua hiến pháp mới vào năm 1992."
+      "exampleVi": "Quốc gia đã thông qua hiến pháp mới vào năm 1992.",
+      "definition": "the system of basic laws and principles by which a country is governed",
+      "definitionVi": "hệ thống luật lệ và nguyên tắc cơ bản dùng để điều hành một quốc gia"
     },
     {
       "term": "constitutional",
@@ -650,7 +792,9 @@
       "ipaUk": "/ˌkɒnstɪˈtjuːʃənl/",
       "ipaUs": "/ˌkɑːnstɪˈtuːʃənl/",
       "example": "The court ruled that the law was constitutional.",
-      "exampleTranslation": "Toà án phán quyết rằng luật đó hợp hiến."
+      "exampleVi": "Toà án phán quyết rằng luật đó hợp hiến.",
+      "definition": "allowed by or connected with the official basic laws of a country",
+      "definitionVi": "được cho phép bởi hoặc liên quan đến các đạo luật cơ bản chính thức của quốc gia"
     },
     {
       "term": "contention",
@@ -659,7 +803,9 @@
       "ipaUk": "/kənˈtenʃn/",
       "ipaUs": "/kənˈtenʃn/",
       "example": "The issue has been a source of contention for years.",
-      "exampleTranslation": "Vấn đề này là nguồn gốc gây tranh cãi suốt nhiều năm."
+      "exampleVi": "Vấn đề này là nguồn gốc gây tranh cãi suốt nhiều năm.",
+      "definition": "angry disagreement between people about an issue",
+      "definitionVi": "sự bất đồng gay gắt giữa mọi người về một vấn đề"
     },
     {
       "term": "convict",
@@ -668,7 +814,9 @@
       "ipaUk": "/kənˈvɪkt/",
       "ipaUs": "/kənˈvɪkt/",
       "example": "The jury convicted him of fraud.",
-      "exampleTranslation": "Bồi thẩm đoàn đã kết án anh ta tội lừa đảo."
+      "exampleVi": "Bồi thẩm đoàn đã kết án anh ta tội lừa đảo.",
+      "definition": "to decide and state officially in a court of law that someone is guilty of a crime",
+      "definitionVi": "tuyên bố chính thức tại tòa án rằng ai đó có tội"
     },
     {
       "term": "conviction",
@@ -677,7 +825,9 @@
       "ipaUk": "/kənˈvɪkʃn/",
       "ipaUs": "/kənˈvɪkʃn/",
       "example": "He has two previous convictions for theft.",
-      "exampleTranslation": "Anh ta đã hai lần bị kết án vì tội trộm cắp."
+      "exampleVi": "Anh ta đã hai lần bị kết án vì tội trộm cắp.",
+      "definition": "the official decision in a court that someone is guilty of a crime",
+      "definitionVi": "quyết định chính thức tại tòa án rằng ai đó phạm tội"
     },
     {
       "term": "cop",
@@ -686,7 +836,9 @@
       "ipaUk": "/kɒp/",
       "ipaUs": "/kɑːp/",
       "example": "The cop arrested the thief.",
-      "exampleTranslation": "Viên cảnh sát đã bắt tên trộm."
+      "exampleVi": "Viên cảnh sát đã bắt tên trộm.",
+      "definition": "a police officer",
+      "definitionVi": "một sĩ quan cảnh sát"
     },
     {
       "term": "copyright",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈkɒpiraɪt/",
       "ipaUs": "/ˈkɑːpiraɪt/",
       "example": "The author holds the copyright to the book.",
-      "exampleTranslation": "Tác giả nắm giữ bản quyền của cuốn sách."
+      "exampleVi": "Tác giả nắm giữ bản quyền của cuốn sách.",
+      "definition": "the legal right to be the only person allowed to copy, publish, or sell a work",
+      "definitionVi": "quyền hợp pháp độc quyền sao chép, xuất bản hoặc bán một tác phẩm"
     },
     {
       "term": "corrupt",
@@ -704,7 +858,9 @@
       "ipaUk": "/kəˈrʌpt/",
       "ipaUs": "/kəˈrʌpt/",
       "example": "The corrupt official was arrested for taking bribes.",
-      "exampleTranslation": "Viên chức tham nhũng đã bị bắt vì nhận hối lộ."
+      "exampleVi": "Viên chức tham nhũng đã bị bắt vì nhận hối lộ.",
+      "definition": "acting dishonestly in return for money or personal gain",
+      "definitionVi": "hành động bất chính để đổi lấy tiền bạc hoặc lợi ích cá nhân"
     },
     {
       "term": "corruption",
@@ -713,7 +869,9 @@
       "ipaUk": "/kəˈrʌpʃn/",
       "ipaUs": "/kəˈrʌpʃn/",
       "example": "The government is fighting against corruption.",
-      "exampleTranslation": "Chính phủ đang đấu tranh chống lại sự tham nhũng."
+      "exampleVi": "Chính phủ đang đấu tranh chống lại sự tham nhũng.",
+      "definition": "dishonest or illegal behavior by people in power, especially by taking bribes",
+      "definitionVi": "hành vi bất chính hoặc phi pháp của người có quyền lực, đặc biệt là nhận hối lộ"
     },
     {
       "term": "councillor",
@@ -722,7 +880,9 @@
       "ipaUk": "/ˈkaʊnsələ(r)/",
       "ipaUs": "/ˈkaʊnsələr/",
       "example": "The councillor proposed a new recycling programme.",
-      "exampleTranslation": "Uỷ viên hội đồng đã đề xuất một chương trình tái chế mới."
+      "exampleVi": "Uỷ viên hội đồng đã đề xuất một chương trình tái chế mới.",
+      "definition": "a member of an official group chosen to make decisions for a local area",
+      "definitionVi": "thành viên của một nhóm chính thức được chọn để đưa ra quyết định cho một địa phương"
     },
     {
       "term": "coup",
@@ -731,7 +891,9 @@
       "ipaUk": "/kuː/",
       "ipaUs": "/kuː/",
       "example": "The coup overthrew the government.",
-      "exampleTranslation": "Cuộc đảo chính lật đổ chính phủ."
+      "exampleVi": "Cuộc đảo chính lật đổ chính phủ.",
+      "definition": "a sudden, often violent and illegal taking of power from a government",
+      "definitionVi": "hành động bất ngờ, thường bạo lực và bất hợp pháp nhằm giành lấy quyền lực từ một chính phủ"
     },
     {
       "term": "custody",
@@ -740,7 +902,9 @@
       "ipaUk": "/ˈkʌstədi/",
       "ipaUs": "/ˈkʌstədi/",
       "example": "The parents are fighting for custody of their children.",
-      "exampleTranslation": "Cha mẹ đang tranh giành quyền nuôi con."
+      "exampleVi": "Cha mẹ đang tranh giành quyền nuôi con.",
+      "definition": "the legal right or duty to care for and protect someone, especially a child",
+      "definitionVi": "quyền hoặc nghĩa vụ pháp lý để chăm sóc và bảo vệ ai đó, đặc biệt là một đứa trẻ"
     },
     {
       "term": "declaration",
@@ -749,7 +913,9 @@
       "ipaUk": "/ˌdekləˈreɪʃn/",
       "ipaUs": "/ˌdekləˈreɪʃn/",
       "example": "The declaration of independence was signed in 1776.",
-      "exampleTranslation": "Bản tuyên ngôn độc lập được ký vào năm 1776."
+      "exampleVi": "Bản tuyên ngôn độc lập được ký vào năm 1776.",
+      "definition": "an official or public announcement about an important matter",
+      "definitionVi": "một thông báo chính thức hoặc công khai về một vấn đề quan trọng"
     },
     {
       "term": "deed",
@@ -758,7 +924,9 @@
       "ipaUk": "/diːd/",
       "ipaUs": "/diːd/",
       "example": "Helping the old man was a kind deed.",
-      "exampleTranslation": "Giúp đỡ ông lão là một hành động tử tế."
+      "exampleVi": "Giúp đỡ ông lão là một hành động tử tế.",
+      "definition": "an action that is done intentionally",
+      "definitionVi": "một hành động được thực hiện có chủ ý"
     },
     {
       "term": "delegate",
@@ -767,7 +935,9 @@
       "ipaUk": "/ˈdelɪɡət/",
       "ipaUs": "/ˈdelɪɡət/",
       "example": "Each country sent a delegate to the conference.",
-      "exampleTranslation": "Mỗi quốc gia cử một đại biểu đến hội nghị."
+      "exampleVi": "Mỗi quốc gia cử một đại biểu đến hội nghị.",
+      "definition": "a person chosen to represent a group at a meeting or conference",
+      "definitionVi": "người được chọn để đại diện cho một nhóm tại một cuộc họp hoặc hội nghị"
     },
     {
       "term": "delegation",
@@ -776,7 +946,9 @@
       "ipaUk": "/ˌdelɪˈɡeɪʃn/",
       "ipaUs": "/ˌdelɪˈɡeɪʃn/",
       "example": "The delegation from Japan arrived this morning.",
-      "exampleTranslation": "Phái đoàn từ Nhật Bản đã đến sáng nay."
+      "exampleVi": "Phái đoàn từ Nhật Bản đã đến sáng nay.",
+      "definition": "a group of people chosen to represent an organisation, country, or cause",
+      "definitionVi": "một nhóm người được chọn để đại diện cho một tổ chức, quốc gia hoặc mục tiêu"
     },
     {
       "term": "denounce",
@@ -785,7 +957,9 @@
       "ipaUk": "/dɪˈnaʊns/",
       "ipaUs": "/dɪˈnaʊns/",
       "example": "The politician denounced the corruption scandal.",
-      "exampleTranslation": "Chính trị gia đã lên án vụ bê bối tham nhũng."
+      "exampleVi": "Chính trị gia đã lên án vụ bê bối tham nhũng.",
+      "definition": "to strongly and publicly criticise someone or something you think is wrong",
+      "definitionVi": "mạnh mẽ và công khai chỉ trích ai đó hoặc điều gì đó mà bạn cho là sai trái"
     },
     {
       "term": "deprive",
@@ -794,7 +968,9 @@
       "ipaUk": "/dɪˈpraɪv/",
       "ipaUs": "/dɪˈpraɪv/",
       "example": "The court deprived him of his parental rights.",
-      "exampleTranslation": "Toà án đã tước đoạt quyền làm cha mẹ của anh ta."
+      "exampleVi": "Toà án đã tước đoạt quyền làm cha mẹ của anh ta.",
+      "definition": "to take something important or necessary away from someone",
+      "definitionVi": "tước đi điều gì đó quan trọng hoặc cần thiết khỏi ai đó"
     },
     {
       "term": "destructive",
@@ -803,7 +979,9 @@
       "ipaUk": "/dɪˈstrʌktɪv/",
       "ipaUs": "/dɪˈstrʌktɪv/",
       "example": "The destructive storm damaged many homes.",
-      "exampleTranslation": "Cơn bão có sức tàn phá đã làm hư hại nhiều ngôi nhà."
+      "exampleVi": "Cơn bão có sức tàn phá đã làm hư hại nhiều ngôi nhà.",
+      "definition": "causing great damage or harm",
+      "definitionVi": "gây ra sự phá hoại hoặc thiệt hại lớn"
     },
     {
       "term": "detain",
@@ -812,7 +990,9 @@
       "ipaUk": "/dɪˈteɪn/",
       "ipaUs": "/dɪˈteɪn/",
       "example": "The police detained the suspect for questioning.",
-      "exampleTranslation": "Cảnh sát đã tạm giữ nghi phạm để thẩm vấn."
+      "exampleVi": "Cảnh sát đã tạm giữ nghi phạm để thẩm vấn.",
+      "definition": "to officially keep someone in a place and prevent them from leaving",
+      "definitionVi": "chính thức giữ ai đó tại một nơi và ngăn họ rời đi"
     },
     {
       "term": "detention",
@@ -821,7 +1001,9 @@
       "ipaUk": "/dɪˈtenʃn/",
       "ipaUs": "/dɪˈtenʃn/",
       "example": "He was held in detention for two days.",
-      "exampleTranslation": "Anh ta bị giam giữ trong hai ngày."
+      "exampleVi": "Anh ta bị giam giữ trong hai ngày.",
+      "definition": "the state of being kept in an official place and not allowed to leave",
+      "definitionVi": "tình trạng bị giữ ở một nơi chính thức và không được phép rời đi"
     },
     {
       "term": "devastate",
@@ -830,7 +1012,9 @@
       "ipaUk": "/ˈdevəsteɪt/",
       "ipaUs": "/ˈdevəsteɪt/",
       "example": "The hurricane devastated the coastal town.",
-      "exampleTranslation": "Cơn bão đã tàn phá thị trấn ven biển."
+      "exampleVi": "Cơn bão đã tàn phá thị trấn ven biển.",
+      "definition": "to destroy or ruin something completely",
+      "definitionVi": "phá hủy hoặc tàn phá hoàn toàn thứ gì đó"
     },
     {
       "term": "dictate",
@@ -839,7 +1023,9 @@
       "ipaUk": "/dɪkˈteɪt/",
       "ipaUs": "/ˈdɪkteɪt/",
       "example": "The manager dictated what everyone should do.",
-      "exampleTranslation": "Người quản lý sai khiến mọi người phải làm gì."
+      "exampleVi": "Người quản lý sai khiến mọi người phải làm gì.",
+      "definition": "to tell someone what they must do in an authoritative way",
+      "definitionVi": "ra lệnh cho ai đó những việc họ phải làm theo cách độc đoán"
     },
     {
       "term": "dictator",
@@ -848,7 +1034,9 @@
       "ipaUk": "/dɪkˈteɪtə(r)/",
       "ipaUs": "/ˈdɪkteɪtər/",
       "example": "The dictator ruled the country with an iron fist.",
-      "exampleTranslation": "Nhà độc tài cai trị đất nước bằng bàn tay sắt."
+      "exampleVi": "Nhà độc tài cai trị đất nước bằng bàn tay sắt.",
+      "definition": "a leader who has total power and rules a country in a harsh and cruel way",
+      "definitionVi": "người lãnh đạo nắm toàn bộ quyền lực và cai trị một đất nước theo cách khắc nghiệt và tàn nhẫn"
     },
     {
       "term": "diplomat",
@@ -857,7 +1045,9 @@
       "ipaUk": "/ˈdɪpləmæt/",
       "ipaUs": "/ˈdɪpləmæt/",
       "example": "The diplomat negotiated a peace agreement.",
-      "exampleTranslation": "Nhà ngoại giao đã đàm phán một thoả thuận hoà bình."
+      "exampleVi": "Nhà ngoại giao đã đàm phán một thoả thuận hoà bình.",
+      "definition": "an official representing a country abroad",
+      "definitionVi": "quan chức đại diện cho một quốc gia ở nước ngoài"
     },
     {
       "term": "diplomatic",
@@ -866,7 +1056,9 @@
       "ipaUk": "/ˌdɪpləˈmætɪk/",
       "ipaUs": "/ˌdɪpləˈmætɪk/",
       "example": "They are trying to find a diplomatic solution to the crisis.",
-      "exampleTranslation": "Họ đang cố gắng tìm một giải pháp ngoại giao cho cuộc khủng hoảng."
+      "exampleVi": "Họ đang cố gắng tìm một giải pháp ngoại giao cho cuộc khủng hoảng.",
+      "definition": "relating to the official relations between countries",
+      "definitionVi": "liên quan đến các mối quan hệ chính thức giữa các quốc gia"
     },
     {
       "term": "discretion",
@@ -875,7 +1067,9 @@
       "ipaUk": "/dɪˈskreʃn/",
       "ipaUs": "/dɪˈskreʃn/",
       "example": "The manager has full discretion to hire new staff.",
-      "exampleTranslation": "Người quản lý có toàn quyền tự quyết trong việc thuê nhân viên mới."
+      "exampleVi": "Người quản lý có toàn quyền tự quyết trong việc thuê nhân viên mới.",
+      "definition": "the freedom or power to decide what should be done in a particular situation",
+      "definitionVi": "sự tự do hoặc quyền lực để quyết định những gì nên làm trong một tình huống cụ thể"
     },
     {
       "term": "discrimination",
@@ -884,7 +1078,9 @@
       "ipaUk": "/dɪˌskrɪmɪˈneɪʃn/",
       "ipaUs": "/dɪˌskrɪmɪˈneɪʃn/",
       "example": "Discrimination based on gender is illegal.",
-      "exampleTranslation": "Phân biệt đối xử dựa trên giới tính là bất hợp pháp."
+      "exampleVi": "Phân biệt đối xử dựa trên giới tính là bất hợp pháp.",
+      "definition": "the unfair treatment of a person or group based on things like race or sex",
+      "definitionVi": "sự đối xử không công bằng với một người hoặc nhóm dựa trên những thứ như chủng tộc hoặc giới tính"
     },
     {
       "term": "dispute",
@@ -893,7 +1089,9 @@
       "ipaUk": "/dɪˈspjuːt/",
       "ipaUs": "/dɪˈspjuːt/",
       "example": "The two countries had a border dispute.",
-      "exampleTranslation": "Hai quốc gia đã có tranh chấp biên giới."
+      "exampleVi": "Hai quốc gia đã có tranh chấp biên giới.",
+      "definition": "a serious disagreement or argument between people or groups",
+      "definitionVi": "sự bất đồng hoặc tranh cãi nghiêm trọng giữa những người hoặc các nhóm"
     },
     {
       "term": "dominance",
@@ -902,7 +1100,9 @@
       "ipaUk": "/ˈdɒmɪnəns/",
       "ipaUs": "/ˈdɑːmɪnəns/",
       "example": "The company's dominance in the market is unchallenged.",
-      "exampleTranslation": "Sự thống trị của công ty trên thị trường là không thể thách thức."
+      "exampleVi": "Sự thống trị của công ty trên thị trường là không thể thách thức.",
+      "definition": "the state of having greater power, influence, or control over others",
+      "definitionVi": "tình trạng có nhiều quyền lực, tầm ảnh hưởng hoặc sự kiểm soát hơn đối với những người khác"
     },
     {
       "term": "electoral",
@@ -911,7 +1111,9 @@
       "ipaUk": "/ɪˈlektərəl/",
       "ipaUs": "/ɪˈlektərəl/",
       "example": "The electoral system needs to be fair and transparent.",
-      "exampleTranslation": "Hệ thống bầu cử cần công bằng và minh bạch."
+      "exampleVi": "Hệ thống bầu cử cần công bằng và minh bạch.",
+      "definition": "connected with voting to choose a person or government",
+      "definitionVi": "liên quan đến việc bỏ phiếu để chọn một người hoặc chính phủ"
     },
     {
       "term": "elite",
@@ -920,7 +1122,9 @@
       "ipaUk": "/eɪˈliːt/",
       "ipaUs": "/eɪˈliːt/",
       "example": "He belongs to the political elite.",
-      "exampleTranslation": "Ông ấy thuộc giới tinh hoa chính trị."
+      "exampleVi": "Ông ấy thuộc giới tinh hoa chính trị.",
+      "definition": "a small group of people who have a lot of power, wealth, or talent",
+      "definitionVi": "một nhóm nhỏ những người có nhiều quyền lực, của cải hoặc tài năng"
     },
     {
       "term": "embassy",
@@ -929,7 +1133,9 @@
       "ipaUk": "/ˈembəsi/",
       "ipaUs": "/ˈembəsi/",
       "example": "She works at the French embassy.",
-      "exampleTranslation": "Cô ấy làm việc tại đại sứ quán Pháp."
+      "exampleVi": "Cô ấy làm việc tại đại sứ quán Pháp.",
+      "definition": "the building where officials from another country work",
+      "definitionVi": "tòa nhà nơi các quan chức từ một quốc gia khác làm việc"
     },
     {
       "term": "empower",
@@ -938,7 +1144,9 @@
       "ipaUk": "/ɪmˈpaʊə(r)/",
       "ipaUs": "/ɪmˈpaʊər/",
       "example": "The new law empowers the police to search private property.",
-      "exampleTranslation": "Luật mới trao quyền cho cảnh sát khám xét tài sản cá nhân."
+      "exampleVi": "Luật mới trao quyền cho cảnh sát khám xét tài sản cá nhân.",
+      "definition": "to give someone the official power or legal right to do something",
+      "definitionVi": "trao cho ai đó quyền hạn chính thức hoặc quyền hợp pháp để làm điều gì đó"
     },
     {
       "term": "enact",
@@ -947,7 +1155,9 @@
       "ipaUk": "/ɪˈnækt/",
       "ipaUs": "/ɪˈnækt/",
       "example": "The government enacted a new tax law.",
-      "exampleTranslation": "Chính phủ đã ban hành một luật thuế mới."
+      "exampleVi": "Chính phủ đã ban hành một luật thuế mới.",
+      "definition": "to make a proposal into an official law",
+      "definitionVi": "làm cho một đề xuất trở thành luật chính thức"
     },
     {
       "term": "endorse",
@@ -956,7 +1166,9 @@
       "ipaUk": "/ɪnˈdɔːs/",
       "ipaUs": "/ɪnˈdɔːrs/",
       "example": "The committee decided to endorse the new policy.",
-      "exampleTranslation": "Uỷ ban đã quyết định tán thành chính sách mới."
+      "exampleVi": "Uỷ ban đã quyết định tán thành chính sách mới.",
+      "definition": "to state publicly that you support someone or something",
+      "definitionVi": "công khai tuyên bố rằng bạn ủng hộ ai đó hoặc điều gì đó"
     },
     {
       "term": "endorsement",
@@ -965,7 +1177,9 @@
       "ipaUk": "/ɪnˈdɔːsmənt/",
       "ipaUs": "/ɪnˈdɔːrsmənt/",
       "example": "The candidate received a strong endorsement from the union.",
-      "exampleTranslation": "Ứng cử viên đã nhận được sự ủng hộ mạnh mẽ từ công đoàn."
+      "exampleVi": "Ứng cử viên đã nhận được sự ủng hộ mạnh mẽ từ công đoàn.",
+      "definition": "a public statement of support or approval for someone or something",
+      "definitionVi": "một lời tuyên bố công khai về sự ủng hộ hoặc chấp thuận dành cho ai đó hoặc điều gì đó"
     },
     {
       "term": "enforcement",
@@ -974,7 +1188,9 @@
       "ipaUk": "/ɪnˈfɔːsmənt/",
       "ipaUs": "/ɪnˈfɔːrsmənt/",
       "example": "Strict enforcement of the rules is necessary.",
-      "exampleTranslation": "Việc thi hành nghiêm ngặt các quy tắc là cần thiết."
+      "exampleVi": "Việc thi hành nghiêm ngặt các quy tắc là cần thiết.",
+      "definition": "the act of making people obey a law or rule",
+      "definitionVi": "hành động làm cho mọi người tuân theo một luật lệ hoặc quy tắc"
     },
     {
       "term": "entitle",
@@ -983,7 +1199,9 @@
       "ipaUk": "/ɪnˈtaɪtl/",
       "ipaUs": "/ɪnˈtaɪtl/",
       "example": "This ticket entitles you to a free drink.",
-      "exampleTranslation": "Vé này cho bạn quyền được một đồ uống miễn phí."
+      "exampleVi": "Vé này cho bạn quyền được một đồ uống miễn phí.",
+      "definition": "to give someone the official right to do or have something",
+      "definitionVi": "cho ai đó quyền chính thức được làm hoặc có được thứ gì đó"
     },
     {
       "term": "equality",
@@ -992,7 +1210,9 @@
       "ipaUk": "/iˈkwɒləti/",
       "ipaUs": "/iˈkwɑːləti/",
       "example": "Equality is a fundamental principle of democracy.",
-      "exampleTranslation": "Bình đẳng là một nguyên tắc cơ bản của nền dân chủ."
+      "exampleVi": "Bình đẳng là một nguyên tắc cơ bản của nền dân chủ.",
+      "definition": "the state of having the same rights, status, and opportunities",
+      "definitionVi": "tình trạng có cùng quyền lợi, địa vị và cơ hội"
     },
     {
       "term": "escalate",
@@ -1001,7 +1221,9 @@
       "ipaUk": "/ˈeskəleɪt/",
       "ipaUs": "/ˈeskəleɪt/",
       "example": "The conflict escalated into a full-scale war.",
-      "exampleTranslation": "Cuộc xung đột leo thang thành một cuộc chiến toàn diện."
+      "exampleVi": "Cuộc xung đột leo thang thành một cuộc chiến toàn diện.",
+      "definition": "to become greater, worse, or more serious",
+      "definitionVi": "trở nên nghiêm trọng hơn, xấu đi hoặc lớn hơn"
     },
     {
       "term": "evacuate",
@@ -1010,7 +1232,9 @@
       "ipaUk": "/ɪˈvækjueɪt/",
       "ipaUs": "/ɪˈvækjueɪt/",
       "example": "The residents had to evacuate the building due to the fire.",
-      "exampleTranslation": "Cư dân phải sơ tán khỏi toà nhà vì hoả hoạn."
+      "exampleVi": "Cư dân phải sơ tán khỏi toà nhà vì hoả hoạn.",
+      "definition": "to leave a dangerous place, or to move people out of it",
+      "definitionVi": "rời khỏi một nơi nguy hiểm, hoặc đưa mọi người ra khỏi đó"
     },
     {
       "term": "exclusion",
@@ -1019,7 +1243,9 @@
       "ipaUk": "/ɪkˈskluːʒn/",
       "ipaUs": "/ɪkˈskluːʒn/",
       "example": "His exclusion from the team was unfair.",
-      "exampleTranslation": "Việc anh ấy bị loại khỏi đội là không công bằng."
+      "exampleVi": "Việc anh ấy bị loại khỏi đội là không công bằng.",
+      "definition": "the act of keeping someone or something out of a place, group, or activity",
+      "definitionVi": "hành động ngăn giữ ai đó hoặc thứ gì đó khỏi một nơi, một nhóm hoặc một hoạt động"
     },
     {
       "term": "execute",
@@ -1028,7 +1254,9 @@
       "ipaUk": "/ˈeksɪkjuːt/",
       "ipaUs": "/ˈeksɪkjuːt/",
       "example": "The king ordered to execute the traitor.",
-      "exampleTranslation": "Nhà vua ra lệnh hành quyết kẻ phản bội."
+      "exampleVi": "Nhà vua ra lệnh hành quyết kẻ phản bội.",
+      "definition": "to kill someone legally as a punishment for a crime",
+      "definitionVi": "giết ai đó một cách hợp pháp như một hình phạt cho một tội ác"
     },
     {
       "term": "execution",
@@ -1037,7 +1265,9 @@
       "ipaUk": "/ˌeksɪˈkjuːʃn/",
       "ipaUs": "/ˌeksɪˈkjuːʃn/",
       "example": "The execution of the prisoner was scheduled for dawn.",
-      "exampleTranslation": "Cuộc hành quyết tù nhân được lên lịch vào lúc bình minh."
+      "exampleVi": "Cuộc hành quyết tù nhân được lên lịch vào lúc bình minh.",
+      "definition": "the act of killing someone as a legal punishment",
+      "definitionVi": "hành động giết ai đó như một hình phạt hợp pháp"
     },
     {
       "term": "exile",
@@ -1046,7 +1276,9 @@
       "ipaUk": "/ˈeksaɪl/",
       "ipaUs": "/ˈeksaɪl/",
       "example": "He lived in exile for many years.",
-      "exampleTranslation": "Ông ấy sống lưu vong nhiều năm."
+      "exampleVi": "Ông ấy sống lưu vong nhiều năm.",
+      "definition": "the state of being forced to live outside one's own country",
+      "definitionVi": "tình trạng bị buộc phải sống bên ngoài đất nước của chính mình"
     },
     {
       "term": "exploitation",
@@ -1055,7 +1287,9 @@
       "ipaUk": "/ˌeksplɔɪˈteɪʃn/",
       "ipaUs": "/ˌeksplɔɪˈteɪʃn/",
       "example": "The workers suffered years of exploitation.",
-      "exampleTranslation": "Những người công nhân đã phải chịu đựng nhiều năm bị bóc lột."
+      "exampleVi": "Những người công nhân đã phải chịu đựng nhiều năm bị bóc lột.",
+      "definition": "the unfair use of someone or something for personal benefit",
+      "definitionVi": "sự lợi dụng bất công ai đó hoặc điều gì đó vì lợi ích cá nhân"
     },
     {
       "term": "extremist",
@@ -1064,7 +1298,9 @@
       "ipaUk": "/ɪkˈstriːmɪst/",
       "ipaUs": "/ɪkˈstriːmɪst/",
       "example": "The government is taking measures against extremists.",
-      "exampleTranslation": "Chính phủ đang thực hiện các biện pháp chống lại những kẻ cực đoan."
+      "exampleVi": "Chính phủ đang thực hiện các biện pháp chống lại những kẻ cực đoan.",
+      "definition": "a person who holds extreme political or religious views",
+      "definitionVi": "người có quan điểm chính trị hoặc tôn giáo cực đoan"
     },
     {
       "term": "faction",
@@ -1073,7 +1309,9 @@
       "ipaUk": "/ˈfækʃn/",
       "ipaUs": "/ˈfækʃn/",
       "example": "The party split into two factions.",
-      "exampleTranslation": "Đảng đã chia thành hai phe phái."
+      "exampleVi": "Đảng đã chia thành hai phe phái.",
+      "definition": "a small organised group within a larger one that has opposing views",
+      "definitionVi": "một nhóm nhỏ có tổ chức trong một nhóm lớn hơn mà có những quan điểm đối lập"
     },
     {
       "term": "fairness",
@@ -1082,7 +1320,9 @@
       "ipaUk": "/ˈfeənəs/",
       "ipaUs": "/ˈfernəs/",
       "example": "The fairness of the judge was never questioned.",
-      "exampleTranslation": "Sự công bằng của vị thẩm phán không bao giờ bị nghi ngờ."
+      "exampleVi": "Sự công bằng của vị thẩm phán không bao giờ bị nghi ngờ.",
+      "definition": "the quality of treating people equally and in a reasonable way",
+      "definitionVi": "phẩm chất đối xử với mọi người bình đẳng và hợp lý"
     },
     {
       "term": "feminist",
@@ -1091,7 +1331,9 @@
       "ipaUk": "/ˈfemənɪst/",
       "ipaUs": "/ˈfemənɪst/",
       "example": "She is a well-known feminist who fights for equal pay.",
-      "exampleTranslation": "Cô ấy là một nhà nữ quyền nổi tiếng đấu tranh cho trả lương bình đẳng."
+      "exampleVi": "Cô ấy là một nhà nữ quyền nổi tiếng đấu tranh cho trả lương bình đẳng.",
+      "definition": "a person who supports the belief that women should have the same rights as men",
+      "definitionVi": "người ủng hộ quan điểm rằng phụ nữ cần có quyền bình đẳng như nam giới"
     },
     {
       "term": "firearm",
@@ -1100,7 +1342,9 @@
       "ipaUk": "/ˈfaɪərɑːm/",
       "ipaUs": "/ˈfaɪərɑːrm/",
       "example": "He owns a firearm for protection.",
-      "exampleTranslation": "Anh ấy sở hữu một khẩu súng để bảo vệ."
+      "exampleVi": "Anh ấy sở hữu một khẩu súng để bảo vệ.",
+      "definition": "a weapon, such as a gun or pistol, that shoots bullets",
+      "definitionVi": "vũ khí, như súng trường hoặc súng ngắn, dùng để bắn đạn"
     },
     {
       "term": "flee",
@@ -1109,7 +1353,9 @@
       "ipaUk": "/fliː/",
       "ipaUs": "/fliː/",
       "example": "They had to flee the burning building.",
-      "exampleTranslation": "Họ phải chạy trốn khỏi toà nhà đang cháy."
+      "exampleVi": "Họ phải chạy trốn khỏi toà nhà đang cháy.",
+      "definition": "to run away from a dangerous or unpleasant place or situation",
+      "definitionVi": "chạy trốn khỏi một nơi hoặc tình huống nguy hiểm, khó chịu"
     },
     {
       "term": "gathering",
@@ -1118,7 +1364,9 @@
       "ipaUk": "/ˈɡæðərɪŋ/",
       "ipaUs": "/ˈɡæðərɪŋ/",
       "example": "We had a family gathering last Sunday.",
-      "exampleTranslation": "Chúng tôi đã có một buổi tụ họp gia đình vào Chủ nhật tuần trước."
+      "exampleVi": "Chúng tôi đã có một buổi tụ họp gia đình vào Chủ nhật tuần trước.",
+      "definition": "a meeting or coming together of a group of people",
+      "definitionVi": "cuộc gặp mặt hoặc tụ họp của một nhóm người"
     },
     {
       "term": "genocide",
@@ -1127,7 +1375,9 @@
       "ipaUk": "/ˈdʒenəsaɪd/",
       "ipaUs": "/ˈdʒenəsaɪd/",
       "example": "The international community condemned the genocide in the region.",
-      "exampleTranslation": "Cộng đồng quốc tế lên án tội diệt chủng ở khu vực này."
+      "exampleVi": "Cộng đồng quốc tế lên án tội diệt chủng ở khu vực này.",
+      "definition": "the murder of a large group of people from a particular nation or race",
+      "definitionVi": "hành vi giết hại một nhóm lớn người thuộc một quốc gia hoặc chủng tộc cụ thể"
     },
     {
       "term": "governance",
@@ -1136,7 +1386,9 @@
       "ipaUk": "/ˈɡʌvənəns/",
       "ipaUs": "/ˈɡʌvərnəns/",
       "example": "Good governance is essential for development.",
-      "exampleTranslation": "Quản trị tốt là điều cần thiết cho sự phát triển."
+      "exampleVi": "Quản trị tốt là điều cần thiết cho sự phát triển.",
+      "definition": "the way that an organization or country is controlled and directed",
+      "definitionVi": "cách thức một tổ chức hoặc đất nước được kiểm soát và định hướng"
     },
     {
       "term": "grave",
@@ -1145,7 +1397,9 @@
       "ipaUk": "/ɡreɪv/",
       "ipaUs": "/ɡreɪv/",
       "example": "They visited their grandmother's grave.",
-      "exampleTranslation": "Họ đã đến thăm mộ của bà."
+      "exampleVi": "Họ đã đến thăm mộ của bà.",
+      "definition": "a hole dug in the ground where a dead body is buried",
+      "definitionVi": "hố đào dưới đất nơi chôn cất thi thể người chết"
     },
     {
       "term": "guerrilla",
@@ -1154,7 +1408,9 @@
       "ipaUk": "/ɡəˈrɪlə/",
       "ipaUs": "/ɡəˈrɪlə/",
       "example": "The guerrillas launched a surprise attack on the military base.",
-      "exampleTranslation": "Quân du kích đã phát động một cuộc tấn công bất ngờ vào căn cứ quân sự."
+      "exampleVi": "Quân du kích đã phát động một cuộc tấn công bất ngờ vào căn cứ quân sự.",
+      "definition": "a member of an unofficial military group fighting against regular soldiers",
+      "definitionVi": "thành viên của một nhóm vũ trang không chính quy chiến đấu chống quân đội chính quy"
     },
     {
       "term": "harassment",
@@ -1163,7 +1419,9 @@
       "ipaUk": "/ˈhærəsmənt/",
       "ipaUs": "/həˈræsmənt/",
       "example": "Harassment in the workplace is unacceptable.",
-      "exampleTranslation": "Sự quấy rối ở nơi làm việc là không thể chấp nhận được."
+      "exampleVi": "Sự quấy rối ở nơi làm việc là không thể chấp nhận được.",
+      "definition": "unwanted behaviour that annoys, upsets, or threatens someone",
+      "definitionVi": "hành vi không mong muốn làm phiền, khiến người khác khó chịu hoặc đe dọa họ"
     },
     {
       "term": "harmony",
@@ -1172,7 +1430,9 @@
       "ipaUk": "/ˈhɑːməni/",
       "ipaUs": "/ˈhɑːrməni/",
       "example": "They lived together in perfect harmony.",
-      "exampleTranslation": "Họ sống cùng nhau trong sự hoà hợp hoàn hảo."
+      "exampleVi": "Họ sống cùng nhau trong sự hoà hợp hoàn hảo.",
+      "definition": "a state of peaceful agreement and cooperation between people",
+      "definitionVi": "trạng thái đồng thuận và hòa thuận trong hòa bình giữa mọi người"
     },
     {
       "term": "hostage",
@@ -1181,7 +1441,9 @@
       "ipaUk": "/ˈhɒstɪdʒ/",
       "ipaUs": "/ˈhɑːstɪdʒ/",
       "example": "The terrorists took several hostages during the attack.",
-      "exampleTranslation": "Những kẻ khủng bố đã bắt giữ một số con tin trong cuộc tấn công."
+      "exampleVi": "Những kẻ khủng bố đã bắt giữ một số con tin trong cuộc tấn công.",
+      "definition": "a person who is captured and kept prisoner until demands are met",
+      "definitionVi": "người bị bắt giữ và giam cầm cho đến khi các yêu cầu được đáp ứng"
     },
     {
       "term": "humanitarian",
@@ -1190,7 +1452,9 @@
       "ipaUk": "/hjuːˌmænɪˈteəriən/",
       "ipaUs": "/hjuːˌmænɪˈteriən/",
       "example": "They provided humanitarian aid to the refugees.",
-      "exampleTranslation": "Họ đã cung cấp viện trợ nhân đạo cho người tị nạn."
+      "exampleVi": "Họ đã cung cấp viện trợ nhân đạo cho người tị nạn.",
+      "definition": "connected with helping to improve people's lives and reduce suffering",
+      "definitionVi": "liên quan đến việc giúp đỡ cải thiện đời sống và giảm bớt nỗi đau của con người"
     },
     {
       "term": "identification",
@@ -1199,7 +1463,9 @@
       "ipaUk": "/aɪˌdentɪfɪˈkeɪʃn/",
       "ipaUs": "/aɪˌdentɪfɪˈkeɪʃn/",
       "example": "The identification of the suspect took several hours.",
-      "exampleTranslation": "Việc nhận dạng nghi phạm mất vài giờ."
+      "exampleVi": "Việc nhận dạng nghi phạm mất vài giờ.",
+      "definition": "the act of recognizing who someone is or what something is",
+      "definitionVi": "hành động nhận ra ai đó là ai hoặc thứ gì đó là gì"
     },
     {
       "term": "ideological",
@@ -1208,7 +1474,9 @@
       "ipaUk": "/ˌaɪdiəˈlɒdʒɪkl/",
       "ipaUs": "/ˌaɪdiəˈlɑːdʒɪkl/",
       "example": "The party's ideological stance has shifted over the years.",
-      "exampleTranslation": "Lập trường thuộc hệ tư tưởng của đảng đã thay đổi qua nhiều năm."
+      "exampleVi": "Lập trường thuộc hệ tư tưởng của đảng đã thay đổi qua nhiều năm.",
+      "definition": "based on or relating to a particular set of beliefs or ideas",
+      "definitionVi": "dựa trên hoặc liên quan đến một tập hợp các niềm tin hoặc ý tưởng cụ thể"
     },
     {
       "term": "imprison",
@@ -1217,7 +1485,9 @@
       "ipaUk": "/ɪmˈprɪzn/",
       "ipaUs": "/ɪmˈprɪzn/",
       "example": "The dictator imprisoned his political opponents.",
-      "exampleTranslation": "Nhà độc tài đã bỏ tù các đối thủ chính trị của mình."
+      "exampleVi": "Nhà độc tài đã bỏ tù các đối thủ chính trị của mình.",
+      "definition": "to put someone in prison or keep them in a place they cannot leave",
+      "definitionVi": "nhốt ai đó vào tù hoặc giữ họ ở một nơi mà họ không thể rời đi"
     },
     {
       "term": "imprisonment",
@@ -1226,7 +1496,9 @@
       "ipaUk": "/ɪmˈprɪznmənt/",
       "ipaUs": "/ɪmˈprɪznmənt/",
       "example": "He was sentenced to five years' imprisonment.",
-      "exampleTranslation": "Anh ta bị kết án năm năm tù."
+      "exampleVi": "Anh ta bị kết án năm năm tù.",
+      "definition": "the state of being kept in prison as a punishment",
+      "definitionVi": "tình trạng bị giam giữ trong tù như một hình phạt"
     },
     {
       "term": "indictment",
@@ -1235,7 +1507,9 @@
       "ipaUk": "/ɪnˈdaɪtmənt/",
       "ipaUs": "/ɪnˈdaɪtmənt/",
       "example": "He faces an indictment for murder.",
-      "exampleTranslation": "Anh ta phải đối mặt với bản cáo trạng về tội giết người."
+      "exampleVi": "Anh ta phải đối mặt với bản cáo trạng về tội giết người.",
+      "definition": "an official written statement accusing someone of a crime",
+      "definitionVi": "văn bản chính thức buộc tội ai đó đã phạm một tội ác"
     },
     {
       "term": "inequality",
@@ -1244,7 +1518,9 @@
       "ipaUk": "/ˌɪnɪˈkwɒləti/",
       "ipaUs": "/ˌɪnɪˈkwɑːləti/",
       "example": "Income inequality is a major issue in many countries.",
-      "exampleTranslation": "Bất bình đẳng thu nhập là một vấn đề lớn ở nhiều quốc gia."
+      "exampleVi": "Bất bình đẳng thu nhập là một vấn đề lớn ở nhiều quốc gia.",
+      "definition": "the unfair difference in status, rights, or opportunities between people",
+      "definitionVi": "sự khác biệt bất công về địa vị, quyền lợi hoặc cơ hội giữa mọi người"
     },
     {
       "term": "injustice",
@@ -1253,7 +1529,9 @@
       "ipaUk": "/ɪnˈdʒʌstɪs/",
       "ipaUs": "/ɪnˈdʒʌstɪs/",
       "example": "The court's decision was an injustice to the victim.",
-      "exampleTranslation": "Quyết định của toà án là một sự bất công đối với nạn nhân."
+      "exampleVi": "Quyết định của toà án là một sự bất công đối với nạn nhân.",
+      "definition": "an unfair situation or action in which someone is treated badly",
+      "definitionVi": "tình huống hoặc hành động bất công trong đó ai đó bị đối xử tệ bạc"
     },
     {
       "term": "inmate",
@@ -1262,7 +1540,9 @@
       "ipaUk": "/ˈɪnmeɪt/",
       "ipaUs": "/ˈɪnmeɪt/",
       "example": "The inmate was released after ten years.",
-      "exampleTranslation": "Tù nhân đã được thả sau mười năm."
+      "exampleVi": "Tù nhân đã được thả sau mười năm.",
+      "definition": "a person who is kept in a prison or a hospital for long-term care",
+      "definitionVi": "người bị giam giữ trong tù hoặc điều trị lâu dài trong bệnh viện"
     },
     {
       "term": "insider",
@@ -1271,7 +1551,9 @@
       "ipaUk": "/ɪnˈsaɪdə(r)/",
       "ipaUs": "/ɪnˈsaɪdər/",
       "example": "Only an insider knows the truth.",
-      "exampleTranslation": "Chỉ người trong cuộc mới biết sự thật."
+      "exampleVi": "Chỉ người trong cuộc mới biết sự thật.",
+      "definition": "someone who belongs to an organization and has special knowledge about it",
+      "definitionVi": "người thuộc về một tổ chức và có hiểu biết nội bộ đặc biệt về tổ chức đó"
     },
     {
       "term": "institutional",
@@ -1280,7 +1562,9 @@
       "ipaUk": "/ˌɪnstɪˈtjuːʃənl/",
       "ipaUs": "/ˌɪnstɪˈtuːʃənl/",
       "example": "The report highlights institutional barriers to change.",
-      "exampleTranslation": "Báo cáo nhấn mạnh những rào cản thể chế đối với sự thay đổi."
+      "exampleVi": "Báo cáo nhấn mạnh những rào cản thể chế đối với sự thay đổi.",
+      "definition": "connected with a large organization or its formal rules",
+      "definitionVi": "liên quan đến một tổ chức lớn hoặc các quy tắc chính thức của nó"
     },
     {
       "term": "integrated",
@@ -1289,7 +1573,9 @@
       "ipaUk": "/ˈɪntɪɡreɪtɪd/",
       "ipaUs": "/ˈɪntɪɡreɪtɪd/",
       "example": "We need an integrated transport system.",
-      "exampleTranslation": "Chúng ta cần một hệ thống giao thông liên kết đồng bộ."
+      "exampleVi": "Chúng ta cần một hệ thống giao thông liên kết đồng bộ.",
+      "definition": "having different parts combined into a single, effective system",
+      "definitionVi": "kết hợp nhiều phần khác nhau thành một hệ thống duy nhất và hiệu quả"
     },
     {
       "term": "integration",
@@ -1298,7 +1584,9 @@
       "ipaUk": "/ˌɪntɪˈɡreɪʃn/",
       "ipaUs": "/ˌɪntɪˈɡreɪʃn/",
       "example": "The integration of new employees into the team was smooth.",
-      "exampleTranslation": "Sự hợp nhất nhân viên mới vào nhóm diễn ra suôn sẻ."
+      "exampleVi": "Sự hợp nhất nhân viên mới vào nhóm diễn ra suôn sẻ.",
+      "definition": "the process of combining different things or people into a single whole",
+      "definitionVi": "quá trình kết hợp nhiều người hoặc sự vật khác nhau thành một thể thống nhất"
     },
     {
       "term": "interfere",
@@ -1307,7 +1595,9 @@
       "ipaUk": "/ˌɪntəˈfɪə(r)/",
       "ipaUs": "/ˌɪntərˈfɪr/",
       "example": "Please don't interfere with my work.",
-      "exampleTranslation": "Xin đừng can thiệp vào công việc của tôi."
+      "exampleVi": "Xin đừng can thiệp vào công việc của tôi.",
+      "definition": "to become involved in a situation where you are not wanted or needed",
+      "definitionVi": "tham gia vào một tình huống mà bạn không được mong muốn hoặc không cần thiết"
     },
     {
       "term": "interference",
@@ -1316,7 +1606,9 @@
       "ipaUk": "/ˌɪntəˈfɪərəns/",
       "ipaUs": "/ˌɪntərˈfɪrəns/",
       "example": "She resented his interference in her private life.",
-      "exampleTranslation": "Cô ấy bực bội vì anh ta can thiệp vào đời tư của mình."
+      "exampleVi": "Cô ấy bực bội vì anh ta can thiệp vào đời tư của mình.",
+      "definition": "the act of getting involved in a situation without being invited or wanted",
+      "definitionVi": "hành động can thiệp vào một tình huống mà không được mời hay mong đợi"
     },
     {
       "term": "intervention",
@@ -1325,7 +1617,9 @@
       "ipaUk": "/ˌɪntəˈvenʃn/",
       "ipaUs": "/ˌɪntərˈvenʃn/",
       "example": "The government's intervention helped the economy.",
-      "exampleTranslation": "Sự can thiệp của chính phủ đã giúp ích cho nền kinh tế."
+      "exampleVi": "Sự can thiệp của chính phủ đã giúp ích cho nền kinh tế.",
+      "definition": "the act of becoming involved in an argument or problem to improve it",
+      "definitionVi": "hành động can dự vào một cuộc tranh cãi hoặc vấn đề nhằm cải thiện nó"
     },
     {
       "term": "investigator",
@@ -1334,7 +1628,9 @@
       "ipaUk": "/ɪnˈvestɪɡeɪtə(r)/",
       "ipaUs": "/ɪnˈvestɪɡeɪtər/",
       "example": "The investigator gathered evidence at the scene.",
-      "exampleTranslation": "Điều tra viên thu thập bằng chứng tại hiện trường."
+      "exampleVi": "Điều tra viên thu thập bằng chứng tại hiện trường.",
+      "definition": "a person whose job is to examine a crime, problem, or accident closely",
+      "definitionVi": "người có công việc là kiểm tra kỹ lưỡng một vụ án, vấn đề hoặc tai nạn"
     },
     {
       "term": "isolation",
@@ -1343,7 +1639,9 @@
       "ipaUk": "/ˌaɪsəˈleɪʃn/",
       "ipaUs": "/ˌaɪsəˈleɪʃn/",
       "example": "The patient was kept in isolation to prevent the spread of the disease.",
-      "exampleTranslation": "Bệnh nhân được giữ trong sự cách ly để ngăn chặn sự lây lan của bệnh."
+      "exampleVi": "Bệnh nhân được giữ trong sự cách ly để ngăn chặn sự lây lan của bệnh.",
+      "definition": "the state of being separated from other people or things",
+      "definitionVi": "trạng thái bị tách biệt khỏi những người hoặc sự vật khác"
     },
     {
       "term": "judicial",
@@ -1352,7 +1650,9 @@
       "ipaUk": "/dʒuˈdɪʃl/",
       "ipaUs": "/dʒuˈdɪʃl/",
       "example": "The judicial system ensures fair trials for all citizens.",
-      "exampleTranslation": "Hệ thống tư pháp đảm bảo các phiên toà công bằng cho mọi công dân."
+      "exampleVi": "Hệ thống tư pháp đảm bảo các phiên toà công bằng cho mọi công dân.",
+      "definition": "connected with the court of law, judges, or legal decisions",
+      "definitionVi": "liên quan đến tòa án pháp luật, thẩm phán hoặc các quyết định pháp lý"
     },
     {
       "term": "jurisdiction",
@@ -1361,7 +1661,9 @@
       "ipaUk": "/ˌdʒʊərɪsˈdɪkʃn/",
       "ipaUs": "/ˌdʒʊrɪsˈdɪkʃn/",
       "example": "This case falls under federal jurisdiction.",
-      "exampleTranslation": "Vụ án này thuộc quyền tài phán liên bang."
+      "exampleVi": "Vụ án này thuộc quyền tài phán liên bang.",
+      "definition": "the official authority to make legal decisions and enforce laws",
+      "definitionVi": "thẩm quyền chính thức để đưa ra các quyết định pháp lý và thực thi pháp luật"
     },
     {
       "term": "kidnap",
@@ -1370,7 +1672,9 @@
       "ipaUk": "/ˈkɪdnæp/",
       "ipaUs": "/ˈkɪdnæp/",
       "example": "The criminals planned to kidnap the businessman.",
-      "exampleTranslation": "Những tên tội phạm đã lên kế hoạch bắt cóc doanh nhân."
+      "exampleVi": "Những tên tội phạm đã lên kế hoạch bắt cóc doanh nhân.",
+      "definition": "to take someone away by force and hold them prisoner, often for money",
+      "definitionVi": "dùng vũ lực đưa ai đó đi và giam giữ họ, thường để đòi tiền chuộc"
     },
     {
       "term": "kingdom",
@@ -1379,7 +1683,9 @@
       "ipaUk": "/ˈkɪŋdəm/",
       "ipaUs": "/ˈkɪŋdəm/",
       "example": "The United Kingdom is a kingdom in Europe.",
-      "exampleTranslation": "Vương quốc Anh là một vương quốc ở châu Âu."
+      "exampleVi": "Vương quốc Anh là một vương quốc ở châu Âu.",
+      "definition": "a country ruled by a king or queen",
+      "definitionVi": "đất nước được cai trị bởi một vị vua hoặc nữ hoàng"
     },
     {
       "term": "lawsuit",
@@ -1388,7 +1694,9 @@
       "ipaUk": "/ˈlɔːsuːt/",
       "ipaUs": "/ˈlɔːsuːt/",
       "example": "They filed a lawsuit against the company.",
-      "exampleTranslation": "Họ đã đệ đơn kiện công ty."
+      "exampleVi": "Họ đã đệ đơn kiện công ty.",
+      "definition": "a legal disagreement between people or businesses brought to a court",
+      "definitionVi": "tranh chấp pháp lý giữa các cá nhân hoặc doanh nghiệp được đưa ra tòa án"
     },
     {
       "term": "legislation",
@@ -1397,7 +1705,9 @@
       "ipaUk": "/ˌledʒɪsˈleɪʃn/",
       "ipaUs": "/ˌledʒɪsˈleɪʃn/",
       "example": "New legislation on data protection will come into effect next year.",
-      "exampleTranslation": "Luật mới về bảo vệ dữ liệu sẽ có hiệu lực vào năm tới."
+      "exampleVi": "Luật mới về bảo vệ dữ liệu sẽ có hiệu lực vào năm tới.",
+      "definition": "a law or a set of laws passed by a parliament or official body",
+      "definitionVi": "một điều luật hoặc tập hợp các luật được quốc hội hay cơ quan chính thức thông qua"
     },
     {
       "term": "legislative",
@@ -1406,7 +1716,9 @@
       "ipaUk": "/ˈledʒɪslətɪv/",
       "ipaUs": "/ˈledʒɪsleɪtɪv/",
       "example": "The legislative process can be slow and complex.",
-      "exampleTranslation": "Quá trình lập pháp có thể chậm và phức tạp."
+      "exampleVi": "Quá trình lập pháp có thể chậm và phức tạp.",
+      "definition": "connected with the power and process of making laws",
+      "definitionVi": "liên quan đến quyền lực và quy trình làm luật"
     },
     {
       "term": "legislature",
@@ -1415,7 +1727,9 @@
       "ipaUk": "/ˈledʒɪslətʃə(r)/",
       "ipaUs": "/ˈledʒɪsleɪtʃər/",
       "example": "The legislature passed a new education bill yesterday.",
-      "exampleTranslation": "Cơ quan lập pháp đã thông qua một dự luật giáo dục mới ngày hôm qua."
+      "exampleVi": "Cơ quan lập pháp đã thông qua một dự luật giáo dục mới ngày hôm qua.",
+      "definition": "the group of people who have the official power to make or change laws",
+      "definitionVi": "nhóm người có quyền hạn chính thức để ban hành hoặc sửa đổi luật"
     },
     {
       "term": "lesbian",
@@ -1424,7 +1738,9 @@
       "ipaUk": "/ˈlezbiən/",
       "ipaUs": "/ˈlezbiən/",
       "example": "The film tells the story of a lesbian couple.",
-      "exampleTranslation": "Bộ phim kể câu chuyện về một cặp đôi đồng tính nữ."
+      "exampleVi": "Bộ phim kể câu chuyện về một cặp đôi đồng tính nữ.",
+      "definition": "describes a woman who is sexually or romantically attracted to other women",
+      "definitionVi": "chỉ người phụ nữ bị thu hút về mặt tình dục hoặc tình cảm bởi những phụ nữ khác"
     },
     {
       "term": "liable",
@@ -1433,7 +1749,9 @@
       "ipaUk": "/ˈlaɪəbl/",
       "ipaUs": "/ˈlaɪəbl/",
       "example": "The company is liable for any damage caused by its products.",
-      "exampleTranslation": "Công ty chịu trách nhiệm cho bất kỳ thiệt hại nào do sản phẩm của mình gây ra."
+      "exampleVi": "Công ty chịu trách nhiệm cho bất kỳ thiệt hại nào do sản phẩm của mình gây ra.",
+      "definition": "having legal responsibility to pay for or do something",
+      "definitionVi": "có trách nhiệm pháp lý phải trả tiền hoặc làm điều gì đó"
     },
     {
       "term": "liberation",
@@ -1442,7 +1760,9 @@
       "ipaUk": "/ˌlɪbəˈreɪʃn/",
       "ipaUs": "/ˌlɪbəˈreɪʃn/",
       "example": "The liberation of the prisoners was a moment of great joy.",
-      "exampleTranslation": "Sự giải phóng các tù nhân là một khoảnh khắc vui mừng lớn."
+      "exampleVi": "Sự giải phóng các tù nhân là một khoảnh khắc vui mừng lớn.",
+      "definition": "the act of setting someone free from imprisonment or control",
+      "definitionVi": "hành động giải thoát ai đó khỏi cảnh tù đày hoặc sự kiểm soát"
     },
     {
       "term": "liberty",
@@ -1451,7 +1771,9 @@
       "ipaUk": "/ˈlɪbəti/",
       "ipaUs": "/ˈlɪbərti/",
       "example": "They fought for liberty and justice.",
-      "exampleTranslation": "Họ đấu tranh cho tự do và công lý."
+      "exampleVi": "Họ đấu tranh cho tự do và công lý.",
+      "definition": "the state of being free to live or act as you choose",
+      "definitionVi": "tình trạng được tự do sống hoặc hành động theo ý mình chọn"
     },
     {
       "term": "license",
@@ -1460,7 +1782,9 @@
       "ipaUk": "/ˈlaɪsns/",
       "ipaUs": "/ˈlaɪsns/",
       "example": "The city licenses new restaurants every year.",
-      "exampleTranslation": "Thành phố cấp phép cho các nhà hàng mới mỗi năm."
+      "exampleVi": "Thành phố cấp phép cho các nhà hàng mới mỗi năm.",
+      "definition": "to give official permission for someone to do or own something",
+      "definitionVi": "trao sự cho phép chính thức để ai đó làm hoặc sở hữu thứ gì"
     },
     {
       "term": "magistrate",
@@ -1469,7 +1793,9 @@
       "ipaUk": "/ˈmædʒɪstreɪt/",
       "ipaUs": "/ˈmædʒɪstreɪt/",
       "example": "The magistrate heard the case and gave a verdict.",
-      "exampleTranslation": "Vị thẩm phán đã nghe vụ án và đưa ra phán quyết."
+      "exampleVi": "Vị thẩm phán đã nghe vụ án và đưa ra phán quyết.",
+      "definition": "an official who acts as a judge in lower courts of law",
+      "definitionVi": "một viên chức đóng vai trò thẩm phán ở các toà án cấp dưới"
     },
     {
       "term": "mainstream",
@@ -1478,7 +1804,9 @@
       "ipaUk": "/ˈmeɪnstriːm/",
       "ipaUs": "/ˈmeɪnstriːm/",
       "example": "His views are now part of the mainstream.",
-      "exampleTranslation": "Quan điểm của ông ấy giờ đã trở thành một phần của dòng chính thống."
+      "exampleVi": "Quan điểm của ông ấy giờ đã trở thành một phần của dòng chính thống.",
+      "definition": "the ideas, attitudes, or activities shared by most people in a society",
+      "definitionVi": "những quan điểm, thái độ hoặc hoạt động được đa số mọi người chia sẻ"
     },
     {
       "term": "mandate",
@@ -1487,7 +1815,9 @@
       "ipaUk": "/ˈmændeɪt/",
       "ipaUs": "/ˈmændeɪt/",
       "example": "The government has a mandate to increase taxes.",
-      "exampleTranslation": "Chính phủ được cử tri uỷ nhiệm để tăng thuế."
+      "exampleVi": "Chính phủ được cử tri uỷ nhiệm để tăng thuế.",
+      "definition": "the authority given to an elected official or government by voters",
+      "definitionVi": "quyền hạn do các cử tri trao cho một chính phủ hoặc quan chức dân cử"
     },
     {
       "term": "massacre",
@@ -1496,7 +1826,9 @@
       "ipaUk": "/ˈmæsəkə(r)/",
       "ipaUs": "/ˈmæsəkər/",
       "example": "The massacre of innocent civilians shocked the world.",
-      "exampleTranslation": "Cuộc thảm sát thường dân vô tội đã gây chấn động thế giới."
+      "exampleVi": "Cuộc thảm sát thường dân vô tội đã gây chấn động thế giới.",
+      "definition": "the violent killing of a large number of people",
+      "definitionVi": "hành vi giết hại dã man một số lượng lớn người"
     },
     {
       "term": "migration",
@@ -1505,7 +1837,9 @@
       "ipaUk": "/maɪˈɡreɪʃn/",
       "ipaUs": "/maɪˈɡreɪʃn/",
       "example": "Scientists are studying the migration of birds.",
-      "exampleTranslation": "Các nhà khoa học đang nghiên cứu sự di cư của loài chim."
+      "exampleVi": "Các nhà khoa học đang nghiên cứu sự di cư của loài chim.",
+      "definition": "the movement of large numbers of animals or people from one place to another",
+      "definitionVi": "sự di chuyển của một lượng lớn động vật hoặc con người từ nơi này sang nơi khác"
     },
     {
       "term": "militant",
@@ -1514,7 +1848,9 @@
       "ipaUk": "/ˈmɪlɪtənt/",
       "ipaUs": "/ˈmɪlɪtənt/",
       "example": "The union has become more militant in recent years.",
-      "exampleTranslation": "Những năm gần đây, công đoàn ngày càng đấu tranh quyết liệt hơn."
+      "exampleVi": "Những năm gần đây, công đoàn ngày càng đấu tranh quyết liệt hơn.",
+      "definition": "describes someone willing to use strong, forceful, or extreme methods to achieve a goal",
+      "definitionVi": "miêu tả người sẵn sàng dùng các biện pháp mạnh mẽ hoặc cực đoan để đạt mục tiêu"
     },
     {
       "term": "militia",
@@ -1523,7 +1859,9 @@
       "ipaUk": "/məˈlɪʃə/",
       "ipaUs": "/məˈlɪʃə/",
       "example": "The militia was called up during the emergency.",
-      "exampleTranslation": "Dân quân đã được triệu tập trong tình trạng khẩn cấp."
+      "exampleVi": "Dân quân đã được triệu tập trong tình trạng khẩn cấp.",
+      "definition": "a group of ordinary people trained as soldiers to fight in emergencies",
+      "definitionVi": "một nhóm thường dân được huấn luyện làm lính để chiến đấu trong trường hợp khẩn cấp"
     },
     {
       "term": "missile",
@@ -1532,7 +1870,9 @@
       "ipaUk": "/ˈmɪsaɪl/",
       "ipaUs": "/ˈmɪsl/",
       "example": "The country tested a new missile capable of reaching distant targets.",
-      "exampleTranslation": "Quốc gia đó đã thử nghiệm một loại tên lửa mới có khả năng vươn tới các mục tiêu xa."
+      "exampleVi": "Quốc gia đó đã thử nghiệm một loại tên lửa mới có khả năng vươn tới các mục tiêu xa.",
+      "definition": "a weapon that flies through the air and explodes when it hits a target",
+      "definitionVi": "một loại vũ khí bay trong không khí và phát nổ khi bắn trúng mục tiêu"
     },
     {
       "term": "mob",
@@ -1541,7 +1881,9 @@
       "ipaUk": "/mɒb/",
       "ipaUs": "/mɑːb/",
       "example": "The mob gathered outside the courthouse, demanding justice.",
-      "exampleTranslation": "Đám đông hỗn loạn tụ tập bên ngoài toà án, đòi công lý."
+      "exampleVi": "Đám đông hỗn loạn tụ tập bên ngoài toà án, đòi công lý.",
+      "definition": "a large, disorderly crowd of people that is likely to cause violence",
+      "definitionVi": "một đám đông lớn, hỗn loạn và có khả năng gây bạo lực"
     },
     {
       "term": "mobilise",
@@ -1550,7 +1892,9 @@
       "ipaUk": "/ˈməʊbəlaɪz/",
       "ipaUs": "/ˈmoʊbəlaɪz/",
       "example": "The union mobilised thousands of workers to protest against the cuts.",
-      "exampleTranslation": "Công đoàn đã huy động hàng nghìn công nhân phản đối việc cắt giảm."
+      "exampleVi": "Công đoàn đã huy động hàng nghìn công nhân phản đối việc cắt giảm.",
+      "definition": "to bring people or resources together to take action",
+      "definitionVi": "tập hợp người hoặc các nguồn lực lại với nhau để hành động"
     },
     {
       "term": "morality",
@@ -1559,7 +1903,9 @@
       "ipaUk": "/məˈræləti/",
       "ipaUs": "/məˈræləti/",
       "example": "The debate focused on the morality of capital punishment.",
-      "exampleTranslation": "Cuộc tranh luận tập trung vào tính đạo đức của án tử hình."
+      "exampleVi": "Cuộc tranh luận tập trung vào tính đạo đức của án tử hình.",
+      "definition": "principles concerning the distinction between right and wrong behaviour",
+      "definitionVi": "các nguyên tắc liên quan đến sự phân biệt giữa hành vi đúng và sai"
     },
     {
       "term": "nationwide",
@@ -1568,7 +1914,9 @@
       "ipaUk": "/ˌneɪʃnˈwaɪd/",
       "ipaUs": "/ˌneɪʃnˈwaɪd/",
       "example": "The company launched a nationwide advertising campaign.",
-      "exampleTranslation": "Công ty đã phát động một chiến dịch quảng cáo toàn quốc."
+      "exampleVi": "Công ty đã phát động một chiến dịch quảng cáo toàn quốc.",
+      "definition": "happening or existing in all parts of a country",
+      "definitionVi": "diễn ra hoặc hiện hữu ở tất cả các khu vực của một quốc gia"
     },
     {
       "term": "naval",
@@ -1577,7 +1925,9 @@
       "ipaUk": "/ˈneɪvl/",
       "ipaUs": "/ˈneɪvl/",
       "example": "The country has a strong naval force.",
-      "exampleTranslation": "Quốc gia này có một lực lượng hải quân mạnh."
+      "exampleVi": "Quốc gia này có một lực lượng hải quân mạnh.",
+      "definition": "connected with a country's navy or ships used in war",
+      "definitionVi": "liên quan đến lực lượng hải quân của một quốc gia hoặc tàu thuyền dùng trong chiến tranh"
     },
     {
       "term": "neglect",
@@ -1586,7 +1936,9 @@
       "ipaUk": "/nɪˈɡlekt/",
       "ipaUs": "/nɪˈɡlekt/",
       "example": "He neglected his duties.",
-      "exampleTranslation": "Anh ấy đã bỏ bê nhiệm vụ của mình."
+      "exampleVi": "Anh ấy đã bỏ bê nhiệm vụ của mình.",
+      "definition": "to fail to care for or pay enough attention to something or someone",
+      "definitionVi": "không chăm sóc hoặc không dành đủ sự quan tâm cho điều gì hoặc ai đó"
     },
     {
       "term": "nominate",
@@ -1595,7 +1947,9 @@
       "ipaUk": "/ˈnɒmɪneɪt/",
       "ipaUs": "/ˈnɑːmɪneɪt/",
       "example": "The committee decided to nominate her for the award.",
-      "exampleTranslation": "Uỷ ban quyết định đề cử cô ấy cho giải thưởng."
+      "exampleVi": "Uỷ ban quyết định đề cử cô ấy cho giải thưởng.",
+      "definition": "to officially suggest someone for a job, position, or prize",
+      "definitionVi": "chính thức đề xuất ai đó cho một công việc, vị trí hoặc giải thưởng"
     },
     {
       "term": "nomination",
@@ -1604,7 +1958,9 @@
       "ipaUk": "/ˌnɒmɪˈneɪʃn/",
       "ipaUs": "/ˌnɑːmɪˈneɪʃn/",
       "example": "His nomination for the position was unexpected.",
-      "exampleTranslation": "Việc anh ấy được đề cử vào vị trí đó thật bất ngờ."
+      "exampleVi": "Việc anh ấy được đề cử vào vị trí đó thật bất ngờ.",
+      "definition": "the act of officially proposing someone for a position or award",
+      "definitionVi": "hành động chính thức giới thiệu ai đó cho một vị trí hoặc giải thưởng"
     },
     {
       "term": "nominee",
@@ -1613,7 +1969,9 @@
       "ipaUk": "/ˌnɒmɪˈniː/",
       "ipaUs": "/ˌnɑːmɪˈniː/",
       "example": "The nominee for the presidency gave a speech.",
-      "exampleTranslation": "Ứng cử viên cho chức tổng thống đã có bài phát biểu."
+      "exampleVi": "Ứng cử viên cho chức tổng thống đã có bài phát biểu.",
+      "definition": "a person who has been chosen or suggested for an official position",
+      "definitionVi": "người đã được lựa chọn hoặc gợi ý cho một chức vụ chính thức"
     },
     {
       "term": "notorious",
@@ -1622,7 +1980,9 @@
       "ipaUk": "/nəʊˈtɔːriəs/",
       "ipaUs": "/noʊˈtɔːriəs/",
       "example": "That area is notorious for crime.",
-      "exampleTranslation": "Khu vực đó khét tiếng về tội phạm."
+      "exampleVi": "Khu vực đó khét tiếng về tội phạm.",
+      "definition": "well known for something bad",
+      "definitionVi": "nổi tiếng vì một điều gì đó xấu xa"
     },
     {
       "term": "oblige",
@@ -1631,7 +1991,9 @@
       "ipaUk": "/əˈblaɪdʒ/",
       "ipaUs": "/əˈblaɪdʒ/",
       "example": "The law obliges companies to pay taxes.",
-      "exampleTranslation": "Luật pháp bắt buộc các công ty phải nộp thuế."
+      "exampleVi": "Luật pháp bắt buộc các công ty phải nộp thuế.",
+      "definition": "to force someone to do something because of a law or duty",
+      "definitionVi": "bắt buộc ai đó làm việc gì đó vì luật pháp hoặc nghĩa vụ"
     },
     {
       "term": "outsider",
@@ -1640,7 +2002,9 @@
       "ipaUk": "/ˌaʊtˈsaɪdə(r)/",
       "ipaUs": "/ˌaʊtˈsaɪdər/",
       "example": "As an outsider, he found it hard to fit in.",
-      "exampleTranslation": "Là một người ngoài cuộc, anh ấy thấy khó hoà nhập."
+      "exampleVi": "Là một người ngoài cuộc, anh ấy thấy khó hoà nhập.",
+      "definition": "a person who does not belong to a particular group or organization",
+      "definitionVi": "một người không thuộc về một nhóm hoặc tổ chức cụ thể nào đó"
     },
     {
       "term": "parliamentary",
@@ -1649,7 +2013,9 @@
       "ipaUk": "/ˌpɑːləˈmentri/",
       "ipaUs": "/ˌpɑːrləˈmentri/",
       "example": "The country has a parliamentary system.",
-      "exampleTranslation": "Đất nước này theo chế độ nghị viện."
+      "exampleVi": "Đất nước này theo chế độ nghị viện.",
+      "definition": "connected with or having a parliament",
+      "definitionVi": "liên quan đến hoặc có một cơ quan nghị viện"
     },
     {
       "term": "patrol",
@@ -1658,7 +2024,9 @@
       "ipaUk": "/pəˈtrəʊl/",
       "ipaUs": "/pəˈtroʊl/",
       "example": "The soldiers went on a patrol around the camp.",
-      "exampleTranslation": "Những người lính đi tuần tra quanh doanh trại."
+      "exampleVi": "Những người lính đi tuần tra quanh doanh trại.",
+      "definition": "the action of checking an area regularly for security reasons",
+      "definitionVi": "hành động kiểm tra một khu vực thường xuyên vì lý do an ninh"
     },
     {
       "term": "patron",
@@ -1667,7 +2035,9 @@
       "ipaUk": "/ˈpeɪtrən/",
       "ipaUs": "/ˈpeɪtrən/",
       "example": "She is a generous patron of the arts.",
-      "exampleTranslation": "Bà ấy là một người bảo trợ hào phóng cho nghệ thuật."
+      "exampleVi": "Bà ấy là một người bảo trợ hào phóng cho nghệ thuật.",
+      "definition": "a person who gives financial or other support to a person or group",
+      "definitionVi": "một người hỗ trợ về tài chính hoặc hình thức khác cho người hoặc nhóm người"
     },
     {
       "term": "petition",
@@ -1676,7 +2046,9 @@
       "ipaUk": "/pəˈtɪʃn/",
       "ipaUs": "/pəˈtɪʃn/",
       "example": "They signed a petition to save the park.",
-      "exampleTranslation": "Họ đã ký một đơn thỉnh nguyện để cứu công viên."
+      "exampleVi": "Họ đã ký một đơn thỉnh nguyện để cứu công viên.",
+      "definition": "an official written document signed by many people asking for something to change",
+      "definitionVi": "văn bản chính thức được nhiều người ký để yêu cầu thay đổi điều gì đó"
     },
     {
       "term": "pioneer",
@@ -1685,7 +2057,9 @@
       "ipaUk": "/ˌpaɪəˈnɪə(r)/",
       "ipaUs": "/ˌpaɪəˈnɪr/",
       "example": "She was a pioneer in the field of computer science.",
-      "exampleTranslation": "Bà ấy là người tiên phong trong lĩnh vực khoa học máy tính."
+      "exampleVi": "Bà ấy là người tiên phong trong lĩnh vực khoa học máy tính.",
+      "definition": "one of the first people to do, develop, or explore something new",
+      "definitionVi": "một trong những người đầu tiên làm, phát triển hoặc khám phá điều gì đó mới mẻ"
     },
     {
       "term": "pirate",
@@ -1694,7 +2068,9 @@
       "ipaUk": "/ˈpaɪrət/",
       "ipaUs": "/ˈpaɪrət/",
       "example": "The pirate sailed the seas looking for treasure.",
-      "exampleTranslation": "Tên cướp biển lênh đênh trên biển tìm kho báu."
+      "exampleVi": "Tên cướp biển lênh đênh trên biển tìm kho báu.",
+      "definition": "a person on a ship who attacks and robs other ships at sea",
+      "definitionVi": "một kẻ trên tàu tấn công và cướp các con tàu khác trên biển"
     },
     {
       "term": "poll",
@@ -1703,7 +2079,9 @@
       "ipaUk": "/pəʊl/",
       "ipaUs": "/poʊl/",
       "example": "The latest poll shows the candidate leading by 10 points.",
-      "exampleTranslation": "Cuộc thăm dò mới nhất cho thấy ứng cử viên dẫn trước 10 điểm."
+      "exampleVi": "Cuộc thăm dò mới nhất cho thấy ứng cử viên dẫn trước 10 điểm.",
+      "definition": "the process of asking people questions to discover their opinions",
+      "definitionVi": "quá trình phỏng vấn mọi người để tìm hiểu quan điểm của họ"
     },
     {
       "term": "post-war",
@@ -1712,7 +2090,9 @@
       "ipaUk": "/ˌpəʊst ˈwɔː(r)/",
       "ipaUs": "/ˌpoʊst ˈwɔːr/",
       "example": "The country experienced rapid growth in the post-war period.",
-      "exampleTranslation": "Đất nước đã trải qua sự tăng trưởng nhanh chóng trong thời kỳ hậu chiến."
+      "exampleVi": "Đất nước đã trải qua sự tăng trưởng nhanh chóng trong thời kỳ hậu chiến.",
+      "definition": "happening or existing in the period after a war has ended",
+      "definitionVi": "xảy ra hoặc tồn tại trong khoảng thời gian sau khi một cuộc chiến kết thúc"
     },
     {
       "term": "precedent",
@@ -1721,7 +2101,9 @@
       "ipaUk": "/ˈpresɪdənt/",
       "ipaUs": "/ˈpresɪdənt/",
       "example": "The court's decision set a legal precedent.",
-      "exampleTranslation": "Quyết định của toà án đã tạo ra một tiền lệ pháp lý."
+      "exampleVi": "Quyết định của toà án đã tạo ra một tiền lệ pháp lý.",
+      "definition": "an earlier action or decision that serves as an example for later situations",
+      "definitionVi": "hành động hoặc quyết định trước đó làm gương cho các tình huống sau này"
     },
     {
       "term": "prejudice",
@@ -1730,7 +2112,9 @@
       "ipaUk": "/ˈpredʒədɪs/",
       "ipaUs": "/ˈpredʒədɪs/",
       "example": "We need to fight against racial prejudice.",
-      "exampleTranslation": "Chúng ta cần đấu tranh chống lại định kiến chủng tộc."
+      "exampleVi": "Chúng ta cần đấu tranh chống lại định kiến chủng tộc.",
+      "definition": "an unfair feeling of dislike for a person or group based on their race, sex, or religion",
+      "definitionVi": "cảm giác không thích bất công đối với một người hoặc nhóm dựa vào chủng tộc, giới tính hoặc tôn giáo"
     },
     {
       "term": "preside",
@@ -1739,7 +2123,9 @@
       "ipaUk": "/prɪˈzaɪd/",
       "ipaUs": "/prɪˈzaɪd/",
       "example": "The judge will preside over the trial.",
-      "exampleTranslation": "Thẩm phán sẽ chủ trì phiên toà."
+      "exampleVi": "Thẩm phán sẽ chủ trì phiên toà.",
+      "definition": "to be in charge of an official meeting, trial, or event",
+      "definitionVi": "chịu trách nhiệm điều hành một cuộc họp, phiên toà hoặc sự kiện chính thức"
     },
     {
       "term": "presidency",
@@ -1748,7 +2134,9 @@
       "ipaUk": "/ˈprezɪdənsi/",
       "ipaUs": "/ˈprezɪdənsi/",
       "example": "His presidency was marked by significant economic reforms.",
-      "exampleTranslation": "Nhiệm kỳ tổng thống của ông được đánh dấu bằng những cải cách kinh tế quan trọng."
+      "exampleVi": "Nhiệm kỳ tổng thống của ông được đánh dấu bằng những cải cách kinh tế quan trọng.",
+      "definition": "the position or period of being president of a country or organization",
+      "definitionVi": "vị trí hoặc khoảng thời gian giữ chức tổng thống của một quốc gia hoặc tổ chức"
     },
     {
       "term": "presidential",
@@ -1757,7 +2145,9 @@
       "ipaUk": "/ˌprezɪˈdenʃl/",
       "ipaUs": "/ˌprezɪˈdenʃl/",
       "example": "The presidential election will take place next year.",
-      "exampleTranslation": "Cuộc bầu cử tổng thống sẽ diễn ra vào năm tới."
+      "exampleVi": "Cuộc bầu cử tổng thống sẽ diễn ra vào năm tới.",
+      "definition": "connected with a president",
+      "definitionVi": "liên quan đến một vị tổng thống"
     },
     {
       "term": "privilege",
@@ -1766,7 +2156,9 @@
       "ipaUk": "/ˈprɪvəlɪdʒ/",
       "ipaUs": "/ˈprɪvəlɪdʒ/",
       "example": "Access to education is a privilege, not a right everywhere.",
-      "exampleTranslation": "Tiếp cận giáo dục là một đặc quyền, không phải là quyền ở mọi nơi."
+      "exampleVi": "Tiếp cận giáo dục là một đặc quyền, không phải là quyền ở mọi nơi.",
+      "definition": "a special right or advantage that only one person or group has",
+      "definitionVi": "quyền lợi hoặc lợi thế đặc biệt mà chỉ một người hoặc nhóm người có được"
     },
     {
       "term": "probe",
@@ -1775,7 +2167,9 @@
       "ipaUk": "/prəʊb/",
       "ipaUs": "/proʊb/",
       "example": "The police launched a probe into the corruption scandal.",
-      "exampleTranslation": "Cảnh sát đã mở một cuộc điều tra về vụ bê bối tham nhũng."
+      "exampleVi": "Cảnh sát đã mở một cuộc điều tra về vụ bê bối tham nhũng.",
+      "definition": "a complete and careful examination of something to find the truth",
+      "definitionVi": "một sự kiểm tra kỹ lưỡng và hoàn chỉnh về điều gì đó nhằm tìm ra sự thật"
     },
     {
       "term": "proceeding",
@@ -1784,7 +2178,9 @@
       "ipaUk": "/prəˈsiːdɪŋ/",
       "ipaUs": "/prəˈsiːdɪŋ/",
       "example": "The court proceedings lasted several hours.",
-      "exampleTranslation": "Quá trình tố tụng tại toà kéo dài vài giờ."
+      "exampleVi": "Quá trình tố tụng tại toà kéo dài vài giờ.",
+      "definition": "an official legal action or process taken in a court of law",
+      "definitionVi": "hành động hoặc tiến trình pháp lý chính thức được thực hiện tại một toà án"
     },
     {
       "term": "propaganda",
@@ -1793,7 +2189,9 @@
       "ipaUk": "/ˌprɒpəˈɡændə/",
       "ipaUs": "/ˌprɑːpəˈɡændə/",
       "example": "The government used propaganda to gain support for the war.",
-      "exampleTranslation": "Chính phủ đã sử dụng tuyên truyền để giành sự ủng hộ cho cuộc chiến."
+      "exampleVi": "Chính phủ đã sử dụng tuyên truyền để giành sự ủng hộ cho cuộc chiến.",
+      "definition": "information used to promote a political point of view, often biased or misleading",
+      "definitionVi": "thông tin dùng để quảng bá quan điểm chính trị, thường mang tính thiên vị hoặc sai lệch"
     },
     {
       "term": "prosecute",
@@ -1802,7 +2200,9 @@
       "ipaUk": "/ˈprɒsɪkjuːt/",
       "ipaUs": "/ˈprɑːsɪkjuːt/",
       "example": "The company decided to prosecute the former employee for fraud.",
-      "exampleTranslation": "Công ty quyết định truy tố nhân viên cũ vì tội lừa đảo."
+      "exampleVi": "Công ty quyết định truy tố nhân viên cũ vì tội lừa đảo.",
+      "definition": "to officially accuse someone of a crime in a court of law",
+      "definitionVi": "chính thức buộc tội ai đó phạm tội trước tòa án"
     },
     {
       "term": "prosecution",
@@ -1811,7 +2211,9 @@
       "ipaUk": "/ˌprɒsɪˈkjuːʃn/",
       "ipaUs": "/ˌprɑːsɪˈkjuːʃn/",
       "example": "The prosecution of the case took several months.",
-      "exampleTranslation": "Việc truy tố vụ án mất vài tháng."
+      "exampleVi": "Việc truy tố vụ án mất vài tháng.",
+      "definition": "the process of officially charging someone with a crime in court",
+      "definitionVi": "quá trình chính thức truy tố ai đó về một tội danh trước tòa"
     },
     {
       "term": "prosecutor",
@@ -1820,7 +2222,9 @@
       "ipaUk": "/ˈprɒsɪkjuːtə(r)/",
       "ipaUs": "/ˈprɑːsɪkjuːtər/",
       "example": "The prosecutor presented strong evidence in court.",
-      "exampleTranslation": "Công tố viên đã trình bày bằng chứng mạnh mẽ trước toà."
+      "exampleVi": "Công tố viên đã trình bày bằng chứng mạnh mẽ trước toà.",
+      "definition": "a lawyer who tries to prove in court that an accused person is guilty",
+      "definitionVi": "luật sư cố gắng chứng minh trước tòa rằng bị cáo có tội"
     },
     {
       "term": "raid",
@@ -1829,7 +2233,9 @@
       "ipaUk": "/reɪd/",
       "ipaUs": "/reɪd/",
       "example": "The troops carried out a night raid on the enemy camp.",
-      "exampleTranslation": "Quân lính đã tiến hành một cuộc đột kích ban đêm vào trại địch."
+      "exampleVi": "Quân lính đã tiến hành một cuộc đột kích ban đêm vào trại địch.",
+      "definition": "a sudden, surprise attack on an enemy or place",
+      "definitionVi": "một cuộc tấn công bất ngờ vào kẻ thù hoặc một địa điểm"
     },
     {
       "term": "rally",
@@ -1838,7 +2244,9 @@
       "ipaUk": "/ˈræli/",
       "ipaUs": "/ˈræli/",
       "example": "Thousands attended the political rally.",
-      "exampleTranslation": "Hàng ngàn người đã tham dự cuộc mít tinh chính trị."
+      "exampleVi": "Hàng ngàn người đã tham dự cuộc mít tinh chính trị.",
+      "definition": "a large public meeting held to support an idea or political party",
+      "definitionVi": "một cuộc tụ họp lớn của công chúng nhằm ủng hộ một ý kiến hay đảng phái"
     },
     {
       "term": "rape",
@@ -1847,7 +2255,9 @@
       "ipaUk": "/reɪp/",
       "ipaUs": "/reɪp/",
       "example": "Rape is a serious crime.",
-      "exampleTranslation": "Hiếp dâm là một tội ác nghiêm trọng."
+      "exampleVi": "Hiếp dâm là một tội ác nghiêm trọng.",
+      "definition": "the crime of forcing someone to have sex against their will",
+      "definitionVi": "tội ác ép buộc ai đó quan hệ tình dục trái với ý muốn của họ"
     },
     {
       "term": "rebel",
@@ -1856,7 +2266,9 @@
       "ipaUk": "/ˈrebl/",
       "ipaUs": "/ˈrebl/",
       "example": "The rebels took control of the city.",
-      "exampleTranslation": "Những kẻ nổi loạn đã kiểm soát thành phố."
+      "exampleVi": "Những kẻ nổi loạn đã kiểm soát thành phố.",
+      "definition": "a person who fights against their country's government or leaders",
+      "definitionVi": "người chiến đấu chống lại chính phủ hoặc các nhà lãnh đạo của đất nước"
     },
     {
       "term": "rebellion",
@@ -1865,7 +2277,9 @@
       "ipaUk": "/rɪˈbeljən/",
       "ipaUs": "/rɪˈbeljən/",
       "example": "The rebellion was quickly suppressed.",
-      "exampleTranslation": "Cuộc nổi loạn nhanh chóng bị đàn áp."
+      "exampleVi": "Cuộc nổi loạn nhanh chóng bị đàn áp.",
+      "definition": "an armed fight by many people against the government or leaders",
+      "definitionVi": "một cuộc chiến vũ trang của nhiều người chống lại chính quyền"
     },
     {
       "term": "referendum",
@@ -1874,7 +2288,9 @@
       "ipaUk": "/ˌrefəˈrendəm/",
       "ipaUs": "/ˌrefəˈrendəm/",
       "example": "The government held a referendum on the new constitution.",
-      "exampleTranslation": "Chính phủ đã tổ chức trưng cầu dân ý về hiến pháp mới."
+      "exampleVi": "Chính phủ đã tổ chức trưng cầu dân ý về hiến pháp mới.",
+      "definition": "an occasion when all citizens can vote on an important public issue",
+      "definitionVi": "dịp mà mọi công dân có thể bỏ phiếu về một vấn đề công quan trọng"
     },
     {
       "term": "reform",
@@ -1883,7 +2299,9 @@
       "ipaUk": "/rɪˈfɔːm/",
       "ipaUs": "/rɪˈfɔːrm/",
       "example": "The government introduced a reform to improve the healthcare system.",
-      "exampleTranslation": "Chính phủ đã đưa ra một cuộc cải cách để cải thiện hệ thống chăm sóc sức khoẻ."
+      "exampleVi": "Chính phủ đã đưa ra một cuộc cải cách để cải thiện hệ thống chăm sóc sức khoẻ.",
+      "definition": "a change made to a system, law, or organization to make it better",
+      "definitionVi": "sự thay đổi đối với một hệ thống, luật pháp hoặc tổ chức để làm nó tốt hơn"
     },
     {
       "term": "refuge",
@@ -1892,7 +2310,9 @@
       "ipaUk": "/ˈrefjuːdʒ/",
       "ipaUs": "/ˈrefjuːdʒ/",
       "example": "They sought refuge in a nearby shelter during the storm.",
-      "exampleTranslation": "Họ tìm nơi trú ẩn trong một nhà tạm trú gần đó trong cơn bão."
+      "exampleVi": "Họ tìm nơi trú ẩn trong một nhà tạm trú gần đó trong cơn bão.",
+      "definition": "protection or shelter from danger, trouble, or bad weather",
+      "definitionVi": "sự bảo vệ hoặc nơi trú ẩn khỏi nguy hiểm, rắc rối hoặc thời tiết xấu"
     },
     {
       "term": "regulator",
@@ -1901,7 +2321,9 @@
       "ipaUk": "/ˈreɡjuleɪtə(r)/",
       "ipaUs": "/ˈreɡjuleɪtər/",
       "example": "The regulator approved the new safety standards.",
-      "exampleTranslation": "Cơ quan quản lý đã phê duyệt các tiêu chuẩn an toàn mới."
+      "exampleVi": "Cơ quan quản lý đã phê duyệt các tiêu chuẩn an toàn mới.",
+      "definition": "an official organization that makes sure rules and laws are followed",
+      "definitionVi": "cơ quan chính thức bảo đảm các quy tắc và luật pháp được tuân thủ"
     },
     {
       "term": "regulatory",
@@ -1910,7 +2332,9 @@
       "ipaUk": "/ˈreɡjələtəri/",
       "ipaUs": "/ˈreɡjələtɔːri/",
       "example": "The company must comply with regulatory standards.",
-      "exampleTranslation": "Công ty phải tuân thủ các tiêu chuẩn thuộc quy định."
+      "exampleVi": "Công ty phải tuân thủ các tiêu chuẩn thuộc quy định.",
+      "definition": "relating to official rules and laws",
+      "definitionVi": "liên quan đến các quy tắc và luật pháp chính thức"
     },
     {
       "term": "reign",
@@ -1919,7 +2343,9 @@
       "ipaUk": "/reɪn/",
       "ipaUs": "/reɪn/",
       "example": "The reign of Queen Victoria lasted over 63 years.",
-      "exampleTranslation": "Triều đại của Nữ hoàng Victoria kéo dài hơn 63 năm."
+      "exampleVi": "Triều đại của Nữ hoàng Victoria kéo dài hơn 63 năm.",
+      "definition": "the period of time during which a king or queen rules a country",
+      "definitionVi": "khoảng thời gian mà một vị vua hoặc nữ hoàng cai trị một đất nước"
     },
     {
       "term": "representation",
@@ -1928,7 +2354,9 @@
       "ipaUk": "/ˌreprɪzenˈteɪʃn/",
       "ipaUs": "/ˌreprɪzenˈteɪʃn/",
       "example": "The map is a representation of the area.",
-      "exampleTranslation": "Bản đồ là hình ảnh đại diện của khu vực."
+      "exampleVi": "Bản đồ là hình ảnh đại diện của khu vực.",
+      "definition": "a picture, model, or sign that shows what something is like",
+      "definitionVi": "hình ảnh, mô hình hoặc dấu hiệu thể hiện điều gì đó trông như thế nào"
     },
     {
       "term": "republic",
@@ -1937,7 +2365,9 @@
       "ipaUk": "/rɪˈpʌblɪk/",
       "ipaUs": "/rɪˈpʌblɪk/",
       "example": "France is a republic with an elected president.",
-      "exampleTranslation": "Pháp là một nước cộng hoà với tổng thống được bầu."
+      "exampleVi": "Pháp là một nước cộng hoà với tổng thống được bầu.",
+      "definition": "a country whose leader is an elected president, not a king or queen",
+      "definitionVi": "quốc gia có người lãnh đạo là tổng thống được bầu, không phải vua chúa"
     },
     {
       "term": "resistance",
@@ -1946,7 +2376,9 @@
       "ipaUk": "/rɪˈzɪstəns/",
       "ipaUs": "/rɪˈzɪstəns/",
       "example": "There was strong resistance to the new plan.",
-      "exampleTranslation": "Kế hoạch mới vấp phải sự phản đối mạnh mẽ."
+      "exampleVi": "Kế hoạch mới vấp phải sự phản đối mạnh mẽ.",
+      "definition": "the act of fighting against or refusing to accept something",
+      "definitionVi": "hành động chống lại hoặc từ chối chấp nhận điều gì đó"
     },
     {
       "term": "restraint",
@@ -1955,7 +2387,9 @@
       "ipaUk": "/rɪˈstreɪnt/",
       "ipaUs": "/rɪˈstreɪnt/",
       "example": "The government has imposed restraints on spending.",
-      "exampleTranslation": "Chính phủ đã áp đặt những hạn chế đối với chi tiêu."
+      "exampleVi": "Chính phủ đã áp đặt những hạn chế đối với chi tiêu.",
+      "definition": "a rule or condition that limits what you can do",
+      "definitionVi": "quy định hoặc điều kiện giới hạn những gì bạn có thể làm"
     },
     {
       "term": "retreat",
@@ -1964,7 +2398,9 @@
       "ipaUk": "/rɪˈtriːt/",
       "ipaUs": "/rɪˈtriːt/",
       "example": "The army retreated after the battle.",
-      "exampleTranslation": "Quân đội đã rút lui sau trận chiến."
+      "exampleVi": "Quân đội đã rút lui sau trận chiến.",
+      "definition": "to move away from an enemy or dangerous position",
+      "definitionVi": "rút lui khỏi kẻ thù hoặc một vị trí nguy hiểm"
     },
     {
       "term": "revolutionary",
@@ -1973,7 +2409,9 @@
       "ipaUk": "/ˌrevəˈluːʃənəri/",
       "ipaUs": "/ˌrevəˈluːʃəneri/",
       "example": "The revolutionary ideas spread quickly among the population.",
-      "exampleTranslation": "Những ý tưởng mang tính cách mạng lan truyền nhanh chóng trong dân chúng."
+      "exampleVi": "Những ý tưởng mang tính cách mạng lan truyền nhanh chóng trong dân chúng.",
+      "definition": "connected with or causing great and complete political or social change",
+      "definitionVi": "liên quan đến hoặc gây ra sự thay đổi lớn và toàn diện về chính trị xã hội"
     },
     {
       "term": "rifle",
@@ -1982,7 +2420,9 @@
       "ipaUk": "/ˈraɪfl/",
       "ipaUs": "/ˈraɪfl/",
       "example": "The soldier cleaned his rifle carefully.",
-      "exampleTranslation": "Người lính lau súng trường của mình một cách cẩn thận."
+      "exampleVi": "Người lính lau súng trường của mình một cách cẩn thận.",
+      "definition": "a long gun that you hold against your shoulder when firing",
+      "definitionVi": "khẩu súng dài mà bạn tì vào vai khi bắn"
     },
     {
       "term": "riot",
@@ -1991,7 +2431,9 @@
       "ipaUk": "/ˈraɪət/",
       "ipaUs": "/ˈraɪət/",
       "example": "The riot caused extensive damage to the city centre.",
-      "exampleTranslation": "Cuộc bạo loạn đã gây thiệt hại nặng nề cho trung tâm thành phố."
+      "exampleVi": "Cuộc bạo loạn đã gây thiệt hại nặng nề cho trung tâm thành phố.",
+      "definition": "a noisy, violent public disorder caused by a large crowd of people",
+      "definitionVi": "cuộc náo loạn bạo lực, ồn ào nơi công cộng do một đám đông gây ra"
     },
     {
       "term": "ruling",
@@ -2000,7 +2442,9 @@
       "ipaUk": "/ˈruːlɪŋ/",
       "ipaUs": "/ˈruːlɪŋ/",
       "example": "The court's ruling was in her favour.",
-      "exampleTranslation": "Phán quyết của toà có lợi cho cô ấy."
+      "exampleVi": "Phán quyết của toà có lợi cho cô ấy.",
+      "definition": "an official decision made by a judge or a court",
+      "definitionVi": "quyết định chính thức do thẩm phán hoặc tòa án đưa ra"
     },
     {
       "term": "sanction",
@@ -2009,7 +2453,9 @@
       "ipaUk": "/ˈsæŋkʃn/",
       "ipaUs": "/ˈsæŋkʃn/",
       "example": "The UN imposed sanctions on the country.",
-      "exampleTranslation": "Liên Hợp Quốc áp đặt lệnh trừng phạt lên quốc gia đó."
+      "exampleVi": "Liên Hợp Quốc áp đặt lệnh trừng phạt lên quốc gia đó.",
+      "definition": "an official order to limit trade with a country to punish it",
+      "definitionVi": "lệnh chính thức hạn chế thương mại với một quốc gia để trừng phạt nước đó"
     },
     {
       "term": "scrutiny",
@@ -2018,7 +2464,9 @@
       "ipaUk": "/ˈskruːtəni/",
       "ipaUs": "/ˈskruːtəni/",
       "example": "The company's finances came under close scrutiny from the auditors.",
-      "exampleTranslation": "Tài chính của công ty bị các kiểm toán viên xem xét kỹ lưỡng."
+      "exampleVi": "Tài chính của công ty bị các kiểm toán viên xem xét kỹ lưỡng.",
+      "definition": "the careful and detailed examination of something",
+      "definitionVi": "sự kiểm tra cẩn thận và chi tiết đối với một điều gì đó"
     },
     {
       "term": "senator",
@@ -2027,7 +2475,9 @@
       "ipaUk": "/ˈsenətə(r)/",
       "ipaUs": "/ˈsenətər/",
       "example": "The senator proposed a new law.",
-      "exampleTranslation": "Thượng nghị sĩ đã đề xuất một luật mới."
+      "exampleVi": "Thượng nghị sĩ đã đề xuất một luật mới.",
+      "definition": "a member of the senate, especially in the US",
+      "definitionVi": "thành viên của thượng viện, đặc biệt là ở Hoa Kỳ"
     },
     {
       "term": "settlement",
@@ -2036,7 +2486,9 @@
       "ipaUk": "/ˈsetlmənt/",
       "ipaUs": "/ˈsetlmənt/",
       "example": "The two sides finally reached a settlement.",
-      "exampleTranslation": "Cuối cùng hai bên đã đạt được thoả thuận dàn xếp."
+      "exampleVi": "Cuối cùng hai bên đã đạt được thoả thuận dàn xếp.",
+      "definition": "an official agreement that ends an argument or dispute",
+      "definitionVi": "một thỏa thuận chính thức chấm dứt một cuộc tranh cãi hay tranh chấp"
     },
     {
       "term": "sin",
@@ -2045,7 +2497,9 @@
       "ipaUk": "/sɪn/",
       "ipaUs": "/sɪn/",
       "example": "He confessed his sins to the priest.",
-      "exampleTranslation": "Anh ấy thú nhận tội lỗi của mình với linh mục."
+      "exampleVi": "Anh ấy thú nhận tội lỗi của mình với linh mục.",
+      "definition": "an action that breaks a religious or moral rule",
+      "definitionVi": "hành vi vi phạm quy tắc tôn giáo hoặc đạo đức"
     },
     {
       "term": "slavery",
@@ -2054,7 +2508,9 @@
       "ipaUk": "/ˈsleɪvəri/",
       "ipaUs": "/ˈsleɪvəri/",
       "example": "Slavery was abolished in the 19th century.",
-      "exampleTranslation": "Chế độ nô lệ đã bị bãi bỏ vào thế kỷ 19."
+      "exampleVi": "Chế độ nô lệ đã bị bãi bỏ vào thế kỷ 19.",
+      "definition": "the system of owning other human beings as property",
+      "definitionVi": "hệ thống sở hữu những con người khác như tài sản"
     },
     {
       "term": "socialist",
@@ -2063,7 +2519,9 @@
       "ipaUk": "/ˈsəʊʃəlɪst/",
       "ipaUs": "/ˈsoʊʃəlɪst/",
       "example": "She supports socialist policies.",
-      "exampleTranslation": "Cô ấy ủng hộ các chính sách xã hội chủ nghĩa."
+      "exampleVi": "Cô ấy ủng hộ các chính sách xã hội chủ nghĩa.",
+      "definition": "based on or supporting the belief that society should share wealth equally",
+      "definitionVi": "dựa trên hoặc ủng hộ niềm tin rằng xã hội nên chia sẻ của cải bình đẳng"
     },
     {
       "term": "solicitor",
@@ -2072,7 +2530,9 @@
       "ipaUk": "/səˈlɪsɪtə(r)/",
       "ipaUs": "/səˈlɪsɪtər/",
       "example": "The solicitor gave me legal advice.",
-      "exampleTranslation": "Luật sư tư vấn đã cho tôi lời khuyên pháp lý."
+      "exampleVi": "Luật sư tư vấn đã cho tôi lời khuyên pháp lý.",
+      "definition": "a lawyer who gives legal advice and prepares documents in Britain",
+      "definitionVi": "luật sư tư vấn pháp lý và soạn thảo tài liệu ở Anh"
     },
     {
       "term": "solidarity",
@@ -2081,7 +2541,9 @@
       "ipaUk": "/ˌsɒlɪˈdærəti/",
       "ipaUs": "/ˌsɑːlɪˈdærəti/",
       "example": "The workers showed solidarity during the strike.",
-      "exampleTranslation": "Các công nhân đã thể hiện tình đoàn kết trong cuộc đình công."
+      "exampleVi": "Các công nhân đã thể hiện tình đoàn kết trong cuộc đình công.",
+      "definition": "support by one person or group for another with the same aims",
+      "definitionVi": "sự ủng hộ của một người hoặc nhóm dành cho người khác có cùng mục tiêu"
     },
     {
       "term": "sovereignty",
@@ -2090,7 +2552,9 @@
       "ipaUk": "/ˈsɒvrənti/",
       "ipaUs": "/ˈsɑːvrənti/",
       "example": "The country fought to protect its sovereignty.",
-      "exampleTranslation": "Đất nước đã chiến đấu để bảo vệ chủ quyền của mình."
+      "exampleVi": "Đất nước đã chiến đấu để bảo vệ chủ quyền của mình.",
+      "definition": "the power of a country to govern itself without outside control",
+      "definitionVi": "quyền lực của một quốc gia tự cai trị mà không bị kiểm soát từ bên ngoài"
     },
     {
       "term": "spy",
@@ -2099,7 +2563,9 @@
       "ipaUk": "/spaɪ/",
       "ipaUs": "/spaɪ/",
       "example": "The spy gathered classified documents from the embassy.",
-      "exampleTranslation": "Tên gián điệp đã thu thập tài liệu mật từ đại sứ quán."
+      "exampleVi": "Tên gián điệp đã thu thập tài liệu mật từ đại sứ quán.",
+      "definition": "a person who secretly collects information about an enemy country",
+      "definitionVi": "người bí mật thu thập thông tin về quốc gia kẻ thù"
     },
     {
       "term": "squad",
@@ -2108,7 +2574,9 @@
       "ipaUk": "/skwɒd/",
       "ipaUs": "/skwɑːd/",
       "example": "The fraud squad is investigating the company.",
-      "exampleTranslation": "Đội cảnh sát chuyên trách tội phạm lừa đảo đang điều tra công ty đó."
+      "exampleVi": "Đội cảnh sát chuyên trách tội phạm lừa đảo đang điều tra công ty đó.",
+      "definition": "a small police group working together on a particular type of crime",
+      "definitionVi": "nhóm cảnh sát nhỏ cùng nhau điều tra một loại tội phạm cụ thể"
     },
     {
       "term": "stereotype",
@@ -2117,7 +2585,9 @@
       "ipaUk": "/ˈsteriətaɪp/",
       "ipaUs": "/ˈsteriətaɪp/",
       "example": "The film reinforces negative stereotypes about teenagers.",
-      "exampleTranslation": "Bộ phim củng cố những khuôn mẫu tiêu cực về thanh thiếu niên."
+      "exampleVi": "Bộ phim củng cố những khuôn mẫu tiêu cực về thanh thiếu niên.",
+      "definition": "a fixed idea that people have about what a particular group is like",
+      "definitionVi": "ý niệm cố định mà mọi người có về tính chất của một nhóm người cụ thể"
     },
     {
       "term": "submission",
@@ -2126,7 +2596,9 @@
       "ipaUk": "/səbˈmɪʃn/",
       "ipaUs": "/səbˈmɪʃn/",
       "example": "The rebels were forced into submission.",
-      "exampleTranslation": "Quân nổi dậy buộc phải khuất phục."
+      "exampleVi": "Quân nổi dậy buộc phải khuất phục.",
+      "definition": "the act of accepting the power or control of another person",
+      "definitionVi": "hành động chấp nhận quyền lực hoặc sự kiểm soát của người khác"
     },
     {
       "term": "sue",
@@ -2135,7 +2607,9 @@
       "ipaUk": "/suː/",
       "ipaUs": "/suː/",
       "example": "They decided to sue the company for damages.",
-      "exampleTranslation": "Họ quyết định kiện công ty đòi bồi thường thiệt hại."
+      "exampleVi": "Họ quyết định kiện công ty đòi bồi thường thiệt hại.",
+      "definition": "to make a legal claim against someone in a court to get money",
+      "definitionVi": "khiếu nại pháp lý chống lại ai đó tại tòa để yêu cầu bồi thường"
     },
     {
       "term": "suicide",
@@ -2144,7 +2618,9 @@
       "ipaUk": "/ˈsuːɪsaɪd/",
       "ipaUs": "/ˈsuːɪsaɪd/",
       "example": "The novel explores the theme of suicide.",
-      "exampleTranslation": "Cuốn tiểu thuyết khám phá chủ đề tự tử."
+      "exampleVi": "Cuốn tiểu thuyết khám phá chủ đề tự tử.",
+      "definition": "the act of killing oneself intentionally",
+      "definitionVi": "hành vi cố ý tự kết liễu mạng sống của chính mình"
     },
     {
       "term": "suppress",
@@ -2153,7 +2629,9 @@
       "ipaUk": "/səˈpres/",
       "ipaUs": "/səˈpres/",
       "example": "The government tried to suppress the protest.",
-      "exampleTranslation": "Chính phủ đã cố gắng đàn áp cuộc biểu tình."
+      "exampleVi": "Chính phủ đã cố gắng đàn áp cuộc biểu tình.",
+      "definition": "to end something by using force or strong authority",
+      "definitionVi": "chấm dứt điều gì đó bằng cách sử dụng vũ lực hoặc quyền lực mạnh"
     },
     {
       "term": "supreme",
@@ -2162,7 +2640,9 @@
       "ipaUk": "/suˈpriːm/",
       "ipaUs": "/suˈpriːm/",
       "example": "The Supreme Court made the final decision.",
-      "exampleTranslation": "Toà án Tối cao đã đưa ra quyết định cuối cùng."
+      "exampleVi": "Toà án Tối cao đã đưa ra quyết định cuối cùng.",
+      "definition": "having the highest rank, power, or authority",
+      "definitionVi": "có cấp bậc, quyền lực hoặc thẩm quyền cao nhất"
     },
     {
       "term": "surrender",
@@ -2171,7 +2651,9 @@
       "ipaUk": "/səˈrendə(r)/",
       "ipaUs": "/səˈrendər/",
       "example": "The army was forced to surrender.",
-      "exampleTranslation": "Quân đội buộc phải đầu hàng."
+      "exampleVi": "Quân đội buộc phải đầu hàng.",
+      "definition": "to stop fighting and admit that you have lost",
+      "definitionVi": "ngừng chiến đấu và thừa nhận rằng bạn đã thua"
     },
     {
       "term": "surveillance",
@@ -2180,7 +2662,9 @@
       "ipaUk": "/sɜːˈveɪləns/",
       "ipaUs": "/sɜːrˈveɪləns/",
       "example": "The police kept the suspect under surveillance.",
-      "exampleTranslation": "Cảnh sát đã giám sát nghi phạm."
+      "exampleVi": "Cảnh sát đã giám sát nghi phạm.",
+      "definition": "the careful watching of someone or something, often by police or military",
+      "definitionVi": "việc theo dõi cẩn thận ai đó hoặc thứ gì đó, thường bởi cảnh sát hoặc quân đội"
     },
     {
       "term": "testify",
@@ -2189,7 +2673,9 @@
       "ipaUk": "/ˈtestɪfaɪ/",
       "ipaUs": "/ˈtestɪfaɪ/",
       "example": "The witness will testify in court tomorrow.",
-      "exampleTranslation": "Nhân chứng sẽ làm chứng tại toà vào ngày mai."
+      "exampleVi": "Nhân chứng sẽ làm chứng tại toà vào ngày mai.",
+      "definition": "to make a formal statement of what is true, especially in a court of law",
+      "definitionVi": "đưa ra lời khai chính thức về sự thật, đặc biệt là trước tòa án"
     },
     {
       "term": "testimony",
@@ -2198,7 +2684,9 @@
       "ipaUk": "/ˈtestɪməni/",
       "ipaUs": "/ˈtestɪmoʊni/",
       "example": "The jury listened carefully to her testimony.",
-      "exampleTranslation": "Bồi thẩm đoàn đã lắng nghe cẩn thận lời khai của cô ấy."
+      "exampleVi": "Bồi thẩm đoàn đã lắng nghe cẩn thận lời khai của cô ấy.",
+      "definition": "a formal spoken or written statement given in a court of law",
+      "definitionVi": "lời khai chính thức bằng lời nói hoặc văn bản được đưa ra trước tòa án"
     },
     {
       "term": "torture",
@@ -2207,7 +2695,9 @@
       "ipaUk": "/ˈtɔːtʃə(r)/",
       "ipaUs": "/ˈtɔːrtʃər/",
       "example": "The prisoner endured torture during the interrogation.",
-      "exampleTranslation": "Tù nhân chịu đựng sự tra tấn trong lúc thẩm vấn."
+      "exampleVi": "Tù nhân chịu đựng sự tra tấn trong lúc thẩm vấn.",
+      "definition": "the act of causing severe physical or mental pain to someone as punishment or to get information",
+      "definitionVi": "hành vi gây đau đớn dữ dội về thể xác hoặc tinh thần cho ai đó để trừng phạt hoặc lấy thông tin"
     },
     {
       "term": "transparency",
@@ -2216,7 +2706,9 @@
       "ipaUk": "/trænsˈpærənsi/",
       "ipaUs": "/trænsˈpærənsi/",
       "example": "The company values transparency.",
-      "exampleTranslation": "Công ty coi trọng tính rõ ràng."
+      "exampleVi": "Công ty coi trọng tính rõ ràng.",
+      "definition": "the quality of being open, honest, and easy to understand without keeping secrets",
+      "definitionVi": "tính chất cởi mở, trung thực và dễ hiểu mà không giữ bí mật"
     },
     {
       "term": "treaty",
@@ -2225,7 +2717,9 @@
       "ipaUk": "/ˈtriːti/",
       "ipaUs": "/ˈtriːti/",
       "example": "The two countries signed a peace treaty.",
-      "exampleTranslation": "Hai quốc gia đã ký một hiệp ước hoà bình."
+      "exampleVi": "Hai quốc gia đã ký một hiệp ước hoà bình.",
+      "definition": "a formal written agreement between two or more countries",
+      "definitionVi": "văn bản thỏa thuận chính thức giữa hai hoặc nhiều quốc gia"
     },
     {
       "term": "tribunal",
@@ -2234,7 +2728,9 @@
       "ipaUk": "/traɪˈbjuːnl/",
       "ipaUs": "/traɪˈbjuːnl/",
       "example": "The case was heard by an international tribunal.",
-      "exampleTranslation": "Vụ án đã được xét xử bởi một toà án quốc tế."
+      "exampleVi": "Vụ án đã được xét xử bởi một toà án quốc tế.",
+      "definition": "a special court or committee chosen to judge a particular problem or dispute",
+      "definitionVi": "tòa án đặc biệt hoặc ủy ban được chọn để xét xử một vấn đề hoặc tranh chấp cụ thể"
     },
     {
       "term": "turnout",
@@ -2243,7 +2739,9 @@
       "ipaUk": "/ˈtɜːnaʊt/",
       "ipaUs": "/ˈtɜːrnaʊt/",
       "example": "The turnout for the concert was impressive.",
-      "exampleTranslation": "Số người tham dự buổi hoà nhạc thật ấn tượng."
+      "exampleVi": "Số người tham dự buổi hoà nhạc thật ấn tượng.",
+      "definition": "the number of people who attend an event or vote in an election",
+      "definitionVi": "số lượng người tham dự một sự kiện hoặc bỏ phiếu trong một cuộc bầu cử"
     },
     {
       "term": "undermine",
@@ -2252,7 +2750,9 @@
       "ipaUk": "/ˌʌndəˈmaɪn/",
       "ipaUs": "/ˌʌndərˈmaɪn/",
       "example": "Constant criticism can undermine a person's confidence.",
-      "exampleTranslation": "Sự chỉ trích liên tục có thể làm suy yếu sự tự tin của một người."
+      "exampleVi": "Sự chỉ trích liên tục có thể làm suy yếu sự tự tin của một người.",
+      "definition": "to make something weaker or less effective, often gradually",
+      "definitionVi": "làm cho thứ gì đó yếu hơn hoặc kém hiệu quả hơn, thường là dần dần"
     },
     {
       "term": "utility",
@@ -2261,7 +2761,9 @@
       "ipaUk": "/juːˈtɪləti/",
       "ipaUs": "/juːˈtɪləti/",
       "example": "The utility company restored power after the storm.",
-      "exampleTranslation": "Công ty dịch vụ công cộng đã khôi phục điện sau cơn bão."
+      "exampleVi": "Công ty dịch vụ công cộng đã khôi phục điện sau cơn bão.",
+      "definition": "a public service such as gas, electricity, or water provided for people",
+      "definitionVi": "dịch vụ công cộng như khí đốt, điện hoặc nước được cung cấp cho người dân"
     },
     {
       "term": "verdict",
@@ -2270,7 +2772,9 @@
       "ipaUk": "/ˈvɜːdɪkt/",
       "ipaUs": "/ˈvɜːrdɪkt/",
       "example": "The jury reached a verdict after two hours.",
-      "exampleTranslation": "Bồi thẩm đoàn đã đưa ra phán quyết sau hai giờ."
+      "exampleVi": "Bồi thẩm đoàn đã đưa ra phán quyết sau hai giờ.",
+      "definition": "an official decision made by a jury in a court about whether someone is guilty",
+      "definitionVi": "quyết định chính thức của bồi thẩm đoàn tại tòa án về việc ai đó có tội hay không"
     },
     {
       "term": "vice",
@@ -2279,7 +2783,9 @@
       "ipaUk": "/vaɪs/",
       "ipaUs": "/vaɪs/",
       "example": "The city has a special unit to combat vice and drug trafficking.",
-      "exampleTranslation": "Thành phố có một đơn vị đặc biệt để chống tệ nạn và buôn bán ma tuý."
+      "exampleVi": "Thành phố có một đơn vị đặc biệt để chống tệ nạn và buôn bán ma tuý.",
+      "definition": "criminal activities that involve sex, drugs, or gambling",
+      "definitionVi": "các hoạt động phạm pháp liên quan đến tình dục, ma túy hoặc cờ bạc"
     },
     {
       "term": "villager",
@@ -2288,7 +2794,9 @@
       "ipaUk": "/ˈvɪlɪdʒə(r)/",
       "ipaUs": "/ˈvɪlɪdʒər/",
       "example": "The villagers gathered in the square for the festival.",
-      "exampleTranslation": "Dân làng tụ tập ở quảng trường cho lễ hội."
+      "exampleVi": "Dân làng tụ tập ở quảng trường cho lễ hội.",
+      "definition": "a person who lives in a village",
+      "definitionVi": "người sống ở một ngôi làng"
     },
     {
       "term": "violation",
@@ -2297,7 +2805,9 @@
       "ipaUk": "/ˌvaɪəˈleɪʃn/",
       "ipaUs": "/ˌvaɪəˈleɪʃn/",
       "example": "The company was sued for violation of the contract.",
-      "exampleTranslation": "Công ty bị kiện vì vi phạm hợp đồng."
+      "exampleVi": "Công ty bị kiện vì vi phạm hợp đồng.",
+      "definition": "an action that breaks a law, rule, or agreement",
+      "definitionVi": "hành động phá vỡ luật pháp, quy tắc hoặc thỏa thuận"
     },
     {
       "term": "vulnerability",
@@ -2306,7 +2816,9 @@
       "ipaUk": "/ˌvʌlnərəˈbɪləti/",
       "ipaUs": "/ˌvʌlnərəˈbɪləti/",
       "example": "Old age often brings a feeling of vulnerability.",
-      "exampleTranslation": "Tuổi già thường mang lại cảm giác dễ bị tổn thương."
+      "exampleVi": "Tuổi già thường mang lại cảm giác dễ bị tổn thương.",
+      "definition": "the state of being easily hurt, attacked, or damaged",
+      "definitionVi": "tình trạng dễ bị tổn thương, tấn công hoặc hư hại"
     },
     {
       "term": "vulnerable",
@@ -2315,7 +2827,9 @@
       "ipaUk": "/ˈvʌlnərəbl/",
       "ipaUs": "/ˈvʌlnərəbl/",
       "example": "Young children are vulnerable to infections.",
-      "exampleTranslation": "Trẻ nhỏ dễ bị tổn thương trước các bệnh nhiễm trùng."
+      "exampleVi": "Trẻ nhỏ dễ bị tổn thương trước các bệnh nhiễm trùng.",
+      "definition": "describes someone or something that is easily hurt, influenced, or attacked",
+      "definitionVi": "mô tả người hoặc vật dễ bị tổn thương, ảnh hưởng hoặc tấn công"
     },
     {
       "term": "warfare",
@@ -2324,7 +2838,9 @@
       "ipaUk": "/ˈwɔːfeə(r)/",
       "ipaUs": "/ˈwɔːrfer/",
       "example": "Modern warfare often involves advanced technology and cyber attacks.",
-      "exampleTranslation": "Chiến tranh hiện đại thường liên quan đến công nghệ tiên tiến và tấn công mạng."
+      "exampleVi": "Chiến tranh hiện đại thường liên quan đến công nghệ tiên tiến và tấn công mạng.",
+      "definition": "the activity of fighting a war, especially using particular weapons or methods",
+      "definitionVi": "hoạt động chiến đấu trong chiến tranh, đặc biệt sử dụng vũ khí hoặc phương pháp cụ thể"
     },
     {
       "term": "warrant",
@@ -2333,7 +2849,9 @@
       "ipaUk": "/ˈwɒrənt/",
       "ipaUs": "/ˈwɔːrənt/",
       "example": "The police have a warrant to search the house.",
-      "exampleTranslation": "Cảnh sát có lệnh khám xét ngôi nhà."
+      "exampleVi": "Cảnh sát có lệnh khám xét ngôi nhà.",
+      "definition": "an official document signed by a judge allowing the police to search a place or arrest someone",
+      "definitionVi": "văn bản chính thức do thẩm phán ký cho phép cảnh sát khám xét một nơi hoặc bắt giữ ai đó"
     },
     {
       "term": "warrior",
@@ -2342,7 +2860,9 @@
       "ipaUk": "/ˈwɒriə(r)/",
       "ipaUs": "/ˈwɔːriər/",
       "example": "The ancient warriors fought bravely to defend their land.",
-      "exampleTranslation": "Những chiến binh cổ đại đã chiến đấu dũng cảm để bảo vệ vùng đất của họ."
+      "exampleVi": "Những chiến binh cổ đại đã chiến đấu dũng cảm để bảo vệ vùng đất của họ.",
+      "definition": "a person skilled in fighting, especially in wars in the past",
+      "definitionVi": "người có kỹ năng chiến đấu, đặc biệt là trong các cuộc chiến tranh thời xưa"
     },
     {
       "term": "whip",
@@ -2351,7 +2871,9 @@
       "ipaUk": "/wɪp/",
       "ipaUs": "/wɪp/",
       "example": "The rider whipped the horse to go faster.",
-      "exampleTranslation": "Người cưỡi ngựa quất roi cho ngựa chạy nhanh hơn."
+      "exampleVi": "Người cưỡi ngựa quất roi cho ngựa chạy nhanh hơn.",
+      "definition": "to hit someone or an animal with a long piece of leather or rope",
+      "definitionVi": "đánh ai đó hoặc con vật bằng một đoạn dây da hoặc dây thừng dài"
     }
   ]
 }

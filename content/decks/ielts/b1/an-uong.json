@@ -11,7 +11,9 @@
       "ipaUk": "/ˈælkəhɒl/",
       "ipaUs": "/ˈælkəhɔːl/",
       "example": "This drink contains alcohol.",
-      "exampleTranslation": "Đồ uống này có chứa rượu."
+      "exampleVi": "Đồ uống này có chứa rượu.",
+      "definition": "drinks such as beer and wine that can make people drunk",
+      "definitionVi": "đồ uống như bia và rượu có thể khiến con người say"
     },
     {
       "term": "alcoholic",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˌælkəˈhɒlɪk/",
       "ipaUs": "/ˌælkəˈhɑːlɪk/",
       "example": "This drink is non-alcoholic.",
-      "exampleTranslation": "Đồ uống này không có cồn."
+      "exampleVi": "Đồ uống này không có cồn.",
+      "definition": "containing a strong drink like beer or wine that can make people drunk",
+      "definitionVi": "chứa chất uống mạnh như bia hoặc rượu có thể gây say"
     },
     {
       "term": "bake",
@@ -29,7 +33,9 @@
       "ipaUk": "/beɪk/",
       "ipaUs": "/beɪk/",
       "example": "I will bake a cake for your birthday.",
-      "exampleTranslation": "Tôi sẽ nướng một cái bánh cho sinh nhật của bạn."
+      "exampleVi": "Tôi sẽ nướng một cái bánh cho sinh nhật của bạn.",
+      "definition": "to cook food inside an oven using dry heat",
+      "definitionVi": "nấu chín thức ăn bên trong lò nướng bằng nhiệt khô"
     },
     {
       "term": "bite",
@@ -38,7 +44,9 @@
       "ipaUk": "/baɪt/",
       "ipaUs": "/baɪt/",
       "example": "The dog bit the postman's leg.",
-      "exampleTranslation": "Con chó cắn vào chân người đưa thư."
+      "exampleVi": "Con chó cắn vào chân người đưa thư.",
+      "definition": "to use teeth to cut into or hold something",
+      "definitionVi": "dùng răng để cắn vào hoặc giữ chặt vật gì đó"
     },
     {
       "term": "flour",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈflaʊə(r)/",
       "ipaUs": "/ˈflaʊər/",
       "example": "She bought some flour to bake a cake.",
-      "exampleTranslation": "Cô ấy đã mua một ít bột mì để nướng bánh."
+      "exampleVi": "Cô ấy đã mua một ít bột mì để nướng bánh.",
+      "definition": "a white powder made by crushing wheat or other seeds, used in cooking",
+      "definitionVi": "bột màu trắng làm từ việc nghiền lúa mì hoặc các loại hạt khác, dùng trong nấu ăn"
     },
     {
       "term": "frozen",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈfrəʊzn/",
       "ipaUs": "/ˈfroʊzn/",
       "example": "I bought some frozen vegetables.",
-      "exampleTranslation": "Tôi mua một ít rau củ đông lạnh."
+      "exampleVi": "Tôi mua một ít rau củ đông lạnh.",
+      "definition": "preserved at a very cold temperature so that it turns hard as ice",
+      "definitionVi": "được bảo quản ở nhiệt độ rất lạnh để trở nên cứng như đá"
     },
     {
       "term": "fry",
@@ -65,7 +77,9 @@
       "ipaUk": "/fraɪ/",
       "ipaUs": "/fraɪ/",
       "example": "I will fry some eggs for breakfast.",
-      "exampleTranslation": "Tôi sẽ rán vài quả trứng cho bữa sáng."
+      "exampleVi": "Tôi sẽ rán vài quả trứng cho bữa sáng.",
+      "definition": "to cook food in hot oil or fat",
+      "definitionVi": "nấu chín thức ăn trong dầu hoặc mỡ nóng"
     },
     {
       "term": "grain",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɡreɪn/",
       "ipaUs": "/ɡreɪn/",
       "example": "Farmers store grain in large silos.",
-      "exampleTranslation": "Nông dân trữ ngũ cốc trong các silo lớn."
+      "exampleVi": "Nông dân trữ ngũ cốc trong các silo lớn.",
+      "definition": "the small, hard seeds of food plants such as rice or wheat",
+      "definitionVi": "hạt nhỏ, cứng của các cây lương thực như lúa hoặc lúa mì"
     },
     {
       "term": "ingredient",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɪnˈɡriːdiənt/",
       "ipaUs": "/ɪnˈɡriːdiənt/",
       "example": "Flour is a basic ingredient in bread.",
-      "exampleTranslation": "Bột mì là một thành phần cơ bản trong bánh mì."
+      "exampleVi": "Bột mì là một thành phần cơ bản trong bánh mì.",
+      "definition": "one of the items used together to make a particular dish",
+      "definitionVi": "một trong các nguyên liệu dùng kết hợp để làm nên một món ăn cụ thể"
     },
     {
       "term": "mix",
@@ -92,7 +110,9 @@
       "ipaUk": "/mɪks/",
       "ipaUs": "/mɪks/",
       "example": "Mix the flour and water together.",
-      "exampleTranslation": "Trộn bột mì và nước với nhau."
+      "exampleVi": "Trộn bột mì và nước với nhau.",
+      "definition": "to put two or more things together so they form one whole",
+      "definitionVi": "kết hợp hai hay nhiều thứ lại với nhau để tạo thành một khối thống nhất"
     },
     {
       "term": "pan",
@@ -101,7 +121,9 @@
       "ipaUk": "/pæn/",
       "ipaUs": "/pæn/",
       "example": "I cook eggs in a pan.",
-      "exampleTranslation": "Tôi nấu trứng trong một cái chảo."
+      "exampleVi": "Tôi nấu trứng trong một cái chảo.",
+      "definition": "a metal container with a handle, used for cooking food on a stove",
+      "definitionVi": "đồ đựng bằng kim loại có tay cầm, dùng để nấu thức ăn trên bếp"
     },
     {
       "term": "pot",
@@ -110,7 +132,9 @@
       "ipaUk": "/pɒt/",
       "ipaUs": "/pɑːt/",
       "example": "She put the pot on the stove to boil water.",
-      "exampleTranslation": "Cô ấy đặt cái nồi lên bếp để đun nước."
+      "exampleVi": "Cô ấy đặt cái nồi lên bếp để đun nước.",
+      "definition": "a deep round container used for cooking liquids and food on a stove",
+      "definitionVi": "đồ chứa hình tròn, sâu lòng dùng để nấu chất lỏng và thức ăn trên bếp"
     },
     {
       "term": "pour",
@@ -119,7 +143,9 @@
       "ipaUk": "/pɔː(r)/",
       "ipaUs": "/pɔːr/",
       "example": "She poured milk into the glass.",
-      "exampleTranslation": "Cô ấy rót sữa vào ly."
+      "exampleVi": "Cô ấy rót sữa vào ly.",
+      "definition": "to make a liquid flow steadily out of a container",
+      "definitionVi": "làm cho chất lỏng chảy đều ra khỏi một đồ chứa"
     },
     {
       "term": "powder",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈpaʊdə(r)/",
       "ipaUs": "/ˈpaʊdər/",
       "example": "She added powder to the mixture.",
-      "exampleTranslation": "Cô ấy thêm bột vào hỗn hợp."
+      "exampleVi": "Cô ấy thêm bột vào hỗn hợp.",
+      "definition": "a dry substance made of many tiny pieces like dust",
+      "definitionVi": "một chất khô bao gồm nhiều hạt rất nhỏ mịn như bụi"
     },
     {
       "term": "slice",
@@ -137,7 +165,9 @@
       "ipaUk": "/slaɪs/",
       "ipaUs": "/slaɪs/",
       "example": "Can I have a slice of bread?",
-      "exampleTranslation": "Cho tôi xin một lát bánh mì được không?"
+      "exampleVi": "Cho tôi xin một lát bánh mì được không?",
+      "definition": "a flat, thin piece of food cut from a larger item",
+      "definitionVi": "miếng thức ăn mỏng, phẳng được cắt ra từ một phần lớn hơn"
     },
     {
       "term": "spicy",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈspaɪsi/",
       "ipaUs": "/ˈspaɪsi/",
       "example": "I love spicy food, especially Thai curry.",
-      "exampleTranslation": "Tôi thích đồ ăn cay, đặc biệt là cà ri Thái."
+      "exampleVi": "Tôi thích đồ ăn cay, đặc biệt là cà ri Thái.",
+      "definition": "having a strong, hot flavor from peppers or seasonings",
+      "definitionVi": "có vị mạnh, cay nồng từ hạt tiêu, ớt hoặc các loại gia vị"
     },
     {
       "term": "tin",
@@ -155,7 +187,9 @@
       "ipaUk": "/tɪn/",
       "ipaUs": "/tɪn/",
       "example": "She opened a tin of beans.",
-      "exampleTranslation": "Cô ấy mở một hộp đậu."
+      "exampleVi": "Cô ấy mở một hộp đậu.",
+      "definition": "a metal can used for storing food or drinks",
+      "definitionVi": "hộp bằng kim loại dùng để bảo quản thực phẩm hoặc đồ uống"
     },
     {
       "term": "fair food prices",
@@ -164,7 +198,9 @@
       "ipaUk": "/feə(r) fuːd ˈpraɪsɪz/",
       "ipaUs": "/fer fuːd ˈpraɪsəz/",
       "example": "Cooperatives help farmers negotiate fair food prices.",
-      "exampleTranslation": "Các hợp tác xã giúp nông dân thương lượng để có giá thực phẩm hợp lý."
+      "exampleVi": "Các hợp tác xã giúp nông dân thương lượng để có giá thực phẩm hợp lý.",
+      "definition": "costs of groceries that are reasonable for buyers and provide honest earnings for producers",
+      "definitionVi": "chi phí thực phẩm hợp lý cho người mua và đem lại thu nhập thỏa đáng cho người sản xuất"
     },
     {
       "term": "food safety",
@@ -173,7 +209,9 @@
       "ipaUk": "/fuːd ˈseɪfti/",
       "ipaUs": "/fuːd ˈseɪfti/",
       "example": "Random inspections tightened food safety at street stalls.",
-      "exampleTranslation": "Các cuộc kiểm tra đột xuất đã siết chặt an toàn thực phẩm tại các quầy hàng rong."
+      "exampleVi": "Các cuộc kiểm tra đột xuất đã siết chặt an toàn thực phẩm tại các quầy hàng rong.",
+      "definition": "the practice of handling and preparing meals cleanly so they do not cause sickness",
+      "definitionVi": "việc xử lý và chuẩn bị bữa ăn sạch sẽ để không gây ra bệnh tật"
     },
     {
       "term": "grab a bite",
@@ -182,7 +220,9 @@
       "ipaUk": "/ɡræb ə baɪt/",
       "ipaUs": "/ɡræb ə baɪt/",
       "example": "We grabbed a bite before the lecture.",
-      "exampleTranslation": "Chúng tôi ăn nhanh một chút trước buổi giảng."
+      "exampleVi": "Chúng tôi ăn nhanh một chút trước buổi giảng.",
+      "definition": "to eat a quick meal or snack",
+      "definitionVi": "ăn một bữa ăn nhanh hoặc ăn nhẹ"
     }
   ]
 }

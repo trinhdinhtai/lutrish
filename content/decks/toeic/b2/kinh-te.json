@@ -11,7 +11,9 @@
       "ipaUk": "/dɪˈstrɪbjuːt/",
       "ipaUs": "/dɪˈstrɪbjuːt/",
       "example": "The charity distributes food to homeless people.",
-      "exampleTranslation": "Tổ chức từ thiện phân phối thức ăn cho người vô gia cư."
+      "exampleVi": "Tổ chức từ thiện phân phối thức ăn cho người vô gia cư.",
+      "definition": "to give things to a large number of people or deliver them to many places",
+      "definitionVi": "phân phát đồ đạc cho nhiều người hoặc giao chúng đến nhiều nơi"
     },
     {
       "term": "sum",
@@ -20,7 +22,9 @@
       "ipaUk": "/sʌm/",
       "ipaUs": "/sʌm/",
       "example": "He paid a large sum for the car.",
-      "exampleTranslation": "Anh ấy đã trả một số tiền lớn cho chiếc xe."
+      "exampleVi": "Anh ấy đã trả một số tiền lớn cho chiếc xe.",
+      "definition": "a particular amount of money",
+      "definitionVi": "một lượng tiền cụ thể"
     },
     {
       "term": "decline",
@@ -29,7 +33,9 @@
       "ipaUk": "/dɪˈklaɪn/",
       "ipaUs": "/dɪˈklaɪn/",
       "example": "There has been a decline in the number of students this year.",
-      "exampleTranslation": "Số lượng sinh viên năm nay đã suy giảm."
+      "exampleVi": "Số lượng sinh viên năm nay đã suy giảm.",
+      "definition": "a continuous decrease in the number, value, quality, or strength of something",
+      "definitionVi": "sự sụt giảm liên tục về số lượng, giá trị, chất lượng hoặc sức mạnh của cái gì"
     },
     {
       "term": "affordable",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈfɔːdəbl/",
       "ipaUs": "/əˈfɔːrdəbl/",
       "example": "They found an affordable flat in the city centre.",
-      "exampleTranslation": "Họ tìm được một căn hộ giá phải chăng ở trung tâm thành phố."
+      "exampleVi": "Họ tìm được một căn hộ giá phải chăng ở trung tâm thành phố.",
+      "definition": "describes something that is cheap enough for most people to buy or pay for",
+      "definitionVi": "miêu tả thứ gì đó đủ rẻ để hầu hết mọi người có thể mua hoặc chi trả"
     },
     {
       "term": "asset",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈæset/",
       "ipaUs": "/ˈæset/",
       "example": "Her language skills are a great asset to the company.",
-      "exampleTranslation": "Kỹ năng ngoại ngữ của cô ấy là một tài sản quý đối với công ty."
+      "exampleVi": "Kỹ năng ngoại ngữ của cô ấy là một tài sản quý đối với công ty.",
+      "definition": "a useful or valuable quality, skill, or person that provides an advantage",
+      "definitionVi": "phẩm chất, kỹ năng hoặc người hữu ích, có giá trị và mang lại lợi thế"
     },
     {
       "term": "auction",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈɔːkʃn/",
       "ipaUs": "/ˈɔːkʃn/",
       "example": "The painting was sold at auction for a million dollars.",
-      "exampleTranslation": "Bức tranh đã được bán tại buổi đấu giá với giá một triệu đô la."
+      "exampleVi": "Bức tranh đã được bán tại buổi đấu giá với giá một triệu đô la.",
+      "definition": "a public event where things are sold to the person who offers the highest amount of money",
+      "definitionVi": "sự kiện công khai nơi đồ vật được bán cho người đưa ra mức giá cao nhất"
     },
     {
       "term": "bid",
@@ -65,7 +77,9 @@
       "ipaUk": "/bɪd/",
       "ipaUs": "/bɪd/",
       "example": "She bid £500 for the antique vase.",
-      "exampleTranslation": "Cô ấy trả giá 500 bảng cho chiếc bình cổ."
+      "exampleVi": "Cô ấy trả giá 500 bảng cho chiếc bình cổ.",
+      "definition": "to offer a specific amount of money to buy something at a public sale",
+      "definitionVi": "đưa ra một số tiền cụ thể để mua thứ gì đó tại buổi bán đấu giá"
     },
     {
       "term": "boost",
@@ -74,7 +88,9 @@
       "ipaUk": "/buːst/",
       "ipaUs": "/buːst/",
       "example": "The new policy boosted the economy.",
-      "exampleTranslation": "Chính sách mới đã thúc đẩy nền kinh tế."
+      "exampleVi": "Chính sách mới đã thúc đẩy nền kinh tế.",
+      "definition": "to increase, improve, or make something more successful",
+      "definitionVi": "làm tăng, cải thiện hoặc làm cho thứ gì đó thành công hơn"
     },
     {
       "term": "distribution",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˌdɪstrɪˈbjuːʃn/",
       "ipaUs": "/ˌdɪstrɪˈbjuːʃn/",
       "example": "The distribution of resources was unfair.",
-      "exampleTranslation": "Sự phân phối tài nguyên không công bằng."
+      "exampleVi": "Sự phân phối tài nguyên không công bằng.",
+      "definition": "the way that things are shared, spread out, or divided among people or areas",
+      "definitionVi": "cách các thứ được chia sẻ, phân bổ hoặc phân chia giữa người với người hoặc các khu vực"
     },
     {
       "term": "consumption",
@@ -92,7 +110,9 @@
       "ipaUk": "/kənˈsʌmpʃn/",
       "ipaUs": "/kənˈsʌmpʃn/",
       "example": "The consumption of fast food has increased recently.",
-      "exampleTranslation": "Việc tiêu thụ thức ăn nhanh đã tăng gần đây."
+      "exampleVi": "Việc tiêu thụ thức ăn nhanh đã tăng gần đây.",
+      "definition": "the act of using, eating, or buying goods, food, or energy",
+      "definitionVi": "hành động sử dụng, ăn hoặc mua hàng hóa, thực phẩm hoặc năng lượng"
     },
     {
       "term": "fortune",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈfɔːtʃuːn/",
       "ipaUs": "/ˈfɔːrtʃən/",
       "example": "He inherited a fortune from his grandfather.",
-      "exampleTranslation": "Anh ấy thừa kế một tài sản lớn từ ông nội."
+      "exampleVi": "Anh ấy thừa kế một tài sản lớn từ ông nội.",
+      "definition": "a very large amount of money or valuable possessions",
+      "definitionVi": "một lượng tiền hoặc tài sản có giá trị rất lớn"
     },
     {
       "term": "dealer",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈdiːlə(r)/",
       "ipaUs": "/ˈdiːlər/",
       "example": "The car dealer showed us several models.",
-      "exampleTranslation": "Người buôn bán xe hơi đã cho chúng tôi xem vài mẫu xe."
+      "exampleVi": "Người buôn bán xe hơi đã cho chúng tôi xem vài mẫu xe.",
+      "definition": "a person or business that buys and sells particular goods",
+      "definitionVi": "người hoặc doanh nghiệp mua bán một loại hàng hóa cụ thể"
     },
     {
       "term": "deposit",
@@ -119,7 +143,9 @@
       "ipaUk": "/dɪˈpɒzɪt/",
       "ipaUs": "/dɪˈpɑːzɪt/",
       "example": "We paid a deposit to secure the flat.",
-      "exampleTranslation": "Chúng tôi đã trả tiền đặt cọc để giữ căn hộ."
+      "exampleVi": "Chúng tôi đã trả tiền đặt cọc để giữ căn hộ.",
+      "definition": "a first payment made as a promise to buy or rent something",
+      "definitionVi": "khoản thanh toán đầu tiên được trả như một lời hứa sẽ mua hoặc thuê thứ gì đó"
     },
     {
       "term": "owe",
@@ -128,7 +154,9 @@
       "ipaUk": "/əʊ/",
       "ipaUs": "/oʊ/",
       "example": "I still owe him ten pounds.",
-      "exampleTranslation": "Tôi vẫn còn nợ anh ấy mười bảng."
+      "exampleVi": "Tôi vẫn còn nợ anh ấy mười bảng.",
+      "definition": "to need to pay someone money because they lent it to you or did something for you",
+      "definitionVi": "phải trả tiền cho ai đó vì họ đã cho bạn mượn hoặc đã làm việc gì đó cho bạn"
     },
     {
       "term": "saving",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈseɪvɪŋ/",
       "ipaUs": "/ˈseɪvɪŋ/",
       "example": "The new system resulted in significant cost savings.",
-      "exampleTranslation": "Hệ thống mới đã mang lại sự tiết kiệm chi phí đáng kể."
+      "exampleVi": "Hệ thống mới đã mang lại sự tiết kiệm chi phí đáng kể.",
+      "definition": "an amount of money, time, or energy that you avoid spending or wasting",
+      "definitionVi": "khoản tiền, thời gian hoặc năng lượng mà bạn tránh phải tiêu tốn hoặc lãng phí"
     },
     {
       "term": "lottery",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈlɒtəri/",
       "ipaUs": "/ˈlɑːtəri/",
       "example": "He won a million pounds in the lottery.",
-      "exampleTranslation": "Anh ấy đã trúng một triệu bảng từ xổ số."
+      "exampleVi": "Anh ấy đã trúng một triệu bảng từ xổ số.",
+      "definition": "a game of chance in which people buy numbered tickets to try to win money or prizes",
+      "definitionVi": "trò chơi may rủi mà người chơi mua vé có số để có cơ hội trúng tiền hoặc giải thưởng"
     },
     {
       "term": "wealth",
@@ -155,7 +187,9 @@
       "ipaUk": "/welθ/",
       "ipaUs": "/welθ/",
       "example": "He gained great wealth from his business.",
-      "exampleTranslation": "Ông ấy đã có được sự giàu có lớn từ việc kinh doanh."
+      "exampleVi": "Ông ấy đã có được sự giàu có lớn từ việc kinh doanh.",
+      "definition": "a large amount of money, valuable property, or possessions",
+      "definitionVi": "một lượng lớn tiền bạc, của cải hoặc tài sản có giá trị"
     },
     {
       "term": "wealthy",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈwelθi/",
       "ipaUs": "/ˈwelθi/",
       "example": "She comes from a wealthy family.",
-      "exampleTranslation": "Cô ấy xuất thân từ một gia đình giàu có."
+      "exampleVi": "Cô ấy xuất thân từ một gia đình giàu có.",
+      "definition": "having a lot of money, land, or valuable possessions",
+      "definitionVi": "có rất nhiều tiền, đất đai hoặc tài sản có giá trị"
     },
     {
       "term": "sponsorship",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈspɒnsəʃɪp/",
       "ipaUs": "/ˈspɑːnsərʃɪp/",
       "example": "The team secured sponsorship from a major corporation.",
-      "exampleTranslation": "Đội đã nhận được tài trợ từ một tập đoàn lớn."
+      "exampleVi": "Đội đã nhận được tài trợ từ một tập đoàn lớn.",
+      "definition": "financial support given by an organization or person to an event, team, or activity in return for advertising",
+      "definitionVi": "sự hỗ trợ tài chính do tổ chức hoặc cá nhân trao cho sự kiện, đội nhóm để đổi lấy quảng cáo"
     },
     {
       "term": "trading",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈtreɪdɪŋ/",
       "ipaUs": "/ˈtreɪdɪŋ/",
       "example": "Trading on the stock exchange was heavy today.",
-      "exampleTranslation": "Hôm nay giao dịch trên sàn chứng khoán diễn ra sôi động."
+      "exampleVi": "Hôm nay giao dịch trên sàn chứng khoán diễn ra sôi động.",
+      "definition": "the activity of buying and selling shares, currencies, or goods",
+      "definitionVi": "hoạt động mua bán cổ phiếu, tiền tệ hoặc hàng hóa"
     },
     {
       "term": "withdraw",
@@ -191,7 +231,9 @@
       "ipaUk": "/wɪðˈdrɔː/",
       "ipaUs": "/wɪðˈdrɔː/",
       "example": "I need to withdraw some money from the cash machine.",
-      "exampleTranslation": "Tôi cần rút ít tiền từ máy rút tiền."
+      "exampleVi": "Tôi cần rút ít tiền từ máy rút tiền.",
+      "definition": "to take money out of a bank account",
+      "definitionVi": "lấy tiền ra khỏi tài khoản ngân hàng"
     }
   ]
 }

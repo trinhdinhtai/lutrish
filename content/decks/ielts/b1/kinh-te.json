@@ -11,7 +11,9 @@
       "ipaUk": "/kənˈsjuːm/",
       "ipaUs": "/kənˈsuːm/",
       "example": "Cars consume a lot of fuel.",
-      "exampleTranslation": "Ô tô tiêu thụ nhiều nhiên liệu."
+      "exampleVi": "Ô tô tiêu thụ nhiều nhiên liệu.",
+      "definition": "to use up an amount of a resource such as energy, fuel, or time",
+      "definitionVi": "dùng hết một lượng tài nguyên nào đó như năng lượng, nhiên liệu hoặc thời gian"
     },
     {
       "term": "currency",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈkʌrənsi/",
       "ipaUs": "/ˈkɜːrənsi/",
       "example": "The euro is the currency used in many European countries.",
-      "exampleTranslation": "Đồng euro là tiền tệ được sử dụng ở nhiều nước châu Âu."
+      "exampleVi": "Đồng euro là tiền tệ được sử dụng ở nhiều nước châu Âu.",
+      "definition": "the specific system of money that is used in a particular country",
+      "definitionVi": "hệ thống tiền tệ cụ thể được sử dụng ở một quốc gia nhất định"
     },
     {
       "term": "afford",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈfɔːd/",
       "ipaUs": "/əˈfɔːrd/",
       "example": "We can't afford to buy a new car right now.",
-      "exampleTranslation": "Hiện tại chúng tôi không có đủ khả năng mua một chiếc xe mới."
+      "exampleVi": "Hiện tại chúng tôi không có đủ khả năng mua một chiếc xe mới.",
+      "definition": "to have enough money or time to be able to buy or do something",
+      "definitionVi": "có đủ tiền hoặc thời gian để có thể mua hoặc làm việc gì đó"
     },
     {
       "term": "coin",
@@ -38,7 +44,9 @@
       "ipaUk": "/kɔɪn/",
       "ipaUs": "/kɔɪn/",
       "example": "I found a coin on the street.",
-      "exampleTranslation": "Tôi tìm thấy một đồng xu trên phố."
+      "exampleVi": "Tôi tìm thấy một đồng xu trên phố.",
+      "definition": "a small, flat, round piece of metal used as money",
+      "definitionVi": "mảnh kim loại nhỏ, phẳng, hình tròn dùng làm tiền"
     },
     {
       "term": "competitor",
@@ -47,7 +55,9 @@
       "ipaUk": "/kəmˈpetɪtə(r)/",
       "ipaUs": "/kəmˈpetɪtər/",
       "example": "Our main competitor just lowered their prices.",
-      "exampleTranslation": "Đối thủ chính của chúng tôi vừa giảm giá."
+      "exampleVi": "Đối thủ chính của chúng tôi vừa giảm giá.",
+      "definition": "a person, team, or business that tries to be more successful than others in the same market",
+      "definitionVi": "người, đội hoặc doanh nghiệp cố gắng thành công hơn những đối tượng khác trong cùng thị trường"
     },
     {
       "term": "exchange",
@@ -56,7 +66,9 @@
       "ipaUk": "/ɪksˈtʃeɪndʒ/",
       "ipaUs": "/ɪksˈtʃeɪndʒ/",
       "example": "We had a friendly exchange of ideas.",
-      "exampleTranslation": "Chúng tôi đã có một cuộc trao đổi ý kiến thân thiện."
+      "exampleVi": "Chúng tôi đã có một cuộc trao đổi ý kiến thân thiện.",
+      "definition": "an act of giving something and receiving something else in return",
+      "definitionVi": "hành động trao đi một thứ gì đó và nhận lại một thứ khác"
     },
     {
       "term": "living",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈlɪvɪŋ/",
       "ipaUs": "/ˈlɪvɪŋ/",
       "example": "He earns his living as a teacher.",
-      "exampleTranslation": "Anh ấy kiếm sống bằng nghề giáo viên."
+      "exampleVi": "Anh ấy kiếm sống bằng nghề giáo viên.",
+      "definition": "the money that you earn from a job to pay for basic needs like food and housing",
+      "definitionVi": "khoản tiền bạn kiếm được từ công việc để chi trả cho các nhu cầu cơ bản như thức ăn và nhà ở"
     },
     {
       "term": "luxury",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈlʌkʃəri/",
       "ipaUs": "/ˈlʌkʃəri/",
       "example": "Staying in a five-star hotel is a luxury.",
-      "exampleTranslation": "Ở khách sạn năm sao là một điều xa xỉ."
+      "exampleVi": "Ở khách sạn năm sao là một điều xa xỉ.",
+      "definition": "great comfort and pleasure that comes from expensive, high-quality, or rare things",
+      "definitionVi": "sự tiện nghi và thích thú tuyệt vời đến từ những thứ đắt tiền, chất lượng cao hoặc hiếm có"
     },
     {
       "term": "producer",
@@ -83,7 +99,9 @@
       "ipaUk": "/prəˈdjuːsə(r)/",
       "ipaUs": "/prəˈduːsər/",
       "example": "France is a major producer of wine.",
-      "exampleTranslation": "Pháp là một nước sản xuất rượu vang lớn."
+      "exampleVi": "Pháp là một nước sản xuất rượu vang lớn.",
+      "definition": "a person, company, or country that makes or grows goods for sale",
+      "definitionVi": "người, công ty hoặc quốc gia làm ra hoặc trồng trọt hàng hóa để bán"
     },
     {
       "term": "property",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈprɒpəti/",
       "ipaUs": "/ˈprɑːpərti/",
       "example": "This land is my family's property.",
-      "exampleTranslation": "Mảnh đất này là tài sản của gia đình tôi."
+      "exampleVi": "Mảnh đất này là tài sản của gia đình tôi.",
+      "definition": "things, especially land and buildings, that belong to a particular person or group",
+      "definitionVi": "những thứ, đặc biệt là đất đai và nhà cửa, thuộc quyền sở hữu của một cá nhân hoặc tập thể cụ thể"
     },
     {
       "term": "risk",
@@ -101,7 +121,9 @@
       "ipaUk": "/rɪsk/",
       "ipaUs": "/rɪsk/",
       "example": "There is a risk of fire in dry weather.",
-      "exampleTranslation": "Thời tiết khô hanh có nguy cơ hoả hoạn."
+      "exampleVi": "Thời tiết khô hanh có nguy cơ hoả hoạn.",
+      "definition": "the possibility that something bad, dangerous, or harmful might happen",
+      "definitionVi": "khả năng xảy ra một điều gì đó tồi tệ, nguy hiểm hoặc gây hại"
     },
     {
       "term": "spending",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈspendɪŋ/",
       "ipaUs": "/ˈspendɪŋ/",
       "example": "Government spending on health has increased.",
-      "exampleTranslation": "Chi tiêu của chính phủ cho y tế đã tăng lên."
+      "exampleVi": "Chi tiêu của chính phủ cho y tế đã tăng lên.",
+      "definition": "the amount of money paid out by a person, business, or government",
+      "definitionVi": "số tiền được chi trả bởi một cá nhân, doanh nghiệp hoặc chính phủ"
     },
     {
       "term": "value",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈvæljuː/",
       "ipaUs": "/ˈvæljuː/",
       "example": "The value of the house has increased.",
-      "exampleTranslation": "Giá trị của ngôi nhà đã tăng lên."
+      "exampleVi": "Giá trị của ngôi nhà đã tăng lên.",
+      "definition": "how much money something is worth in terms of price or cost",
+      "definitionVi": "mức tiền mà một thứ đáng giá xét theo giá cả hoặc chi phí"
     },
     {
       "term": "waste",
@@ -128,7 +154,9 @@
       "ipaUk": "/weɪst/",
       "ipaUs": "/weɪst/",
       "example": "Don't waste water when you brush your teeth.",
-      "exampleTranslation": "Đừng lãng phí nước khi đánh răng."
+      "exampleVi": "Đừng lãng phí nước khi đánh răng.",
+      "definition": "to use more of something than necessary, or use it carelessly",
+      "definitionVi": "dùng nhiều cái gì đó hơn mức cần thiết, hoặc sử dụng một cách bất cẩn"
     },
     {
       "term": "worth",
@@ -137,7 +165,9 @@
       "ipaUk": "/wɜːθ/",
       "ipaUs": "/wɜːrθ/",
       "example": "This ring is worth a lot of money.",
-      "exampleTranslation": "Chiếc nhẫn này đáng giá rất nhiều tiền."
+      "exampleVi": "Chiếc nhẫn này đáng giá rất nhiều tiền.",
+      "definition": "having a particular value in money",
+      "definitionVi": "có một giá trị cụ thể bằng tiền"
     },
     {
       "term": "online banking",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˌɒnˈlaɪn ˈbæŋkɪŋ/",
       "ipaUs": "/ˌɑːnˈlaɪn ˈbæŋkɪŋ/",
       "example": "Online banking let the shop owner pay suppliers at midnight.",
-      "exampleTranslation": "Ngân hàng trực tuyến giúp chủ cửa hàng trả tiền cho nhà cung cấp lúc nửa đêm."
+      "exampleVi": "Ngân hàng trực tuyến giúp chủ cửa hàng trả tiền cho nhà cung cấp lúc nửa đêm.",
+      "definition": "the practice of managing money and accounts on the internet",
+      "definitionVi": "việc quản lý tiền bạc và tài khoản trên mạng internet"
     }
   ]
 }

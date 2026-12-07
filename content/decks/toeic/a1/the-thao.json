@@ -11,7 +11,9 @@
       "ipaUk": "/rɪˈlæks/",
       "ipaUs": "/rɪˈlæks/",
       "example": "I like to relax with a good book.",
-      "exampleTranslation": "Tôi thích thư giãn với một cuốn sách hay."
+      "exampleVi": "Tôi thích thư giãn với một cuốn sách hay.",
+      "definition": "to rest and spend time doing something calm or enjoyable",
+      "definitionVi": "nghỉ ngơi và dành thời gian làm điều gì đó nhẹ nhàng hoặc thú vị"
     },
     {
       "term": "ball",
@@ -20,7 +22,9 @@
       "ipaUk": "/bɔːl/",
       "ipaUs": "/bɔːl/",
       "example": "The children played with a ball.",
-      "exampleTranslation": "Lũ trẻ chơi với một quả bóng."
+      "exampleVi": "Lũ trẻ chơi với một quả bóng.",
+      "definition": "a round object used in games and sports",
+      "definitionVi": "vật thể hình tròn được sử dụng trong các trò chơi và thể thao"
     },
     {
       "term": "cinema",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈsɪnəmə/",
       "ipaUs": "/ˈsɪnəmə/",
       "example": "Let's go to the cinema tonight.",
-      "exampleTranslation": "Tối nay chúng ta hãy đi rạp chiếu phim."
+      "exampleVi": "Tối nay chúng ta hãy đi rạp chiếu phim.",
+      "definition": "a building where people pay to watch movies on a big screen",
+      "definitionVi": "tòa nhà nơi mọi người trả tiền để xem phim trên màn hình lớn"
     },
     {
       "term": "club",
@@ -38,7 +44,9 @@
       "ipaUk": "/klʌb/",
       "ipaUs": "/klʌb/",
       "example": "He joined a sports club at school.",
-      "exampleTranslation": "Anh ấy đã tham gia một câu lạc bộ thể thao ở trường."
+      "exampleVi": "Anh ấy đã tham gia một câu lạc bộ thể thao ở trường.",
+      "definition": "an organization for people who share a common interest or activity",
+      "definitionVi": "tổ chức dành cho những người có chung sở thích hoặc hoạt động"
     },
     {
       "term": "football",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈfʊtbɔːl/",
       "ipaUs": "/ˈfʊtbɔːl/",
       "example": "We play football every Saturday.",
-      "exampleTranslation": "Chúng tôi chơi bóng đá mỗi thứ Bảy."
+      "exampleVi": "Chúng tôi chơi bóng đá mỗi thứ Bảy.",
+      "definition": "a game played by two teams of eleven players who kick a round ball to score goals",
+      "definitionVi": "trò chơi gồm hai đội mười một người đá quả bóng tròn để ghi bàn"
     },
     {
       "term": "fun",
@@ -56,7 +66,9 @@
       "ipaUk": "/fʌn/",
       "ipaUs": "/fʌn/",
       "example": "We had a lot of fun at the beach.",
-      "exampleTranslation": "Chúng tôi đã có rất nhiều niềm vui ở bãi biển."
+      "exampleVi": "Chúng tôi đã có rất nhiều niềm vui ở bãi biển.",
+      "definition": "pleasure, enjoyment, or amusement",
+      "definitionVi": "sự vui vẻ, thích thú hoặc giải trí"
     },
     {
       "term": "game",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɡeɪm/",
       "ipaUs": "/ɡeɪm/",
       "example": "The children are playing a game in the garden.",
-      "exampleTranslation": "Bọn trẻ đang chơi một trò chơi trong vườn."
+      "exampleVi": "Bọn trẻ đang chơi một trò chơi trong vườn.",
+      "definition": "an activity with rules that people do for fun or competition",
+      "definitionVi": "hoạt động có luật lệ mà mọi người thực hiện để giải trí hoặc thi đấu"
     },
     {
       "term": "hobby",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈhɒbi/",
       "ipaUs": "/ˈhɑːbi/",
       "example": "My hobby is reading books.",
-      "exampleTranslation": "Sở thích của tôi là đọc sách."
+      "exampleVi": "Sở thích của tôi là đọc sách.",
+      "definition": "an activity that you enjoy doing in your free time",
+      "definitionVi": "hoạt động mà bạn thích làm trong thời gian rảnh rỗi"
     },
     {
       "term": "match",
@@ -83,7 +99,9 @@
       "ipaUk": "/mætʃ/",
       "ipaUs": "/mætʃ/",
       "example": "We watched a football match on TV.",
-      "exampleTranslation": "Chúng tôi đã xem một trận đấu bóng đá trên TV."
+      "exampleVi": "Chúng tôi đã xem một trận đấu bóng đá trên TV.",
+      "definition": "a sports competition between two people or teams",
+      "definitionVi": "cuộc thi đấu thể thao giữa hai người hoặc hai đội"
     },
     {
       "term": "party",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈpɑːti/",
       "ipaUs": "/ˈpɑːrti/",
       "example": "We had a party for her birthday.",
-      "exampleTranslation": "Chúng tôi đã tổ chức một bữa tiệc cho sinh nhật cô ấy."
+      "exampleVi": "Chúng tôi đã tổ chức một bữa tiệc cho sinh nhật cô ấy.",
+      "definition": "a social event where people meet to eat, drink, dance, and have fun",
+      "definitionVi": "sự kiện xã hội nơi mọi người gặp gỡ để ăn, uống, khiêu vũ và vui chơi"
     },
     {
       "term": "play",
@@ -101,7 +121,9 @@
       "ipaUk": "/pleɪ/",
       "ipaUs": "/pleɪ/",
       "example": "The children play in the park every afternoon.",
-      "exampleTranslation": "Bọn trẻ chơi trong công viên mỗi buổi chiều."
+      "exampleVi": "Bọn trẻ chơi trong công viên mỗi buổi chiều.",
+      "definition": "to do activities for enjoyment rather than work",
+      "definitionVi": "thực hiện các hoạt động để giải trí thay vì làm việc"
     },
     {
       "term": "player",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈpleɪə(r)/",
       "ipaUs": "/ˈpleɪər/",
       "example": "He is a good football player.",
-      "exampleTranslation": "Anh ấy là một cầu thủ bóng đá giỏi."
+      "exampleVi": "Anh ấy là một cầu thủ bóng đá giỏi.",
+      "definition": "a person who takes part in a game or sport",
+      "definitionVi": "người tham gia một trò chơi hoặc môn thể thao"
     },
     {
       "term": "pool",
@@ -119,7 +143,9 @@
       "ipaUk": "/puːl/",
       "ipaUs": "/puːl/",
       "example": "We went swimming in the pool.",
-      "exampleTranslation": "Chúng tôi đã đi bơi trong hồ bơi."
+      "exampleVi": "Chúng tôi đã đi bơi trong hồ bơi.",
+      "definition": "an area of water made for people to swim in",
+      "definitionVi": "khu vực chứa nước được xây dựng để mọi người bơi lội"
     },
     {
       "term": "run",
@@ -128,7 +154,9 @@
       "ipaUk": "/rʌn/",
       "ipaUs": "/rʌn/",
       "example": "I run in the park every day.",
-      "exampleTranslation": "Tôi chạy trong công viên mỗi ngày."
+      "exampleVi": "Tôi chạy trong công viên mỗi ngày.",
+      "definition": "to move fast using your legs, faster than walking",
+      "definitionVi": "di chuyển nhanh bằng chân, nhanh hơn đi bộ"
     },
     {
       "term": "sport",
@@ -137,7 +165,9 @@
       "ipaUk": "/spɔːt/",
       "ipaUs": "/spɔːrt/",
       "example": "I like to play sport with my friends.",
-      "exampleTranslation": "Tôi thích chơi thể thao với bạn bè."
+      "exampleVi": "Tôi thích chơi thể thao với bạn bè.",
+      "definition": "a physical activity or game done for exercise or pleasure",
+      "definitionVi": "hoạt động thể chất hoặc trò chơi để rèn luyện hay giải trí"
     },
     {
       "term": "swim",
@@ -146,7 +176,9 @@
       "ipaUk": "/swɪm/",
       "ipaUs": "/swɪm/",
       "example": "She swims in the pool every morning.",
-      "exampleTranslation": "Cô ấy bơi trong hồ bơi mỗi sáng."
+      "exampleVi": "Cô ấy bơi trong hồ bơi mỗi sáng.",
+      "definition": "to move through water by moving your arms and legs",
+      "definitionVi": "di chuyển trong nước bằng cách cử động tay và chân"
     },
     {
       "term": "swimming",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈswɪmɪŋ/",
       "ipaUs": "/ˈswɪmɪŋ/",
       "example": "Swimming is my favourite sport.",
-      "exampleTranslation": "Bơi lội là môn thể thao yêu thích của tôi."
+      "exampleVi": "Bơi lội là môn thể thao yêu thích của tôi.",
+      "definition": "the sport or activity of moving through water",
+      "definitionVi": "môn thể thao hoặc hoạt động di chuyển trong nước"
     },
     {
       "term": "tennis",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈtenɪs/",
       "ipaUs": "/ˈtenɪs/",
       "example": "I play tennis every weekend.",
-      "exampleTranslation": "Tôi chơi quần vợt mỗi cuối tuần."
+      "exampleVi": "Tôi chơi quần vợt mỗi cuối tuần.",
+      "definition": "a game for two or four people who hit a small ball over a net using rackets",
+      "definitionVi": "trò chơi cho hai hoặc bốn người dùng vợt đánh quả bóng nhỏ qua lưới"
     },
     {
       "term": "watch",
@@ -173,7 +209,9 @@
       "ipaUk": "/wɒtʃ/",
       "ipaUs": "/wɑːtʃ/",
       "example": "We watch TV in the evening.",
-      "exampleTranslation": "Chúng tôi xem TV vào buổi tối."
+      "exampleVi": "Chúng tôi xem TV vào buổi tối.",
+      "definition": "to look at someone or something for a period of time and pay attention",
+      "definitionVi": "nhìn ai đó hoặc vật gì trong một khoảng thời gian và chú ý theo dõi"
     },
     {
       "term": "win",
@@ -182,7 +220,9 @@
       "ipaUk": "/wɪn/",
       "ipaUs": "/wɪn/",
       "example": "Our team won the game.",
-      "exampleTranslation": "Đội của chúng tôi đã thắng trận đấu."
+      "exampleVi": "Đội của chúng tôi đã thắng trận đấu.",
+      "definition": "to be the best or first in a competition, match, or race",
+      "definitionVi": "đứng đầu hoặc giỏi nhất trong một cuộc thi, trận đấu hoặc cuộc đua"
     }
   ]
 }

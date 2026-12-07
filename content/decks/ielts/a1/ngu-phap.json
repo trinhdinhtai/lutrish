@@ -11,7 +11,9 @@
       "ipaUk": "/əˈbaʊt/",
       "ipaUs": "/əˈbaʊt/",
       "example": "This book is about animals.",
-      "exampleTranslation": "Cuốn sách này nói về động vật."
+      "exampleVi": "Cuốn sách này nói về động vật.",
+      "definition": "concerning or relating to a particular subject or person",
+      "definitionVi": "liên quan đến một chủ đề hoặc một người cụ thể"
     },
     {
       "term": "above",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈbʌv/",
       "ipaUs": "/əˈbʌv/",
       "example": "The picture is above the sofa.",
-      "exampleTranslation": "Bức tranh ở trên ghế sofa."
+      "exampleVi": "Bức tranh ở trên ghế sofa.",
+      "definition": "at or to a higher place than something",
+      "definitionVi": "ở vị trí hoặc tới một vị trí cao hơn cái gì đó"
     },
     {
       "term": "across",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈkrɒs/",
       "ipaUs": "/əˈkrɔːs/",
       "example": "She walked across the street.",
-      "exampleTranslation": "Cô ấy đi bộ qua đường."
+      "exampleVi": "Cô ấy đi bộ qua đường.",
+      "definition": "from one side of something to the other side",
+      "definitionVi": "từ phía bên này sang phía bên kia của cái gì đó"
     },
     {
       "term": "after",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈɑːftə(r)/",
       "ipaUs": "/ˈæftər/",
       "example": "We went home after the film.",
-      "exampleTranslation": "Chúng tôi về nhà sau bộ phim."
+      "exampleVi": "Chúng tôi về nhà sau bộ phim.",
+      "definition": "later than a particular time or event",
+      "definitionVi": "muộn hơn một thời điểm hoặc sự kiện cụ thể"
     },
     {
       "term": "all",
@@ -47,7 +55,9 @@
       "ipaUk": "/ɔːl/",
       "ipaUs": "/ɔːl/",
       "example": "All the students passed the exam.",
-      "exampleTranslation": "Tất cả học sinh đều đỗ kỳ thi."
+      "exampleVi": "Tất cả học sinh đều đỗ kỳ thi.",
+      "definition": "the whole number or amount of something",
+      "definitionVi": "toàn bộ số lượng hoặc toàn thể của cái gì"
     },
     {
       "term": "another",
@@ -56,7 +66,9 @@
       "ipaUk": "/əˈnʌðə(r)/",
       "ipaUs": "/əˈnʌðər/",
       "example": "Can I have another glass of water, please?",
-      "exampleTranslation": "Làm ơn cho tôi một cốc nước nữa được không?"
+      "exampleVi": "Làm ơn cho tôi một cốc nước nữa được không?",
+      "definition": "one more in addition to the ones already mentioned",
+      "definitionVi": "thêm một cái hoặc một người nữa ngoài những thứ đã được nhắc đến"
     },
     {
       "term": "any",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈeni/",
       "ipaUs": "/ˈeni/",
       "example": "Do you have any questions?",
-      "exampleTranslation": "Bạn có câu hỏi nào không?"
+      "exampleVi": "Bạn có câu hỏi nào không?",
+      "definition": "used in questions and negative sentences to mean some or even one",
+      "definitionVi": "được dùng trong câu hỏi và phủ định với nghĩa một vài hoặc thậm chí chỉ một"
     },
     {
       "term": "anyone",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈeniwʌn/",
       "ipaUs": "/ˈeniwʌn/",
       "example": "Anyone can join the club.",
-      "exampleTranslation": "Bất kỳ ai cũng có thể tham gia câu lạc bộ."
+      "exampleVi": "Bất kỳ ai cũng có thể tham gia câu lạc bộ.",
+      "definition": "any person or it does not matter which person",
+      "definitionVi": "bất kỳ người nào hoặc không quan trọng là ai"
     },
     {
       "term": "anything",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈeniθɪŋ/",
       "ipaUs": "/ˈeniθɪŋ/",
       "example": "Is there anything I can do to help?",
-      "exampleTranslation": "Có điều gì tôi có thể giúp không?"
+      "exampleVi": "Có điều gì tôi có thể giúp không?",
+      "definition": "any thing or event, no matter what it is",
+      "definitionVi": "bất kỳ thứ gì hoặc sự việc nào, không quan trọng là cái gì"
     },
     {
       "term": "around",
@@ -92,7 +110,9 @@
       "ipaUk": "/əˈraʊnd/",
       "ipaUs": "/əˈraʊnd/",
       "example": "There are trees around the house.",
-      "exampleTranslation": "Có những cái cây xung quanh ngôi nhà."
+      "exampleVi": "Có những cái cây xung quanh ngôi nhà.",
+      "definition": "surrounding or on all sides of something",
+      "definitionVi": "bao quanh hoặc ở tất cả các phía của cái gì đó"
     },
     {
       "term": "as",
@@ -101,7 +121,9 @@
       "ipaUk": "/æz/",
       "ipaUs": "/æz/",
       "example": "She works as a teacher.",
-      "exampleTranslation": "Cô ấy làm giáo viên."
+      "exampleVi": "Cô ấy làm giáo viên.",
+      "definition": "used to describe the role, job, or function of someone or something",
+      "definitionVi": "được dùng để miêu tả vai trò, công việc hoặc chức năng của ai hoặc cái gì"
     },
     {
       "term": "at",
@@ -110,7 +132,9 @@
       "ipaUk": "/æt/",
       "ipaUs": "/æt/",
       "example": "She is at the door.",
-      "exampleTranslation": "Cô ấy đang ở cửa."
+      "exampleVi": "Cô ấy đang ở cửa.",
+      "definition": "used to show an exact place or position",
+      "definitionVi": "dùng để chỉ một địa điểm hoặc vị trí chính xác"
     },
     {
       "term": "because",
@@ -119,7 +143,9 @@
       "ipaUk": "/bɪˈkɒz/",
       "ipaUs": "/bɪˈkɔːz/",
       "example": "I stayed home because it was raining.",
-      "exampleTranslation": "Tôi ở nhà bởi vì trời đang mưa."
+      "exampleVi": "Tôi ở nhà bởi vì trời đang mưa.",
+      "definition": "used to give the reason or explanation for something",
+      "definitionVi": "được dùng để đưa ra lý do hoặc lời giải thích cho điều gì đó"
     },
     {
       "term": "before",
@@ -128,7 +154,9 @@
       "ipaUk": "/bɪˈfɔː(r)/",
       "ipaUs": "/bɪˈfɔːr/",
       "example": "Wash your hands before dinner.",
-      "exampleTranslation": "Rửa tay trước bữa tối."
+      "exampleVi": "Rửa tay trước bữa tối.",
+      "definition": "earlier than a certain time, date, or event",
+      "definitionVi": "sớm hơn một thời điểm, ngày tháng hoặc sự kiện nhất định"
     },
     {
       "term": "behind",
@@ -137,7 +165,9 @@
       "ipaUk": "/bɪˈhaɪnd/",
       "ipaUs": "/bɪˈhaɪnd/",
       "example": "The cat is hiding behind the door.",
-      "exampleTranslation": "Con mèo đang trốn phía sau cánh cửa."
+      "exampleVi": "Con mèo đang trốn phía sau cánh cửa.",
+      "definition": "at or towards the back of someone or something",
+      "definitionVi": "ở hoặc về phía sau của ai đó hoặc cái gì đó"
     },
     {
       "term": "below",
@@ -146,7 +176,9 @@
       "ipaUk": "/bɪˈləʊ/",
       "ipaUs": "/bɪˈloʊ/",
       "example": "The temperature is below zero.",
-      "exampleTranslation": "Nhiệt độ ở dưới không độ."
+      "exampleVi": "Nhiệt độ ở dưới không độ.",
+      "definition": "at or to a lower level, amount, or position than something",
+      "definitionVi": "ở mức, số lượng hoặc vị trí thấp hơn cái gì đó"
     },
     {
       "term": "between",
@@ -155,7 +187,9 @@
       "ipaUk": "/bɪˈtwiːn/",
       "ipaUs": "/bɪˈtwiːn/",
       "example": "The ball is between the two boxes.",
-      "exampleTranslation": "Quả bóng ở giữa hai cái hộp."
+      "exampleVi": "Quả bóng ở giữa hai cái hộp.",
+      "definition": "in the space separating two points, objects, or people",
+      "definitionVi": "ở khoảng trống ngăn cách hai điểm, đồ vật hoặc con người"
     },
     {
       "term": "both",
@@ -164,7 +198,9 @@
       "ipaUk": "/bəʊθ/",
       "ipaUs": "/boʊθ/",
       "example": "Both of my parents are teachers.",
-      "exampleTranslation": "Cả bố và mẹ tôi đều là giáo viên."
+      "exampleVi": "Cả bố và mẹ tôi đều là giáo viên.",
+      "definition": "used to talk about two things or people together",
+      "definitionVi": "dùng để chỉ cả hai sự vật hoặc hai con người cùng nhau"
     },
     {
       "term": "but",
@@ -173,7 +209,9 @@
       "ipaUk": "/bʌt/",
       "ipaUs": "/bʌt/",
       "example": "I want to go, but I'm too tired.",
-      "exampleTranslation": "Tôi muốn đi, nhưng tôi quá mệt."
+      "exampleVi": "Tôi muốn đi, nhưng tôi quá mệt.",
+      "definition": "used to connect ideas that contrast or are different",
+      "definitionVi": "dùng để nối các ý tưởng tương phản hoặc khác biệt nhau"
     },
     {
       "term": "by",
@@ -182,7 +220,9 @@
       "ipaUk": "/baɪ/",
       "ipaUs": "/baɪ/",
       "example": "The book was written by a famous author.",
-      "exampleTranslation": "Cuốn sách được viết bởi một tác giả nổi tiếng."
+      "exampleVi": "Cuốn sách được viết bởi một tác giả nổi tiếng.",
+      "definition": "used to show the person or thing that does or makes something",
+      "definitionVi": "dùng để chỉ người hoặc vật làm ra hay thực hiện điều gì đó"
     },
     {
       "term": "bye",
@@ -191,7 +231,9 @@
       "ipaUk": "/baɪ/",
       "ipaUs": "/baɪ/",
       "example": "Bye! See you tomorrow.",
-      "exampleTranslation": "Tạm biệt! Hẹn gặp bạn ngày mai."
+      "exampleVi": "Tạm biệt! Hẹn gặp bạn ngày mai.",
+      "definition": "used to say farewell when leaving or ending a conversation",
+      "definitionVi": "dùng để chào tạm biệt khi rời đi hoặc kết thúc cuộc trò chuyện"
     },
     {
       "term": "during",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈdjʊərɪŋ/",
       "ipaUs": "/ˈdʊrɪŋ/",
       "example": "I stayed at home during the storm.",
-      "exampleTranslation": "Tôi đã ở nhà trong suốt cơn bão."
+      "exampleVi": "Tôi đã ở nhà trong suốt cơn bão.",
+      "definition": "all through the time that an event or period continues",
+      "definitionVi": "trong suốt khoảng thời gian một sự kiện hoặc một giai đoạn diễn ra"
     },
     {
       "term": "each",
@@ -209,7 +253,9 @@
       "ipaUk": "/iːtʃ/",
       "ipaUs": "/iːtʃ/",
       "example": "Each student has a book.",
-      "exampleTranslation": "Mỗi học sinh có một quyển sách."
+      "exampleVi": "Mỗi học sinh có một quyển sách.",
+      "definition": "every single person or thing in a group when considered separately",
+      "definitionVi": "mỗi một người hoặc đồ vật trong một nhóm khi được xem xét riêng lẻ"
     },
     {
       "term": "eight",
@@ -218,7 +264,9 @@
       "ipaUk": "/eɪt/",
       "ipaUs": "/eɪt/",
       "example": "I have eight books.",
-      "exampleTranslation": "Tôi có tám quyển sách."
+      "exampleVi": "Tôi có tám quyển sách.",
+      "definition": "the number 8, between seven and nine",
+      "definitionVi": "số 8, nằm giữa bảy và chín"
     },
     {
       "term": "eighteen",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˌeɪˈtiːn/",
       "ipaUs": "/ˌeɪˈtiːn/",
       "example": "She is eighteen years old.",
-      "exampleTranslation": "Cô ấy mười tám tuổi."
+      "exampleVi": "Cô ấy mười tám tuổi.",
+      "definition": "the number 18, between seventeen and nineteen",
+      "definitionVi": "số 18, nằm giữa mười bảy và mười chín"
     },
     {
       "term": "eighty",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈeɪti/",
       "ipaUs": "/ˈeɪti/",
       "example": "My grandfather is eighty years old.",
-      "exampleTranslation": "Ông tôi tám mươi tuổi."
+      "exampleVi": "Ông tôi tám mươi tuổi.",
+      "definition": "the number 80, eight times ten",
+      "definitionVi": "số 80, gấp tám lần số mười"
     },
     {
       "term": "eleven",
@@ -245,7 +297,9 @@
       "ipaUk": "/ɪˈlevn/",
       "ipaUs": "/ɪˈlevn/",
       "example": "I have eleven pencils.",
-      "exampleTranslation": "Tôi có mười một cây bút chì."
+      "exampleVi": "Tôi có mười một cây bút chì.",
+      "definition": "the number 11, between ten and twelve",
+      "definitionVi": "số 11, nằm giữa mười và mười hai"
     },
     {
       "term": "enough",
@@ -254,7 +308,9 @@
       "ipaUk": "/ɪˈnʌf/",
       "ipaUs": "/ɪˈnʌf/",
       "example": "We have enough food for everyone.",
-      "exampleTranslation": "Chúng ta có đủ thức ăn cho mọi người."
+      "exampleVi": "Chúng ta có đủ thức ăn cho mọi người.",
+      "definition": "as much or as many as is needed or required",
+      "definitionVi": "nhiều như mức cần thiết hoặc được yêu cầu"
     },
     {
       "term": "every",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈevri/",
       "ipaUs": "/ˈevri/",
       "example": "Every student must complete the assignment.",
-      "exampleTranslation": "Mỗi học sinh phải hoàn thành bài tập."
+      "exampleVi": "Mỗi học sinh phải hoàn thành bài tập.",
+      "definition": "used to refer to all the individual members of a group without exception",
+      "definitionVi": "dùng để chỉ tất cả các cá nhân trong một nhóm không có ngoại lệ"
     },
     {
       "term": "everybody",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈevribɒdi/",
       "ipaUs": "/ˈevribɑːdi/",
       "example": "Everybody enjoyed the party.",
-      "exampleTranslation": "Mọi người đều thích bữa tiệc."
+      "exampleVi": "Mọi người đều thích bữa tiệc.",
+      "definition": "every person in a group or all people in general",
+      "definitionVi": "mọi người trong một nhóm hoặc tất cả mọi người nói chung"
     },
     {
       "term": "everyone",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈevriwʌn/",
       "ipaUs": "/ˈevriwʌn/",
       "example": "Everyone is invited to the meeting.",
-      "exampleTranslation": "Mọi người đều được mời đến cuộc họp."
+      "exampleVi": "Mọi người đều được mời đến cuộc họp.",
+      "definition": "every person or all the people in a group",
+      "definitionVi": "mỗi một người hoặc tất cả mọi người trong một nhóm"
     },
     {
       "term": "everything",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈevriθɪŋ/",
       "ipaUs": "/ˈevriθɪŋ/",
       "example": "She packed everything she needed for the trip.",
-      "exampleTranslation": "Cô ấy đã đóng gói mọi thứ cần thiết cho chuyến đi."
+      "exampleVi": "Cô ấy đã đóng gói mọi thứ cần thiết cho chuyến đi.",
+      "definition": "all the things of a particular group or situation",
+      "definitionVi": "tất cả các đồ vật thuộc về một nhóm hoặc tình huống cụ thể"
     },
     {
       "term": "few",
@@ -299,7 +363,9 @@
       "ipaUk": "/fjuː/",
       "ipaUs": "/fjuː/",
       "example": "I have a few friends in this city.",
-      "exampleTranslation": "Tôi có một vài người bạn ở thành phố này."
+      "exampleVi": "Tôi có một vài người bạn ở thành phố này.",
+      "definition": "a small number of people or things",
+      "definitionVi": "một số lượng nhỏ người hoặc sự vật"
     },
     {
       "term": "fifteen",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˌfɪfˈtiːn/",
       "ipaUs": "/ˌfɪfˈtiːn/",
       "example": "She made fifteen cupcakes for the party.",
-      "exampleTranslation": "Cô ấy đã làm mười lăm chiếc bánh nướng nhỏ cho bữa tiệc."
+      "exampleVi": "Cô ấy đã làm mười lăm chiếc bánh nướng nhỏ cho bữa tiệc.",
+      "definition": "the number 15, coming after fourteen and before sixteen",
+      "definitionVi": "số 15, đứng sau số mười bốn và đứng trước số mười sáu"
     },
     {
       "term": "fifth",
@@ -317,7 +385,9 @@
       "ipaUk": "/fɪfθ/",
       "ipaUs": "/fɪfθ/",
       "example": "He finished in fifth place in the race.",
-      "exampleTranslation": "Anh ấy đã về đích ở vị trí thứ năm trong cuộc đua."
+      "exampleVi": "Anh ấy đã về đích ở vị trí thứ năm trong cuộc đua.",
+      "definition": "coming next after the fourth in order or position",
+      "definitionVi": "đứng liền sau vị trí thứ tư về mặt thứ tự hoặc vị trí"
     },
     {
       "term": "fifty",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈfɪfti/",
       "ipaUs": "/ˈfɪfti/",
       "example": "She is fifty years old.",
-      "exampleTranslation": "Bà ấy năm mươi tuổi."
+      "exampleVi": "Bà ấy năm mươi tuổi.",
+      "definition": "the number 50, ten times five",
+      "definitionVi": "số 50, gấp mười lần số năm"
     },
     {
       "term": "first",
@@ -335,7 +407,9 @@
       "ipaUk": "/fɜːst/",
       "ipaUs": "/fɜːrst/",
       "example": "This is my first time visiting Hanoi.",
-      "exampleTranslation": "Đây là lần đầu tiên tôi đến Hà Nội."
+      "exampleVi": "Đây là lần đầu tiên tôi đến Hà Nội.",
+      "definition": "coming before all the others in order or time",
+      "definitionVi": "đến trước tất cả những cái khác về mặt thứ tự hoặc thời gian"
     },
     {
       "term": "five",
@@ -344,7 +418,9 @@
       "ipaUk": "/faɪv/",
       "ipaUs": "/faɪv/",
       "example": "I have five apples.",
-      "exampleTranslation": "Tôi có năm quả táo."
+      "exampleVi": "Tôi có năm quả táo.",
+      "definition": "the number 5, coming after four and before six",
+      "definitionVi": "số 5, đứng sau số bốn và đứng trước số sáu"
     },
     {
       "term": "for",
@@ -353,7 +429,9 @@
       "ipaUk": "/fɔː(r)/",
       "ipaUs": "/fɔːr/",
       "example": "This present is for you.",
-      "exampleTranslation": "Món quà này là dành cho bạn."
+      "exampleVi": "Món quà này là dành cho bạn.",
+      "definition": "intended to be given to or used by someone",
+      "definitionVi": "dành để trao cho hoặc được sử dụng bởi ai đó"
     },
     {
       "term": "forty",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈfɔːti/",
       "ipaUs": "/ˈfɔːrti/",
       "example": "She is forty years old.",
-      "exampleTranslation": "Cô ấy bốn mươi tuổi."
+      "exampleVi": "Cô ấy bốn mươi tuổi.",
+      "definition": "the number 40, ten times four",
+      "definitionVi": "số 40, gấp mười lần số bốn"
     },
     {
       "term": "four",
@@ -371,7 +451,9 @@
       "ipaUk": "/fɔː(r)/",
       "ipaUs": "/fɔːr/",
       "example": "I have four apples in my bag.",
-      "exampleTranslation": "Tôi có bốn quả táo trong túi."
+      "exampleVi": "Tôi có bốn quả táo trong túi.",
+      "definition": "the number 4, coming after three and before five",
+      "definitionVi": "số 4, đứng sau số ba và đứng trước số năm"
     },
     {
       "term": "fourteen",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˌfɔːˈtiːn/",
       "ipaUs": "/ˌfɔːrˈtiːn/",
       "example": "She is fourteen years old.",
-      "exampleTranslation": "Cô ấy mười bốn tuổi."
+      "exampleVi": "Cô ấy mười bốn tuổi.",
+      "definition": "the number 14, coming after thirteen and before fifteen",
+      "definitionVi": "số 14, đứng sau số mười ba và đứng trước số mười lăm"
     },
     {
       "term": "fourth",
@@ -389,7 +473,9 @@
       "ipaUk": "/fɔːθ/",
       "ipaUs": "/fɔːrθ/",
       "example": "He finished in fourth place in the race.",
-      "exampleTranslation": "Anh ấy về đích ở vị trí thứ tư trong cuộc đua."
+      "exampleVi": "Anh ấy về đích ở vị trí thứ tư trong cuộc đua.",
+      "definition": "coming next after the third in order or position",
+      "definitionVi": "đứng liền sau vị trí thứ ba về mặt thứ tự hoặc vị trí"
     },
     {
       "term": "from",
@@ -398,7 +484,9 @@
       "ipaUk": "/frɒm/",
       "ipaUs": "/frʌm/",
       "example": "I am from Vietnam.",
-      "exampleTranslation": "Tôi đến từ Việt Nam."
+      "exampleVi": "Tôi đến từ Việt Nam.",
+      "definition": "used to show the place where someone or something starts or originates",
+      "definitionVi": "dùng để chỉ nơi ai đó hoặc thứ gì đó bắt đầu hoặc xuất xứ"
     },
     {
       "term": "goodbye",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˌɡʊdˈbaɪ/",
       "ipaUs": "/ˌɡʊdˈbaɪ/",
       "example": "Goodbye! See you tomorrow.",
-      "exampleTranslation": "Tạm biệt! Hẹn gặp lại vào ngày mai."
+      "exampleVi": "Tạm biệt! Hẹn gặp lại vào ngày mai.",
+      "definition": "used to express good wishes when leaving someone or ending a talk",
+      "definitionVi": "dùng để gửi lời chúc tốt đẹp khi rời xa ai đó hoặc kết thúc cuộc trò chuyện"
     },
     {
       "term": "her",
@@ -416,7 +506,9 @@
       "ipaUk": "/hɜː(r)/",
       "ipaUs": "/hɜːr/",
       "example": "This is her bag.",
-      "exampleTranslation": "Đây là túi của cô ấy."
+      "exampleVi": "Đây là túi của cô ấy.",
+      "definition": "belonging to a female person or animal previously mentioned",
+      "definitionVi": "thuộc về một người nữ hoặc động vật cái đã được nhắc tới trước đó"
     },
     {
       "term": "hey",
@@ -425,7 +517,9 @@
       "ipaUk": "/heɪ/",
       "ipaUs": "/heɪ/",
       "example": "Hey, how are you?",
-      "exampleTranslation": "Này, bạn khoẻ không?"
+      "exampleVi": "Này, bạn khoẻ không?",
+      "definition": "used to attract someone's attention or express a friendly greeting",
+      "definitionVi": "dùng để thu hút sự chú ý của ai đó hoặc để chào hỏi thân thiện"
     },
     {
       "term": "him",
@@ -434,7 +528,9 @@
       "ipaUk": "/hɪm/",
       "ipaUs": "/hɪm/",
       "example": "I saw him at the park yesterday.",
-      "exampleTranslation": "Tôi đã thấy anh ấy ở công viên hôm qua."
+      "exampleVi": "Tôi đã thấy anh ấy ở công viên hôm qua.",
+      "definition": "used as the object form to refer to a male person or animal",
+      "definitionVi": "dùng làm tân ngữ để ám chỉ một người nam hoặc một con vật đực"
     },
     {
       "term": "his",
@@ -443,7 +539,9 @@
       "ipaUk": "/hɪz/",
       "ipaUs": "/hɪz/",
       "example": "This is his book.",
-      "exampleTranslation": "Đây là cuốn sách của anh ấy."
+      "exampleVi": "Đây là cuốn sách của anh ấy.",
+      "definition": "belonging to a male person or animal previously mentioned",
+      "definitionVi": "thuộc về một người nam hoặc động vật đực đã được nhắc tới trước đó"
     },
     {
       "term": "hundred",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈhʌndrəd/",
       "ipaUs": "/ˈhʌndrəd/",
       "example": "I need a hundred dollars.",
-      "exampleTranslation": "Tôi cần một trăm đô la."
+      "exampleVi": "Tôi cần một trăm đô la.",
+      "definition": "the number 100, ten times ten",
+      "definitionVi": "số 100, mười lần số mười"
     },
     {
       "term": "if",
@@ -461,7 +561,9 @@
       "ipaUk": "/ɪf/",
       "ipaUs": "/ɪf/",
       "example": "I will go out if it stops raining.",
-      "exampleTranslation": "Tôi sẽ ra ngoài nếu trời tạnh mưa."
+      "exampleVi": "Tôi sẽ ra ngoài nếu trời tạnh mưa.",
+      "definition": "used to introduce a condition that must happen for another thing to occur",
+      "definitionVi": "dùng để giới thiệu một điều kiện cần có để một việc khác xảy ra"
     },
     {
       "term": "in",
@@ -470,7 +572,9 @@
       "ipaUk": "/ɪn/",
       "ipaUs": "/ɪn/",
       "example": "The cat is in the box.",
-      "exampleTranslation": "Con mèo ở trong hộp."
+      "exampleVi": "Con mèo ở trong hộp.",
+      "definition": "inside an enclosed container, place, or area",
+      "definitionVi": "ở bên trong một đồ chứa, địa điểm hoặc khu vực khép kín"
     },
     {
       "term": "into",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈɪntə/",
       "ipaUs": "/ˈɪntə/",
       "example": "She walked into the room.",
-      "exampleTranslation": "Cô ấy bước vào phòng."
+      "exampleVi": "Cô ấy bước vào phòng.",
+      "definition": "to the inner part or interior of something",
+      "definitionVi": "hướng vào phần phía bên trong của một thứ gì đó"
     },
     {
       "term": "its",
@@ -488,7 +594,9 @@
       "ipaUk": "/ɪts/",
       "ipaUs": "/ɪts/",
       "example": "The cat licked its paw.",
-      "exampleTranslation": "Con mèo liếm chân của nó."
+      "exampleVi": "Con mèo liếm chân của nó.",
+      "definition": "belonging to a thing, animal, or baby that has been mentioned",
+      "definitionVi": "thuộc về một sự vật, con vật hoặc em bé đã được nhắc tới"
     },
     {
       "term": "last",
@@ -497,7 +605,9 @@
       "ipaUk": "/lɑːst/",
       "ipaUs": "/læst/",
       "example": "December is the last month of the year.",
-      "exampleTranslation": "Tháng mười hai là tháng cuối cùng của năm."
+      "exampleVi": "Tháng mười hai là tháng cuối cùng của năm.",
+      "definition": "coming after all others in time or order, with none remaining",
+      "definitionVi": "đến sau tất cả những cái khác về thời gian hoặc thứ tự, không còn cái nào nữa"
     },
     {
       "term": "lot",
@@ -506,7 +616,9 @@
       "ipaUk": "/lɒt/",
       "ipaUs": "/lɑːt/",
       "example": "She has a lot of friends.",
-      "exampleTranslation": "Cô ấy có nhiều bạn bè."
+      "exampleVi": "Cô ấy có nhiều bạn bè.",
+      "definition": "a large amount or a large number of people or things",
+      "definitionVi": "một lượng lớn hoặc một số lượng nhiều người hay đồ vật"
     },
     {
       "term": "many",
@@ -515,7 +627,9 @@
       "ipaUk": "/ˈmeni/",
       "ipaUs": "/ˈmeni/",
       "example": "There are many books on the shelf.",
-      "exampleTranslation": "Có nhiều sách trên kệ."
+      "exampleVi": "Có nhiều sách trên kệ.",
+      "definition": "a large number of countable people or things",
+      "definitionVi": "một số lượng lớn người hoặc sự vật đếm được"
     },
     {
       "term": "me",
@@ -524,7 +638,9 @@
       "ipaUk": "/miː/",
       "ipaUs": "/miː/",
       "example": "She gave me a book.",
-      "exampleTranslation": "Cô ấy đưa cho tôi một cuốn sách."
+      "exampleVi": "Cô ấy đưa cho tôi một cuốn sách.",
+      "definition": "used by a speaker or writer to refer to themselves as the object of a verb",
+      "definitionVi": "được người nói hoặc người viết dùng để tự chỉ bản thân mình như tân ngữ"
     },
     {
       "term": "million",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈmɪljən/",
       "ipaUs": "/ˈmɪljən/",
       "example": "The city has a million people.",
-      "exampleTranslation": "Thành phố có một triệu người."
+      "exampleVi": "Thành phố có một triệu người.",
+      "definition": "the number 1,000,000, equal to one thousand times one thousand",
+      "definitionVi": "con số 1.000.000, tương đương với một nghìn lần một nghìn"
     },
     {
       "term": "more",
@@ -542,7 +660,9 @@
       "ipaUk": "/mɔː(r)/",
       "ipaUs": "/mɔːr/",
       "example": "I need more time to finish.",
-      "exampleTranslation": "Tôi cần thêm thời gian để hoàn thành."
+      "exampleVi": "Tôi cần thêm thời gian để hoàn thành.",
+      "definition": "a larger amount or extra quantity of something",
+      "definitionVi": "một lượng lớn hơn hoặc một số lượng thêm vào của thứ gì đó"
     },
     {
       "term": "most",
@@ -551,7 +671,9 @@
       "ipaUk": "/məʊst/",
       "ipaUs": "/moʊst/",
       "example": "Most students love the summer holidays.",
-      "exampleTranslation": "Hầu hết học sinh đều thích kỳ nghỉ hè."
+      "exampleVi": "Hầu hết học sinh đều thích kỳ nghỉ hè.",
+      "definition": "the largest part, the majority, or almost all of a group",
+      "definitionVi": "phần lớn nhất, đa số, hoặc hầu như tất cả của một nhóm"
     },
     {
       "term": "much",
@@ -560,7 +682,9 @@
       "ipaUk": "/mʌtʃ/",
       "ipaUs": "/mʌtʃ/",
       "example": "I don't have much money.",
-      "exampleTranslation": "Tôi không có nhiều tiền."
+      "exampleVi": "Tôi không có nhiều tiền.",
+      "definition": "a large amount of something that cannot be counted",
+      "definitionVi": "một lượng lớn thứ gì đó không thể đếm được"
     },
     {
       "term": "near",
@@ -569,7 +693,9 @@
       "ipaUk": "/nɪə(r)/",
       "ipaUs": "/nɪr/",
       "example": "The school is near my house.",
-      "exampleTranslation": "Trường học gần nhà tôi."
+      "exampleVi": "Trường học gần nhà tôi.",
+      "definition": "at a short distance away from someone or something",
+      "definitionVi": "ở một khoảng cách ngắn so với ai đó hoặc thứ gì đó"
     },
     {
       "term": "nine",
@@ -578,7 +704,9 @@
       "ipaUk": "/naɪn/",
       "ipaUs": "/naɪn/",
       "example": "I have nine apples.",
-      "exampleTranslation": "Tôi có chín quả táo."
+      "exampleVi": "Tôi có chín quả táo.",
+      "definition": "the number 9, coming after eight and before ten",
+      "definitionVi": "số 9, đứng sau số tám và đứng trước số mười"
     },
     {
       "term": "nineteen",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˌnaɪnˈtiːn/",
       "ipaUs": "/ˌnaɪnˈtiːn/",
       "example": "She is nineteen years old.",
-      "exampleTranslation": "Cô ấy mười chín tuổi."
+      "exampleVi": "Cô ấy mười chín tuổi.",
+      "definition": "the number 19, coming after eighteen and before twenty",
+      "definitionVi": "số 19, đứng sau số mười tám và đứng trước số hai mươi"
     },
     {
       "term": "ninety",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˈnaɪnti/",
       "ipaUs": "/ˈnaɪnti/",
       "example": "My grandmother is ninety years old.",
-      "exampleTranslation": "Bà tôi chín mươi tuổi."
+      "exampleVi": "Bà tôi chín mươi tuổi.",
+      "definition": "the number 90, nine times ten",
+      "definitionVi": "số 90, chín lần mười"
     },
     {
       "term": "nobody",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈnəʊbədi/",
       "ipaUs": "/ˈnoʊbədi/",
       "example": "Nobody answered the phone.",
-      "exampleTranslation": "Không ai nghe máy."
+      "exampleVi": "Không ai nghe máy.",
+      "definition": "not any person, no one at all",
+      "definitionVi": "không một người nào, hoàn toàn không có ai"
     },
     {
       "term": "nothing",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈnʌθɪŋ/",
       "ipaUs": "/ˈnʌθɪŋ/",
       "example": "There is nothing in the box.",
-      "exampleTranslation": "Không có gì trong hộp cả."
+      "exampleVi": "Không có gì trong hộp cả.",
+      "definition": "not anything, no single object or matter",
+      "definitionVi": "không có bất cứ điều gì, không một đồ vật hay sự việc nào"
     },
     {
       "term": "of",
@@ -623,7 +759,9 @@
       "ipaUk": "/ɒv/",
       "ipaUs": "/ʌv/",
       "example": "She is a friend of my sister.",
-      "exampleTranslation": "Cô ấy là bạn của chị gái tôi."
+      "exampleVi": "Cô ấy là bạn của chị gái tôi.",
+      "definition": "belonging to, connected with, or related to someone or something",
+      "definitionVi": "thuộc về, liên quan đến hoặc gắn liền với ai đó hoặc điều gì đó"
     },
     {
       "term": "oh",
@@ -632,7 +770,9 @@
       "ipaUk": "/əʊ/",
       "ipaUs": "/oʊ/",
       "example": "Oh, I didn't see you there!",
-      "exampleTranslation": "Ồ, tôi không thấy bạn ở đó!"
+      "exampleVi": "Ồ, tôi không thấy bạn ở đó!",
+      "definition": "used to express surprise, fear, joy, or another strong feeling",
+      "definitionVi": "dùng để thể hiện sự ngạc nhiên, sợ hãi, vui mừng hoặc cảm xúc mạnh khác"
     },
     {
       "term": "on",
@@ -641,7 +781,9 @@
       "ipaUk": "/ɒn/",
       "ipaUs": "/ɑːn/",
       "example": "The book is on the table.",
-      "exampleTranslation": "Cuốn sách ở trên bàn."
+      "exampleVi": "Cuốn sách ở trên bàn.",
+      "definition": "touching the surface of something and supported by it",
+      "definitionVi": "chạm vào bề mặt của vật gì đó và được nó nâng đỡ"
     },
     {
       "term": "one",
@@ -650,7 +792,9 @@
       "ipaUk": "/wʌn/",
       "ipaUs": "/wʌn/",
       "example": "I have one brother.",
-      "exampleTranslation": "Tôi có một người anh trai."
+      "exampleVi": "Tôi có một người anh trai.",
+      "definition": "the number 1",
+      "definitionVi": "con số 1"
     },
     {
       "term": "opposite",
@@ -659,7 +803,9 @@
       "ipaUk": "/ˈɒpəzɪt/",
       "ipaUs": "/ˈɑːpəzɪt/",
       "example": "The bank is opposite the supermarket.",
-      "exampleTranslation": "Ngân hàng đối diện siêu thị."
+      "exampleVi": "Ngân hàng đối diện siêu thị.",
+      "definition": "across from something or facing it directly",
+      "definitionVi": "ở phía bên kia hoặc trực tiếp đối diện với thứ gì đó"
     },
     {
       "term": "our",
@@ -668,7 +814,9 @@
       "ipaUk": "/ˈaʊə(r)/",
       "ipaUs": "/ˈaʊər/",
       "example": "Our house is near the park.",
-      "exampleTranslation": "Nhà của chúng tôi ở gần công viên."
+      "exampleVi": "Nhà của chúng tôi ở gần công viên.",
+      "definition": "belonging to the speaker and one or more other people",
+      "definitionVi": "thuộc về người nói và một hoặc nhiều người khác"
     },
     {
       "term": "over",
@@ -677,7 +825,9 @@
       "ipaUk": "/ˈəʊvə(r)/",
       "ipaUs": "/ˈoʊvər/",
       "example": "She put a blanket over the sleeping child.",
-      "exampleTranslation": "Cô ấy đắp một chiếc chăn lên đứa trẻ đang ngủ."
+      "exampleVi": "Cô ấy đắp một chiếc chăn lên đứa trẻ đang ngủ.",
+      "definition": "covering or resting on the surface of something",
+      "definitionVi": "phủ lên hoặc nằm trên bề mặt của vật gì đó"
     },
     {
       "term": "please",
@@ -686,7 +836,9 @@
       "ipaUk": "/pliːz/",
       "ipaUs": "/pliːz/",
       "example": "Please sit down.",
-      "exampleTranslation": "Xin vui lòng ngồi xuống."
+      "exampleVi": "Xin vui lòng ngồi xuống.",
+      "definition": "used to ask for something or ask someone to do something politely",
+      "definitionVi": "dùng để yêu cầu điều gì hoặc nhờ ai làm gì một cách lịch sự"
     },
     {
       "term": "second",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈsekənd/",
       "ipaUs": "/ˈsekənd/",
       "example": "This is my second cup of coffee.",
-      "exampleTranslation": "Đây là tách cà phê thứ hai của tôi."
+      "exampleVi": "Đây là tách cà phê thứ hai của tôi.",
+      "definition": "coming next after the first in an order or series",
+      "definitionVi": "ngay sau thứ nhất trong một thứ tự hoặc chuỗi"
     },
     {
       "term": "seven",
@@ -704,7 +858,9 @@
       "ipaUk": "/ˈsevn/",
       "ipaUs": "/ˈsevn/",
       "example": "I have seven apples.",
-      "exampleTranslation": "Tôi có bảy quả táo."
+      "exampleVi": "Tôi có bảy quả táo.",
+      "definition": "the number 7",
+      "definitionVi": "con số 7"
     },
     {
       "term": "seventeen",
@@ -713,7 +869,9 @@
       "ipaUk": "/ˌsevnˈtiːn/",
       "ipaUs": "/ˌsevnˈtiːn/",
       "example": "She is seventeen years old.",
-      "exampleTranslation": "Cô ấy mười bảy tuổi."
+      "exampleVi": "Cô ấy mười bảy tuổi.",
+      "definition": "the number 17",
+      "definitionVi": "con số 17"
     },
     {
       "term": "seventy",
@@ -722,7 +880,9 @@
       "ipaUk": "/ˈsevnti/",
       "ipaUs": "/ˈsevnti/",
       "example": "My grandmother is seventy years old.",
-      "exampleTranslation": "Bà tôi bảy mươi tuổi."
+      "exampleVi": "Bà tôi bảy mươi tuổi.",
+      "definition": "the number 70",
+      "definitionVi": "con số 70"
     },
     {
       "term": "six",
@@ -731,7 +891,9 @@
       "ipaUk": "/sɪks/",
       "ipaUs": "/sɪks/",
       "example": "I have six apples.",
-      "exampleTranslation": "Tôi có sáu quả táo."
+      "exampleVi": "Tôi có sáu quả táo.",
+      "definition": "the number 6",
+      "definitionVi": "con số 6"
     },
     {
       "term": "sixteen",
@@ -740,7 +902,9 @@
       "ipaUk": "/ˌsɪksˈtiːn/",
       "ipaUs": "/ˌsɪksˈtiːn/",
       "example": "She is sixteen years old.",
-      "exampleTranslation": "Cô ấy mười sáu tuổi."
+      "exampleVi": "Cô ấy mười sáu tuổi.",
+      "definition": "the number 16",
+      "definitionVi": "con số 16"
     },
     {
       "term": "sixty",
@@ -749,7 +913,9 @@
       "ipaUk": "/ˈsɪksti/",
       "ipaUs": "/ˈsɪksti/",
       "example": "My father is sixty years old.",
-      "exampleTranslation": "Bố tôi sáu mươi tuổi."
+      "exampleVi": "Bố tôi sáu mươi tuổi.",
+      "definition": "the number 60",
+      "definitionVi": "con số 60"
     },
     {
       "term": "some",
@@ -758,7 +924,9 @@
       "ipaUk": "/sʌm/",
       "ipaUs": "/sʌm/",
       "example": "There are some apples on the table.",
-      "exampleTranslation": "Có một vài quả táo trên bàn."
+      "exampleVi": "Có một vài quả táo trên bàn.",
+      "definition": "an amount or number of things or people that is not exact",
+      "definitionVi": "một lượng hoặc số lượng đồ vật hay con người không xác định chính xác"
     },
     {
       "term": "somebody",
@@ -767,7 +935,9 @@
       "ipaUk": "/ˈsʌmbədi/",
       "ipaUs": "/ˈsʌmbədi/",
       "example": "Somebody left their bag here.",
-      "exampleTranslation": "Ai đó đã để quên túi ở đây."
+      "exampleVi": "Ai đó đã để quên túi ở đây.",
+      "definition": "a person who is not known or named",
+      "definitionVi": "một người không rõ danh tính hoặc không được nêu tên"
     },
     {
       "term": "someone",
@@ -776,7 +946,9 @@
       "ipaUk": "/ˈsʌmwʌn/",
       "ipaUs": "/ˈsʌmwʌn/",
       "example": "Someone is knocking on the door.",
-      "exampleTranslation": "Có ai đó đang gõ cửa."
+      "exampleVi": "Có ai đó đang gõ cửa.",
+      "definition": "a person who is not named or known",
+      "definitionVi": "một người không được nêu tên hoặc không quen biết"
     },
     {
       "term": "something",
@@ -785,7 +957,9 @@
       "ipaUk": "/ˈsʌmθɪŋ/",
       "ipaUs": "/ˈsʌmθɪŋ/",
       "example": "I want to eat something sweet.",
-      "exampleTranslation": "Tôi muốn ăn cái gì đó ngọt."
+      "exampleVi": "Tôi muốn ăn cái gì đó ngọt.",
+      "definition": "a thing that is not known or named",
+      "definitionVi": "một vật hoặc điều gì đó không rõ hoặc chưa được nêu tên"
     },
     {
       "term": "ten",
@@ -794,7 +968,9 @@
       "ipaUk": "/ten/",
       "ipaUs": "/ten/",
       "example": "I have ten fingers.",
-      "exampleTranslation": "Tôi có mười ngón tay."
+      "exampleVi": "Tôi có mười ngón tay.",
+      "definition": "the number 10",
+      "definitionVi": "con số 10"
     },
     {
       "term": "than",
@@ -803,7 +979,9 @@
       "ipaUk": "/ðæn/",
       "ipaUs": "/ðæn/",
       "example": "She is taller than me.",
-      "exampleTranslation": "Cô ấy cao hơn tôi."
+      "exampleVi": "Cô ấy cao hơn tôi.",
+      "definition": "used to introduce the second person or thing in a comparison",
+      "definitionVi": "dùng để giới thiệu người hoặc vật thứ hai trong một phép so sánh"
     },
     {
       "term": "thanks",
@@ -812,7 +990,9 @@
       "ipaUk": "/θæŋks/",
       "ipaUs": "/θæŋks/",
       "example": "Thanks for your help!",
-      "exampleTranslation": "Cảm ơn sự giúp đỡ của bạn!"
+      "exampleVi": "Cảm ơn sự giúp đỡ của bạn!",
+      "definition": "used to show you are grateful for something someone has done or given",
+      "definitionVi": "dùng để bày tỏ sự biết ơn về việc ai đó đã làm hoặc đã cho"
     },
     {
       "term": "that",
@@ -821,7 +1001,9 @@
       "ipaUk": "/ðæt/",
       "ipaUs": "/ðæt/",
       "example": "That is my car.",
-      "exampleTranslation": "Đó là xe của tôi."
+      "exampleVi": "Đó là xe của tôi.",
+      "definition": "used to refer to a person or thing that is not close to the speaker",
+      "definitionVi": "dùng để chỉ một người hoặc vật ở xa người nói"
     },
     {
       "term": "their",
@@ -830,7 +1012,9 @@
       "ipaUk": "/ðeə(r)/",
       "ipaUs": "/ðer/",
       "example": "Their house is big.",
-      "exampleTranslation": "Nhà của họ thì lớn."
+      "exampleVi": "Nhà của họ thì lớn.",
+      "definition": "belonging to people, animals, or things already mentioned",
+      "definitionVi": "thuộc về những người, con vật hoặc đồ vật đã được nhắc đến"
     },
     {
       "term": "them",
@@ -839,7 +1023,9 @@
       "ipaUk": "/ðem/",
       "ipaUs": "/ðem/",
       "example": "I saw them at the park.",
-      "exampleTranslation": "Tôi đã thấy họ ở công viên."
+      "exampleVi": "Tôi đã thấy họ ở công viên.",
+      "definition": "used as the object of a verb or preposition to refer to people or things",
+      "definitionVi": "dùng làm tân ngữ của động từ hoặc giới từ để chỉ người hoặc vật"
     },
     {
       "term": "third",
@@ -848,7 +1034,9 @@
       "ipaUk": "/θɜːd/",
       "ipaUs": "/θɜːrd/",
       "example": "This is my third cup of coffee.",
-      "exampleTranslation": "Đây là tách cà phê thứ ba của tôi."
+      "exampleVi": "Đây là tách cà phê thứ ba của tôi.",
+      "definition": "the number 3 in a sequence; coming after second",
+      "definitionVi": "vị trí số 3 trong một chuỗi; đứng ngay sau vị trí thứ hai"
     },
     {
       "term": "thirteen",
@@ -857,7 +1045,9 @@
       "ipaUk": "/ˌθɜːˈtiːn/",
       "ipaUs": "/ˌθɜːrˈtiːn/",
       "example": "She is thirteen years old.",
-      "exampleTranslation": "Cô ấy mười ba tuổi."
+      "exampleVi": "Cô ấy mười ba tuổi.",
+      "definition": "the number 13",
+      "definitionVi": "con số 13"
     },
     {
       "term": "thirty",
@@ -866,7 +1056,9 @@
       "ipaUk": "/ˈθɜːti/",
       "ipaUs": "/ˈθɜːrti/",
       "example": "There are thirty students in the class.",
-      "exampleTranslation": "Có ba mươi học sinh trong lớp."
+      "exampleVi": "Có ba mươi học sinh trong lớp.",
+      "definition": "the number 30",
+      "definitionVi": "con số 30"
     },
     {
       "term": "thousand",
@@ -875,7 +1067,9 @@
       "ipaUk": "/ˈθaʊznd/",
       "ipaUs": "/ˈθaʊznd/",
       "example": "There are a thousand people in the hall.",
-      "exampleTranslation": "Có một nghìn người trong hội trường."
+      "exampleVi": "Có một nghìn người trong hội trường.",
+      "definition": "the number 1,000",
+      "definitionVi": "con số 1.000"
     },
     {
       "term": "three",
@@ -884,7 +1078,9 @@
       "ipaUk": "/θriː/",
       "ipaUs": "/θriː/",
       "example": "I have three apples.",
-      "exampleTranslation": "Tôi có ba quả táo."
+      "exampleVi": "Tôi có ba quả táo.",
+      "definition": "the number 3",
+      "definitionVi": "con số 3"
     },
     {
       "term": "through",
@@ -893,7 +1089,9 @@
       "ipaUk": "/θruː/",
       "ipaUs": "/θruː/",
       "example": "The train goes through the tunnel.",
-      "exampleTranslation": "Tàu đi qua đường hầm."
+      "exampleVi": "Tàu đi qua đường hầm.",
+      "definition": "moving into one side and coming out the other side of something",
+      "definitionVi": "đi vào từ một phía và ra ở phía bên kia của vật gì đó"
     },
     {
       "term": "to",
@@ -902,7 +1100,9 @@
       "ipaUk": "/tuː/",
       "ipaUs": "/tuː/",
       "example": "She is going to the shop.",
-      "exampleTranslation": "Cô ấy đang đi đến cửa hàng."
+      "exampleVi": "Cô ấy đang đi đến cửa hàng.",
+      "definition": "in the direction of something; towards a place",
+      "definitionVi": "theo hướng của thứ gì đó; hướng về một địa điểm"
     },
     {
       "term": "twelve",
@@ -911,7 +1111,9 @@
       "ipaUk": "/twelv/",
       "ipaUs": "/twelv/",
       "example": "There are twelve months in a year.",
-      "exampleTranslation": "Có mười hai tháng trong một năm."
+      "exampleVi": "Có mười hai tháng trong một năm.",
+      "definition": "the number 12",
+      "definitionVi": "con số 12"
     },
     {
       "term": "twenty",
@@ -920,7 +1122,9 @@
       "ipaUk": "/ˈtwenti/",
       "ipaUs": "/ˈtwenti/",
       "example": "She is twenty years old.",
-      "exampleTranslation": "Cô ấy hai mươi tuổi."
+      "exampleVi": "Cô ấy hai mươi tuổi.",
+      "definition": "the number 20",
+      "definitionVi": "con số 20"
     },
     {
       "term": "two",
@@ -929,7 +1133,9 @@
       "ipaUk": "/tuː/",
       "ipaUs": "/tuː/",
       "example": "I have two cats.",
-      "exampleTranslation": "Tôi có hai con mèo."
+      "exampleVi": "Tôi có hai con mèo.",
+      "definition": "the number 2",
+      "definitionVi": "con số 2"
     },
     {
       "term": "under",
@@ -938,7 +1144,9 @@
       "ipaUk": "/ˈʌndə(r)/",
       "ipaUs": "/ˈʌndər/",
       "example": "The cat is under the table.",
-      "exampleTranslation": "Con mèo ở dưới bàn."
+      "exampleVi": "Con mèo ở dưới bàn.",
+      "definition": "below the surface of something or directly beneath it",
+      "definitionVi": "ở phía dưới bề mặt của vật gì đó hoặc ngay bên dưới nó"
     },
     {
       "term": "until",
@@ -947,7 +1155,9 @@
       "ipaUk": "/ənˈtɪl/",
       "ipaUs": "/ənˈtɪl/",
       "example": "The shop is open until 8 p.m.",
-      "exampleTranslation": "Cửa hàng mở cửa đến 8 giờ tối."
+      "exampleVi": "Cửa hàng mở cửa đến 8 giờ tối.",
+      "definition": "up to a particular time or event",
+      "definitionVi": "cho đến một thời điểm hoặc sự kiện cụ thể nào đó"
     },
     {
       "term": "us",
@@ -956,7 +1166,9 @@
       "ipaUk": "/ʌs/",
       "ipaUs": "/ʌs/",
       "example": "They invited us to the party.",
-      "exampleTranslation": "Họ đã mời chúng tôi đến bữa tiệc."
+      "exampleVi": "Họ đã mời chúng tôi đến bữa tiệc.",
+      "definition": "used as the object of a verb or preposition to mean the speaker and others",
+      "definitionVi": "dùng làm tân ngữ chỉ người nói cùng những người khác"
     },
     {
       "term": "what",
@@ -965,7 +1177,9 @@
       "ipaUk": "/wɒt/",
       "ipaUs": "/wʌt/",
       "example": "What do you mean?",
-      "exampleTranslation": "Ý bạn là gì?"
+      "exampleVi": "Ý bạn là gì?",
+      "definition": "used to ask for information about things or actions",
+      "definitionVi": "dùng để hỏi thông tin về sự vật, sự việc hoặc hành động"
     },
     {
       "term": "which",
@@ -974,7 +1188,9 @@
       "ipaUk": "/wɪtʃ/",
       "ipaUs": "/wɪtʃ/",
       "example": "Which book is yours?",
-      "exampleTranslation": "Cuốn sách nào là của bạn?"
+      "exampleVi": "Cuốn sách nào là của bạn?",
+      "definition": "used to ask for a choice from a limited set of people or things",
+      "definitionVi": "dùng để hỏi về sự lựa chọn trong một nhóm người hoặc vật nhất định"
     },
     {
       "term": "who",
@@ -983,7 +1199,9 @@
       "ipaUk": "/huː/",
       "ipaUs": "/huː/",
       "example": "Who is that woman?",
-      "exampleTranslation": "Người phụ nữ đó là ai?"
+      "exampleVi": "Người phụ nữ đó là ai?",
+      "definition": "used to ask which person did an action or is being spoken about",
+      "definitionVi": "dùng để hỏi xem người nào đã làm hành động gì hoặc đang được nói tới"
     },
     {
       "term": "with",
@@ -992,7 +1210,9 @@
       "ipaUk": "/wɪð/",
       "ipaUs": "/wɪð/",
       "example": "I went to the park with my friends.",
-      "exampleTranslation": "Tôi đã đi công viên với bạn bè."
+      "exampleVi": "Tôi đã đi công viên với bạn bè.",
+      "definition": "in the company of or together with someone or something",
+      "definitionVi": "cùng với hoặc đồng hành cùng ai đó hay cái gì"
     },
     {
       "term": "without",
@@ -1001,7 +1221,9 @@
       "ipaUk": "/wɪˈðaʊt/",
       "ipaUs": "/wɪˈðaʊt/",
       "example": "I can't live without music.",
-      "exampleTranslation": "Tôi không thể sống thiếu âm nhạc."
+      "exampleVi": "Tôi không thể sống thiếu âm nhạc.",
+      "definition": "not having, experiencing, or using something",
+      "definitionVi": "không có, không trải qua hoặc không sử dụng thứ gì đó"
     },
     {
       "term": "yeah",
@@ -1010,7 +1232,9 @@
       "ipaUk": "/jeə/",
       "ipaUs": "/jæ/",
       "example": "Yeah, I will come to the party.",
-      "exampleTranslation": "Ừ, tôi sẽ đến bữa tiệc."
+      "exampleVi": "Ừ, tôi sẽ đến bữa tiệc.",
+      "definition": "an informal word used to say yes",
+      "definitionVi": "từ thân mật dùng để đồng ý hoặc nói có"
     },
     {
       "term": "your",
@@ -1019,7 +1243,9 @@
       "ipaUk": "/jɔː(r)/",
       "ipaUs": "/jʊr/",
       "example": "This is your book.",
-      "exampleTranslation": "Đây là sách của bạn."
+      "exampleVi": "Đây là sách của bạn.",
+      "definition": "belonging to or connected with the person being spoken to",
+      "definitionVi": "thuộc về hoặc liên quan đến người đang được nói chuyện cùng"
     },
     {
       "term": "yourself",
@@ -1028,7 +1254,9 @@
       "ipaUk": "/jɔːˈself/",
       "ipaUs": "/jɔːrˈself/",
       "example": "You can do it yourself.",
-      "exampleTranslation": "Bạn có thể tự làm điều đó."
+      "exampleVi": "Bạn có thể tự làm điều đó.",
+      "definition": "used to refer to the person being spoken to as the doer of an action",
+      "definitionVi": "dùng để chỉ chính người đang nghe với tư cách là người thực hiện hành động"
     }
   ]
 }

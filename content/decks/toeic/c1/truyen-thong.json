@@ -11,7 +11,9 @@
       "ipaUk": "/ˌkɒrəˈspɒnd/",
       "ipaUs": "/ˌkɔːrəˈspɑːnd/",
       "example": "The results correspond with our predictions.",
-      "exampleTranslation": "Kết quả tương ứng với dự đoán của chúng tôi."
+      "exampleVi": "Kết quả tương ứng với dự đoán của chúng tôi.",
+      "definition": "to match, agree with, or be similar to something else",
+      "definitionVi": "khớp, đồng nhất hoặc tương tự với một thứ khác"
     },
     {
       "term": "confer",
@@ -20,7 +22,9 @@
       "ipaUk": "/kənˈfɜː(r)/",
       "ipaUs": "/kənˈfɜːr/",
       "example": "The managers conferred before making a decision.",
-      "exampleTranslation": "Các quản lý đã bàn bạc trước khi đưa ra quyết định."
+      "exampleVi": "Các quản lý đã bàn bạc trước khi đưa ra quyết định.",
+      "definition": "to discuss something with other people before making a choice",
+      "definitionVi": "thảo luận điều gì đó với người khác trước khi đưa ra lựa chọn"
     },
     {
       "term": "explicit",
@@ -29,7 +33,9 @@
       "ipaUk": "/ɪkˈsplɪsɪt/",
       "ipaUs": "/ɪkˈsplɪsɪt/",
       "example": "The instructions were explicit and easy to follow.",
-      "exampleTranslation": "Các hướng dẫn rất rõ ràng và dễ làm theo."
+      "exampleVi": "Các hướng dẫn rất rõ ràng và dễ làm theo.",
+      "definition": "stated clearly and in detail, leaving no doubt",
+      "definitionVi": "được nêu rõ ràng và chi tiết, không để lại nghi ngờ"
     },
     {
       "term": "analogy",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈnælədʒi/",
       "ipaUs": "/əˈnælədʒi/",
       "example": "He drew an analogy between the human brain and a computer.",
-      "exampleTranslation": "Anh ấy đưa ra phép loại suy giữa não người và máy tính."
+      "exampleVi": "Anh ấy đưa ra phép loại suy giữa não người và máy tính.",
+      "definition": "a comparison between things that have similar features, used to explain something",
+      "definitionVi": "sự so sánh giữa các sự vật có đặc điểm tương tự, dùng để giải thích điều gì đó"
     },
     {
       "term": "compile",
@@ -47,7 +55,9 @@
       "ipaUk": "/kəmˈpaɪl/",
       "ipaUs": "/kəmˈpaɪl/",
       "example": "She compiled a report from various data sources.",
-      "exampleTranslation": "Cô ấy đã biên soạn một báo cáo từ nhiều nguồn dữ liệu khác nhau."
+      "exampleVi": "Cô ấy đã biên soạn một báo cáo từ nhiều nguồn dữ liệu khác nhau.",
+      "definition": "to collect and organize information from different places into a single work",
+      "definitionVi": "thu thập và sắp xếp thông tin từ nhiều nguồn khác nhau thành một tác phẩm hoàn chỉnh"
     },
     {
       "term": "archive",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈɑːkaɪv/",
       "ipaUs": "/ˈɑːrkaɪv/",
       "example": "The museum's archive contains letters from the 18th century.",
-      "exampleTranslation": "Kho lưu trữ của bảo tàng chứa các bức thư từ thế kỷ 18."
+      "exampleVi": "Kho lưu trữ của bảo tàng chứa các bức thư từ thế kỷ 18.",
+      "definition": "a collection of historical records or documents, or the place where they are kept",
+      "definitionVi": "bộ sưu tập tài liệu, hồ sơ lịch sử hoặc nơi lưu giữ chúng"
     },
     {
       "term": "articulate",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɑːˈtɪkjuleɪt/",
       "ipaUs": "/ɑːrˈtɪkjuleɪt/",
       "example": "She articulated her thoughts very clearly.",
-      "exampleTranslation": "Cô ấy trình bày suy nghĩ của mình rất rõ ràng."
+      "exampleVi": "Cô ấy trình bày suy nghĩ của mình rất rõ ràng.",
+      "definition": "to express an idea, thought, or feeling clearly in words",
+      "definitionVi": "diễn đạt một ý tưởng, suy nghĩ hoặc cảm xúc một cách rõ ràng bằng lời nói"
     },
     {
       "term": "assert",
@@ -74,7 +88,9 @@
       "ipaUk": "/əˈsɜːt/",
       "ipaUs": "/əˈsɜːrt/",
       "example": "She asserted her innocence.",
-      "exampleTranslation": "Cô ấy khẳng định sự vô tội của mình."
+      "exampleVi": "Cô ấy khẳng định sự vô tội của mình.",
+      "definition": "to state clearly and firmly that something is true",
+      "definitionVi": "tuyên bố rõ ràng và dứt khoát rằng điều gì đó là sự thật"
     },
     {
       "term": "assertion",
@@ -83,7 +99,9 @@
       "ipaUk": "/əˈsɜːʃn/",
       "ipaUs": "/əˈsɜːrʃn/",
       "example": "His assertion was proven correct.",
-      "exampleTranslation": "Sự khẳng định của anh ấy đã được chứng minh là đúng."
+      "exampleVi": "Sự khẳng định của anh ấy đã được chứng minh là đúng.",
+      "definition": "a clear and firm statement that something is true",
+      "definitionVi": "lời tuyên bố rõ ràng và dứt khoát rằng điều gì đó là sự thật"
     },
     {
       "term": "banner",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈbænə(r)/",
       "ipaUs": "/ˈbænər/",
       "example": "The protesters carried a large banner.",
-      "exampleTranslation": "Những người biểu tình mang theo một biểu ngữ lớn."
+      "exampleVi": "Những người biểu tình mang theo một biểu ngữ lớn.",
+      "definition": "a long piece of cloth with words or pictures on it, often carried in public",
+      "definitionVi": "dải vải dài có chữ hoặc hình ảnh, thường được mang theo ở nơi công cộng"
     },
     {
       "term": "catalogue",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈkætəlɒɡ/",
       "ipaUs": "/ˈkætəlɔːɡ/",
       "example": "The library has an online catalogue.",
-      "exampleTranslation": "Thư viện có một danh mục trực tuyến."
+      "exampleVi": "Thư viện có một danh mục trực tuyến.",
+      "definition": "a complete list of items arranged in a special order, often with descriptions",
+      "definitionVi": "danh sách đầy đủ các mục được sắp xếp theo thứ tự đặc biệt, thường có phần mô tả"
     },
     {
       "term": "clarity",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈklærəti/",
       "ipaUs": "/ˈklærəti/",
       "example": "The clarity of her explanation impressed everyone.",
-      "exampleTranslation": "Sự rõ ràng trong lời giải thích của cô ấy đã gây ấn tượng với mọi người."
+      "exampleVi": "Sự rõ ràng trong lời giải thích của cô ấy đã gây ấn tượng với mọi người.",
+      "definition": "the quality of being easy to see, hear, or understand",
+      "definitionVi": "đặc tính dễ nhìn thấy, nghe thấy hoặc thấu hiểu"
     },
     {
       "term": "columnist",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈkɒləmnɪst/",
       "ipaUs": "/ˈkɑːləmnɪst/",
       "example": "She is a popular columnist for a fashion magazine.",
-      "exampleTranslation": "Cô ấy là một người viết chuyên mục nổi tiếng cho một tạp chí thời trang."
+      "exampleVi": "Cô ấy là một người viết chuyên mục nổi tiếng cho một tạp chí thời trang.",
+      "definition": "a journalist who writes regular articles for a newspaper or magazine",
+      "definitionVi": "nhà báo viết các bài viết định kỳ cho một tờ báo hoặc tạp chí"
     },
     {
       "term": "commentary",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈkɒməntri/",
       "ipaUs": "/ˈkɑːmənteri/",
       "example": "We listened to the match commentary on the radio.",
-      "exampleTranslation": "Chúng tôi nghe bình luận trận đấu trên đài."
+      "exampleVi": "Chúng tôi nghe bình luận trận đấu trên đài.",
+      "definition": "a spoken description of an event, given while it is happening",
+      "definitionVi": "lời miêu tả bằng giọng nói về một sự kiện, được phát trực tiếp khi sự kiện diễn ra"
     },
     {
       "term": "commentator",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈkɒmənteɪtə(r)/",
       "ipaUs": "/ˈkɑːmənteɪtər/",
       "example": "The commentator explained the game very well.",
-      "exampleTranslation": "Bình luận viên đã giải thích trận đấu rất tốt."
+      "exampleVi": "Bình luận viên đã giải thích trận đấu rất tốt.",
+      "definition": "a person who describes an event on television or radio while it is taking place",
+      "definitionVi": "người tường thuật một sự kiện trên truyền hình hoặc đài phát thanh khi sự kiện đang diễn ra"
     },
     {
       "term": "contradiction",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˌkɒntrəˈdɪkʃn/",
       "ipaUs": "/ˌkɑːntrəˈdɪkʃn/",
       "example": "There is a contradiction between the two statements.",
-      "exampleTranslation": "Có một sự mâu thuẫn giữa hai tuyên bố."
+      "exampleVi": "Có một sự mâu thuẫn giữa hai tuyên bố.",
+      "definition": "a situation in which two things cannot both be true because they say the opposite",
+      "definitionVi": "tình huống mà hai điều không thể cùng đúng vì chúng trái ngược nhau"
     },
     {
       "term": "correspondence",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˌkɒrəˈspɒndəns/",
       "ipaUs": "/ˌkɔːrəˈspɑːndəns/",
       "example": "She spends an hour every morning dealing with her correspondence.",
-      "exampleTranslation": "Mỗi sáng cô ấy dành một tiếng để xử lý thư từ."
+      "exampleVi": "Mỗi sáng cô ấy dành một tiếng để xử lý thư từ.",
+      "definition": "letters or emails that people write to each other",
+      "definitionVi": "thư từ hoặc email mà mọi người gửi cho nhau"
     },
     {
       "term": "correspondent",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˌkɒrəˈspɒndənt/",
       "ipaUs": "/ˌkɔːrəˈspɑːndənt/",
       "example": "The war correspondent reported live from the front line.",
-      "exampleTranslation": "Phóng viên chiến trường đã tường thuật trực tiếp từ tiền tuyến."
+      "exampleVi": "Phóng viên chiến trường đã tường thuật trực tiếp từ tiền tuyến.",
+      "definition": "a journalist who reports news from a particular area or on a specific topic",
+      "definitionVi": "nhà báo đưa tin từ một khu vực cụ thể hoặc về một chủ đề nhất định"
     },
     {
       "term": "credibility",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˌkredəˈbɪləti/",
       "ipaUs": "/ˌkredəˈbɪləti/",
       "example": "The scandal damaged his credibility.",
-      "exampleTranslation": "Vụ bê bối đã làm tổn hại uy tín của ông ấy."
+      "exampleVi": "Vụ bê bối đã làm tổn hại uy tín của ông ấy.",
+      "definition": "the quality of being trusted and believed in",
+      "definitionVi": "phẩm chất đáng tin cậy và được tin tưởng"
     },
     {
       "term": "credible",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈkredəbl/",
       "ipaUs": "/ˈkredəbl/",
       "example": "The witness gave a credible account of the event.",
-      "exampleTranslation": "Nhân chứng đã đưa ra lời kể đáng tin cậy về sự kiện."
+      "exampleVi": "Nhân chứng đã đưa ra lời kể đáng tin cậy về sự kiện.",
+      "definition": "describes something that can be believed or trusted",
+      "definitionVi": "mô tả điều gì đó có thể tin tưởng được"
     },
     {
       "term": "critique",
@@ -191,7 +231,9 @@
       "ipaUk": "/krɪˈtiːk/",
       "ipaUs": "/krɪˈtiːk/",
       "example": "The professor wrote a detailed critique of the theory.",
-      "exampleTranslation": "Giáo sư đã viết một bài phê bình chi tiết về lý thuyết đó."
+      "exampleVi": "Giáo sư đã viết một bài phê bình chi tiết về lý thuyết đó.",
+      "definition": "a detailed written report that judges the good and bad parts of something",
+      "definitionVi": "bài viết chi tiết đánh giá các mặt tốt và xấu của một điều gì đó"
     },
     {
       "term": "cutting",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈkʌtɪŋ/",
       "ipaUs": "/ˈkʌtɪŋ/",
       "example": "She kept a cutting of the article.",
-      "exampleTranslation": "Cô ấy giữ một mẩu cắt của bài báo."
+      "exampleVi": "Cô ấy giữ một mẩu cắt của bài báo.",
+      "definition": "an article or picture removed from a newspaper or magazine",
+      "definitionVi": "bài báo hoặc hình ảnh được cắt ra từ báo hoặc tạp chí"
     },
     {
       "term": "directory",
@@ -209,7 +253,9 @@
       "ipaUk": "/dəˈrektəri/",
       "ipaUs": "/dəˈrektəri/",
       "example": "I found his number in the telephone directory.",
-      "exampleTranslation": "Tôi tìm thấy số của anh ấy trong danh bạ điện thoại."
+      "exampleVi": "Tôi tìm thấy số của anh ấy trong danh bạ điện thoại.",
+      "definition": "a book or electronic list of names, phone numbers, or addresses",
+      "definitionVi": "cuốn sách hoặc danh sách điện tử gồm tên, số điện thoại hoặc địa chỉ"
     },
     {
       "term": "disclose",
@@ -218,7 +264,9 @@
       "ipaUk": "/dɪsˈkləʊz/",
       "ipaUs": "/dɪsˈkloʊz/",
       "example": "The company refused to disclose the details of the contract.",
-      "exampleTranslation": "Công ty từ chối tiết lộ chi tiết hợp đồng."
+      "exampleVi": "Công ty từ chối tiết lộ chi tiết hợp đồng.",
+      "definition": "to give secret or new information to people",
+      "definitionVi": "cung cấp thông tin bí mật hoặc mới cho mọi người"
     },
     {
       "term": "disclosure",
@@ -227,7 +275,9 @@
       "ipaUk": "/dɪsˈkləʊʒə(r)/",
       "ipaUs": "/dɪsˈkloʊʒər/",
       "example": "The disclosure of the secret caused a scandal.",
-      "exampleTranslation": "Sự tiết lộ bí mật đã gây ra một vụ bê bối."
+      "exampleVi": "Sự tiết lộ bí mật đã gây ra một vụ bê bối.",
+      "definition": "the act of making secret or new information known to the public",
+      "definitionVi": "hành động công khai thông tin bí mật hoặc mới cho công chúng"
     },
     {
       "term": "discourse",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈdɪskɔːs/",
       "ipaUs": "/ˈdɪskɔːrs/",
       "example": "The professor gave a discourse on ancient history.",
-      "exampleTranslation": "Giáo sư đã có một bài diễn thuyết về lịch sử cổ đại."
+      "exampleVi": "Giáo sư đã có một bài diễn thuyết về lịch sử cổ đại.",
+      "definition": "a formal speech or serious piece of writing about a particular subject",
+      "definitionVi": "bài phát biểu trang trọng hoặc bài viết nghiêm túc về một chủ đề cụ thể"
     },
     {
       "term": "documentation",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˌdɒkjumenˈteɪʃn/",
       "ipaUs": "/ˌdɑːkjumenˈteɪʃn/",
       "example": "Please submit all the required documentation.",
-      "exampleTranslation": "Vui lòng nộp tất cả tài liệu cần thiết."
+      "exampleVi": "Vui lòng nộp tất cả tài liệu cần thiết.",
+      "definition": "official papers or records that give information or proof about something",
+      "definitionVi": "giấy tờ hoặc hồ sơ chính thức cung cấp thông tin hoặc bằng chứng về điều gì đó"
     },
     {
       "term": "dub",
@@ -254,7 +308,9 @@
       "ipaUk": "/dʌb/",
       "ipaUs": "/dʌb/",
       "example": "She was dubbed the queen of pop.",
-      "exampleTranslation": "Cô ấy được gọi là nữ hoàng nhạc pop."
+      "exampleVi": "Cô ấy được gọi là nữ hoàng nhạc pop.",
+      "definition": "to give a particular name or title to someone or something",
+      "definitionVi": "đặt một cái tên hoặc danh hiệu cụ thể cho ai đó hoặc cái gì đó"
     },
     {
       "term": "enquire",
@@ -263,7 +319,9 @@
       "ipaUk": "/ɪnˈkwaɪə(r)/",
       "ipaUs": "/ɪnˈkwaɪər/",
       "example": "I would like to enquire about the job vacancy.",
-      "exampleTranslation": "Tôi muốn hỏi về vị trí tuyển dụng."
+      "exampleVi": "Tôi muốn hỏi về vị trí tuyển dụng.",
+      "definition": "to ask for information about something",
+      "definitionVi": "hỏi xin thông tin về một điều gì đó"
     },
     {
       "term": "exaggerate",
@@ -272,7 +330,9 @@
       "ipaUk": "/ɪɡˈzædʒəreɪt/",
       "ipaUs": "/ɪɡˈzædʒəreɪt/",
       "example": "He tends to exaggerate his achievements.",
-      "exampleTranslation": "Anh ấy có xu hướng phóng đại thành tích của mình."
+      "exampleVi": "Anh ấy có xu hướng phóng đại thành tích của mình.",
+      "definition": "to make something seem larger, better, or worse than it really is",
+      "definitionVi": "làm cho điều gì đó có vẻ lớn hơn, tốt hơn hoặc tồi tệ hơn thực tế"
     },
     {
       "term": "explicitly",
@@ -281,7 +341,9 @@
       "ipaUk": "/ɪkˈsplɪsɪtli/",
       "ipaUs": "/ɪkˈsplɪsɪtli/",
       "example": "She explicitly stated her opinion on the matter.",
-      "exampleTranslation": "Cô ấy đã nêu rõ ý kiến của mình về vấn đề này."
+      "exampleVi": "Cô ấy đã nêu rõ ý kiến của mình về vấn đề này.",
+      "definition": "in a clear and direct way that leaves no doubt",
+      "definitionVi": "theo một cách rõ ràng và trực tiếp, không để lại nghi ngờ"
     },
     {
       "term": "footage",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈfʊtɪdʒ/",
       "ipaUs": "/ˈfʊtɪdʒ/",
       "example": "The news showed footage of the event.",
-      "exampleTranslation": "Bản tin chiếu cảnh quay về sự kiện."
+      "exampleVi": "Bản tin chiếu cảnh quay về sự kiện.",
+      "definition": "a piece of film showing a real event",
+      "definitionVi": "đoạn phim ghi lại một sự kiện có thật"
     },
     {
       "term": "hail",
@@ -299,7 +363,9 @@
       "ipaUk": "/heɪl/",
       "ipaUs": "/heɪl/",
       "example": "The critics hailed her performance as a masterpiece.",
-      "exampleTranslation": "Các nhà phê bình ca ngợi màn trình diễn của cô ấy là một kiệt tác."
+      "exampleVi": "Các nhà phê bình ca ngợi màn trình diễn của cô ấy là một kiệt tác.",
+      "definition": "to praise someone or something publicly and enthusiastically",
+      "definitionVi": "ca ngợi ai đó hoặc điều gì đó một cách công khai và nhiệt tình"
     },
     {
       "term": "high-profile",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˌhaɪ ˈprəʊfaɪl/",
       "ipaUs": "/ˌhaɪ ˈproʊfaɪl/",
       "example": "The high-profile event attracted many celebrities.",
-      "exampleTranslation": "Sự kiện nổi tiếng thu hút nhiều người nổi tiếng."
+      "exampleVi": "Sự kiện nổi tiếng thu hút nhiều người nổi tiếng.",
+      "definition": "attracting a lot of public attention and interest",
+      "definitionVi": "thu hút nhiều sự chú ý và quan tâm của công chúng"
     },
     {
       "term": "hint",
@@ -317,7 +385,9 @@
       "ipaUk": "/hɪnt/",
       "ipaUs": "/hɪnt/",
       "example": "She dropped a hint that she would like a new watch for her birthday.",
-      "exampleTranslation": "Cô ấy bóng gió rằng mình muốn có một chiếc đồng hồ mới vào dịp sinh nhật."
+      "exampleVi": "Cô ấy bóng gió rằng mình muốn có một chiếc đồng hồ mới vào dịp sinh nhật.",
+      "definition": "something that you say or do in an indirect way to suggest what you mean",
+      "definitionVi": "điều bạn nói hoặc làm một cách gián tiếp để ngụ ý điều mình muốn"
     },
     {
       "term": "listing",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈlɪstɪŋ/",
       "ipaUs": "/ˈlɪstɪŋ/",
       "example": "The estate agent showed us the listing of houses.",
-      "exampleTranslation": "Nhân viên bất động sản cho chúng tôi xem danh sách nhà."
+      "exampleVi": "Nhân viên bất động sản cho chúng tôi xem danh sách nhà.",
+      "definition": "a list of items or information that is written or printed",
+      "definitionVi": "danh sách các mục hoặc thông tin được viết hoặc in ra"
     },
     {
       "term": "misleading",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˌmɪsˈliːdɪŋ/",
       "ipaUs": "/ˌmɪsˈliːdɪŋ/",
       "example": "The advertisement was misleading because it hid the extra fees.",
-      "exampleTranslation": "Quảng cáo đó gây hiểu lầm vì nó che giấu các khoản phí thêm."
+      "exampleVi": "Quảng cáo đó gây hiểu lầm vì nó che giấu các khoản phí thêm.",
+      "definition": "giving the wrong idea or impression and making you believe something not true",
+      "definitionVi": "tạo ấn tượng sai lệch và khiến bạn tin vào điều không đúng sự thật"
     },
     {
       "term": "newsletter",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈnjuːzletə(r)/",
       "ipaUs": "/ˈnuːzletər/",
       "example": "The club sends a monthly newsletter to all its members.",
-      "exampleTranslation": "Câu lạc bộ gửi bản tin hằng tháng cho tất cả hội viên."
+      "exampleVi": "Câu lạc bộ gửi bản tin hằng tháng cho tất cả hội viên.",
+      "definition": "a printed or electronic report containing news sent regularly to members of a group",
+      "definitionVi": "bản báo cáo in hoặc điện tử chứa tin tức được gửi định kỳ cho các thành viên"
     },
     {
       "term": "notify",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈnəʊtɪfaɪ/",
       "ipaUs": "/ˈnoʊtɪfaɪ/",
       "example": "The school will notify parents about the meeting.",
-      "exampleTranslation": "Nhà trường sẽ thông báo cho phụ huynh về cuộc họp."
+      "exampleVi": "Nhà trường sẽ thông báo cho phụ huynh về cuộc họp.",
+      "definition": "to tell someone about something in an official way",
+      "definitionVi": "báo cho ai đó biết về điều gì một cách chính thức"
     },
     {
       "term": "oral",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈɔːrəl/",
       "ipaUs": "/ˈɔːrəl/",
       "example": "The course includes an oral exam.",
-      "exampleTranslation": "Khoá học có một bài thi nói."
+      "exampleVi": "Khoá học có một bài thi nói.",
+      "definition": "spoken rather than written",
+      "definitionVi": "bằng lời nói thay vì bằng văn bản"
     },
     {
       "term": "plea",
@@ -371,7 +451,9 @@
       "ipaUk": "/pliː/",
       "ipaUs": "/pliː/",
       "example": "The charity made a plea for donations.",
-      "exampleTranslation": "Tổ chức từ thiện đã đưa ra lời kêu gọi quyên góp."
+      "exampleVi": "Tổ chức từ thiện đã đưa ra lời kêu gọi quyên góp.",
+      "definition": "an urgent, emotional request for help or support",
+      "definitionVi": "lời yêu cầu khẩn thiết, xúc động để xin giúp đỡ hoặc ủng hộ"
     },
     {
       "term": "plead",
@@ -380,7 +462,9 @@
       "ipaUk": "/pliːd/",
       "ipaUs": "/pliːd/",
       "example": "She pleaded with him to stay.",
-      "exampleTranslation": "Cô ấy van nài anh ở lại."
+      "exampleVi": "Cô ấy van nài anh ở lại.",
+      "definition": "to ask for something in an urgent and emotional way",
+      "definitionVi": "yêu cầu điều gì đó một cách khẩn thiết và tha thiết"
     },
     {
       "term": "pledge",
@@ -389,7 +473,9 @@
       "ipaUk": "/pledʒ/",
       "ipaUs": "/pledʒ/",
       "example": "He made a pledge to donate money to the charity.",
-      "exampleTranslation": "Anh ấy đã đưa ra một lời hứa nghiêm túc sẽ quyên góp tiền cho tổ chức từ thiện."
+      "exampleVi": "Anh ấy đã đưa ra một lời hứa nghiêm túc sẽ quyên góp tiền cho tổ chức từ thiện.",
+      "definition": "a serious and formal promise to do something",
+      "definitionVi": "lời hứa nghiêm túc và trang trọng sẽ làm điều gì đó"
     },
     {
       "term": "proclaim",
@@ -398,7 +484,9 @@
       "ipaUk": "/prəˈkleɪm/",
       "ipaUs": "/prəˈkleɪm/",
       "example": "The president proclaimed a national holiday.",
-      "exampleTranslation": "Tổng thống đã tuyên bố một ngày lễ quốc gia."
+      "exampleVi": "Tổng thống đã tuyên bố một ngày lễ quốc gia.",
+      "definition": "to announce something publicly and officially",
+      "definitionVi": "công bố điều gì đó một cách công khai và chính thức"
     },
     {
       "term": "query",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈkwɪəri/",
       "ipaUs": "/ˈkwɪri/",
       "example": "Please send your queries to the support team.",
-      "exampleTranslation": "Vui lòng gửi câu hỏi của bạn cho nhóm hỗ trợ."
+      "exampleVi": "Vui lòng gửi câu hỏi của bạn cho nhóm hỗ trợ.",
+      "definition": "a question, especially one expressing doubt or asking for information",
+      "definitionVi": "câu hỏi, đặc biệt là câu hỏi thể hiện sự nghi ngờ hoặc để hỏi thông tin"
     },
     {
       "term": "recount",
@@ -416,7 +506,9 @@
       "ipaUk": "/rɪˈkaʊnt/",
       "ipaUs": "/rɪˈkaʊnt/",
       "example": "She recounted her adventures in detail.",
-      "exampleTranslation": "Cô ấy kể lại chi tiết những cuộc phiêu lưu của mình."
+      "exampleVi": "Cô ấy kể lại chi tiết những cuộc phiêu lưu của mình.",
+      "definition": "to tell a story or describe an event that happened in the past",
+      "definitionVi": "kể một câu chuyện hoặc mô tả một sự kiện đã xảy ra trong quá khứ"
     },
     {
       "term": "reminder",
@@ -425,7 +517,9 @@
       "ipaUk": "/rɪˈmaɪndə(r)/",
       "ipaUs": "/rɪˈmaɪndər/",
       "example": "I set a reminder for the meeting.",
-      "exampleTranslation": "Tôi đặt một lời nhắc cho cuộc họp."
+      "exampleVi": "Tôi đặt một lời nhắc cho cuộc họp.",
+      "definition": "something that helps you remember to do something",
+      "definitionVi": "thứ giúp bạn nhớ phải làm một việc gì đó"
     },
     {
       "term": "reportedly",
@@ -434,7 +528,9 @@
       "ipaUk": "/rɪˈpɔːtɪdli/",
       "ipaUs": "/rɪˈpɔːrtɪdli/",
       "example": "The company is reportedly in trouble.",
-      "exampleTranslation": "Theo báo cáo, công ty đang gặp khó khăn."
+      "exampleVi": "Theo báo cáo, công ty đang gặp khó khăn.",
+      "definition": "according to what people say or what is reported, though not confirmed",
+      "definitionVi": "theo những gì mọi người nói hoặc được tường thuật, dù chưa xác thực"
     },
     {
       "term": "revelation",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˌrevəˈleɪʃn/",
       "ipaUs": "/ˌrevəˈleɪʃn/",
       "example": "The revelation of the secret shocked everyone.",
-      "exampleTranslation": "Sự tiết lộ bí mật đã gây sốc cho mọi người."
+      "exampleVi": "Sự tiết lộ bí mật đã gây sốc cho mọi người.",
+      "definition": "a surprising fact that was previously a secret and is now made known",
+      "definitionVi": "sự thật bất ngờ trước đây là bí mật và nay được công khai"
     },
     {
       "term": "rhetoric",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈretərɪk/",
       "ipaUs": "/ˈretərɪk/",
       "example": "The politician's rhetoric was persuasive but lacked substance.",
-      "exampleTranslation": "Lời hùng biện của chính trị gia có sức thuyết phục nhưng thiếu thực chất."
+      "exampleVi": "Lời hùng biện của chính trị gia có sức thuyết phục nhưng thiếu thực chất.",
+      "definition": "speech or writing that is intended to influence people, but may not be sincere",
+      "definitionVi": "lời nói hoặc bài viết nhằm thuyết phục người khác nhưng có thể không chân thành"
     },
     {
       "term": "rumour",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈruːmə(r)/",
       "ipaUs": "/ˈruːmər/",
       "example": "There is a rumour that she is leaving.",
-      "exampleTranslation": "Có tin đồn rằng cô ấy sẽ rời đi."
+      "exampleVi": "Có tin đồn rằng cô ấy sẽ rời đi.",
+      "definition": "a story or piece of news that people talk about that may not be true",
+      "definitionVi": "câu chuyện hoặc tin tức mà mọi người bàn tán có thể không đúng sự thật"
     },
     {
       "term": "serial",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈsɪəriəl/",
       "ipaUs": "/ˈsɪriəl/",
       "example": "The police are investigating a serial killer.",
-      "exampleTranslation": "Cảnh sát đang điều tra một kẻ giết người hàng loạt."
+      "exampleVi": "Cảnh sát đang điều tra một kẻ giết người hàng loạt.",
+      "definition": "happening repeatedly in the same way over a period of time",
+      "definitionVi": "diễn ra lặp đi lặp lại theo cùng một cách trong một khoảng thời gian"
     },
     {
       "term": "shrug",
@@ -479,7 +583,9 @@
       "ipaUk": "/ʃrʌɡ/",
       "ipaUs": "/ʃrʌɡ/",
       "example": "He just shrugged when I asked him about the missing money.",
-      "exampleTranslation": "Anh ta chỉ nhún vai khi tôi hỏi về số tiền bị mất."
+      "exampleVi": "Anh ta chỉ nhún vai khi tôi hỏi về số tiền bị mất.",
+      "definition": "to raise your shoulders to show that you do not know or do not care",
+      "definitionVi": "nhấc vai lên để cho thấy bạn không biết hoặc không quan tâm"
     },
     {
       "term": "subscriber",
@@ -488,7 +594,9 @@
       "ipaUk": "/səbˈskraɪbə(r)/",
       "ipaUs": "/səbˈskraɪbər/",
       "example": "The magazine has over 10,000 subscribers.",
-      "exampleTranslation": "Tạp chí có hơn 10.000 người đăng ký."
+      "exampleVi": "Tạp chí có hơn 10.000 người đăng ký.",
+      "definition": "a person who pays money regularly to receive a service, magazine, or publication",
+      "definitionVi": "người trả tiền định kỳ để nhận dịch vụ, tạp chí hoặc ấn phẩm"
     },
     {
       "term": "subscription",
@@ -497,7 +605,9 @@
       "ipaUk": "/səbˈskrɪpʃn/",
       "ipaUs": "/səbˈskrɪpʃn/",
       "example": "I have a subscription to a streaming service.",
-      "exampleTranslation": "Tôi có đăng ký một dịch vụ phát trực tuyến."
+      "exampleVi": "Tôi có đăng ký một dịch vụ phát trực tuyến.",
+      "definition": "an arrangement to pay money regularly to receive a service or product",
+      "definitionVi": "thỏa thuận trả tiền định kỳ để nhận dịch vụ hoặc sản phẩm"
     },
     {
       "term": "symbolic",
@@ -506,7 +616,9 @@
       "ipaUk": "/sɪmˈbɒlɪk/",
       "ipaUs": "/sɪmˈbɑːlɪk/",
       "example": "The ceremony was purely symbolic.",
-      "exampleTranslation": "Buổi lễ chỉ mang tính biểu tượng."
+      "exampleVi": "Buổi lễ chỉ mang tính biểu tượng.",
+      "definition": "representing an idea, quality, or feeling rather than having practical value",
+      "definitionVi": "đại diện cho một ý tưởng, phẩm chất hoặc cảm xúc hơn là có giá trị thực tế"
     },
     {
       "term": "transmission",
@@ -515,7 +627,9 @@
       "ipaUk": "/trænzˈmɪʃn/",
       "ipaUs": "/trænzˈmɪʃn/",
       "example": "The transmission of data via satellite is fast.",
-      "exampleTranslation": "Sự truyền tải dữ liệu qua vệ tinh rất nhanh."
+      "exampleVi": "Sự truyền tải dữ liệu qua vệ tinh rất nhanh.",
+      "definition": "the process of sending signals, messages, or data from one place to another",
+      "definitionVi": "quá trình gửi tín hiệu, tin nhắn hoặc dữ liệu từ nơi này sang nơi khác"
     },
     {
       "term": "unveil",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˌʌnˈveɪl/",
       "ipaUs": "/ˌʌnˈveɪl/",
       "example": "The company will unveil its new product next week.",
-      "exampleTranslation": "Công ty sẽ ra mắt sản phẩm mới vào tuần tới."
+      "exampleVi": "Công ty sẽ ra mắt sản phẩm mới vào tuần tới.",
+      "definition": "to show, introduce, or make something new known to the public for the first time",
+      "definitionVi": "cho thấy, giới thiệu hoặc công bố điều gì mới ra công chúng lần đầu tiên"
     },
     {
       "term": "verbal",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈvɜːbl/",
       "ipaUs": "/ˈvɜːrbl/",
       "example": "We had a verbal agreement, not a written one.",
-      "exampleTranslation": "Chúng tôi có một thoả thuận bằng lời nói, không phải bằng văn bản."
+      "exampleVi": "Chúng tôi có một thoả thuận bằng lời nói, không phải bằng văn bản.",
+      "definition": "expressed in spoken words rather than written down",
+      "definitionVi": "được diễn đạt bằng lời nói thay vì viết ra"
     },
     {
       "term": "vocal",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈvəʊkl/",
       "ipaUs": "/ˈvoʊkl/",
       "example": "Vocal exercises can improve your singing.",
-      "exampleTranslation": "Các bài tập thanh nhạc có thể cải thiện giọng hát của bạn."
+      "exampleVi": "Các bài tập thanh nhạc có thể cải thiện giọng hát của bạn.",
+      "definition": "connected with or produced by the human voice",
+      "definitionVi": "liên quan đến hoặc được tạo ra bởi giọng nói của con người"
     },
     {
       "term": "yell",
@@ -551,7 +671,9 @@
       "ipaUk": "/jel/",
       "ipaUs": "/jel/",
       "example": "The coach yelled at the players to run faster.",
-      "exampleTranslation": "Huấn luyện viên la hét các cầu thủ chạy nhanh hơn."
+      "exampleVi": "Huấn luyện viên la hét các cầu thủ chạy nhanh hơn.",
+      "definition": "to shout very loudly, usually because of strong emotions such as anger or excitement",
+      "definitionVi": "hét lên rất lớn, thường do cảm xúc mạnh như tức giận hoặc phấn khích"
     }
   ]
 }

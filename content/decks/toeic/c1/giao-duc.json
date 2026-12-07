@@ -11,7 +11,9 @@
       "ipaUk": "/əˈkædəmi/",
       "ipaUs": "/əˈkædəmi/",
       "example": "She was accepted into a prestigious academy.",
-      "exampleTranslation": "Cô ấy được nhận vào một học viện danh tiếng."
+      "exampleVi": "Cô ấy được nhận vào một học viện danh tiếng.",
+      "definition": "a school or college that offers special training in a particular subject or skill",
+      "definitionVi": "trường học hoặc trường cao đẳng đào tạo chuyên sâu về một môn học hay kỹ năng cụ thể"
     },
     {
       "term": "instruct",
@@ -20,7 +22,9 @@
       "ipaUk": "/ɪnˈstrʌkt/",
       "ipaUs": "/ɪnˈstrʌkt/",
       "example": "The coach will instruct the players on the new strategy.",
-      "exampleTranslation": "Huấn luyện viên sẽ hướng dẫn các cầu thủ về chiến lược mới."
+      "exampleVi": "Huấn luyện viên sẽ hướng dẫn các cầu thủ về chiến lược mới.",
+      "definition": "to teach someone how to do something, or to tell them what to do",
+      "definitionVi": "dạy ai đó cách làm gì, hoặc bảo họ việc cần làm"
     },
     {
       "term": "intermediate",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˌɪntəˈmiːdiət/",
       "ipaUs": "/ˌɪntərˈmiːdiət/",
       "example": "She is taking an intermediate English course.",
-      "exampleTranslation": "Cô ấy đang tham gia một khoá học tiếng Anh trung cấp."
+      "exampleVi": "Cô ấy đang tham gia một khoá học tiếng Anh trung cấp.",
+      "definition": "describes a level of knowledge or skill that is between basic and advanced",
+      "definitionVi": "chỉ trình độ kiến thức hoặc kỹ năng ở mức giữa cơ bản và nâng cao"
     },
     {
       "term": "acquisition",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˌækwɪˈzɪʃn/",
       "ipaUs": "/ˌækwɪˈzɪʃn/",
       "example": "The acquisition of language is a complex process.",
-      "exampleTranslation": "Sự thu nhận ngôn ngữ là một quá trình phức tạp."
+      "exampleVi": "Sự thu nhận ngôn ngữ là một quá trình phức tạp.",
+      "definition": "the act of getting knowledge, a skill, or something new",
+      "definitionVi": "hành động tiếp nhận kiến thức, kỹ năng hoặc một điều mới mẻ"
     },
     {
       "term": "admission",
@@ -47,7 +55,9 @@
       "ipaUk": "/ədˈmɪʃn/",
       "ipaUs": "/ədˈmɪʃn/",
       "example": "Admission to the museum is free on Sundays.",
-      "exampleTranslation": "Vào cửa bảo tàng miễn phí vào Chủ nhật."
+      "exampleVi": "Vào cửa bảo tàng miễn phí vào Chủ nhật.",
+      "definition": "permission given to someone to enter a place or join an institution",
+      "definitionVi": "sự cho phép ai đó vào một nơi hoặc gia nhập một tổ chức"
     },
     {
       "term": "attendance",
@@ -56,7 +66,9 @@
       "ipaUk": "/əˈtendəns/",
       "ipaUs": "/əˈtendəns/",
       "example": "Regular attendance is essential for success in this course.",
-      "exampleTranslation": "Sự có mặt thường xuyên là điều cần thiết để thành công trong khoá học này."
+      "exampleVi": "Sự có mặt thường xuyên là điều cần thiết để thành công trong khoá học này.",
+      "definition": "the fact of being present at an event, class, or meeting",
+      "definitionVi": "việc có mặt tại một sự kiện, lớp học hoặc cuộc họp"
     },
     {
       "term": "correction",
@@ -65,7 +77,9 @@
       "ipaUk": "/kəˈrekʃn/",
       "ipaUs": "/kəˈrekʃn/",
       "example": "The editor made a correction to the article.",
-      "exampleTranslation": "Biên tập viên đã thực hiện một sự sửa chữa cho bài báo."
+      "exampleVi": "Biên tập viên đã thực hiện một sự sửa chữa cho bài báo.",
+      "definition": "a change made to something in order to fix a mistake",
+      "definitionVi": "sự thay đổi được thực hiện nhằm sửa chữa một lỗi sai"
     },
     {
       "term": "educator",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈedʒukeɪtə(r)/",
       "ipaUs": "/ˈedʒukeɪtər/",
       "example": "She is a respected educator who has trained many teachers.",
-      "exampleTranslation": "Bà là một nhà giáo dục được kính trọng, đã đào tạo nhiều giáo viên."
+      "exampleVi": "Bà là một nhà giáo dục được kính trọng, đã đào tạo nhiều giáo viên.",
+      "definition": "a person whose job is to teach, especially in a school or college",
+      "definitionVi": "người có công việc giảng dạy, đặc biệt là ở trường học hoặc trường cao đẳng"
     },
     {
       "term": "enrol",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɪnˈrəʊl/",
       "ipaUs": "/ɪnˈroʊl/",
       "example": "She decided to enrol in a photography course.",
-      "exampleTranslation": "Cô ấy quyết định ghi danh vào một khoá học nhiếp ảnh."
+      "exampleVi": "Cô ấy quyết định ghi danh vào một khoá học nhiếp ảnh.",
+      "definition": "to officially register to join a course or school",
+      "definitionVi": "chính thức đăng ký tham gia một khóa học hoặc trường học"
     },
     {
       "term": "faculty",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈfæklti/",
       "ipaUs": "/ˈfæklti/",
       "example": "She is a professor in the Faculty of Arts.",
-      "exampleTranslation": "Bà ấy là giáo sư ở Khoa Nghệ thuật."
+      "exampleVi": "Bà ấy là giáo sư ở Khoa Nghệ thuật.",
+      "definition": "a group of related departments in a university or college",
+      "definitionVi": "một nhóm các khoa bộ môn liên quan trong trường đại học hoặc cao đẳng"
     },
     {
       "term": "guidance",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈɡaɪdns/",
       "ipaUs": "/ˈɡaɪdns/",
       "example": "She sought guidance from her teacher on choosing a career.",
-      "exampleTranslation": "Cô ấy tìm kiếm sự hướng dẫn từ giáo viên về việc chọn nghề nghiệp."
+      "exampleVi": "Cô ấy tìm kiếm sự hướng dẫn từ giáo viên về việc chọn nghề nghiệp.",
+      "definition": "help or advice about how to do something or solve problems",
+      "definitionVi": "sự giúp đỡ hoặc lời khuyên về cách làm việc gì hoặc giải quyết vấn đề"
     },
     {
       "term": "intensive",
@@ -110,7 +132,9 @@
       "ipaUk": "/ɪnˈtensɪv/",
       "ipaUs": "/ɪnˈtensɪv/",
       "example": "She took an intensive course to improve her Spanish.",
-      "exampleTranslation": "Cô ấy đã tham gia một khoá học chuyên sâu để cải thiện tiếng Tây Ban Nha."
+      "exampleVi": "Cô ấy đã tham gia một khoá học chuyên sâu để cải thiện tiếng Tây Ban Nha.",
+      "definition": "describes something that involves a lot of effort or work within a short period of time",
+      "definitionVi": "chỉ việc đòi hỏi nhiều nỗ lực hoặc khối lượng công việc lớn trong một thời gian ngắn"
     },
     {
       "term": "literacy",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈlɪtərəsi/",
       "ipaUs": "/ˈlɪtərəsi/",
       "example": "Literacy rates have improved in the region.",
-      "exampleTranslation": "Tỷ lệ biết chữ đã được cải thiện trong khu vực."
+      "exampleVi": "Tỷ lệ biết chữ đã được cải thiện trong khu vực.",
+      "definition": "the ability to read and write",
+      "definitionVi": "khả năng đọc và viết"
     },
     {
       "term": "mathematical",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˌmæθəˈmætɪkl/",
       "ipaUs": "/ˌmæθəˈmætɪkl/",
       "example": "She solved the mathematical problem easily.",
-      "exampleTranslation": "Cô ấy giải bài toán một cách dễ dàng."
+      "exampleVi": "Cô ấy giải bài toán một cách dễ dàng.",
+      "definition": "connected with or relating to the science of numbers, shapes, and amounts",
+      "definitionVi": "liên quan đến khoa học về các con số, hình dạng và số lượng"
     },
     {
       "term": "nursery",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈnɜːsəri/",
       "ipaUs": "/ˈnɜːrsəri/",
       "example": "She takes her son to the nursery every morning.",
-      "exampleTranslation": "Sáng nào cô ấy cũng đưa con trai đến nhà trẻ."
+      "exampleVi": "Sáng nào cô ấy cũng đưa con trai đến nhà trẻ.",
+      "definition": "a place where young children are cared for while their parents work",
+      "definitionVi": "nơi chăm sóc trẻ nhỏ trong lúc cha mẹ các em đi làm"
     },
     {
       "term": "transcript",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈtrænskrɪpt/",
       "ipaUs": "/ˈtrænskrɪpt/",
       "example": "I need a transcript of the meeting.",
-      "exampleTranslation": "Tôi cần một bản ghi chép cuộc họp."
+      "exampleVi": "Tôi cần một bản ghi chép cuộc họp.",
+      "definition": "a written copy of words that were originally spoken",
+      "definitionVi": "bản ghi lại bằng chữ những lời nói ban đầu"
     },
     {
       "term": "tuition",
@@ -155,7 +187,9 @@
       "ipaUk": "/tjuˈɪʃn/",
       "ipaUs": "/tuˈɪʃn/",
       "example": "She received private tuition in mathematics.",
-      "exampleTranslation": "Cô ấy được dạy kèm riêng môn toán."
+      "exampleVi": "Cô ấy được dạy kèm riêng môn toán.",
+      "definition": "the teaching of one person or a small group, especially privately",
+      "definitionVi": "việc dạy học cho một cá nhân hoặc nhóm nhỏ, đặc biệt là dạy kèm riêng"
     },
     {
       "term": "undergraduate",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˌʌndəˈɡrædʒuət/",
       "ipaUs": "/ˌʌndərˈɡrædʒuət/",
       "example": "She is an undergraduate at Harvard.",
-      "exampleTranslation": "Cô ấy là sinh viên đại học tại Harvard."
+      "exampleVi": "Cô ấy là sinh viên đại học tại Harvard.",
+      "definition": "a university student who is studying for their first degree",
+      "definitionVi": "sinh viên đại học đang theo học để lấy bằng cử nhân đầu tiên"
     }
   ]
 }

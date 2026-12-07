@@ -11,7 +11,9 @@
       "ipaUk": "/bet/",
       "ipaUs": "/bet/",
       "example": "He bet £50 on the horse race.",
-      "exampleTranslation": "Anh ấy đã đặt cược 50 bảng vào cuộc đua ngựa."
+      "exampleVi": "Anh ấy đã đặt cược 50 bảng vào cuộc đua ngựa.",
+      "definition": "to risk money on the result of an event or competition",
+      "definitionVi": "đặt cược tiền vào kết quả của một sự kiện hoặc cuộc thi"
     },
     {
       "term": "balloon",
@@ -20,7 +22,9 @@
       "ipaUk": "/bəˈluːn/",
       "ipaUs": "/bəˈluːn/",
       "example": "The child held a red balloon.",
-      "exampleTranslation": "Đứa trẻ cầm một quả bong bóng màu đỏ."
+      "exampleVi": "Đứa trẻ cầm một quả bong bóng màu đỏ.",
+      "definition": "a small bag made of thin rubber that is filled with air or gas and used as a toy or decoration",
+      "definitionVi": "một túi nhỏ bằng cao su mỏng chứa đầy không khí hoặc khí ga, dùng làm đồ chơi hoặc trang trí"
     },
     {
       "term": "bat",
@@ -29,7 +33,9 @@
       "ipaUk": "/bæt/",
       "ipaUs": "/bæt/",
       "example": "He swung the bat and hit the ball.",
-      "exampleTranslation": "Anh ấy vung gậy và đánh trúng bóng."
+      "exampleVi": "Anh ấy vung gậy và đánh trúng bóng.",
+      "definition": "a piece of wood or metal with a handle, used for hitting the ball in games like baseball or cricket",
+      "definitionVi": "một thanh gỗ hoặc kim loại có tay cầm, dùng để đánh bóng trong các môn như bóng chày hoặc crikê"
     },
     {
       "term": "contest",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈkɒntest/",
       "ipaUs": "/ˈkɑːntest/",
       "example": "She won the singing contest.",
-      "exampleTranslation": "Cô ấy đã thắng cuộc thi hát."
+      "exampleVi": "Cô ấy đã thắng cuộc thi hát.",
+      "definition": "a competition in which people try to win by being the best at doing something",
+      "definitionVi": "một cuộc thi mà mọi người cố gắng giành chiến thắng bằng cách làm tốt nhất một việc gì đó"
     },
     {
       "term": "championship",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈtʃæmpiənʃɪp/",
       "ipaUs": "/ˈtʃæmpiənʃɪp/",
       "example": "The team won the national championship.",
-      "exampleTranslation": "Đội đã giành chức vô địch quốc gia."
+      "exampleVi": "Đội đã giành chức vô địch quốc gia.",
+      "definition": "a competition to find the best player or team in a particular sport",
+      "definitionVi": "một cuộc thi đấu để tìm ra vận động viên hoặc đội chơi giỏi nhất trong một môn thể thao"
     },
     {
       "term": "defeat",
@@ -56,7 +66,9 @@
       "ipaUk": "/dɪˈfiːt/",
       "ipaUs": "/dɪˈfiːt/",
       "example": "Our team defeated the opponents 3-0.",
-      "exampleTranslation": "Đội của chúng tôi đánh bại đối thủ 3-0."
+      "exampleVi": "Đội của chúng tôi đánh bại đối thủ 3-0.",
+      "definition": "to win against someone in a fight, game, or competition",
+      "definitionVi": "chiến thắng ai đó trong một trận đấu, trò chơi hoặc cuộc thi"
     },
     {
       "term": "cheer",
@@ -65,7 +77,9 @@
       "ipaUk": "/tʃɪə(r)/",
       "ipaUs": "/tʃɪr/",
       "example": "The fans cheered for their team.",
-      "exampleTranslation": "Người hâm mộ cổ vũ cho đội của họ."
+      "exampleVi": "Người hâm mộ cổ vũ cho đội của họ.",
+      "definition": "to shout loudly to show support, praise, or happiness for someone",
+      "definitionVi": "hét lớn để thể hiện sự ủng hộ, khen ngợi hoặc vui mừng cho ai đó"
     },
     {
       "term": "circuit",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈsɜːkɪt/",
       "ipaUs": "/ˈsɜːrkɪt/",
       "example": "The race car completed one circuit of the track.",
-      "exampleTranslation": "Chiếc xe đua đã hoàn thành một vòng đua."
+      "exampleVi": "Chiếc xe đua đã hoàn thành một vòng đua.",
+      "definition": "a track that has a shape like a circle or loop, used for vehicle or running races",
+      "definitionVi": "một đường chạy có hình dạng như một vòng tròn hoặc vòng khép kín, dùng cho các cuộc đua xe hoặc chạy bộ"
     },
     {
       "term": "defender",
@@ -83,7 +99,9 @@
       "ipaUk": "/dɪˈfendə(r)/",
       "ipaUs": "/dɪˈfendər/",
       "example": "The defender blocked the shot on goal.",
-      "exampleTranslation": "Hậu vệ đã chặn cú sút vào khung thành."
+      "exampleVi": "Hậu vệ đã chặn cú sút vào khung thành.",
+      "definition": "a player in a game whose job is to prevent the other team from scoring points or goals",
+      "definitionVi": "cầu thủ trong một trò chơi có nhiệm vụ ngăn chặn đội đối phương ghi điểm hoặc bàn thắng"
     },
     {
       "term": "dive",
@@ -92,7 +110,9 @@
       "ipaUk": "/daɪv/",
       "ipaUs": "/daɪv/",
       "example": "She dived into the pool from the high board.",
-      "exampleTranslation": "Cô ấy lặn xuống hồ bơi từ ván nhảy cao."
+      "exampleVi": "Cô ấy lặn xuống hồ bơi từ ván nhảy cao.",
+      "definition": "to jump head first into water",
+      "definitionVi": "nhảy chúi đầu xuống nước"
     },
     {
       "term": "league",
@@ -101,7 +121,9 @@
       "ipaUk": "/liːɡ/",
       "ipaUs": "/liːɡ/",
       "example": "Our team is at the top of the league.",
-      "exampleTranslation": "Đội chúng tôi đang đứng đầu giải đấu."
+      "exampleVi": "Đội chúng tôi đang đứng đầu giải đấu.",
+      "definition": "a group of sports teams or players who compete against each other over a period of time to win points",
+      "definitionVi": "nhóm các đội hoặc vận động viên thi đấu với nhau trong một khoảng thời gian để tích lũy điểm"
     },
     {
       "term": "entertaining",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˌentəˈteɪnɪŋ/",
       "ipaUs": "/ˌentərˈteɪnɪŋ/",
       "example": "We watched an entertaining film last night.",
-      "exampleTranslation": "Tối qua chúng tôi đã xem một bộ phim rất thú vị."
+      "exampleVi": "Tối qua chúng tôi đã xem một bộ phim rất thú vị.",
+      "definition": "describes something that is interesting and gives you pleasure or fun",
+      "definitionVi": "mô tả thứ gì đó thú vị và mang lại cho bạn niềm vui hoặc sự giải trí"
     },
     {
       "term": "gaming",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈɡeɪmɪŋ/",
       "ipaUs": "/ˈɡeɪmɪŋ/",
       "example": "Online gaming has become very popular among teenagers.",
-      "exampleTranslation": "Chơi trò chơi trực tuyến đã trở nên rất phổ biến trong giới thanh thiếu niên."
+      "exampleVi": "Chơi trò chơi trực tuyến đã trở nên rất phổ biến trong giới thanh thiếu niên.",
+      "definition": "the activity of playing video games on a computer or console",
+      "definitionVi": "hoạt động chơi trò chơi điện tử trên máy tính hoặc máy chơi game"
     },
     {
       "term": "pitch",
@@ -128,7 +154,9 @@
       "ipaUk": "/pɪtʃ/",
       "ipaUs": "/pɪtʃ/",
       "example": "The players ran onto the pitch.",
-      "exampleTranslation": "Các cầu thủ chạy ra sân."
+      "exampleVi": "Các cầu thủ chạy ra sân.",
+      "definition": "an area of ground marked out for playing a sports match like football or cricket",
+      "definitionVi": "một khu đất có kẻ vạch để thi đấu các trận thể thao như bóng đá hoặc crikê"
     },
     {
       "term": "gig",
@@ -137,7 +165,9 @@
       "ipaUk": "/ɡɪɡ/",
       "ipaUs": "/ɡɪɡ/",
       "example": "The band has a gig at the local club tonight.",
-      "exampleTranslation": "Ban nhạc có một buổi diễn ở câu lạc bộ địa phương tối nay."
+      "exampleVi": "Ban nhạc có một buổi diễn ở câu lạc bộ địa phương tối nay.",
+      "definition": "a performance by musicians or comedians, especially playing modern music",
+      "definitionVi": "buổi biểu diễn của các nhạc sĩ hoặc diễn viên hài, đặc biệt là chơi nhạc hiện đại"
     },
     {
       "term": "marathon",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈmærəθən/",
       "ipaUs": "/ˈmærəθɑːn/",
       "example": "She trained for months to run the marathon.",
-      "exampleTranslation": "Cô ấy đã tập luyện hàng tháng trời để chạy cuộc đua marathon."
+      "exampleVi": "Cô ấy đã tập luyện hàng tháng trời để chạy cuộc đua marathon.",
+      "definition": "a long running race of about 42 kilometres or 26 miles",
+      "definitionVi": "cuộc đua chạy bộ đường dài khoảng 42 kilômét hoặc 26 dặm"
     },
     {
       "term": "medal",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈmedl/",
       "ipaUs": "/ˈmedl/",
       "example": "She wore a gold medal around her neck.",
-      "exampleTranslation": "Cô ấy đeo một huy chương vàng quanh cổ."
+      "exampleVi": "Cô ấy đeo một huy chương vàng quanh cổ.",
+      "definition": "a small, flat metal disc given as a prize to a person who has won a competition or achieved something special",
+      "definitionVi": "một miếng kim loại nhỏ dẹt trao làm phần thưởng cho người thắng cuộc thi hoặc đạt thành tích đặc biệt"
     },
     {
       "term": "victory",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈvɪktəri/",
       "ipaUs": "/ˈvɪktəri/",
       "example": "The team celebrated their victory with a parade.",
-      "exampleTranslation": "Đội đã ăn mừng chiến thắng bằng một cuộc diễu hành."
+      "exampleVi": "Đội đã ăn mừng chiến thắng bằng một cuộc diễu hành.",
+      "definition": "an occasion when you win a game, competition, election, or war",
+      "definitionVi": "dịp mà bạn giành chiến thắng trong một trò chơi, cuộc thi, cuộc bầu cử hoặc cuộc chiến"
     },
     {
       "term": "puzzle",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈpʌzl/",
       "ipaUs": "/ˈpʌzl/",
       "example": "She enjoys solving crossword puzzles.",
-      "exampleTranslation": "Cô ấy thích giải các trò chơi ô chữ."
+      "exampleVi": "Cô ấy thích giải các trò chơi ô chữ.",
+      "definition": "a game or problem that tests your knowledge, patience, or cleverness to solve",
+      "definitionVi": "trò chơi hoặc bài toán kiểm tra kiến thức, sự kiên nhẫn hoặc sự thông minh của bạn để giải quyết"
     },
     {
       "term": "referee",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˌrefəˈriː/",
       "ipaUs": "/ˌrefəˈriː/",
       "example": "The referee showed a yellow card to the player for a foul.",
-      "exampleTranslation": "Trọng tài đã rút thẻ vàng cho cầu thủ vì phạm lỗi."
+      "exampleVi": "Trọng tài đã rút thẻ vàng cho cầu thủ vì phạm lỗi.",
+      "definition": "a person who makes sure that players follow the rules during a sports competition",
+      "definitionVi": "người đảm bảo rằng các vận động viên tuân thủ đúng luật trong một trận thi đấu thể thao"
     },
     {
       "term": "spectator",
@@ -191,7 +231,9 @@
       "ipaUk": "/spekˈteɪtə(r)/",
       "ipaUs": "/ˈspekteɪtər/",
       "example": "Thousands of spectators watched the football match.",
-      "exampleTranslation": "Hàng ngàn khán giả đã xem trận bóng đá."
+      "exampleVi": "Hàng ngàn khán giả đã xem trận bóng đá.",
+      "definition": "a person who watches an event, especially a sports match",
+      "definitionVi": "người theo dõi một sự kiện, đặc biệt là một trận đấu thể thao"
     },
     {
       "term": "sporting",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈspɔːtɪŋ/",
       "ipaUs": "/ˈspɔːrtɪŋ/",
       "example": "He bought new sporting equipment for the gym.",
-      "exampleTranslation": "Anh ấy đã mua thiết bị thể thao mới cho phòng tập."
+      "exampleVi": "Anh ấy đã mua thiết bị thể thao mới cho phòng tập.",
+      "definition": "connected with or used for physical games and activities",
+      "definitionVi": "liên quan đến hoặc được dùng cho các trò chơi và hoạt động thể chất"
     },
     {
       "term": "stroke",
@@ -209,7 +253,9 @@
       "ipaUk": "/strəʊk/",
       "ipaUs": "/stroʊk/",
       "example": "He hit the ball with a powerful stroke.",
-      "exampleTranslation": "Anh ấy đánh quả bóng bằng một cú đánh mạnh."
+      "exampleVi": "Anh ấy đánh quả bóng bằng một cú đánh mạnh.",
+      "definition": "an act of hitting a ball with an object like a bat or racket",
+      "definitionVi": "hành động đánh bóng bằng một vật như gậy hoặc vợt"
     },
     {
       "term": "tournament",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈtʊənəmənt/",
       "ipaUs": "/ˈtʊrnəmənt/",
       "example": "Our team won the basketball tournament.",
-      "exampleTranslation": "Đội của chúng tôi đã thắng giải bóng rổ."
+      "exampleVi": "Đội của chúng tôi đã thắng giải bóng rổ.",
+      "definition": "a competition in which many players or teams take part to find a winner",
+      "definitionVi": "cuộc thi đấu mà nhiều người chơi hoặc đội tham gia để tìm ra người chiến thắng"
     }
   ]
 }

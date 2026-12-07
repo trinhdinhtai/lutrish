@@ -11,7 +11,9 @@
       "ipaUk": "/seks/",
       "ipaUs": "/seks/",
       "example": "The doctor asked about the patient's sex.",
-      "exampleTranslation": "Bác sĩ hỏi về giới tính của bệnh nhân."
+      "exampleVi": "Bác sĩ hỏi về giới tính của bệnh nhân.",
+      "definition": "the state of being either male or female",
+      "definitionVi": "trạng thái là giống đực hay giống cái, nam hay nữ"
     },
     {
       "term": "aged",
@@ -20,7 +22,9 @@
       "ipaUk": "/eɪdʒd/",
       "ipaUs": "/eɪdʒd/",
       "example": "The competition is open to children aged 10 to 15.",
-      "exampleTranslation": "Cuộc thi dành cho trẻ em từ 10 đến 15 tuổi."
+      "exampleVi": "Cuộc thi dành cho trẻ em từ 10 đến 15 tuổi.",
+      "definition": "having reached a particular number of years of life",
+      "definitionVi": "đã đạt đến một số tuổi đời cụ thể"
     },
     {
       "term": "beauty",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈbjuːti/",
       "ipaUs": "/ˈbjuːti/",
       "example": "The beauty of the sunset took my breath away.",
-      "exampleTranslation": "Vẻ đẹp của hoàng hôn khiến tôi nghẹt thở."
+      "exampleVi": "Vẻ đẹp của hoàng hôn khiến tôi nghẹt thở.",
+      "definition": "the quality that makes someone or something look very pleasing",
+      "definitionVi": "phẩm chất khiến ai đó hoặc thứ gì đó trông rất vừa mắt và cuốn hút"
     },
     {
       "term": "bride",
@@ -38,7 +44,9 @@
       "ipaUk": "/braɪd/",
       "ipaUs": "/braɪd/",
       "example": "The bride looked beautiful in her white dress.",
-      "exampleTranslation": "Cô dâu trông thật xinh đẹp trong chiếc váy trắng."
+      "exampleVi": "Cô dâu trông thật xinh đẹp trong chiếc váy trắng.",
+      "definition": "a woman who is getting married or has just got married",
+      "definitionVi": "người phụ nữ sắp kết hôn hoặc vừa mới làm đám cưới xong"
     },
     {
       "term": "childhood",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈtʃaɪldhʊd/",
       "ipaUs": "/ˈtʃaɪldhʊd/",
       "example": "She had a happy childhood in the countryside.",
-      "exampleTranslation": "Cô ấy đã có một tuổi thơ hạnh phúc ở vùng quê."
+      "exampleVi": "Cô ấy đã có một tuổi thơ hạnh phúc ở vùng quê.",
+      "definition": "the period of time when a person is young and growing up",
+      "definitionVi": "khoảng thời gian khi một người còn nhỏ và đang lớn lên"
     },
     {
       "term": "engaged",
@@ -56,7 +66,9 @@
       "ipaUk": "/ɪnˈɡeɪdʒd/",
       "ipaUs": "/ɪnˈɡeɪdʒd/",
       "example": "They got engaged last summer.",
-      "exampleTranslation": "Họ đã đính hôn vào mùa hè năm ngoái."
+      "exampleVi": "Họ đã đính hôn vào mùa hè năm ngoái.",
+      "definition": "having formally promised to marry someone in the future",
+      "definitionVi": "đã chính thức hứa hẹn sẽ cưới ai đó trong tương lai"
     },
     {
       "term": "folk",
@@ -65,7 +77,9 @@
       "ipaUk": "/fəʊk/",
       "ipaUs": "/foʊk/",
       "example": "Folk often say that laughter is the best medicine.",
-      "exampleTranslation": "Người ta thường nói rằng tiếng cười là liều thuốc tốt nhất."
+      "exampleVi": "Người ta thường nói rằng tiếng cười là liều thuốc tốt nhất.",
+      "definition": "people in general or members of a particular group",
+      "definitionVi": "người ta nói chung hoặc những thành viên của một nhóm cụ thể"
     },
     {
       "term": "friendship",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈfrendʃɪp/",
       "ipaUs": "/ˈfrendʃɪp/",
       "example": "Their friendship has lasted for many years.",
-      "exampleTranslation": "Tình bạn của họ đã kéo dài nhiều năm."
+      "exampleVi": "Tình bạn của họ đã kéo dài nhiều năm.",
+      "definition": "a close and supportive relationship between people who care about each other",
+      "definitionVi": "mối quan hệ gần gũi và gắn bó giữa những người quan tâm lẫn nhau"
     },
     {
       "term": "gentleman",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈdʒentlmən/",
       "ipaUs": "/ˈdʒentlmən/",
       "example": "He held the door open like a true gentleman.",
-      "exampleTranslation": "Anh ấy giữ cửa mở như một quý ông thực thụ."
+      "exampleVi": "Anh ấy giữ cửa mở như một quý ông thực thụ.",
+      "definition": "a man who is polite, well-mannered, and treats other people with respect",
+      "definitionVi": "người đàn ông lịch sự, cư xử đúng mực và tôn trọng người khác"
     },
     {
       "term": "host",
@@ -92,7 +110,9 @@
       "ipaUk": "/həʊst/",
       "ipaUs": "/hoʊst/",
       "example": "The host welcomed everyone to the party.",
-      "exampleTranslation": "Chủ nhà chào đón mọi người đến bữa tiệc."
+      "exampleVi": "Chủ nhà chào đón mọi người đến bữa tiệc.",
+      "definition": "a person who invites guests to their home or organizes a social event",
+      "definitionVi": "người mời khách đến nhà hoặc đứng ra tổ chức một sự kiện xã hội"
     },
     {
       "term": "kiss",
@@ -101,7 +121,9 @@
       "ipaUk": "/kɪs/",
       "ipaUs": "/kɪs/",
       "example": "She kissed her mother on the cheek.",
-      "exampleTranslation": "Cô ấy hôn lên má mẹ."
+      "exampleVi": "Cô ấy hôn lên má mẹ.",
+      "definition": "to touch someone or something with your lips as a sign of love or greeting",
+      "definitionVi": "chạm môi vào ai đó hoặc vật gì để thể hiện tình yêu hoặc lời chào"
     },
     {
       "term": "native",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈneɪtɪv/",
       "ipaUs": "/ˈneɪtɪv/",
       "example": "English is her native language.",
-      "exampleTranslation": "Tiếng Anh là tiếng mẹ đẻ của cô ấy."
+      "exampleVi": "Tiếng Anh là tiếng mẹ đẻ của cô ấy.",
+      "definition": "connected with the place where you were born and lived your early life",
+      "definitionVi": "gắn liền với nơi bạn sinh ra và sinh sống thời thơ ấu"
     },
     {
       "term": "relation",
@@ -119,7 +143,9 @@
       "ipaUk": "/rɪˈleɪʃn/",
       "ipaUs": "/rɪˈleɪʃn/",
       "example": "There is a close relation between diet and health.",
-      "exampleTranslation": "Có một mối quan hệ chặt chẽ giữa chế độ ăn uống và sức khoẻ."
+      "exampleVi": "Có một mối quan hệ chặt chẽ giữa chế độ ăn uống và sức khoẻ.",
+      "definition": "a connection or link between two or more things",
+      "definitionVi": "mối liên hệ hoặc sự gắn kết giữa hai hay nhiều sự vật"
     },
     {
       "term": "sexual",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈsekʃuəl/",
       "ipaUs": "/ˈsekʃuəl/",
       "example": "The book discusses sexual differences in communication.",
-      "exampleTranslation": "Cuốn sách thảo luận về sự khác biệt giới tính trong giao tiếp."
+      "exampleVi": "Cuốn sách thảo luận về sự khác biệt giới tính trong giao tiếp.",
+      "definition": "relating to the physical or biological differences between male and female",
+      "definitionVi": "liên quan đến những khác biệt thể chất hoặc sinh học giữa nam và nữ"
     },
     {
       "term": "stranger",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈstreɪndʒə(r)/",
       "ipaUs": "/ˈstreɪndʒər/",
       "example": "My mother told me not to talk to strangers.",
-      "exampleTranslation": "Mẹ tôi bảo tôi không được nói chuyện với người lạ."
+      "exampleVi": "Mẹ tôi bảo tôi không được nói chuyện với người lạ.",
+      "definition": "a person whom you do not know or have never met before",
+      "definitionVi": "người mà bạn không biết hoặc chưa từng gặp trước đây"
     },
     {
       "term": "talent",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈtælənt/",
       "ipaUs": "/ˈtælənt/",
       "example": "He has a talent for playing the piano.",
-      "exampleTranslation": "Anh ấy có tài năng chơi đàn piano."
+      "exampleVi": "Anh ấy có tài năng chơi đàn piano.",
+      "definition": "a natural ability to do something well without needing much training",
+      "definitionVi": "khả năng bẩm sinh làm tốt một việc gì đó mà không cần đào tạo nhiều"
     },
     {
       "term": "talented",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈtæləntɪd/",
       "ipaUs": "/ˈtæləntɪd/",
       "example": "She is a talented artist.",
-      "exampleTranslation": "Cô ấy là một nghệ sĩ tài năng."
+      "exampleVi": "Cô ấy là một nghệ sĩ tài năng.",
+      "definition": "having a natural ability or skill to do something very well",
+      "definitionVi": "có năng khiếu hoặc kỹ năng bẩm sinh để làm rất tốt một việc gì đó"
     },
     {
       "term": "ugly",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈʌɡli/",
       "ipaUs": "/ˈʌɡli/",
       "example": "That is an ugly building.",
-      "exampleTranslation": "Đó là một toà nhà xấu xí."
+      "exampleVi": "Đó là một toà nhà xấu xí.",
+      "definition": "unpleasant to look at; not attractive",
+      "definitionVi": "khó nhìn, không đẹp mắt hoặc không cuốn hút"
     },
     {
       "term": "youth",
@@ -173,7 +209,9 @@
       "ipaUk": "/juːθ/",
       "ipaUs": "/juːθ/",
       "example": "He spent his youth travelling the world.",
-      "exampleTranslation": "Anh ấy đã dành tuổi trẻ của mình để đi du lịch khắp thế giới."
+      "exampleVi": "Anh ấy đã dành tuổi trẻ của mình để đi du lịch khắp thế giới.",
+      "definition": "the period of life when a person is young, especially between childhood and adulthood",
+      "definitionVi": "giai đoạn khi một người còn trẻ, đặc biệt giữa thời thơ ấu và trưởng thành"
     },
     {
       "term": "family communication",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈfæməli kəˌmjuːnɪˈkeɪʃn/",
       "ipaUs": "/ˈfæməli kəˌmjuːnɪˈkeɪʃn/",
       "example": "Shared meals improved family communication, the study found.",
-      "exampleTranslation": "Nghiên cứu cho thấy những bữa ăn chung cải thiện giao tiếp trong gia đình."
+      "exampleVi": "Nghiên cứu cho thấy những bữa ăn chung cải thiện giao tiếp trong gia đình.",
+      "definition": "the exchange of thoughts, feelings, and information between members of a household",
+      "definitionVi": "sự trao đổi suy nghĩ, cảm xúc và thông tin giữa các thành viên trong gia đình"
     },
     {
       "term": "generation gap",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˌdʒenəˈreɪʃn ɡæp/",
       "ipaUs": "/ˌdʒenəˈreɪʃn ɡæp/",
       "example": "Open conversation can narrow the generation gap.",
-      "exampleTranslation": "Trò chuyện cởi mở có thể thu hẹp khoảng cách thế hệ."
+      "exampleVi": "Trò chuyện cởi mở có thể thu hẹp khoảng cách thế hệ.",
+      "definition": "a difference in attitudes and opinions between people of different age groups",
+      "definitionVi": "sự khác biệt về quan điểm và thái độ giữa các nhóm tuổi khác nhau"
     }
   ]
 }

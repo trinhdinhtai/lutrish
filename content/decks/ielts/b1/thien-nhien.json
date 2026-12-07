@@ -11,7 +11,9 @@
       "ipaUk": "/rɪˈsɔːs/",
       "ipaUs": "/ˈriːsɔːrs/",
       "example": "The country has abundant natural resources like oil and gas.",
-      "exampleTranslation": "Đất nước này có nguồn tài nguyên thiên nhiên dồi dào như dầu mỏ và khí đốt."
+      "exampleVi": "Đất nước này có nguồn tài nguyên thiên nhiên dồi dào như dầu mỏ và khí đốt.",
+      "definition": "something valuable that a country, organization, or person has and can use to achieve things",
+      "definitionVi": "thứ quý giá mà một quốc gia, tổ chức hoặc cá nhân sở hữu và có thể dùng"
     },
     {
       "term": "chemical",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈkemɪkl/",
       "ipaUs": "/ˈkemɪkl/",
       "example": "The factory produces chemicals for cleaning products.",
-      "exampleTranslation": "Nhà máy sản xuất hoá chất cho các sản phẩm tẩy rửa."
+      "exampleVi": "Nhà máy sản xuất hoá chất cho các sản phẩm tẩy rửa.",
+      "definition": "a substance made by scientific processes or found in nature that can change other substances",
+      "definitionVi": "chất được tạo ra qua quá trình khoa học hoặc có trong tự nhiên có thể biến đổi chất khác"
     },
     {
       "term": "nuclear",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈnjuːkliə(r)/",
       "ipaUs": "/ˈnuːkliər/",
       "example": "Nuclear energy is a powerful source.",
-      "exampleTranslation": "Năng lượng hạt nhân là một nguồn mạnh mẽ."
+      "exampleVi": "Năng lượng hạt nhân là một nguồn mạnh mẽ.",
+      "definition": "relating to the energy produced when the central parts of atoms are split or joined",
+      "definitionVi": "liên quan đến năng lượng tạo ra khi tách hoặc kết hợp phần trung tâm của nguyên tử"
     },
     {
       "term": "atmosphere",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈætməsfɪə(r)/",
       "ipaUs": "/ˈætməsfɪr/",
       "example": "The Earth's atmosphere is mostly nitrogen and oxygen.",
-      "exampleTranslation": "Bầu khí quyển của Trái Đất chủ yếu là nitơ và oxy."
+      "exampleVi": "Bầu khí quyển của Trái Đất chủ yếu là nitơ và oxy.",
+      "definition": "the layer of gases that surrounds a planet, especially the Earth",
+      "definitionVi": "lớp khí quyển bao quanh một hành tinh, đặc biệt là Trái Đất"
     },
     {
       "term": "bee",
@@ -47,7 +55,9 @@
       "ipaUk": "/biː/",
       "ipaUs": "/biː/",
       "example": "A bee is buzzing around the flowers.",
-      "exampleTranslation": "Một con ong đang vo ve quanh những bông hoa."
+      "exampleVi": "Một con ong đang vo ve quanh những bông hoa.",
+      "definition": "a flying insect with black and yellow stripes that makes a buzzing sound and produces honey",
+      "definitionVi": "loài côn trùng bay có sọc vàng đen phát ra tiếng vo ve và tạo ra mật ong"
     },
     {
       "term": "branch",
@@ -56,7 +66,9 @@
       "ipaUk": "/brɑːntʃ/",
       "ipaUs": "/bræntʃ/",
       "example": "A bird sat on a branch.",
-      "exampleTranslation": "Một con chim đậu trên cành cây."
+      "exampleVi": "Một con chim đậu trên cành cây.",
+      "definition": "one of the woody parts that grows out from the main trunk of a tree",
+      "definitionVi": "một trong những bộ phận bằng gỗ mọc ra từ thân chính của cây"
     },
     {
       "term": "coal",
@@ -65,7 +77,9 @@
       "ipaUk": "/kəʊl/",
       "ipaUs": "/koʊl/",
       "example": "They used coal to heat their home in winter.",
-      "exampleTranslation": "Họ dùng than đá để sưởi ấm nhà vào mùa đông."
+      "exampleVi": "Họ dùng than đá để sưởi ấm nhà vào mùa đông.",
+      "definition": "a hard black rock that is dug out of the earth and burned to give heat or energy",
+      "definitionVi": "loại đá đen cứng được đào từ lòng đất và đốt cháy để tạo nhiệt hoặc năng lượng"
     },
     {
       "term": "countryside",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkʌntrisaɪd/",
       "ipaUs": "/ˈkʌntrisaɪd/",
       "example": "We spent the weekend in the countryside.",
-      "exampleTranslation": "Chúng tôi đã dành cuối tuần ở nông thôn."
+      "exampleVi": "Chúng tôi đã dành cuối tuần ở nông thôn.",
+      "definition": "land that is away from towns and cities, with fields, woods, and farms",
+      "definitionVi": "vùng đất nằm xa các thị trấn và thành phố, có đồng ruộng, rừng cây và trang trại"
     },
     {
       "term": "dirt",
@@ -83,7 +99,9 @@
       "ipaUk": "/dɜːt/",
       "ipaUs": "/dɜːrt/",
       "example": "His shoes were covered in dirt.",
-      "exampleTranslation": "Giày của anh ấy dính đầy đất bẩn."
+      "exampleVi": "Giày của anh ấy dính đầy đất bẩn.",
+      "definition": "any unclean matter such as mud, dust, or soil that makes things not clean",
+      "definitionVi": "bất kỳ chất bẩn nào như bùn, bụi hoặc đất làm cho đồ vật không sạch"
     },
     {
       "term": "earthquake",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈɜːθkweɪk/",
       "ipaUs": "/ˈɜːrθkweɪk/",
       "example": "The earthquake destroyed many buildings in the city.",
-      "exampleTranslation": "Trận động đất đã phá huỷ nhiều toà nhà trong thành phố."
+      "exampleVi": "Trận động đất đã phá huỷ nhiều toà nhà trong thành phố.",
+      "definition": "a sudden shaking of the ground caused by movement deep inside the Earth",
+      "definitionVi": "sự rung lắc bất ngờ của mặt đất do sự chuyển động sâu bên trong Trái Đất"
     },
     {
       "term": "environmental",
@@ -101,7 +121,9 @@
       "ipaUk": "/ɪnˌvaɪrənˈmentl/",
       "ipaUs": "/ɪnˌvaɪrənˈmentl/",
       "example": "Environmental protection is important for our future.",
-      "exampleTranslation": "Bảo vệ môi trường rất quan trọng cho tương lai của chúng ta."
+      "exampleVi": "Bảo vệ môi trường rất quan trọng cho tương lai của chúng ta.",
+      "definition": "relating to the air, water, and land in which people, animals, and plants live",
+      "definitionVi": "liên quan đến không khí, nguồn nước và đất đai nơi con người, động vật và thực vật sinh sống"
     },
     {
       "term": "flood",
@@ -110,7 +132,9 @@
       "ipaUk": "/flʌd/",
       "ipaUs": "/flʌd/",
       "example": "The heavy rain caused a flood in the village.",
-      "exampleTranslation": "Mưa lớn gây ra lũ lụt trong làng."
+      "exampleVi": "Mưa lớn gây ra lũ lụt trong làng.",
+      "definition": "a large amount of water covering an area of land that is usually dry",
+      "definitionVi": "lượng nước lớn bao phủ một vùng đất bình thường vốn khô ráo"
     },
     {
       "term": "freeze",
@@ -119,7 +143,9 @@
       "ipaUk": "/friːz/",
       "ipaUs": "/friːz/",
       "example": "Water freezes at zero degrees Celsius.",
-      "exampleTranslation": "Nước đóng băng ở 0 độ C."
+      "exampleVi": "Nước đóng băng ở 0 độ C.",
+      "definition": "to become hard and turn into ice because of very cold temperatures",
+      "definitionVi": "trở nên cứng và chuyển thành băng do nhiệt độ rất lạnh"
     },
     {
       "term": "fuel",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈfjuːəl/",
       "ipaUs": "/ˈfjuːəl/",
       "example": "The car needs fuel to run.",
-      "exampleTranslation": "Xe cần nhiên liệu để chạy."
+      "exampleVi": "Xe cần nhiên liệu để chạy.",
+      "definition": "a substance such as coal, gas, or oil that is burned to provide heat or power",
+      "definitionVi": "chất như than, khí đốt hoặc dầu được đốt cháy để cung cấp nhiệt hoặc năng lượng"
     },
     {
       "term": "fur",
@@ -137,7 +165,9 @@
       "ipaUk": "/fɜː(r)/",
       "ipaUs": "/fɜːr/",
       "example": "The cat has soft fur.",
-      "exampleTranslation": "Con mèo có bộ lông mềm mại."
+      "exampleVi": "Con mèo có bộ lông mềm mại.",
+      "definition": "the thick, soft hair that covers the bodies of many animals",
+      "definitionVi": "lớp lông dày và mềm bao phủ cơ thể của nhiều loài động vật"
     },
     {
       "term": "hunt",
@@ -146,7 +176,9 @@
       "ipaUk": "/hʌnt/",
       "ipaUs": "/hʌnt/",
       "example": "They hunt deer in the forest.",
-      "exampleTranslation": "Họ săn hươu trong rừng."
+      "exampleVi": "Họ săn hươu trong rừng.",
+      "definition": "to chase and kill wild animals for food, sport, or profit",
+      "definitionVi": "đuổi theo và giết động vật hoang dã để lấy thức ăn, thể thao hoặc kiếm lời"
     },
     {
       "term": "hurricane",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈhʌrɪkən/",
       "ipaUs": "/ˈhɜːrəkeɪn/",
       "example": "The hurricane caused severe damage to the coastal towns.",
-      "exampleTranslation": "Cơn bão đã gây thiệt hại nặng nề cho các thị trấn ven biển."
+      "exampleVi": "Cơn bão đã gây thiệt hại nặng nề cho các thị trấn ven biển.",
+      "definition": "a violent storm with very strong winds and heavy rain that forms over warm ocean water",
+      "definitionVi": "cơn bão dữ dội với gió rất mạnh và mưa lớn hình thành trên vùng biển ấm"
     },
     {
       "term": "iron",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈaɪən/",
       "ipaUs": "/ˈaɪərn/",
       "example": "The gate is made of iron.",
-      "exampleTranslation": "Cánh cổng được làm bằng sắt."
+      "exampleVi": "Cánh cổng được làm bằng sắt.",
+      "definition": "a hard, strong, grey metal that is used to make steel and many useful objects",
+      "definitionVi": "kim loại cứng, bền, màu xám được dùng để chế tạo thép và nhiều vật dụng hữu ích"
     },
     {
       "term": "leaf",
@@ -173,7 +209,9 @@
       "ipaUk": "/liːf/",
       "ipaUs": "/liːf/",
       "example": "A green leaf fell from the tree.",
-      "exampleTranslation": "Một chiếc lá xanh rơi khỏi cây."
+      "exampleVi": "Một chiếc lá xanh rơi khỏi cây.",
+      "definition": "one of the flat green parts that grows on a tree or plant",
+      "definitionVi": "một trong những bộ phận màu xanh dẹt mọc trên cây hoặc thực vật"
     },
     {
       "term": "mild",
@@ -182,7 +220,9 @@
       "ipaUk": "/maɪld/",
       "ipaUs": "/maɪld/",
       "example": "It was a mild winter this year.",
-      "exampleTranslation": "Năm nay mùa đông khá ôn hoà."
+      "exampleVi": "Năm nay mùa đông khá ôn hoà.",
+      "definition": "describes weather that is not very cold or not as severe as usual",
+      "definitionVi": "miêu tả thời tiết không quá lạnh hoặc không khắc nghiệt như bình thường"
     },
     {
       "term": "mud",
@@ -191,7 +231,9 @@
       "ipaUk": "/mʌd/",
       "ipaUs": "/mʌd/",
       "example": "The children played in the mud after the rain.",
-      "exampleTranslation": "Bọn trẻ chơi trong bùn sau cơn mưa."
+      "exampleVi": "Bọn trẻ chơi trong bùn sau cơn mưa.",
+      "definition": "earth that has become wet and sticky with water",
+      "definitionVi": "đất trở nên ướt và dính do nước"
     },
     {
       "term": "net",
@@ -200,7 +242,9 @@
       "ipaUk": "/net/",
       "ipaUs": "/net/",
       "example": "The fisherman cast his net into the sea.",
-      "exampleTranslation": "Ngư dân quăng lưới xuống biển."
+      "exampleVi": "Ngư dân quăng lưới xuống biển.",
+      "definition": "a piece of material made of crossed threads with spaces between them, used for catching fish or animals",
+      "definitionVi": "vật làm bằng các sợi đan chéo có lỗ hở, dùng để bắt cá hoặc động vật"
     },
     {
       "term": "outdoor",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈaʊtdɔː(r)/",
       "ipaUs": "/ˈaʊtdɔːr/",
       "example": "They enjoyed an outdoor picnic in the park.",
-      "exampleTranslation": "Họ đã tận hưởng một buổi dã ngoại ngoài trời trong công viên."
+      "exampleVi": "Họ đã tận hưởng một buổi dã ngoại ngoài trời trong công viên.",
+      "definition": "happening, used, or existing outside rather than inside a building",
+      "definitionVi": "diễn ra, được dùng hoặc tồn tại ở bên ngoài thay vì trong nhà"
     },
     {
       "term": "outdoors",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˌaʊtˈdɔːz/",
       "ipaUs": "/ˌaʊtˈdɔːrz/",
       "example": "The children love playing outdoors.",
-      "exampleTranslation": "Bọn trẻ thích chơi ở ngoài trời."
+      "exampleVi": "Bọn trẻ thích chơi ở ngoài trời.",
+      "definition": "in the open air, outside of a building",
+      "definitionVi": "ở ngoài trời, bên ngoài một tòa nhà"
     },
     {
       "term": "sand",
@@ -227,7 +275,9 @@
       "ipaUk": "/sænd/",
       "ipaUs": "/sænd/",
       "example": "The children played in the sand at the beach.",
-      "exampleTranslation": "Lũ trẻ chơi trên cát ở bãi biển."
+      "exampleVi": "Lũ trẻ chơi trên cát ở bãi biển.",
+      "definition": "a substance made of very small grains of rock, found on beaches and in deserts",
+      "definitionVi": "chất gồm các hạt đá rất nhỏ, tìm thấy ở bãi biển và sa mạc"
     },
     {
       "term": "seed",
@@ -236,7 +286,9 @@
       "ipaUk": "/siːd/",
       "ipaUs": "/siːd/",
       "example": "Farmers sow seeds in the spring.",
-      "exampleTranslation": "Nông dân gieo hạt giống vào mùa xuân."
+      "exampleVi": "Nông dân gieo hạt giống vào mùa xuân.",
+      "definition": "the small hard part of a plant from which a new plant can grow",
+      "definitionVi": "bộ phận nhỏ và cứng của cây mà từ đó cây mới có thể mọc lên"
     },
     {
       "term": "shell",
@@ -245,7 +297,9 @@
       "ipaUk": "/ʃel/",
       "ipaUs": "/ʃel/",
       "example": "She collected colourful shells on the beach.",
-      "exampleTranslation": "Cô ấy đã nhặt những vỏ sò đầy màu sắc trên bãi biển."
+      "exampleVi": "Cô ấy đã nhặt những vỏ sò đầy màu sắc trên bãi biển.",
+      "definition": "the hard outer covering of an egg, nut, or sea creature",
+      "definitionVi": "lớp vỏ cứng bên ngoài của quả trứng, hạt cứng hoặc sinh vật biển"
     },
     {
       "term": "soil",
@@ -254,7 +308,9 @@
       "ipaUk": "/sɔɪl/",
       "ipaUs": "/sɔɪl/",
       "example": "The soil in this garden is rich.",
-      "exampleTranslation": "Đất trong khu vườn này rất màu mỡ."
+      "exampleVi": "Đất trong khu vườn này rất màu mỡ.",
+      "definition": "the top layer of earth in which plants grow",
+      "definitionVi": "lớp đất bề mặt nơi cây cối phát triển"
     },
     {
       "term": "tail",
@@ -263,7 +319,9 @@
       "ipaUk": "/teɪl/",
       "ipaUs": "/teɪl/",
       "example": "The dog wagged its tail happily.",
-      "exampleTranslation": "Con chó vẫy đuôi vui mừng."
+      "exampleVi": "Con chó vẫy đuôi vui mừng.",
+      "definition": "the part that sticks out at the back of an animal's body",
+      "definitionVi": "bộ phận nhô ra ở phía sau cơ thể động vật"
     },
     {
       "term": "wing",
@@ -272,7 +330,9 @@
       "ipaUk": "/wɪŋ/",
       "ipaUs": "/wɪŋ/",
       "example": "The bird spread its wings and flew away.",
-      "exampleTranslation": "Con chim dang rộng đôi cánh và bay đi."
+      "exampleVi": "Con chim dang rộng đôi cánh và bay đi.",
+      "definition": "one of the flat body parts that a bird or insect uses to fly",
+      "definitionVi": "một trong những bộ phận dẹt trên cơ thể mà chim hoặc côn trùng dùng để bay"
     },
     {
       "term": "solar power",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈsəʊlə(r) ˈpaʊə(r)/",
       "ipaUs": "/ˈsoʊlər ˈpaʊər/",
       "example": "The house runs on solar power.",
-      "exampleTranslation": "Ngôi nhà hoạt động bằng điện mặt trời."
+      "exampleVi": "Ngôi nhà hoạt động bằng điện mặt trời.",
+      "definition": "energy or electricity that is produced using the light and heat from the sun",
+      "definitionVi": "năng lượng hoặc điện năng được tạo ra từ ánh sáng và nhiệt của mặt trời"
     },
     {
       "term": "battery recycling",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈbætri ˌriːˈsaɪklɪŋ/",
       "ipaUs": "/ˈbætəri riˈsaɪkəlɪŋ/",
       "example": "Battery recycling recovers lithium for new electric cars.",
-      "exampleTranslation": "Tái chế pin thu hồi lithium để sản xuất ô tô điện mới."
+      "exampleVi": "Tái chế pin thu hồi lithium để sản xuất ô tô điện mới.",
+      "definition": "the process of treating used power cells so that their materials can be used again",
+      "definitionVi": "quá trình xử lý các viên pin đã qua sử dụng để vật liệu có thể tái dùng"
     },
     {
       "term": "global warming",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˌɡləʊbl ˈwɔːmɪŋ/",
       "ipaUs": "/ˌɡloʊbl ˈwɔːrmɪŋ/",
       "example": "Scientists warn that global warming will cause sea levels to rise.",
-      "exampleTranslation": "Các nhà khoa học cảnh báo rằng hiện tượng nóng lên toàn cầu sẽ khiến mực nước biển dâng cao."
+      "exampleVi": "Các nhà khoa học cảnh báo rằng hiện tượng nóng lên toàn cầu sẽ khiến mực nước biển dâng cao.",
+      "definition": "the general increase in the earth's temperature caused by greenhouse gases",
+      "definitionVi": "sự gia tăng nhiệt độ của trái đất do các khí nhà kính gây ra"
     },
     {
       "term": "pollute",
@@ -308,7 +374,9 @@
       "ipaUk": "/pəˈluːt/",
       "ipaUs": "/pəˈluːt/",
       "example": "Factories continue to pollute the river with chemicals.",
-      "exampleTranslation": "Các nhà máy vẫn tiếp tục làm ô nhiễm dòng sông bằng hoá chất."
+      "exampleVi": "Các nhà máy vẫn tiếp tục làm ô nhiễm dòng sông bằng hoá chất.",
+      "definition": "to make air, water, or land dirty and dangerous by adding harmful substances",
+      "definitionVi": "làm cho không khí, nước hoặc đất bị bẩn và nguy hiểm do chất độc hại"
     },
     {
       "term": "rainforest",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈreɪnfɒrɪst/",
       "ipaUs": "/ˈreɪnfɔːrɪst/",
       "example": "Large areas of the Amazon rainforest are cut down every year.",
-      "exampleTranslation": "Mỗi năm, nhiều vùng rộng lớn của rừng mưa nhiệt đới Amazon bị chặt phá."
+      "exampleVi": "Mỗi năm, nhiều vùng rộng lớn của rừng mưa nhiệt đới Amazon bị chặt phá.",
+      "definition": "a thick forest in tropical areas that receives a lot of rain",
+      "definitionVi": "khu rừng rậm rạp ở vùng nhiệt đới có lượng mưa lớn"
     },
     {
       "term": "recycling",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˌriːˈsaɪklɪŋ/",
       "ipaUs": "/ˌriːˈsaɪklɪŋ/",
       "example": "Recycling helps to reduce the amount of rubbish we send to landfill.",
-      "exampleTranslation": "Tái chế giúp giảm lượng rác chúng ta thải ra bãi chôn lấp."
+      "exampleVi": "Tái chế giúp giảm lượng rác chúng ta thải ra bãi chôn lấp.",
+      "definition": "the process of collecting and treating used objects or materials so they can be used again",
+      "definitionVi": "quá trình thu gom và xử lý đồ vật hoặc vật liệu đã qua sử dụng để dùng lại"
     },
     {
       "term": "recycling programme",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˌriːˈsaɪklɪŋ ˈprəʊɡræm/",
       "ipaUs": "/riˈsaɪkəlɪŋ ˈproʊɡræm/",
       "example": "Doorstep recycling programmes raised the city's recycling rate.",
-      "exampleTranslation": "Các chương trình tái chế thu gom tận nhà đã nâng tỷ lệ tái chế của thành phố."
+      "exampleVi": "Các chương trình tái chế thu gom tận nhà đã nâng tỷ lệ tái chế của thành phố.",
+      "definition": "an organized plan to collect and treat waste materials so that they can be used again",
+      "definitionVi": "kế hoạch có tổ chức nhằm thu gom và xử lý rác thải để tái sử dụng"
     },
     {
       "term": "reuse",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˌriːˈjuːz/",
       "ipaUs": "/ˌriːˈjuːz/",
       "example": "You can reuse glass jars for storing food.",
-      "exampleTranslation": "Bạn có thể tái sử dụng lọ thuỷ tinh để đựng thực phẩm."
+      "exampleVi": "Bạn có thể tái sử dụng lọ thuỷ tinh để đựng thực phẩm.",
+      "definition": "to use something again, often for a different purpose",
+      "definitionVi": "dùng lại thứ gì đó, thường là cho một mục đích khác"
     },
     {
       "term": "volcano",
@@ -353,7 +429,9 @@
       "ipaUk": "/vɒlˈkeɪnəʊ/",
       "ipaUs": "/vɑːlˈkeɪnoʊ/",
       "example": "The volcano erupted last year, destroying several villages.",
-      "exampleTranslation": "Ngọn núi lửa phun trào năm ngoái, phá huỷ nhiều ngôi làng."
+      "exampleVi": "Ngọn núi lửa phun trào năm ngoái, phá huỷ nhiều ngôi làng.",
+      "definition": "a mountain with a hole at the top through which hot rock, fire, and gas can erupt",
+      "definitionVi": "ngọn núi có miệng ở đỉnh nơi đá nóng, lửa và khí có thể phun trào"
     },
     {
       "term": "waste collection",
@@ -362,7 +440,9 @@
       "ipaUk": "/weɪst kəˈlekʃn/",
       "ipaUs": "/weɪst kəˈlekʃn/",
       "example": "Erratic waste collection left bins overflowing for days.",
-      "exampleTranslation": "Việc thu gom rác thất thường khiến các thùng rác tràn đầy suốt nhiều ngày."
+      "exampleVi": "Việc thu gom rác thất thường khiến các thùng rác tràn đầy suốt nhiều ngày.",
+      "definition": "the act or service of taking away rubbish from homes and businesses",
+      "definitionVi": "hoạt động hoặc dịch vụ dọn rác từ nhà cửa và cơ sở kinh doanh mang đi"
     },
     {
       "term": "wind power",
@@ -371,7 +451,9 @@
       "ipaUk": "/wɪnd ˈpaʊə(r)/",
       "ipaUs": "/wɪnd ˈpaʊər/",
       "example": "Offshore wind power now lights a third of the coast.",
-      "exampleTranslation": "Điện gió ngoài khơi hiện thắp sáng một phần ba bờ biển."
+      "exampleVi": "Điện gió ngoài khơi hiện thắp sáng một phần ba bờ biển.",
+      "definition": "energy or electricity that is produced by the movement of air",
+      "definitionVi": "năng lượng hoặc điện năng được tạo ra từ chuyển động của không khí"
     }
   ]
 }

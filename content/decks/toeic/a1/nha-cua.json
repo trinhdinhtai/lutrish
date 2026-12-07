@@ -11,7 +11,9 @@
       "ipaUk": "/əˈpɑːtmənt/",
       "ipaUs": "/əˈpɑːrtmənt/",
       "example": "She lives in a small apartment near the city centre.",
-      "exampleTranslation": "Cô ấy sống trong một căn hộ nhỏ gần trung tâm thành phố."
+      "exampleVi": "Cô ấy sống trong một căn hộ nhỏ gần trung tâm thành phố.",
+      "definition": "a set of rooms for living in, usually on one floor of a large building",
+      "definitionVi": "dãy phòng để ở, thường nằm trên một tầng của tòa nhà lớn"
     },
     {
       "term": "aunt",
@@ -20,7 +22,9 @@
       "ipaUk": "/ɑːnt/",
       "ipaUs": "/ænt/",
       "example": "My aunt is visiting us this weekend.",
-      "exampleTranslation": "Dì của tôi sẽ đến thăm chúng tôi vào cuối tuần này."
+      "exampleVi": "Dì của tôi sẽ đến thăm chúng tôi vào cuối tuần này.",
+      "definition": "the sister of your mother or father, or the wife of your uncle",
+      "definitionVi": "chị hoặc em gái của mẹ hoặc bố bạn, hoặc vợ của chú, bác bạn"
     },
     {
       "term": "baby",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈbeɪbi/",
       "ipaUs": "/ˈbeɪbi/",
       "example": "The baby is sleeping peacefully.",
-      "exampleTranslation": "Em bé đang ngủ yên bình."
+      "exampleVi": "Em bé đang ngủ yên bình.",
+      "definition": "a very young child who cannot walk or talk yet",
+      "definitionVi": "một đứa trẻ còn rất nhỏ chưa biết đi hoặc nói"
     },
     {
       "term": "bag",
@@ -38,7 +44,9 @@
       "ipaUk": "/bæɡ/",
       "ipaUs": "/bæɡ/",
       "example": "I put my books in a bag.",
-      "exampleTranslation": "Tôi để sách vào một cái túi."
+      "exampleVi": "Tôi để sách vào một cái túi.",
+      "definition": "a soft container made of cloth, leather, or plastic used for carrying things",
+      "definitionVi": "vật chứa mềm làm bằng vải, da hoặc nhựa dùng để đựng đồ mang theo"
     },
     {
       "term": "bath",
@@ -47,7 +55,9 @@
       "ipaUk": "/bɑːθ/",
       "ipaUs": "/bæθ/",
       "example": "The bath in our hotel room was huge.",
-      "exampleTranslation": "Bồn tắm trong phòng khách sạn của chúng tôi rất rộng."
+      "exampleVi": "Bồn tắm trong phòng khách sạn của chúng tôi rất rộng.",
+      "definition": "a large long container that you fill with water to wash your whole body",
+      "definitionVi": "một bồn chứa lớn và dài dùng để chứa nước tắm cả người"
     },
     {
       "term": "bathroom",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈbɑːθruːm/",
       "ipaUs": "/ˈbæθruːm/",
       "example": "The bathroom is next to the bedroom.",
-      "exampleTranslation": "Phòng tắm ở cạnh phòng ngủ."
+      "exampleVi": "Phòng tắm ở cạnh phòng ngủ.",
+      "definition": "a room with a bath, shower, and usually a toilet and sink",
+      "definitionVi": "căn phòng có bồn tắm, vòi hoa sen và thường có cả bồn cầu và bồn rửa"
     },
     {
       "term": "bed",
@@ -65,7 +77,9 @@
       "ipaUk": "/bed/",
       "ipaUs": "/bed/",
       "example": "I go to bed at ten o'clock.",
-      "exampleTranslation": "Tôi đi ngủ lúc mười giờ."
+      "exampleVi": "Tôi đi ngủ lúc mười giờ.",
+      "definition": "a piece of furniture that you sleep or rest on",
+      "definitionVi": "một món đồ nội thất dùng để bạn ngủ hoặc nghỉ ngơi"
     },
     {
       "term": "bedroom",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈbedruːm/",
       "ipaUs": "/ˈbedruːm/",
       "example": "My bedroom is very small.",
-      "exampleTranslation": "Phòng ngủ của tôi rất nhỏ."
+      "exampleVi": "Phòng ngủ của tôi rất nhỏ.",
+      "definition": "a room used for sleeping in",
+      "definitionVi": "một căn phòng được dùng để ngủ"
     },
     {
       "term": "boot",
@@ -83,7 +99,9 @@
       "ipaUk": "/buːt/",
       "ipaUs": "/buːt/",
       "example": "She wore boots in the snow.",
-      "exampleTranslation": "Cô ấy đi ủng trong tuyết."
+      "exampleVi": "Cô ấy đi ủng trong tuyết.",
+      "definition": "a strong shoe that covers your foot and part of your leg",
+      "definitionVi": "một loại giày chắc chắn che phủ bàn chân và một phần cẳng chân"
     },
     {
       "term": "bottle",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈbɒtl/",
       "ipaUs": "/ˈbɑːtl/",
       "example": "I need a bottle of water.",
-      "exampleTranslation": "Tôi cần một chai nước."
+      "exampleVi": "Tôi cần một chai nước.",
+      "definition": "a container with a narrow neck used for storing liquids",
+      "definitionVi": "bình chứa có cổ hẹp dùng để đựng chất lỏng"
     },
     {
       "term": "box",
@@ -101,7 +121,9 @@
       "ipaUk": "/bɒks/",
       "ipaUs": "/bɑːks/",
       "example": "I put the toys in a box.",
-      "exampleTranslation": "Tôi để đồ chơi vào một cái hộp."
+      "exampleVi": "Tôi để đồ chơi vào một cái hộp.",
+      "definition": "a container with flat sides and a cover, often made of cardboard or wood",
+      "definitionVi": "vật chứa có các mặt phẳng và có nắp, thường làm bằng bìa cứng hoặc gỗ"
     },
     {
       "term": "boyfriend",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈbɔɪfrend/",
       "ipaUs": "/ˈbɔɪfrend/",
       "example": "Her boyfriend is very nice.",
-      "exampleTranslation": "Bạn trai của cô ấy rất tốt."
+      "exampleVi": "Bạn trai của cô ấy rất tốt.",
+      "definition": "a man or boy that someone is having a romantic relationship with",
+      "definitionVi": "một người đàn ông hoặc chàng trai mà ai đó đang có quan hệ tình cảm"
     },
     {
       "term": "brother",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈbrʌðə(r)/",
       "ipaUs": "/ˈbrʌðər/",
       "example": "My brother is taller than me.",
-      "exampleTranslation": "Anh trai tôi cao hơn tôi."
+      "exampleVi": "Anh trai tôi cao hơn tôi.",
+      "definition": "a boy or man who has the same parents as another person",
+      "definitionVi": "bé trai hoặc người đàn ông có cùng cha mẹ với một người khác"
     },
     {
       "term": "chair",
@@ -128,7 +154,9 @@
       "ipaUk": "/tʃeə(r)/",
       "ipaUs": "/tʃer/",
       "example": "Please sit on the chair.",
-      "exampleTranslation": "Xin hãy ngồi lên ghế."
+      "exampleVi": "Xin hãy ngồi lên ghế.",
+      "definition": "a seat for one person that has a back and four legs",
+      "definitionVi": "chỗ ngồi dành cho một người, có phần tựa lưng và bốn chân"
     },
     {
       "term": "child",
@@ -137,7 +165,9 @@
       "ipaUk": "/tʃaɪld/",
       "ipaUs": "/tʃaɪld/",
       "example": "The child is playing in the park.",
-      "exampleTranslation": "Đứa trẻ đang chơi trong công viên."
+      "exampleVi": "Đứa trẻ đang chơi trong công viên.",
+      "definition": "a young human who is not yet an adult",
+      "definitionVi": "một người trẻ tuổi chưa phải là người lớn"
     },
     {
       "term": "clean",
@@ -146,7 +176,9 @@
       "ipaUk": "/kliːn/",
       "ipaUs": "/kliːn/",
       "example": "The kitchen is clean.",
-      "exampleTranslation": "Nhà bếp sạch sẽ."
+      "exampleVi": "Nhà bếp sạch sẽ.",
+      "definition": "not dirty, marked, or messy",
+      "definitionVi": "không bẩn, không tì vết hoặc không bừa bộn"
     },
     {
       "term": "clock",
@@ -155,7 +187,9 @@
       "ipaUk": "/klɒk/",
       "ipaUs": "/klɑːk/",
       "example": "The clock on the wall shows three o'clock.",
-      "exampleTranslation": "Đồng hồ trên tường chỉ ba giờ."
+      "exampleVi": "Đồng hồ trên tường chỉ ba giờ.",
+      "definition": "an instrument that shows what time it is, usually on a wall or shelf",
+      "definitionVi": "dụng cụ hiển thị thời gian, thường treo trên tường hoặc để trên giá"
     },
     {
       "term": "clothes",
@@ -164,7 +198,9 @@
       "ipaUk": "/kləʊðz/",
       "ipaUs": "/kloʊðz/",
       "example": "I need to buy new clothes for summer.",
-      "exampleTranslation": "Tôi cần mua quần áo mới cho mùa hè."
+      "exampleVi": "Tôi cần mua quần áo mới cho mùa hè.",
+      "definition": "things that people wear to cover their bodies, such as shirts and trousers",
+      "definitionVi": "những thứ mọi người mặc để che cơ thể, chẳng hạn như áo sơ mi và quần tây"
     },
     {
       "term": "coat",
@@ -173,7 +209,9 @@
       "ipaUk": "/kəʊt/",
       "ipaUs": "/koʊt/",
       "example": "She put on her coat because it was cold outside.",
-      "exampleTranslation": "Cô ấy mặc áo khoác vì bên ngoài trời lạnh."
+      "exampleVi": "Cô ấy mặc áo khoác vì bên ngoài trời lạnh.",
+      "definition": "an outer piece of clothing with long sleeves, worn outdoors to keep warm",
+      "definitionVi": "trang phục mặc ngoài có tay dài, mặc khi ra ngoài trời để giữ ấm"
     },
     {
       "term": "cousin",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈkʌzn/",
       "ipaUs": "/ˈkʌzn/",
       "example": "My cousin is coming to visit us.",
-      "exampleTranslation": "Anh họ của tôi sắp đến thăm chúng tôi."
+      "exampleVi": "Anh họ của tôi sắp đến thăm chúng tôi.",
+      "definition": "a child of your aunt or uncle",
+      "definitionVi": "con của cô, dì, chú hoặc bác của bạn"
     },
     {
       "term": "cup",
@@ -191,7 +231,9 @@
       "ipaUk": "/kʌp/",
       "ipaUs": "/kʌp/",
       "example": "She drinks tea from a small cup.",
-      "exampleTranslation": "Cô ấy uống trà từ một chiếc tách nhỏ."
+      "exampleVi": "Cô ấy uống trà từ một chiếc tách nhỏ.",
+      "definition": "a small, round container with a handle, used for drinking hot liquids",
+      "definitionVi": "vật chứa nhỏ hình tròn có quai cầm, dùng để uống đồ nóng"
     },
     {
       "term": "dad",
@@ -200,7 +242,9 @@
       "ipaUk": "/dæd/",
       "ipaUs": "/dæd/",
       "example": "My dad is a teacher.",
-      "exampleTranslation": "Bố tôi là giáo viên."
+      "exampleVi": "Bố tôi là giáo viên.",
+      "definition": "an informal word for father",
+      "definitionVi": "từ thân mật dùng để gọi bố"
     },
     {
       "term": "daughter",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈdɔːtə(r)/",
       "ipaUs": "/ˈdɔːtər/",
       "example": "My daughter is five years old.",
-      "exampleTranslation": "Con gái tôi năm tuổi."
+      "exampleVi": "Con gái tôi năm tuổi.",
+      "definition": "a female child of a parent",
+      "definitionVi": "con mang giới tính nữ của cha mẹ"
     },
     {
       "term": "desk",
@@ -218,7 +264,9 @@
       "ipaUk": "/desk/",
       "ipaUs": "/desk/",
       "example": "She puts her books on the desk.",
-      "exampleTranslation": "Cô ấy đặt sách lên bàn làm việc."
+      "exampleVi": "Cô ấy đặt sách lên bàn làm việc.",
+      "definition": "a type of table that you sit at to write or work",
+      "definitionVi": "loại bàn mà bạn ngồi vào để viết hoặc làm việc"
     },
     {
       "term": "dirty",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈdɜːti/",
       "ipaUs": "/ˈdɜːrti/",
       "example": "My hands are dirty from gardening.",
-      "exampleTranslation": "Tay tôi bị bẩn vì làm vườn."
+      "exampleVi": "Tay tôi bị bẩn vì làm vườn.",
+      "definition": "marked with dirt, mud, or stains and not clean",
+      "definitionVi": "bị dính bụi bẩn, bùn đất hoặc vết ố và không sạch sẽ"
     },
     {
       "term": "door",
@@ -236,7 +286,9 @@
       "ipaUk": "/dɔː(r)/",
       "ipaUs": "/dɔːr/",
       "example": "Please close the door.",
-      "exampleTranslation": "Làm ơn đóng cửa lại."
+      "exampleVi": "Làm ơn đóng cửa lại.",
+      "definition": "a large flat piece of wood or other material that you open and close to enter a room or building",
+      "definitionVi": "tấm phẳng lớn bằng gỗ hoặc vật liệu khác dùng để đóng mở khi ra vào phòng hay tòa nhà"
     },
     {
       "term": "downstairs",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˌdaʊnˈsteəz/",
       "ipaUs": "/ˌdaʊnˈsterz/",
       "example": "She went downstairs to answer the door.",
-      "exampleTranslation": "Cô ấy đi xuống tầng dưới để mở cửa."
+      "exampleVi": "Cô ấy đi xuống tầng dưới để mở cửa.",
+      "definition": "towards or on a lower floor of a building",
+      "definitionVi": "về phía hoặc ở tầng dưới của một tòa nhà"
     },
     {
       "term": "dress",
@@ -254,7 +308,9 @@
       "ipaUk": "/dres/",
       "ipaUs": "/dres/",
       "example": "She wore a beautiful red dress to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy liền đỏ đẹp đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy liền đỏ đẹp đến bữa tiệc.",
+      "definition": "a piece of clothing for women or girls that covers the top of the body and hangs down over the legs",
+      "definitionVi": "trang phục của phụ nữ hoặc trẻ em gái che phần trên cơ thể và rủ xuống qua chân"
     },
     {
       "term": "family",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈfæməli/",
       "ipaUs": "/ˈfæməli/",
       "example": "My family lives in a small town.",
-      "exampleTranslation": "Gia đình tôi sống ở một thị trấn nhỏ."
+      "exampleVi": "Gia đình tôi sống ở một thị trấn nhỏ.",
+      "definition": "a group of people who are related to each other, especially parents and their children",
+      "definitionVi": "nhóm người có quan hệ họ hàng với nhau, đặc biệt là cha mẹ và con cái"
     },
     {
       "term": "father",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈfɑːðə(r)/",
       "ipaUs": "/ˈfɑːðər/",
       "example": "My father is tall.",
-      "exampleTranslation": "Bố tôi cao."
+      "exampleVi": "Bố tôi cao.",
+      "definition": "a male parent",
+      "definitionVi": "người làm cha, làm bố"
     },
     {
       "term": "flat",
@@ -281,7 +341,9 @@
       "ipaUk": "/flæt/",
       "ipaUs": "/flæt/",
       "example": "They live in a flat on the third floor.",
-      "exampleTranslation": "Họ sống trong một căn hộ ở tầng ba."
+      "exampleVi": "Họ sống trong một căn hộ ở tầng ba.",
+      "definition": "a set of rooms for living in, usually on one floor of a large building",
+      "definitionVi": "dãy phòng dùng để ở, thường nằm trên một tầng của tòa nhà lớn"
     },
     {
       "term": "floor",
@@ -290,7 +352,9 @@
       "ipaUk": "/flɔː(r)/",
       "ipaUs": "/flɔːr/",
       "example": "The cat is sleeping on the floor.",
-      "exampleTranslation": "Con mèo đang ngủ trên sàn nhà."
+      "exampleVi": "Con mèo đang ngủ trên sàn nhà.",
+      "definition": "the flat surface that you walk on inside a room",
+      "definitionVi": "bề mặt phẳng mà bạn bước đi bên trong một căn phòng"
     },
     {
       "term": "garden",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈɡɑːdn/",
       "ipaUs": "/ˈɡɑːrdn/",
       "example": "My grandmother loves working in her garden.",
-      "exampleTranslation": "Bà tôi thích làm việc trong khu vườn của bà."
+      "exampleVi": "Bà tôi thích làm việc trong khu vườn của bà.",
+      "definition": "an area of land next to a house, used for growing flowers, fruit, or vegetables",
+      "definitionVi": "khu đất cạnh nhà, dùng để trồng hoa, cây ăn trái hoặc rau củ"
     },
     {
       "term": "girlfriend",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈɡɜːlfrend/",
       "ipaUs": "/ˈɡɜːrlfrend/",
       "example": "She is my girlfriend.",
-      "exampleTranslation": "Cô ấy là bạn gái của tôi."
+      "exampleVi": "Cô ấy là bạn gái của tôi.",
+      "definition": "a woman or girl that someone is having a romantic relationship with",
+      "definitionVi": "người phụ nữ hoặc cô gái mà ai đó đang có quan hệ tình cảm"
     },
     {
       "term": "glass",
@@ -317,7 +385,9 @@
       "ipaUk": "/ɡlɑːs/",
       "ipaUs": "/ɡlæs/",
       "example": "The window is made of glass.",
-      "exampleTranslation": "Cửa sổ được làm bằng thuỷ tinh."
+      "exampleVi": "Cửa sổ được làm bằng thuỷ tinh.",
+      "definition": "a hard, clear material that is used for making windows and bottles",
+      "definitionVi": "chất liệu cứng, trong suốt dùng để làm cửa sổ và chai lọ"
     },
     {
       "term": "grandfather",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈɡrænfɑːðə(r)/",
       "ipaUs": "/ˈɡrænfɑːðər/",
       "example": "My grandfather tells wonderful stories.",
-      "exampleTranslation": "Ông tôi kể những câu chuyện tuyệt vời."
+      "exampleVi": "Ông tôi kể những câu chuyện tuyệt vời.",
+      "definition": "the father of your mother or father",
+      "definitionVi": "cha của mẹ hoặc cha bạn"
     },
     {
       "term": "grandmother",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈɡrænmʌðə(r)/",
       "ipaUs": "/ˈɡrænmʌðər/",
       "example": "My grandmother bakes delicious biscuits.",
-      "exampleTranslation": "Bà tôi nướng bánh quy rất ngon."
+      "exampleVi": "Bà tôi nướng bánh quy rất ngon.",
+      "definition": "the mother of your father or mother",
+      "definitionVi": "mẹ của cha hoặc mẹ bạn"
     },
     {
       "term": "grandparent",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈɡrænpeərənt/",
       "ipaUs": "/ˈɡrænperənt/",
       "example": "My grandparents live in the countryside.",
-      "exampleTranslation": "Ông bà tôi sống ở nông thôn."
+      "exampleVi": "Ông bà tôi sống ở nông thôn.",
+      "definition": "the mother or father of your mother or father",
+      "definitionVi": "mẹ hoặc cha của mẹ hoặc cha bạn"
     },
     {
       "term": "hat",
@@ -353,7 +429,9 @@
       "ipaUk": "/hæt/",
       "ipaUs": "/hæt/",
       "example": "She wore a red hat to the party.",
-      "exampleTranslation": "Cô ấy đội một chiếc mũ đỏ đến bữa tiệc."
+      "exampleVi": "Cô ấy đội một chiếc mũ đỏ đến bữa tiệc.",
+      "definition": "a piece of clothing you wear on your head",
+      "definitionVi": "một món đồ bạn đội trên đầu"
     },
     {
       "term": "home",
@@ -362,7 +440,9 @@
       "ipaUk": "/həʊm/",
       "ipaUs": "/hoʊm/",
       "example": "My home is near the school.",
-      "exampleTranslation": "Nhà tôi ở gần trường học."
+      "exampleVi": "Nhà tôi ở gần trường học.",
+      "definition": "the place where a person lives",
+      "definitionVi": "nơi một người sinh sống"
     },
     {
       "term": "house",
@@ -371,7 +451,9 @@
       "ipaUk": "/haʊs/",
       "ipaUs": "/haʊs/",
       "example": "They live in a big house.",
-      "exampleTranslation": "Họ sống trong một ngôi nhà lớn."
+      "exampleVi": "Họ sống trong một ngôi nhà lớn.",
+      "definition": "a building made for people to live in",
+      "definitionVi": "một tòa nhà được xây cho con người ở"
     },
     {
       "term": "husband",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈhʌzbənd/",
       "ipaUs": "/ˈhʌzbənd/",
       "example": "My husband and I have been married for ten years.",
-      "exampleTranslation": "Chồng tôi và tôi đã kết hôn được mười năm."
+      "exampleVi": "Chồng tôi và tôi đã kết hôn được mười năm.",
+      "definition": "the man that someone is married to",
+      "definitionVi": "người đàn ông mà một người đã kết hôn"
     },
     {
       "term": "jacket",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈdʒækɪt/",
       "ipaUs": "/ˈdʒækɪt/",
       "example": "He wore a warm jacket because it was cold outside.",
-      "exampleTranslation": "Anh ấy mặc một chiếc áo khoác ấm vì bên ngoài trời lạnh."
+      "exampleVi": "Anh ấy mặc một chiếc áo khoác ấm vì bên ngoài trời lạnh.",
+      "definition": "a short coat that has sleeves and opens at the front",
+      "definitionVi": "áo khoác ngắn có tay và mở ở phía trước"
     },
     {
       "term": "jeans",
@@ -398,7 +484,9 @@
       "ipaUk": "/dʒiːnz/",
       "ipaUs": "/dʒiːnz/",
       "example": "She wore blue jeans and a T-shirt.",
-      "exampleTranslation": "Cô ấy mặc quần jeans xanh và áo phông."
+      "exampleVi": "Cô ấy mặc quần jeans xanh và áo phông.",
+      "definition": "trousers made of strong cotton cloth called denim",
+      "definitionVi": "quần dài làm bằng vải bông dày gọi là vải denim"
     },
     {
       "term": "key",
@@ -407,7 +495,9 @@
       "ipaUk": "/kiː/",
       "ipaUs": "/kiː/",
       "example": "I use my key to open the door.",
-      "exampleTranslation": "Tôi dùng chìa khoá để mở cửa."
+      "exampleVi": "Tôi dùng chìa khoá để mở cửa.",
+      "definition": "a small piece of metal used for locking or opening doors",
+      "definitionVi": "mảnh kim loại nhỏ dùng để khóa hoặc mở cửa"
     },
     {
       "term": "kitchen",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˈkɪtʃɪn/",
       "ipaUs": "/ˈkɪtʃɪn/",
       "example": "She is cooking dinner in the kitchen.",
-      "exampleTranslation": "Cô ấy đang nấu bữa tối trong nhà bếp."
+      "exampleVi": "Cô ấy đang nấu bữa tối trong nhà bếp.",
+      "definition": "a room where food is prepared and cooked",
+      "definitionVi": "căn phòng nơi chuẩn bị và nấu nướng thức ăn"
     },
     {
       "term": "married",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈmærid/",
       "ipaUs": "/ˈmærid/",
       "example": "She is married to a doctor.",
-      "exampleTranslation": "Cô ấy đã kết hôn với một bác sĩ."
+      "exampleVi": "Cô ấy đã kết hôn với một bác sĩ.",
+      "definition": "having a husband or a wife",
+      "definitionVi": "có chồng hoặc vợ"
     },
     {
       "term": "mother",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈmʌðə(r)/",
       "ipaUs": "/ˈmʌðər/",
       "example": "My mother cooks delicious food.",
-      "exampleTranslation": "Mẹ tôi nấu đồ ăn ngon."
+      "exampleVi": "Mẹ tôi nấu đồ ăn ngon.",
+      "definition": "a female parent",
+      "definitionVi": "bậc cha mẹ là nữ giới"
     },
     {
       "term": "mum",
@@ -443,7 +539,9 @@
       "ipaUk": "/mʌm/",
       "ipaUs": "/mʌm/",
       "example": "My mum makes the best biscuits.",
-      "exampleTranslation": "Mẹ tôi làm bánh quy ngon nhất."
+      "exampleVi": "Mẹ tôi làm bánh quy ngon nhất.",
+      "definition": "an informal word for a female parent",
+      "definitionVi": "từ thân mật chỉ người mẹ"
     },
     {
       "term": "neighbour",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈneɪbə(r)/",
       "ipaUs": "/ˈneɪbər/",
       "example": "My neighbour is very friendly.",
-      "exampleTranslation": "Hàng xóm của tôi rất thân thiện."
+      "exampleVi": "Hàng xóm của tôi rất thân thiện.",
+      "definition": "someone who lives near you",
+      "definitionVi": "người sống gần bạn"
     },
     {
       "term": "paper",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈpeɪpə(r)/",
       "ipaUs": "/ˈpeɪpər/",
       "example": "I need a piece of paper.",
-      "exampleTranslation": "Tôi cần một mảnh giấy."
+      "exampleVi": "Tôi cần một mảnh giấy.",
+      "definition": "a thin, flat material made from wood used for writing on",
+      "definitionVi": "chất liệu mỏng, phẳng làm từ gỗ dùng để viết lên"
     },
     {
       "term": "parent",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈpeərənt/",
       "ipaUs": "/ˈperənt/",
       "example": "My parents are at home.",
-      "exampleTranslation": "Cha mẹ tôi đang ở nhà."
+      "exampleVi": "Cha mẹ tôi đang ở nhà.",
+      "definition": "a mother or father of a person",
+      "definitionVi": "mẹ hoặc cha của một người"
     },
     {
       "term": "room",
@@ -479,7 +583,9 @@
       "ipaUk": "/ruːm/",
       "ipaUs": "/ruːm/",
       "example": "My room is on the second floor.",
-      "exampleTranslation": "Phòng của tôi ở tầng hai."
+      "exampleVi": "Phòng của tôi ở tầng hai.",
+      "definition": "a part of the inside of a building that is divided by walls",
+      "definitionVi": "một phần bên trong tòa nhà được ngăn cách bởi các bức tường"
     },
     {
       "term": "routine",
@@ -488,7 +594,9 @@
       "ipaUk": "/ruːˈtiːn/",
       "ipaUs": "/ruːˈtiːn/",
       "example": "My morning routine includes exercise.",
-      "exampleTranslation": "Thói quen buổi sáng của tôi bao gồm tập thể dục."
+      "exampleVi": "Thói quen buổi sáng của tôi bao gồm tập thể dục.",
+      "definition": "the usual series of things that you do regularly",
+      "definitionVi": "chuỗi công việc quen thuộc mà bạn làm thường xuyên"
     },
     {
       "term": "shirt",
@@ -497,7 +605,9 @@
       "ipaUk": "/ʃɜːt/",
       "ipaUs": "/ʃɜːrt/",
       "example": "He wore a white shirt to the interview.",
-      "exampleTranslation": "Anh ấy mặc một chiếc áo sơ mi trắng đến buổi phỏng vấn."
+      "exampleVi": "Anh ấy mặc một chiếc áo sơ mi trắng đến buổi phỏng vấn.",
+      "definition": "a piece of clothing for the upper body with buttons and sleeves",
+      "definitionVi": "món đồ mặc cho thân trên có cúc và tay áo"
     },
     {
       "term": "shoe",
@@ -506,7 +616,9 @@
       "ipaUk": "/ʃuː/",
       "ipaUs": "/ʃuː/",
       "example": "I need to buy a new pair of shoes.",
-      "exampleTranslation": "Tôi cần mua một đôi giày mới."
+      "exampleVi": "Tôi cần mua một đôi giày mới.",
+      "definition": "one of a pair of coverings for your foot, usually made of leather",
+      "definitionVi": "một chiếc trong đôi đồ bọc chân, thường làm bằng da"
     },
     {
       "term": "shop",
@@ -515,7 +627,9 @@
       "ipaUk": "/ʃɒp/",
       "ipaUs": "/ʃɑːp/",
       "example": "I went to the shop to buy some milk.",
-      "exampleTranslation": "Tôi đến cửa hàng để mua ít sữa."
+      "exampleVi": "Tôi đến cửa hàng để mua ít sữa.",
+      "definition": "a place where you can buy goods or services",
+      "definitionVi": "nơi bạn có thể mua hàng hóa hoặc dịch vụ"
     },
     {
       "term": "shopping",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈʃɒpɪŋ/",
       "ipaUs": "/ˈʃɑːpɪŋ/",
       "example": "I do my shopping at the supermarket every Saturday.",
-      "exampleTranslation": "Tôi đi mua sắm ở siêu thị mỗi thứ Bảy."
+      "exampleVi": "Tôi đi mua sắm ở siêu thị mỗi thứ Bảy.",
+      "definition": "the activity of buying things from stores",
+      "definitionVi": "hoạt động mua sắm các thứ từ cửa hàng"
     },
     {
       "term": "shower",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈʃaʊə(r)/",
       "ipaUs": "/ˈʃaʊər/",
       "example": "I take a shower every morning.",
-      "exampleTranslation": "Tôi tắm vòi sen mỗi sáng."
+      "exampleVi": "Tôi tắm vòi sen mỗi sáng.",
+      "definition": "a device that sprays water down on you to wash your body",
+      "definitionVi": "thiết bị phun nước xuống người để tắm rửa cơ thể"
     },
     {
       "term": "sister",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈsɪstə(r)/",
       "ipaUs": "/ˈsɪstər/",
       "example": "My sister is younger than me.",
-      "exampleTranslation": "Em gái tôi nhỏ tuổi hơn tôi."
+      "exampleVi": "Em gái tôi nhỏ tuổi hơn tôi.",
+      "definition": "a girl or woman who has the same parents as you",
+      "definitionVi": "bé gái hoặc người phụ nữ có cùng cha mẹ với bạn"
     },
     {
       "term": "skirt",
@@ -551,7 +671,9 @@
       "ipaUk": "/skɜːt/",
       "ipaUs": "/skɜːrt/",
       "example": "She wore a long skirt to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy dài đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy dài đến bữa tiệc.",
+      "definition": "a piece of clothing that hangs from the waist down",
+      "definitionVi": "món trang phục rủ xuống từ thắt lưng"
     },
     {
       "term": "sleep",
@@ -560,7 +682,9 @@
       "ipaUk": "/sliːp/",
       "ipaUs": "/sliːp/",
       "example": "I sleep eight hours every night.",
-      "exampleTranslation": "Tôi ngủ tám tiếng mỗi đêm."
+      "exampleVi": "Tôi ngủ tám tiếng mỗi đêm.",
+      "definition": "to rest with your eyes closed and your mind not active",
+      "definitionVi": "nghỉ ngơi với mắt nhắm và tâm trí không hoạt động"
     },
     {
       "term": "son",
@@ -569,7 +693,9 @@
       "ipaUk": "/sʌn/",
       "ipaUs": "/sʌn/",
       "example": "My son is five years old.",
-      "exampleTranslation": "Con trai tôi năm tuổi."
+      "exampleVi": "Con trai tôi năm tuổi.",
+      "definition": "a male child in relation to his parents",
+      "definitionVi": "con trai trong mối quan hệ với cha mẹ"
     },
     {
       "term": "sweater",
@@ -578,7 +704,9 @@
       "ipaUk": "/ˈswetə(r)/",
       "ipaUs": "/ˈswetər/",
       "example": "She wore a warm sweater in winter.",
-      "exampleTranslation": "Cô ấy mặc một chiếc áo len ấm vào mùa đông."
+      "exampleVi": "Cô ấy mặc một chiếc áo len ấm vào mùa đông.",
+      "definition": "a warm piece of clothing with long sleeves, made of wool",
+      "definitionVi": "áo ấm dài tay, làm bằng len"
     },
     {
       "term": "t-shirt",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈtiː ʃɜːt/",
       "ipaUs": "/ˈtiː ʃɜːrt/",
       "example": "He bought a new T-shirt yesterday.",
-      "exampleTranslation": "Anh ấy đã mua một chiếc áo thun mới hôm qua."
+      "exampleVi": "Anh ấy đã mua một chiếc áo thun mới hôm qua.",
+      "definition": "a simple cotton shirt with short sleeves and no collar",
+      "definitionVi": "áo bằng vải bông đơn giản, ngắn tay và không có cổ"
     },
     {
       "term": "table",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˈteɪbl/",
       "ipaUs": "/ˈteɪbl/",
       "example": "There is a book on the table.",
-      "exampleTranslation": "Có một quyển sách trên bàn."
+      "exampleVi": "Có một quyển sách trên bàn.",
+      "definition": "a piece of furniture with a flat top and legs",
+      "definitionVi": "đồ nội thất có mặt phẳng và các chân"
     },
     {
       "term": "toilet",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈtɔɪlət/",
       "ipaUs": "/ˈtɔɪlət/",
       "example": "Where is the toilet?",
-      "exampleTranslation": "Nhà vệ sinh ở đâu?"
+      "exampleVi": "Nhà vệ sinh ở đâu?",
+      "definition": "a room with a bowl connected to water pipes for passing waste",
+      "definitionVi": "căn phòng có bồn nối với ống nước để thải chất thải"
     },
     {
       "term": "trousers",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈtraʊzəz/",
       "ipaUs": "/ˈtraʊzərz/",
       "example": "He wore a blue shirt and black trousers.",
-      "exampleTranslation": "Anh ấy mặc áo sơ mi xanh và quần dài đen."
+      "exampleVi": "Anh ấy mặc áo sơ mi xanh và quần dài đen.",
+      "definition": "a piece of clothing that covers the body from waist to ankles",
+      "definitionVi": "món trang phục che cơ thể từ eo đến mắt cá chân"
     },
     {
       "term": "umbrella",
@@ -623,7 +759,9 @@
       "ipaUk": "/ʌmˈbrelə/",
       "ipaUs": "/ʌmˈbrelə/",
       "example": "Take an umbrella; it's raining.",
-      "exampleTranslation": "Mang ô đi, trời đang mưa."
+      "exampleVi": "Mang ô đi, trời đang mưa.",
+      "definition": "a folding cover on a stick used to protect you from rain",
+      "definitionVi": "vật che có thể gập trên một cán, dùng để bảo vệ bạn khỏi mưa"
     },
     {
       "term": "uncle",
@@ -632,7 +770,9 @@
       "ipaUk": "/ˈʌŋkl/",
       "ipaUs": "/ˈʌŋkl/",
       "example": "My uncle lives in London.",
-      "exampleTranslation": "Chú tôi sống ở Luân Đôn."
+      "exampleVi": "Chú tôi sống ở Luân Đôn.",
+      "definition": "the brother of your mother or father",
+      "definitionVi": "anh trai hoặc em trai của mẹ hoặc cha bạn"
     },
     {
       "term": "upstairs",
@@ -641,7 +781,9 @@
       "ipaUk": "/ˌʌpˈsteəz/",
       "ipaUs": "/ˌʌpˈsterz/",
       "example": "The bedroom is upstairs.",
-      "exampleTranslation": "Phòng ngủ ở trên gác."
+      "exampleVi": "Phòng ngủ ở trên gác.",
+      "definition": "to or on a higher floor of a building",
+      "definitionVi": "đến hoặc ở tầng cao hơn của một tòa nhà"
     },
     {
       "term": "wake",
@@ -650,7 +792,9 @@
       "ipaUk": "/weɪk/",
       "ipaUs": "/weɪk/",
       "example": "I usually wake at 7 a.m. every day.",
-      "exampleTranslation": "Tôi thường thức dậy lúc 7 giờ sáng mỗi ngày."
+      "exampleVi": "Tôi thường thức dậy lúc 7 giờ sáng mỗi ngày.",
+      "definition": "to stop sleeping",
+      "definitionVi": "ngừng ngủ"
     },
     {
       "term": "wall",
@@ -659,7 +803,9 @@
       "ipaUk": "/wɔːl/",
       "ipaUs": "/wɔːl/",
       "example": "The wall around the city is very old.",
-      "exampleTranslation": "Bức tường quanh thành phố rất cũ."
+      "exampleVi": "Bức tường quanh thành phố rất cũ.",
+      "definition": "a high, vertical structure of brick or stone dividing an area",
+      "definitionVi": "công trình thẳng đứng, cao bằng gạch hoặc đá ngăn cách một khu vực"
     },
     {
       "term": "wash",
@@ -668,7 +814,9 @@
       "ipaUk": "/wɒʃ/",
       "ipaUs": "/wɑːʃ/",
       "example": "I wash my hands before eating.",
-      "exampleTranslation": "Tôi rửa tay trước khi ăn."
+      "exampleVi": "Tôi rửa tay trước khi ăn.",
+      "definition": "to clean something using water and soap",
+      "definitionVi": "làm sạch thứ gì đó bằng nước và xà phòng"
     },
     {
       "term": "wear",
@@ -677,7 +825,9 @@
       "ipaUk": "/weə(r)/",
       "ipaUs": "/wer/",
       "example": "I wear a coat when it is cold.",
-      "exampleTranslation": "Tôi mặc áo khoác khi trời lạnh."
+      "exampleVi": "Tôi mặc áo khoác khi trời lạnh.",
+      "definition": "to have clothing, jewellery, or shoes on your body",
+      "definitionVi": "khoác hoặc mang quần áo, trang sức, hay giày dép trên người"
     },
     {
       "term": "wife",
@@ -686,7 +836,9 @@
       "ipaUk": "/waɪf/",
       "ipaUs": "/waɪf/",
       "example": "My wife and I have been married for ten years.",
-      "exampleTranslation": "Vợ tôi và tôi đã kết hôn được mười năm."
+      "exampleVi": "Vợ tôi và tôi đã kết hôn được mười năm.",
+      "definition": "the woman that a person is married to",
+      "definitionVi": "người phụ nữ mà một người kết hôn cùng"
     },
     {
       "term": "window",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈwɪndəʊ/",
       "ipaUs": "/ˈwɪndoʊ/",
       "example": "Please open the window; it's hot in here.",
-      "exampleTranslation": "Làm ơn mở cửa sổ; trong này nóng quá."
+      "exampleVi": "Làm ơn mở cửa sổ; trong này nóng quá.",
+      "definition": "an opening in a wall or vehicle that has glass to let in light and air",
+      "definitionVi": "ô trống trên tường hoặc xe có kính để đón ánh sáng và không khí"
     }
   ]
 }

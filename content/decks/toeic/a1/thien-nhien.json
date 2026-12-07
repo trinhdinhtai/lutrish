@@ -11,7 +11,9 @@
       "ipaUk": "/eə(r)/",
       "ipaUs": "/er/",
       "example": "We need fresh air.",
-      "exampleTranslation": "Chúng ta cần không khí trong lành."
+      "exampleVi": "Chúng ta cần không khí trong lành.",
+      "definition": "the mixture of gases that surrounds the Earth and that we breathe",
+      "definitionVi": "hỗn hợp các chất khí bao quanh Trái Đất mà chúng ta hít thở"
     },
     {
       "term": "animal",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈænɪml/",
       "ipaUs": "/ˈænɪml/",
       "example": "The zoo has many different animals.",
-      "exampleTranslation": "Sở thú có nhiều loài động vật khác nhau."
+      "exampleVi": "Sở thú có nhiều loài động vật khác nhau.",
+      "definition": "a living creature that is not a plant or human and can move on its own",
+      "definitionVi": "sinh vật sống không phải thực vật hay con người và có thể tự di chuyển"
     },
     {
       "term": "autumn",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈɔːtəm/",
       "ipaUs": "/ˈɔːtəm/",
       "example": "The leaves turn red and gold in autumn.",
-      "exampleTranslation": "Lá cây chuyển sang màu đỏ và vàng vào mùa thu."
+      "exampleVi": "Lá cây chuyển sang màu đỏ và vàng vào mùa thu.",
+      "definition": "the season between summer and winter when leaves fall from trees",
+      "definitionVi": "mùa nằm giữa mùa hè và mùa đông khi lá rụng khỏi cây"
     },
     {
       "term": "bird",
@@ -38,7 +44,9 @@
       "ipaUk": "/bɜːd/",
       "ipaUs": "/bɜːrd/",
       "example": "A bird can fly in the sky.",
-      "exampleTranslation": "Một con chim có thể bay trên bầu trời."
+      "exampleVi": "Một con chim có thể bay trên bầu trời.",
+      "definition": "a creature with feathers and wings that can usually fly and lays eggs",
+      "definitionVi": "sinh vật có lông vũ và cánh thường có thể bay và đẻ trứng"
     },
     {
       "term": "cat",
@@ -47,7 +55,9 @@
       "ipaUk": "/kæt/",
       "ipaUs": "/kæt/",
       "example": "The cat is sleeping on the sofa.",
-      "exampleTranslation": "Con mèo đang ngủ trên ghế sofa."
+      "exampleVi": "Con mèo đang ngủ trên ghế sofa.",
+      "definition": "a small domestic animal with soft fur, four legs, and a tail, often kept as a pet",
+      "definitionVi": "con vật nuôi nhỏ có lông mềm, bốn chân và đuôi, thường được nuôi làm cảnh"
     },
     {
       "term": "cold",
@@ -56,7 +66,9 @@
       "ipaUk": "/kəʊld/",
       "ipaUs": "/koʊld/",
       "example": "The water is very cold.",
-      "exampleTranslation": "Nước rất lạnh."
+      "exampleVi": "Nước rất lạnh.",
+      "definition": "having a low temperature, not warm or hot",
+      "definitionVi": "có nhiệt độ thấp, không ấm hay nóng"
     },
     {
       "term": "cool",
@@ -65,7 +77,9 @@
       "ipaUk": "/kuːl/",
       "ipaUs": "/kuːl/",
       "example": "The water in the pool is cool.",
-      "exampleTranslation": "Nước trong hồ bơi mát mẻ."
+      "exampleVi": "Nước trong hồ bơi mát mẻ.",
+      "definition": "slightly cold in a pleasant way",
+      "definitionVi": "hơi lạnh một cách dễ chịu"
     },
     {
       "term": "cow",
@@ -74,7 +88,9 @@
       "ipaUk": "/kaʊ/",
       "ipaUs": "/kaʊ/",
       "example": "The cow is eating grass.",
-      "exampleTranslation": "Con bò cái đang ăn cỏ."
+      "exampleVi": "Con bò cái đang ăn cỏ.",
+      "definition": "a large female farm animal kept for its milk or meat",
+      "definitionVi": "động vật nuôi lớn giống cái ở nông trại được nuôi để lấy sữa hoặc thịt"
     },
     {
       "term": "dog",
@@ -83,7 +99,9 @@
       "ipaUk": "/dɒɡ/",
       "ipaUs": "/dɔːɡ/",
       "example": "I have a small dog.",
-      "exampleTranslation": "Tôi có một con chó nhỏ."
+      "exampleVi": "Tôi có một con chó nhỏ.",
+      "definition": "a common animal with four legs and fur, often kept as a pet or used for guarding",
+      "definitionVi": "động vật phổ biến có bốn chân và lông, thường được nuôi làm cảnh hoặc giữ nhà"
     },
     {
       "term": "elephant",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈelɪfənt/",
       "ipaUs": "/ˈelɪfənt/",
       "example": "The elephant is a very big animal.",
-      "exampleTranslation": "Con voi là một loài động vật rất lớn."
+      "exampleVi": "Con voi là một loài động vật rất lớn.",
+      "definition": "a very large grey animal with a long nose called a trunk and two large ears",
+      "definitionVi": "động vật màu xám rất lớn có chiếc mũi dài gọi là vòi và hai tai to"
     },
     {
       "term": "fire",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈfaɪə(r)/",
       "ipaUs": "/ˈfaɪər/",
       "example": "Most animals are afraid of fire.",
-      "exampleTranslation": "Hầu hết các loài động vật đều sợ lửa."
+      "exampleVi": "Hầu hết các loài động vật đều sợ lửa.",
+      "definition": "the hot bright light and heat produced when something burns",
+      "definitionVi": "nguồn sáng rực và hơi nóng tỏa ra khi vật gì đó bị đốt cháy"
     },
     {
       "term": "flower",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈflaʊə(r)/",
       "ipaUs": "/ˈflaʊər/",
       "example": "She gave me a beautiful flower.",
-      "exampleTranslation": "Cô ấy đã tặng tôi một bông hoa đẹp."
+      "exampleVi": "Cô ấy đã tặng tôi một bông hoa đẹp.",
+      "definition": "the brightly coloured part of a plant that produces seeds",
+      "definitionVi": "bộ phận có màu sắc rực rỡ của cây giúp tạo ra hạt giống"
     },
     {
       "term": "horse",
@@ -119,7 +143,9 @@
       "ipaUk": "/hɔːs/",
       "ipaUs": "/hɔːrs/",
       "example": "The horse runs fast.",
-      "exampleTranslation": "Con ngựa chạy nhanh."
+      "exampleVi": "Con ngựa chạy nhanh.",
+      "definition": "a large four-legged animal that people ride on or use for pulling heavy things",
+      "definitionVi": "động vật bốn chân to lớn mà con người cưỡi lên hoặc dùng để kéo vật nặng"
     },
     {
       "term": "hot",
@@ -128,7 +154,9 @@
       "ipaUk": "/hɒt/",
       "ipaUs": "/hɑːt/",
       "example": "The soup is very hot.",
-      "exampleTranslation": "Món súp rất nóng."
+      "exampleVi": "Món súp rất nóng.",
+      "definition": "having a high temperature",
+      "definitionVi": "có nhiệt độ cao"
     },
     {
       "term": "ice",
@@ -137,7 +165,9 @@
       "ipaUk": "/aɪs/",
       "ipaUs": "/aɪs/",
       "example": "I put some ice in my drink to keep it cold.",
-      "exampleTranslation": "Tôi cho một ít đá vào đồ uống để giữ lạnh."
+      "exampleVi": "Tôi cho một ít đá vào đồ uống để giữ lạnh.",
+      "definition": "water that has become solid because it is very cold",
+      "definitionVi": "nước đã đông cứng lại vì rất lạnh"
     },
     {
       "term": "island",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈaɪlənd/",
       "ipaUs": "/ˈaɪlənd/",
       "example": "We spent our holiday on a beautiful island.",
-      "exampleTranslation": "Chúng tôi đã đi nghỉ ở một hòn đảo xinh đẹp."
+      "exampleVi": "Chúng tôi đã đi nghỉ ở một hòn đảo xinh đẹp.",
+      "definition": "a piece of land surrounded by water",
+      "definitionVi": "một vùng đất được bao quanh bởi nước"
     },
     {
       "term": "land",
@@ -155,7 +187,9 @@
       "ipaUk": "/lænd/",
       "ipaUs": "/lænd/",
       "example": "After two weeks at sea, we saw land.",
-      "exampleTranslation": "Sau hai tuần lênh đênh trên biển, chúng tôi đã nhìn thấy đất liền."
+      "exampleVi": "Sau hai tuần lênh đênh trên biển, chúng tôi đã nhìn thấy đất liền.",
+      "definition": "the surface of the Earth that is not covered by water",
+      "definitionVi": "bề mặt Trái Đất không bị nước bao phủ"
     },
     {
       "term": "light",
@@ -164,7 +198,9 @@
       "ipaUk": "/laɪt/",
       "ipaUs": "/laɪt/",
       "example": "The sun gives us light.",
-      "exampleTranslation": "Mặt trời cho chúng ta ánh sáng."
+      "exampleVi": "Mặt trời cho chúng ta ánh sáng.",
+      "definition": "the energy from the sun or a lamp that allows things to be seen",
+      "definitionVi": "năng lượng từ mặt trời hoặc đèn cho phép nhìn thấy mọi vật"
     },
     {
       "term": "lion",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈlaɪən/",
       "ipaUs": "/ˈlaɪən/",
       "example": "The lion is the king of the jungle.",
-      "exampleTranslation": "Sư tử là chúa tể rừng xanh."
+      "exampleVi": "Sư tử là chúa tể rừng xanh.",
+      "definition": "a large wild animal of the cat family that lives in Africa and parts of Asia",
+      "definitionVi": "động vật hoang dã lớn thuộc họ mèo sống ở châu Phi và một số nơi ở châu Á"
     },
     {
       "term": "mountain",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈmaʊntən/",
       "ipaUs": "/ˈmaʊntn/",
       "example": "We went hiking in the mountains.",
-      "exampleTranslation": "Chúng tôi đã đi bộ đường dài trên núi."
+      "exampleVi": "Chúng tôi đã đi bộ đường dài trên núi.",
+      "definition": "a very high and steep piece of land that rises far above the area around it",
+      "definitionVi": "vùng đất rất cao và dốc nhô lên cao hẳn so với khu vực xung quanh"
     },
     {
       "term": "mouse",
@@ -191,7 +231,9 @@
       "ipaUk": "/maʊs/",
       "ipaUs": "/maʊs/",
       "example": "A mouse ran across the kitchen floor.",
-      "exampleTranslation": "Một con chuột chạy qua sàn bếp."
+      "exampleVi": "Một con chuột chạy qua sàn bếp.",
+      "definition": "a small furry animal with a long thin tail and pointed nose",
+      "definitionVi": "động vật nhỏ có lông tơ với chiếc đuôi dài nhỏ và chiếc mũi nhọn"
     },
     {
       "term": "natural",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈnætʃrəl/",
       "ipaUs": "/ˈnætʃrəl/",
       "example": "The country is rich in natural resources.",
-      "exampleTranslation": "Đất nước này giàu tài nguyên thiên nhiên."
+      "exampleVi": "Đất nước này giàu tài nguyên thiên nhiên.",
+      "definition": "existing in nature and not made or caused by people",
+      "definitionVi": "tồn tại trong tự nhiên và không do con người tạo ra hay gây ra"
     },
     {
       "term": "pig",
@@ -209,7 +253,9 @@
       "ipaUk": "/pɪɡ/",
       "ipaUs": "/pɪɡ/",
       "example": "The pig is eating from a trough.",
-      "exampleTranslation": "Con lợn đang ăn trong máng."
+      "exampleVi": "Con lợn đang ăn trong máng.",
+      "definition": "a farm animal with short legs, a fat body, and a flat snout",
+      "definitionVi": "động vật nuôi ở trang trại có chân ngắn, thân béo và mõm phẳng"
     },
     {
       "term": "plant",
@@ -218,7 +264,9 @@
       "ipaUk": "/plɑːnt/",
       "ipaUs": "/plænt/",
       "example": "I water the plants in my garden every day.",
-      "exampleTranslation": "Tôi tưới cây trong vườn mỗi ngày."
+      "exampleVi": "Tôi tưới cây trong vườn mỗi ngày.",
+      "definition": "a living thing that grows in the ground and has leaves and roots",
+      "definitionVi": "sinh vật sống phát triển trong đất, có lá và rễ"
     },
     {
       "term": "rain",
@@ -227,7 +275,9 @@
       "ipaUk": "/reɪn/",
       "ipaUs": "/reɪn/",
       "example": "The rain stopped after an hour.",
-      "exampleTranslation": "Mưa tạnh sau một giờ."
+      "exampleVi": "Mưa tạnh sau một giờ.",
+      "definition": "water that falls in drops from clouds in the sky",
+      "definitionVi": "nước rơi thành từng giọt từ các đám mây trên bầu trời"
     },
     {
       "term": "river",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈrɪvə(r)/",
       "ipaUs": "/ˈrɪvər/",
       "example": "The river flows through the city.",
-      "exampleTranslation": "Con sông chảy qua thành phố."
+      "exampleVi": "Con sông chảy qua thành phố.",
+      "definition": "a wide natural flow of water that moves across land into an ocean or lake",
+      "definitionVi": "dòng nước tự nhiên rộng lớn chảy qua đất liền ra đại dương hoặc hồ"
     },
     {
       "term": "sea",
@@ -245,7 +297,9 @@
       "ipaUk": "/siː/",
       "ipaUs": "/siː/",
       "example": "We swam in the sea during our holiday.",
-      "exampleTranslation": "Chúng tôi đã bơi ở biển trong kỳ nghỉ."
+      "exampleVi": "Chúng tôi đã bơi ở biển trong kỳ nghỉ.",
+      "definition": "the large area of salty water that covers much of the Earth",
+      "definitionVi": "vùng nước mặn rộng lớn bao phủ phần lớn Trái Đất"
     },
     {
       "term": "sheep",
@@ -254,7 +308,9 @@
       "ipaUk": "/ʃiːp/",
       "ipaUs": "/ʃiːp/",
       "example": "The farmer has a flock of sheep.",
-      "exampleTranslation": "Người nông dân có một đàn cừu."
+      "exampleVi": "Người nông dân có một đàn cừu.",
+      "definition": "a farm animal with thick wool on its body that is kept for meat or wool",
+      "definitionVi": "động vật nuôi có lớp lông dày trên mình, được nuôi để lấy thịt hoặc lấy lông"
     },
     {
       "term": "snake",
@@ -263,7 +319,9 @@
       "ipaUk": "/sneɪk/",
       "ipaUs": "/sneɪk/",
       "example": "A snake is in the garden.",
-      "exampleTranslation": "Có một con rắn trong vườn."
+      "exampleVi": "Có một con rắn trong vườn.",
+      "definition": "a long thin reptile without legs that slides along the ground",
+      "definitionVi": "loài bò sát dài và mỏng không có chân, trườn trên mặt đất"
     },
     {
       "term": "snow",
@@ -272,7 +330,9 @@
       "ipaUk": "/snəʊ/",
       "ipaUs": "/snoʊ/",
       "example": "Snow is falling outside.",
-      "exampleTranslation": "Tuyết đang rơi bên ngoài."
+      "exampleVi": "Tuyết đang rơi bên ngoài.",
+      "definition": "soft white pieces of frozen water that fall from the sky when it is very cold",
+      "definitionVi": "những hạt nước đóng băng mềm màu trắng rơi từ bầu trời khi trời rất lạnh"
     },
     {
       "term": "spring",
@@ -281,7 +341,9 @@
       "ipaUk": "/sprɪŋ/",
       "ipaUs": "/sprɪŋ/",
       "example": "Flowers bloom in spring.",
-      "exampleTranslation": "Hoa nở vào mùa xuân."
+      "exampleVi": "Hoa nở vào mùa xuân.",
+      "definition": "the season between winter and summer when plants begin to grow",
+      "definitionVi": "mùa nằm giữa mùa đông và mùa hè khi cây cối bắt đầu đâm chồi phát triển"
     },
     {
       "term": "summer",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈsʌmə(r)/",
       "ipaUs": "/ˈsʌmər/",
       "example": "We go to the beach every summer.",
-      "exampleTranslation": "Chúng tôi đi biển mỗi mùa hè."
+      "exampleVi": "Chúng tôi đi biển mỗi mùa hè.",
+      "definition": "the warmest season of the year, between spring and autumn",
+      "definitionVi": "mùa ấm nhất trong năm, nằm giữa mùa xuân và mùa thu"
     },
     {
       "term": "sun",
@@ -299,7 +363,9 @@
       "ipaUk": "/sʌn/",
       "ipaUs": "/sʌn/",
       "example": "The sun is shining today.",
-      "exampleTranslation": "Hôm nay mặt trời chiếu sáng."
+      "exampleVi": "Hôm nay mặt trời chiếu sáng.",
+      "definition": "the star that provides light and heat to the earth",
+      "definitionVi": "ngôi sao cung cấp ánh sáng và nhiệt cho trái đất"
     },
     {
       "term": "tree",
@@ -308,7 +374,9 @@
       "ipaUk": "/triː/",
       "ipaUs": "/triː/",
       "example": "There is a big tree in the garden.",
-      "exampleTranslation": "Có một cái cây to trong vườn."
+      "exampleVi": "Có một cái cây to trong vườn.",
+      "definition": "a tall plant with a hard wooden trunk and branches",
+      "definitionVi": "một loài thực vật cao có thân gỗ cứng và các cành cây"
     },
     {
       "term": "warm",
@@ -317,7 +385,9 @@
       "ipaUk": "/wɔːm/",
       "ipaUs": "/wɔːrm/",
       "example": "The sun feels warm on my skin.",
-      "exampleTranslation": "Ánh nắng mặt trời cảm thấy ấm áp trên da tôi."
+      "exampleVi": "Ánh nắng mặt trời cảm thấy ấm áp trên da tôi.",
+      "definition": "having a pleasant temperature that is fairly hot but not uncomfortable",
+      "definitionVi": "có nhiệt độ dễ chịu, khá nóng nhưng không gây khó chịu"
     },
     {
       "term": "water",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈwɔːtə(r)/",
       "ipaUs": "/ˈwɔːtər/",
       "example": "I drink water every day.",
-      "exampleTranslation": "Tôi uống nước mỗi ngày."
+      "exampleVi": "Tôi uống nước mỗi ngày.",
+      "definition": "a clear liquid without color or taste that people and animals drink",
+      "definitionVi": "chất lỏng trong suốt không màu không vị mà con người và động vật uống"
     },
     {
       "term": "weather",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈweðə(r)/",
       "ipaUs": "/ˈweðər/",
       "example": "The weather is sunny today.",
-      "exampleTranslation": "Thời tiết hôm nay nắng đẹp."
+      "exampleVi": "Thời tiết hôm nay nắng đẹp.",
+      "definition": "the conditions outside at a particular time, such as temperature, rain, or wind",
+      "definitionVi": "tình trạng ngoài trời vào một thời điểm cụ thể, chẳng hạn như nhiệt độ, mưa hoặc gió"
     },
     {
       "term": "winter",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈwɪntə(r)/",
       "ipaUs": "/ˈwɪntər/",
       "example": "It often snows in winter.",
-      "exampleTranslation": "Trời thường có tuyết vào mùa đông."
+      "exampleVi": "Trời thường có tuyết vào mùa đông.",
+      "definition": "the coldest season of the year, between autumn and spring",
+      "definitionVi": "mùa lạnh nhất trong năm, nằm giữa mùa thu và mùa xuân"
     }
   ]
 }

@@ -11,7 +11,9 @@
       "ipaUk": "/ˈænəlaɪz/",
       "ipaUs": "/ˈænəlaɪz/",
       "example": "We need to analyse the data before making a decision.",
-      "exampleTranslation": "Chúng ta cần phân tích dữ liệu trước khi đưa ra quyết định."
+      "exampleVi": "Chúng ta cần phân tích dữ liệu trước khi đưa ra quyết định.",
+      "definition": "to study or examine something in detail in order to understand it better",
+      "definitionVi": "nghiên cứu hoặc xem xét kỹ lưỡng điều gì đó để hiểu rõ hơn về nó"
     },
     {
       "term": "function",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈfʌŋkʃn/",
       "ipaUs": "/ˈfʌŋkʃn/",
       "example": "The main function of the heart is to pump blood.",
-      "exampleTranslation": "Chức năng chính của tim là bơm máu."
+      "exampleVi": "Chức năng chính của tim là bơm máu.",
+      "definition": "the special purpose or work that a person, thing, or body part is intended to do",
+      "definitionVi": "mục đích hoặc công việc đặc biệt mà một người, đồ vật hoặc bộ phận cơ thể cần thực hiện"
     },
     {
       "term": "theory",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈθɪəri/",
       "ipaUs": "/ˈθiːəri/",
       "example": "Einstein's theory of relativity changed physics.",
-      "exampleTranslation": "Lý thuyết tương đối của Einstein đã thay đổi vật lý."
+      "exampleVi": "Lý thuyết tương đối của Einstein đã thay đổi vật lý.",
+      "definition": "an idea or set of ideas that tries to explain how something works or why something happens",
+      "definitionVi": "ý tưởng hoặc tập hợp các ý tưởng nhằm giải thích cách hoạt động hoặc lý do xảy ra của một điều gì đó"
     },
     {
       "term": "technical",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈteknɪkl/",
       "ipaUs": "/ˈteknɪkl/",
       "example": "The flight was delayed because of a technical problem.",
-      "exampleTranslation": "Chuyến bay bị hoãn vì một sự cố kỹ thuật."
+      "exampleVi": "Chuyến bay bị hoãn vì một sự cố kỹ thuật.",
+      "definition": "connected with machines, tools, or special practical knowledge",
+      "definitionVi": "liên quan đến máy móc, công cụ hoặc kiến thức thực hành chuyên môn"
     },
     {
       "term": "statistic",
@@ -47,7 +55,9 @@
       "ipaUk": "/stəˈtɪstɪk/",
       "ipaUs": "/stəˈtɪstɪk/",
       "example": "The most worrying statistic is that one in five children lives in poverty.",
-      "exampleTranslation": "Con số thống kê đáng lo ngại nhất là cứ năm trẻ em thì có một em sống trong nghèo đói."
+      "exampleVi": "Con số thống kê đáng lo ngại nhất là cứ năm trẻ em thì có một em sống trong nghèo đói.",
+      "definition": "a number that shows information about something that has been collected and counted",
+      "definitionVi": "con số hiển thị thông tin về điều gì đó đã được thu thập và thống kê"
     },
     {
       "term": "file",
@@ -56,7 +66,9 @@
       "ipaUk": "/faɪl/",
       "ipaUs": "/faɪl/",
       "example": "Please save the document in a new file.",
-      "exampleTranslation": "Vui lòng lưu tài liệu vào một tập tin mới."
+      "exampleVi": "Vui lòng lưu tài liệu vào một tập tin mới.",
+      "definition": "a collection of information stored together on a computer under a specific name",
+      "definitionVi": "tập hợp thông tin được lưu trữ cùng nhau trên máy tính dưới một tên cụ thể"
     },
     {
       "term": "analysis",
@@ -65,7 +77,9 @@
       "ipaUk": "/əˈnæləsɪs/",
       "ipaUs": "/əˈnæləsɪs/",
       "example": "The analysis of the sample showed high levels of pollution.",
-      "exampleTranslation": "Phân tích mẫu cho thấy mức độ ô nhiễm cao."
+      "exampleVi": "Phân tích mẫu cho thấy mức độ ô nhiễm cao.",
+      "definition": "the careful study of something in detail to understand it better",
+      "definitionVi": "việc nghiên cứu cẩn thận và chi tiết một điều gì đó để hiểu rõ hơn"
     },
     {
       "term": "battery",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈbætri/",
       "ipaUs": "/ˈbætəri/",
       "example": "The remote control needs a new battery.",
-      "exampleTranslation": "Điều khiển từ xa cần một cục pin mới."
+      "exampleVi": "Điều khiển từ xa cần một cục pin mới.",
+      "definition": "a small device that stores electrical power and gives energy to machines or tools",
+      "definitionVi": "thiết bị nhỏ tích trữ năng lượng điện và cung cấp năng lượng cho máy móc hoặc công cụ"
     },
     {
       "term": "click",
@@ -83,7 +99,9 @@
       "ipaUk": "/klɪk/",
       "ipaUs": "/klɪk/",
       "example": "Click the icon to open the file.",
-      "exampleTranslation": "Nhấp vào biểu tượng để mở tệp."
+      "exampleVi": "Nhấp vào biểu tượng để mở tệp.",
+      "definition": "to press a button on a computer mouse or a touch screen to make something happen",
+      "definitionVi": "nhấn nút trên chuột máy tính hoặc màn hình cảm ứng để thực hiện thao tác"
     },
     {
       "term": "connection",
@@ -92,7 +110,9 @@
       "ipaUk": "/kəˈnekʃn/",
       "ipaUs": "/kəˈnekʃn/",
       "example": "There is a connection between diet and health.",
-      "exampleTranslation": "Có mối liên hệ giữa chế độ ăn và sức khoẻ."
+      "exampleVi": "Có mối liên hệ giữa chế độ ăn và sức khoẻ.",
+      "definition": "a relationship or link between two or more things, people, or events",
+      "definitionVi": "mối liên hệ hoặc sự gắn kết giữa hai hay nhiều sự vật, con người, hoặc sự việc"
     },
     {
       "term": "diagram",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈdaɪəɡræm/",
       "ipaUs": "/ˈdaɪəɡræm/",
       "example": "The teacher drew a diagram to explain the water cycle.",
-      "exampleTranslation": "Giáo viên đã vẽ một sơ đồ để giải thích vòng tuần hoàn nước."
+      "exampleVi": "Giáo viên đã vẽ một sơ đồ để giải thích vòng tuần hoàn nước.",
+      "definition": "a simple drawing that explains how something works or shows the parts of something",
+      "definitionVi": "bản vẽ đơn giản giải thích cách hoạt động hoặc thể hiện các bộ phận của thứ gì đó"
     },
     {
       "term": "engineering",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˌendʒɪˈnɪərɪŋ/",
       "ipaUs": "/ˌendʒɪˈnɪrɪŋ/",
       "example": "She is studying engineering at university.",
-      "exampleTranslation": "Cô ấy đang học ngành kỹ thuật tại trường đại học."
+      "exampleVi": "Cô ấy đang học ngành kỹ thuật tại trường đại học.",
+      "definition": "the study or work of designing and building machines, roads, bridges, and other structures",
+      "definitionVi": "ngành học hoặc công việc thiết kế và xây dựng máy móc, đường sá, cầu cống và các công trình khác"
     },
     {
       "term": "intelligence",
@@ -119,7 +143,9 @@
       "ipaUk": "/ɪnˈtelɪdʒəns/",
       "ipaUs": "/ɪnˈtelɪdʒəns/",
       "example": "Her intelligence helped her solve the complex problem quickly.",
-      "exampleTranslation": "Trí thông minh của cô ấy đã giúp cô giải quyết vấn đề phức tạp một cách nhanh chóng."
+      "exampleVi": "Trí thông minh của cô ấy đã giúp cô giải quyết vấn đề phức tạp một cách nhanh chóng.",
+      "definition": "the ability to learn, understand, and think clearly about things",
+      "definitionVi": "khả năng học hỏi, thấu hiểu và suy nghĩ rành mạch về mọi thứ"
     },
     {
       "term": "keyboard",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈkiːbɔːd/",
       "ipaUs": "/ˈkiːbɔːrd/",
       "example": "She typed the letter on the keyboard.",
-      "exampleTranslation": "Cô ấy đã gõ bức thư trên bàn phím."
+      "exampleVi": "Cô ấy đã gõ bức thư trên bàn phím.",
+      "definition": "a flat board with keys that you press to type letters and numbers into a computer",
+      "definitionVi": "bảng phẳng có các phím bấm để nhập chữ cái và số vào máy tính"
     },
     {
       "term": "prediction",
@@ -137,7 +165,9 @@
       "ipaUk": "/prɪˈdɪkʃn/",
       "ipaUs": "/prɪˈdɪkʃn/",
       "example": "His prediction about the election was correct.",
-      "exampleTranslation": "Lời dự đoán của anh ấy về cuộc bầu cử là chính xác."
+      "exampleVi": "Lời dự đoán của anh ấy về cuộc bầu cử là chính xác.",
+      "definition": "a statement about what someone thinks will happen in the future",
+      "definitionVi": "lời nói về điều mà ai đó nghĩ rằng sẽ xảy ra trong tương lai"
     },
     {
       "term": "robot",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈrəʊbɒt/",
       "ipaUs": "/ˈroʊbɑːt/",
       "example": "The robot can clean the house by itself.",
-      "exampleTranslation": "Con rô-bốt có thể tự dọn dẹp nhà cửa."
+      "exampleVi": "Con rô-bốt có thể tự dọn dẹp nhà cửa.",
+      "definition": "a machine that can move and do work automatically or by computer control",
+      "definitionVi": "cỗ máy có thể tự di chuyển và làm việc tự động hoặc theo sự điều khiển của máy tính"
     },
     {
       "term": "sample",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈsɑːmpl/",
       "ipaUs": "/ˈsæmpl/",
       "example": "The doctor took a blood sample for testing.",
-      "exampleTranslation": "Bác sĩ đã lấy một mẫu máu để xét nghiệm."
+      "exampleVi": "Bác sĩ đã lấy một mẫu máu để xét nghiệm.",
+      "definition": "a small amount of a substance taken from the body to be tested or examined",
+      "definitionVi": "lượng nhỏ chất lấy từ cơ thể để làm xét nghiệm hoặc kiểm tra"
     },
     {
       "term": "scientific",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˌsaɪənˈtɪfɪk/",
       "ipaUs": "/ˌsaɪənˈtɪfɪk/",
       "example": "We need scientific evidence to support this claim.",
-      "exampleTranslation": "Chúng ta cần bằng chứng khoa học để hỗ trợ tuyên bố này."
+      "exampleVi": "Chúng ta cần bằng chứng khoa học để hỗ trợ tuyên bố này.",
+      "definition": "connected with the study of nature, physics, chemistry, and biology, or based on careful testing",
+      "definitionVi": "liên quan đến nghiên cứu tự nhiên, vật lý, hóa học, sinh học, hoặc dựa trên thử nghiệm cẩn thận"
     },
     {
       "term": "software",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈsɒftweə(r)/",
       "ipaUs": "/ˈsɔːftwer/",
       "example": "I need to update the software on my computer.",
-      "exampleTranslation": "Tôi cần cập nhật phần mềm trên máy tính."
+      "exampleVi": "Tôi cần cập nhật phần mềm trên máy tính.",
+      "definition": "the programs that tell a computer what to do and how to operate",
+      "definitionVi": "các chương trình chỉ dẫn cho máy tính biết phải làm gì và hoạt động ra sao"
     },
     {
       "term": "substance",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈsʌbstəns/",
       "ipaUs": "/ˈsʌbstəns/",
       "example": "Water is a liquid substance.",
-      "exampleTranslation": "Nước là một chất lỏng."
+      "exampleVi": "Nước là một chất lỏng.",
+      "definition": "a particular type of physical matter or material",
+      "definitionVi": "loại vật chất hoặc vật liệu cụ thể nào đó"
     },
     {
       "term": "switch",
@@ -191,7 +231,9 @@
       "ipaUk": "/swɪtʃ/",
       "ipaUs": "/swɪtʃ/",
       "example": "He switched from English to French.",
-      "exampleTranslation": "Anh ấy chuyển từ tiếng Anh sang tiếng Pháp."
+      "exampleVi": "Anh ấy chuyển từ tiếng Anh sang tiếng Pháp.",
+      "definition": "to change from doing, using, or choosing one thing to another",
+      "definitionVi": "thay đổi từ việc làm, dùng hoặc chọn một thứ sang một thứ khác"
     },
     {
       "term": "update",
@@ -200,7 +242,9 @@
       "ipaUk": "/ʌpˈdeɪt/",
       "ipaUs": "/ʌpˈdeɪt/",
       "example": "I need to update my phone's software.",
-      "exampleTranslation": "Tôi cần cập nhật phần mềm điện thoại của mình."
+      "exampleVi": "Tôi cần cập nhật phần mềm điện thoại của mình.",
+      "definition": "to add the newest information or features to something to make it current",
+      "definitionVi": "bổ sung thông tin hoặc tính năng mới nhất vào thứ gì đó để làm cho nó luôn mới"
     },
     {
       "term": "internet access",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈɪntənet ˈækses/",
       "ipaUs": "/ˈɪntərnet ˈækses/",
       "example": "Many rural areas still lack internet access.",
-      "exampleTranslation": "Nhiều vùng nông thôn vẫn thiếu kết nối Internet."
+      "exampleVi": "Nhiều vùng nông thôn vẫn thiếu kết nối Internet.",
+      "definition": "the ability to connect to and use the global computer network",
+      "definitionVi": "khả năng kết nối và sử dụng mạng máy tính toàn cầu"
     },
     {
       "term": "international research",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˌɪntəˈnæʃnəl rɪˈsɜːtʃ/",
       "ipaUs": "/ˌɪntərˈnæʃnəl ˈriːsɜːrtʃ/",
       "example": "International research teams mapped the coral die-off.",
-      "exampleTranslation": "Các nhóm nghiên cứu quốc tế đã lập bản đồ vùng san hô chết hàng loạt."
+      "exampleVi": "Các nhóm nghiên cứu quốc tế đã lập bản đồ vùng san hô chết hàng loạt.",
+      "definition": "the detailed study of a subject carried out by experts across multiple countries",
+      "definitionVi": "sự nghiên cứu chi tiết về một chủ đề được thực hiện bởi các chuyên gia giữa nhiều quốc gia"
     },
     {
       "term": "medical research",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈmedɪkl rɪˈsɜːtʃ/",
       "ipaUs": "/ˈmedɪkl ˈriːsɜːrtʃ/",
       "example": "Medical research at the hospital led to a new asthma inhaler.",
-      "exampleTranslation": "Nghiên cứu y khoa tại bệnh viện đã giúp tạo ra một loại ống hít hen suyễn mới."
+      "exampleVi": "Nghiên cứu y khoa tại bệnh viện đã giúp tạo ra một loại ống hít hen suyễn mới.",
+      "definition": "the careful study and testing aimed at finding new treatments or understanding diseases",
+      "definitionVi": "sự nghiên cứu và thử nghiệm cẩn thận nhằm tìm ra phương pháp chữa trị mới hoặc hiểu về bệnh tật"
     },
     {
       "term": "online safety",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˌɒnˈlaɪn ˈseɪfti/",
       "ipaUs": "/ˌɑːnˈlaɪn ˈseɪfti/",
       "example": "Online safety lessons warn teenagers about sharing locations.",
-      "exampleTranslation": "Các bài học về an toàn trực tuyến cảnh báo thanh thiếu niên về việc chia sẻ vị trí."
+      "exampleVi": "Các bài học về an toàn trực tuyến cảnh báo thanh thiếu niên về việc chia sẻ vị trí.",
+      "definition": "the practice of staying secure and protected from harm while using the internet",
+      "definitionVi": "việc giữ cho bản thân an toàn và được bảo vệ khỏi nguy hại khi sử dụng mạng internet"
     },
     {
       "term": "software skills",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈsɒftweə(r) skɪlz/",
       "ipaUs": "/ˈsɔːftwer skɪlz/",
       "example": "Evening courses taught the clerks new software skills.",
-      "exampleTranslation": "Các khoá học buổi tối đã dạy cho nhân viên văn phòng những kỹ năng sử dụng phần mềm mới."
+      "exampleVi": "Các khoá học buổi tối đã dạy cho nhân viên văn phòng những kỹ năng sử dụng phần mềm mới.",
+      "definition": "the abilities and practical knowledge needed to use computer programs effectively",
+      "definitionVi": "những khả năng và kiến thức thực hành cần thiết để dùng các chương trình máy tính hiệu quả"
     },
     {
       "term": "space research",
@@ -254,7 +308,9 @@
       "ipaUk": "/speɪs rɪˈsɜːtʃ/",
       "ipaUs": "/speɪs ˈriːsɜːrtʃ/",
       "example": "Space research has led to new advances in medicine and satellite technology.",
-      "exampleTranslation": "Nghiên cứu không gian đã dẫn đến những tiến bộ mới trong y học và công nghệ vệ tinh."
+      "exampleVi": "Nghiên cứu không gian đã dẫn đến những tiến bộ mới trong y học và công nghệ vệ tinh.",
+      "definition": "the scientific study of the universe and things beyond the Earth's atmosphere",
+      "definitionVi": "nghiên cứu khoa học về vũ trụ và những thứ bên ngoài bầu khí quyển của Trái Đất"
     },
     {
       "term": "technology training",
@@ -263,7 +319,9 @@
       "ipaUk": "/tekˈnɒlədʒi ˈtreɪnɪŋ/",
       "ipaUs": "/tekˈnɑːlədʒi ˈtreɪnɪŋ/",
       "example": "Technology training helped older staff adopt the new system.",
-      "exampleTranslation": "Đào tạo công nghệ đã giúp nhân viên lớn tuổi làm quen với hệ thống mới."
+      "exampleVi": "Đào tạo công nghệ đã giúp nhân viên lớn tuổi làm quen với hệ thống mới.",
+      "definition": "instruction that teaches people how to use digital devices and modern tools",
+      "definitionVi": "hoạt động hướng dẫn nhằm dạy người khác cách sử dụng các thiết bị số và công cụ hiện đại"
     }
   ]
 }

@@ -11,7 +11,9 @@
       "ipaUk": "/ˈtʃæptə(r)/",
       "ipaUs": "/ˈtʃæptər/",
       "example": "I read the first chapter of the book.",
-      "exampleTranslation": "Tôi đã đọc chương đầu tiên của cuốn sách."
+      "exampleVi": "Tôi đã đọc chương đầu tiên của cuốn sách.",
+      "definition": "one of the main parts that a book is divided into",
+      "definitionVi": "một trong các phần chính mà một cuốn sách được chia ra"
     },
     {
       "term": "theme",
@@ -20,7 +22,9 @@
       "ipaUk": "/θiːm/",
       "ipaUs": "/θiːm/",
       "example": "The theme of the story is love.",
-      "exampleTranslation": "Chủ đề của câu chuyện là tình yêu."
+      "exampleVi": "Chủ đề của câu chuyện là tình yêu.",
+      "definition": "the main subject or idea in a talk, book, film, or piece of art",
+      "definitionVi": "đề tài hoặc ý tưởng chính trong một bài nói, cuốn sách, bộ phim hoặc tác phẩm nghệ thuật"
     },
     {
       "term": "bury",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈberi/",
       "ipaUs": "/ˈberi/",
       "example": "My grandfather was buried in the village cemetery.",
-      "exampleTranslation": "Ông tôi được chôn cất ở nghĩa trang làng."
+      "exampleVi": "Ông tôi được chôn cất ở nghĩa trang làng.",
+      "definition": "to place a dead body into the ground",
+      "definitionVi": "đặt một thi thể xuống lòng đất"
     },
     {
       "term": "celebration",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˌselɪˈbreɪʃn/",
       "ipaUs": "/ˌselɪˈbreɪʃn/",
       "example": "The wedding celebration lasted all night.",
-      "exampleTranslation": "Lễ kỷ niệm đám cưới kéo dài suốt đêm."
+      "exampleVi": "Lễ kỷ niệm đám cưới kéo dài suốt đêm.",
+      "definition": "a special social event, such as a party, organised because something good has happened",
+      "definitionVi": "một sự kiện đặc biệt, như một bữa tiệc, được tổ chức vì điều tốt đẹp đã diễn ra"
     },
     {
       "term": "ceremony",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈserəməni/",
       "ipaUs": "/ˈserəmoʊni/",
       "example": "The wedding ceremony was held in a beautiful garden.",
-      "exampleTranslation": "Lễ cưới được tổ chức trong một khu vườn xinh đẹp."
+      "exampleVi": "Lễ cưới được tổ chức trong một khu vườn xinh đẹp.",
+      "definition": "a formal public or religious event with special traditional actions",
+      "definitionVi": "một sự kiện trang trọng của công chúng hoặc tôn giáo với các hành động truyền thống đặc biệt"
     },
     {
       "term": "collection",
@@ -56,7 +66,9 @@
       "ipaUk": "/kəˈlekʃn/",
       "ipaUs": "/kəˈlekʃn/",
       "example": "He has a large collection of old coins.",
-      "exampleTranslation": "Anh ấy có một bộ sưu tập lớn tiền xu cũ."
+      "exampleVi": "Anh ấy có một bộ sưu tập lớn tiền xu cũ.",
+      "definition": "a group of objects of one type that someone has brought together",
+      "definitionVi": "một nhóm đồ vật cùng loại mà ai đó đã gom lại với nhau"
     },
     {
       "term": "costume",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈkɒstjuːm/",
       "ipaUs": "/ˈkɑːstuːm/",
       "example": "She wore a traditional costume for the festival.",
-      "exampleTranslation": "Cô ấy mặc một bộ trang phục truyền thống cho lễ hội."
+      "exampleVi": "Cô ấy mặc một bộ trang phục truyền thống cho lễ hội.",
+      "definition": "clothes worn by people from a particular country or time in history",
+      "definitionVi": "quần áo được mặc bởi người dân từ một quốc gia hoặc thời kỳ lịch sử cụ thể"
     },
     {
       "term": "cultural",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkʌltʃərəl/",
       "ipaUs": "/ˈkʌltʃərəl/",
       "example": "We visited a cultural festival last weekend.",
-      "exampleTranslation": "Cuối tuần trước chúng tôi đã tham dự một lễ hội văn hoá."
+      "exampleVi": "Cuối tuần trước chúng tôi đã tham dự một lễ hội văn hoá.",
+      "definition": "relating to the habits, traditions, and beliefs of a society",
+      "definitionVi": "liên quan đến thói quen, truyền thống và tín ngưỡng của một xã hội"
     },
     {
       "term": "custom",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈkʌstəm/",
       "ipaUs": "/ˈkʌstəm/",
       "example": "It is a custom to give gifts on birthdays.",
-      "exampleTranslation": "Tặng quà vào ngày sinh nhật là một phong tục."
+      "exampleVi": "Tặng quà vào ngày sinh nhật là một phong tục.",
+      "definition": "a way of behaving that has been accepted for a long time by a group of people",
+      "definitionVi": "một cách cư xử đã được một nhóm người chấp nhận từ lâu đời"
     },
     {
       "term": "documentary",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˌdɒkjuˈmentri/",
       "ipaUs": "/ˌdɑːkjuˈmentri/",
       "example": "We watched a documentary about climate change.",
-      "exampleTranslation": "Chúng tôi đã xem một bộ phim tài liệu về biến đổi khí hậu."
+      "exampleVi": "Chúng tôi đã xem một bộ phim tài liệu về biến đổi khí hậu.",
+      "definition": "a film or television show that gives facts about a real subject",
+      "definitionVi": "một bộ phim hoặc chương trình truyền hình cung cấp sự thật về một chủ đề có thật"
     },
     {
       "term": "drum",
@@ -101,7 +121,9 @@
       "ipaUk": "/drʌm/",
       "ipaUs": "/drʌm/",
       "example": "He plays the drums in a band.",
-      "exampleTranslation": "Anh ấy chơi trống trong một ban nhạc."
+      "exampleVi": "Anh ấy chơi trống trong một ban nhạc.",
+      "definition": "a musical instrument that you hit with your hands or sticks to make sounds",
+      "definitionVi": "một nhạc cụ mà bạn dùng tay hoặc dùi đánh vào để tạo ra âm thanh"
     },
     {
       "term": "exhibition",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˌeksɪˈbɪʃn/",
       "ipaUs": "/ˌeksɪˈbɪʃn/",
       "example": "We visited an art exhibition last weekend.",
-      "exampleTranslation": "Cuối tuần trước chúng tôi đã thăm một triển lãm nghệ thuật."
+      "exampleVi": "Cuối tuần trước chúng tôi đã thăm một triển lãm nghệ thuật.",
+      "definition": "an event where objects such as paintings are shown to the public",
+      "definitionVi": "một sự kiện nơi các đồ vật như tranh vẽ được trưng bày cho công chúng xem"
     },
     {
       "term": "flag",
@@ -119,7 +143,9 @@
       "ipaUk": "/flæɡ/",
       "ipaUs": "/flæɡ/",
       "example": "The flag of Vietnam is red with a yellow star.",
-      "exampleTranslation": "Lá cờ Việt Nam màu đỏ với ngôi sao vàng."
+      "exampleVi": "Lá cờ Việt Nam màu đỏ với ngôi sao vàng.",
+      "definition": "a piece of cloth with a special design used as a symbol of a country or group",
+      "definitionVi": "một mảnh vải có thiết kế đặc biệt dùng làm biểu tượng của một quốc gia hoặc nhóm"
     },
     {
       "term": "ghost",
@@ -128,7 +154,9 @@
       "ipaUk": "/ɡəʊst/",
       "ipaUs": "/ɡoʊst/",
       "example": "The old house is said to have a ghost.",
-      "exampleTranslation": "Ngôi nhà cũ được cho là có ma."
+      "exampleVi": "Ngôi nhà cũ được cho là có ma.",
+      "definition": "the spirit of a dead person that some people believe appears to the living",
+      "definitionVi": "linh hồn của một người đã khuất mà một số người tin rằng sẽ hiện về với người sống"
     },
     {
       "term": "historic",
@@ -137,7 +165,9 @@
       "ipaUk": "/hɪˈstɒrɪk/",
       "ipaUs": "/hɪˈstɔːrɪk/",
       "example": "The signing of the peace treaty was a historic event.",
-      "exampleTranslation": "Việc ký kết hiệp ước hoà bình là một sự kiện có tính lịch sử."
+      "exampleVi": "Việc ký kết hiệp ước hoà bình là một sự kiện có tính lịch sử.",
+      "definition": "important in history or likely to be remembered for a long time",
+      "definitionVi": "quan trọng trong lịch sử hoặc có khả năng được ghi nhớ trong một thời gian dài"
     },
     {
       "term": "historical",
@@ -146,7 +176,9 @@
       "ipaUk": "/hɪˈstɒrɪkl/",
       "ipaUs": "/hɪˈstɔːrɪkl/",
       "example": "The museum has a large collection of historical artefacts.",
-      "exampleTranslation": "Bảo tàng có một bộ sưu tập lớn các hiện vật thuộc về lịch sử."
+      "exampleVi": "Bảo tàng có một bộ sưu tập lớn các hiện vật thuộc về lịch sử.",
+      "definition": "connected with the study or events of the past",
+      "definitionVi": "liên quan đến việc nghiên cứu hoặc các sự kiện trong quá khứ"
     },
     {
       "term": "magic",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈmædʒɪk/",
       "ipaUs": "/ˈmædʒɪk/",
       "example": "The witch used magic to turn him into a frog.",
-      "exampleTranslation": "Mụ phù thuỷ dùng phép thuật biến anh ta thành con ếch."
+      "exampleVi": "Mụ phù thuỷ dùng phép thuật biến anh ta thành con ếch.",
+      "definition": "a special power that can make impossible things happen in stories",
+      "definitionVi": "một sức mạnh đặc biệt có thể khiến những điều bất khả thi xảy ra trong các câu chuyện"
     },
     {
       "term": "performance",
@@ -164,7 +198,9 @@
       "ipaUk": "/pəˈfɔːməns/",
       "ipaUs": "/pərˈfɔːrməns/",
       "example": "The performance received a standing ovation.",
-      "exampleTranslation": "Buổi biểu diễn nhận được sự hoan nghênh nhiệt liệt."
+      "exampleVi": "Buổi biểu diễn nhận được sự hoan nghênh nhiệt liệt.",
+      "definition": "the act of entertaining people by acting, dancing, or playing music",
+      "definitionVi": "hành động giải trí cho mọi người bằng cách diễn xuất, nhảy múa hoặc chơi nhạc"
     },
     {
       "term": "photography",
@@ -173,7 +209,9 @@
       "ipaUk": "/fəˈtɒɡrəfi/",
       "ipaUs": "/fəˈtɑːɡrəfi/",
       "example": "She studies photography at college.",
-      "exampleTranslation": "Cô ấy học nhiếp ảnh ở trường cao đẳng."
+      "exampleVi": "Cô ấy học nhiếp ảnh ở trường cao đẳng.",
+      "definition": "the activity or job of taking pictures using a camera",
+      "definitionVi": "hoạt động hoặc công việc chụp hình bằng máy ảnh"
     },
     {
       "term": "plot",
@@ -182,7 +220,9 @@
       "ipaUk": "/plɒt/",
       "ipaUs": "/plɑːt/",
       "example": "The plot of the film was very exciting.",
-      "exampleTranslation": "Cốt truyện của bộ phim rất hấp dẫn."
+      "exampleVi": "Cốt truyện của bộ phim rất hấp dẫn.",
+      "definition": "the series of events that form the story of a book, film, or play",
+      "definitionVi": "chuỗi các sự kiện tạo nên câu chuyện của một cuốn sách, bộ phim hoặc vở kịch"
     },
     {
       "term": "poem",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈpəʊɪm/",
       "ipaUs": "/ˈpoʊəm/",
       "example": "She wrote a beautiful poem about nature.",
-      "exampleTranslation": "Cô ấy đã viết một bài thơ hay về thiên nhiên."
+      "exampleVi": "Cô ấy đã viết một bài thơ hay về thiên nhiên.",
+      "definition": "a piece of creative writing arranged in short lines that often rhyme",
+      "definitionVi": "một tác phẩm viết sáng tạo được sắp xếp thành các dòng ngắn thường có vần điệu"
     },
     {
       "term": "poet",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈpəʊɪt/",
       "ipaUs": "/ˈpoʊət/",
       "example": "He is a famous poet from the 19th century.",
-      "exampleTranslation": "Ông ấy là một nhà thơ nổi tiếng từ thế kỷ 19."
+      "exampleVi": "Ông ấy là một nhà thơ nổi tiếng từ thế kỷ 19.",
+      "definition": "a person who writes pieces of creative writing in verse",
+      "definitionVi": "người sáng tác các tác phẩm viết sáng tạo bằng những câu thơ"
     },
     {
       "term": "poetry",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈpəʊətri/",
       "ipaUs": "/ˈpoʊətri/",
       "example": "Her poetry is full of emotion and imagery.",
-      "exampleTranslation": "Thơ của cô ấy đầy cảm xúc và hình ảnh."
+      "exampleVi": "Thơ của cô ấy đầy cảm xúc và hình ảnh.",
+      "definition": "creative pieces of writing that use imaginative words and rhythm to express feelings",
+      "definitionVi": "các tác phẩm viết sáng tạo dùng từ ngữ giàu hình ảnh và nhịp điệu để bày tỏ cảm xúc"
     },
     {
       "term": "portrait",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈpɔːtreɪt/",
       "ipaUs": "/ˈpɔːrtrət/",
       "example": "The artist painted a beautiful portrait of the queen.",
-      "exampleTranslation": "Hoạ sĩ đã vẽ một bức chân dung tuyệt đẹp của nữ hoàng."
+      "exampleVi": "Hoạ sĩ đã vẽ một bức chân dung tuyệt đẹp của nữ hoàng.",
+      "definition": "a painting, drawing, or photograph of a particular person",
+      "definitionVi": "bức tranh vẽ hoặc bức ảnh chụp một người cụ thể"
     },
     {
       "term": "pray",
@@ -227,7 +275,9 @@
       "ipaUk": "/preɪ/",
       "ipaUs": "/preɪ/",
       "example": "They pray before meals.",
-      "exampleTranslation": "Họ cầu nguyện trước bữa ăn."
+      "exampleVi": "Họ cầu nguyện trước bữa ăn.",
+      "definition": "to speak to a god in order to give thanks or ask for help",
+      "definitionVi": "nói chuyện với một vị thần để tạ ơn hoặc cầu xin sự giúp đỡ"
     },
     {
       "term": "prayer",
@@ -236,7 +286,9 @@
       "ipaUk": "/preə(r)/",
       "ipaUs": "/prer/",
       "example": "She said a prayer for peace.",
-      "exampleTranslation": "Cô ấy đọc một lời cầu nguyện cho hoà bình."
+      "exampleVi": "Cô ấy đọc một lời cầu nguyện cho hoà bình.",
+      "definition": "words that you say or think when you speak to a god",
+      "definitionVi": "những lời bạn nói hoặc nghĩ khi nói chuyện với một vị thần"
     },
     {
       "term": "priest",
@@ -245,7 +297,9 @@
       "ipaUk": "/priːst/",
       "ipaUs": "/priːst/",
       "example": "The priest led the Sunday service.",
-      "exampleTranslation": "Vị linh mục chủ trì buổi lễ Chủ nhật."
+      "exampleVi": "Vị linh mục chủ trì buổi lễ Chủ nhật.",
+      "definition": "a person who is trained to perform religious duties in some Christian churches",
+      "definitionVi": "người được đào tạo để thực hiện các bổn phận tôn giáo trong một số giáo hội Kitô giáo"
     },
     {
       "term": "prince",
@@ -254,7 +308,9 @@
       "ipaUk": "/prɪns/",
       "ipaUs": "/prɪns/",
       "example": "The prince waved to the crowd.",
-      "exampleTranslation": "Hoàng tử vẫy tay chào đám đông."
+      "exampleVi": "Hoàng tử vẫy tay chào đám đông.",
+      "definition": "a male member of a royal family, especially the son of a king or queen",
+      "definitionVi": "một thành viên nam trong hoàng gia, đặc biệt là con trai của một vị vua hoặc nữ hoàng"
     },
     {
       "term": "princess",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˌprɪnˈses/",
       "ipaUs": "/ˈprɪnses/",
       "example": "The princess waved to the crowd.",
-      "exampleTranslation": "Công chúa vẫy tay chào đám đông."
+      "exampleVi": "Công chúa vẫy tay chào đám đông.",
+      "definition": "a female member of a royal family, especially the daughter of a king or queen",
+      "definitionVi": "một thành viên nữ trong hoàng gia, đặc biệt là con gái của một vị vua hoặc nữ hoàng"
     },
     {
       "term": "religion",
@@ -272,7 +330,9 @@
       "ipaUk": "/rɪˈlɪdʒən/",
       "ipaUs": "/rɪˈlɪdʒən/",
       "example": "Freedom of religion is a basic human right.",
-      "exampleTranslation": "Tự do tôn giáo là một quyền cơ bản của con người."
+      "exampleVi": "Tự do tôn giáo là một quyền cơ bản của con người.",
+      "definition": "the belief in the existence of a god or gods and the activities connected with it",
+      "definitionVi": "niềm tin vào sự tồn tại của một hay nhiều vị thần và các hoạt động liên quan đến nó"
     },
     {
       "term": "religious",
@@ -281,7 +341,9 @@
       "ipaUk": "/rɪˈlɪdʒəs/",
       "ipaUs": "/rɪˈlɪdʒəs/",
       "example": "Christmas is an important religious festival.",
-      "exampleTranslation": "Giáng sinh là một ngày lễ tôn giáo quan trọng."
+      "exampleVi": "Giáng sinh là một ngày lễ tôn giáo quan trọng.",
+      "definition": "connected with a system of beliefs about a god or gods",
+      "definitionVi": "liên quan đến một hệ thống tín ngưỡng về một hay nhiều vị thần"
     },
     {
       "term": "script",
@@ -290,7 +352,9 @@
       "ipaUk": "/skrɪpt/",
       "ipaUs": "/skrɪpt/",
       "example": "The actor read the script before the audition.",
-      "exampleTranslation": "Diễn viên đã đọc kịch bản trước buổi thử vai."
+      "exampleVi": "Diễn viên đã đọc kịch bản trước buổi thử vai.",
+      "definition": "the written words of a play, film, or speech",
+      "definitionVi": "văn bản chứa các lời thoại của một vở kịch, bộ phim hoặc bài diễn văn"
     },
     {
       "term": "sculpture",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈskʌlptʃə(r)/",
       "ipaUs": "/ˈskʌlptʃər/",
       "example": "The museum has a beautiful sculpture made of marble.",
-      "exampleTranslation": "Bảo tàng có một tác phẩm điêu khắc đẹp làm bằng đá cẩm thạch."
+      "exampleVi": "Bảo tàng có một tác phẩm điêu khắc đẹp làm bằng đá cẩm thạch.",
+      "definition": "a work of art that is made by carving or shaping stone, wood, or clay",
+      "definitionVi": "một tác phẩm nghệ thuật được tạo ra bằng cách chạm khắc hoặc tạo hình đá, gỗ hoặc đất sét"
     },
     {
       "term": "setting",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈsetɪŋ/",
       "ipaUs": "/ˈsetɪŋ/",
       "example": "The setting of the novel is a small village in Italy.",
-      "exampleTranslation": "Bối cảnh của cuốn tiểu thuyết là một ngôi làng nhỏ ở Ý."
+      "exampleVi": "Bối cảnh của cuốn tiểu thuyết là một ngôi làng nhỏ ở Ý.",
+      "definition": "the place and time at which the events of a book or film happen",
+      "definitionVi": "địa điểm và thời gian mà các sự kiện của một cuốn sách hoặc bộ phim diễn ra"
     },
     {
       "term": "spirit",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈspɪrɪt/",
       "ipaUs": "/ˈspɪrɪt/",
       "example": "They believe that the spirit lives on after death.",
-      "exampleTranslation": "Họ tin rằng linh hồn vẫn tồn tại sau khi chết."
+      "exampleVi": "Họ tin rằng linh hồn vẫn tồn tại sau khi chết.",
+      "definition": "the part of a person that includes their mind and feelings, believed to live after death",
+      "definitionVi": "phần bao gồm tâm trí và cảm xúc của một người, được tin là vẫn sống sau khi chết"
     },
     {
       "term": "statue",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈstætʃuː/",
       "ipaUs": "/ˈstætʃuː/",
       "example": "There is a statue of a lion in the park.",
-      "exampleTranslation": "Có một bức tượng sư tử trong công viên."
+      "exampleVi": "Có một bức tượng sư tử trong công viên.",
+      "definition": "a model of a person or animal made from stone or metal",
+      "definitionVi": "một mô hình người hoặc động vật được làm từ đá hoặc kim loại"
     },
     {
       "term": "studio",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈstjuːdiəʊ/",
       "ipaUs": "/ˈstuːdioʊ/",
       "example": "The artist painted in her studio all day.",
-      "exampleTranslation": "Nữ nghệ sĩ vẽ trong xưởng của mình cả ngày."
+      "exampleVi": "Nữ nghệ sĩ vẽ trong xưởng của mình cả ngày.",
+      "definition": "a room where an artist, painter, or photographer works",
+      "definitionVi": "một căn phòng nơi nghệ sĩ, họa sĩ hoặc nhiếp ảnh gia làm việc"
     }
   ]
 }

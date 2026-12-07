@@ -6,6 +6,7 @@ import {
   courseFile,
   createTestCore,
   deckFile,
+  inDeckFile,
   wordInput as word,
   type ContentFile,
 } from "./testing";
@@ -28,7 +29,15 @@ const email = deckFile("email", [], {
 
 /** `deck` with its content changed by `overrides`. */
 function edited(deck: ContentFile, overrides: Record<string, unknown>) {
-  return { ...deck, content: { ...(deck.content as object), ...overrides } };
+  const { words } = overrides;
+  return {
+    ...deck,
+    content: {
+      ...(deck.content as object),
+      ...overrides,
+      ...(Array.isArray(words) && { words: inDeckFile(words) }),
+    },
+  };
 }
 
 /** The ids of the Words a published Deck shows, in order. */
@@ -432,10 +441,10 @@ describe("Curated Deck import", () => {
                 course: "toeic",
                 level: "550-784",
                 topic: "hop-hanh",
-                words: [
+                words: inDeckFile([
                   word("agenda", { partOfSpeech: "noun" }),
                   { ...word(""), exmple: "typo" },
-                ],
+                ]),
               },
             },
           ],
@@ -552,7 +561,7 @@ describe("Curated Deck import", () => {
         ),
       ).toEqual([
         "decks/hop-hanh.json: words[0].definition: must be a string",
-        "decks/hop-hanh.json: words[1].definitionTranslation: must be at most 200 characters",
+        "decks/hop-hanh.json: words[1].definitionVi: must be at most 200 characters",
       ]);
       expect(await core.listCuratedDecks()).toEqual([]);
     });

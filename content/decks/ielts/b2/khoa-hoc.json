@@ -11,7 +11,9 @@
       "ipaUk": "/haɪˈpɒθəsɪs/",
       "ipaUs": "/haɪˈpɑːθəsɪs/",
       "example": "The scientist tested her hypothesis with a series of experiments.",
-      "exampleTranslation": "Nhà khoa học đã kiểm tra giả thuyết của mình bằng một loạt thí nghiệm."
+      "exampleVi": "Nhà khoa học đã kiểm tra giả thuyết của mình bằng một loạt thí nghiệm.",
+      "definition": "an idea or explanation that is not yet proven but can be tested",
+      "definitionVi": "ý tưởng hoặc lời giải thích chưa được chứng minh nhưng có thể kiểm tra được"
     },
     {
       "term": "mechanism",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈmekənɪzəm/",
       "ipaUs": "/ˈmekənɪzəm/",
       "example": "The clock's mechanism is very precise.",
-      "exampleTranslation": "Cơ chế của đồng hồ rất chính xác."
+      "exampleVi": "Cơ chế của đồng hồ rất chính xác.",
+      "definition": "a set of parts in a machine that work together to perform a task",
+      "definitionVi": "tập hợp các bộ phận trong máy móc hoạt động cùng nhau để thực hiện một nhiệm vụ"
     },
     {
       "term": "compound",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈkɒmpaʊnd/",
       "ipaUs": "/ˈkɑːmpaʊnd/",
       "example": "Water is a compound of hydrogen and oxygen.",
-      "exampleTranslation": "Nước là một hợp chất của hydro và oxy."
+      "exampleVi": "Nước là một hợp chất của hydro và oxy.",
+      "definition": "a substance formed by combining two or more chemical elements",
+      "definitionVi": "chất được tạo thành bằng cách kết hợp hai hay nhiều nguyên tố hóa học"
     },
     {
       "term": "evolve",
@@ -38,7 +44,9 @@
       "ipaUk": "/ɪˈvɒlv/",
       "ipaUs": "/ɪˈvɑːlv/",
       "example": "The company has evolved into a global brand.",
-      "exampleTranslation": "Công ty đã phát triển thành một thương hiệu toàn cầu."
+      "exampleVi": "Công ty đã phát triển thành một thương hiệu toàn cầu.",
+      "definition": "to change and develop gradually over a long period of time",
+      "definitionVi": "thay đổi và phát triển dần dần qua một khoảng thời gian dài"
     },
     {
       "term": "monitor",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈmɒnɪtə(r)/",
       "ipaUs": "/ˈmɑːnɪtər/",
       "example": "I need a bigger monitor for my computer.",
-      "exampleTranslation": "Tôi cần một màn hình lớn hơn cho máy tính."
+      "exampleVi": "Tôi cần một màn hình lớn hơn cho máy tính.",
+      "definition": "a screen that displays information or pictures from a computer",
+      "definitionVi": "màn hình hiển thị thông tin hoặc hình ảnh từ máy tính"
     },
     {
       "term": "phenomenon",
@@ -56,7 +66,9 @@
       "ipaUk": "/fəˈnɒmɪnən/",
       "ipaUs": "/fəˈnɑːmɪnən/",
       "example": "A rainbow is a natural phenomenon.",
-      "exampleTranslation": "Cầu vồng là một hiện tượng tự nhiên."
+      "exampleVi": "Cầu vồng là một hiện tượng tự nhiên.",
+      "definition": "a fact or event in nature or society that can be seen or experienced",
+      "definitionVi": "sự việc hoặc sự kiện trong tự nhiên hay xã hội có thể nhìn thấy hoặc trải nghiệm"
     },
     {
       "term": "transmit",
@@ -65,7 +77,9 @@
       "ipaUk": "/trænzˈmɪt/",
       "ipaUs": "/trænzˈmɪt/",
       "example": "The radio station transmits signals across the city.",
-      "exampleTranslation": "Đài phát thanh truyền tín hiệu khắp thành phố."
+      "exampleVi": "Đài phát thanh truyền tín hiệu khắp thành phố.",
+      "definition": "to send electronic signals, information, or messages from one place to another",
+      "definitionVi": "truyền tín hiệu điện tử, thông tin hoặc tin nhắn từ nơi này sang nơi khác"
     },
     {
       "term": "detect",
@@ -74,7 +88,9 @@
       "ipaUk": "/dɪˈtekt/",
       "ipaUs": "/dɪˈtekt/",
       "example": "The test can detect small amounts of lead.",
-      "exampleTranslation": "Bài kiểm tra có thể phát hiện một lượng nhỏ chì."
+      "exampleVi": "Bài kiểm tra có thể phát hiện một lượng nhỏ chì.",
+      "definition": "to notice or discover the presence of something that is difficult to see",
+      "definitionVi": "nhận thấy hoặc phát hiện ra sự hiện diện của thứ gì đó khó nhìn thấy"
     },
     {
       "term": "random",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈrændəm/",
       "ipaUs": "/ˈrændəm/",
       "example": "The winner was chosen at random.",
-      "exampleTranslation": "Người chiến thắng được chọn một cách ngẫu nhiên."
+      "exampleVi": "Người chiến thắng được chọn một cách ngẫu nhiên.",
+      "definition": "chosen or done without a definite plan, purpose, or pattern",
+      "definitionVi": "được chọn hoặc thực hiện mà không có kế hoạch, mục đích hay quy luật rõ ràng"
     },
     {
       "term": "virtual",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈvɜːtʃuəl/",
       "ipaUs": "/ˈvɜːrtʃuəl/",
       "example": "The company holds virtual meetings to save time.",
-      "exampleTranslation": "Công ty tổ chức các cuộc họp ảo để tiết kiệm thời gian."
+      "exampleVi": "Công ty tổ chức các cuộc họp ảo để tiết kiệm thời gian.",
+      "definition": "existing or done on computers or the internet rather than in the real world",
+      "definitionVi": "tồn tại hoặc được thực hiện trên máy tính hay internet thay vì ngoài đời thực"
     },
     {
       "term": "format",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈfɔːmæt/",
       "ipaUs": "/ˈfɔːrmæt/",
       "example": "Please save the file in PDF format.",
-      "exampleTranslation": "Làm ơn lưu tệp ở định dạng PDF."
+      "exampleVi": "Làm ơn lưu tệp ở định dạng PDF.",
+      "definition": "the way in which data, text, or a document is arranged or stored",
+      "definitionVi": "cách thức sắp xếp hoặc lưu trữ dữ liệu, văn bản hoặc tài liệu"
     },
     {
       "term": "absorb",
@@ -110,7 +132,9 @@
       "ipaUk": "/əbˈzɔːb/",
       "ipaUs": "/əbˈzɔːrb/",
       "example": "The sponge absorbs water quickly.",
-      "exampleTranslation": "Miếng bọt biển hấp thụ nước nhanh chóng."
+      "exampleVi": "Miếng bọt biển hấp thụ nước nhanh chóng.",
+      "definition": "to take in liquid, gas, or heat through a surface",
+      "definitionVi": "hút hoặc nhận chất lỏng, chất khí hay nhiệt qua bề mặt"
     },
     {
       "term": "acid",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈæsɪd/",
       "ipaUs": "/ˈæsɪd/",
       "example": "The acid burned a hole in the metal.",
-      "exampleTranslation": "Axit đã đốt cháy một lỗ trên kim loại."
+      "exampleVi": "Axit đã đốt cháy một lỗ trên kim loại.",
+      "definition": "a sour chemical substance that can burn things and has a pH less than 7",
+      "definitionVi": "chất hóa học có vị chua có thể ăn mòn đồ vật và có độ pH nhỏ hơn 7"
     },
     {
       "term": "activate",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈæktɪveɪt/",
       "ipaUs": "/ˈæktɪveɪt/",
       "example": "Press this button to activate the alarm.",
-      "exampleTranslation": "Nhấn nút này để kích hoạt chuông báo."
+      "exampleVi": "Nhấn nút này để kích hoạt chuông báo.",
+      "definition": "to make something start working or operating",
+      "definitionVi": "làm cho thứ gì đó bắt đầu hoạt động hoặc vận hành"
     },
     {
       "term": "artificial",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˌɑːtɪˈfɪʃl/",
       "ipaUs": "/ˌɑːrtɪˈfɪʃl/",
       "example": "This is an artificial flower.",
-      "exampleTranslation": "Đây là một bông hoa nhân tạo."
+      "exampleVi": "Đây là một bông hoa nhân tạo.",
+      "definition": "made by people rather than occurring naturally",
+      "definitionVi": "do con người tạo ra chứ không phải xuất hiện tự nhiên"
     },
     {
       "term": "attachment",
@@ -146,7 +176,9 @@
       "ipaUk": "/əˈtætʃmənt/",
       "ipaUs": "/əˈtætʃmənt/",
       "example": "Please find the file in the attachment.",
-      "exampleTranslation": "Vui lòng tìm tệp trong phần đính kèm."
+      "exampleVi": "Vui lòng tìm tệp trong phần đính kèm.",
+      "definition": "a computer file sent together with an email message",
+      "definitionVi": "tệp tin máy tính được gửi kèm cùng với một thư điện tử"
     },
     {
       "term": "audio",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈɔːdiəʊ/",
       "ipaUs": "/ˈɔːdioʊ/",
       "example": "The audio quality of this recording is excellent.",
-      "exampleTranslation": "Chất lượng âm thanh của bản ghi âm này rất tuyệt vời."
+      "exampleVi": "Chất lượng âm thanh của bản ghi âm này rất tuyệt vời.",
+      "definition": "connected with sound that is recorded, broadcast, or heard",
+      "definitionVi": "liên quan đến âm thanh được ghi lại, phát sóng hoặc nghe thấy"
     },
     {
       "term": "automatic",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˌɔːtəˈmætɪk/",
       "ipaUs": "/ˌɔːtəˈmætɪk/",
       "example": "The doors are automatic and open when you approach.",
-      "exampleTranslation": "Các cánh cửa tự động mở khi bạn đến gần."
+      "exampleVi": "Các cánh cửa tự động mở khi bạn đến gần.",
+      "definition": "able to work by itself without human control",
+      "definitionVi": "có thể tự vận hành mà không cần con người điều khiển"
     },
     {
       "term": "automatically",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˌɔːtəˈmætɪkli/",
       "ipaUs": "/ˌɔːtəˈmætɪkli/",
       "example": "The system automatically saves your work every five minutes.",
-      "exampleTranslation": "Hệ thống tự động lưu công việc của bạn mỗi năm phút."
+      "exampleVi": "Hệ thống tự động lưu công việc của bạn mỗi năm phút.",
+      "definition": "by a machine or process without human control",
+      "definitionVi": "bởi máy móc hoặc quy trình mà không cần con người điều khiển"
     },
     {
       "term": "cable",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈkeɪbl/",
       "ipaUs": "/ˈkeɪbl/",
       "example": "Plug the cable into the back of the TV.",
-      "exampleTranslation": "Cắm dây cáp vào phía sau tivi."
+      "exampleVi": "Cắm dây cáp vào phía sau tivi.",
+      "definition": "a thick wire covered with plastic used to carry electricity or signals",
+      "definitionVi": "dây kim loại dày bọc nhựa dùng để truyền điện hoặc tín hiệu"
     },
     {
       "term": "cell",
@@ -191,7 +231,9 @@
       "ipaUk": "/sel/",
       "ipaUs": "/sel/",
       "example": "The human body is made up of millions of cells.",
-      "exampleTranslation": "Cơ thể con người được tạo thành từ hàng triệu tế bào."
+      "exampleVi": "Cơ thể con người được tạo thành từ hàng triệu tế bào.",
+      "definition": "the smallest basic unit of a living animal or plant",
+      "definitionVi": "đơn vị cơ bản nhỏ nhất của một sinh vật sống như động vật hay thực vật"
     },
     {
       "term": "biological",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˌbaɪəˈlɒdʒɪkl/",
       "ipaUs": "/ˌbaɪəˈlɑːdʒɪkl/",
       "example": "The biological diversity of the rainforest is amazing.",
-      "exampleTranslation": "Sự đa dạng sinh học của rừng mưa thật đáng kinh ngạc."
+      "exampleVi": "Sự đa dạng sinh học của rừng mưa thật đáng kinh ngạc.",
+      "definition": "relating to living things and the processes of life",
+      "definitionVi": "liên quan đến các sinh vật sống và quá trình của sự sống"
     },
     {
       "term": "classify",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈklæsɪfaɪ/",
       "ipaUs": "/ˈklæsɪfaɪ/",
       "example": "We need to classify these documents by date.",
-      "exampleTranslation": "Chúng ta cần phân loại các tài liệu này theo ngày."
+      "exampleVi": "Chúng ta cần phân loại các tài liệu này theo ngày.",
+      "definition": "to arrange people or things into groups according to their shared features",
+      "definitionVi": "sắp xếp người hoặc vật vào các nhóm theo đặc điểm chung của chúng"
     },
     {
       "term": "disc",
@@ -218,7 +264,9 @@
       "ipaUk": "/dɪsk/",
       "ipaUs": "/dɪsk/",
       "example": "He threw a flying disc to the dog.",
-      "exampleTranslation": "Anh ấy ném chiếc đĩa bay cho con chó."
+      "exampleVi": "Anh ấy ném chiếc đĩa bay cho con chó.",
+      "definition": "a flat, thin, circular object",
+      "definitionVi": "vật thể mỏng, phẳng và có hình tròn"
     },
     {
       "term": "disk",
@@ -227,7 +275,9 @@
       "ipaUk": "/dɪsk/",
       "ipaUs": "/dɪsk/",
       "example": "I saved the file on a disk.",
-      "exampleTranslation": "Tôi đã lưu tệp vào một cái đĩa."
+      "exampleVi": "Tôi đã lưu tệp vào một cái đĩa.",
+      "definition": "a flat magnetic device used for storing computer data",
+      "definitionVi": "thiết bị từ tính phẳng dùng để lưu trữ dữ liệu máy tính"
     },
     {
       "term": "finding",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈfaɪndɪŋ/",
       "ipaUs": "/ˈfaɪndɪŋ/",
       "example": "The scientist presented her findings at the conference.",
-      "exampleTranslation": "Nhà khoa học đã trình bày các phát hiện của mình tại hội nghị."
+      "exampleVi": "Nhà khoa học đã trình bày các phát hiện của mình tại hội nghị.",
+      "definition": "a piece of information learned as a result of research or study",
+      "definitionVi": "thông tin được tìm ra nhờ kết quả của nghiên cứu hay tìm hiểu"
     },
     {
       "term": "database",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈdeɪtəbeɪs/",
       "ipaUs": "/ˈdeɪtəbeɪs/",
       "example": "The company uses a database to manage employee records.",
-      "exampleTranslation": "Công ty sử dụng cơ sở dữ liệu để quản lý hồ sơ nhân viên."
+      "exampleVi": "Công ty sử dụng cơ sở dữ liệu để quản lý hồ sơ nhân viên.",
+      "definition": "an organized collection of information stored on a computer",
+      "definitionVi": "tập hợp thông tin có tổ chức được lưu trữ trên máy tính"
     },
     {
       "term": "delete",
@@ -254,7 +308,9 @@
       "ipaUk": "/dɪˈliːt/",
       "ipaUs": "/dɪˈliːt/",
       "example": "Please delete the old files from the computer.",
-      "exampleTranslation": "Vui lòng xoá các tệp cũ khỏi máy tính."
+      "exampleVi": "Vui lòng xoá các tệp cũ khỏi máy tính.",
+      "definition": "to remove information or files from a computer system",
+      "definitionVi": "xóa bỏ thông tin hoặc tệp tin khỏi hệ thống máy tính"
     },
     {
       "term": "install",
@@ -263,7 +319,9 @@
       "ipaUk": "/ɪnˈstɔːl/",
       "ipaUs": "/ɪnˈstɔːl/",
       "example": "They installed a new air conditioner in the office.",
-      "exampleTranslation": "Họ lắp đặt một máy điều hoà mới trong văn phòng."
+      "exampleVi": "Họ lắp đặt một máy điều hoà mới trong văn phòng.",
+      "definition": "to put equipment or software into place so it is ready to use",
+      "definitionVi": "đặt thiết bị hoặc phần mềm vào đúng vị trí để sẵn sàng sử dụng"
     },
     {
       "term": "electronics",
@@ -272,7 +330,9 @@
       "ipaUk": "/ɪˌlekˈtrɒnɪks/",
       "ipaUs": "/ɪˌlekˈtrɑːnɪks/",
       "example": "He studies electronics at university.",
-      "exampleTranslation": "Anh ấy học điện tử học ở đại học."
+      "exampleVi": "Anh ấy học điện tử học ở đại học.",
+      "definition": "the science and study of electric currents and electronic devices",
+      "definitionVi": "ngành khoa học nghiên cứu về dòng điện và các thiết bị điện tử"
     },
     {
       "term": "evolution",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˌiːvəˈluːʃn/",
       "ipaUs": "/ˌevəˈluːʃn/",
       "example": "Darwin developed the theory of evolution.",
-      "exampleTranslation": "Darwin đã phát triển thuyết tiến hoá."
+      "exampleVi": "Darwin đã phát triển thuyết tiến hoá.",
+      "definition": "the gradual change and development of living things over many generations",
+      "definitionVi": "sự thay đổi và phát triển dần dần của sinh vật qua nhiều thế hệ"
     },
     {
       "term": "motor",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈməʊtə(r)/",
       "ipaUs": "/ˈmoʊtər/",
       "example": "The motor of the car is very powerful.",
-      "exampleTranslation": "Động cơ của chiếc xe rất mạnh mẽ."
+      "exampleVi": "Động cơ của chiếc xe rất mạnh mẽ.",
+      "definition": "a machine that uses electricity or fuel to produce movement",
+      "definitionVi": "cỗ máy sử dụng điện hoặc nhiên liệu để tạo ra chuyển động"
     },
     {
       "term": "observation",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˌɒbzəˈveɪʃn/",
       "ipaUs": "/ˌɑːbzərˈveɪʃn/",
       "example": "His observation of the birds was very detailed.",
-      "exampleTranslation": "Sự quan sát của anh ấy về những con chim rất chi tiết."
+      "exampleVi": "Sự quan sát của anh ấy về những con chim rất chi tiết.",
+      "definition": "the act of watching someone or something carefully to gain knowledge",
+      "definitionVi": "hành động theo dõi ai hoặc cái gì cẩn thận để thu thập kiến thức"
     },
     {
       "term": "observe",
@@ -308,7 +374,9 @@
       "ipaUk": "/əbˈzɜːv/",
       "ipaUs": "/əbˈzɜːrv/",
       "example": "Scientists observe the stars at night.",
-      "exampleTranslation": "Các nhà khoa học quan sát các ngôi sao vào ban đêm."
+      "exampleVi": "Các nhà khoa học quan sát các ngôi sao vào ban đêm.",
+      "definition": "to watch something carefully to see what happens or learn about it",
+      "definitionVi": "theo dõi thứ gì đó cẩn thận để xem điều gì xảy ra hoặc tìm hiểu về nó"
     },
     {
       "term": "gene",
@@ -317,7 +385,9 @@
       "ipaUk": "/dʒiːn/",
       "ipaUs": "/dʒiːn/",
       "example": "Genes determine many of our physical traits.",
-      "exampleTranslation": "Gen quy định nhiều đặc điểm thể chất của chúng ta."
+      "exampleVi": "Gen quy định nhiều đặc điểm thể chất của chúng ta.",
+      "definition": "a part of a cell that controls how an animal or plant develops",
+      "definitionVi": "một phần của tế bào kiểm soát cách động vật hoặc thực vật phát triển"
     },
     {
       "term": "genetic",
@@ -326,7 +396,9 @@
       "ipaUk": "/dʒəˈnetɪk/",
       "ipaUs": "/dʒəˈnetɪk/",
       "example": "Some diseases have a genetic component.",
-      "exampleTranslation": "Một số bệnh có yếu tố di truyền."
+      "exampleVi": "Một số bệnh có yếu tố di truyền.",
+      "definition": "relating to genes and characteristics passed from parents to children",
+      "definitionVi": "liên quan đến gen và các đặc điểm truyền từ cha mẹ sang con cái"
     },
     {
       "term": "graphic",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈɡræfɪk/",
       "ipaUs": "/ˈɡræfɪk/",
       "example": "The book contains graphic illustrations of the process.",
-      "exampleTranslation": "Cuốn sách chứa các minh hoạ đồ hoạ về quy trình."
+      "exampleVi": "Cuốn sách chứa các minh hoạ đồ hoạ về quy trình.",
+      "definition": "connected with drawings, designs, or pictures",
+      "definitionVi": "liên quan đến các bản vẽ, thiết kế hoặc tranh ảnh"
     },
     {
       "term": "graphics",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈɡræfɪks/",
       "ipaUs": "/ˈɡræfɪks/",
       "example": "The graphics in this video game are amazing.",
-      "exampleTranslation": "Đồ hoạ trong trò chơi điện tử này thật tuyệt vời."
+      "exampleVi": "Đồ hoạ trong trò chơi điện tử này thật tuyệt vời.",
+      "definition": "images, drawings, and designs shown on a computer screen",
+      "definitionVi": "hình ảnh, bản vẽ và thiết kế được hiển thị trên màn hình máy tính"
     },
     {
       "term": "icon",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈaɪkɒn/",
       "ipaUs": "/ˈaɪkɑːn/",
       "example": "Click on the printer icon to print the document.",
-      "exampleTranslation": "Nhấp vào biểu tượng máy in để in tài liệu."
+      "exampleVi": "Nhấp vào biểu tượng máy in để in tài liệu.",
+      "definition": "a small picture or symbol on a computer screen that represents a program",
+      "definitionVi": "hình ảnh hoặc biểu tượng nhỏ trên màn hình máy tính đại diện cho một chương trình"
     },
     {
       "term": "rubber",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈrʌbə(r)/",
       "ipaUs": "/ˈrʌbər/",
       "example": "The tyres are made of rubber.",
-      "exampleTranslation": "Lốp xe được làm bằng cao su."
+      "exampleVi": "Lốp xe được làm bằng cao su.",
+      "definition": "a strong, stretchy material made from the liquid of a tropical tree or from chemicals",
+      "definitionVi": "chất liệu dẻo và bền làm từ mủ cây nhiệt đới hoặc từ hóa chất"
     },
     {
       "term": "satellite",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈsætəlaɪt/",
       "ipaUs": "/ˈsætəlaɪt/",
       "example": "The match was broadcast live by satellite.",
-      "exampleTranslation": "Trận đấu được truyền hình trực tiếp qua vệ tinh."
+      "exampleVi": "Trận đấu được truyền hình trực tiếp qua vệ tinh.",
+      "definition": "a machine sent into space that moves around the earth to collect information or send signals",
+      "definitionVi": "thiết bị được đưa vào vũ trụ quay quanh trái đất để thu thập thông tin hoặc phát tín hiệu"
     },
     {
       "term": "innovation",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˌɪnəˈveɪʃn/",
       "ipaUs": "/ˌɪnəˈveɪʃn/",
       "example": "The innovation changed the industry.",
-      "exampleTranslation": "Sự đổi mới đã thay đổi ngành công nghiệp."
+      "exampleVi": "Sự đổi mới đã thay đổi ngành công nghiệp.",
+      "definition": "a new idea, method, or product that is introduced for the first time",
+      "definitionVi": "ý tưởng, phương pháp hoặc sản phẩm mới được giới thiệu lần đầu tiên"
     },
     {
       "term": "innovative",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈɪnəveɪtɪv/",
       "ipaUs": "/ˈɪnəveɪtɪv/",
       "example": "She has many innovative ideas.",
-      "exampleTranslation": "Cô ấy có nhiều ý tưởng đổi mới."
+      "exampleVi": "Cô ấy có nhiều ý tưởng đổi mới.",
+      "definition": "describes new, original, and advanced ideas or methods",
+      "definitionVi": "mô tả những ý tưởng hoặc phương pháp mới mẻ, độc đáo và tiên tiến"
     },
     {
       "term": "installation",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˌɪnstəˈleɪʃn/",
       "ipaUs": "/ˌɪnstəˈleɪʃn/",
       "example": "The installation of the new air conditioning system took two days.",
-      "exampleTranslation": "Việc lắp đặt hệ thống điều hoà mới mất hai ngày."
+      "exampleVi": "Việc lắp đặt hệ thống điều hoà mới mất hai ngày.",
+      "definition": "the act of putting equipment or software in place so that it is ready to use",
+      "definitionVi": "hành động đặt thiết bị hoặc cài phần mềm vào đúng vị trí để sẵn sàng sử dụng"
     },
     {
       "term": "intellectual",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˌɪntəˈlektʃuəl/",
       "ipaUs": "/ˌɪntəˈlektʃuəl/",
       "example": "She enjoys intellectual conversations about philosophy.",
-      "exampleTranslation": "Cô ấy thích những cuộc trò chuyện thuộc trí tuệ về triết học."
+      "exampleVi": "Cô ấy thích những cuộc trò chuyện thuộc trí tuệ về triết học.",
+      "definition": "connected with the ability to think, reason, and understand things deeply",
+      "definitionVi": "liên quan đến khả năng suy nghĩ, lập luận và hiểu biết sâu sắc"
     },
     {
       "term": "steel",
@@ -416,7 +506,9 @@
       "ipaUk": "/stiːl/",
       "ipaUs": "/stiːl/",
       "example": "The bridge is made of steel.",
-      "exampleTranslation": "Cây cầu được làm bằng thép."
+      "exampleVi": "Cây cầu được làm bằng thép.",
+      "definition": "a very strong metal made mostly of iron and carbon, used in buildings and vehicles",
+      "definitionVi": "loại kim loại rất bền làm từ sắt và cacbon, dùng trong xây dựng và xe cộ"
     },
     {
       "term": "lens",
@@ -425,7 +517,9 @@
       "ipaUk": "/lenz/",
       "ipaUs": "/lenz/",
       "example": "The camera lens needs to be cleaned.",
-      "exampleTranslation": "Ống kính máy ảnh cần được lau sạch."
+      "exampleVi": "Ống kính máy ảnh cần được lau sạch.",
+      "definition": "a curved piece of glass or plastic that makes things look larger, clearer, or closer",
+      "definitionVi": "mảnh thủy tinh hoặc nhựa cong giúp nhìn vật thể to hơn, rõ hơn hoặc gần hơn"
     },
     {
       "term": "mechanical",
@@ -434,7 +528,9 @@
       "ipaUk": "/məˈkænɪkl/",
       "ipaUs": "/məˈkænɪkl/",
       "example": "They used a mechanical digger to move the soil.",
-      "exampleTranslation": "Họ dùng máy xúc để chuyển đất."
+      "exampleVi": "Họ dùng máy xúc để chuyển đất.",
+      "definition": "operated by or connected with machines and physical parts rather than electronic systems",
+      "definitionVi": "được vận hành bởi hoặc liên quan đến máy móc và bộ phận cơ học hơn là điện tử"
     },
     {
       "term": "universe",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈjuːnɪvɜːs/",
       "ipaUs": "/ˈjuːnɪvɜːrs/",
       "example": "Scientists are still exploring the mysteries of the universe.",
-      "exampleTranslation": "Các nhà khoa học vẫn đang khám phá những bí ẩn của vũ trụ."
+      "exampleVi": "Các nhà khoa học vẫn đang khám phá những bí ẩn của vũ trụ.",
+      "definition": "the whole of space and everything in it, including the earth, planets, and stars",
+      "definitionVi": "toàn bộ không gian và mọi thứ bên trong, gồm cả trái đất, các hành tinh và ngôi sao"
     },
     {
       "term": "motion",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈməʊʃn/",
       "ipaUs": "/ˈmoʊʃn/",
       "example": "The motion of the train made me feel sleepy.",
-      "exampleTranslation": "Chuyển động của tàu khiến tôi buồn ngủ."
+      "exampleVi": "Chuyển động của tàu khiến tôi buồn ngủ.",
+      "definition": "the act or process of moving or changing position",
+      "definitionVi": "hành động hoặc quá trình di chuyển hay thay đổi vị trí"
     },
     {
       "term": "wire",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈwaɪə(r)/",
       "ipaUs": "/ˈwaɪər/",
       "example": "The electrician connected the wires carefully.",
-      "exampleTranslation": "Thợ điện đã nối các dây điện một cách cẩn thận."
+      "exampleVi": "Thợ điện đã nối các dây điện một cách cẩn thận.",
+      "definition": "a long thin piece of metal used to carry electricity or fasten things",
+      "definitionVi": "sợi kim loại dài và mảnh dùng để dẫn điện hoặc buộc chặt đồ vật"
     },
     {
       "term": "observer",
@@ -470,7 +572,9 @@
       "ipaUk": "/əbˈzɜːvə(r)/",
       "ipaUs": "/əbˈzɜːrvər/",
       "example": "The observer took notes during the experiment.",
-      "exampleTranslation": "Người quan sát đã ghi chép trong suốt thí nghiệm."
+      "exampleVi": "Người quan sát đã ghi chép trong suốt thí nghiệm.",
+      "definition": "a person who watches someone or something carefully, especially to learn or report something",
+      "definitionVi": "người theo dõi cẩn thận ai đó hoặc vật gì, nhất là để tìm hiểu hay báo cáo"
     },
     {
       "term": "password",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈpɑːswɜːd/",
       "ipaUs": "/ˈpæswɜːrd/",
       "example": "Enter your password to log in.",
-      "exampleTranslation": "Nhập mật khẩu của bạn để đăng nhập."
+      "exampleVi": "Nhập mật khẩu của bạn để đăng nhập.",
+      "definition": "a secret word or phrase that you type into a computer to use a system or website",
+      "definitionVi": "từ hoặc chuỗi ký tự bí mật nhập vào máy tính để truy cập hệ thống hay trang web"
     },
     {
       "term": "probability",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˌprɒbəˈbɪləti/",
       "ipaUs": "/ˌprɑːbəˈbɪləti/",
       "example": "The probability of rain tomorrow is high.",
-      "exampleTranslation": "Xác suất mưa vào ngày mai là cao."
+      "exampleVi": "Xác suất mưa vào ngày mai là cao.",
+      "definition": "how likely it is that something will happen",
+      "definitionVi": "mức độ có khả năng xảy ra của một sự việc nào đó"
     },
     {
       "term": "programming",
@@ -497,7 +605,9 @@
       "ipaUk": "/ˈprəʊɡræmɪŋ/",
       "ipaUs": "/ˈproʊɡræmɪŋ/",
       "example": "She is studying computer programming.",
-      "exampleTranslation": "Cô ấy đang học lập trình máy tính."
+      "exampleVi": "Cô ấy đang học lập trình máy tính.",
+      "definition": "the activity of writing coded instructions for a computer to perform tasks",
+      "definitionVi": "hoạt động viết các tập lệnh mã hóa để máy tính thực hiện các tác vụ"
     },
     {
       "term": "questionnaire",
@@ -506,7 +616,9 @@
       "ipaUk": "/ˌkwestʃəˈneə(r)/",
       "ipaUs": "/ˌkwestʃəˈner/",
       "example": "Please complete this questionnaire about your shopping habits.",
-      "exampleTranslation": "Vui lòng hoàn thành bảng câu hỏi này về thói quen mua sắm của bạn."
+      "exampleVi": "Vui lòng hoàn thành bảng câu hỏi này về thói quen mua sắm của bạn.",
+      "definition": "a printed or online list of questions used to gather information from people",
+      "definitionVi": "bản in hoặc danh sách câu hỏi trực tuyến dùng để thu thập thông tin từ mọi người"
     },
     {
       "term": "receiver",
@@ -515,7 +627,9 @@
       "ipaUk": "/rɪˈsiːvə(r)/",
       "ipaUs": "/rɪˈsiːvər/",
       "example": "She picked up the receiver and dialled the number.",
-      "exampleTranslation": "Cô ấy nhấc ống nghe và quay số."
+      "exampleVi": "Cô ấy nhấc ống nghe và quay số.",
+      "definition": "the part of a telephone that you hold next to your ear and mouth",
+      "definitionVi": "bộ phận của điện thoại mà bạn áp vào tai và miệng khi nói chuyện"
     },
     {
       "term": "rocket",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈrɒkɪt/",
       "ipaUs": "/ˈrɑːkɪt/",
       "example": "The rocket launched successfully into space.",
-      "exampleTranslation": "Tên lửa đã phóng thành công vào không gian."
+      "exampleVi": "Tên lửa đã phóng thành công vào không gian.",
+      "definition": "a vehicle shaped like a tube that travels very fast through space by burning fuel",
+      "definitionVi": "phương tiện hình ống di chuyển rất nhanh vào không gian bằng cách đốt nhiên liệu"
     },
     {
       "term": "technological",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˌteknəˈlɒdʒɪkl/",
       "ipaUs": "/ˌteknəˈlɑːdʒɪkl/",
       "example": "The company invests in technological research.",
-      "exampleTranslation": "Công ty đầu tư vào nghiên cứu công nghệ."
+      "exampleVi": "Công ty đầu tư vào nghiên cứu công nghệ.",
+      "definition": "connected with the practical use of scientific knowledge in industry and daily life",
+      "definitionVi": "liên quan đến việc ứng dụng kiến thức khoa học vào đời sống và công nghiệp"
     },
     {
       "term": "testing",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈtestɪŋ/",
       "ipaUs": "/ˈtestɪŋ/",
       "example": "The testing of new products is essential.",
-      "exampleTranslation": "Việc kiểm tra sản phẩm mới là cần thiết."
+      "exampleVi": "Việc kiểm tra sản phẩm mới là cần thiết.",
+      "definition": "the act of checking something carefully to see if it works well or is safe",
+      "definitionVi": "hành động kiểm tra kỹ lưỡng để xem thứ gì đó có hoạt động tốt hay an toàn không"
     },
     {
       "term": "artificial intelligence",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/",
       "ipaUs": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
       "example": "Artificial intelligence is changing many industries.",
-      "exampleTranslation": "Trí tuệ nhân tạo đang thay đổi nhiều ngành công nghiệp."
+      "exampleVi": "Trí tuệ nhân tạo đang thay đổi nhiều ngành công nghiệp.",
+      "definition": "the ability of computer systems to copy human intelligence, such as learning and problem solving",
+      "definitionVi": "khả năng hệ thống máy tính mô phỏng trí tuệ con người như học tập và giải quyết vấn đề"
     },
     {
       "term": "climate science",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈklaɪmət ˈsaɪəns/",
       "ipaUs": "/ˈklaɪmət ˈsaɪəns/",
       "example": "Climate science informs the city's new flood defences.",
-      "exampleTranslation": "Khoa học khí hậu cung cấp cơ sở cho hệ thống phòng chống lũ mới của thành phố."
+      "exampleVi": "Khoa học khí hậu cung cấp cơ sở cho hệ thống phòng chống lũ mới của thành phố.",
+      "definition": "the scientific study of long-term weather patterns and changes in the earth's atmosphere",
+      "definitionVi": "ngành nghiên cứu khoa học về thời tiết dài hạn và sự biến đổi khí quyển trái đất"
     },
     {
       "term": "cloud computing",
@@ -569,7 +693,9 @@
       "ipaUk": "/klaʊd kəmˈpjuːtɪŋ/",
       "ipaUs": "/klaʊd kəmˈpjuːtɪŋ/",
       "example": "Cloud computing lets the start-up scale without buying servers.",
-      "exampleTranslation": "Điện toán đám mây cho phép công ty khởi nghiệp mở rộng mà không cần mua máy chủ."
+      "exampleVi": "Điện toán đám mây cho phép công ty khởi nghiệp mở rộng mà không cần mua máy chủ.",
+      "definition": "the practice of storing and accessing computer services and files over the internet",
+      "definitionVi": "việc lưu trữ và truy cập các dịch vụ và tệp máy tính thông qua mạng internet"
     },
     {
       "term": "cybersecurity",
@@ -578,7 +704,9 @@
       "ipaUk": "/ˌsaɪbəsɪˈkjʊərəti/",
       "ipaUs": "/ˌsaɪbərsɪˈkjʊrəti/",
       "example": "A single phishing email exposed gaps in the firm's cybersecurity.",
-      "exampleTranslation": "Một email lừa đảo duy nhất đã phơi bày những lỗ hổng trong hệ thống an ninh mạng của công ty."
+      "exampleVi": "Một email lừa đảo duy nhất đã phơi bày những lỗ hổng trong hệ thống an ninh mạng của công ty.",
+      "definition": "the practice of protecting computers, networks, and data from online attacks or theft",
+      "definitionVi": "hoạt động bảo vệ máy tính, mạng và dữ liệu khỏi các cuộc tấn công hay đánh cắp trực tuyến"
     },
     {
       "term": "data privacy",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈdeɪtə ˈprɪvəsi/",
       "ipaUs": "/ˈdeɪtə ˈpraɪvəsi/",
       "example": "Weak data privacy rules let apps sell users' location histories.",
-      "exampleTranslation": "Các quy định lỏng lẻo về quyền riêng tư dữ liệu cho phép ứng dụng bán lịch sử vị trí của người dùng."
+      "exampleVi": "Các quy định lỏng lẻo về quyền riêng tư dữ liệu cho phép ứng dụng bán lịch sử vị trí của người dùng.",
+      "definition": "the right of individuals to control how their personal information is collected and shared online",
+      "definitionVi": "quyền cá nhân trong việc kiểm soát cách thu thập và chia sẻ thông tin cá nhân trên mạng"
     },
     {
       "term": "data quality",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˈdeɪtə ˈkwɒləti/",
       "ipaUs": "/ˈdeɪtə ˈkwɑːləti/",
       "example": "Poor data quality skewed the census for a decade.",
-      "exampleTranslation": "Chất lượng dữ liệu kém đã làm sai lệch cuộc điều tra dân số suốt một thập kỷ."
+      "exampleVi": "Chất lượng dữ liệu kém đã làm sai lệch cuộc điều tra dân số suốt một thập kỷ.",
+      "definition": "the state of information being accurate, complete, and reliable for use",
+      "definitionVi": "tình trạng dữ liệu chính xác, đầy đủ và đáng tin cậy để phục vụ mục đích sử dụng"
     },
     {
       "term": "digital literacy",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
       "ipaUs": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
       "example": "Digital literacy classes taught grandparents to spot scams.",
-      "exampleTranslation": "Các lớp học về năng lực sử dụng công nghệ số đã dạy ông bà cách nhận biết các chiêu lừa đảo."
+      "exampleVi": "Các lớp học về năng lực sử dụng công nghệ số đã dạy ông bà cách nhận biết các chiêu lừa đảo.",
+      "definition": "the ability to use computers, the internet, and other electronic devices effectively",
+      "definitionVi": "khả năng sử dụng máy tính, mạng internet và các thiết bị điện tử một cách hiệu quả"
     },
     {
       "term": "digital safety for children",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈdɪdʒɪtl ˈseɪfti fə(r) ˈtʃɪldrən/",
       "ipaUs": "/ˈdɪdʒɪtl ˈseɪfti fər ˈtʃɪldrən/",
       "example": "Schools teach digital safety for children alongside reading.",
-      "exampleTranslation": "Các trường dạy an toàn số cho trẻ em song song với việc đọc."
+      "exampleVi": "Các trường dạy an toàn số cho trẻ em song song với việc đọc.",
+      "definition": "practices that protect young people from online dangers like harmful content and cyberbullying",
+      "definitionVi": "các biện pháp bảo vệ trẻ em khỏi nguy cơ mạng như nội dung xấu và bắt nạt trực tuyến"
     },
     {
       "term": "energy research",
@@ -623,7 +759,9 @@
       "ipaUk": "/ˈenədʒi rɪˈsɜːtʃ/",
       "ipaUs": "/ˈenərdʒi ˈriːsɜːrtʃ/",
       "example": "Energy research at the university produced a cheaper solar cell.",
-      "exampleTranslation": "Nghiên cứu năng lượng tại trường đại học đã tạo ra một loại pin mặt trời rẻ hơn."
+      "exampleVi": "Nghiên cứu năng lượng tại trường đại học đã tạo ra một loại pin mặt trời rẻ hơn.",
+      "definition": "scientific study aimed at finding, developing, and improving power sources",
+      "definitionVi": "nghiên cứu khoa học nhằm tìm kiếm, phát triển và cải tiến các nguồn năng lượng"
     },
     {
       "term": "energy storage",
@@ -632,7 +770,9 @@
       "ipaUk": "/ˈenədʒi ˈstɔːrɪdʒ/",
       "ipaUs": "/ˈenərdʒi ˈstɔːrɪdʒ/",
       "example": "Home batteries provide energy storage for rooftop solar.",
-      "exampleTranslation": "Pin gia đình cung cấp khả năng lưu trữ năng lượng cho điện mặt trời trên mái nhà."
+      "exampleVi": "Pin gia đình cung cấp khả năng lưu trữ năng lượng cho điện mặt trời trên mái nhà.",
+      "definition": "the capture and holding of power produced now so that it can be used later",
+      "definitionVi": "việc thu thập và tích trữ nguồn điện tạo ra để có thể sử dụng vào lúc khác"
     },
     {
       "term": "ethical technology",
@@ -641,7 +781,9 @@
       "ipaUk": "/ˈeθɪkl tekˈnɒlədʒi/",
       "ipaUs": "/ˈeθɪkl tekˈnɑːlədʒi/",
       "example": "The lab pledged to build ethical technology that respects privacy.",
-      "exampleTranslation": "Phòng thí nghiệm cam kết xây dựng công nghệ có đạo đức, tôn trọng quyền riêng tư."
+      "exampleVi": "Phòng thí nghiệm cam kết xây dựng công nghệ có đạo đức, tôn trọng quyền riêng tư.",
+      "definition": "devices and software designed and used in ways that are fair, safe, and moral",
+      "definitionVi": "thiết bị và phần mềm được tạo ra và sử dụng theo cách công bằng, an toàn và đúng đạo đức"
     },
     {
       "term": "field studies",
@@ -650,7 +792,9 @@
       "ipaUk": "/fiːld ˈstʌdiz/",
       "ipaUs": "/fiːld ˈstʌdiz/",
       "example": "Geography students spend a week on coastal field studies.",
-      "exampleTranslation": "Sinh viên địa lý dành một tuần cho các nghiên cứu thực địa ở vùng ven biển."
+      "exampleVi": "Sinh viên địa lý dành một tuần cho các nghiên cứu thực địa ở vùng ven biển.",
+      "definition": "practical research carried out in the real world rather than inside a laboratory or office",
+      "definitionVi": "nghiên cứu thực tế được thực hiện ngoài đời thực thay vì trong phòng thí nghiệm"
     },
     {
       "term": "green technology",
@@ -659,7 +803,9 @@
       "ipaUk": "/ɡriːn tekˈnɒlədʒi/",
       "ipaUs": "/ɡriːn tekˈnɑːlədʒi/",
       "example": "Green technology turned the landfill's methane into electricity.",
-      "exampleTranslation": "Công nghệ xanh đã biến khí methane từ bãi rác thành điện."
+      "exampleVi": "Công nghệ xanh đã biến khí methane từ bãi rác thành điện.",
+      "definition": "scientific inventions and equipment that protect nature and cause little damage to the environment",
+      "definitionVi": "các phát minh và thiết bị khoa học giúp bảo vệ thiên nhiên và ít gây hại cho môi trường"
     },
     {
       "term": "laboratory safety",
@@ -668,7 +814,9 @@
       "ipaUk": "/ləˈbɒrətri ˈseɪfti/",
       "ipaUs": "/ˈlæbrətɔːri ˈseɪfti/",
       "example": "A spill drill reinforced laboratory safety rules.",
-      "exampleTranslation": "Một buổi diễn tập xử lý tràn hoá chất đã củng cố các quy tắc an toàn phòng thí nghiệm."
+      "exampleVi": "Một buổi diễn tập xử lý tràn hoá chất đã củng cố các quy tắc an toàn phòng thí nghiệm.",
+      "definition": "rules and practices designed to prevent accidents and protect people while working in a lab",
+      "definitionVi": "các quy định và biện pháp giúp ngăn ngừa tai nạn và bảo vệ người làm việc trong phòng lab"
     },
     {
       "term": "peer review",
@@ -677,7 +825,9 @@
       "ipaUk": "/pɪə(r) rɪˈvjuː/",
       "ipaUs": "/pɪr rɪˈvjuː/",
       "example": "The paper was withdrawn after peer review found errors.",
-      "exampleTranslation": "Bài báo đã bị rút lại sau khi phản biện đồng cấp phát hiện ra sai sót."
+      "exampleVi": "Bài báo đã bị rút lại sau khi phản biện đồng cấp phát hiện ra sai sót.",
+      "definition": "the checking of academic work by other experts in the same area before it is published",
+      "definitionVi": "việc kiểm tra công trình học thuật bởi các chuyên gia cùng ngành trước khi xuất bản"
     },
     {
       "term": "privacy protection",
@@ -686,7 +836,9 @@
       "ipaUk": "/ˈprɪvəsi prəˈtekʃn/",
       "ipaUs": "/ˈpraɪvəsi prəˈtekʃn/",
       "example": "Encryption is the backbone of privacy protection.",
-      "exampleTranslation": "Mã hoá là xương sống của việc bảo vệ quyền riêng tư."
+      "exampleVi": "Mã hoá là xương sống của việc bảo vệ quyền riêng tư.",
+      "definition": "the act of keeping personal information safe from unauthorized access or misuse",
+      "definitionVi": "hành động giữ an toàn thông tin cá nhân khỏi bị truy cập trái phép hoặc lạm dụng"
     },
     {
       "term": "public science education",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈpʌblɪk ˈsaɪəns ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈpʌblɪk ˈsaɪəns ˌedʒuˈkeɪʃn/",
       "example": "The observatory's open nights are public science education at its best.",
-      "exampleTranslation": "Những đêm mở cửa của đài thiên văn là hình mẫu của giáo dục khoa học cho công chúng."
+      "exampleVi": "Những đêm mở cửa của đài thiên văn là hình mẫu của giáo dục khoa học cho công chúng.",
+      "definition": "teaching that helps general citizens learn about and understand scientific ideas",
+      "definitionVi": "hoạt động giảng dạy giúp người dân nói chung học hỏi và hiểu các ý tưởng khoa học"
     },
     {
       "term": "public trust in science",
@@ -704,7 +858,9 @@
       "ipaUk": "/ˈpʌblɪk trʌst ɪn ˈsaɪəns/",
       "ipaUs": "/ˈpʌblɪk trʌst ɪn ˈsaɪəns/",
       "example": "Clear communication rebuilt public trust in science after the scare.",
-      "exampleTranslation": "Truyền thông rõ ràng đã xây dựng lại niềm tin của công chúng vào khoa học sau vụ hoảng loạn."
+      "exampleVi": "Truyền thông rõ ràng đã xây dựng lại niềm tin của công chúng vào khoa học sau vụ hoảng loạn.",
+      "definition": "the general belief and confidence of society in scientific knowledge and discoveries",
+      "definitionVi": "niềm tin và sự an tâm chung của xã hội vào kiến thức và các phát hiện khoa học"
     },
     {
       "term": "research ethics",
@@ -713,7 +869,9 @@
       "ipaUk": "/rɪˈsɜːtʃ ˈeθɪks/",
       "ipaUs": "/ˈriːsɜːrtʃ ˈeθɪks/",
       "example": "A review board enforces research ethics for every study.",
-      "exampleTranslation": "Một hội đồng thẩm định thực thi đạo đức nghiên cứu cho mọi công trình."
+      "exampleVi": "Một hội đồng thẩm định thực thi đạo đức nghiên cứu cho mọi công trình.",
+      "definition": "moral rules and principles that guide scientists to conduct studies honestly and safely",
+      "definitionVi": "các nguyên tắc đạo đức hướng dẫn nhà khoa học thực hiện nghiên cứu trung thực và an toàn"
     },
     {
       "term": "research funding",
@@ -722,7 +880,9 @@
       "ipaUk": "/rɪˈsɜːtʃ ˈfʌndɪŋ/",
       "ipaUs": "/ˈriːsɜːrtʃ ˈfʌndɪŋ/",
       "example": "A drop in research funding stalled the cancer project.",
-      "exampleTranslation": "Việc cắt giảm kinh phí nghiên cứu đã khiến dự án về ung thư bị đình trệ."
+      "exampleVi": "Việc cắt giảm kinh phí nghiên cứu đã khiến dự án về ung thư bị đình trệ.",
+      "definition": "money provided by governments or organizations to support academic or scientific studies",
+      "definitionVi": "tiền do chính phủ hoặc các tổ chức cung cấp để hỗ trợ các nghiên cứu học thuật hoặc khoa học"
     },
     {
       "term": "science communication",
@@ -731,7 +891,9 @@
       "ipaUk": "/ˈsaɪəns kəˌmjuːnɪˈkeɪʃn/",
       "ipaUs": "/ˈsaɪəns kəˌmjuːnɪˈkeɪʃn/",
       "example": "Good science communication turned the study into plain advice.",
-      "exampleTranslation": "Truyền thông khoa học tốt đã biến nghiên cứu thành những lời khuyên dễ hiểu."
+      "exampleVi": "Truyền thông khoa học tốt đã biến nghiên cứu thành những lời khuyên dễ hiểu.",
+      "definition": "the practice of sharing scientific knowledge and ideas with the general public in an easy-to-understand way",
+      "definitionVi": "hoạt động chia sẻ kiến thức và ý tưởng khoa học với công chúng theo cách dễ hiểu"
     },
     {
       "term": "statistical training",
@@ -740,7 +902,9 @@
       "ipaUk": "/stəˈtɪstɪkl ˈtreɪnɪŋ/",
       "ipaUs": "/stəˈtɪstɪkl ˈtreɪnɪŋ/",
       "example": "Statistical training helped the nurses read the trial data.",
-      "exampleTranslation": "Đào tạo thống kê đã giúp các y tá đọc được dữ liệu thử nghiệm."
+      "exampleVi": "Đào tạo thống kê đã giúp các y tá đọc được dữ liệu thử nghiệm.",
+      "definition": "instruction that teaches people how to collect, analyze, and interpret numerical data",
+      "definitionVi": "sự hướng dẫn dạy mọi người cách thu thập, phân tích và diễn giải số liệu thống kê"
     }
   ]
 }

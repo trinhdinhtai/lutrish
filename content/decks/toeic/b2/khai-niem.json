@@ -11,7 +11,9 @@
       "ipaUk": "/əˈprəʊtʃ/",
       "ipaUs": "/əˈproʊtʃ/",
       "example": "We need a new approach to the problem.",
-      "exampleTranslation": "Chúng ta cần một cách tiếp cận mới đối với vấn đề này."
+      "exampleVi": "Chúng ta cần một cách tiếp cận mới đối với vấn đề này.",
+      "definition": "a way of dealing with somebody or something",
+      "definitionVi": "cách thức giải quyết hoặc tiếp cận ai đó hay việc gì đó"
     },
     {
       "term": "assume",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈsjuːm/",
       "ipaUs": "/əˈsuːm/",
       "example": "I assume he will be late again.",
-      "exampleTranslation": "Tôi cho rằng anh ấy sẽ lại đến muộn."
+      "exampleVi": "Tôi cho rằng anh ấy sẽ lại đến muộn.",
+      "definition": "to think that something is true without having proof",
+      "definitionVi": "nghĩ rằng điều gì đó là đúng mà không có bằng chứng"
     },
     {
       "term": "concept",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈkɒnsept/",
       "ipaUs": "/ˈkɑːnsept/",
       "example": "The concept of freedom is difficult to define.",
-      "exampleTranslation": "Khái niệm về tự do rất khó định nghĩa."
+      "exampleVi": "Khái niệm về tự do rất khó định nghĩa.",
+      "definition": "an idea or principle that is connected with something",
+      "definitionVi": "một ý tưởng hoặc nguyên lý gắn liền với điều gì đó"
     },
     {
       "term": "principle",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈprɪnsəpl/",
       "ipaUs": "/ˈprɪnsəpl/",
       "example": "Honesty is a core principle of the company.",
-      "exampleTranslation": "Trung thực là một nguyên tắc cốt lõi của công ty."
+      "exampleVi": "Trung thực là một nguyên tắc cốt lõi của công ty.",
+      "definition": "a basic belief or rule that influences how you behave",
+      "definitionVi": "một niềm tin hoặc quy tắc cơ bản chi phối cách cư xử của bạn"
     },
     {
       "term": "aspect",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈæspekt/",
       "ipaUs": "/ˈæspekt/",
       "example": "We considered every aspect of the problem.",
-      "exampleTranslation": "Chúng tôi đã xem xét mọi khía cạnh của vấn đề."
+      "exampleVi": "Chúng tôi đã xem xét mọi khía cạnh của vấn đề.",
+      "definition": "one part of a situation, problem, or subject",
+      "definitionVi": "một phần của tình huống, vấn đề hoặc chủ đề"
     },
     {
       "term": "relevant",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈreləvənt/",
       "ipaUs": "/ˈreləvənt/",
       "example": "Please provide only relevant information.",
-      "exampleTranslation": "Vui lòng chỉ cung cấp thông tin liên quan."
+      "exampleVi": "Vui lòng chỉ cung cấp thông tin liên quan.",
+      "definition": "directly connected with and important to what is being discussed",
+      "definitionVi": "liên quan trực tiếp và quan trọng đến những gì đang được thảo luận"
     },
     {
       "term": "circumstance",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈsɜːkəmstəns/",
       "ipaUs": "/ˈsɜːrkəmstæns/",
       "example": "Under no circumstances should you open this door.",
-      "exampleTranslation": "Trong bất kỳ hoàn cảnh nào bạn cũng không được mở cánh cửa này."
+      "exampleVi": "Trong bất kỳ hoàn cảnh nào bạn cũng không được mở cánh cửa này.",
+      "definition": "a fact or condition connected with an event or action",
+      "definitionVi": "một sự việc hoặc điều kiện gắn liền với một sự kiện hay hành động"
     },
     {
       "term": "component",
@@ -74,7 +88,9 @@
       "ipaUk": "/kəmˈpəʊnənt/",
       "ipaUs": "/kəmˈpoʊnənt/",
       "example": "The engine is a vital component of the car.",
-      "exampleTranslation": "Động cơ là một thành phần quan trọng của chiếc xe."
+      "exampleVi": "Động cơ là một thành phần quan trọng của chiếc xe.",
+      "definition": "one of several parts that together make up a whole machine or system",
+      "definitionVi": "một trong nhiều bộ phận cấu thành nên một cỗ máy hay hệ thống"
     },
     {
       "term": "core",
@@ -83,7 +99,9 @@
       "ipaUk": "/kɔː(r)/",
       "ipaUs": "/kɔːr/",
       "example": "The core of the problem is lack of communication.",
-      "exampleTranslation": "Cốt lõi của vấn đề là thiếu giao tiếp."
+      "exampleVi": "Cốt lõi của vấn đề là thiếu giao tiếp.",
+      "definition": "the most important or central part of something",
+      "definitionVi": "phần quan trọng nhất hoặc trung tâm của một thứ gì đó"
     },
     {
       "term": "framework",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈfreɪmwɜːk/",
       "ipaUs": "/ˈfreɪmwɜːrk/",
       "example": "The report provides a framework for future research.",
-      "exampleTranslation": "Báo cáo đưa ra một khuôn khổ cho các nghiên cứu sau này."
+      "exampleVi": "Báo cáo đưa ra một khuôn khổ cho các nghiên cứu sau này.",
+      "definition": "a basic structure of ideas or rules that helps support future work",
+      "definitionVi": "cấu trúc cơ bản gồm các ý tưởng hoặc quy tắc giúp hỗ trợ công việc sau này"
     },
     {
       "term": "instance",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈɪnstəns/",
       "ipaUs": "/ˈɪnstəns/",
       "example": "In this instance, the customer was not satisfied with the service.",
-      "exampleTranslation": "Trong trường hợp này, khách hàng không hài lòng với dịch vụ."
+      "exampleVi": "Trong trường hợp này, khách hàng không hài lòng với dịch vụ.",
+      "definition": "a particular example or case of something",
+      "definitionVi": "một ví dụ hoặc trường hợp cụ thể của một điều gì đó"
     },
     {
       "term": "outcome",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈaʊtkʌm/",
       "ipaUs": "/ˈaʊtkʌm/",
       "example": "We are waiting for the outcome of the negotiations.",
-      "exampleTranslation": "Chúng tôi đang chờ đợi kết quả của các cuộc đàm phán."
+      "exampleVi": "Chúng tôi đang chờ đợi kết quả của các cuộc đàm phán.",
+      "definition": "the final result of an action, process, or meeting",
+      "definitionVi": "kết quả cuối cùng của một hành động, quá trình hoặc cuộc họp"
     },
     {
       "term": "register",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈredʒɪstə(r)/",
       "ipaUs": "/ˈredʒɪstər/",
       "example": "The hotel keeps a register of all guests.",
-      "exampleTranslation": "Khách sạn giữ một sổ đăng ký tất cả khách."
+      "exampleVi": "Khách sạn giữ một sổ đăng ký tất cả khách.",
+      "definition": "an official list or book for recording names and items",
+      "definitionVi": "danh sách hoặc sổ chính thức dùng để ghi tên và các mục"
     },
     {
       "term": "scheme",
@@ -128,7 +154,9 @@
       "ipaUk": "/skiːm/",
       "ipaUs": "/skiːm/",
       "example": "They introduced a new scheme to reduce traffic.",
-      "exampleTranslation": "Họ đã đưa ra một kế hoạch mới để giảm giao thông."
+      "exampleVi": "Họ đã đưa ra một kế hoạch mới để giảm giao thông.",
+      "definition": "an officially organized plan for doing something",
+      "definitionVi": "một kế hoạch được tổ chức chính thức để thực hiện việc gì đó"
     },
     {
       "term": "hence",
@@ -137,7 +165,9 @@
       "ipaUk": "/hens/",
       "ipaUs": "/hens/",
       "example": "He was late, hence he missed the bus.",
-      "exampleTranslation": "Anh ấy đến muộn, do đó anh ấy lỡ xe buýt."
+      "exampleVi": "Anh ấy đến muộn, do đó anh ấy lỡ xe buýt.",
+      "definition": "for this reason",
+      "definitionVi": "vì lý do này"
     },
     {
       "term": "internal",
@@ -146,7 +176,9 @@
       "ipaUk": "/ɪnˈtɜːnl/",
       "ipaUs": "/ɪnˈtɜːrnl/",
       "example": "The company is investigating internal fraud.",
-      "exampleTranslation": "Công ty đang điều tra gian lận nội bộ."
+      "exampleVi": "Công ty đang điều tra gian lận nội bộ.",
+      "definition": "connected with or existing inside something or inside an organization",
+      "definitionVi": "liên quan hoặc tồn tại bên trong một vật hay một tổ chức"
     },
     {
       "term": "external",
@@ -155,7 +187,9 @@
       "ipaUk": "/ɪkˈstɜːnl/",
       "ipaUs": "/ɪkˈstɜːrnl/",
       "example": "The external walls of the building need painting.",
-      "exampleTranslation": "Những bức tường bên ngoài của toà nhà cần được sơn."
+      "exampleVi": "Những bức tường bên ngoài của toà nhà cần được sơn.",
+      "definition": "connected with or located on the outside of something",
+      "definitionVi": "liên quan hoặc nằm ở mặt ngoài của một vật gì đó"
     },
     {
       "term": "notion",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈnəʊʃn/",
       "ipaUs": "/ˈnoʊʃn/",
       "example": "She has a clear notion of what she wants.",
-      "exampleTranslation": "Cô ấy có một khái niệm rõ ràng về điều mình muốn."
+      "exampleVi": "Cô ấy có một khái niệm rõ ràng về điều mình muốn.",
+      "definition": "an idea, belief, or understanding of something",
+      "definitionVi": "một ý tưởng, niềm tin hoặc sự hiểu biết về điều gì đó"
     },
     {
       "term": "objective",
@@ -173,7 +209,9 @@
       "ipaUk": "/əbˈdʒektɪv/",
       "ipaUs": "/əbˈdʒektɪv/",
       "example": "Our objective is to increase sales.",
-      "exampleTranslation": "Mục tiêu của chúng tôi là tăng doanh số."
+      "exampleVi": "Mục tiêu của chúng tôi là tăng doanh số.",
+      "definition": "something that you are trying to achieve",
+      "definitionVi": "điều mà bạn đang cố gắng đạt được"
     },
     {
       "term": "abstract",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈæbstrækt/",
       "ipaUs": "/ˈæbstrækt/",
       "example": "Love is an abstract concept.",
-      "exampleTranslation": "Tình yêu là một khái niệm trừu tượng."
+      "exampleVi": "Tình yêu là một khái niệm trừu tượng.",
+      "definition": "existing as an idea or feeling rather than as a physical object",
+      "definitionVi": "tồn tại dưới dạng ý tưởng hoặc cảm xúc thay vì một vật thể vật chất"
     },
     {
       "term": "furthermore",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˌfɜːðəˈmɔː(r)/",
       "ipaUs": "/ˌfɜːrðərˈmɔːr/",
       "example": "The plan is risky; furthermore, it is expensive.",
-      "exampleTranslation": "Kế hoạch này rủi ro; hơn nữa, nó còn tốn kém."
+      "exampleVi": "Kế hoạch này rủi ro; hơn nữa, nó còn tốn kém.",
+      "definition": "in addition to what has just been stated",
+      "definitionVi": "thêm vào những gì vừa mới được nêu ra"
     },
     {
       "term": "index",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈɪndeks/",
       "ipaUs": "/ˈɪndeks/",
       "example": "You can find the topic in the index at the back of the book.",
-      "exampleTranslation": "Bạn có thể tìm chủ đề trong chỉ mục ở cuối sách."
+      "exampleVi": "Bạn có thể tìm chủ đề trong chỉ mục ở cuối sách.",
+      "definition": "an alphabetical list at the back of a book showing where to find topics",
+      "definitionVi": "danh sách theo bảng chữ cái ở cuối sách chỉ ra nơi tìm các chủ đề"
     },
     {
       "term": "input",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈɪnpʊt/",
       "ipaUs": "/ˈɪnpʊt/",
       "example": "We need your input on this project.",
-      "exampleTranslation": "Chúng tôi cần ý kiến đóng góp của bạn cho dự án này."
+      "exampleVi": "Chúng tôi cần ý kiến đóng góp của bạn cho dự án này.",
+      "definition": "ideas, advice, or effort that you contribute to a project or discussion",
+      "definitionVi": "ý kiến, lời khuyên hoặc công sức mà bạn đóng góp vào một dự án hay cuộc thảo luận"
     },
     {
       "term": "comprise",
@@ -218,7 +264,9 @@
       "ipaUk": "/kəmˈpraɪz/",
       "ipaUs": "/kəmˈpraɪz/",
       "example": "The committee comprises ten members.",
-      "exampleTranslation": "Uỷ ban bao gồm mười thành viên."
+      "exampleVi": "Uỷ ban bao gồm mười thành viên.",
+      "definition": "to have particular parts or members that make up a whole",
+      "definitionVi": "có các phần hoặc thành viên cụ thể cấu thành nên một tổng thể"
     },
     {
       "term": "infer",
@@ -227,7 +275,9 @@
       "ipaUk": "/ɪnˈfɜː(r)/",
       "ipaUs": "/ɪnˈfɜːr/",
       "example": "From the evidence, we can infer that he was at the scene.",
-      "exampleTranslation": "Từ bằng chứng, chúng ta có thể suy ra rằng anh ta đã ở hiện trường."
+      "exampleVi": "Từ bằng chứng, chúng ta có thể suy ra rằng anh ta đã ở hiện trường.",
+      "definition": "to form an opinion or guess that something is true using facts that you have",
+      "definitionVi": "hình thành ý kiến hoặc suy đoán điều gì là đúng bằng cách dùng dữ kiện sẵn có"
     },
     {
       "term": "mode",
@@ -236,7 +286,9 @@
       "ipaUk": "/məʊd/",
       "ipaUs": "/moʊd/",
       "example": "The bicycle is a cheap mode of transport.",
-      "exampleTranslation": "Xe đạp là một phương tiện đi lại rẻ tiền."
+      "exampleVi": "Xe đạp là một phương tiện đi lại rẻ tiền.",
+      "definition": "a particular way or manner in which something is done or exists",
+      "definitionVi": "một cách thức hoặc phương thức cụ thể mà điều gì đó được thực hiện hay tồn tại"
     },
     {
       "term": "priority",
@@ -245,7 +297,9 @@
       "ipaUk": "/praɪˈɒrəti/",
       "ipaUs": "/praɪˈɔːrəti/",
       "example": "Safety is our top priority.",
-      "exampleTranslation": "An toàn là ưu tiên hàng đầu của chúng tôi."
+      "exampleVi": "An toàn là ưu tiên hàng đầu của chúng tôi.",
+      "definition": "something that is thought to be more important than other things and must be dealt with first",
+      "definitionVi": "điều được xem là quan trọng hơn những việc khác và cần được xử lý trước"
     },
     {
       "term": "guideline",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈɡaɪdlaɪn/",
       "ipaUs": "/ˈɡaɪdlaɪn/",
       "example": "The company has issued new guidelines for remote work.",
-      "exampleTranslation": "Công ty đã ban hành các hướng dẫn mới cho làm việc từ xa."
+      "exampleVi": "Công ty đã ban hành các hướng dẫn mới cho làm việc từ xa.",
+      "definition": "an official rule or piece of advice about how something should be done",
+      "definitionVi": "quy tắc hoặc lời khuyên chính thức về cách một việc nên được thực hiện"
     },
     {
       "term": "prospect",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈprɒspekt/",
       "ipaUs": "/ˈprɑːspekt/",
       "example": "The prospect of a new job excited her.",
-      "exampleTranslation": "Triển vọng có công việc mới khiến cô ấy phấn khích."
+      "exampleVi": "Triển vọng có công việc mới khiến cô ấy phấn khích.",
+      "definition": "the possibility that something good might happen in the future",
+      "definitionVi": "khả năng một điều tốt đẹp có thể xảy ra trong tương lai"
     },
     {
       "term": "anticipate",
@@ -272,7 +330,9 @@
       "ipaUk": "/ænˈtɪsɪpeɪt/",
       "ipaUs": "/ænˈtɪsɪpeɪt/",
       "example": "We anticipate that the project will be completed by June.",
-      "exampleTranslation": "Chúng tôi dự đoán rằng dự án sẽ hoàn thành vào tháng Sáu."
+      "exampleVi": "Chúng tôi dự đoán rằng dự án sẽ hoàn thành vào tháng Sáu.",
+      "definition": "to expect or see that something will happen and be ready for it",
+      "definitionVi": "dự tính hoặc nhận thấy điều gì sẽ xảy ra và sẵn sàng cho nó"
     },
     {
       "term": "scenario",
@@ -281,7 +341,9 @@
       "ipaUk": "/səˈnɑːriəʊ/",
       "ipaUs": "/səˈnærioʊ/",
       "example": "In the worst-case scenario, we might lose all our data.",
-      "exampleTranslation": "Trong tình huống xấu nhất, chúng ta có thể mất toàn bộ dữ liệu."
+      "exampleVi": "Trong tình huống xấu nhất, chúng ta có thể mất toàn bộ dữ liệu.",
+      "definition": "a description of possible events or what could happen in a situation",
+      "definitionVi": "bản mô tả các sự việc có thể xảy ra hoặc điều gì có thể đến trong một tình huống"
     },
     {
       "term": "likewise",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈlaɪkwaɪz/",
       "ipaUs": "/ˈlaɪkwaɪz/",
       "example": "She left early, and I did likewise.",
-      "exampleTranslation": "Cô ấy về sớm, và tôi cũng làm vậy."
+      "exampleVi": "Cô ấy về sớm, và tôi cũng làm vậy.",
+      "definition": "in the same way or manner",
+      "definitionVi": "theo cùng một cách thức hoặc dáng vẻ"
     },
     {
       "term": "advance",
@@ -299,7 +363,9 @@
       "ipaUk": "/ədˈvɑːns/",
       "ipaUs": "/ədˈvæns/",
       "example": "This is a major advance in medical science.",
-      "exampleTranslation": "Đây là một tiến bộ lớn trong khoa học y tế."
+      "exampleVi": "Đây là một tiến bộ lớn trong khoa học y tế.",
+      "definition": "a development or progress in a particular field or area of activity",
+      "definitionVi": "sự phát triển hoặc tiến bộ trong một lĩnh vực hay hoạt động cụ thể"
     },
     {
       "term": "affair",
@@ -308,7 +374,9 @@
       "ipaUk": "/əˈfeə(r)/",
       "ipaUs": "/əˈfer/",
       "example": "The manager handled the financial affair with great care.",
-      "exampleTranslation": "Người quản lý đã xử lý sự vụ tài chính một cách cẩn thận."
+      "exampleVi": "Người quản lý đã xử lý sự vụ tài chính một cách cẩn thận.",
+      "definition": "an event, matter, or situation that is being dealt with or considered",
+      "definitionVi": "một sự việc, vấn đề hoặc tình huống đang được xử lý hay xem xét"
     },
     {
       "term": "additionally",
@@ -317,7 +385,9 @@
       "ipaUk": "/əˈdɪʃənəli/",
       "ipaUs": "/əˈdɪʃənəli/",
       "example": "The hotel has a pool; additionally, it offers free breakfast.",
-      "exampleTranslation": "Khách sạn có hồ bơi; ngoài ra, nó còn cung cấp bữa sáng miễn phí."
+      "exampleVi": "Khách sạn có hồ bơi; ngoài ra, nó còn cung cấp bữa sáng miễn phí.",
+      "definition": "used to add more information to what has just been said",
+      "definitionVi": "dùng để bổ sung thêm thông tin cho điều vừa được nhắc đến"
     },
     {
       "term": "approval",
@@ -326,7 +396,9 @@
       "ipaUk": "/əˈpruːvl/",
       "ipaUs": "/əˈpruːvl/",
       "example": "The project cannot start without the manager's approval.",
-      "exampleTranslation": "Dự án không thể bắt đầu nếu không có sự chấp thuận của người quản lý."
+      "exampleVi": "Dự án không thể bắt đầu nếu không có sự chấp thuận của người quản lý.",
+      "definition": "an official agreement or permission allowing something to be done",
+      "definitionVi": "sự đồng ý hoặc cho phép chính thức để một điều gì đó được thực hiện"
     },
     {
       "term": "assessment",
@@ -335,7 +407,9 @@
       "ipaUk": "/əˈsesmənt/",
       "ipaUs": "/əˈsesmənt/",
       "example": "The assessment of the project took two weeks.",
-      "exampleTranslation": "Việc đánh giá dự án mất hai tuần."
+      "exampleVi": "Việc đánh giá dự án mất hai tuần.",
+      "definition": "the act of judging or forming an opinion about the value, quality, or amount of something",
+      "definitionVi": "hành động phán đoán hoặc đưa ra ý kiến về giá trị, chất lượng hay mức độ của thứ gì"
     },
     {
       "term": "associate",
@@ -344,7 +418,9 @@
       "ipaUk": "/əˈsəʊsieɪt/",
       "ipaUs": "/əˈsoʊsieɪt/",
       "example": "Most people associate Paris with romance.",
-      "exampleTranslation": "Hầu hết mọi người liên tưởng Paris với sự lãng mạn."
+      "exampleVi": "Hầu hết mọi người liên tưởng Paris với sự lãng mạn.",
+      "definition": "to make a mental connection between people, things, or ideas",
+      "definitionVi": "tạo mối liên hệ trong suy nghĩ giữa người, sự vật hoặc ý tưởng"
     },
     {
       "term": "associated",
@@ -353,7 +429,9 @@
       "ipaUk": "/əˈsəʊsieɪtɪd/",
       "ipaUs": "/əˈsoʊsieɪtɪd/",
       "example": "There are many risks associated with smoking.",
-      "exampleTranslation": "Có nhiều rủi ro liên quan đến hút thuốc."
+      "exampleVi": "Có nhiều rủi ro liên quan đến hút thuốc.",
+      "definition": "connected with or caused by something else",
+      "definitionVi": "liên quan đến hoặc bị gây ra bởi một điều khác"
     },
     {
       "term": "barrier",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈbæriə(r)/",
       "ipaUs": "/ˈbæriər/",
       "example": "Police put up barriers to keep the crowd back.",
-      "exampleTranslation": "Cảnh sát dựng rào chắn để ngăn đám đông."
+      "exampleVi": "Cảnh sát dựng rào chắn để ngăn đám đông.",
+      "definition": "a structure or object that prevents people or things from moving forward",
+      "definitionVi": "công trình hoặc vật thể ngăn cản người hay vật di chuyển về phía trước"
     },
     {
       "term": "being",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈbiːɪŋ/",
       "ipaUs": "/ˈbiːɪŋ/",
       "example": "The universe came into being billions of years ago.",
-      "exampleTranslation": "Vũ trụ đã hình thành cách đây hàng tỷ năm."
+      "exampleVi": "Vũ trụ đã hình thành cách đây hàng tỷ năm.",
+      "definition": "the state of living or existing in the real world",
+      "definitionVi": "trạng thái sống hoặc hiện hữu trong thế giới thực"
     },
     {
       "term": "assistance",
@@ -380,7 +462,9 @@
       "ipaUk": "/əˈsɪstəns/",
       "ipaUs": "/əˈsɪstəns/",
       "example": "The company provided financial assistance to the victims.",
-      "exampleTranslation": "Công ty đã cung cấp hỗ trợ tài chính cho các nạn nhân."
+      "exampleVi": "Công ty đã cung cấp hỗ trợ tài chính cho các nạn nhân.",
+      "definition": "the act of helping someone, especially by giving money or support",
+      "definitionVi": "hành động giúp đỡ ai đó, đặc biệt bằng cách cung cấp tiền bạc hoặc hỗ trợ"
     },
     {
       "term": "assumption",
@@ -389,7 +473,9 @@
       "ipaUk": "/əˈsʌmpʃn/",
       "ipaUs": "/əˈsʌmpʃn/",
       "example": "We made the assumption that prices would rise.",
-      "exampleTranslation": "Chúng tôi đã đưa ra giả định rằng giá cả sẽ tăng."
+      "exampleVi": "Chúng tôi đã đưa ra giả định rằng giá cả sẽ tăng.",
+      "definition": "a belief or thought that something is true without having actual proof",
+      "definitionVi": "niềm tin hoặc suy nghĩ rằng điều gì đó là đúng dù chưa có bằng chứng thực tế"
     },
     {
       "term": "combination",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˌkɒmbɪˈneɪʃn/",
       "ipaUs": "/ˌkɑːmbɪˈneɪʃn/",
       "example": "A combination of hard work and talent led to her success.",
-      "exampleTranslation": "Sự kết hợp giữa làm việc chăm chỉ và tài năng đã dẫn đến thành công của cô ấy."
+      "exampleVi": "Sự kết hợp giữa làm việc chăm chỉ và tài năng đã dẫn đến thành công của cô ấy.",
+      "definition": "a result of joining two or more separate things together",
+      "definitionVi": "kết quả của việc ghép nối hai hay nhiều thứ riêng biệt lại với nhau"
     },
     {
       "term": "commitment",
@@ -407,7 +495,9 @@
       "ipaUk": "/kəˈmɪtmənt/",
       "ipaUs": "/kəˈmɪtmənt/",
       "example": "She has a strong commitment to her work.",
-      "exampleTranslation": "Cô ấy có một cam kết mạnh mẽ với công việc."
+      "exampleVi": "Cô ấy có một cam kết mạnh mẽ với công việc.",
+      "definition": "a promise or firm decision to do something or give your time to it",
+      "definitionVi": "lời hứa hoặc quyết tâm gắn bó để làm điều gì hay dành thời gian cho nó"
     },
     {
       "term": "concentration",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˌkɒnsnˈtreɪʃn/",
       "ipaUs": "/ˌkɑːnsnˈtreɪʃn/",
       "example": "The job requires great concentration.",
-      "exampleTranslation": "Công việc đòi hỏi sự tập trung cao độ."
+      "exampleVi": "Công việc đòi hỏi sự tập trung cao độ.",
+      "definition": "the ability to direct all your attention and effort toward one thing",
+      "definitionVi": "khả năng dồn toàn bộ sự chú ý và nỗ lực vào một việc duy nhất"
     },
     {
       "term": "consideration",
@@ -425,7 +517,9 @@
       "ipaUk": "/kənˌsɪdəˈreɪʃn/",
       "ipaUs": "/kənˌsɪdəˈreɪʃn/",
       "example": "After careful consideration, she decided to accept the job.",
-      "exampleTranslation": "Sau khi cân nhắc cẩn thận, cô ấy quyết định nhận công việc."
+      "exampleVi": "Sau khi cân nhắc cẩn thận, cô ấy quyết định nhận công việc.",
+      "definition": "the act of thinking about something carefully before making a choice",
+      "definitionVi": "hành động suy nghĩ kỹ về điều gì trước khi đưa ra lựa chọn"
     },
     {
       "term": "criterion",
@@ -434,7 +528,9 @@
       "ipaUk": "/kraɪˈtɪəriən/",
       "ipaUs": "/kraɪˈtɪriən/",
       "example": "The main criterion for success is customer satisfaction.",
-      "exampleTranslation": "Tiêu chí chính cho sự thành công là sự hài lòng của khách hàng."
+      "exampleVi": "Tiêu chí chính cho sự thành công là sự hài lòng của khách hàng.",
+      "definition": "a standard or fact by which you judge or decide something",
+      "definitionVi": "tiêu chuẩn hoặc dữ kiện dùng để đánh giá hay quyết định điều gì"
     },
     {
       "term": "certainty",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈsɜːtnti/",
       "ipaUs": "/ˈsɜːrtnti/",
       "example": "I can say with certainty that he is honest.",
-      "exampleTranslation": "Tôi có thể nói với sự chắc chắn rằng anh ấy trung thực."
+      "exampleVi": "Tôi có thể nói với sự chắc chắn rằng anh ấy trung thực.",
+      "definition": "the state of being completely sure about something",
+      "definitionVi": "trạng thái hoàn toàn tin chắc về một điều gì đó"
     },
     {
       "term": "division",
@@ -452,7 +550,9 @@
       "ipaUk": "/dɪˈvɪʒn/",
       "ipaUs": "/dɪˈvɪʒn/",
       "example": "The division of labour makes the work more efficient.",
-      "exampleTranslation": "Sự phân chia lao động làm cho công việc hiệu quả hơn."
+      "exampleVi": "Sự phân chia lao động làm cho công việc hiệu quả hơn.",
+      "definition": "the act of separating something into two or more parts or groups",
+      "definitionVi": "hành động chia tách một thứ thành hai hoặc nhiều phần, nhiều nhóm"
     },
     {
       "term": "elsewhere",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˌelsˈweə(r)/",
       "ipaUs": "/ˌelsˈwer/",
       "example": "The product is not available here; try elsewhere.",
-      "exampleTranslation": "Sản phẩm không có ở đây; hãy thử nơi khác."
+      "exampleVi": "Sản phẩm không có ở đây; hãy thử nơi khác.",
+      "definition": "in, at, or to another place",
+      "definitionVi": "ở, tại hoặc đến một địa điểm khác"
     },
     {
       "term": "consequently",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈkɒnsɪkwəntli/",
       "ipaUs": "/ˈkɑːnsɪkwentli/",
       "example": "He didn't study; consequently, he failed the exam.",
-      "exampleTranslation": "Anh ấy không học; do đó, anh ấy đã trượt kỳ thi."
+      "exampleVi": "Anh ấy không học; do đó, anh ấy đã trượt kỳ thi.",
+      "definition": "as a result of something mentioned earlier",
+      "definitionVi": "như một kết quả trực tiếp của điều đã được nhắc tới trước đó"
     },
     {
       "term": "existence",
@@ -479,7 +583,9 @@
       "ipaUk": "/ɪɡˈzɪstəns/",
       "ipaUs": "/ɪɡˈzɪstəns/",
       "example": "The existence of aliens is still unproven.",
-      "exampleTranslation": "Sự tồn tại của người ngoài hành tinh vẫn chưa được chứng minh."
+      "exampleVi": "Sự tồn tại của người ngoài hành tinh vẫn chưa được chứng minh.",
+      "definition": "the state or fact of being real or present in the world",
+      "definitionVi": "trạng thái hoặc thực tế là có thật, đang hiện diện trên đời"
     },
     {
       "term": "failure",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈfeɪljə(r)/",
       "ipaUs": "/ˈfeɪljər/",
       "example": "The project ended in failure.",
-      "exampleTranslation": "Dự án đã kết thúc trong sự thất bại."
+      "exampleVi": "Dự án đã kết thúc trong sự thất bại.",
+      "definition": "a situation where someone or something does not succeed",
+      "definitionVi": "tình huống mà ai đó hoặc điều gì đó không đạt được thành công"
     },
     {
       "term": "fault",
@@ -497,7 +605,9 @@
       "ipaUk": "/fɔːlt/",
       "ipaUs": "/fɔːlt/",
       "example": "It was my fault.",
-      "exampleTranslation": "Đó là lỗi của tôi."
+      "exampleVi": "Đó là lỗi của tôi.",
+      "definition": "responsibility for a mistake or something bad that happened",
+      "definitionVi": "trách nhiệm đối với một lỗi lầm hoặc sự việc tồi tệ đã xảy ra"
     },
     {
       "term": "crack",
@@ -506,7 +616,9 @@
       "ipaUk": "/kræk/",
       "ipaUs": "/kræk/",
       "example": "There was a crack in the wall after the earthquake.",
-      "exampleTranslation": "Có một vết nứt trên tường sau trận động đất."
+      "exampleVi": "Có một vết nứt trên tường sau trận động đất.",
+      "definition": "a thin line or narrow opening on the surface of something broken",
+      "definitionVi": "đường mảnh hoặc khe hở hẹp trên bề mặt của một vật bị nứt vỡ"
     },
     {
       "term": "harm",
@@ -515,7 +627,9 @@
       "ipaUk": "/hɑːm/",
       "ipaUs": "/hɑːrm/",
       "example": "The storm caused serious harm to the crops.",
-      "exampleTranslation": "Cơn bão đã gây ra thiệt hại nghiêm trọng cho mùa màng."
+      "exampleVi": "Cơn bão đã gây ra thiệt hại nghiêm trọng cho mùa màng.",
+      "definition": "physical damage, injury, or trouble caused to something or someone",
+      "definitionVi": "sự phá hủy, tổn thương hoặc rắc rối gây ra cho người hay vật"
     },
     {
       "term": "differ",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈdɪfə(r)/",
       "ipaUs": "/ˈdɪfər/",
       "example": "The two plans differ in many ways.",
-      "exampleTranslation": "Hai kế hoạch khác nhau ở nhiều điểm."
+      "exampleVi": "Hai kế hoạch khác nhau ở nhiều điểm.",
+      "definition": "to be not the same as somebody or something else",
+      "definitionVi": "không giống với người hoặc sự vật nào khác"
     },
     {
       "term": "inner",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈɪnə(r)/",
       "ipaUs": "/ˈɪnər/",
       "example": "The inner walls of the house are painted white.",
-      "exampleTranslation": "Các bức tường bên trong ngôi nhà được sơn trắng."
+      "exampleVi": "Các bức tường bên trong ngôi nhà được sơn trắng.",
+      "definition": "describes something located close to the center or inside of something",
+      "definitionVi": "chỉ thứ gì đó nằm ở vị trí gần tâm hoặc ở phía bên trong của một vật"
     },
     {
       "term": "judgement",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈdʒʌdʒmənt/",
       "ipaUs": "/ˈdʒʌdʒmənt/",
       "example": "You should trust your own judgement in this matter.",
-      "exampleTranslation": "Bạn nên tin vào sự phán xét của chính mình trong vấn đề này."
+      "exampleVi": "Bạn nên tin vào sự phán xét của chính mình trong vấn đề này.",
+      "definition": "the ability to make sensible decisions or form good opinions",
+      "definitionVi": "khả năng đưa ra các quyết định sáng suốt hoặc ý kiến đúng đắn"
     },
     {
       "term": "load",
@@ -551,7 +671,9 @@
       "ipaUk": "/ləʊd/",
       "ipaUs": "/loʊd/",
       "example": "The lorry carried a heavy load of bricks.",
-      "exampleTranslation": "Chiếc xe tải chở một tải gạch nặng."
+      "exampleVi": "Chiếc xe tải chở một tải gạch nặng.",
+      "definition": "an amount of heavy things carried by a person, animal, or vehicle",
+      "definitionVi": "lượng đồ vật nặng được chở bởi người, động vật hoặc phương tiện xe cộ"
     },
     {
       "term": "means",
@@ -560,7 +682,9 @@
       "ipaUk": "/miːnz/",
       "ipaUs": "/miːnz/",
       "example": "Email is a quick means of communication.",
-      "exampleTranslation": "Email là một phương tiện liên lạc nhanh chóng."
+      "exampleVi": "Email là một phương tiện liên lạc nhanh chóng.",
+      "definition": "a method, tool, or way used to achieve a result or do something",
+      "definitionVi": "phương pháp, công cụ hoặc cách thức dùng để đạt được kết quả hay làm điều gì"
     },
     {
       "term": "exception",
@@ -569,7 +693,9 @@
       "ipaUk": "/ɪkˈsepʃn/",
       "ipaUs": "/ɪkˈsepʃn/",
       "example": "There is an exception to every rule.",
-      "exampleTranslation": "Có một ngoại lệ cho mọi quy tắc."
+      "exampleVi": "Có một ngoại lệ cho mọi quy tắc.",
+      "definition": "a person or thing that is not included in a general rule or statement",
+      "definitionVi": "người hoặc vật không nằm trong một quy tắc hay nhận định chung"
     },
     {
       "term": "opening",
@@ -578,7 +704,9 @@
       "ipaUk": "/ˈəʊpənɪŋ/",
       "ipaUs": "/ˈoʊpənɪŋ/",
       "example": "There was a small opening in the wall.",
-      "exampleTranslation": "Có một lỗ hổng nhỏ trên tường."
+      "exampleVi": "Có một lỗ hổng nhỏ trên tường.",
+      "definition": "a space or hole that allows you to see through or go through something",
+      "definitionVi": "khoảng trống hoặc lỗ hổng cho phép nhìn qua hoặc đi xuyên qua thứ gì đó"
     },
     {
       "term": "origin",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈɒrɪdʒɪn/",
       "ipaUs": "/ˈɔːrɪdʒɪn/",
       "example": "The origin of the river is in the mountains.",
-      "exampleTranslation": "Nguồn gốc của con sông là ở trên núi."
+      "exampleVi": "Nguồn gốc của con sông là ở trên núi.",
+      "definition": "the point, place, or time where something begins or comes from",
+      "definitionVi": "thời điểm, địa điểm hoặc điểm bắt đầu xuất phát của một điều gì đó"
     },
     {
       "term": "otherwise",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˈʌðəwaɪz/",
       "ipaUs": "/ˈʌðərwaɪz/",
       "example": "You should study, otherwise you might fail the exam.",
-      "exampleTranslation": "Bạn nên học, nếu không thì bạn có thể trượt kỳ thi."
+      "exampleVi": "Bạn nên học, nếu không thì bạn có thể trượt kỳ thi.",
+      "definition": "used to state what will happen if a certain situation does not occur",
+      "definitionVi": "dùng để nêu ra điều sẽ xảy ra nếu một tình huống nhất định không diễn ra"
     },
     {
       "term": "formation",
@@ -605,7 +737,9 @@
       "ipaUk": "/fɔːˈmeɪʃn/",
       "ipaUs": "/fɔːrˈmeɪʃn/",
       "example": "The formation of the new team took several weeks.",
-      "exampleTranslation": "Sự hình thành của đội mới mất vài tuần."
+      "exampleVi": "Sự hình thành của đội mới mất vài tuần.",
+      "definition": "the action of making something or the way it comes into existence",
+      "definitionVi": "hành động tạo ra thứ gì đó hoặc cách mà nó hình thành"
     },
     {
       "term": "fragment",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈfræɡmənt/",
       "ipaUs": "/ˈfræɡmənt/",
       "example": "Archaeologists found fragments of ancient pottery.",
-      "exampleTranslation": "Các nhà khảo cổ đã tìm thấy những mảnh vỡ của đồ gốm cổ."
+      "exampleVi": "Các nhà khảo cổ đã tìm thấy những mảnh vỡ của đồ gốm cổ.",
+      "definition": "a small part that has broken off something larger",
+      "definitionVi": "một phần nhỏ bị vỡ ra từ một vật lớn hơn"
     },
     {
       "term": "pile",
@@ -623,7 +759,9 @@
       "ipaUk": "/paɪl/",
       "ipaUs": "/paɪl/",
       "example": "There is a pile of books on the table.",
-      "exampleTranslation": "Có một đống sách trên bàn."
+      "exampleVi": "Có một đống sách trên bàn.",
+      "definition": "a number of things lying on top of one another",
+      "definitionVi": "nhiều đồ vật được xếp chồng lên nhau"
     },
     {
       "term": "presence",
@@ -632,7 +770,9 @@
       "ipaUk": "/ˈprezns/",
       "ipaUs": "/ˈprezns/",
       "example": "Her presence at the meeting was appreciated.",
-      "exampleTranslation": "Sự hiện diện của cô ấy tại cuộc họp được đánh giá cao."
+      "exampleVi": "Sự hiện diện của cô ấy tại cuộc họp được đánh giá cao.",
+      "definition": "the state of being in a particular place",
+      "definitionVi": "trạng thái có mặt ở một địa điểm cụ thể"
     },
     {
       "term": "procedure",
@@ -641,7 +781,9 @@
       "ipaUk": "/prəˈsiːdʒə(r)/",
       "ipaUs": "/prəˈsiːdʒər/",
       "example": "Follow the safety procedure when using the machine.",
-      "exampleTranslation": "Hãy tuân theo thủ tục an toàn khi sử dụng máy."
+      "exampleVi": "Hãy tuân theo thủ tục an toàn khi sử dụng máy.",
+      "definition": "an official or normal way of doing something step by step",
+      "definitionVi": "cách thức chính thức hoặc thông thường để làm điều gì đó theo từng bước"
     },
     {
       "term": "protection",
@@ -650,7 +792,9 @@
       "ipaUk": "/prəˈtekʃn/",
       "ipaUs": "/prəˈtekʃn/",
       "example": "The vaccine offers protection against the virus.",
-      "exampleTranslation": "Vắc-xin cung cấp sự bảo vệ chống lại vi-rút."
+      "exampleVi": "Vắc-xin cung cấp sự bảo vệ chống lại vi-rút.",
+      "definition": "the act of keeping someone or something safe from harm, damage, or disease",
+      "definitionVi": "hành động giữ cho ai đó hoặc thứ gì đó an toàn khỏi tác hại, hư hỏng hoặc bệnh tật"
     },
     {
       "term": "reduction",
@@ -659,7 +803,9 @@
       "ipaUk": "/rɪˈdʌkʃn/",
       "ipaUs": "/rɪˈdʌkʃn/",
       "example": "The reduction in prices attracted many new customers.",
-      "exampleTranslation": "Việc giảm giá đã thu hút nhiều khách hàng mới."
+      "exampleVi": "Việc giảm giá đã thu hút nhiều khách hàng mới.",
+      "definition": "the act of making something smaller in size, amount, or price",
+      "definitionVi": "hành động làm cho thứ gì đó nhỏ hơn về kích thước, số lượng hoặc giá cả"
     },
     {
       "term": "requirement",
@@ -668,7 +814,9 @@
       "ipaUk": "/rɪˈkwaɪəmənt/",
       "ipaUs": "/rɪˈkwaɪərmənt/",
       "example": "Meeting the requirements is essential for graduation.",
-      "exampleTranslation": "Đáp ứng các yêu cầu là cần thiết để tốt nghiệp."
+      "exampleVi": "Đáp ứng các yêu cầu là cần thiết để tốt nghiệp.",
+      "definition": "something that you need or that you must have according to a rule",
+      "definitionVi": "điều bạn cần hoặc phải có theo một quy định"
     },
     {
       "term": "implication",
@@ -677,7 +825,9 @@
       "ipaUk": "/ˌɪmplɪˈkeɪʃn/",
       "ipaUs": "/ˌɪmplɪˈkeɪʃn/",
       "example": "The new law has serious implications for small businesses.",
-      "exampleTranslation": "Luật mới có những hệ quả nghiêm trọng đối với doanh nghiệp nhỏ."
+      "exampleVi": "Luật mới có những hệ quả nghiêm trọng đối với doanh nghiệp nhỏ.",
+      "definition": "a possible effect or result of an action or decision in the future",
+      "definitionVi": "kết quả hoặc tác động có thể xảy ra trong tương lai của một hành động hay quyết định"
     },
     {
       "term": "indication",
@@ -686,7 +836,9 @@
       "ipaUk": "/ˌɪndɪˈkeɪʃn/",
       "ipaUs": "/ˌɪndɪˈkeɪʃn/",
       "example": "There is no indication that the situation will improve.",
-      "exampleTranslation": "Không có dấu hiệu nào cho thấy tình hình sẽ cải thiện."
+      "exampleVi": "Không có dấu hiệu nào cho thấy tình hình sẽ cải thiện.",
+      "definition": "a sign or remark that shows what is happening or what is likely to happen",
+      "definitionVi": "dấu hiệu hoặc nhận xét cho thấy điều gì đang diễn ra hoặc có thể xảy ra"
     },
     {
       "term": "selection",
@@ -695,7 +847,9 @@
       "ipaUk": "/sɪˈlekʃn/",
       "ipaUs": "/sɪˈlekʃn/",
       "example": "The selection of candidates was difficult.",
-      "exampleTranslation": "Việc lựa chọn ứng viên rất khó khăn."
+      "exampleVi": "Việc lựa chọn ứng viên rất khó khăn.",
+      "definition": "the process of choosing someone or something from a group",
+      "definitionVi": "quá trình chọn lựa ai đó hoặc thứ gì đó từ một nhóm"
     },
     {
       "term": "session",
@@ -704,7 +858,9 @@
       "ipaUk": "/ˈseʃn/",
       "ipaUs": "/ˈseʃn/",
       "example": "The training session lasted two hours.",
-      "exampleTranslation": "Buổi tập huấn kéo dài hai tiếng."
+      "exampleVi": "Buổi tập huấn kéo dài hai tiếng.",
+      "definition": "a period of time that is spent doing a particular activity",
+      "definitionVi": "khoảng thời gian dành để làm một hoạt động cụ thể"
     },
     {
       "term": "limitation",
@@ -713,7 +869,9 @@
       "ipaUk": "/ˌlɪmɪˈteɪʃn/",
       "ipaUs": "/ˌlɪmɪˈteɪʃn/",
       "example": "The project has several limitations due to budget cuts.",
-      "exampleTranslation": "Dự án có một số hạn chế do cắt giảm ngân sách."
+      "exampleVi": "Dự án có một số hạn chế do cắt giảm ngân sách.",
+      "definition": "a rule or fact that prevents something from growing, developing, or continuing",
+      "definitionVi": "quy định hoặc sự thật ngăn cản điều gì đó phát triển, mở rộng hoặc tiếp diễn"
     },
     {
       "term": "thus",
@@ -722,7 +880,9 @@
       "ipaUk": "/ðʌs/",
       "ipaUs": "/ðʌs/",
       "example": "He studied hard and thus passed the exam.",
-      "exampleTranslation": "Anh ấy học hành chăm chỉ và do đó đã đỗ kỳ thi."
+      "exampleVi": "Anh ấy học hành chăm chỉ và do đó đã đỗ kỳ thi.",
+      "definition": "as a result of the fact that has just been mentioned",
+      "definitionVi": "kết quả từ sự thật vừa được đề cập trước đó"
     },
     {
       "term": "marker",
@@ -731,7 +891,9 @@
       "ipaUk": "/ˈmɑːkə(r)/",
       "ipaUs": "/ˈmɑːrkər/",
       "example": "The stone served as a marker for the boundary.",
-      "exampleTranslation": "Hòn đá dùng làm cột mốc ranh giới."
+      "exampleVi": "Hòn đá dùng làm cột mốc ranh giới.",
+      "definition": "an object used to show where something is or where one thing ends and another begins",
+      "definitionVi": "vật được dùng để chỉ vị trí của thứ gì đó hoặc ranh giới giữa hai thứ"
     },
     {
       "term": "transition",
@@ -740,7 +902,9 @@
       "ipaUk": "/trænˈzɪʃn/",
       "ipaUs": "/trænˈzɪʃn/",
       "example": "The transition from school to university can be challenging.",
-      "exampleTranslation": "Sự chuyển tiếp từ trường học lên đại học có thể đầy thử thách."
+      "exampleVi": "Sự chuyển tiếp từ trường học lên đại học có thể đầy thử thách.",
+      "definition": "a change from one state, condition, or style to another",
+      "definitionVi": "sự thay đổi từ một trạng thái, điều kiện hoặc phong cách này sang một cái khác"
     },
     {
       "term": "moreover",
@@ -749,7 +913,9 @@
       "ipaUk": "/mɔːrˈəʊvə(r)/",
       "ipaUs": "/mɔːrˈoʊvər/",
       "example": "The plan is risky; moreover, it is expensive.",
-      "exampleTranslation": "Kế hoạch này mạo hiểm; hơn nữa, nó còn đắt đỏ."
+      "exampleVi": "Kế hoạch này mạo hiểm; hơn nữa, nó còn đắt đỏ.",
+      "definition": "in addition to what has already been said",
+      "definitionVi": "thêm vào những gì đã được nói trước đó"
     },
     {
       "term": "necessity",
@@ -758,7 +924,9 @@
       "ipaUk": "/nəˈsesəti/",
       "ipaUs": "/nəˈsesəti/",
       "example": "Food is a basic necessity.",
-      "exampleTranslation": "Thức ăn là một nhu cầu cơ bản."
+      "exampleVi": "Thức ăn là một nhu cầu cơ bản.",
+      "definition": "something that you cannot do without or must have",
+      "definitionVi": "thứ bạn không thể thiếu hoặc bắt buộc phải có"
     },
     {
       "term": "obstacle",
@@ -767,7 +935,9 @@
       "ipaUk": "/ˈɒbstəkl/",
       "ipaUs": "/ˈɑːbstəkl/",
       "example": "The fallen tree was an obstacle on the road.",
-      "exampleTranslation": "Cây đổ là một chướng ngại vật trên đường."
+      "exampleVi": "Cây đổ là một chướng ngại vật trên đường.",
+      "definition": "something that blocks your way or makes it difficult to achieve something",
+      "definitionVi": "thứ cản đường bạn hoặc gây khó khăn để đạt được điều gì đó"
     },
     {
       "term": "pursuit",
@@ -776,7 +946,9 @@
       "ipaUk": "/pəˈsjuːt/",
       "ipaUs": "/pərˈsuːt/",
       "example": "The pursuit of happiness is a fundamental human right.",
-      "exampleTranslation": "Việc theo đuổi hạnh phúc là một quyền cơ bản của con người."
+      "exampleVi": "Việc theo đuổi hạnh phúc là một quyền cơ bản của con người.",
+      "definition": "the act of trying to achieve or obtain something over a period of time",
+      "definitionVi": "hành động nỗ lực để đạt được điều gì đó trong một khoảng thời gian"
     },
     {
       "term": "reckon",
@@ -785,7 +957,9 @@
       "ipaUk": "/ˈrekən/",
       "ipaUs": "/ˈrekən/",
       "example": "I reckon it will take about an hour to finish.",
-      "exampleTranslation": "Tôi nghĩ là sẽ mất khoảng một giờ để làm xong."
+      "exampleVi": "Tôi nghĩ là sẽ mất khoảng một giờ để làm xong.",
+      "definition": "to think or believe that something is true or will happen",
+      "definitionVi": "nghĩ hoặc tin rằng điều gì đó là đúng hoặc sẽ diễn ra"
     },
     {
       "term": "recognition",
@@ -794,7 +968,9 @@
       "ipaUk": "/ˌrekəɡˈnɪʃn/",
       "ipaUs": "/ˌrekəɡˈnɪʃn/",
       "example": "He showed no recognition when he saw his old friend.",
-      "exampleTranslation": "Anh ấy không có biểu hiện nhận ra khi gặp lại người bạn cũ."
+      "exampleVi": "Anh ấy không có biểu hiện nhận ra khi gặp lại người bạn cũ.",
+      "definition": "the act of knowing who someone is or what something is because you have seen them before",
+      "definitionVi": "hành động nhận biết ai đó hoặc thứ gì đó vì bạn từng thấy trước đây"
     },
     {
       "term": "registration",
@@ -803,7 +979,9 @@
       "ipaUk": "/ˌredʒɪˈstreɪʃn/",
       "ipaUs": "/ˌredʒɪˈstreɪʃn/",
       "example": "Registration for the course is now open.",
-      "exampleTranslation": "Việc đăng ký khoá học hiện đã mở."
+      "exampleVi": "Việc đăng ký khoá học hiện đã mở.",
+      "definition": "the act of recording a name or information on an official list",
+      "definitionVi": "hành động ghi tên hoặc thông tin vào một danh sách chính thức"
     },
     {
       "term": "shortage",
@@ -812,7 +990,9 @@
       "ipaUk": "/ˈʃɔːtɪdʒ/",
       "ipaUs": "/ˈʃɔːrtɪdʒ/",
       "example": "There is a shortage of water in the region.",
-      "exampleTranslation": "Có sự thiếu hụt nước trong khu vực."
+      "exampleVi": "Có sự thiếu hụt nước trong khu vực.",
+      "definition": "a state where there is not enough of something that is needed",
+      "definitionVi": "tình trạng không có đủ một thứ đang cần"
     },
     {
       "term": "significance",
@@ -821,7 +1001,9 @@
       "ipaUk": "/sɪɡˈnɪfɪkəns/",
       "ipaUs": "/sɪɡˈnɪfɪkəns/",
       "example": "The discovery has great significance for science.",
-      "exampleTranslation": "Phát hiện này có tầm quan trọng lớn đối với khoa học."
+      "exampleVi": "Phát hiện này có tầm quan trọng lớn đối với khoa học.",
+      "definition": "the quality of being important or having a great effect",
+      "definitionVi": "tính chất quan trọng hoặc có tầm ảnh hưởng lớn"
     },
     {
       "term": "speculate",
@@ -830,7 +1012,9 @@
       "ipaUk": "/ˈspekjuleɪt/",
       "ipaUs": "/ˈspekjuleɪt/",
       "example": "We can only speculate about what happened.",
-      "exampleTranslation": "Chúng ta chỉ có thể suy đoán về những gì đã xảy ra."
+      "exampleVi": "Chúng ta chỉ có thể suy đoán về những gì đã xảy ra.",
+      "definition": "to guess possible answers to a question without having all the facts",
+      "definitionVi": "đoán câu trả lời cho một câu hỏi mà không có đầy đủ thông tin xác thực"
     },
     {
       "term": "speculation",
@@ -839,7 +1023,9 @@
       "ipaUk": "/ˌspekjuˈleɪʃn/",
       "ipaUs": "/ˌspekjuˈleɪʃn/",
       "example": "There is much speculation about the cause of the accident.",
-      "exampleTranslation": "Có nhiều sự suy đoán về nguyên nhân của vụ tai nạn."
+      "exampleVi": "Có nhiều sự suy đoán về nguyên nhân của vụ tai nạn.",
+      "definition": "the act of guessing about something without having enough facts to be sure",
+      "definitionVi": "sự suy đoán về điều gì đó khi chưa có đủ căn cứ để chắc chắn"
     },
     {
       "term": "survival",
@@ -848,7 +1034,9 @@
       "ipaUk": "/səˈvaɪvl/",
       "ipaUs": "/sərˈvaɪvl/",
       "example": "Survival in the desert is difficult.",
-      "exampleTranslation": "Sự sống sót trên sa mạc rất khó khăn."
+      "exampleVi": "Sự sống sót trên sa mạc rất khó khăn.",
+      "definition": "the state of continuing to live or exist, especially in difficult conditions",
+      "definitionVi": "trạng thái tiếp tục sống hoặc tồn tại, đặc biệt trong những hoàn cảnh khó khăn"
     },
     {
       "term": "variation",
@@ -857,7 +1045,9 @@
       "ipaUk": "/ˌveəriˈeɪʃn/",
       "ipaUs": "/ˌveriˈeɪʃn/",
       "example": "There is a slight variation in temperature today.",
-      "exampleTranslation": "Có một sự biến đổi nhỏ về nhiệt độ hôm nay."
+      "exampleVi": "Có một sự biến đổi nhỏ về nhiệt độ hôm nay.",
+      "definition": "a change in the form, amount, or level of something",
+      "definitionVi": "sự thay đổi về hình thức, số lượng hoặc mức độ của một thứ gì đó"
     }
   ]
 }

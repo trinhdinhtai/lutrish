@@ -11,7 +11,9 @@
       "ipaUk": "/ˈkredɪt/",
       "ipaUs": "/ˈkredɪt/",
       "example": "They bought the furniture on credit.",
-      "exampleTranslation": "Họ mua đồ nội thất bằng tín dụng."
+      "exampleVi": "Họ mua đồ nội thất bằng tín dụng.",
+      "definition": "an arrangement that allows you to buy things now and pay later",
+      "definitionVi": "thỏa thuận cho phép bạn mua đồ trước và trả tiền sau"
     },
     {
       "term": "strategy",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈstrætədʒi/",
       "ipaUs": "/ˈstrætədʒi/",
       "example": "We need a new strategy to win.",
-      "exampleTranslation": "Chúng ta cần một chiến lược mới để chiến thắng."
+      "exampleVi": "Chúng ta cần một chiến lược mới để chiến thắng.",
+      "definition": "a planned series of actions designed to achieve a specific goal",
+      "definitionVi": "chuỗi hành động được lên kế hoạch nhằm đạt được một mục tiêu cụ thể"
     },
     {
       "term": "survey",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈsɜːveɪ/",
       "ipaUs": "/ˈsɜːrveɪ/",
       "example": "We did a survey of customer opinions.",
-      "exampleTranslation": "Chúng tôi đã thực hiện một cuộc khảo sát ý kiến khách hàng."
+      "exampleVi": "Chúng tôi đã thực hiện một cuộc khảo sát ý kiến khách hàng.",
+      "definition": "an investigation of the opinions or experiences of a group of people",
+      "definitionVi": "cuộc điều tra ý kiến hoặc trải nghiệm của một nhóm người"
     },
     {
       "term": "document",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈdɒkjumənt/",
       "ipaUs": "/ˈdɑːkjumənt/",
       "example": "Please sign this document before you leave.",
-      "exampleTranslation": "Vui lòng ký vào tài liệu này trước khi bạn rời đi."
+      "exampleVi": "Vui lòng ký vào tài liệu này trước khi bạn rời đi.",
+      "definition": "an official piece of paper with written information on it",
+      "definitionVi": "văn bản giấy chính thức có chứa thông tin bằng văn bản"
     },
     {
       "term": "task",
@@ -47,7 +55,9 @@
       "ipaUk": "/tɑːsk/",
       "ipaUs": "/tæsk/",
       "example": "My task is to clean the kitchen.",
-      "exampleTranslation": "Nhiệm vụ của tôi là dọn dẹp nhà bếp."
+      "exampleVi": "Nhiệm vụ của tôi là dọn dẹp nhà bếp.",
+      "definition": "a piece of work that someone has to do",
+      "definitionVi": "một phần công việc mà ai đó phải hoàn thành"
     },
     {
       "term": "professional",
@@ -56,7 +66,9 @@
       "ipaUk": "/prəˈfeʃənl/",
       "ipaUs": "/prəˈfeʃənl/",
       "example": "He is a professional tennis player.",
-      "exampleTranslation": "Anh ấy là một vận động viên quần vợt chuyên nghiệp."
+      "exampleVi": "Anh ấy là một vận động viên quần vợt chuyên nghiệp.",
+      "definition": "doing a sport or activity as a job for money rather than as a hobby",
+      "definitionVi": "chơi thể thao hoặc làm hoạt động như một nghề kiếm tiền hơn là sở thích"
     },
     {
       "term": "target",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈtɑːɡɪt/",
       "ipaUs": "/ˈtɑːrɡɪt/",
       "example": "We met our sales target this month.",
-      "exampleTranslation": "Tháng này chúng tôi đã đạt chỉ tiêu doanh số."
+      "exampleVi": "Tháng này chúng tôi đã đạt chỉ tiêu doanh số.",
+      "definition": "a result that you try to achieve",
+      "definitionVi": "kết quả mà bạn cố gắng đạt được"
     },
     {
       "term": "expert",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈekspɜːt/",
       "ipaUs": "/ˈekspɜːrt/",
       "example": "He is an expert in computer programming.",
-      "exampleTranslation": "Anh ấy là một chuyên gia về lập trình máy tính."
+      "exampleVi": "Anh ấy là một chuyên gia về lập trình máy tính.",
+      "definition": "a person who has special knowledge or skill in a particular area",
+      "definitionVi": "người có kiến thức hoặc kỹ năng đặc biệt trong một lĩnh vực cụ thể"
     },
     {
       "term": "schedule",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈʃedjuːl/",
       "ipaUs": "/ˈskedʒuːl/",
       "example": "What's your schedule for tomorrow?",
-      "exampleTranslation": "Lịch trình ngày mai của bạn là gì?"
+      "exampleVi": "Lịch trình ngày mai của bạn là gì?",
+      "definition": "a plan that lists things to do and the times they will happen",
+      "definitionVi": "bản kế hoạch liệt kê việc cần làm cùng thời gian diễn ra"
     },
     {
       "term": "colleague",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈkɒliːɡ/",
       "ipaUs": "/ˈkɑːliːɡ/",
       "example": "I discussed the problem with a colleague.",
-      "exampleTranslation": "Tôi đã thảo luận vấn đề với một đồng nghiệp."
+      "exampleVi": "Tôi đã thảo luận vấn đề với một đồng nghiệp.",
+      "definition": "a person that you work with in a job or organization",
+      "definitionVi": "người mà bạn làm việc cùng trong một công việc hoặc tổ chức"
     },
     {
       "term": "advertise",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈædvətaɪz/",
       "ipaUs": "/ˈædvərtaɪz/",
       "example": "They advertise their products on social media.",
-      "exampleTranslation": "Họ quảng cáo sản phẩm của mình trên mạng xã hội."
+      "exampleVi": "Họ quảng cáo sản phẩm của mình trên mạng xã hội.",
+      "definition": "to tell people about a product or service so that they will buy it",
+      "definitionVi": "thông tin về một sản phẩm hoặc dịch vụ để mọi người mua nó"
     },
     {
       "term": "advertisement",
@@ -110,7 +132,9 @@
       "ipaUk": "/ədˈvɜːtɪsmənt/",
       "ipaUs": "/ˌædvərˈtaɪzmənt/",
       "example": "I saw an advertisement for a new smartphone on TV.",
-      "exampleTranslation": "Tôi đã thấy một quảng cáo cho điện thoại thông minh mới trên TV."
+      "exampleVi": "Tôi đã thấy một quảng cáo cho điện thoại thông minh mới trên TV.",
+      "definition": "a notice, film, or picture that tells people about a product or job",
+      "definitionVi": "thông báo, đoạn phim hoặc bức tranh giới thiệu sản phẩm hay việc làm"
     },
     {
       "term": "advertising",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈædvətaɪzɪŋ/",
       "ipaUs": "/ˈædvərtaɪzɪŋ/",
       "example": "Online advertising is a big part of modern marketing.",
-      "exampleTranslation": "Quảng cáo trực tuyến là một phần lớn của tiếp thị hiện đại."
+      "exampleVi": "Quảng cáo trực tuyến là một phần lớn của tiếp thị hiện đại.",
+      "definition": "the activity of telling the public about products or services to sell them",
+      "definitionVi": "hoạt động quảng bá sản phẩm hoặc dịch vụ đến công chúng để bán chúng"
     },
     {
       "term": "apply",
@@ -128,7 +154,9 @@
       "ipaUk": "/əˈplaɪ/",
       "ipaUs": "/əˈplaɪ/",
       "example": "He applied for a job at the bank.",
-      "exampleTranslation": "Anh ấy đã nộp đơn xin việc ở ngân hàng."
+      "exampleVi": "Anh ấy đã nộp đơn xin việc ở ngân hàng.",
+      "definition": "to make a formal written request for a job, course, or permission",
+      "definitionVi": "gửi yêu cầu chính thức bằng văn bản cho một công việc, khóa học hoặc sự cho phép"
     },
     {
       "term": "architect",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈɑːkɪtekt/",
       "ipaUs": "/ˈɑːrkɪtekt/",
       "example": "The architect designed a beautiful house.",
-      "exampleTranslation": "Kiến trúc sư đã thiết kế một ngôi nhà đẹp."
+      "exampleVi": "Kiến trúc sư đã thiết kế một ngôi nhà đẹp.",
+      "definition": "a person who designs new buildings and guides their construction",
+      "definitionVi": "người thiết kế các tòa nhà mới và hướng dẫn việc thi công"
     },
     {
       "term": "arrange",
@@ -146,7 +176,9 @@
       "ipaUk": "/əˈreɪndʒ/",
       "ipaUs": "/əˈreɪndʒ/",
       "example": "We arranged a meeting for next Monday.",
-      "exampleTranslation": "Chúng tôi đã sắp xếp một cuộc họp vào thứ Hai tới."
+      "exampleVi": "Chúng tôi đã sắp xếp một cuộc họp vào thứ Hai tới.",
+      "definition": "to plan and organize details for an event or future activity",
+      "definitionVi": "lên kế hoạch và tổ chức các chi tiết cho một sự kiện hoặc hoạt động tương lai"
     },
     {
       "term": "assistant",
@@ -155,7 +187,9 @@
       "ipaUk": "/əˈsɪstənt/",
       "ipaUs": "/əˈsɪstənt/",
       "example": "She is an assistant to the manager.",
-      "exampleTranslation": "Cô ấy là trợ lý cho người quản lý."
+      "exampleVi": "Cô ấy là trợ lý cho người quản lý.",
+      "definition": "a person who helps someone else do their job",
+      "definitionVi": "người giúp đỡ người khác làm công việc của họ"
     },
     {
       "term": "attend",
@@ -164,7 +198,9 @@
       "ipaUk": "/əˈtend/",
       "ipaUs": "/əˈtend/",
       "example": "She attends school every day.",
-      "exampleTranslation": "Cô ấy đi học mỗi ngày."
+      "exampleVi": "Cô ấy đi học mỗi ngày.",
+      "definition": "to go to and be present at an event, class, or meeting regularly",
+      "definitionVi": "đến và có mặt tại một sự kiện, lớp học hoặc cuộc họp đều đặn"
     },
     {
       "term": "boss",
@@ -173,7 +209,9 @@
       "ipaUk": "/bɒs/",
       "ipaUs": "/bɔːs/",
       "example": "My boss is very kind.",
-      "exampleTranslation": "Sếp của tôi rất tốt bụng."
+      "exampleVi": "Sếp của tôi rất tốt bụng.",
+      "definition": "a person who is in charge of workers in a workplace",
+      "definitionVi": "người chịu trách nhiệm quản lý nhân viên tại nơi làm việc"
     },
     {
       "term": "businessman",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈbɪznəsmæn/",
       "ipaUs": "/ˈbɪznəsmæn/",
       "example": "The businessman travelled to many countries for work.",
-      "exampleTranslation": "Doanh nhân đó đã đi công tác nhiều nước."
+      "exampleVi": "Doanh nhân đó đã đi công tác nhiều nước.",
+      "definition": "a man who works in business or commerce, especially in a high position",
+      "definitionVi": "người đàn ông làm việc trong ngành kinh doanh hoặc thương mại, đặc biệt ở vị trí cao"
     },
     {
       "term": "cash",
@@ -191,7 +231,9 @@
       "ipaUk": "/kæʃ/",
       "ipaUs": "/kæʃ/",
       "example": "Do you have any cash to pay for the coffee?",
-      "exampleTranslation": "Bạn có tiền mặt để trả cà phê không?"
+      "exampleVi": "Bạn có tiền mặt để trả cà phê không?",
+      "definition": "money in the form of coins or paper notes rather than credit cards or cheques",
+      "definitionVi": "tiền dưới dạng tiền xu hoặc tiền giấy thay vì thẻ tín dụng hay séc"
     },
     {
       "term": "conference",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈkɒnfərəns/",
       "ipaUs": "/ˈkɑːnfərəns/",
       "example": "The conference will be held next month.",
-      "exampleTranslation": "Hội nghị sẽ được tổ chức vào tháng tới."
+      "exampleVi": "Hội nghị sẽ được tổ chức vào tháng tới.",
+      "definition": "a large formal meeting where people discuss particular subjects over several days",
+      "definitionVi": "cuộc họp lớn trang trọng nơi mọi người thảo luận về các chủ đề cụ thể trong nhiều ngày"
     },
     {
       "term": "copy",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈkɒpi/",
       "ipaUs": "/ˈkɑːpi/",
       "example": "Please make a copy of this document.",
-      "exampleTranslation": "Vui lòng tạo một bản sao của tài liệu này."
+      "exampleVi": "Vui lòng tạo một bản sao của tài liệu này.",
+      "definition": "a thing made to look exactly like another original thing",
+      "definitionVi": "vật được tạo ra để giống hệt một vật gốc khác"
     },
     {
       "term": "department",
@@ -218,7 +264,9 @@
       "ipaUk": "/dɪˈpɑːtmənt/",
       "ipaUs": "/dɪˈpɑːrtmənt/",
       "example": "She works in the marketing department.",
-      "exampleTranslation": "Cô ấy làm việc ở phòng tiếp thị."
+      "exampleVi": "Cô ấy làm việc ở phòng tiếp thị.",
+      "definition": "one of the sections in a company, university, or government that deals with a particular area",
+      "definitionVi": "một bộ phận trong công ty, trường đại học hoặc chính phủ phụ trách một lĩnh vực cụ thể"
     },
     {
       "term": "designer",
@@ -227,7 +275,9 @@
       "ipaUk": "/dɪˈzaɪnə(r)/",
       "ipaUs": "/dɪˈzaɪnər/",
       "example": "She works as a fashion designer in Paris.",
-      "exampleTranslation": "Cô ấy làm việc như một nhà thiết kế thời trang ở Paris."
+      "exampleVi": "Cô ấy làm việc như một nhà thiết kế thời trang ở Paris.",
+      "definition": "a person who plans the look or form of something before it is made",
+      "definitionVi": "người lên kế hoạch về hình thức hoặc kiểu dáng của một thứ gì đó trước khi nó được làm ra"
     },
     {
       "term": "director",
@@ -236,7 +286,9 @@
       "ipaUk": "/dəˈrektə(r)/",
       "ipaUs": "/dəˈrektər/",
       "example": "The director of the company gave a speech.",
-      "exampleTranslation": "Giám đốc công ty đã có một bài phát biểu."
+      "exampleVi": "Giám đốc công ty đã có một bài phát biểu.",
+      "definition": "a person in charge of a large organisation, company, or part of one",
+      "definitionVi": "người phụ trách một tổ chức lớn, công ty hoặc một bộ phận của công ty"
     },
     {
       "term": "earn",
@@ -245,7 +297,9 @@
       "ipaUk": "/ɜːn/",
       "ipaUs": "/ɜːrn/",
       "example": "She works hard to earn money for her family.",
-      "exampleTranslation": "Cô ấy làm việc chăm chỉ để kiếm tiền cho gia đình."
+      "exampleVi": "Cô ấy làm việc chăm chỉ để kiếm tiền cho gia đình.",
+      "definition": "to receive money for work that you do",
+      "definitionVi": "nhận tiền thù lao từ công việc bạn làm"
     },
     {
       "term": "employ",
@@ -254,7 +308,9 @@
       "ipaUk": "/ɪmˈplɔɪ/",
       "ipaUs": "/ɪmˈplɔɪ/",
       "example": "The company employs over 200 people.",
-      "exampleTranslation": "Công ty thuê hơn 200 người."
+      "exampleVi": "Công ty thuê hơn 200 người.",
+      "definition": "to pay someone to work for you",
+      "definitionVi": "trả tiền để ai đó làm việc cho bạn"
     },
     {
       "term": "employee",
@@ -263,7 +319,9 @@
       "ipaUk": "/ɪmˈplɔɪiː/",
       "ipaUs": "/ɪmˈplɔɪiː/",
       "example": "She is an employee at a large bank.",
-      "exampleTranslation": "Cô ấy là một nhân viên tại một ngân hàng lớn."
+      "exampleVi": "Cô ấy là một nhân viên tại một ngân hàng lớn.",
+      "definition": "a person who is paid to work for someone else or for a company",
+      "definitionVi": "người được trả lương để làm việc cho người khác hoặc cho một công ty"
     },
     {
       "term": "employer",
@@ -272,7 +330,9 @@
       "ipaUk": "/ɪmˈplɔɪə(r)/",
       "ipaUs": "/ɪmˈplɔɪər/",
       "example": "His employer gave him a raise.",
-      "exampleTranslation": "Người sử dụng lao động của anh ấy đã tăng lương cho anh."
+      "exampleVi": "Người sử dụng lao động của anh ấy đã tăng lương cho anh.",
+      "definition": "a person or company that pays people to work for them",
+      "definitionVi": "người hoặc công ty trả tiền cho người khác đến làm việc cho mình"
     },
     {
       "term": "experience",
@@ -281,7 +341,9 @@
       "ipaUk": "/ɪkˈspɪəriəns/",
       "ipaUs": "/ɪkˈspɪriəns/",
       "example": "She has a lot of experience working with children.",
-      "exampleTranslation": "Cô ấy có nhiều kinh nghiệm làm việc với trẻ em."
+      "exampleVi": "Cô ấy có nhiều kinh nghiệm làm việc với trẻ em.",
+      "definition": "knowledge or skill that you get from doing a job or activity for a long time",
+      "definitionVi": "kiến thức hoặc kỹ năng bạn có được từ việc làm một công việc hoặc hoạt động trong thời gian dài"
     },
     {
       "term": "factory",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈfæktri/",
       "ipaUs": "/ˈfæktri/",
       "example": "He works in a car factory.",
-      "exampleTranslation": "Anh ấy làm việc trong một nhà máy ô tô."
+      "exampleVi": "Anh ấy làm việc trong một nhà máy ô tô.",
+      "definition": "a building or group of buildings where goods are made in large quantities using machines",
+      "definitionVi": "tòa nhà hoặc khu nhà nơi hàng hóa được sản xuất với số lượng lớn bằng máy móc"
     },
     {
       "term": "figure",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈfɪɡə(r)/",
       "ipaUs": "/ˈfɪɡjər/",
       "example": "The sales figures are impressive.",
-      "exampleTranslation": "Các con số bán hàng thật ấn tượng."
+      "exampleVi": "Các con số bán hàng thật ấn tượng.",
+      "definition": "an official number that represents an amount or a measurement",
+      "definitionVi": "con số chính thức thể hiện một lượng hoặc phép đo"
     },
     {
       "term": "industry",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈɪndəstri/",
       "ipaUs": "/ˈɪndəstri/",
       "example": "The steel industry is vital to the economy.",
-      "exampleTranslation": "Ngành công nghiệp thép rất quan trọng đối với nền kinh tế."
+      "exampleVi": "Ngành công nghiệp thép rất quan trọng đối với nền kinh tế.",
+      "definition": "the production of goods and services, or a specific branch of commercial activity",
+      "definitionVi": "việc sản xuất hàng hóa và dịch vụ, hoặc một ngành hoạt động thương mại cụ thể"
     },
     {
       "term": "lead",
@@ -317,7 +385,9 @@
       "ipaUk": "/liːd/",
       "ipaUs": "/liːd/",
       "example": "She led the team to victory.",
-      "exampleTranslation": "Cô ấy dẫn dắt đội đến chiến thắng."
+      "exampleVi": "Cô ấy dẫn dắt đội đến chiến thắng.",
+      "definition": "to be in charge of a group of people, an organisation, or an activity",
+      "definitionVi": "đứng đầu hoặc chỉ huy một nhóm người, tổ chức hoặc hoạt động"
     },
     {
       "term": "leader",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈliːdə(r)/",
       "ipaUs": "/ˈliːdər/",
       "example": "She is a great leader.",
-      "exampleTranslation": "Cô ấy là một nhà lãnh đạo tuyệt vời."
+      "exampleVi": "Cô ấy là một nhà lãnh đạo tuyệt vời.",
+      "definition": "a person who guides or controls a group, organisation, or country",
+      "definitionVi": "người dẫn dắt hoặc kiểm soát một nhóm, tổ chức hoặc quốc gia"
     },
     {
       "term": "manage",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈmænɪdʒ/",
       "ipaUs": "/ˈmænɪdʒ/",
       "example": "She manages a small team at work.",
-      "exampleTranslation": "Cô ấy quản lý một nhóm nhỏ ở nơi làm việc."
+      "exampleVi": "Cô ấy quản lý một nhóm nhỏ ở nơi làm việc.",
+      "definition": "to control or be in charge of a business, team, or activity",
+      "definitionVi": "kiểm soát hoặc phụ trách một doanh nghiệp, đội ngũ hoặc hoạt động"
     },
     {
       "term": "manager",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈmænɪdʒə(r)/",
       "ipaUs": "/ˈmænɪdʒər/",
       "example": "The manager is talking to the staff.",
-      "exampleTranslation": "Người quản lý đang nói chuyện với nhân viên."
+      "exampleVi": "Người quản lý đang nói chuyện với nhân viên.",
+      "definition": "a person whose job is to control or organise a company, shop, or team",
+      "definitionVi": "người có công việc là quản lý hoặc sắp xếp một công ty, cửa hàng hoặc đội ngũ"
     },
     {
       "term": "officer",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈɒfɪsə(r)/",
       "ipaUs": "/ˈɑːfɪsər/",
       "example": "The officer gave an order.",
-      "exampleTranslation": "Viên sĩ quan đã ra lệnh."
+      "exampleVi": "Viên sĩ quan đã ra lệnh.",
+      "definition": "a person who holds a position of authority in the armed forces or police",
+      "definitionVi": "người giữ vị trí có thẩm quyền trong lực lượng vũ trang hoặc cảnh sát"
     },
     {
       "term": "organisation",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˌɔːɡənaɪˈzeɪʃn/",
       "ipaUs": "/ˌɔːrɡənəˈzeɪʃn/",
       "example": "Good organisation is key to success.",
-      "exampleTranslation": "Tổ chức tốt là chìa khoá thành công."
+      "exampleVi": "Tổ chức tốt là chìa khoá thành công.",
+      "definition": "the act of planning and arranging something in an orderly and efficient way",
+      "definitionVi": "hành động lập kế hoạch và sắp xếp điều gì đó một cách ngăn nắp và hiệu quả"
     },
     {
       "term": "organise",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈɔːɡənaɪz/",
       "ipaUs": "/ˈɔːrɡənaɪz/",
       "example": "She helped organise the party.",
-      "exampleTranslation": "Cô ấy đã giúp tổ chức bữa tiệc."
+      "exampleVi": "Cô ấy đã giúp tổ chức bữa tiệc.",
+      "definition": "to plan and arrange an event or activity so that it happens successfully",
+      "definitionVi": "lên kế hoạch và sắp xếp một sự kiện hoặc hoạt động để nó diễn ra thành công"
     },
     {
       "term": "painter",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈpeɪntə(r)/",
       "ipaUs": "/ˈpeɪntər/",
       "example": "The painter is painting the house.",
-      "exampleTranslation": "Người thợ sơn đang sơn ngôi nhà."
+      "exampleVi": "Người thợ sơn đang sơn ngôi nhà.",
+      "definition": "a person whose job is putting paint on walls, buildings, or other surfaces",
+      "definitionVi": "người có công việc là quét sơn lên tường, các tòa nhà hoặc các bề mặt khác"
     },
     {
       "term": "produce",
@@ -389,7 +473,9 @@
       "ipaUk": "/prəˈdjuːs/",
       "ipaUs": "/prəˈduːs/",
       "example": "The factory produces cars.",
-      "exampleTranslation": "Nhà máy sản xuất ô tô."
+      "exampleVi": "Nhà máy sản xuất ô tô.",
+      "definition": "to make or grow something, especially in large quantities to be sold",
+      "definitionVi": "chế tạo hoặc trồng thứ gì đó, đặc biệt với số lượng lớn để bán"
     },
     {
       "term": "reception",
@@ -398,7 +484,9 @@
       "ipaUk": "/rɪˈsepʃn/",
       "ipaUs": "/rɪˈsepʃn/",
       "example": "Please wait at the reception until someone assists you.",
-      "exampleTranslation": "Vui lòng đợi ở quầy lễ tân cho đến khi có người hỗ trợ bạn."
+      "exampleVi": "Vui lòng đợi ở quầy lễ tân cho đến khi có người hỗ trợ bạn.",
+      "definition": "a desk or area in a hotel, office, or hospital where visitors are greeted and helped",
+      "definitionVi": "bàn hoặc khu vực trong khách sạn, văn phòng hay bệnh viện nơi chào đón và hỗ trợ khách"
     },
     {
       "term": "salary",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈsæləri/",
       "ipaUs": "/ˈsæləri/",
       "example": "She receives a good salary for her work at the bank.",
-      "exampleTranslation": "Cô ấy nhận được mức lương tốt cho công việc ở ngân hàng."
+      "exampleVi": "Cô ấy nhận được mức lương tốt cho công việc ở ngân hàng.",
+      "definition": "a fixed amount of money that you receive regularly, usually each month, for doing your job",
+      "definitionVi": "khoản tiền cố định mà bạn nhận đều đặn, thường là hàng tháng, cho công việc của mình"
     },
     {
       "term": "sale",
@@ -416,7 +506,9 @@
       "ipaUk": "/seɪl/",
       "ipaUs": "/seɪl/",
       "example": "The sale of the house took three months.",
-      "exampleTranslation": "Việc bán ngôi nhà mất ba tháng."
+      "exampleVi": "Việc bán ngôi nhà mất ba tháng.",
+      "definition": "the act of exchanging goods or property for money",
+      "definitionVi": "hành động trao đổi hàng hóa hoặc tài sản để lấy tiền"
     },
     {
       "term": "secretary",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈsekrətri/",
       "ipaUs": "/ˈsekrəteri/",
       "example": "The secretary answered the phone and scheduled the meeting.",
-      "exampleTranslation": "Người thư ký trả lời điện thoại và lên lịch cuộc họp."
+      "exampleVi": "Người thư ký trả lời điện thoại và lên lịch cuộc họp.",
+      "definition": "a person whose job is to manage letters, phone calls, and appointments for another person or organisation",
+      "definitionVi": "người có công việc là xử lý thư từ, các cuộc gọi và cuộc hẹn cho người khác hoặc tổ chức"
     },
     {
       "term": "service",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈsɜːvɪs/",
       "ipaUs": "/ˈsɜːrvɪs/",
       "example": "The restaurant provides excellent service.",
-      "exampleTranslation": "Nhà hàng cung cấp dịch vụ tuyệt vời."
+      "exampleVi": "Nhà hàng cung cấp dịch vụ tuyệt vời.",
+      "definition": "the help or work that an organisation or business provides to its customers",
+      "definitionVi": "sự trợ giúp hoặc công việc mà một tổ chức hoặc doanh nghiệp cung cấp cho khách hàng"
     },
     {
       "term": "store",
@@ -443,7 +539,9 @@
       "ipaUk": "/stɔː(r)/",
       "ipaUs": "/stɔːr/",
       "example": "Harrods is a famous department store in London.",
-      "exampleTranslation": "Harrods là một cửa hàng bách hoá nổi tiếng ở London."
+      "exampleVi": "Harrods là một cửa hàng bách hoá nổi tiếng ở London.",
+      "definition": "a shop, especially a large one that sells many different types of goods",
+      "definitionVi": "cửa hàng, đặc biệt là cửa hàng lớn bán nhiều loại hàng hóa khác nhau"
     },
     {
       "term": "training",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈtreɪnɪŋ/",
       "ipaUs": "/ˈtreɪnɪŋ/",
       "example": "She is in training to become a nurse.",
-      "exampleTranslation": "Cô ấy đang được đào tạo để trở thành y tá."
+      "exampleVi": "Cô ấy đang được đào tạo để trở thành y tá.",
+      "definition": "the process of learning the skills that you need for a particular job or activity",
+      "definitionVi": "quá trình học tập các kỹ năng bạn cần cho một công việc hoặc hoạt động cụ thể"
     },
     {
       "term": "working",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈwɜːkɪŋ/",
       "ipaUs": "/ˈwɜːrkɪŋ/",
       "example": "She is a working mother.",
-      "exampleTranslation": "Cô ấy là một bà mẹ đang đi làm."
+      "exampleVi": "Cô ấy là một bà mẹ đang đi làm.",
+      "definition": "having a paid job outside the home",
+      "definitionVi": "có việc làm được trả lương bên ngoài gia đình"
     }
   ]
 }

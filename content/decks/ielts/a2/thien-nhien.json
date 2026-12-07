@@ -11,7 +11,9 @@
       "ipaUk": "/ɪnˈvaɪrənmənt/",
       "ipaUs": "/ɪnˈvaɪrənmənt/",
       "example": "We should protect the environment from pollution.",
-      "exampleTranslation": "Chúng ta nên bảo vệ môi trường khỏi ô nhiễm."
+      "exampleVi": "Chúng ta nên bảo vệ môi trường khỏi ô nhiễm.",
+      "definition": "the natural world of land, sea, plants, and animals in which people live",
+      "definitionVi": "thế giới tự nhiên gồm đất đai, biển cả, thực vật và động vật nơi con người sinh sống"
     },
     {
       "term": "energy",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈenədʒi/",
       "ipaUs": "/ˈenərdʒi/",
       "example": "I don't have much energy after work.",
-      "exampleTranslation": "Tôi không có nhiều năng lượng sau giờ làm."
+      "exampleVi": "Tôi không có nhiều năng lượng sau giờ làm.",
+      "definition": "the physical strength and power that lets you do things and stay active",
+      "definitionVi": "thể lực và sức mạnh giúp bạn hoạt động và làm việc"
     },
     {
       "term": "bear",
@@ -29,7 +33,9 @@
       "ipaUk": "/beə(r)/",
       "ipaUs": "/ber/",
       "example": "We saw a brown bear in the forest.",
-      "exampleTranslation": "Chúng tôi đã thấy một con gấu nâu trong rừng."
+      "exampleVi": "Chúng tôi đã thấy một con gấu nâu trong rừng.",
+      "definition": "a large, strong wild animal with thick fur and sharp claws",
+      "definitionVi": "động vật hoang dã to lớn, khỏe mạnh với bộ lông dày và móng vuốt sắc nhọn"
     },
     {
       "term": "blow",
@@ -38,7 +44,9 @@
       "ipaUk": "/bləʊ/",
       "ipaUs": "/bloʊ/",
       "example": "She blew out the candles on her cake.",
-      "exampleTranslation": "Cô ấy thổi tắt nến trên bánh sinh nhật."
+      "exampleVi": "Cô ấy thổi tắt nến trên bánh sinh nhật.",
+      "definition": "to send out air from the mouth",
+      "definitionVi": "thổi luồng không khí ra khỏi miệng"
     },
     {
       "term": "climate",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈklaɪmət/",
       "ipaUs": "/ˈklaɪmət/",
       "example": "The climate in this region is very hot and dry.",
-      "exampleTranslation": "Khí hậu ở vùng này rất nóng và khô."
+      "exampleVi": "Khí hậu ở vùng này rất nóng và khô.",
+      "definition": "the general weather conditions of a place over a long period",
+      "definitionVi": "điều kiện thời tiết chung của một khu vực trong khoảng thời gian dài"
     },
     {
       "term": "cloud",
@@ -56,7 +66,9 @@
       "ipaUk": "/klaʊd/",
       "ipaUs": "/klaʊd/",
       "example": "There are many white clouds in the sky.",
-      "exampleTranslation": "Có nhiều đám mây trắng trên bầu trời."
+      "exampleVi": "Có nhiều đám mây trắng trên bầu trời.",
+      "definition": "a white or grey mass of water drops high up in the sky",
+      "definitionVi": "khối giọt nước màu trắng hoặc xám lơ lửng trên bầu trời"
     },
     {
       "term": "coast",
@@ -65,7 +77,9 @@
       "ipaUk": "/kəʊst/",
       "ipaUs": "/koʊst/",
       "example": "We walked along the coast and watched the sunset.",
-      "exampleTranslation": "Chúng tôi đi dọc bờ biển và ngắm hoàng hôn."
+      "exampleVi": "Chúng tôi đi dọc bờ biển và ngắm hoàng hôn.",
+      "definition": "the area of land that is next to the sea or ocean",
+      "definitionVi": "vùng đất nằm sát biển hoặc đại dương"
     },
     {
       "term": "continent",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkɒntɪnənt/",
       "ipaUs": "/ˈkɑːntɪnənt/",
       "example": "Africa is a large continent.",
-      "exampleTranslation": "Châu Phi là một lục địa lớn."
+      "exampleVi": "Châu Phi là một lục địa lớn.",
+      "definition": "one of the seven very large land areas on Earth, such as Asia or Europe",
+      "definitionVi": "một trong bảy vùng đất rộng lớn trên Trái Đất, như châu Á hay châu Âu"
     },
     {
       "term": "desert",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈdezət/",
       "ipaUs": "/ˈdezərt/",
       "example": "The Sahara is the largest hot desert in the world.",
-      "exampleTranslation": "Sahara là sa mạc nóng lớn nhất thế giới."
+      "exampleVi": "Sahara là sa mạc nóng lớn nhất thế giới.",
+      "definition": "a large area of land with very little water and few plants, often covered with sand",
+      "definitionVi": "vùng đất rộng lớn rất ít nước và cây cối, thường bị cát bao phủ"
     },
     {
       "term": "disaster",
@@ -92,7 +110,9 @@
       "ipaUk": "/dɪˈzɑːstə(r)/",
       "ipaUs": "/dɪˈzæstər/",
       "example": "The flood was a terrible disaster.",
-      "exampleTranslation": "Trận lụt là một thảm hoạ khủng khiếp."
+      "exampleVi": "Trận lụt là một thảm hoạ khủng khiếp.",
+      "definition": "a sudden event that causes great damage, suffering, or loss of life",
+      "definitionVi": "sự việc bất ngờ gây ra thiệt hại lớn, đau thương hoặc chết chóc"
     },
     {
       "term": "dry",
@@ -101,7 +121,9 @@
       "ipaUk": "/draɪ/",
       "ipaUs": "/draɪ/",
       "example": "The towel is dry now.",
-      "exampleTranslation": "Cái khăn bây giờ đã khô."
+      "exampleVi": "Cái khăn bây giờ đã khô.",
+      "definition": "having no water or other liquid on or in it",
+      "definitionVi": "không có nước hay chất lỏng nào dính trên bề mặt hoặc bên trong"
     },
     {
       "term": "earth",
@@ -110,7 +132,9 @@
       "ipaUk": "/ɜːθ/",
       "ipaUs": "/ɜːrθ/",
       "example": "The earth goes round the sun.",
-      "exampleTranslation": "Trái Đất quay quanh Mặt Trời."
+      "exampleVi": "Trái Đất quay quanh Mặt Trời.",
+      "definition": "the planet that we live on",
+      "definitionVi": "hành tinh mà chúng ta đang sống"
     },
     {
       "term": "electricity",
@@ -119,7 +143,9 @@
       "ipaUk": "/ɪˌlekˈtrɪsəti/",
       "ipaUs": "/ɪˌlekˈtrɪsəti/",
       "example": "We use electricity to light our homes.",
-      "exampleTranslation": "Chúng tôi dùng điện để thắp sáng nhà."
+      "exampleVi": "Chúng tôi dùng điện để thắp sáng nhà.",
+      "definition": "a form of energy carried by wires that is used for light, heat, and powering machines",
+      "definitionVi": "dạng năng lượng truyền qua dây dẫn dùng để thắp sáng, sưởi ấm và chạy máy móc"
     },
     {
       "term": "field",
@@ -128,7 +154,9 @@
       "ipaUk": "/fiːld/",
       "ipaUs": "/fiːld/",
       "example": "The children are playing in the field.",
-      "exampleTranslation": "Bọn trẻ đang chơi trên cánh đồng."
+      "exampleVi": "Bọn trẻ đang chơi trên cánh đồng.",
+      "definition": "an open area of land used for growing crops, keeping animals, or playing games",
+      "definitionVi": "vùng đất trống dùng để trồng trọt, nuôi thả gia súc hoặc chơi thể thao"
     },
     {
       "term": "forest",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈfɒrɪst/",
       "ipaUs": "/ˈfɔːrɪst/",
       "example": "We walked through the forest and saw many birds.",
-      "exampleTranslation": "Chúng tôi đi bộ qua khu rừng và thấy nhiều chim."
+      "exampleVi": "Chúng tôi đi bộ qua khu rừng và thấy nhiều chim.",
+      "definition": "a large area of land covered with many trees and wild plants",
+      "definitionVi": "vùng đất rộng lớn được bao phủ bởi nhiều cây cối và thực vật hoang dã"
     },
     {
       "term": "frog",
@@ -146,7 +176,9 @@
       "ipaUk": "/frɒɡ/",
       "ipaUs": "/frɑːɡ/",
       "example": "We saw a green frog near the pond.",
-      "exampleTranslation": "Chúng tôi thấy một con ếch xanh gần ao."
+      "exampleVi": "Chúng tôi thấy một con ếch xanh gần ao.",
+      "definition": "a small green or brown animal with long back legs for jumping that lives near water",
+      "definitionVi": "con vật nhỏ màu xanh hoặc nâu có hai chân sau dài để nhảy, sống gần nước"
     },
     {
       "term": "gas",
@@ -155,7 +187,9 @@
       "ipaUk": "/ɡæs/",
       "ipaUs": "/ɡæs/",
       "example": "Oxygen is a gas that we need to breathe.",
-      "exampleTranslation": "Oxy là chất khí mà chúng ta cần để thở."
+      "exampleVi": "Oxy là chất khí mà chúng ta cần để thở.",
+      "definition": "a substance like air that is not solid or liquid",
+      "definitionVi": "chất giống như không khí, không ở thể rắn hay thể lỏng"
     },
     {
       "term": "grass",
@@ -164,7 +198,9 @@
       "ipaUk": "/ɡrɑːs/",
       "ipaUs": "/ɡræs/",
       "example": "The grass is green in the spring.",
-      "exampleTranslation": "Cỏ xanh vào mùa xuân."
+      "exampleVi": "Cỏ xanh vào mùa xuân.",
+      "definition": "a common wild plant with thin green leaves that covers fields and lawns",
+      "definitionVi": "loài cây dại phổ biến có lá xanh mỏng, mọc phủ trên các cánh đồng và bãi cỏ"
     },
     {
       "term": "heat",
@@ -173,7 +209,9 @@
       "ipaUk": "/hiːt/",
       "ipaUs": "/hiːt/",
       "example": "The heat from the sun is very strong.",
-      "exampleTranslation": "Nhiệt từ mặt trời rất mạnh."
+      "exampleVi": "Nhiệt từ mặt trời rất mạnh.",
+      "definition": "the quality of being hot or having a high temperature",
+      "definitionVi": "trạng thái nóng hoặc có nhiệt độ cao"
     },
     {
       "term": "hill",
@@ -182,7 +220,9 @@
       "ipaUk": "/hɪl/",
       "ipaUs": "/hɪl/",
       "example": "The children love to roll down the hill.",
-      "exampleTranslation": "Bọn trẻ thích lăn xuống ngọn đồi."
+      "exampleVi": "Bọn trẻ thích lăn xuống ngọn đồi.",
+      "definition": "an area of land that is higher than the land around it, but lower than a mountain",
+      "definitionVi": "vùng đất cao hơn mặt đất xung quanh, nhưng thấp hơn núi"
     },
     {
       "term": "insect",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈɪnsekt/",
       "ipaUs": "/ˈɪnsekt/",
       "example": "A bee is an insect.",
-      "exampleTranslation": "Ong là một loài côn trùng."
+      "exampleVi": "Ong là một loài côn trùng.",
+      "definition": "a small creature that has six legs and usually has wings",
+      "definitionVi": "loài sinh vật nhỏ có sáu chân và thường có cánh"
     },
     {
       "term": "lake",
@@ -200,7 +242,9 @@
       "ipaUk": "/leɪk/",
       "ipaUs": "/leɪk/",
       "example": "We went swimming in the lake.",
-      "exampleTranslation": "Chúng tôi đi bơi trong hồ."
+      "exampleVi": "Chúng tôi đi bơi trong hồ.",
+      "definition": "a large area of water surrounded by land",
+      "definitionVi": "vùng nước ngọt lớn có đất liền bao quanh"
     },
     {
       "term": "monkey",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈmʌŋki/",
       "ipaUs": "/ˈmʌŋki/",
       "example": "The monkey climbed the tree quickly.",
-      "exampleTranslation": "Con khỉ trèo cây nhanh chóng."
+      "exampleVi": "Con khỉ trèo cây nhanh chóng.",
+      "definition": "an animal with a long tail that climbs trees easily and lives in warm areas",
+      "definitionVi": "loài vật có đuôi dài, leo cây giỏi và sống ở các vùng ấm áp"
     },
     {
       "term": "moon",
@@ -218,7 +264,9 @@
       "ipaUk": "/muːn/",
       "ipaUs": "/muːn/",
       "example": "The moon shines brightly at night.",
-      "exampleTranslation": "Mặt trăng toả sáng rực rỡ vào ban đêm."
+      "exampleVi": "Mặt trăng toả sáng rực rỡ vào ban đêm.",
+      "definition": "the round object that moves around Earth and shines in the sky at night",
+      "definitionVi": "thiên thể hình tròn quay quanh Trái Đất và tỏa sáng trên bầu trời ban đêm"
     },
     {
       "term": "nature",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈneɪtʃə(r)/",
       "ipaUs": "/ˈneɪtʃər/",
       "example": "I love walking in nature.",
-      "exampleTranslation": "Tôi thích đi dạo trong thiên nhiên."
+      "exampleVi": "Tôi thích đi dạo trong thiên nhiên.",
+      "definition": "all the animals, plants, rocks, and natural things not made by people",
+      "definitionVi": "tất cả động vật, thực vật, đá và những thứ tự nhiên không do con người tạo ra"
     },
     {
       "term": "ocean",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈəʊʃn/",
       "ipaUs": "/ˈoʊʃn/",
       "example": "The Pacific Ocean is very large.",
-      "exampleTranslation": "Thái Bình Dương rất lớn."
+      "exampleVi": "Thái Bình Dương rất lớn.",
+      "definition": "the huge body of salt water that covers most of Earth's surface",
+      "definitionVi": "khối nước mặn khổng lồ bao phủ phần lớn bề mặt Trái Đất"
     },
     {
       "term": "pet",
@@ -245,7 +297,9 @@
       "ipaUk": "/pet/",
       "ipaUs": "/pet/",
       "example": "My pet is a small dog.",
-      "exampleTranslation": "Thú cưng của tôi là một chú chó nhỏ."
+      "exampleVi": "Thú cưng của tôi là một chú chó nhỏ.",
+      "definition": "an animal that you keep at home for company and pleasure",
+      "definitionVi": "con vật bạn nuôi trong nhà để làm bạn và bầu bạn"
     },
     {
       "term": "planet",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈplænɪt/",
       "ipaUs": "/ˈplænɪt/",
       "example": "Earth is the third planet from the Sun.",
-      "exampleTranslation": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+      "exampleVi": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời.",
+      "definition": "a very large round object in space, such as Earth, that travels around a star",
+      "definitionVi": "thiên thể hình tròn rất lớn trong không gian, như Trái Đất, quay quanh một ngôi sao"
     },
     {
       "term": "plastic",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈplæstɪk/",
       "ipaUs": "/ˈplæstɪk/",
       "example": "This bottle is made of plastic.",
-      "exampleTranslation": "Cái chai này được làm bằng nhựa."
+      "exampleVi": "Cái chai này được làm bằng nhựa.",
+      "definition": "a light, strong material made by chemical processes and used to make many things",
+      "definitionVi": "vật liệu nhẹ, bền được sản xuất bằng quy trình hóa học và dùng làm nhiều đồ vật"
     },
     {
       "term": "pollution",
@@ -272,7 +330,9 @@
       "ipaUk": "/pəˈluːʃn/",
       "ipaUs": "/pəˈluːʃn/",
       "example": "Air pollution is a serious problem in big cities.",
-      "exampleTranslation": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở các thành phố lớn."
+      "exampleVi": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở các thành phố lớn.",
+      "definition": "the state of having air, water, or land made dirty and dangerous by harmful substances",
+      "definitionVi": "tình trạng không khí, nước hoặc đất bị làm bẩn và nguy hại bởi các chất độc"
     },
     {
       "term": "recycle",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˌriːˈsaɪkl/",
       "ipaUs": "/ˌriːˈsaɪkl/",
       "example": "We should recycle plastic bottles to help the environment.",
-      "exampleTranslation": "Chúng ta nên tái chế chai nhựa để giúp bảo vệ môi trường."
+      "exampleVi": "Chúng ta nên tái chế chai nhựa để giúp bảo vệ môi trường.",
+      "definition": "to treat used things so that they can be used again to make new items",
+      "definitionVi": "xử lý các đồ vật đã qua sử dụng để dùng lại nhằm tạo ra sản phẩm mới"
     },
     {
       "term": "rock",
@@ -290,7 +352,9 @@
       "ipaUk": "/rɒk/",
       "ipaUs": "/rɑːk/",
       "example": "He threw a rock into the lake.",
-      "exampleTranslation": "Anh ấy ném một hòn đá xuống hồ."
+      "exampleVi": "Anh ấy ném một hòn đá xuống hồ.",
+      "definition": "a hard piece of stone found on the ground or in the earth",
+      "definitionVi": "hòn đá cứng nằm trên mặt đất hoặc sâu trong lòng đất"
     },
     {
       "term": "season",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈsiːzn/",
       "ipaUs": "/ˈsiːzn/",
       "example": "My favourite season is summer because I love the beach.",
-      "exampleTranslation": "Mùa yêu thích của tôi là mùa hè vì tôi thích bãi biển."
+      "exampleVi": "Mùa yêu thích của tôi là mùa hè vì tôi thích bãi biển.",
+      "definition": "one of the four main periods of the year: spring, summer, autumn, or winter",
+      "definitionVi": "một trong bốn khoảng thời gian chính của năm: xuân, hạ, thu, hoặc đông"
     },
     {
       "term": "sky",
@@ -308,7 +374,9 @@
       "ipaUk": "/skaɪ/",
       "ipaUs": "/skaɪ/",
       "example": "The sky is clear and blue today.",
-      "exampleTranslation": "Bầu trời hôm nay trong xanh."
+      "exampleVi": "Bầu trời hôm nay trong xanh.",
+      "definition": "the space above the earth where you see the sun, moon, stars, and clouds",
+      "definitionVi": "không gian phía trên mặt đất nơi bạn nhìn thấy mặt trời, mặt trăng, các vì sao và mây"
     },
     {
       "term": "smoke",
@@ -317,7 +385,9 @@
       "ipaUk": "/sməʊk/",
       "ipaUs": "/smoʊk/",
       "example": "Smoke came out of the chimney.",
-      "exampleTranslation": "Khói bốc ra từ ống khói."
+      "exampleVi": "Khói bốc ra từ ống khói.",
+      "definition": "the grey, white, or black cloud of gas that rises into the air when something burns",
+      "definitionVi": "đám mây khí màu xám, trắng hoặc đen bốc lên không trung khi có thứ gì đó cháy"
     },
     {
       "term": "spider",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈspaɪdə(r)/",
       "ipaUs": "/ˈspaɪdər/",
       "example": "A spider is making a web in the corner.",
-      "exampleTranslation": "Một con nhện đang giăng mạng ở góc nhà."
+      "exampleVi": "Một con nhện đang giăng mạng ở góc nhà.",
+      "definition": "a small creature with eight thin legs that catches insects in a web",
+      "definitionVi": "loài sinh vật nhỏ có tám chân mảnh mai thường bắt côn trùng bằng mạng"
     },
     {
       "term": "stone",
@@ -335,7 +407,9 @@
       "ipaUk": "/stəʊn/",
       "ipaUs": "/stoʊn/",
       "example": "The house is built of stone.",
-      "exampleTranslation": "Ngôi nhà được xây bằng đá."
+      "exampleVi": "Ngôi nhà được xây bằng đá.",
+      "definition": "a hard, solid substance found in the ground, used for building things",
+      "definitionVi": "chất rắn, cứng được tìm thấy dưới lòng đất, dùng để xây dựng các công trình"
     },
     {
       "term": "storm",
@@ -344,7 +418,9 @@
       "ipaUk": "/stɔːm/",
       "ipaUs": "/stɔːrm/",
       "example": "The storm caused many trees to fall.",
-      "exampleTranslation": "Cơn bão đã làm nhiều cây đổ."
+      "exampleVi": "Cơn bão đã làm nhiều cây đổ.",
+      "definition": "an event with very bad weather, strong winds, and heavy rain, snow, or thunder",
+      "definitionVi": "hiện tượng thời tiết rất xấu với gió mạnh và mưa lớn, tuyết hoặc sấm sét"
     },
     {
       "term": "temperature",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈtemprətʃə(r)/",
       "ipaUs": "/ˈtemprətʃər/",
       "example": "The temperature is high today.",
-      "exampleTranslation": "Nhiệt độ hôm nay cao."
+      "exampleVi": "Nhiệt độ hôm nay cao.",
+      "definition": "a measurement of how hot or cold a place or thing is",
+      "definitionVi": "thước đo độ nóng hay lạnh của một nơi chốn hoặc một vật"
     },
     {
       "term": "valley",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈvæli/",
       "ipaUs": "/ˈvæli/",
       "example": "The village is located in a beautiful valley.",
-      "exampleTranslation": "Ngôi làng nằm trong một thung lũng xinh đẹp."
+      "exampleVi": "Ngôi làng nằm trong một thung lũng xinh đẹp.",
+      "definition": "a low area of land between hills or mountains, often with a river running through it",
+      "definitionVi": "vùng đất trũng nằm giữa các ngọn đồi hoặc ngọn núi, thường có sông chảy qua"
     },
     {
       "term": "wave",
@@ -371,7 +451,9 @@
       "ipaUk": "/weɪv/",
       "ipaUs": "/weɪv/",
       "example": "The waves crashed against the shore.",
-      "exampleTranslation": "Những con sóng đập vào bờ."
+      "exampleVi": "Những con sóng đập vào bờ.",
+      "definition": "a raised line of water that moves across the surface of the sea or an ocean",
+      "definitionVi": "dải nước nhô cao chuyển động trên bề mặt của biển hoặc đại dương"
     },
     {
       "term": "wet",
@@ -380,7 +462,9 @@
       "ipaUk": "/wet/",
       "ipaUs": "/wet/",
       "example": "The grass is wet after the rain.",
-      "exampleTranslation": "Cỏ ướt sau cơn mưa."
+      "exampleVi": "Cỏ ướt sau cơn mưa.",
+      "definition": "covered with or containing water or another liquid",
+      "definitionVi": "được bao phủ bởi hoặc chứa nước hay chất lỏng khác"
     },
     {
       "term": "wild",
@@ -389,7 +473,9 @@
       "ipaUk": "/waɪld/",
       "ipaUs": "/waɪld/",
       "example": "We saw many wild animals in the forest.",
-      "exampleTranslation": "Chúng tôi đã thấy nhiều động vật hoang dã trong rừng."
+      "exampleVi": "Chúng tôi đã thấy nhiều động vật hoang dã trong rừng.",
+      "definition": "living or growing in nature without being cared for or controlled by humans",
+      "definitionVi": "sống hoặc phát triển trong tự nhiên mà không được con người chăm sóc hay kiểm soát"
     },
     {
       "term": "wind",
@@ -398,7 +484,9 @@
       "ipaUk": "/wɪnd/",
       "ipaUs": "/wɪnd/",
       "example": "The wind blew the leaves off the tree.",
-      "exampleTranslation": "Gió thổi lá rụng khỏi cây."
+      "exampleVi": "Gió thổi lá rụng khỏi cây.",
+      "definition": "a current of air that moves naturally across the surface of the earth",
+      "definitionVi": "luồng không khí chuyển động tự nhiên trên bề mặt trái đất"
     },
     {
       "term": "wood",
@@ -407,7 +495,9 @@
       "ipaUk": "/wʊd/",
       "ipaUs": "/wʊd/",
       "example": "The table is made of wood.",
-      "exampleTranslation": "Cái bàn được làm bằng gỗ."
+      "exampleVi": "Cái bàn được làm bằng gỗ.",
+      "definition": "the hard material that forms the trunk and branches of trees",
+      "definitionVi": "chất liệu cứng tạo nên thân và cành của cây cối"
     },
     {
       "term": "clean air",
@@ -416,7 +506,9 @@
       "ipaUk": "/kliːn eə(r)/",
       "ipaUs": "/kliːn er/",
       "example": "Children in the low-traffic zone now breathe cleaner air; clean air is a right, the mayor argued.",
-      "exampleTranslation": "Trẻ em ở khu vực hạn chế xe cộ giờ được hít thở không khí sạch hơn; thị trưởng lập luận rằng không khí sạch là một quyền."
+      "exampleVi": "Trẻ em ở khu vực hạn chế xe cộ giờ được hít thở không khí sạch hơn; thị trưởng lập luận rằng không khí sạch là một quyền.",
+      "definition": "atmosphere that is free from harmful dirt, dust, and smoke",
+      "definitionVi": "bầu khí quyển không có bụi bẩn, chất độc hại và khói"
     }
   ]
 }

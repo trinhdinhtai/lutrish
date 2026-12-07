@@ -11,7 +11,9 @@
       "ipaUk": "/kənˈstrʌkt/",
       "ipaUs": "/kənˈstrʌkt/",
       "example": "They constructed a new bridge.",
-      "exampleTranslation": "Họ đã xây dựng một cây cầu mới."
+      "exampleVi": "Họ đã xây dựng một cây cầu mới.",
+      "definition": "to build or make something large, such as a road, bridge, or building",
+      "definitionVi": "xây dựng hoặc làm ra thứ gì đó to lớn, như đường sá, cầu cống hoặc công trình kiến trúc"
     },
     {
       "term": "estate",
@@ -20,7 +22,9 @@
       "ipaUk": "/ɪˈsteɪt/",
       "ipaUs": "/ɪˈsteɪt/",
       "example": "They live on a housing estate.",
-      "exampleTranslation": "Họ sống trong một khu nhà ở."
+      "exampleVi": "Họ sống trong một khu nhà ở.",
+      "definition": "an area of land with a lot of houses or factories built in a planned way",
+      "definitionVi": "khu đất có nhiều ngôi nhà hoặc nhà máy được quy hoạch và xây dựng cùng nhau"
     },
     {
       "term": "foundation",
@@ -29,7 +33,9 @@
       "ipaUk": "/faʊnˈdeɪʃn/",
       "ipaUs": "/faʊnˈdeɪʃn/",
       "example": "Trust is the foundation of a good relationship.",
-      "exampleTranslation": "Lòng tin là nền tảng của một mối quan hệ tốt đẹp."
+      "exampleVi": "Lòng tin là nền tảng của một mối quan hệ tốt đẹp.",
+      "definition": "a basic idea, principle, or fact that something else develops from",
+      "definitionVi": "ý tưởng, nguyên tắc hoặc sự thật cơ bản làm điểm tựa cho điều khác phát triển"
     },
     {
       "term": "globe",
@@ -38,7 +44,9 @@
       "ipaUk": "/ɡləʊb/",
       "ipaUs": "/ɡloʊb/",
       "example": "Our company has offices all over the globe.",
-      "exampleTranslation": "Công ty chúng tôi có văn phòng ở khắp nơi trên thế giới."
+      "exampleVi": "Công ty chúng tôi có văn phòng ở khắp nơi trên thế giới.",
+      "definition": "the planet Earth, especially when considered as a whole",
+      "definitionVi": "hành tinh Trái Đất, nhất là khi được xem như một chỉnh thể"
     },
     {
       "term": "infrastructure",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈɪnfrəstrʌktʃə(r)/",
       "ipaUs": "/ˈɪnfrəstrʌktʃər/",
       "example": "The city needs better infrastructure for public transport.",
-      "exampleTranslation": "Thành phố cần cơ sở hạ tầng tốt hơn cho giao thông công cộng."
+      "exampleVi": "Thành phố cần cơ sở hạ tầng tốt hơn cho giao thông công cộng.",
+      "definition": "the basic systems and services, such as transport and power, that a place needs",
+      "definitionVi": "các hệ thống và dịch vụ cơ bản, như giao thông và điện lực, mà một nơi cần có"
     },
     {
       "term": "brick",
@@ -56,7 +66,9 @@
       "ipaUk": "/brɪk/",
       "ipaUs": "/brɪk/",
       "example": "The house is made of red bricks.",
-      "exampleTranslation": "Ngôi nhà được làm bằng gạch đỏ."
+      "exampleVi": "Ngôi nhà được làm bằng gạch đỏ.",
+      "definition": "a hard rectangular block of baked clay used for building walls and structures",
+      "definitionVi": "khối đất sét nung hình chữ nhật dùng để xây tường và các công trình"
     },
     {
       "term": "construction",
@@ -65,7 +77,9 @@
       "ipaUk": "/kənˈstrʌkʃn/",
       "ipaUs": "/kənˈstrʌkʃn/",
       "example": "The construction of the new hospital will take two years.",
-      "exampleTranslation": "Việc xây dựng bệnh viện mới sẽ mất hai năm."
+      "exampleVi": "Việc xây dựng bệnh viện mới sẽ mất hai năm.",
+      "definition": "the process or activity of building something large",
+      "definitionVi": "quá trình hoặc hoạt động xây cất một công trình lớn"
     },
     {
       "term": "county",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkaʊnti/",
       "ipaUs": "/ˈkaʊnti/",
       "example": "She lives in a small county in England.",
-      "exampleTranslation": "Cô ấy sống ở một hạt nhỏ ở Anh."
+      "exampleVi": "Cô ấy sống ở một hạt nhỏ ở Anh.",
+      "definition": "an area of a country that has its own local government",
+      "definitionVi": "một khu vực của đất nước có chính quyền địa phương riêng"
     },
     {
       "term": "canal",
@@ -83,7 +99,9 @@
       "ipaUk": "/kəˈnæl/",
       "ipaUs": "/kəˈnæl/",
       "example": "The boat travelled along the canal.",
-      "exampleTranslation": "Con thuyền đi dọc theo kênh đào."
+      "exampleVi": "Con thuyền đi dọc theo kênh đào.",
+      "definition": "an artificial waterway made for boats to travel on or to carry water",
+      "definitionVi": "tuyến đường thủy nhân tạo cho thuyền bè qua lại hoặc dẫn nước"
     },
     {
       "term": "district",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈdɪstrɪkt/",
       "ipaUs": "/ˈdɪstrɪkt/",
       "example": "She lives in the business district of the city.",
-      "exampleTranslation": "Cô ấy sống ở khu thương mại của thành phố."
+      "exampleVi": "Cô ấy sống ở khu thương mại của thành phố.",
+      "definition": "an area of a country or town that has a particular feature or purpose",
+      "definitionVi": "một khu vực của thị trấn hoặc vùng miền có đặc điểm hoặc mục đích riêng"
     },
     {
       "term": "concrete",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈkɒŋkriːt/",
       "ipaUs": "/ˈkɑːnkriːt/",
       "example": "The pavement is made of concrete.",
-      "exampleTranslation": "Vỉa hè được làm bằng bê tông."
+      "exampleVi": "Vỉa hè được làm bằng bê tông.",
+      "definition": "a hard building material made by mixing cement, sand, small stones, and water",
+      "definitionVi": "vật liệu xây dựng cứng được tạo ra bằng cách trộn xi măng, cát, đá nhỏ và nước"
     },
     {
       "term": "facility",
@@ -110,7 +132,9 @@
       "ipaUk": "/fəˈsɪləti/",
       "ipaUs": "/fəˈsɪləti/",
       "example": "The hotel has excellent sports facilities.",
-      "exampleTranslation": "Khách sạn có cơ sở vật chất thể thao tuyệt vời."
+      "exampleVi": "Khách sạn có cơ sở vật chất thể thao tuyệt vời.",
+      "definition": "a place, building, or piece of equipment provided for a particular activity",
+      "definitionVi": "nơi chốn, tòa nhà hoặc trang thiết bị được trang bị cho một hoạt động cụ thể"
     },
     {
       "term": "downtown",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌdaʊnˈtaʊn/",
       "ipaUs": "/ˌdaʊnˈtaʊn/",
       "example": "Let's go downtown to do some shopping.",
-      "exampleTranslation": "Chúng ta hãy đi vào trung tâm thành phố để mua sắm."
+      "exampleVi": "Chúng ta hãy đi vào trung tâm thành phố để mua sắm.",
+      "definition": "in or towards the central part or main business area of a town or city",
+      "definitionVi": "ở hoặc hướng về khu vực trung tâm hay thương mại chính của thành phố"
     },
     {
       "term": "exit",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈeksɪt/",
       "ipaUs": "/ˈeksɪt/",
       "example": "Please use the emergency exit in case of fire.",
-      "exampleTranslation": "Vui lòng sử dụng lối thoát hiểm khi có hoả hoạn."
+      "exampleVi": "Vui lòng sử dụng lối thoát hiểm khi có hoả hoạn.",
+      "definition": "a door, gate, or path through which you can leave a building or place",
+      "definitionVi": "cửa, cổng hoặc lối đi mà bạn dùng để rời khỏi một tòa nhà hay địa điểm"
     },
     {
       "term": "regional",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈriːdʒənl/",
       "ipaUs": "/ˈriːdʒənl/",
       "example": "The regional cuisine is very spicy.",
-      "exampleTranslation": "Ẩm thực vùng này rất cay."
+      "exampleVi": "Ẩm thực vùng này rất cay.",
+      "definition": "relating to a particular large area of a country or the world",
+      "definitionVi": "liên quan đến một khu vực địa lý cụ thể của một quốc gia hoặc thế giới"
     },
     {
       "term": "resident",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈrezɪdənt/",
       "ipaUs": "/ˈrezɪdənt/",
       "example": "The residents of the building complained about the noise.",
-      "exampleTranslation": "Cư dân của toà nhà phàn nàn về tiếng ồn."
+      "exampleVi": "Cư dân của toà nhà phàn nàn về tiếng ồn.",
+      "definition": "a person who lives in a particular house, area, or country",
+      "definitionVi": "người sinh sống tại một ngôi nhà, khu vực hoặc quốc gia cụ thể"
     },
     {
       "term": "rural",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈrʊərəl/",
       "ipaUs": "/ˈrʊrəl/",
       "example": "They live in a rural area.",
-      "exampleTranslation": "Họ sống ở một vùng nông thôn."
+      "exampleVi": "Họ sống ở một vùng nông thôn.",
+      "definition": "connected with or typical of the countryside rather than the town",
+      "definitionVi": "liên quan đến hoặc mang đặc trưng của miền quê thay vì thành thị"
     },
     {
       "term": "inhabitant",
@@ -164,7 +198,9 @@
       "ipaUk": "/ɪnˈhæbɪtənt/",
       "ipaUs": "/ɪnˈhæbɪtənt/",
       "example": "The inhabitants of the island are very friendly.",
-      "exampleTranslation": "Cư dân trên đảo rất thân thiện."
+      "exampleVi": "Cư dân trên đảo rất thân thiện.",
+      "definition": "a person or animal that lives permanently in a particular place",
+      "definitionVi": "người hoặc động vật sinh sống cố định ở một nơi chốn cụ thể"
     },
     {
       "term": "shelter",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈʃeltə(r)/",
       "ipaUs": "/ˈʃeltər/",
       "example": "We found shelter from the rain under a tree.",
-      "exampleTranslation": "Chúng tôi tìm thấy nơi trú mưa dưới một gốc cây."
+      "exampleVi": "Chúng tôi tìm thấy nơi trú mưa dưới một gốc cây.",
+      "definition": "protection from bad weather, danger, or attack",
+      "definitionVi": "sự bảo vệ an toàn khỏi thời tiết xấu, mối nguy hại hoặc sự tấn công"
     },
     {
       "term": "urban",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈɜːbən/",
       "ipaUs": "/ˈɜːrbən/",
       "example": "Urban areas often have more job opportunities.",
-      "exampleTranslation": "Các khu vực đô thị thường có nhiều cơ hội việc làm hơn."
+      "exampleVi": "Các khu vực đô thị thường có nhiều cơ hội việc làm hơn.",
+      "definition": "connected with a town or city rather than the countryside",
+      "definitionVi": "liên quan đến thị trấn hoặc thành phố hơn là vùng nông thôn"
     },
     {
       "term": "venue",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈvenjuː/",
       "ipaUs": "/ˈvenjuː/",
       "example": "The concert venue was packed with fans.",
-      "exampleTranslation": "Địa điểm hoà nhạc chật kín người hâm mộ."
+      "exampleVi": "Địa điểm hoà nhạc chật kín người hâm mộ.",
+      "definition": "a place where an organized event, such as a concert or match, happens",
+      "definitionVi": "địa điểm nơi diễn ra một sự kiện được tổ chức, như buổi hòa nhạc hoặc trận đấu"
     },
     {
       "term": "zone",
@@ -200,7 +242,9 @@
       "ipaUk": "/zəʊn/",
       "ipaUs": "/zoʊn/",
       "example": "This is a no-parking zone.",
-      "exampleTranslation": "Đây là khu vực cấm đỗ xe."
+      "exampleVi": "Đây là khu vực cấm đỗ xe.",
+      "definition": "an area that is kept separate or used for a particular purpose",
+      "definitionVi": "khu vực được tách riêng hoặc dùng cho một mục đích cụ thể"
     },
     {
       "term": "rebuild",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˌriːˈbɪld/",
       "ipaUs": "/ˌriːˈbɪld/",
       "example": "They plan to rebuild the old bridge.",
-      "exampleTranslation": "Họ dự định xây dựng lại cây cầu cũ."
+      "exampleVi": "Họ dự định xây dựng lại cây cầu cũ.",
+      "definition": "to make something again after it has been damaged or destroyed",
+      "definitionVi": "làm lại cái gì sau khi nó bị hư hỏng hoặc phá hủy"
     },
     {
       "term": "suburb",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈsʌbɜːb/",
       "ipaUs": "/ˈsʌbɜːrb/",
       "example": "They live in a quiet suburb.",
-      "exampleTranslation": "Họ sống ở một vùng ngoại ô yên tĩnh."
+      "exampleVi": "Họ sống ở một vùng ngoại ô yên tĩnh.",
+      "definition": "an area where people live that is outside the centre of a city",
+      "definitionVi": "khu vực người dân sinh sống nằm ngoài trung tâm thành phố"
     }
   ]
 }

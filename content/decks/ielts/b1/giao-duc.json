@@ -11,7 +11,9 @@
       "ipaUk": "/ɡreɪd/",
       "ipaUs": "/ɡreɪd/",
       "example": "I got a good grade on my test.",
-      "exampleTranslation": "Tôi đã đạt điểm tốt trong bài kiểm tra."
+      "exampleVi": "Tôi đã đạt điểm tốt trong bài kiểm tra.",
+      "definition": "a mark or score given to show how good a student's work is",
+      "definitionVi": "điểm số được cho để thể hiện mức độ tốt trong bài làm của học sinh"
     },
     {
       "term": "revise",
@@ -20,7 +22,9 @@
       "ipaUk": "/rɪˈvaɪz/",
       "ipaUs": "/rɪˈvaɪz/",
       "example": "She needs to revise her essay before submitting it.",
-      "exampleTranslation": "Cô ấy cần sửa đổi bài luận trước khi nộp."
+      "exampleVi": "Cô ấy cần sửa đổi bài luận trước khi nộp.",
+      "definition": "to change or improve a piece of writing or an idea",
+      "definitionVi": "thay đổi hoặc cải thiện một bài viết hoặc một ý tưởng"
     },
     {
       "term": "academic",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˌækəˈdemɪk/",
       "ipaUs": "/ˌækəˈdemɪk/",
       "example": "She has a strong academic background.",
-      "exampleTranslation": "Cô ấy có nền tảng học thuật vững chắc."
+      "exampleVi": "Cô ấy có nền tảng học thuật vững chắc.",
+      "definition": "relating to schools, colleges, and studying rather than practical skills",
+      "definitionVi": "liên quan đến trường học, đại học và việc học tập hơn là kỹ năng thực hành"
     },
     {
       "term": "advanced",
@@ -38,7 +44,9 @@
       "ipaUk": "/ədˈvɑːnst/",
       "ipaUs": "/ədˈvænst/",
       "example": "She is taking an advanced English course this term.",
-      "exampleTranslation": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao."
+      "exampleVi": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao.",
+      "definition": "at a high or difficult level of study or development",
+      "definitionVi": "ở mức độ học tập hoặc phát triển cao hay phức tạp"
     },
     {
       "term": "assignment",
@@ -47,7 +55,9 @@
       "ipaUk": "/əˈsaɪnmənt/",
       "ipaUs": "/əˈsaɪnmənt/",
       "example": "I have a maths assignment due tomorrow.",
-      "exampleTranslation": "Tôi có bài tập toán phải nộp vào ngày mai."
+      "exampleVi": "Tôi có bài tập toán phải nộp vào ngày mai.",
+      "definition": "a piece of work given to someone, especially a student, as part of their studies",
+      "definitionVi": "phần việc được giao cho ai đó, đặc biệt là học sinh, như một phần bài học"
     },
     {
       "term": "campus",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈkæmpəs/",
       "ipaUs": "/ˈkæmpəs/",
       "example": "The students walked across the campus.",
-      "exampleTranslation": "Các sinh viên đi bộ qua khuôn viên trường."
+      "exampleVi": "Các sinh viên đi bộ qua khuôn viên trường.",
+      "definition": "the land and buildings of a university, college, or school",
+      "definitionVi": "khu đất và các toà nhà của một trường đại học, cao đẳng hoặc trường học"
     },
     {
       "term": "educate",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈedʒukeɪt/",
       "ipaUs": "/ˈedʒukeɪt/",
       "example": "She was educated at a school in London.",
-      "exampleTranslation": "Cô ấy được học ở một trường tại London."
+      "exampleVi": "Cô ấy được học ở một trường tại London.",
+      "definition": "to teach someone at a school, college, or university over a period of time",
+      "definitionVi": "dạy dỗ ai đó tại trường học, cao đẳng hoặc đại học qua một khoảng thời gian"
     },
     {
       "term": "educated",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈedʒukeɪtɪd/",
       "ipaUs": "/ˈedʒukeɪtɪd/",
       "example": "She is an educated woman with a master's degree.",
-      "exampleTranslation": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ."
+      "exampleVi": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ.",
+      "definition": "having a high level of knowledge gained from schooling and study",
+      "definitionVi": "có trình độ hiểu biết cao thu nhận được từ trường lớp và việc học tập"
     },
     {
       "term": "educational",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˌedʒuˈkeɪʃənl/",
       "ipaUs": "/ˌedʒuˈkeɪʃənl/",
       "example": "We watched an educational video about animals.",
-      "exampleTranslation": "Chúng tôi đã xem một video giáo dục về động vật."
+      "exampleVi": "Chúng tôi đã xem một video giáo dục về động vật.",
+      "definition": "providing useful knowledge or connected with teaching and learning",
+      "definitionVi": "cung cấp kiến thức hữu ích hoặc liên quan đến việc dạy và học"
     },
     {
       "term": "graduate",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈɡrædʒueɪt/",
       "ipaUs": "/ˈɡrædʒueɪt/",
       "example": "She graduated from university last year.",
-      "exampleTranslation": "Cô ấy đã tốt nghiệp đại học năm ngoái."
+      "exampleVi": "Cô ấy đã tốt nghiệp đại học năm ngoái.",
+      "definition": "to successfully complete a degree or course of study at a school or college",
+      "definitionVi": "hoàn thành thành công một văn bằng hoặc khoá học tại trường học hoặc đại học"
     },
     {
       "term": "laboratory",
@@ -101,7 +121,9 @@
       "ipaUk": "/ləˈbɒrətri/",
       "ipaUs": "/ˈlæbrətɔːri/",
       "example": "The scientist works in a laboratory.",
-      "exampleTranslation": "Nhà khoa học làm việc trong một phòng thí nghiệm."
+      "exampleVi": "Nhà khoa học làm việc trong một phòng thí nghiệm.",
+      "definition": "a room or building used for scientific tests, experiments, or teaching",
+      "definitionVi": "căn phòng hoặc tòa nhà dùng để thử nghiệm, nghiên cứu khoa học hoặc giảng dạy"
     },
     {
       "term": "literature",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈlɪtrətʃə(r)/",
       "ipaUs": "/ˈlɪtrətʃər/",
       "example": "She studied English literature at university.",
-      "exampleTranslation": "Cô ấy học văn học Anh ở đại học."
+      "exampleVi": "Cô ấy học văn học Anh ở đại học.",
+      "definition": "books and other writings that are considered to have artistic or cultural value",
+      "definitionVi": "sách và các tác phẩm viết khác được xem là có giá trị nghệ thuật hoặc văn hóa"
     },
     {
       "term": "qualification",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌkwɒlɪfɪˈkeɪʃn/",
       "ipaUs": "/ˌkwɑːlɪfɪˈkeɪʃn/",
       "example": "He has the necessary qualifications for the job.",
-      "exampleTranslation": "Anh ấy có các bằng cấp cần thiết cho công việc."
+      "exampleVi": "Anh ấy có các bằng cấp cần thiết cho công việc.",
+      "definition": "an official record showing that you have finished a course or have a particular skill",
+      "definitionVi": "chứng nhận chính thức cho thấy bạn đã hoàn thành một khóa học hoặc có kỹ năng cụ thể"
     },
     {
       "term": "qualified",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈkwɒlɪfaɪd/",
       "ipaUs": "/ˈkwɑːlɪfaɪd/",
       "example": "He is a qualified teacher.",
-      "exampleTranslation": "Anh ấy là một giáo viên đủ tiêu chuẩn."
+      "exampleVi": "Anh ấy là một giáo viên đủ tiêu chuẩn.",
+      "definition": "having the knowledge, skill, or official papers needed to do a particular job",
+      "definitionVi": "có kiến thức, kỹ năng hoặc giấy tờ chính thức cần thiết để làm một công việc"
     },
     {
       "term": "qualify",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈkwɒlɪfaɪ/",
       "ipaUs": "/ˈkwɑːlɪfaɪ/",
       "example": "She qualified as a doctor last year.",
-      "exampleTranslation": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái."
+      "exampleVi": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái.",
+      "definition": "to successfully finish a course of study or pass tests to get into a profession",
+      "definitionVi": "hoàn thành xuất sắc một khóa học hoặc vượt qua các bài kiểm tra để hành nghề"
     },
     {
       "term": "reference",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈrefrəns/",
       "ipaUs": "/ˈrefrəns/",
       "example": "You need to include a list of references at the end of your essay.",
-      "exampleTranslation": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận."
+      "exampleVi": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận.",
+      "definition": "a mention of a book, article, or person where information was found",
+      "definitionVi": "sự nhắc đến một cuốn sách, bài báo hoặc người là nơi tìm thấy thông tin"
     },
     {
       "term": "secondary",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈsekəndri/",
       "ipaUs": "/ˈsekənderi/",
       "example": "She teaches at a secondary school.",
-      "exampleTranslation": "Cô ấy dạy ở một trường trung học."
+      "exampleVi": "Cô ấy dạy ở một trường trung học.",
+      "definition": "relating to the education of children usually between the ages of 11 and 18",
+      "definitionVi": "liên quan đến việc giáo dục học sinh thường ở độ tuổi từ 11 đến 18"
     },
     {
       "term": "higher education",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈhaɪə(r) ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈhaɪər ˌedʒuˈkeɪʃn/",
       "example": "She is pursuing higher education at a university.",
-      "exampleTranslation": "Cô ấy đang theo học bậc đại học tại một trường đại học."
+      "exampleVi": "Cô ấy đang theo học bậc đại học tại một trường đại học.",
+      "definition": "education at a college or university after leaving high school",
+      "definitionVi": "giáo dục ở trường cao đẳng hoặc đại học sau khi tốt nghiệp trung học phổ thông"
     },
     {
       "term": "secondary education",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈsekəndri ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈsekənderi ˌedʒuˈkeɪʃn/",
       "example": "Secondary education is compulsory in many countries until the age of 16.",
-      "exampleTranslation": "Giáo dục trung học là bắt buộc ở nhiều quốc gia cho đến 16 tuổi."
+      "exampleVi": "Giáo dục trung học là bắt buộc ở nhiều quốc gia cho đến 16 tuổi.",
+      "definition": "the schooling provided for teenagers after primary school",
+      "definitionVi": "quá trình học tập dành cho lứa tuổi thanh thiếu niên sau cấp tiểu học"
     },
     {
       "term": "class size",
@@ -182,7 +220,9 @@
       "ipaUk": "/klɑːs saɪz/",
       "ipaUs": "/klæs saɪz/",
       "example": "Cutting class size from forty to twenty-five transformed discussions.",
-      "exampleTranslation": "Giảm quy mô lớp học từ bốn mươi xuống hai mươi lăm đã thay đổi hẳn các buổi thảo luận."
+      "exampleVi": "Giảm quy mô lớp học từ bốn mươi xuống hai mươi lăm đã thay đổi hẳn các buổi thảo luận.",
+      "definition": "the number of students who are taught together in a single lesson",
+      "definitionVi": "số lượng học sinh cùng được giảng dạy trong một buổi học"
     },
     {
       "term": "early learning",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈɜːli ˈlɜːnɪŋ/",
       "ipaUs": "/ˈɜːrli ˈlɜːrnɪŋ/",
       "example": "Songs and play drive early learning in the nursery.",
-      "exampleTranslation": "Các bài hát và trò chơi thúc đẩy giáo dục sớm ở nhà trẻ."
+      "exampleVi": "Các bài hát và trò chơi thúc đẩy giáo dục sớm ở nhà trẻ.",
+      "definition": "the teaching and mental development of young children before primary school",
+      "definitionVi": "việc giảng dạy và phát triển nhận thức của trẻ nhỏ trước tuổi tiểu học"
     },
     {
       "term": "head teacher",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˌhed ˈtiːtʃə(r)/",
       "ipaUs": "/ˌhed ˈtiːtʃər/",
       "example": "The head teacher spoke to the whole school in assembly.",
-      "exampleTranslation": "Hiệu trưởng đã nói chuyện với toàn trường trong buổi sinh hoạt chung."
+      "exampleVi": "Hiệu trưởng đã nói chuyện với toàn trường trong buổi sinh hoạt chung.",
+      "definition": "the person in charge of a school",
+      "definitionVi": "người chịu trách nhiệm quản lý cao nhất của một trường học"
     },
     {
       "term": "international education",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˌɪntəˈnæʃnəl ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˌɪntərˈnæʃnəl ˌedʒuˈkeɪʃn/",
       "example": "International education exposes students to new teaching styles.",
-      "exampleTranslation": "Giáo dục quốc tế giúp sinh viên tiếp xúc với những phong cách giảng dạy mới."
+      "exampleVi": "Giáo dục quốc tế giúp sinh viên tiếp xúc với những phong cách giảng dạy mới.",
+      "definition": "learning programs that involve different countries or global perspectives",
+      "definitionVi": "các chương trình học tập có sự tham gia của nhiều quốc gia hoặc theo góc nhìn toàn cầu"
     },
     {
       "term": "kindergarten",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈkɪndəɡɑːtn/",
       "ipaUs": "/ˈkɪndərɡɑːrtn/",
       "example": "Their daughter starts kindergarten in September.",
-      "exampleTranslation": "Con gái họ bắt đầu đi mẫu giáo vào tháng Chín."
+      "exampleVi": "Con gái họ bắt đầu đi mẫu giáo vào tháng Chín.",
+      "definition": "a school or class for very young children before they go to primary school",
+      "definitionVi": "trường học hoặc lớp học dành cho trẻ rất nhỏ trước khi vào trường tiểu học"
     },
     {
       "term": "language learning",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈlæŋɡwɪdʒ ˈlɜːnɪŋ/",
       "ipaUs": "/ˈlæŋɡwɪdʒ ˈlɜːrnɪŋ/",
       "example": "An app made daily language learning a habit for her.",
-      "exampleTranslation": "Một ứng dụng đã biến việc học ngôn ngữ hằng ngày thành thói quen của cô ấy."
+      "exampleVi": "Một ứng dụng đã biến việc học ngôn ngữ hằng ngày thành thói quen của cô ấy.",
+      "definition": "the process of studying and gaining the ability to use a new tongue",
+      "definitionVi": "quá trình học tập và đạt được khả năng sử dụng một thứ tiếng mới"
     },
     {
       "term": "learner",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈlɜːnə(r)/",
       "ipaUs": "/ˈlɜːrnər/",
       "example": "This dictionary is designed for learners of English.",
-      "exampleTranslation": "Cuốn từ điển này được biên soạn cho người học tiếng Anh."
+      "exampleVi": "Cuốn từ điển này được biên soạn cho người học tiếng Anh.",
+      "definition": "a person who is getting new knowledge or skills",
+      "definitionVi": "người đang tiếp thu kiến thức hoặc kỹ năng mới"
     },
     {
       "term": "lecturer",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈlektʃərə(r)/",
       "ipaUs": "/ˈlektʃərər/",
       "example": "She is a lecturer in history at Leeds University.",
-      "exampleTranslation": "Cô ấy là giảng viên môn lịch sử tại Đại học Leeds."
+      "exampleVi": "Cô ấy là giảng viên môn lịch sử tại Đại học Leeds.",
+      "definition": "someone who teaches at a college or university",
+      "definitionVi": "người giảng dạy tại một trường cao đẳng hoặc đại học"
     },
     {
       "term": "music education",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈmjuːzɪk ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈmjuːzɪk ˌedʒuˈkeɪʃn/",
       "example": "Music education returned to the school after the grant.",
-      "exampleTranslation": "Giáo dục âm nhạc đã trở lại trường sau khi nhận được khoản trợ cấp."
+      "exampleVi": "Giáo dục âm nhạc đã trở lại trường sau khi nhận được khoản trợ cấp.",
+      "definition": "the teaching and learning of singing, playing instruments, and reading notes",
+      "definitionVi": "việc dạy và học hát, chơi nhạc cụ cùng đọc nốt nhạc"
     },
     {
       "term": "practical skills",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈpræktɪkl skɪlz/",
       "ipaUs": "/ˈpræktɪkl skɪlz/",
       "example": "Apprenticeships teach the practical skills classrooms can't.",
-      "exampleTranslation": "Các chương trình học nghề dạy những kỹ năng thực hành mà lớp học không thể truyền đạt."
+      "exampleVi": "Các chương trình học nghề dạy những kỹ năng thực hành mà lớp học không thể truyền đạt.",
+      "definition": "useful abilities to do real, physical tasks rather than just knowing ideas",
+      "definitionVi": "các khả năng hữu ích để thực hiện công việc thực tế thay vì chỉ biết lý thuyết"
     },
     {
       "term": "teacher training",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈtiːtʃə(r) ˈtreɪnɪŋ/",
       "ipaUs": "/ˈtiːtʃər ˈtreɪnɪŋ/",
       "example": "Better teacher training raised results in struggling schools.",
-      "exampleTranslation": "Việc đào tạo giáo viên tốt hơn đã nâng cao kết quả ở những trường gặp nhiều khó khăn."
+      "exampleVi": "Việc đào tạo giáo viên tốt hơn đã nâng cao kết quả ở những trường gặp nhiều khó khăn.",
+      "definition": "the education that prepares people to lead classes in schools",
+      "definitionVi": "quá trình giáo dục chuẩn bị cho mọi người kỹ năng đứng lớp tại trường học"
     },
     {
       "term": "university research",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˌjuːnɪˈvɜːsəti rɪˈsɜːtʃ/",
       "ipaUs": "/ˌjuːnɪˈvɜːrsəti ˈriːsɜːrtʃ/",
       "example": "University research spun off a cheap water filter.",
-      "exampleTranslation": "Nghiên cứu tại trường đại học đã tạo ra một bộ lọc nước rẻ tiền."
+      "exampleVi": "Nghiên cứu tại trường đại học đã tạo ra một bộ lọc nước rẻ tiền.",
+      "definition": "detailed study and investigation done by academic staff and advanced students",
+      "definitionVi": "nghiên cứu chi tiết và tìm hiểu sâu được thực hiện bởi cán bộ và sinh viên cao học"
     }
   ]
 }
