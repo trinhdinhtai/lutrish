@@ -56,6 +56,63 @@ function checkAnswer(answer: DefinitionAnswer): Definition | string {
   return tidied;
 }
 
+/** The name a problem with `request` goes by, e.g. "agenda (n)". */
+const nameOf = (request: DefinitionRequest) => sameWordKey(request.term, request.partOfSpeech);
+
+/** `requests` in batches of `batchSize`, in order. */
+export function definitionBatches(
+  requests: DefinitionRequest[],
+  batchSize = DEFINITION_BATCH_SIZE,
+): DefinitionRequest[][] {
+  const batches: DefinitionRequest[][] = [];
+  for (let start = 0; start < requests.length; start += batchSize) {
+    batches.push(requests.slice(start, start + batchSize));
+  }
+  return batches;
+}
+
+/**
+ * `batch` as the AI is asked about it: each Word under a short key, "1" for
+ * the first, so the AI echoes the keys back reliably.
+ */
+export function askedAbout(batch: DefinitionRequest[]): DefinitionRequest[] {
+  return batch.map((request, i) => ({ ...request, key: String(i + 1) }));
+}
+
+/**
+ * The good Definitions among `answers` to `batch`, asked about as
+ * askedAbout gives it, by the key of each request in `batch`, and the
+ * problems with the rest: an answer blank, too long, about a Word not
+ * asked about, or missing.
+ */
+export function checkDefinitionAnswers(
+  batch: DefinitionRequest[],
+  answers: DefinitionAnswer[],
+): { good: Map<string, Definition>; problems: string[] } {
+  const asked = new Map(batch.map((r, i) => [String(i + 1), r]));
+  const good = new Map<string, Definition>();
+  const problems: string[] = [];
+  for (const answer of answers) {
+    const request = asked.get(answer.key);
+    if (!request) {
+      problems.push(`answered about "${answer.key}", which was not asked`);
+      continue;
+    }
+    asked.delete(answer.key);
+    const checked = checkAnswer(answer);
+    if (typeof checked === "string") problems.push(`${nameOf(request)}: ${checked}`);
+    else good.set(request.key, checked);
+  }
+  problems.push(...[...asked.values()].map((r) => `${nameOf(r)}: no answer`));
+  return { good, problems };
+}
+
+/** The problem with every Word of `batch`, which the AI failed on. */
+export function failedBatch(batch: DefinitionRequest[], error: unknown): string[] {
+  const message = error instanceof Error ? error.message : String(error);
+  return batch.map((r) => `${nameOf(r)}: the AI failed: ${message}`);
+}
+
 /**
  * Asks `writer` for the Definitions of `requests`, `batchSize` Words a call,
  * and hands each batch's good ones to `save`, by request key, as it comes
@@ -70,35 +127,17 @@ export async function writeDefinitionsInBatches(
   { batchSize = DEFINITION_BATCH_SIZE } = {},
 ): Promise<DefinitionRun> {
   const run: DefinitionRun = { filled: 0, problems: [], costUsd: 0 };
-  const name = (r: DefinitionRequest) => sameWordKey(r.term, r.partOfSpeech);
-  for (let start = 0; start < requests.length; start += batchSize) {
-    const batch = requests.slice(start, start + batchSize);
-    // Short keys of the batch, so the AI echoes them back reliably.
-    const asked = new Map(batch.map((r, i) => [String(i + 1), r]));
+  for (const batch of definitionBatches(requests, batchSize)) {
     let written: Written<DefinitionAnswer[]>;
     try {
-      written = await writer.writeDefinitions(
-        [...asked].map(([key, r]) => ({ ...r, key })),
-      );
+      written = await writer.writeDefinitions(askedAbout(batch));
     } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      run.problems.push(...batch.map((r) => `${name(r)}: the AI failed: ${message}`));
+      run.problems.push(...failedBatch(batch, error));
       continue;
     }
     run.costUsd += written.costUsd;
-    const good = new Map<string, Definition>();
-    for (const answer of written.result) {
-      const request = asked.get(answer.key);
-      if (!request) {
-        run.problems.push(`answered about "${answer.key}", which was not asked`);
-        continue;
-      }
-      asked.delete(answer.key);
-      const checked = checkAnswer(answer);
-      if (typeof checked === "string") run.problems.push(`${name(request)}: ${checked}`);
-      else good.set(request.key, checked);
-    }
-    run.problems.push(...[...asked.values()].map((r) => `${name(r)}: no answer`));
+    const { good, problems } = checkDefinitionAnswers(batch, written.result);
+    run.problems.push(...problems);
     if (good.size > 0) await save(good);
     run.filled += good.size;
   }

@@ -211,7 +211,11 @@ export {
 } from "./personal-word";
 export type { PersonalWordInput } from "./personal-word";
 export {
+  askedAbout,
+  checkDefinitionAnswers,
   DEFINITION_BATCH_SIZE,
+  definitionBatches,
+  failedBatch,
   writeDefinitionsInBatches,
 } from "./word-definition";
 export type {
