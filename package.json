@@ -14,7 +14,8 @@
     "db:migrate": "drizzle-kit migrate",
     "db:import-decks": "tsx scripts/import-decks.ts",
     "db:generate-audio": "tsx scripts/generate-word-audio.ts",
-    "db:set-operator": "tsx scripts/set-operator.ts"
+    "db:set-operator": "tsx scripts/set-operator.ts",
+    "definitions:fill": "tsx scripts/fill-definitions.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
