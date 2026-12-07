@@ -8,11 +8,14 @@
  *     A Word listed by several Decks is asked about once and gets the same
  *     Definition in each; one a Deck has already is copied to the others.
  *
- *   pnpm definitions:fill db [--batch N]
+ *   pnpm definitions:fill db [--limit N] [--batch N]
  *     Fills the Library Words in DATABASE_URL, since an import never
- *     rewrites a Word the library has. Personal Words are never touched.
+ *     rewrites a Word the library has: first with the Definitions the deck
+ *     files have, then with Gemini for the rest. Personal Words are never
+ *     touched.
  *
- * --limit asks about only the first N Words, to check the output first.
+ * --limit asks Gemini about only the first N Words, to check the output
+ * first; --limit 0 only copies what the deck files have.
  */
 import "dotenv/config";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -111,7 +114,7 @@ async function fillFiles(writer: DefinitionWriter, limit: number, batchSize: num
   return writeDefinitionsInBatches(writer, asked, save, { batchSize });
 }
 
-async function fillDatabase(writer: DefinitionWriter, batchSize: number) {
+async function fillDatabase(writer: DefinitionWriter, limit: number | undefined, batchSize: number) {
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL is not set");
   const client = postgres(process.env.DATABASE_URL, { max: 1 });
   try {
@@ -120,7 +123,17 @@ async function fillDatabase(writer: DefinitionWriter, batchSize: number) {
       clock: { now: () => new Date() },
       definitionWriter: writer,
     });
-    return await core.fillLibraryWordDefinitions({ batchSize });
+    const defined = readDecks()
+      .flatMap((deck) => deck.content.words)
+      .filter(hasDefinition) as (LibraryWordInput & Definition)[];
+    const copied = await core.copyLibraryWordDefinitions(defined);
+    console.log(`${copied.filled} Library Words given the Definition of their deck files.`);
+    const written = await core.fillLibraryWordDefinitions({ batchSize, limit });
+    return {
+      filled: copied.filled + written.filled,
+      problems: [...copied.problems, ...written.problems],
+      costUsd: written.costUsd,
+    };
   } finally {
     await client.end();
   }
@@ -154,12 +167,12 @@ async function main() {
   if (!apiKey) throw new Error("GEMINI_API_KEY is not set (.env.example)");
   const writer = loggingWriter(createGeminiDefinitionWriter(apiKey));
   const batchSize = Number(values.batch ?? DEFINITION_BATCH_SIZE);
-  const limit = Number(values.limit ?? Infinity);
+  const limit = values.limit === undefined ? undefined : Number(values.limit);
 
   const run: DefinitionRun =
     mode === "files"
-      ? await fillFiles(writer, limit, batchSize)
-      : await fillDatabase(writer, batchSize);
+      ? await fillFiles(writer, limit ?? Infinity, batchSize)
+      : await fillDatabase(writer, limit, batchSize);
 
   console.log(`Definitions: ${run.filled} written, cost $${run.costUsd.toFixed(2)}`);
   if (run.problems.length > 0) {
