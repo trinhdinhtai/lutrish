@@ -89,6 +89,46 @@ describe("Operator editing Library Words", () => {
     expect((await core.getCuratedDeck("email"))?.words[1]).toEqual(edited);
   });
 
+  it("adds, changes and clears a Definition, tidied, for every Deck that has it", async () => {
+    const { core, operator, idOf } = await setup();
+    const agenda = await idOf("agenda");
+    const definitions = async () => {
+      const { definition, definitionTranslation } = (await core.getCuratedDeck("email"))!.words[1];
+      return [definition, definitionTranslation];
+    };
+
+    await operator.editLibraryWord(agenda, {
+      ...wordInput("agenda"),
+      definition: " a list of things  to discuss ",
+      definitionTranslation: "danh sách việc  cần bàn",
+    });
+    expect(await definitions()).toEqual(["a list of things to discuss", "danh sách việc cần bàn"]);
+
+    await operator.editLibraryWord(agenda, { ...wordInput("agenda"), definition: "a plan" });
+    expect(await definitions()).toEqual(["a plan", ""]);
+
+    await operator.editLibraryWord(agenda, wordInput("agenda"));
+    expect(await definitions()).toEqual(["", ""]);
+  });
+
+  it("refuses a Definition longer than 200 characters, naming each", async () => {
+    const { operator, idOf } = await setup();
+    const agenda = await idOf("agenda");
+
+    const error = await operator
+      .editLibraryWord(agenda, {
+        ...wordInput("agenda"),
+        meaning: "",
+        definition: "a".repeat(200),
+        definitionTranslation: "b".repeat(201),
+      })
+      .catch((e: unknown) => e);
+
+    expect(error).toBeInstanceOf(LibraryWordInputError);
+    expect((error as LibraryWordInputError).fields).toEqual(["meaning", "definitionTranslation"]);
+    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("");
+  });
+
   it("refuses an edit that makes a Word the library has, or leaves a field blank", async () => {
     const { operator, idOf } = await setup();
     const agenda = await idOf("agenda");

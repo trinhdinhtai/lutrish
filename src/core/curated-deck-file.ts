@@ -28,7 +28,17 @@ export type LibraryWordInput = {
   ipaUs: string;
   example: string;
   exampleTranslation: string;
+  /** The Definition in English; none when left out or empty. */
+  definition?: string;
+  /** The Definition in Vietnamese; none when left out or empty. */
+  definitionTranslation?: string;
 };
+
+/** The most characters a Definition may have, in each language. */
+export const DEFINITION_MAX_LENGTH = 200;
+
+/** The fields of a Word's Definition, in English and in Vietnamese. */
+export const DEFINITION_FIELDS = ["definition", "definitionTranslation"] as const;
 
 export const PARTS_OF_SPEECH = [
   "n",

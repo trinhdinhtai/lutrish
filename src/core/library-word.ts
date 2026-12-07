@@ -9,6 +9,8 @@ import {
   type LibraryWord,
 } from "./curated-deck";
 import {
+  DEFINITION_FIELDS,
+  DEFINITION_MAX_LENGTH,
   normalizeTerm,
   PARTS_OF_SPEECH,
   type LibraryWordInput,
@@ -68,8 +70,9 @@ export class LibraryWordExistsError extends Error {
 }
 
 /**
- * Thrown when a Library Word has blank `fields`, or a part of speech that
- * is not one of PARTS_OF_SPEECH.
+ * Thrown when a Library Word has blank `fields`, a part of speech that is
+ * not one of PARTS_OF_SPEECH, or a Definition longer than
+ * DEFINITION_MAX_LENGTH.
  */
 export class LibraryWordInputError extends Error {
   constructor(readonly fields: (keyof LibraryWordInput)[]) {
@@ -97,19 +100,24 @@ const WORD_FIELDS = [
 ] as const satisfies (keyof LibraryWordInput)[];
 
 /**
- * `input` with each field tidied as by tidyLine. Throws LibraryWordInputError
- * naming every field left blank, and the part of speech when it is not one
- * of PARTS_OF_SPEECH.
+ * `input` with each field tidied as by tidyLine, and an empty Definition
+ * for one left out. Throws LibraryWordInputError naming every field left
+ * blank, the part of speech when it is not one of PARTS_OF_SPEECH, and a
+ * Definition longer than DEFINITION_MAX_LENGTH.
  */
-export function tidyWord(input: LibraryWordInput): LibraryWordInput {
-  const word = Object.fromEntries(
-    WORD_FIELDS.map((field) => [field, tidyLine(input[field])]),
-  ) as LibraryWordInput;
-  const bad = WORD_FIELDS.filter((field) =>
+export function tidyWord(input: LibraryWordInput): Required<LibraryWordInput> {
+  const word = Object.fromEntries([
+    ...WORD_FIELDS.map((field) => [field, tidyLine(input[field])]),
+    ...DEFINITION_FIELDS.map((field) => [field, tidyLine(input[field] ?? "")]),
+  ]) as Required<LibraryWordInput>;
+  const bad: (keyof LibraryWordInput)[] = WORD_FIELDS.filter((field) =>
     field === "partOfSpeech"
       ? !PARTS_OF_SPEECH.includes(word.partOfSpeech)
       : word[field] === "",
   );
+  for (const field of DEFINITION_FIELDS) {
+    if (word[field].length > DEFINITION_MAX_LENGTH) bad.push(field);
+  }
   if (bad.length > 0) throw new LibraryWordInputError(bad);
   return word;
 }

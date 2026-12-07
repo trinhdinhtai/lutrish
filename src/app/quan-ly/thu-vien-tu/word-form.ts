@@ -1,4 +1,6 @@
 import {
+  DEFINITION_FIELDS,
+  DEFINITION_MAX_LENGTH,
   LibraryWordInputError,
   type LibraryWordInput,
 } from "@/core";
@@ -12,7 +14,13 @@ export const WORD_FIELD_LABELS: Record<keyof LibraryWordInput, string> = {
   ipaUs: "Phiên âm Anh – Mỹ",
   example: "Câu ví dụ",
   exampleTranslation: "Dịch câu ví dụ",
+  definition: "Định nghĩa tiếng Anh",
+  definitionTranslation: "Định nghĩa tiếng Việt",
 };
+
+/** Definition fields are refused for being too long, the others for being blank. */
+const isDefinition = (field: keyof LibraryWordInput) =>
+  (DEFINITION_FIELDS as readonly string[]).includes(field);
 
 const FIELDS = Object.keys(WORD_FIELD_LABELS) as (keyof LibraryWordInput)[];
 
@@ -20,13 +28,13 @@ const FIELDS = Object.keys(WORD_FIELD_LABELS) as (keyof LibraryWordInput)[];
  * The Library Word a form of TermFields and ContentFields submitted, with
  * blanks for missing fields.
  */
-export function wordFrom(formData: FormData): LibraryWordInput {
+export function wordFrom(formData: FormData): Required<LibraryWordInput> {
   return Object.fromEntries(
     FIELDS.map((field) => {
       const value = formData.get(field);
       return [field, typeof value === "string" ? value : ""];
     }),
-  ) as LibraryWordInput;
+  ) as Required<LibraryWordInput>;
 }
 
 /** Why a Library Word some Learner has a Card for can't be deleted. */
@@ -35,6 +43,18 @@ export const HAS_CARDS =
 
 /** A LibraryWordInputError as the Operator reads it. */
 export function wordInputMessage(error: LibraryWordInputError): string {
-  const names = error.fields.map((f) => WORD_FIELD_LABELS[f].toLowerCase());
-  return `Hãy điền ${names.join(", ")}.`;
+  const names = (definitions: boolean) =>
+    error.fields
+      .filter((f) => isDefinition(f) === definitions)
+      .map((f) => WORD_FIELD_LABELS[f])
+      .map((label) => label[0].toLowerCase() + label.slice(1))
+      .join(", ");
+  const blank = names(false);
+  const tooLong = names(true);
+  return [
+    blank && `Hãy điền ${blank}.`,
+    tooLong && `Hãy rút gọn ${tooLong}, tối đa ${DEFINITION_MAX_LENGTH} ký tự.`,
+  ]
+    .filter(Boolean)
+    .join(" ");
 }

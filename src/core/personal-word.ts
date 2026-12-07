@@ -3,7 +3,7 @@ import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine } from "./content-text";
 import type { LibraryWord } from "./curated-deck";
-import { normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
+import { DEFINITION_MAX_LENGTH, normalizeTerm, PARTS_OF_SPEECH } from "./curated-deck-file";
 import { libraryWordFields, sameLibraryWord } from "./library-word";
 import { ownList, UUID, WordListNotFoundError } from "./word-list";
 
@@ -68,9 +68,6 @@ const OPTIONAL_FIELDS = [
   "definition",
   "definitionTranslation",
 ] as const;
-
-/** The most characters a Definition may have, in each language. */
-export const DEFINITION_MAX_LENGTH = 200;
 
 /** `input` tidied as by tidyLine. Throws PersonalWordInputError for what is missing or wrong. */
 function tidyPersonalWord(input: PersonalWordInput) {
