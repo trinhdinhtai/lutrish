@@ -12,6 +12,9 @@ export const GEMINI_MODEL = "gemini-3.8-flash";
  */
 export const GEMINI_PRICE = { input: 1.5, output: 7.5 };
 
+/** How much less the Batch API charges, as a fraction of the price. */
+export const GEMINI_BATCH_DISCOUNT = 0.5;
+
 /** What one Gemini call cost in USD, from its usage metadata. */
 export function geminiCost(usage: {
   promptTokenCount?: number;
