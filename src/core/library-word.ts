@@ -41,6 +41,8 @@ export const libraryWordFields = {
   audioUs: schema.word.audioUs,
   example: schema.word.example,
   exampleTranslation: schema.word.exampleTranslation,
+  definition: schema.word.definition,
+  definitionTranslation: schema.word.definitionTranslation,
 };
 
 /**

@@ -80,6 +80,8 @@ describe("Operator editing Library Words", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
+      definition: "",
+      definitionTranslation: "",
       term: "Agenda",
       meaning: "chương trình họp",
     };
@@ -102,6 +104,8 @@ describe("Operator editing Library Words", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
+      definition: "",
+      definitionTranslation: "",
     });
   });
 

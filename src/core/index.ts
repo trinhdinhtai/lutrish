@@ -196,6 +196,7 @@ export type {
   WordListWord,
 } from "./word-list";
 export {
+  DEFINITION_MAX_LENGTH,
   PersonalWordInputError,
   PersonalWordNotFoundError,
   WordExistsError,

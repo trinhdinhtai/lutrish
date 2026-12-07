@@ -61,6 +61,44 @@ describe("Personal Words", () => {
     ]);
   });
 
+  it("keeps a Definition, tidied, in English and in Vietnamese, or none when left out", async () => {
+    const { core, learner, work } = await setup();
+
+    await core.addPersonalWord(
+      learner.id,
+      work,
+      personal("onboarding", {
+        definition: " the process of  helping a new employee settle in ",
+        definitionTranslation: "quá trình giúp nhân viên mới hoà nhập",
+      }),
+    );
+    await core.addPersonalWord(learner.id, work, personal("kickoff"));
+
+    expect((await core.wordList(learner.id, work))!.words).toMatchObject([
+      { term: "kickoff", definition: "", definitionTranslation: "" },
+      {
+        term: "onboarding",
+        definition: "the process of helping a new employee settle in",
+        definitionTranslation: "quá trình giúp nhân viên mới hoà nhập",
+      },
+    ]);
+  });
+
+  it("refuses a Definition longer than 200 characters", async () => {
+    const { core, learner, work } = await setup();
+
+    const error = await core
+      .addPersonalWord(
+        learner.id,
+        work,
+        personal("onboarding", { definition: "a".repeat(201), definitionTranslation: "b".repeat(200) }),
+      )
+      .catch((e: unknown) => e);
+
+    expect(error).toBeInstanceOf(PersonalWordInputError);
+    expect((error as PersonalWordInputError).fields).toEqual(["definition"]);
+  });
+
   it("refuses a Word without a term, a known part of speech or a meaning", async () => {
     const { core, learner, work } = await setup();
 
@@ -163,6 +201,32 @@ describe("Personal Words", () => {
         { id, term: "onboarding", meaning: "hội nhập", ipaUk: "/ˈɒnbɔːdɪŋ/", learned: true },
       ]);
       expect(await core.reviewHistory(learner.id, id)).toHaveLength(1);
+    });
+
+    it("adds, changes and clears a Definition, and refuses one too long", async () => {
+      const { core, learner, work } = await setup();
+      const id = await core.addPersonalWord(learner.id, work, personal("onboarding"));
+      const definitions = async () => {
+        const [{ definition, definitionTranslation }] = (await core.wordList(learner.id, work))!.words;
+        return [definition, definitionTranslation];
+      };
+
+      await core.editPersonalWord(learner.id, id, personal("onboarding", { definition: "settling in" }));
+      expect(await definitions()).toEqual(["settling in", ""]);
+
+      await core.editPersonalWord(
+        learner.id,
+        id,
+        personal("onboarding", { definition: "settling in", definitionTranslation: " hoà  nhập " }),
+      );
+      expect(await definitions()).toEqual(["settling in", "hoà nhập"]);
+
+      await expect(
+        core.editPersonalWord(learner.id, id, personal("onboarding", { definitionTranslation: "b".repeat(201) })),
+      ).rejects.toMatchObject({ fields: ["definitionTranslation"] });
+
+      await core.editPersonalWord(learner.id, id, personal("onboarding"));
+      expect(await definitions()).toEqual(["", ""]);
     });
 
     it("refuses an edit into a Word the library or the Learner has", async () => {

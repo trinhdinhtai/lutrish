@@ -54,6 +54,7 @@ import {
 } from "@/lib/lesson";
 import { Ipa } from "@/app/ipa";
 import { sayWord, WordAudioButton } from "@/components/word-audio-button";
+import { WordDefinition } from "@/components/word-definition";
 import { WordExample } from "@/components/word-example";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
@@ -396,11 +397,12 @@ export function WordFace({
   );
 }
 
-/** The meaning and example of the Word, as the back of its Card shows them. */
+/** The meaning, Definition and example of the Word, as the back of its Card shows them. */
 export function WordBack({ word }: { word: LibraryWord }) {
   return (
     <div className="flex w-full flex-col items-center gap-4">
       <p className="text-2xl font-semibold text-balance sm:text-3xl">{word.meaning}</p>
+      <WordDefinition word={word} />
       <ExampleBox word={word} />
     </div>
   );

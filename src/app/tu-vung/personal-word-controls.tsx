@@ -37,7 +37,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import { PARTS_OF_SPEECH, type LibraryWordInput, type PersonalWordInput } from "@/core";
+import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type PersonalWordInput } from "@/core";
 import {
   addPersonalWordAction,
   deletePersonalWordAction,
@@ -57,7 +57,7 @@ type WordAction = (
 ) => Promise<PersonalWordFormState>;
 
 /** The Learner's own Word, to edit. */
-type PersonalWordValues = LibraryWordInput & { id: string };
+type PersonalWordValues = Required<PersonalWordInput> & { id: string };
 
 /** Thêm từ: writes a Personal Word into the list `listId`. */
 export function AddPersonalWordButton({ listId }: { listId: string }) {
@@ -250,6 +250,19 @@ function PersonalWordForm({
       </div>
       <Field label="Câu ví dụ (không bắt buộc)" name="example" word={values} lang="en" />
       <Field label="Dịch câu ví dụ (không bắt buộc)" name="exampleTranslation" word={values} />
+      <Field
+        label="Định nghĩa tiếng Anh (không bắt buộc)"
+        name="definition"
+        word={values}
+        lang="en"
+        maxLength={DEFINITION_MAX_LENGTH}
+      />
+      <Field
+        label="Định nghĩa tiếng Việt (không bắt buộc)"
+        name="definitionTranslation"
+        word={values}
+        maxLength={DEFINITION_MAX_LENGTH}
+      />
 
       <div aria-live="polite" className="flex min-h-5 flex-col items-start gap-2 text-sm">
         {state.error && <p className="text-destructive">{state.error}</p>}
@@ -293,7 +306,7 @@ function Field({
   ...props
 }: {
   label: string;
-  name: keyof LibraryWordInput;
+  name: keyof PersonalWordInput;
   word?: PersonalWordInput;
 } & Omit<React.ComponentProps<typeof Input>, "name" | "id" | "defaultValue">) {
   const id = `personal-word-${name}`;

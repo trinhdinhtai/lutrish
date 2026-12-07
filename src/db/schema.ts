@@ -201,6 +201,10 @@ export const word = pgTable(
     audioUs: text("audio_us"),
     example: text("example").notNull(),
     exampleTranslation: text("example_translation").notNull(),
+    /** The Definition in English; empty when the Word has none. */
+    definition: text("definition").notNull().default(""),
+    /** The Definition in Vietnamese; empty when the Word has none. */
+    definitionTranslation: text("definition_translation").notNull().default(""),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull(),
   },

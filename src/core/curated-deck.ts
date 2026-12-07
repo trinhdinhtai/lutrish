@@ -20,12 +20,15 @@ import { libraryWordFields, sameLibraryWord } from "./library-word";
 
 /**
  * A Library Word, with the public URL of its term spoken in each accent,
- * or null while there is none (ADR 0006).
+ * or null while there is none (ADR 0006), and its Definition in English
+ * and Vietnamese, empty when it has none.
  */
 export type LibraryWord = LibraryWordInput & {
   id: string;
   audioUk: string | null;
   audioUs: string | null;
+  definition: string;
+  definitionTranslation: string;
 };
 
 /** Draft, published or hidden: Learners only see published Decks. */
