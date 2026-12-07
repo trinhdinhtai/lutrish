@@ -561,7 +561,8 @@ function QuizStep({
   return (
     <>
       {/* Compact from sm, with the options two by two, so a missed question fits a desktop screen unscrolled. */}
-      <section className={cn(card, "sm:py-8")}>
+      {/* It fills the height, as a Review Card does, so the options sit low, near the thumb. */}
+      <section className={cn(card, "flex-1 sm:py-8")}>
         {/* Quiz says the Word as its card shows; Quiz ngược, whose card is the meaning, only once answered. */}
         {reverse ? <MeaningFace word={word} /> : <WordFace word={word} autoPlay />}
         {missed && (
@@ -592,7 +593,7 @@ function QuizStep({
                   // stands up as something to press.
                   !showRight &&
                     !showWrong &&
-                    "border-foreground/10 bg-card shadow-xs hover:border-primary/40 hover:bg-card dark:bg-card dark:hover:bg-card",
+                    "border-foreground/10 bg-card hover:border-primary/40 hover:bg-card dark:border-foreground/15 dark:bg-card dark:hover:bg-card",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
                   // The rest step back, leaving the right and the wrong pick side by side.
@@ -602,9 +603,10 @@ function QuizStep({
                 <span
                   aria-hidden
                   className={cn(
-                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-muted-foreground",
-                    showRight && "bg-primary text-primary-foreground",
-                    showWrong && "bg-destructive text-white",
+                    // A keycap, as the Rating keys in Ôn tập: the option's key.
+                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-foreground/70 shadow-[0_1px_0_0] shadow-foreground/15 ring-1 ring-foreground/15",
+                    showRight && "bg-primary text-primary-foreground shadow-none ring-0",
+                    showWrong && "bg-destructive text-white shadow-none ring-0",
                   )}
                 >
                   {showRight ? <Check className="size-4" /> : showWrong ? <X className="size-4" /> : OPTION_KEYS[i]}
@@ -738,7 +740,7 @@ function WriteStep({ word, pending, onAnswer }: StepProps) {
             type="button"
             variant="outline"
             size="lg"
-            className="h-12"
+            className="h-12 bg-card hover:bg-muted dark:bg-card"
             disabled={pending || shown.revealedAll}
             onClick={() => setRevealed((r) => r + 1)}
           >
@@ -844,7 +846,7 @@ function FlipStep({ word, pending, onAnswer }: StepProps) {
         <div className="grid grid-cols-2 gap-2" role="group" aria-label="Tự chấm">
           <Button
             variant="outline"
-            className="h-14 border-destructive/40 text-base text-destructive hover:bg-destructive/10 hover:text-destructive"
+            className="h-14 border-destructive/40 bg-card text-base dark:bg-card text-destructive hover:bg-destructive/10 hover:text-destructive"
             aria-keyshortcuts="1"
             disabled={pending}
             onClick={() => onAnswer(false)}
