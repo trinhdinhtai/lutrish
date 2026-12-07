@@ -5,6 +5,7 @@ import { requireLearner } from "@/server/session";
 import { CourseBands, bandsOf } from "./course-bands";
 import { BandsSkeleton } from "@/components/loading";
 import { VocabularyTabs } from "../vocabulary-tabs";
+import { ReviewBanner } from "../review-banner";
 
 export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
@@ -12,6 +13,9 @@ export default function VocabularyPage() {
   return (
     <div className="@container flex w-full flex-col gap-8">
       <VocabularyTabs current="courses" />
+      <Suspense>
+        <ReviewBanner />
+      </Suspense>
       <header className="flex flex-col gap-2">
         <h1 className="text-2xl font-semibold tracking-tight">Từ vựng</h1>
         <p className="text-muted-foreground">
