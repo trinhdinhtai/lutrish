@@ -588,12 +588,10 @@ function QuizStep({
                 onClick={() => pick(option)}
                 className={cn(
                   // Full height, so two options on one row match.
-                  // A key to press, not more of the flat card above: a firm
-                  // border with a deeper bottom edge that sinks when pressed.
-                  "h-full min-h-14 w-full justify-start gap-3 rounded-2xl border-2 border-b-4 px-3 py-3 text-left text-base whitespace-normal transition-[transform,border-color,background-color] active:translate-y-0.5 active:border-b-2 disabled:opacity-100",
-                  !showRight &&
-                    !showWrong &&
-                    "border-foreground/12 bg-card hover:border-primary/40 hover:bg-primary/5 hover:text-foreground dark:border-foreground/15 dark:bg-card dark:hover:bg-primary/10",
+                  // Paper on the frost page, as DESIGN.md sets a card apart: a
+                  // 1px hairline, mist on hover, and the Button's own 1px press.
+                  "h-full min-h-14 w-full justify-start gap-3 rounded-xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
+                  !showRight && !showWrong && "bg-card dark:bg-card",
                   showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
                   showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
                   // The rest step back, leaving the right and the wrong pick side by side.
@@ -603,10 +601,9 @@ function QuizStep({
                 <span
                   aria-hidden
                   className={cn(
-                    // A keycap, as the Rating keys in Ôn tập: the option's key.
-                    "grid size-7 shrink-0 place-items-center rounded-lg text-xs font-semibold text-muted-foreground ring-2 ring-foreground/10",
-                    showRight && "bg-primary text-primary-foreground ring-0",
-                    showWrong && "bg-destructive text-white ring-0",
+                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-muted-foreground",
+                    showRight && "bg-primary text-primary-foreground",
+                    showWrong && "bg-destructive text-white",
                   )}
                 >
                   {showRight ? <Check className="size-4" /> : showWrong ? <X className="size-4" /> : OPTION_KEYS[i]}
