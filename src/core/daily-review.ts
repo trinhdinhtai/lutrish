@@ -6,7 +6,7 @@ import { checkLearnableWord } from "./library-word";
 import { recordStudiedDay } from "./studied-day";
 import { startOfDay, startOfNextDay } from "./time";
 
-/** A Learner's self-assessments after flipping a Card: Quên / Khó / Được / Dễ. */
+/** A Learner's self-assessments after flipping a Card: Quên rồi / Mơ hồ / Đã nhớ / Quá dễ. */
 export const RATINGS = ["again", "hard", "good", "easy"] as const;
 export type Rating = (typeof RATINGS)[number];
 
