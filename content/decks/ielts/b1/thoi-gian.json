@@ -11,7 +11,7 @@
       "ipaUk": "/ˈpriːviəs/",
       "ipaUs": "/ˈpriːviəs/",
       "example": "I have a meeting with my previous boss.",
-      "exampleTranslation": "Tôi có một cuộc họp với sếp cũ của mình."
+      "exampleVi": "Tôi có một cuộc họp với sếp cũ của mình."
     },
     {
       "term": "decade",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈdekeɪd/",
       "ipaUs": "/ˈdekeɪd/",
       "example": "She has worked here for a decade.",
-      "exampleTranslation": "Cô ấy đã làm việc ở đây được một thập kỷ."
+      "exampleVi": "Cô ấy đã làm việc ở đây được một thập kỷ."
     },
     {
       "term": "medium",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈmiːdiəm/",
       "ipaUs": "/ˈmiːdiəm/",
       "example": "I would like a medium coffee, please.",
-      "exampleTranslation": "Tôi muốn một cà phê cỡ vừa."
+      "exampleVi": "Tôi muốn một cà phê cỡ vừa."
     },
     {
       "term": "ahead",
@@ -38,7 +38,7 @@
       "ipaUk": "/əˈhed/",
       "ipaUs": "/əˈhed/",
       "example": "Walk straight ahead.",
-      "exampleTranslation": "Đi thẳng về phía trước."
+      "exampleVi": "Đi thẳng về phía trước."
     },
     {
       "term": "apart",
@@ -47,7 +47,7 @@
       "ipaUk": "/əˈpɑːt/",
       "ipaUs": "/əˈpɑːrt/",
       "example": "The two houses are far apart from each other.",
-      "exampleTranslation": "Hai ngôi nhà cách xa nhau."
+      "exampleVi": "Hai ngôi nhà cách xa nhau."
     },
     {
       "term": "approximately",
@@ -56,7 +56,7 @@
       "ipaUk": "/əˈprɒksɪmətli/",
       "ipaUs": "/əˈprɑːksɪmətli/",
       "example": "The journey takes approximately three hours.",
-      "exampleTranslation": "Hành trình mất khoảng ba giờ."
+      "exampleVi": "Hành trình mất khoảng ba giờ."
     },
     {
       "term": "backwards",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈbækwədz/",
       "ipaUs": "/ˈbækwərdz/",
       "example": "She stepped backwards to avoid the puddle.",
-      "exampleTranslation": "Cô ấy bước lùi lại để tránh vũng nước."
+      "exampleVi": "Cô ấy bước lùi lại để tránh vũng nước."
     },
     {
       "term": "block",
@@ -74,7 +74,7 @@
       "ipaUk": "/blɒk/",
       "ipaUs": "/blɑːk/",
       "example": "The child played with a wooden block.",
-      "exampleTranslation": "Đứa trẻ chơi với một khối gỗ."
+      "exampleVi": "Đứa trẻ chơi với một khối gỗ."
     },
     {
       "term": "continuous",
@@ -83,7 +83,7 @@
       "ipaUk": "/kənˈtɪnjuəs/",
       "ipaUs": "/kənˈtɪnjuəs/",
       "example": "The continuous noise from the construction site bothered us.",
-      "exampleTranslation": "Tiếng ồn liên tục từ công trường xây dựng làm phiền chúng tôi."
+      "exampleVi": "Tiếng ồn liên tục từ công trường xây dựng làm phiền chúng tôi."
     },
     {
       "term": "current",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈkʌrənt/",
       "ipaUs": "/ˈkɜːrənt/",
       "example": "The current situation is difficult.",
-      "exampleTranslation": "Tình hình hiện tại rất khó khăn."
+      "exampleVi": "Tình hình hiện tại rất khó khăn."
     },
     {
       "term": "currently",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈkʌrəntli/",
       "ipaUs": "/ˈkɜːrəntli/",
       "example": "I am currently studying for my exams.",
-      "exampleTranslation": "Hiện tại tôi đang học cho kỳ thi."
+      "exampleVi": "Hiện tại tôi đang học cho kỳ thi."
     },
     {
       "term": "edge",
@@ -110,7 +110,7 @@
       "ipaUk": "/edʒ/",
       "ipaUs": "/edʒ/",
       "example": "Be careful not to fall off the edge of the cliff.",
-      "exampleTranslation": "Hãy cẩn thận kẻo rơi khỏi mép vách đá."
+      "exampleVi": "Hãy cẩn thận kẻo rơi khỏi mép vách đá."
     },
     {
       "term": "eventually",
@@ -119,7 +119,7 @@
       "ipaUk": "/ɪˈventʃuəli/",
       "ipaUs": "/ɪˈventʃuəli/",
       "example": "After many attempts, she eventually passed the driving test.",
-      "exampleTranslation": "Sau nhiều lần thử, cuối cùng cô ấy đã đỗ kỳ thi lái xe."
+      "exampleVi": "Sau nhiều lần thử, cuối cùng cô ấy đã đỗ kỳ thi lái xe."
     },
     {
       "term": "forever",
@@ -128,7 +128,7 @@
       "ipaUk": "/fərˈevə(r)/",
       "ipaUs": "/fərˈevər/",
       "example": "I will love you forever.",
-      "exampleTranslation": "Anh sẽ yêu em mãi mãi."
+      "exampleVi": "Anh sẽ yêu em mãi mãi."
     },
     {
       "term": "frequently",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈfriːkwəntli/",
       "ipaUs": "/ˈfriːkwəntli/",
       "example": "He frequently travels abroad for work.",
-      "exampleTranslation": "Anh ấy thường xuyên đi công tác nước ngoài."
+      "exampleVi": "Anh ấy thường xuyên đi công tác nước ngoài."
     },
     {
       "term": "giant",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈdʒaɪənt/",
       "ipaUs": "/ˈdʒaɪənt/",
       "example": "They built a giant statue in the park.",
-      "exampleTranslation": "Họ đã xây một bức tượng khổng lồ trong công viên."
+      "exampleVi": "Họ đã xây một bức tượng khổng lồ trong công viên."
     },
     {
       "term": "immediate",
@@ -155,7 +155,7 @@
       "ipaUk": "/ɪˈmiːdiət/",
       "ipaUs": "/ɪˈmiːdiət/",
       "example": "We need an immediate response to this problem.",
-      "exampleTranslation": "Chúng ta cần một phản hồi ngay lập tức cho vấn đề này."
+      "exampleVi": "Chúng ta cần một phản hồi ngay lập tức cho vấn đề này."
     },
     {
       "term": "latest",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈleɪtɪst/",
       "ipaUs": "/ˈleɪtɪst/",
       "example": "Have you seen her latest film?",
-      "exampleTranslation": "Bạn đã xem bộ phim mới nhất của cô ấy chưa?"
+      "exampleVi": "Bạn đã xem bộ phim mới nhất của cô ấy chưa?"
     },
     {
       "term": "length",
@@ -173,7 +173,7 @@
       "ipaUk": "/leŋkθ/",
       "ipaUs": "/leŋkθ/",
       "example": "The length of the table is two metres.",
-      "exampleTranslation": "Chiều dài của cái bàn là hai mét."
+      "exampleVi": "Chiều dài của cái bàn là hai mét."
     },
     {
       "term": "meanwhile",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈmiːnwaɪl/",
       "ipaUs": "/ˈmiːnwaɪl/",
       "example": "I was cooking dinner; meanwhile, the kids were playing outside.",
-      "exampleTranslation": "Tôi đang nấu bữa tối; trong khi đó, bọn trẻ đang chơi bên ngoài."
+      "exampleVi": "Tôi đang nấu bữa tối; trong khi đó, bọn trẻ đang chơi bên ngoài."
     },
     {
       "term": "measure",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈmeʒə(r)/",
       "ipaUs": "/ˈmeʒər/",
       "example": "We need to measure the length of the table.",
-      "exampleTranslation": "Chúng ta cần đo chiều dài của cái bàn."
+      "exampleVi": "Chúng ta cần đo chiều dài của cái bàn."
     },
     {
       "term": "occasion",
@@ -200,7 +200,7 @@
       "ipaUk": "/əˈkeɪʒn/",
       "ipaUs": "/əˈkeɪʒn/",
       "example": "This is a special occasion for our family.",
-      "exampleTranslation": "Đây là một dịp đặc biệt cho gia đình chúng tôi."
+      "exampleVi": "Đây là một dịp đặc biệt cho gia đình chúng tôi."
     },
     {
       "term": "originally",
@@ -209,7 +209,7 @@
       "ipaUk": "/əˈrɪdʒənəli/",
       "ipaUs": "/əˈrɪdʒənəli/",
       "example": "Originally, the building was a school.",
-      "exampleTranslation": "Ban đầu, toà nhà là một trường học."
+      "exampleVi": "Ban đầu, toà nhà là một trường học."
     },
     {
       "term": "percentage",
@@ -218,7 +218,7 @@
       "ipaUk": "/pəˈsentɪdʒ/",
       "ipaUs": "/pərˈsentɪdʒ/",
       "example": "A high percentage of customers are satisfied with the service.",
-      "exampleTranslation": "Một tỷ lệ phần trăm cao khách hàng hài lòng với dịch vụ."
+      "exampleVi": "Một tỷ lệ phần trăm cao khách hàng hài lòng với dịch vụ."
     },
     {
       "term": "previously",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈpriːviəsli/",
       "ipaUs": "/ˈpriːviəsli/",
       "example": "She had previously worked as a teacher.",
-      "exampleTranslation": "Cô ấy trước đây đã từng làm giáo viên."
+      "exampleVi": "Cô ấy trước đây đã từng làm giáo viên."
     },
     {
       "term": "row",
@@ -236,7 +236,7 @@
       "ipaUk": "/rəʊ/",
       "ipaUs": "/roʊ/",
       "example": "We sat in the front row of the cinema.",
-      "exampleTranslation": "Chúng tôi ngồi ở hàng ghế đầu của rạp chiếu phim."
+      "exampleVi": "Chúng tôi ngồi ở hàng ghế đầu của rạp chiếu phim."
     },
     {
       "term": "sharp",
@@ -245,7 +245,7 @@
       "ipaUk": "/ʃɑːp/",
       "ipaUs": "/ʃɑːrp/",
       "example": "Be careful with that knife; it's very sharp.",
-      "exampleTranslation": "Cẩn thận với con dao đó; nó rất sắc."
+      "exampleVi": "Cẩn thận với con dao đó; nó rất sắc."
     },
     {
       "term": "spot",
@@ -254,7 +254,7 @@
       "ipaUk": "/spɒt/",
       "ipaUs": "/spɑːt/",
       "example": "There is a red spot on your shirt.",
-      "exampleTranslation": "Có một đốm đỏ trên áo của bạn."
+      "exampleVi": "Có một đốm đỏ trên áo của bạn."
     },
     {
       "term": "sudden",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈsʌdn/",
       "ipaUs": "/ˈsʌdn/",
       "example": "There was a sudden change in the weather.",
-      "exampleTranslation": "Có một sự thay đổi đột ngột về thời tiết."
+      "exampleVi": "Có một sự thay đổi đột ngột về thời tiết."
     },
     {
       "term": "tiny",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈtaɪni/",
       "ipaUs": "/ˈtaɪni/",
       "example": "The baby has tiny fingers.",
-      "exampleTranslation": "Em bé có những ngón tay nhỏ xíu."
+      "exampleVi": "Em bé có những ngón tay nhỏ xíu."
     },
     {
       "term": "total",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈtəʊtl/",
       "ipaUs": "/ˈtoʊtl/",
       "example": "The total cost of the items was £50.",
-      "exampleTranslation": "Tổng chi phí của các món hàng là 50 bảng."
+      "exampleVi": "Tổng chi phí của các món hàng là 50 bảng."
     },
     {
       "term": "weigh",
@@ -290,7 +290,7 @@
       "ipaUk": "/weɪ/",
       "ipaUs": "/weɪ/",
       "example": "Please weigh the apples before you buy them.",
-      "exampleTranslation": "Vui lòng cân những quả táo trước khi bạn mua chúng."
+      "exampleVi": "Vui lòng cân những quả táo trước khi bạn mua chúng."
     },
     {
       "term": "long-term planning",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˌlɒŋ ˈtɜːm ˈplænɪŋ/",
       "ipaUs": "/ˌlɔːŋ ˈtɜːrm ˈplænɪŋ/",
       "example": "Flood defences demand long-term planning, not quick fixes.",
-      "exampleTranslation": "Phòng chống lũ lụt đòi hỏi quy hoạch dài hạn, không phải giải pháp tình thế."
+      "exampleVi": "Phòng chống lũ lụt đòi hỏi quy hoạch dài hạn, không phải giải pháp tình thế."
     }
   ]
 }

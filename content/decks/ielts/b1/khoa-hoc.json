@@ -11,7 +11,7 @@
       "ipaUk": "/ˈænəlaɪz/",
       "ipaUs": "/ˈænəlaɪz/",
       "example": "We need to analyse the data before making a decision.",
-      "exampleTranslation": "Chúng ta cần phân tích dữ liệu trước khi đưa ra quyết định."
+      "exampleVi": "Chúng ta cần phân tích dữ liệu trước khi đưa ra quyết định."
     },
     {
       "term": "function",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈfʌŋkʃn/",
       "ipaUs": "/ˈfʌŋkʃn/",
       "example": "The main function of the heart is to pump blood.",
-      "exampleTranslation": "Chức năng chính của tim là bơm máu."
+      "exampleVi": "Chức năng chính của tim là bơm máu."
     },
     {
       "term": "theory",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈθɪəri/",
       "ipaUs": "/ˈθiːəri/",
       "example": "Einstein's theory of relativity changed physics.",
-      "exampleTranslation": "Lý thuyết tương đối của Einstein đã thay đổi vật lý."
+      "exampleVi": "Lý thuyết tương đối của Einstein đã thay đổi vật lý."
     },
     {
       "term": "technical",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈteknɪkl/",
       "ipaUs": "/ˈteknɪkl/",
       "example": "The flight was delayed because of a technical problem.",
-      "exampleTranslation": "Chuyến bay bị hoãn vì một sự cố kỹ thuật."
+      "exampleVi": "Chuyến bay bị hoãn vì một sự cố kỹ thuật."
     },
     {
       "term": "statistic",
@@ -47,7 +47,7 @@
       "ipaUk": "/stəˈtɪstɪk/",
       "ipaUs": "/stəˈtɪstɪk/",
       "example": "The most worrying statistic is that one in five children lives in poverty.",
-      "exampleTranslation": "Con số thống kê đáng lo ngại nhất là cứ năm trẻ em thì có một em sống trong nghèo đói."
+      "exampleVi": "Con số thống kê đáng lo ngại nhất là cứ năm trẻ em thì có một em sống trong nghèo đói."
     },
     {
       "term": "file",
@@ -56,7 +56,7 @@
       "ipaUk": "/faɪl/",
       "ipaUs": "/faɪl/",
       "example": "Please save the document in a new file.",
-      "exampleTranslation": "Vui lòng lưu tài liệu vào một tập tin mới."
+      "exampleVi": "Vui lòng lưu tài liệu vào một tập tin mới."
     },
     {
       "term": "analysis",
@@ -65,7 +65,7 @@
       "ipaUk": "/əˈnæləsɪs/",
       "ipaUs": "/əˈnæləsɪs/",
       "example": "The analysis of the sample showed high levels of pollution.",
-      "exampleTranslation": "Phân tích mẫu cho thấy mức độ ô nhiễm cao."
+      "exampleVi": "Phân tích mẫu cho thấy mức độ ô nhiễm cao."
     },
     {
       "term": "battery",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈbætri/",
       "ipaUs": "/ˈbætəri/",
       "example": "The remote control needs a new battery.",
-      "exampleTranslation": "Điều khiển từ xa cần một cục pin mới."
+      "exampleVi": "Điều khiển từ xa cần một cục pin mới."
     },
     {
       "term": "click",
@@ -83,7 +83,7 @@
       "ipaUk": "/klɪk/",
       "ipaUs": "/klɪk/",
       "example": "Click the icon to open the file.",
-      "exampleTranslation": "Nhấp vào biểu tượng để mở tệp."
+      "exampleVi": "Nhấp vào biểu tượng để mở tệp."
     },
     {
       "term": "connection",
@@ -92,7 +92,7 @@
       "ipaUk": "/kəˈnekʃn/",
       "ipaUs": "/kəˈnekʃn/",
       "example": "There is a connection between diet and health.",
-      "exampleTranslation": "Có mối liên hệ giữa chế độ ăn và sức khoẻ."
+      "exampleVi": "Có mối liên hệ giữa chế độ ăn và sức khoẻ."
     },
     {
       "term": "diagram",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈdaɪəɡræm/",
       "ipaUs": "/ˈdaɪəɡræm/",
       "example": "The teacher drew a diagram to explain the water cycle.",
-      "exampleTranslation": "Giáo viên đã vẽ một sơ đồ để giải thích vòng tuần hoàn nước."
+      "exampleVi": "Giáo viên đã vẽ một sơ đồ để giải thích vòng tuần hoàn nước."
     },
     {
       "term": "engineering",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˌendʒɪˈnɪərɪŋ/",
       "ipaUs": "/ˌendʒɪˈnɪrɪŋ/",
       "example": "She is studying engineering at university.",
-      "exampleTranslation": "Cô ấy đang học ngành kỹ thuật tại trường đại học."
+      "exampleVi": "Cô ấy đang học ngành kỹ thuật tại trường đại học."
     },
     {
       "term": "intelligence",
@@ -119,7 +119,7 @@
       "ipaUk": "/ɪnˈtelɪdʒəns/",
       "ipaUs": "/ɪnˈtelɪdʒəns/",
       "example": "Her intelligence helped her solve the complex problem quickly.",
-      "exampleTranslation": "Trí thông minh của cô ấy đã giúp cô giải quyết vấn đề phức tạp một cách nhanh chóng."
+      "exampleVi": "Trí thông minh của cô ấy đã giúp cô giải quyết vấn đề phức tạp một cách nhanh chóng."
     },
     {
       "term": "keyboard",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈkiːbɔːd/",
       "ipaUs": "/ˈkiːbɔːrd/",
       "example": "She typed the letter on the keyboard.",
-      "exampleTranslation": "Cô ấy đã gõ bức thư trên bàn phím."
+      "exampleVi": "Cô ấy đã gõ bức thư trên bàn phím."
     },
     {
       "term": "prediction",
@@ -137,7 +137,7 @@
       "ipaUk": "/prɪˈdɪkʃn/",
       "ipaUs": "/prɪˈdɪkʃn/",
       "example": "His prediction about the election was correct.",
-      "exampleTranslation": "Lời dự đoán của anh ấy về cuộc bầu cử là chính xác."
+      "exampleVi": "Lời dự đoán của anh ấy về cuộc bầu cử là chính xác."
     },
     {
       "term": "robot",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈrəʊbɒt/",
       "ipaUs": "/ˈroʊbɑːt/",
       "example": "The robot can clean the house by itself.",
-      "exampleTranslation": "Con rô-bốt có thể tự dọn dẹp nhà cửa."
+      "exampleVi": "Con rô-bốt có thể tự dọn dẹp nhà cửa."
     },
     {
       "term": "sample",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈsɑːmpl/",
       "ipaUs": "/ˈsæmpl/",
       "example": "The doctor took a blood sample for testing.",
-      "exampleTranslation": "Bác sĩ đã lấy một mẫu máu để xét nghiệm."
+      "exampleVi": "Bác sĩ đã lấy một mẫu máu để xét nghiệm."
     },
     {
       "term": "scientific",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˌsaɪənˈtɪfɪk/",
       "ipaUs": "/ˌsaɪənˈtɪfɪk/",
       "example": "We need scientific evidence to support this claim.",
-      "exampleTranslation": "Chúng ta cần bằng chứng khoa học để hỗ trợ tuyên bố này."
+      "exampleVi": "Chúng ta cần bằng chứng khoa học để hỗ trợ tuyên bố này."
     },
     {
       "term": "software",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈsɒftweə(r)/",
       "ipaUs": "/ˈsɔːftwer/",
       "example": "I need to update the software on my computer.",
-      "exampleTranslation": "Tôi cần cập nhật phần mềm trên máy tính."
+      "exampleVi": "Tôi cần cập nhật phần mềm trên máy tính."
     },
     {
       "term": "substance",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈsʌbstəns/",
       "ipaUs": "/ˈsʌbstəns/",
       "example": "Water is a liquid substance.",
-      "exampleTranslation": "Nước là một chất lỏng."
+      "exampleVi": "Nước là một chất lỏng."
     },
     {
       "term": "switch",
@@ -191,7 +191,7 @@
       "ipaUk": "/swɪtʃ/",
       "ipaUs": "/swɪtʃ/",
       "example": "He switched from English to French.",
-      "exampleTranslation": "Anh ấy chuyển từ tiếng Anh sang tiếng Pháp."
+      "exampleVi": "Anh ấy chuyển từ tiếng Anh sang tiếng Pháp."
     },
     {
       "term": "update",
@@ -200,7 +200,7 @@
       "ipaUk": "/ʌpˈdeɪt/",
       "ipaUs": "/ʌpˈdeɪt/",
       "example": "I need to update my phone's software.",
-      "exampleTranslation": "Tôi cần cập nhật phần mềm điện thoại của mình."
+      "exampleVi": "Tôi cần cập nhật phần mềm điện thoại của mình."
     },
     {
       "term": "internet access",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈɪntənet ˈækses/",
       "ipaUs": "/ˈɪntərnet ˈækses/",
       "example": "Many rural areas still lack internet access.",
-      "exampleTranslation": "Nhiều vùng nông thôn vẫn thiếu kết nối Internet."
+      "exampleVi": "Nhiều vùng nông thôn vẫn thiếu kết nối Internet."
     },
     {
       "term": "international research",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˌɪntəˈnæʃnəl rɪˈsɜːtʃ/",
       "ipaUs": "/ˌɪntərˈnæʃnəl ˈriːsɜːrtʃ/",
       "example": "International research teams mapped the coral die-off.",
-      "exampleTranslation": "Các nhóm nghiên cứu quốc tế đã lập bản đồ vùng san hô chết hàng loạt."
+      "exampleVi": "Các nhóm nghiên cứu quốc tế đã lập bản đồ vùng san hô chết hàng loạt."
     },
     {
       "term": "medical research",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈmedɪkl rɪˈsɜːtʃ/",
       "ipaUs": "/ˈmedɪkl ˈriːsɜːrtʃ/",
       "example": "Medical research at the hospital led to a new asthma inhaler.",
-      "exampleTranslation": "Nghiên cứu y khoa tại bệnh viện đã giúp tạo ra một loại ống hít hen suyễn mới."
+      "exampleVi": "Nghiên cứu y khoa tại bệnh viện đã giúp tạo ra một loại ống hít hen suyễn mới."
     },
     {
       "term": "online safety",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˌɒnˈlaɪn ˈseɪfti/",
       "ipaUs": "/ˌɑːnˈlaɪn ˈseɪfti/",
       "example": "Online safety lessons warn teenagers about sharing locations.",
-      "exampleTranslation": "Các bài học về an toàn trực tuyến cảnh báo thanh thiếu niên về việc chia sẻ vị trí."
+      "exampleVi": "Các bài học về an toàn trực tuyến cảnh báo thanh thiếu niên về việc chia sẻ vị trí."
     },
     {
       "term": "software skills",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈsɒftweə(r) skɪlz/",
       "ipaUs": "/ˈsɔːftwer skɪlz/",
       "example": "Evening courses taught the clerks new software skills.",
-      "exampleTranslation": "Các khoá học buổi tối đã dạy cho nhân viên văn phòng những kỹ năng sử dụng phần mềm mới."
+      "exampleVi": "Các khoá học buổi tối đã dạy cho nhân viên văn phòng những kỹ năng sử dụng phần mềm mới."
     },
     {
       "term": "space research",
@@ -254,7 +254,7 @@
       "ipaUk": "/speɪs rɪˈsɜːtʃ/",
       "ipaUs": "/speɪs ˈriːsɜːrtʃ/",
       "example": "Space research has led to new advances in medicine and satellite technology.",
-      "exampleTranslation": "Nghiên cứu không gian đã dẫn đến những tiến bộ mới trong y học và công nghệ vệ tinh."
+      "exampleVi": "Nghiên cứu không gian đã dẫn đến những tiến bộ mới trong y học và công nghệ vệ tinh."
     },
     {
       "term": "technology training",
@@ -263,7 +263,7 @@
       "ipaUk": "/tekˈnɒlədʒi ˈtreɪnɪŋ/",
       "ipaUs": "/tekˈnɑːlədʒi ˈtreɪnɪŋ/",
       "example": "Technology training helped older staff adopt the new system.",
-      "exampleTranslation": "Đào tạo công nghệ đã giúp nhân viên lớn tuổi làm quen với hệ thống mới."
+      "exampleVi": "Đào tạo công nghệ đã giúp nhân viên lớn tuổi làm quen với hệ thống mới."
     }
   ]
 }

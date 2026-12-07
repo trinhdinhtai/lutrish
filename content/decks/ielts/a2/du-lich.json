@@ -11,7 +11,7 @@
       "ipaUk": "/ˈsaɪkl/",
       "ipaUs": "/ˈsaɪkl/",
       "example": "The shop sells cycles and cycling equipment.",
-      "exampleTranslation": "Cửa hàng bán xe đạp và đồ dùng đạp xe."
+      "exampleVi": "Cửa hàng bán xe đạp và đồ dùng đạp xe."
     },
     {
       "term": "transport",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈtrænspɔːt/",
       "ipaUs": "/ˈtrænspɔːrt/",
       "example": "Public transport is convenient.",
-      "exampleTranslation": "Giao thông công cộng rất tiện lợi."
+      "exampleVi": "Giao thông công cộng rất tiện lợi."
     },
     {
       "term": "abroad",
@@ -29,7 +29,7 @@
       "ipaUk": "/əˈbrɔːd/",
       "ipaUs": "/əˈbrɔːd/",
       "example": "She wants to study abroad.",
-      "exampleTranslation": "Cô ấy muốn đi du học."
+      "exampleVi": "Cô ấy muốn đi du học."
     },
     {
       "term": "vehicle",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈviːəkl/",
       "ipaUs": "/ˈviːəkl/",
       "example": "The road is closed to all vehicles.",
-      "exampleTranslation": "Con đường cấm mọi phương tiện qua lại."
+      "exampleVi": "Con đường cấm mọi phương tiện qua lại."
     },
     {
       "term": "route",
@@ -47,7 +47,7 @@
       "ipaUk": "/ruːt/",
       "ipaUs": "/ruːt/",
       "example": "We took a different route to school.",
-      "exampleTranslation": "Chúng tôi đi một tuyến đường khác đến trường."
+      "exampleVi": "Chúng tôi đi một tuyến đường khác đến trường."
     },
     {
       "term": "accident",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈæksɪdənt/",
       "ipaUs": "/ˈæksɪdənt/",
       "example": "He had an accident on his way to work.",
-      "exampleTranslation": "Anh ấy gặp tai nạn trên đường đi làm."
+      "exampleVi": "Anh ấy gặp tai nạn trên đường đi làm."
     },
     {
       "term": "public transport",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈpʌblɪk ˈtrænspɔːt/",
       "ipaUs": "/ˈpʌblɪk ˈtrænspɔːrt/",
       "example": "I usually take public transport to work.",
-      "exampleTranslation": "Tôi thường đi làm bằng giao thông công cộng."
+      "exampleVi": "Tôi thường đi làm bằng giao thông công cộng."
     },
     {
       "term": "adventure",
@@ -74,7 +74,7 @@
       "ipaUk": "/ədˈventʃə(r)/",
       "ipaUs": "/ədˈventʃər/",
       "example": "They went on an adventure to explore the jungle.",
-      "exampleTranslation": "Họ đã tham gia một cuộc phiêu lưu để khám phá khu rừng."
+      "exampleVi": "Họ đã tham gia một cuộc phiêu lưu để khám phá khu rừng."
     },
     {
       "term": "airline",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈeəlaɪn/",
       "ipaUs": "/ˈerlaɪn/",
       "example": "Which airline did you fly with?",
-      "exampleTranslation": "Bạn đã bay với hãng hàng không nào?"
+      "exampleVi": "Bạn đã bay với hãng hàng không nào?"
     },
     {
       "term": "bridge",
@@ -92,7 +92,7 @@
       "ipaUk": "/brɪdʒ/",
       "ipaUs": "/brɪdʒ/",
       "example": "We walked across the bridge to the other side.",
-      "exampleTranslation": "Chúng tôi đi bộ qua cầu sang phía bên kia."
+      "exampleVi": "Chúng tôi đi bộ qua cầu sang phía bên kia."
     },
     {
       "term": "camp",
@@ -101,7 +101,7 @@
       "ipaUk": "/kæmp/",
       "ipaUs": "/kæmp/",
       "example": "We set up a camp near the lake.",
-      "exampleTranslation": "Chúng tôi dựng trại gần hồ."
+      "exampleVi": "Chúng tôi dựng trại gần hồ."
     },
     {
       "term": "camping",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈkæmpɪŋ/",
       "ipaUs": "/ˈkæmpɪŋ/",
       "example": "We went camping in the mountains.",
-      "exampleTranslation": "Chúng tôi đã đi cắm trại trên núi."
+      "exampleVi": "Chúng tôi đã đi cắm trại trên núi."
     },
     {
       "term": "castle",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈkɑːsl/",
       "ipaUs": "/ˈkæsl/",
       "example": "The castle stands on a hill.",
-      "exampleTranslation": "Lâu đài nằm trên một ngọn đồi."
+      "exampleVi": "Lâu đài nằm trên một ngọn đồi."
     },
     {
       "term": "cross",
@@ -128,7 +128,7 @@
       "ipaUk": "/krɒs/",
       "ipaUs": "/krɔːs/",
       "example": "We crossed the street carefully.",
-      "exampleTranslation": "Chúng tôi băng qua đường một cách cẩn thận."
+      "exampleVi": "Chúng tôi băng qua đường một cách cẩn thận."
     },
     {
       "term": "direct",
@@ -137,7 +137,7 @@
       "ipaUk": "/dəˈrekt/",
       "ipaUs": "/dəˈrekt/",
       "example": "We took a direct flight to Paris.",
-      "exampleTranslation": "Chúng tôi đã đi chuyến bay trực tiếp đến Paris."
+      "exampleVi": "Chúng tôi đã đi chuyến bay trực tiếp đến Paris."
     },
     {
       "term": "direction",
@@ -146,7 +146,7 @@
       "ipaUk": "/dəˈrekʃn/",
       "ipaUs": "/dəˈrekʃn/",
       "example": "Which direction is the station?",
-      "exampleTranslation": "Nhà ga ở hướng nào?"
+      "exampleVi": "Nhà ga ở hướng nào?"
     },
     {
       "term": "driving",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈdraɪvɪŋ/",
       "ipaUs": "/ˈdraɪvɪŋ/",
       "example": "Driving in heavy traffic can be stressful.",
-      "exampleTranslation": "Việc lái xe trong giao thông đông đúc có thể gây căng thẳng."
+      "exampleVi": "Việc lái xe trong giao thông đông đúc có thể gây căng thẳng."
     },
     {
       "term": "foreign",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈfɒrən/",
       "ipaUs": "/ˈfɔːrən/",
       "example": "She speaks two foreign languages.",
-      "exampleTranslation": "Cô ấy nói hai ngoại ngữ."
+      "exampleVi": "Cô ấy nói hai ngoại ngữ."
     },
     {
       "term": "guide",
@@ -173,7 +173,7 @@
       "ipaUk": "/ɡaɪd/",
       "ipaUs": "/ɡaɪd/",
       "example": "The tour guide showed us the ancient ruins.",
-      "exampleTranslation": "Hướng dẫn viên du lịch đã chỉ cho chúng tôi những tàn tích cổ."
+      "exampleVi": "Hướng dẫn viên du lịch đã chỉ cho chúng tôi những tàn tích cổ."
     },
     {
       "term": "lorry",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈlɒri/",
       "ipaUs": "/ˈlɔːri/",
       "example": "The lorry delivered fresh vegetables to the market.",
-      "exampleTranslation": "Chiếc xe tải đã giao rau tươi đến chợ."
+      "exampleVi": "Chiếc xe tải đã giao rau tươi đến chợ."
     },
     {
       "term": "lost",
@@ -191,7 +191,7 @@
       "ipaUk": "/lɒst/",
       "ipaUs": "/lɔːst/",
       "example": "The lost child was crying for his mother.",
-      "exampleTranslation": "Đứa trẻ bị lạc đang khóc đòi mẹ."
+      "exampleVi": "Đứa trẻ bị lạc đang khóc đòi mẹ."
     },
     {
       "term": "motorcycle",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈməʊtəsaɪkl/",
       "ipaUs": "/ˈmoʊtərsaɪkl/",
       "example": "He rides his motorcycle to work every day.",
-      "exampleTranslation": "Anh ấy đi xe máy đến nơi làm việc mỗi ngày."
+      "exampleVi": "Anh ấy đi xe máy đến nơi làm việc mỗi ngày."
     },
     {
       "term": "pack",
@@ -209,7 +209,7 @@
       "ipaUk": "/pæk/",
       "ipaUs": "/pæk/",
       "example": "I need to pack my suitcase for the trip.",
-      "exampleTranslation": "Tôi cần thu dọn va li cho chuyến đi."
+      "exampleVi": "Tôi cần thu dọn va li cho chuyến đi."
     },
     {
       "term": "parking",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈpɑːkɪŋ/",
       "ipaUs": "/ˈpɑːrkɪŋ/",
       "example": "Parking is free on Sundays.",
-      "exampleTranslation": "Đỗ xe miễn phí vào Chủ nhật."
+      "exampleVi": "Đỗ xe miễn phí vào Chủ nhật."
     },
     {
       "term": "passenger",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈpæsɪndʒə(r)/",
       "ipaUs": "/ˈpæsɪndʒər/",
       "example": "The passenger got on the bus.",
-      "exampleTranslation": "Hành khách đã lên xe buýt."
+      "exampleVi": "Hành khách đã lên xe buýt."
     },
     {
       "term": "petrol",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈpetrəl/",
       "ipaUs": "/ˈpetrəl/",
       "example": "The car needs petrol.",
-      "exampleTranslation": "Chiếc xe cần xăng."
+      "exampleVi": "Chiếc xe cần xăng."
     },
     {
       "term": "pilot",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈpaɪlət/",
       "ipaUs": "/ˈpaɪlət/",
       "example": "The pilot landed the plane safely.",
-      "exampleTranslation": "Phi công đã hạ cánh máy bay an toàn."
+      "exampleVi": "Phi công đã hạ cánh máy bay an toàn."
     },
     {
       "term": "platform",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈplætfɔːm/",
       "ipaUs": "/ˈplætfɔːrm/",
       "example": "The train for London will depart from platform 3.",
-      "exampleTranslation": "Tàu đi London sẽ khởi hành từ sân ga số 3."
+      "exampleVi": "Tàu đi London sẽ khởi hành từ sân ga số 3."
     },
     {
       "term": "railway",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈreɪlweɪ/",
       "ipaUs": "/ˈreɪlweɪ/",
       "example": "The railway connects the two cities.",
-      "exampleTranslation": "Đường sắt kết nối hai thành phố."
+      "exampleVi": "Đường sắt kết nối hai thành phố."
     },
     {
       "term": "sail",
@@ -272,7 +272,7 @@
       "ipaUk": "/seɪl/",
       "ipaUs": "/seɪl/",
       "example": "They sailed across the ocean.",
-      "exampleTranslation": "Họ đã đi thuyền qua đại dương."
+      "exampleVi": "Họ đã đi thuyền qua đại dương."
     },
     {
       "term": "ship",
@@ -281,7 +281,7 @@
       "ipaUk": "/ʃɪp/",
       "ipaUs": "/ʃɪp/",
       "example": "The ship sailed across the ocean.",
-      "exampleTranslation": "Con tàu đã đi qua đại dương."
+      "exampleVi": "Con tàu đã đi qua đại dương."
     },
     {
       "term": "tour",
@@ -290,7 +290,7 @@
       "ipaUk": "/tʊə(r)/",
       "ipaUs": "/tʊr/",
       "example": "Last summer we went on a tour of Italy, visiting Rome, Florence and Venice.",
-      "exampleTranslation": "Mùa hè năm ngoái chúng tôi đi du lịch một vòng nước Ý, ghé thăm Rome, Florence và Venice."
+      "exampleVi": "Mùa hè năm ngoái chúng tôi đi du lịch một vòng nước Ý, ghé thăm Rome, Florence và Venice."
     },
     {
       "term": "tourism",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈtʊərɪzəm/",
       "ipaUs": "/ˈtʊrɪzəm/",
       "example": "Tourism is important for the local economy.",
-      "exampleTranslation": "Du lịch rất quan trọng đối với nền kinh tế địa phương."
+      "exampleVi": "Du lịch rất quan trọng đối với nền kinh tế địa phương."
     },
     {
       "term": "traveller",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈtrævələ(r)/",
       "ipaUs": "/ˈtrævələr/",
       "example": "The traveller checked into a hotel.",
-      "exampleTranslation": "Người đi du lịch nhận phòng khách sạn."
+      "exampleVi": "Người đi du lịch nhận phòng khách sạn."
     },
     {
       "term": "truck",
@@ -317,7 +317,7 @@
       "ipaUk": "/trʌk/",
       "ipaUs": "/trʌk/",
       "example": "The truck delivered the furniture.",
-      "exampleTranslation": "Chiếc xe tải đã giao đồ nội thất."
+      "exampleVi": "Chiếc xe tải đã giao đồ nội thất."
     },
     {
       "term": "van",
@@ -326,7 +326,7 @@
       "ipaUk": "/væn/",
       "ipaUs": "/væn/",
       "example": "They rented a van to move the furniture.",
-      "exampleTranslation": "Họ thuê một chiếc xe tải nhỏ để chuyển đồ đạc."
+      "exampleVi": "Họ thuê một chiếc xe tải nhỏ để chuyển đồ đạc."
     },
     {
       "term": "view",
@@ -335,7 +335,7 @@
       "ipaUk": "/vjuː/",
       "ipaUs": "/vjuː/",
       "example": "The view from the top of the hill is beautiful.",
-      "exampleTranslation": "Quang cảnh từ đỉnh đồi rất đẹp."
+      "exampleVi": "Quang cảnh từ đỉnh đồi rất đẹp."
     },
     {
       "term": "wheel",
@@ -344,7 +344,7 @@
       "ipaUk": "/wiːl/",
       "ipaUs": "/wiːl/",
       "example": "The car has four wheels.",
-      "exampleTranslation": "Chiếc xe có bốn bánh xe."
+      "exampleVi": "Chiếc xe có bốn bánh xe."
     }
   ]
 }

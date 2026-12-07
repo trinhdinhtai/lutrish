@@ -11,7 +11,7 @@
       "ipaUk": "/daɪˈmenʃn/",
       "ipaUs": "/daɪˈmenʃn/",
       "example": "We measured the dimensions of the room.",
-      "exampleTranslation": "Chúng tôi đo kích thước của căn phòng."
+      "exampleVi": "Chúng tôi đo kích thước của căn phòng."
     },
     {
       "term": "ratio",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈreɪʃiəʊ/",
       "ipaUs": "/ˈreɪʃioʊ/",
       "example": "The ratio of students to teachers is 20 to 1.",
-      "exampleTranslation": "Tỉ số học sinh trên giáo viên là 20 trên 1."
+      "exampleVi": "Tỉ số học sinh trên giáo viên là 20 trên 1."
     },
     {
       "term": "bulk",
@@ -29,7 +29,7 @@
       "ipaUk": "/bʌlk/",
       "ipaUs": "/bʌlk/",
       "example": "The bulk of the work is done.",
-      "exampleTranslation": "Phần lớn công việc đã được hoàn thành."
+      "exampleVi": "Phần lớn công việc đã được hoàn thành."
     },
     {
       "term": "coincide",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˌkəʊɪnˈsaɪd/",
       "ipaUs": "/ˌkoʊɪnˈsaɪd/",
       "example": "My birthday coincides with the school holidays this year.",
-      "exampleTranslation": "Năm nay sinh nhật tôi trùng với kỳ nghỉ học."
+      "exampleVi": "Năm nay sinh nhật tôi trùng với kỳ nghỉ học."
     },
     {
       "term": "minimal",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈmɪnɪml/",
       "ipaUs": "/ˈmɪnɪml/",
       "example": "The damage to the car was minimal.",
-      "exampleTranslation": "Thiệt hại cho chiếc xe là tối thiểu."
+      "exampleVi": "Thiệt hại cho chiếc xe là tối thiểu."
     },
     {
       "term": "sphere",
@@ -56,7 +56,7 @@
       "ipaUk": "/sfɪə(r)/",
       "ipaUs": "/sfɪr/",
       "example": "The Earth is not a perfect sphere.",
-      "exampleTranslation": "Trái Đất không phải là một hình cầu hoàn hảo."
+      "exampleVi": "Trái Đất không phải là một hình cầu hoàn hảo."
     },
     {
       "term": "adjacent",
@@ -65,7 +65,7 @@
       "ipaUk": "/əˈdʒeɪsnt/",
       "ipaUs": "/əˈdʒeɪsnt/",
       "example": "The hotel is adjacent to the train station.",
-      "exampleTranslation": "Khách sạn nằm liền kề ga tàu."
+      "exampleVi": "Khách sạn nằm liền kề ga tàu."
     },
     {
       "term": "forthcoming",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˌfɔːθˈkʌmɪŋ/",
       "ipaUs": "/ˌfɔːrθˈkʌmɪŋ/",
       "example": "The forthcoming election is next month.",
-      "exampleTranslation": "Cuộc bầu cử sắp tới là vào tháng sau."
+      "exampleVi": "Cuộc bầu cử sắp tới là vào tháng sau."
     },
     {
       "term": "abundance",
@@ -83,7 +83,7 @@
       "ipaUk": "/əˈbʌndəns/",
       "ipaUs": "/əˈbʌndəns/",
       "example": "There is an abundance of food at the party.",
-      "exampleTranslation": "Có rất nhiều thức ăn tại bữa tiệc."
+      "exampleVi": "Có rất nhiều thức ăn tại bữa tiệc."
     },
     {
       "term": "acre",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈeɪkə(r)/",
       "ipaUs": "/ˈeɪkər/",
       "example": "The farm covers over 100 acres of land.",
-      "exampleTranslation": "Trang trại rộng hơn 100 mẫu Anh."
+      "exampleVi": "Trang trại rộng hơn 100 mẫu Anh."
     },
     {
       "term": "array",
@@ -101,7 +101,7 @@
       "ipaUk": "/əˈreɪ/",
       "ipaUs": "/əˈreɪ/",
       "example": "The shop offers an array of products.",
-      "exampleTranslation": "Cửa hàng cung cấp một loạt sản phẩm."
+      "exampleVi": "Cửa hàng cung cấp một loạt sản phẩm."
     },
     {
       "term": "boundary",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈbaʊndri/",
       "ipaUs": "/ˈbaʊndri/",
       "example": "The river forms the boundary between the two countries.",
-      "exampleTranslation": "Con sông tạo thành ranh giới giữa hai quốc gia."
+      "exampleVi": "Con sông tạo thành ranh giới giữa hai quốc gia."
     },
     {
       "term": "calculation",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˌkælkjuˈleɪʃn/",
       "ipaUs": "/ˌkælkjuˈleɪʃn/",
       "example": "His calculation of the distance was accurate.",
-      "exampleTranslation": "Sự tính toán khoảng cách của anh ấy rất chính xác."
+      "exampleVi": "Sự tính toán khoảng cách của anh ấy rất chính xác."
     },
     {
       "term": "chunk",
@@ -128,7 +128,7 @@
       "ipaUk": "/tʃʌŋk/",
       "ipaUs": "/tʃʌŋk/",
       "example": "He cut a chunk of cheese from the block.",
-      "exampleTranslation": "Anh ấy cắt một miếng phô mai to từ khối."
+      "exampleVi": "Anh ấy cắt một miếng phô mai to từ khối."
     },
     {
       "term": "cluster",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈklʌstə(r)/",
       "ipaUs": "/ˈklʌstər/",
       "example": "A cluster of stars shone brightly in the night sky.",
-      "exampleTranslation": "Một cụm sao toả sáng rực rỡ trên bầu trời đêm."
+      "exampleVi": "Một cụm sao toả sáng rực rỡ trên bầu trời đêm."
     },
     {
       "term": "consecutive",
@@ -146,7 +146,7 @@
       "ipaUk": "/kənˈsekjətɪv/",
       "ipaUs": "/kənˈsekjətɪv/",
       "example": "She has won the championship for three consecutive years.",
-      "exampleTranslation": "Cô ấy đã vô địch trong ba năm liên tiếp."
+      "exampleVi": "Cô ấy đã vô địch trong ba năm liên tiếp."
     },
     {
       "term": "continually",
@@ -155,7 +155,7 @@
       "ipaUk": "/kənˈtɪnjuəli/",
       "ipaUs": "/kənˈtɪnjuəli/",
       "example": "She continually checks her phone for messages.",
-      "exampleTranslation": "Cô ấy liên tục kiểm tra điện thoại để xem tin nhắn."
+      "exampleVi": "Cô ấy liên tục kiểm tra điện thoại để xem tin nhắn."
     },
     {
       "term": "countless",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈkaʊntləs/",
       "ipaUs": "/ˈkaʊntləs/",
       "example": "There are countless stars in the sky.",
-      "exampleTranslation": "Có vô số ngôi sao trên bầu trời."
+      "exampleVi": "Có vô số ngôi sao trên bầu trời."
     },
     {
       "term": "dawn",
@@ -173,7 +173,7 @@
       "ipaUk": "/dɔːn/",
       "ipaUs": "/dɔːn/",
       "example": "We got up at dawn to watch the sunrise.",
-      "exampleTranslation": "Chúng tôi dậy lúc bình minh để ngắm mặt trời mọc."
+      "exampleVi": "Chúng tôi dậy lúc bình minh để ngắm mặt trời mọc."
     },
     {
       "term": "density",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈdensəti/",
       "ipaUs": "/ˈdensəti/",
       "example": "The area has a high population density.",
-      "exampleTranslation": "Khu vực này có mật độ dân số cao."
+      "exampleVi": "Khu vực này có mật độ dân số cao."
     },
     {
       "term": "ensue",
@@ -191,7 +191,7 @@
       "ipaUk": "/ɪnˈsjuː/",
       "ipaUs": "/ɪnˈsuː/",
       "example": "A heated debate ensued after the controversial statement.",
-      "exampleTranslation": "Một cuộc tranh luận sôi nổi đã xảy ra sau tuyên bố gây tranh cãi."
+      "exampleVi": "Một cuộc tranh luận sôi nổi đã xảy ra sau tuyên bố gây tranh cãi."
     },
     {
       "term": "eternal",
@@ -200,7 +200,7 @@
       "ipaUk": "/ɪˈtɜːnl/",
       "ipaUs": "/ɪˈtɜːrnl/",
       "example": "They promised each other eternal love.",
-      "exampleTranslation": "Họ hứa với nhau tình yêu vĩnh cửu."
+      "exampleVi": "Họ hứa với nhau tình yêu vĩnh cửu."
     },
     {
       "term": "excess",
@@ -209,7 +209,7 @@
       "ipaUk": "/ɪkˈses/",
       "ipaUs": "/ɪkˈses/",
       "example": "The excess of sugar in the diet can cause health problems.",
-      "exampleTranslation": "Lượng đường dư thừa trong chế độ ăn có thể gây ra vấn đề sức khoẻ."
+      "exampleVi": "Lượng đường dư thừa trong chế độ ăn có thể gây ra vấn đề sức khoẻ."
     },
     {
       "term": "expire",
@@ -218,7 +218,7 @@
       "ipaUk": "/ɪkˈspaɪə(r)/",
       "ipaUs": "/ɪkˈspaɪər/",
       "example": "My passport will expire next month.",
-      "exampleTranslation": "Hộ chiếu của tôi sẽ hết hạn vào tháng tới."
+      "exampleVi": "Hộ chiếu của tôi sẽ hết hạn vào tháng tới."
     },
     {
       "term": "forth",
@@ -227,7 +227,7 @@
       "ipaUk": "/fɔːθ/",
       "ipaUs": "/fɔːrθ/",
       "example": "He stepped forth to accept the award.",
-      "exampleTranslation": "Anh ấy bước ra để nhận giải thưởng."
+      "exampleVi": "Anh ấy bước ra để nhận giải thưởng."
     },
     {
       "term": "gallon",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈɡælən/",
       "ipaUs": "/ˈɡælən/",
       "example": "The car's fuel tank holds 15 gallons.",
-      "exampleTranslation": "Bình nhiên liệu của xe chứa được 15 galông."
+      "exampleVi": "Bình nhiên liệu của xe chứa được 15 galông."
     },
     {
       "term": "grid",
@@ -245,7 +245,7 @@
       "ipaUk": "/ɡrɪd/",
       "ipaUs": "/ɡrɪd/",
       "example": "The crossword puzzle has a 10x10 grid.",
-      "exampleTranslation": "Trò chơi ô chữ có một lưới ô vuông 10x10."
+      "exampleVi": "Trò chơi ô chữ có một lưới ô vuông 10x10."
     },
     {
       "term": "halfway",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˌhɑːfˈweɪ/",
       "ipaUs": "/ˌhæfˈweɪ/",
       "example": "We stopped halfway to rest.",
-      "exampleTranslation": "Chúng tôi dừng lại nửa đường để nghỉ ngơi."
+      "exampleVi": "Chúng tôi dừng lại nửa đường để nghỉ ngơi."
     },
     {
       "term": "handful",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈhændfʊl/",
       "ipaUs": "/ˈhændfʊl/",
       "example": "She grabbed a handful of sweets.",
-      "exampleTranslation": "Cô ấy vốc một nắm kẹo."
+      "exampleVi": "Cô ấy vốc một nắm kẹo."
     },
     {
       "term": "immense",
@@ -272,7 +272,7 @@
       "ipaUk": "/ɪˈmens/",
       "ipaUs": "/ɪˈmens/",
       "example": "The immense building dominated the city skyline.",
-      "exampleTranslation": "Toà nhà to lớn thống trị đường chân trời thành phố."
+      "exampleVi": "Toà nhà to lớn thống trị đường chân trời thành phố."
     },
     {
       "term": "imminent",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈɪmɪnənt/",
       "ipaUs": "/ˈɪmɪnənt/",
       "example": "The storm is imminent; we should take shelter.",
-      "exampleTranslation": "Cơn bão sắp xảy ra; chúng ta nên trú ẩn."
+      "exampleVi": "Cơn bão sắp xảy ra; chúng ta nên trú ẩn."
     },
     {
       "term": "intensity",
@@ -290,7 +290,7 @@
       "ipaUk": "/ɪnˈtensəti/",
       "ipaUs": "/ɪnˈtensəti/",
       "example": "The intensity of the storm surprised everyone.",
-      "exampleTranslation": "Cường độ của cơn bão khiến mọi người ngạc nhiên."
+      "exampleVi": "Cường độ của cơn bão khiến mọi người ngạc nhiên."
     },
     {
       "term": "interim",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈɪntərɪm/",
       "ipaUs": "/ˈɪntərɪm/",
       "example": "An interim government was formed after the election.",
-      "exampleTranslation": "Một chính phủ lâm thời được thành lập sau cuộc bầu cử."
+      "exampleVi": "Một chính phủ lâm thời được thành lập sau cuộc bầu cử."
     },
     {
       "term": "large-scale",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˌlɑːdʒ ˈskeɪl/",
       "ipaUs": "/ˌlɑːrdʒ ˈskeɪl/",
       "example": "The company is planning a large-scale expansion.",
-      "exampleTranslation": "Công ty đang lên kế hoạch mở rộng quy mô lớn."
+      "exampleVi": "Công ty đang lên kế hoạch mở rộng quy mô lớn."
     },
     {
       "term": "lifelong",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈlaɪflɒŋ/",
       "ipaUs": "/ˈlaɪflɔːŋ/",
       "example": "She has been a lifelong friend.",
-      "exampleTranslation": "Cô ấy là bạn suốt đời."
+      "exampleVi": "Cô ấy là bạn suốt đời."
     },
     {
       "term": "linear",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈlɪniə(r)/",
       "ipaUs": "/ˈlɪniər/",
       "example": "The story follows a linear timeline.",
-      "exampleTranslation": "Câu chuyện đi theo một dòng thời gian tuyến tính."
+      "exampleVi": "Câu chuyện đi theo một dòng thời gian tuyến tính."
     },
     {
       "term": "long-standing",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˌlɒŋ ˈstændɪŋ/",
       "ipaUs": "/ˌlɔːŋ ˈstændɪŋ/",
       "example": "They have a long-standing friendship.",
-      "exampleTranslation": "Họ có một tình bạn lâu đời."
+      "exampleVi": "Họ có một tình bạn lâu đời."
     },
     {
       "term": "long-time",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈlɒŋ taɪm/",
       "ipaUs": "/ˈlɔːŋ taɪm/",
       "example": "He is a long-time supporter of the club.",
-      "exampleTranslation": "Ông ấy là một người ủng hộ lâu năm của câu lạc bộ."
+      "exampleVi": "Ông ấy là một người ủng hộ lâu năm của câu lạc bộ."
     },
     {
       "term": "loop",
@@ -353,7 +353,7 @@
       "ipaUk": "/luːp/",
       "ipaUs": "/luːp/",
       "example": "She tied a loop in the rope to hang it on the hook.",
-      "exampleTranslation": "Cô ấy thắt một vòng dây để treo nó lên móc."
+      "exampleVi": "Cô ấy thắt một vòng dây để treo nó lên móc."
     },
     {
       "term": "magnitude",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈmæɡnɪtjuːd/",
       "ipaUs": "/ˈmæɡnɪtuːd/",
       "example": "The magnitude of the earthquake was 7.2 on the Richter scale.",
-      "exampleTranslation": "Độ lớn của trận động đất là 7,2 độ Richter."
+      "exampleVi": "Độ lớn của trận động đất là 7,2 độ Richter."
     },
     {
       "term": "meantime",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈmiːntaɪm/",
       "ipaUs": "/ˈmiːntaɪm/",
       "example": "I'll be back in an hour; in the meantime, you can start without me.",
-      "exampleTranslation": "Tôi sẽ quay lại sau một giờ; trong khi đó, bạn có thể bắt đầu mà không cần tôi."
+      "exampleVi": "Tôi sẽ quay lại sau một giờ; trong khi đó, bạn có thể bắt đầu mà không cần tôi."
     },
     {
       "term": "midst",
@@ -380,7 +380,7 @@
       "ipaUk": "/mɪdst/",
       "ipaUs": "/mɪdst/",
       "example": "In the midst of the chaos, she remained calm.",
-      "exampleTranslation": "Giữa lúc hỗn loạn, cô ấy vẫn bình tĩnh."
+      "exampleVi": "Giữa lúc hỗn loạn, cô ấy vẫn bình tĩnh."
     },
     {
       "term": "noon",
@@ -389,7 +389,7 @@
       "ipaUk": "/nuːn/",
       "ipaUs": "/nuːn/",
       "example": "We had lunch at noon.",
-      "exampleTranslation": "Chúng tôi ăn trưa lúc 12 giờ."
+      "exampleVi": "Chúng tôi ăn trưa lúc 12 giờ."
     },
     {
       "term": "occasional",
@@ -398,7 +398,7 @@
       "ipaUk": "/əˈkeɪʒənl/",
       "ipaUs": "/əˈkeɪʒənl/",
       "example": "We have occasional meetings to discuss progress.",
-      "exampleTranslation": "Thỉnh thoảng chúng tôi họp để bàn về tiến độ."
+      "exampleVi": "Thỉnh thoảng chúng tôi họp để bàn về tiến độ."
     },
     {
       "term": "odds",
@@ -407,7 +407,7 @@
       "ipaUk": "/ɒdz/",
       "ipaUs": "/ɑːdz/",
       "example": "The odds of winning the lottery are very low.",
-      "exampleTranslation": "Tỷ lệ cược trúng xổ số là rất thấp."
+      "exampleVi": "Tỷ lệ cược trúng xổ số là rất thấp."
     },
     {
       "term": "passing",
@@ -416,7 +416,7 @@
       "ipaUk": "/ˈpɑːsɪŋ/",
       "ipaUs": "/ˈpæsɪŋ/",
       "example": "The passing of time heals all wounds.",
-      "exampleTranslation": "Thời gian trôi qua chữa lành mọi vết thương."
+      "exampleVi": "Thời gian trôi qua chữa lành mọi vết thương."
     },
     {
       "term": "peak",
@@ -425,7 +425,7 @@
       "ipaUk": "/piːk/",
       "ipaUs": "/piːk/",
       "example": "She is at the peak of her career.",
-      "exampleTranslation": "Cô ấy đang ở đỉnh cao sự nghiệp."
+      "exampleVi": "Cô ấy đang ở đỉnh cao sự nghiệp."
     },
     {
       "term": "postpone",
@@ -434,7 +434,7 @@
       "ipaUk": "/pəˈspəʊn/",
       "ipaUs": "/poʊˈspoʊn/",
       "example": "They decided to postpone the meeting until next week.",
-      "exampleTranslation": "Họ quyết định hoãn cuộc họp đến tuần sau."
+      "exampleVi": "Họ quyết định hoãn cuộc họp đến tuần sau."
     },
     {
       "term": "presently",
@@ -443,7 +443,7 @@
       "ipaUk": "/ˈprezntli/",
       "ipaUs": "/ˈprezntli/",
       "example": "The director is presently in a meeting.",
-      "exampleTranslation": "Giám đốc hiện đang họp."
+      "exampleVi": "Giám đốc hiện đang họp."
     },
     {
       "term": "projection",
@@ -452,7 +452,7 @@
       "ipaUk": "/prəˈdʒekʃn/",
       "ipaUs": "/prəˈdʒekʃn/",
       "example": "The company's sales projections were optimistic.",
-      "exampleTranslation": "Các dự báo doanh số của công ty rất lạc quan."
+      "exampleVi": "Các dự báo doanh số của công ty rất lạc quan."
     },
     {
       "term": "rear",
@@ -461,7 +461,7 @@
       "ipaUk": "/rɪə(r)/",
       "ipaUs": "/rɪr/",
       "example": "The rear entrance is locked.",
-      "exampleTranslation": "Lối vào phía sau bị khoá."
+      "exampleVi": "Lối vào phía sau bị khoá."
     },
     {
       "term": "remainder",
@@ -470,7 +470,7 @@
       "ipaUk": "/rɪˈmeɪndə(r)/",
       "ipaUs": "/rɪˈmeɪndər/",
       "example": "He spent the remainder of the day reading.",
-      "exampleTranslation": "Anh ấy dành phần còn lại của ngày để đọc sách."
+      "exampleVi": "Anh ấy dành phần còn lại của ngày để đọc sách."
     },
     {
       "term": "scattered",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈskætəd/",
       "ipaUs": "/ˈskætərd/",
       "example": "The toys were scattered all over the floor.",
-      "exampleTranslation": "Đồ chơi bị vương vãi khắp sàn nhà."
+      "exampleVi": "Đồ chơi bị vương vãi khắp sàn nhà."
     },
     {
       "term": "seldom",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˈseldəm/",
       "ipaUs": "/ˈseldəm/",
       "example": "She seldom eats fast food.",
-      "exampleTranslation": "Cô ấy hiếm khi ăn đồ ăn nhanh."
+      "exampleVi": "Cô ấy hiếm khi ăn đồ ăn nhanh."
     },
     {
       "term": "simultaneously",
@@ -497,7 +497,7 @@
       "ipaUk": "/ˌsɪmlˈteɪniəsli/",
       "ipaUs": "/ˌsaɪmlˈteɪniəsli/",
       "example": "The two events occurred simultaneously.",
-      "exampleTranslation": "Hai sự kiện xảy ra đồng thời."
+      "exampleVi": "Hai sự kiện xảy ra đồng thời."
     },
     {
       "term": "span",
@@ -506,7 +506,7 @@
       "ipaUk": "/spæn/",
       "ipaUs": "/spæn/",
       "example": "The project was completed over a span of three years.",
-      "exampleTranslation": "Dự án được hoàn thành trong khoảng thời gian ba năm."
+      "exampleVi": "Dự án được hoàn thành trong khoảng thời gian ba năm."
     },
     {
       "term": "succession",
@@ -515,7 +515,7 @@
       "ipaUk": "/səkˈseʃn/",
       "ipaUs": "/səkˈseʃn/",
       "example": "A succession of visitors arrived.",
-      "exampleTranslation": "Một loạt khách đến thăm liên tiếp."
+      "exampleVi": "Một loạt khách đến thăm liên tiếp."
     },
     {
       "term": "successive",
@@ -524,7 +524,7 @@
       "ipaUk": "/səkˈsesɪv/",
       "ipaUs": "/səkˈsesɪv/",
       "example": "They won three successive games.",
-      "exampleTranslation": "Họ đã thắng ba trận liên tiếp."
+      "exampleVi": "Họ đã thắng ba trận liên tiếp."
     },
     {
       "term": "thereafter",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˌðeərˈɑːftə(r)/",
       "ipaUs": "/ˌðerˈæftər/",
       "example": "He left the company and thereafter started his own business.",
-      "exampleTranslation": "Anh ấy rời công ty và sau đó bắt đầu kinh doanh riêng."
+      "exampleVi": "Anh ấy rời công ty và sau đó bắt đầu kinh doanh riêng."
     },
     {
       "term": "timely",
@@ -542,7 +542,7 @@
       "ipaUk": "/ˈtaɪmli/",
       "ipaUs": "/ˈtaɪmli/",
       "example": "Her timely intervention saved the project.",
-      "exampleTranslation": "Sự can thiệp kịp thời của cô ấy đã cứu dự án."
+      "exampleVi": "Sự can thiệp kịp thời của cô ấy đã cứu dự án."
     },
     {
       "term": "upcoming",
@@ -551,7 +551,7 @@
       "ipaUk": "/ˈʌpkʌmɪŋ/",
       "ipaUs": "/ˈʌpkʌmɪŋ/",
       "example": "The upcoming conference will focus on climate change.",
-      "exampleTranslation": "Hội nghị sắp tới sẽ tập trung vào biến đổi khí hậu."
+      "exampleVi": "Hội nghị sắp tới sẽ tập trung vào biến đổi khí hậu."
     },
     {
       "term": "widen",
@@ -560,7 +560,7 @@
       "ipaUk": "/ˈwaɪdn/",
       "ipaUs": "/ˈwaɪdn/",
       "example": "The road widens after the bridge.",
-      "exampleTranslation": "Con đường mở rộng ra sau cây cầu."
+      "exampleVi": "Con đường mở rộng ra sau cây cầu."
     },
     {
       "term": "width",
@@ -569,7 +569,7 @@
       "ipaUk": "/wɪdθ/",
       "ipaUs": "/wɪdθ/",
       "example": "The width of the room is five metres.",
-      "exampleTranslation": "Chiều rộng của căn phòng là năm mét."
+      "exampleVi": "Chiều rộng của căn phòng là năm mét."
     }
   ]
 }

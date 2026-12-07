@@ -11,7 +11,7 @@
       "ipaUk": "/kɑːd/",
       "ipaUs": "/kɑːrd/",
       "example": "She paid for the meal with her credit card.",
-      "exampleTranslation": "Cô ấy trả tiền bữa ăn bằng thẻ tín dụng."
+      "exampleVi": "Cô ấy trả tiền bữa ăn bằng thẻ tín dụng."
     },
     {
       "term": "cent",
@@ -20,7 +20,7 @@
       "ipaUk": "/sent/",
       "ipaUs": "/sent/",
       "example": "This pen costs fifty cents.",
-      "exampleTranslation": "Cây bút này giá năm mươi xu."
+      "exampleVi": "Cây bút này giá năm mươi xu."
     },
     {
       "term": "cheap",
@@ -29,7 +29,7 @@
       "ipaUk": "/tʃiːp/",
       "ipaUs": "/tʃiːp/",
       "example": "This shirt is very cheap.",
-      "exampleTranslation": "Cái áo này rất rẻ."
+      "exampleVi": "Cái áo này rất rẻ."
     },
     {
       "term": "dollar",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈdɒlə(r)/",
       "ipaUs": "/ˈdɑːlər/",
       "example": "This book costs ten dollars.",
-      "exampleTranslation": "Cuốn sách này giá mười đô la."
+      "exampleVi": "Cuốn sách này giá mười đô la."
     },
     {
       "term": "euro",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈjʊərəʊ/",
       "ipaUs": "/ˈjʊroʊ/",
       "example": "I have one euro in my pocket.",
-      "exampleTranslation": "Tôi có một đồng euro trong túi."
+      "exampleVi": "Tôi có một đồng euro trong túi."
     },
     {
       "term": "expensive",
@@ -56,7 +56,7 @@
       "ipaUk": "/ɪkˈspensɪv/",
       "ipaUs": "/ɪkˈspensɪv/",
       "example": "This restaurant is too expensive for us.",
-      "exampleTranslation": "Nhà hàng này quá đắt đối với chúng tôi."
+      "exampleVi": "Nhà hàng này quá đắt đối với chúng tôi."
     },
     {
       "term": "market",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈmɑːkɪt/",
       "ipaUs": "/ˈmɑːrkɪt/",
       "example": "We buy fresh vegetables at the market.",
-      "exampleTranslation": "Chúng tôi mua rau tươi ở chợ."
+      "exampleVi": "Chúng tôi mua rau tươi ở chợ."
     },
     {
       "term": "pound",
@@ -74,7 +74,7 @@
       "ipaUk": "/paʊnd/",
       "ipaUs": "/paʊnd/",
       "example": "It costs ten pounds.",
-      "exampleTranslation": "Nó có giá mười bảng Anh."
+      "exampleVi": "Nó có giá mười bảng Anh."
     },
     {
       "term": "rich",
@@ -83,7 +83,7 @@
       "ipaUk": "/rɪtʃ/",
       "ipaUs": "/rɪtʃ/",
       "example": "He is a rich man.",
-      "exampleTranslation": "Ông ấy là một người đàn ông giàu có."
+      "exampleVi": "Ông ấy là một người đàn ông giàu có."
     },
     {
       "term": "spend",
@@ -92,7 +92,7 @@
       "ipaUk": "/spend/",
       "ipaUs": "/spend/",
       "example": "I spend a lot of money on books.",
-      "exampleTranslation": "Tôi tiêu nhiều tiền vào sách."
+      "exampleVi": "Tôi tiêu nhiều tiền vào sách."
     }
   ]
 }

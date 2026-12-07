@@ -11,7 +11,7 @@
       "ipaUk": "/rɪˈlæks/",
       "ipaUs": "/rɪˈlæks/",
       "example": "I like to relax with a good book.",
-      "exampleTranslation": "Tôi thích thư giãn với một cuốn sách hay."
+      "exampleVi": "Tôi thích thư giãn với một cuốn sách hay."
     },
     {
       "term": "ball",
@@ -20,7 +20,7 @@
       "ipaUk": "/bɔːl/",
       "ipaUs": "/bɔːl/",
       "example": "The children played with a ball.",
-      "exampleTranslation": "Lũ trẻ chơi với một quả bóng."
+      "exampleVi": "Lũ trẻ chơi với một quả bóng."
     },
     {
       "term": "cinema",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈsɪnəmə/",
       "ipaUs": "/ˈsɪnəmə/",
       "example": "Let's go to the cinema tonight.",
-      "exampleTranslation": "Tối nay chúng ta hãy đi rạp chiếu phim."
+      "exampleVi": "Tối nay chúng ta hãy đi rạp chiếu phim."
     },
     {
       "term": "club",
@@ -38,7 +38,7 @@
       "ipaUk": "/klʌb/",
       "ipaUs": "/klʌb/",
       "example": "He joined a sports club at school.",
-      "exampleTranslation": "Anh ấy đã tham gia một câu lạc bộ thể thao ở trường."
+      "exampleVi": "Anh ấy đã tham gia một câu lạc bộ thể thao ở trường."
     },
     {
       "term": "football",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈfʊtbɔːl/",
       "ipaUs": "/ˈfʊtbɔːl/",
       "example": "We play football every Saturday.",
-      "exampleTranslation": "Chúng tôi chơi bóng đá mỗi thứ Bảy."
+      "exampleVi": "Chúng tôi chơi bóng đá mỗi thứ Bảy."
     },
     {
       "term": "fun",
@@ -56,7 +56,7 @@
       "ipaUk": "/fʌn/",
       "ipaUs": "/fʌn/",
       "example": "We had a lot of fun at the beach.",
-      "exampleTranslation": "Chúng tôi đã có rất nhiều niềm vui ở bãi biển."
+      "exampleVi": "Chúng tôi đã có rất nhiều niềm vui ở bãi biển."
     },
     {
       "term": "game",
@@ -65,7 +65,7 @@
       "ipaUk": "/ɡeɪm/",
       "ipaUs": "/ɡeɪm/",
       "example": "The children are playing a game in the garden.",
-      "exampleTranslation": "Bọn trẻ đang chơi một trò chơi trong vườn."
+      "exampleVi": "Bọn trẻ đang chơi một trò chơi trong vườn."
     },
     {
       "term": "hobby",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈhɒbi/",
       "ipaUs": "/ˈhɑːbi/",
       "example": "My hobby is reading books.",
-      "exampleTranslation": "Sở thích của tôi là đọc sách."
+      "exampleVi": "Sở thích của tôi là đọc sách."
     },
     {
       "term": "match",
@@ -83,7 +83,7 @@
       "ipaUk": "/mætʃ/",
       "ipaUs": "/mætʃ/",
       "example": "We watched a football match on TV.",
-      "exampleTranslation": "Chúng tôi đã xem một trận đấu bóng đá trên TV."
+      "exampleVi": "Chúng tôi đã xem một trận đấu bóng đá trên TV."
     },
     {
       "term": "party",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈpɑːti/",
       "ipaUs": "/ˈpɑːrti/",
       "example": "We had a party for her birthday.",
-      "exampleTranslation": "Chúng tôi đã tổ chức một bữa tiệc cho sinh nhật cô ấy."
+      "exampleVi": "Chúng tôi đã tổ chức một bữa tiệc cho sinh nhật cô ấy."
     },
     {
       "term": "play",
@@ -101,7 +101,7 @@
       "ipaUk": "/pleɪ/",
       "ipaUs": "/pleɪ/",
       "example": "The children play in the park every afternoon.",
-      "exampleTranslation": "Bọn trẻ chơi trong công viên mỗi buổi chiều."
+      "exampleVi": "Bọn trẻ chơi trong công viên mỗi buổi chiều."
     },
     {
       "term": "player",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈpleɪə(r)/",
       "ipaUs": "/ˈpleɪər/",
       "example": "He is a good football player.",
-      "exampleTranslation": "Anh ấy là một cầu thủ bóng đá giỏi."
+      "exampleVi": "Anh ấy là một cầu thủ bóng đá giỏi."
     },
     {
       "term": "pool",
@@ -119,7 +119,7 @@
       "ipaUk": "/puːl/",
       "ipaUs": "/puːl/",
       "example": "We went swimming in the pool.",
-      "exampleTranslation": "Chúng tôi đã đi bơi trong hồ bơi."
+      "exampleVi": "Chúng tôi đã đi bơi trong hồ bơi."
     },
     {
       "term": "run",
@@ -128,7 +128,7 @@
       "ipaUk": "/rʌn/",
       "ipaUs": "/rʌn/",
       "example": "I run in the park every day.",
-      "exampleTranslation": "Tôi chạy trong công viên mỗi ngày."
+      "exampleVi": "Tôi chạy trong công viên mỗi ngày."
     },
     {
       "term": "sport",
@@ -137,7 +137,7 @@
       "ipaUk": "/spɔːt/",
       "ipaUs": "/spɔːrt/",
       "example": "I like to play sport with my friends.",
-      "exampleTranslation": "Tôi thích chơi thể thao với bạn bè."
+      "exampleVi": "Tôi thích chơi thể thao với bạn bè."
     },
     {
       "term": "swim",
@@ -146,7 +146,7 @@
       "ipaUk": "/swɪm/",
       "ipaUs": "/swɪm/",
       "example": "She swims in the pool every morning.",
-      "exampleTranslation": "Cô ấy bơi trong hồ bơi mỗi sáng."
+      "exampleVi": "Cô ấy bơi trong hồ bơi mỗi sáng."
     },
     {
       "term": "swimming",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈswɪmɪŋ/",
       "ipaUs": "/ˈswɪmɪŋ/",
       "example": "Swimming is my favourite sport.",
-      "exampleTranslation": "Bơi lội là môn thể thao yêu thích của tôi."
+      "exampleVi": "Bơi lội là môn thể thao yêu thích của tôi."
     },
     {
       "term": "tennis",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈtenɪs/",
       "ipaUs": "/ˈtenɪs/",
       "example": "I play tennis every weekend.",
-      "exampleTranslation": "Tôi chơi quần vợt mỗi cuối tuần."
+      "exampleVi": "Tôi chơi quần vợt mỗi cuối tuần."
     },
     {
       "term": "watch",
@@ -173,7 +173,7 @@
       "ipaUk": "/wɒtʃ/",
       "ipaUs": "/wɑːtʃ/",
       "example": "We watch TV in the evening.",
-      "exampleTranslation": "Chúng tôi xem TV vào buổi tối."
+      "exampleVi": "Chúng tôi xem TV vào buổi tối."
     },
     {
       "term": "win",
@@ -182,7 +182,7 @@
       "ipaUk": "/wɪn/",
       "ipaUs": "/wɪn/",
       "example": "Our team won the game.",
-      "exampleTranslation": "Đội của chúng tôi đã thắng trận đấu."
+      "exampleVi": "Đội của chúng tôi đã thắng trận đấu."
     }
   ]
 }

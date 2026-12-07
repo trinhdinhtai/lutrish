@@ -11,7 +11,7 @@
       "ipaUk": "/rɪˈsɜːtʃ/",
       "ipaUs": "/ˈriːsɜːrtʃ/",
       "example": "She does research at the university.",
-      "exampleTranslation": "Cô ấy làm nghiên cứu tại trường đại học."
+      "exampleVi": "Cô ấy làm nghiên cứu tại trường đại học."
     },
     {
       "term": "lecture",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈlektʃə(r)/",
       "ipaUs": "/ˈlektʃər/",
       "example": "The professor gave a lecture on history.",
-      "exampleTranslation": "Giáo sư đã giảng một bài về lịch sử."
+      "exampleVi": "Giáo sư đã giảng một bài về lịch sử."
     },
     {
       "term": "biology",
@@ -29,7 +29,7 @@
       "ipaUk": "/baɪˈɒlədʒi/",
       "ipaUs": "/baɪˈɑːlədʒi/",
       "example": "I study biology at school.",
-      "exampleTranslation": "Tôi học môn sinh học ở trường."
+      "exampleVi": "Tôi học môn sinh học ở trường."
     },
     {
       "term": "chemistry",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈkemɪstri/",
       "ipaUs": "/ˈkemɪstri/",
       "example": "She studies chemistry at university.",
-      "exampleTranslation": "Cô ấy học hoá học ở trường đại học."
+      "exampleVi": "Cô ấy học hoá học ở trường đại học."
     },
     {
       "term": "education",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˌedʒuˈkeɪʃn/",
       "example": "Education is important for children.",
-      "exampleTranslation": "Giáo dục rất quan trọng đối với trẻ em."
+      "exampleVi": "Giáo dục rất quan trọng đối với trẻ em."
     },
     {
       "term": "essay",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈeseɪ/",
       "ipaUs": "/ˈeseɪ/",
       "example": "She wrote an essay about climate change.",
-      "exampleTranslation": "Cô ấy đã viết một bài luận về biến đổi khí hậu."
+      "exampleVi": "Cô ấy đã viết một bài luận về biến đổi khí hậu."
     },
     {
       "term": "instruction",
@@ -65,7 +65,7 @@
       "ipaUk": "/ɪnˈstrʌkʃn/",
       "ipaUs": "/ɪnˈstrʌkʃn/",
       "example": "Please read the instructions carefully before using the machine.",
-      "exampleTranslation": "Vui lòng đọc kỹ hướng dẫn trước khi sử dụng máy."
+      "exampleVi": "Vui lòng đọc kỹ hướng dẫn trước khi sử dụng máy."
     },
     {
       "term": "instructor",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɪnˈstrʌktə(r)/",
       "ipaUs": "/ɪnˈstrʌktər/",
       "example": "The driving instructor taught me how to parallel park.",
-      "exampleTranslation": "Người hướng dẫn lái xe đã dạy tôi cách đỗ xe song song."
+      "exampleVi": "Người hướng dẫn lái xe đã dạy tôi cách đỗ xe song song."
     },
     {
       "term": "knowledge",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈnɒlɪdʒ/",
       "ipaUs": "/ˈnɑːlɪdʒ/",
       "example": "He has a lot of knowledge about history.",
-      "exampleTranslation": "Anh ấy có nhiều kiến thức về lịch sử."
+      "exampleVi": "Anh ấy có nhiều kiến thức về lịch sử."
     },
     {
       "term": "learning",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈlɜːnɪŋ/",
       "ipaUs": "/ˈlɜːrnɪŋ/",
       "example": "Learning a new language is fun.",
-      "exampleTranslation": "Việc học một ngôn ngữ mới rất thú vị."
+      "exampleVi": "Việc học một ngôn ngữ mới rất thú vị."
     },
     {
       "term": "mathematics",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˌmæθəˈmætɪks/",
       "ipaUs": "/ˌmæθəˈmætɪks/",
       "example": "Mathematics is my favourite subject.",
-      "exampleTranslation": "Toán học là môn học yêu thích của tôi."
+      "exampleVi": "Toán học là môn học yêu thích của tôi."
     },
     {
       "term": "maths",
@@ -110,7 +110,7 @@
       "ipaUk": "/mæθs/",
       "ipaUs": "/mæθs/",
       "example": "I have maths class every Monday.",
-      "exampleTranslation": "Tôi có lớp toán mỗi thứ Hai."
+      "exampleVi": "Tôi có lớp toán mỗi thứ Hai."
     },
     {
       "term": "pass",
@@ -119,7 +119,7 @@
       "ipaUk": "/pɑːs/",
       "ipaUs": "/pæs/",
       "example": "He passed the driving test last week.",
-      "exampleTranslation": "Anh ấy đã đỗ kỳ thi lái xe tuần trước."
+      "exampleVi": "Anh ấy đã đỗ kỳ thi lái xe tuần trước."
     },
     {
       "term": "physics",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈfɪzɪks/",
       "ipaUs": "/ˈfɪzɪks/",
       "example": "I enjoy studying physics at school.",
-      "exampleTranslation": "Tôi thích học vật lý ở trường."
+      "exampleVi": "Tôi thích học vật lý ở trường."
     },
     {
       "term": "professor",
@@ -137,7 +137,7 @@
       "ipaUk": "/prəˈfesə(r)/",
       "ipaUs": "/prəˈfesər/",
       "example": "The professor gave an interesting lecture.",
-      "exampleTranslation": "Vị giáo sư đã có một bài giảng thú vị."
+      "exampleVi": "Vị giáo sư đã có một bài giảng thú vị."
     },
     {
       "term": "researcher",
@@ -146,7 +146,7 @@
       "ipaUk": "/rɪˈsɜːtʃə(r)/",
       "ipaUs": "/ˈriːsɜːrtʃər/",
       "example": "The researcher works in a laboratory.",
-      "exampleTranslation": "Nhà nghiên cứu làm việc trong phòng thí nghiệm."
+      "exampleVi": "Nhà nghiên cứu làm việc trong phòng thí nghiệm."
     },
     {
       "term": "teaching",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈtiːtʃɪŋ/",
       "ipaUs": "/ˈtiːtʃɪŋ/",
       "example": "Teaching is a rewarding profession.",
-      "exampleTranslation": "Việc dạy học là một nghề bổ ích."
+      "exampleVi": "Việc dạy học là một nghề bổ ích."
     },
     {
       "term": "term",
@@ -164,7 +164,7 @@
       "ipaUk": "/tɜːm/",
       "ipaUs": "/tɜːrm/",
       "example": "The school term starts in September.",
-      "exampleTranslation": "Học kỳ bắt đầu vào tháng Chín."
+      "exampleVi": "Học kỳ bắt đầu vào tháng Chín."
     }
   ]
 }

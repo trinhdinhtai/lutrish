@@ -11,7 +11,7 @@
       "ipaUk": "/ˈtʃæptə(r)/",
       "ipaUs": "/ˈtʃæptər/",
       "example": "I read the first chapter of the book.",
-      "exampleTranslation": "Tôi đã đọc chương đầu tiên của cuốn sách."
+      "exampleVi": "Tôi đã đọc chương đầu tiên của cuốn sách."
     },
     {
       "term": "theme",
@@ -20,7 +20,7 @@
       "ipaUk": "/θiːm/",
       "ipaUs": "/θiːm/",
       "example": "The theme of the story is love.",
-      "exampleTranslation": "Chủ đề của câu chuyện là tình yêu."
+      "exampleVi": "Chủ đề của câu chuyện là tình yêu."
     },
     {
       "term": "bury",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈberi/",
       "ipaUs": "/ˈberi/",
       "example": "My grandfather was buried in the village cemetery.",
-      "exampleTranslation": "Ông tôi được chôn cất ở nghĩa trang làng."
+      "exampleVi": "Ông tôi được chôn cất ở nghĩa trang làng."
     },
     {
       "term": "celebration",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˌselɪˈbreɪʃn/",
       "ipaUs": "/ˌselɪˈbreɪʃn/",
       "example": "The wedding celebration lasted all night.",
-      "exampleTranslation": "Lễ kỷ niệm đám cưới kéo dài suốt đêm."
+      "exampleVi": "Lễ kỷ niệm đám cưới kéo dài suốt đêm."
     },
     {
       "term": "ceremony",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈserəməni/",
       "ipaUs": "/ˈserəmoʊni/",
       "example": "The wedding ceremony was held in a beautiful garden.",
-      "exampleTranslation": "Lễ cưới được tổ chức trong một khu vườn xinh đẹp."
+      "exampleVi": "Lễ cưới được tổ chức trong một khu vườn xinh đẹp."
     },
     {
       "term": "collection",
@@ -56,7 +56,7 @@
       "ipaUk": "/kəˈlekʃn/",
       "ipaUs": "/kəˈlekʃn/",
       "example": "He has a large collection of old coins.",
-      "exampleTranslation": "Anh ấy có một bộ sưu tập lớn tiền xu cũ."
+      "exampleVi": "Anh ấy có một bộ sưu tập lớn tiền xu cũ."
     },
     {
       "term": "costume",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈkɒstjuːm/",
       "ipaUs": "/ˈkɑːstuːm/",
       "example": "She wore a traditional costume for the festival.",
-      "exampleTranslation": "Cô ấy mặc một bộ trang phục truyền thống cho lễ hội."
+      "exampleVi": "Cô ấy mặc một bộ trang phục truyền thống cho lễ hội."
     },
     {
       "term": "cultural",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈkʌltʃərəl/",
       "ipaUs": "/ˈkʌltʃərəl/",
       "example": "We visited a cultural festival last weekend.",
-      "exampleTranslation": "Cuối tuần trước chúng tôi đã tham dự một lễ hội văn hoá."
+      "exampleVi": "Cuối tuần trước chúng tôi đã tham dự một lễ hội văn hoá."
     },
     {
       "term": "custom",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈkʌstəm/",
       "ipaUs": "/ˈkʌstəm/",
       "example": "It is a custom to give gifts on birthdays.",
-      "exampleTranslation": "Tặng quà vào ngày sinh nhật là một phong tục."
+      "exampleVi": "Tặng quà vào ngày sinh nhật là một phong tục."
     },
     {
       "term": "documentary",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˌdɒkjuˈmentri/",
       "ipaUs": "/ˌdɑːkjuˈmentri/",
       "example": "We watched a documentary about climate change.",
-      "exampleTranslation": "Chúng tôi đã xem một bộ phim tài liệu về biến đổi khí hậu."
+      "exampleVi": "Chúng tôi đã xem một bộ phim tài liệu về biến đổi khí hậu."
     },
     {
       "term": "drum",
@@ -101,7 +101,7 @@
       "ipaUk": "/drʌm/",
       "ipaUs": "/drʌm/",
       "example": "He plays the drums in a band.",
-      "exampleTranslation": "Anh ấy chơi trống trong một ban nhạc."
+      "exampleVi": "Anh ấy chơi trống trong một ban nhạc."
     },
     {
       "term": "exhibition",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˌeksɪˈbɪʃn/",
       "ipaUs": "/ˌeksɪˈbɪʃn/",
       "example": "We visited an art exhibition last weekend.",
-      "exampleTranslation": "Cuối tuần trước chúng tôi đã thăm một triển lãm nghệ thuật."
+      "exampleVi": "Cuối tuần trước chúng tôi đã thăm một triển lãm nghệ thuật."
     },
     {
       "term": "flag",
@@ -119,7 +119,7 @@
       "ipaUk": "/flæɡ/",
       "ipaUs": "/flæɡ/",
       "example": "The flag of Vietnam is red with a yellow star.",
-      "exampleTranslation": "Lá cờ Việt Nam màu đỏ với ngôi sao vàng."
+      "exampleVi": "Lá cờ Việt Nam màu đỏ với ngôi sao vàng."
     },
     {
       "term": "ghost",
@@ -128,7 +128,7 @@
       "ipaUk": "/ɡəʊst/",
       "ipaUs": "/ɡoʊst/",
       "example": "The old house is said to have a ghost.",
-      "exampleTranslation": "Ngôi nhà cũ được cho là có ma."
+      "exampleVi": "Ngôi nhà cũ được cho là có ma."
     },
     {
       "term": "historic",
@@ -137,7 +137,7 @@
       "ipaUk": "/hɪˈstɒrɪk/",
       "ipaUs": "/hɪˈstɔːrɪk/",
       "example": "The signing of the peace treaty was a historic event.",
-      "exampleTranslation": "Việc ký kết hiệp ước hoà bình là một sự kiện có tính lịch sử."
+      "exampleVi": "Việc ký kết hiệp ước hoà bình là một sự kiện có tính lịch sử."
     },
     {
       "term": "historical",
@@ -146,7 +146,7 @@
       "ipaUk": "/hɪˈstɒrɪkl/",
       "ipaUs": "/hɪˈstɔːrɪkl/",
       "example": "The museum has a large collection of historical artefacts.",
-      "exampleTranslation": "Bảo tàng có một bộ sưu tập lớn các hiện vật thuộc về lịch sử."
+      "exampleVi": "Bảo tàng có một bộ sưu tập lớn các hiện vật thuộc về lịch sử."
     },
     {
       "term": "magic",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈmædʒɪk/",
       "ipaUs": "/ˈmædʒɪk/",
       "example": "The witch used magic to turn him into a frog.",
-      "exampleTranslation": "Mụ phù thuỷ dùng phép thuật biến anh ta thành con ếch."
+      "exampleVi": "Mụ phù thuỷ dùng phép thuật biến anh ta thành con ếch."
     },
     {
       "term": "performance",
@@ -164,7 +164,7 @@
       "ipaUk": "/pəˈfɔːməns/",
       "ipaUs": "/pərˈfɔːrməns/",
       "example": "The performance received a standing ovation.",
-      "exampleTranslation": "Buổi biểu diễn nhận được sự hoan nghênh nhiệt liệt."
+      "exampleVi": "Buổi biểu diễn nhận được sự hoan nghênh nhiệt liệt."
     },
     {
       "term": "photography",
@@ -173,7 +173,7 @@
       "ipaUk": "/fəˈtɒɡrəfi/",
       "ipaUs": "/fəˈtɑːɡrəfi/",
       "example": "She studies photography at college.",
-      "exampleTranslation": "Cô ấy học nhiếp ảnh ở trường cao đẳng."
+      "exampleVi": "Cô ấy học nhiếp ảnh ở trường cao đẳng."
     },
     {
       "term": "plot",
@@ -182,7 +182,7 @@
       "ipaUk": "/plɒt/",
       "ipaUs": "/plɑːt/",
       "example": "The plot of the film was very exciting.",
-      "exampleTranslation": "Cốt truyện của bộ phim rất hấp dẫn."
+      "exampleVi": "Cốt truyện của bộ phim rất hấp dẫn."
     },
     {
       "term": "poem",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈpəʊɪm/",
       "ipaUs": "/ˈpoʊəm/",
       "example": "She wrote a beautiful poem about nature.",
-      "exampleTranslation": "Cô ấy đã viết một bài thơ hay về thiên nhiên."
+      "exampleVi": "Cô ấy đã viết một bài thơ hay về thiên nhiên."
     },
     {
       "term": "poet",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈpəʊɪt/",
       "ipaUs": "/ˈpoʊət/",
       "example": "He is a famous poet from the 19th century.",
-      "exampleTranslation": "Ông ấy là một nhà thơ nổi tiếng từ thế kỷ 19."
+      "exampleVi": "Ông ấy là một nhà thơ nổi tiếng từ thế kỷ 19."
     },
     {
       "term": "poetry",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈpəʊətri/",
       "ipaUs": "/ˈpoʊətri/",
       "example": "Her poetry is full of emotion and imagery.",
-      "exampleTranslation": "Thơ của cô ấy đầy cảm xúc và hình ảnh."
+      "exampleVi": "Thơ của cô ấy đầy cảm xúc và hình ảnh."
     },
     {
       "term": "portrait",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈpɔːtreɪt/",
       "ipaUs": "/ˈpɔːrtrət/",
       "example": "The artist painted a beautiful portrait of the queen.",
-      "exampleTranslation": "Hoạ sĩ đã vẽ một bức chân dung tuyệt đẹp của nữ hoàng."
+      "exampleVi": "Hoạ sĩ đã vẽ một bức chân dung tuyệt đẹp của nữ hoàng."
     },
     {
       "term": "pray",
@@ -227,7 +227,7 @@
       "ipaUk": "/preɪ/",
       "ipaUs": "/preɪ/",
       "example": "They pray before meals.",
-      "exampleTranslation": "Họ cầu nguyện trước bữa ăn."
+      "exampleVi": "Họ cầu nguyện trước bữa ăn."
     },
     {
       "term": "prayer",
@@ -236,7 +236,7 @@
       "ipaUk": "/preə(r)/",
       "ipaUs": "/prer/",
       "example": "She said a prayer for peace.",
-      "exampleTranslation": "Cô ấy đọc một lời cầu nguyện cho hoà bình."
+      "exampleVi": "Cô ấy đọc một lời cầu nguyện cho hoà bình."
     },
     {
       "term": "priest",
@@ -245,7 +245,7 @@
       "ipaUk": "/priːst/",
       "ipaUs": "/priːst/",
       "example": "The priest led the Sunday service.",
-      "exampleTranslation": "Vị linh mục chủ trì buổi lễ Chủ nhật."
+      "exampleVi": "Vị linh mục chủ trì buổi lễ Chủ nhật."
     },
     {
       "term": "prince",
@@ -254,7 +254,7 @@
       "ipaUk": "/prɪns/",
       "ipaUs": "/prɪns/",
       "example": "The prince waved to the crowd.",
-      "exampleTranslation": "Hoàng tử vẫy tay chào đám đông."
+      "exampleVi": "Hoàng tử vẫy tay chào đám đông."
     },
     {
       "term": "princess",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˌprɪnˈses/",
       "ipaUs": "/ˈprɪnses/",
       "example": "The princess waved to the crowd.",
-      "exampleTranslation": "Công chúa vẫy tay chào đám đông."
+      "exampleVi": "Công chúa vẫy tay chào đám đông."
     },
     {
       "term": "religion",
@@ -272,7 +272,7 @@
       "ipaUk": "/rɪˈlɪdʒən/",
       "ipaUs": "/rɪˈlɪdʒən/",
       "example": "Freedom of religion is a basic human right.",
-      "exampleTranslation": "Tự do tôn giáo là một quyền cơ bản của con người."
+      "exampleVi": "Tự do tôn giáo là một quyền cơ bản của con người."
     },
     {
       "term": "religious",
@@ -281,7 +281,7 @@
       "ipaUk": "/rɪˈlɪdʒəs/",
       "ipaUs": "/rɪˈlɪdʒəs/",
       "example": "Christmas is an important religious festival.",
-      "exampleTranslation": "Giáng sinh là một ngày lễ tôn giáo quan trọng."
+      "exampleVi": "Giáng sinh là một ngày lễ tôn giáo quan trọng."
     },
     {
       "term": "script",
@@ -290,7 +290,7 @@
       "ipaUk": "/skrɪpt/",
       "ipaUs": "/skrɪpt/",
       "example": "The actor read the script before the audition.",
-      "exampleTranslation": "Diễn viên đã đọc kịch bản trước buổi thử vai."
+      "exampleVi": "Diễn viên đã đọc kịch bản trước buổi thử vai."
     },
     {
       "term": "sculpture",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈskʌlptʃə(r)/",
       "ipaUs": "/ˈskʌlptʃər/",
       "example": "The museum has a beautiful sculpture made of marble.",
-      "exampleTranslation": "Bảo tàng có một tác phẩm điêu khắc đẹp làm bằng đá cẩm thạch."
+      "exampleVi": "Bảo tàng có một tác phẩm điêu khắc đẹp làm bằng đá cẩm thạch."
     },
     {
       "term": "setting",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈsetɪŋ/",
       "ipaUs": "/ˈsetɪŋ/",
       "example": "The setting of the novel is a small village in Italy.",
-      "exampleTranslation": "Bối cảnh của cuốn tiểu thuyết là một ngôi làng nhỏ ở Ý."
+      "exampleVi": "Bối cảnh của cuốn tiểu thuyết là một ngôi làng nhỏ ở Ý."
     },
     {
       "term": "spirit",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈspɪrɪt/",
       "ipaUs": "/ˈspɪrɪt/",
       "example": "They believe that the spirit lives on after death.",
-      "exampleTranslation": "Họ tin rằng linh hồn vẫn tồn tại sau khi chết."
+      "exampleVi": "Họ tin rằng linh hồn vẫn tồn tại sau khi chết."
     },
     {
       "term": "statue",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈstætʃuː/",
       "ipaUs": "/ˈstætʃuː/",
       "example": "There is a statue of a lion in the park.",
-      "exampleTranslation": "Có một bức tượng sư tử trong công viên."
+      "exampleVi": "Có một bức tượng sư tử trong công viên."
     },
     {
       "term": "studio",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈstjuːdiəʊ/",
       "ipaUs": "/ˈstuːdioʊ/",
       "example": "The artist painted in her studio all day.",
-      "exampleTranslation": "Nữ nghệ sĩ vẽ trong xưởng của mình cả ngày."
+      "exampleVi": "Nữ nghệ sĩ vẽ trong xưởng của mình cả ngày."
     }
   ]
 }

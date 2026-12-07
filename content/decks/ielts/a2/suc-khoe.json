@@ -11,7 +11,7 @@
       "ipaUk": "/ˈfɪzɪkl/",
       "ipaUs": "/ˈfɪzɪkl/",
       "example": "He does physical exercise every morning.",
-      "exampleTranslation": "Anh ấy tập thể dục thể chất mỗi sáng."
+      "exampleVi": "Anh ấy tập thể dục thể chất mỗi sáng."
     },
     {
       "term": "stress",
@@ -20,7 +20,7 @@
       "ipaUk": "/stres/",
       "ipaUs": "/stres/",
       "example": "Too much stress can make you ill.",
-      "exampleTranslation": "Quá nhiều căng thẳng có thể khiến bạn bị bệnh."
+      "exampleVi": "Quá nhiều căng thẳng có thể khiến bạn bị bệnh."
     },
     {
       "term": "medical",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈmedɪkl/",
       "ipaUs": "/ˈmedɪkl/",
       "example": "She needs medical attention immediately.",
-      "exampleTranslation": "Cô ấy cần được chăm sóc y tế ngay lập tức."
+      "exampleVi": "Cô ấy cần được chăm sóc y tế ngay lập tức."
     },
     {
       "term": "alive",
@@ -38,7 +38,7 @@
       "ipaUk": "/əˈlaɪv/",
       "ipaUs": "/əˈlaɪv/",
       "example": "The plant is still alive.",
-      "exampleTranslation": "Cây vẫn còn sống."
+      "exampleVi": "Cây vẫn còn sống."
     },
     {
       "term": "ankle",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈæŋkl/",
       "ipaUs": "/ˈæŋkl/",
       "example": "He twisted his ankle while playing football.",
-      "exampleTranslation": "Anh ấy bị trẹo mắt cá chân khi chơi bóng đá."
+      "exampleVi": "Anh ấy bị trẹo mắt cá chân khi chơi bóng đá."
     },
     {
       "term": "blood",
@@ -56,7 +56,7 @@
       "ipaUk": "/blʌd/",
       "ipaUs": "/blʌd/",
       "example": "The nurse took a sample of my blood.",
-      "exampleTranslation": "Y tá đã lấy một mẫu máu của tôi."
+      "exampleVi": "Y tá đã lấy một mẫu máu của tôi."
     },
     {
       "term": "bone",
@@ -65,7 +65,7 @@
       "ipaUk": "/bəʊn/",
       "ipaUs": "/boʊn/",
       "example": "He broke a bone in his leg.",
-      "exampleTranslation": "Anh ấy bị gãy một cái xương ở chân."
+      "exampleVi": "Anh ấy bị gãy một cái xương ở chân."
     },
     {
       "term": "brain",
@@ -74,7 +74,7 @@
       "ipaUk": "/breɪn/",
       "ipaUs": "/breɪn/",
       "example": "The human brain is very complex.",
-      "exampleTranslation": "Não người rất phức tạp."
+      "exampleVi": "Não người rất phức tạp."
     },
     {
       "term": "care",
@@ -83,7 +83,7 @@
       "ipaUk": "/keə(r)/",
       "ipaUs": "/ker/",
       "example": "She takes care of her younger brother.",
-      "exampleTranslation": "Cô ấy chăm sóc em trai mình."
+      "exampleVi": "Cô ấy chăm sóc em trai mình."
     },
     {
       "term": "cigarette",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˌsɪɡəˈret/",
       "ipaUs": "/ˈsɪɡəret/",
       "example": "He lit a cigarette outside the building.",
-      "exampleTranslation": "Anh ấy châm một điếu thuốc lá bên ngoài toà nhà."
+      "exampleVi": "Anh ấy châm một điếu thuốc lá bên ngoài toà nhà."
     },
     {
       "term": "dead",
@@ -101,7 +101,7 @@
       "ipaUk": "/ded/",
       "ipaUs": "/ded/",
       "example": "The plant is dead because it had no water.",
-      "exampleTranslation": "Cái cây đã chết vì không có nước."
+      "exampleVi": "Cái cây đã chết vì không có nước."
     },
     {
       "term": "death",
@@ -110,7 +110,7 @@
       "ipaUk": "/deθ/",
       "ipaUs": "/deθ/",
       "example": "The death of his pet made him very sad.",
-      "exampleTranslation": "Cái chết của thú cưng khiến cậu ấy rất buồn."
+      "exampleVi": "Cái chết của thú cưng khiến cậu ấy rất buồn."
     },
     {
       "term": "dentist",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈdentɪst/",
       "ipaUs": "/ˈdentɪst/",
       "example": "I have an appointment with the dentist tomorrow.",
-      "exampleTranslation": "Ngày mai tôi có hẹn với nha sĩ."
+      "exampleVi": "Ngày mai tôi có hẹn với nha sĩ."
     },
     {
       "term": "disease",
@@ -128,7 +128,7 @@
       "ipaUk": "/dɪˈziːz/",
       "ipaUs": "/dɪˈziːz/",
       "example": "She has a serious disease.",
-      "exampleTranslation": "Cô ấy mắc một căn bệnh nghiêm trọng."
+      "exampleVi": "Cô ấy mắc một căn bệnh nghiêm trọng."
     },
     {
       "term": "drug",
@@ -137,7 +137,7 @@
       "ipaUk": "/drʌɡ/",
       "ipaUs": "/drʌɡ/",
       "example": "He was arrested for selling drugs.",
-      "exampleTranslation": "Anh ta bị bắt vì bán ma tuý."
+      "exampleVi": "Anh ta bị bắt vì bán ma tuý."
     },
     {
       "term": "finger",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈfɪŋɡə(r)/",
       "ipaUs": "/ˈfɪŋɡər/",
       "example": "She has a ring on her finger.",
-      "exampleTranslation": "Cô ấy có một chiếc nhẫn trên ngón tay."
+      "exampleVi": "Cô ấy có một chiếc nhẫn trên ngón tay."
     },
     {
       "term": "flu",
@@ -155,7 +155,7 @@
       "ipaUk": "/fluː/",
       "ipaUs": "/fluː/",
       "example": "I caught the flu last winter.",
-      "exampleTranslation": "Tôi đã bị cúm mùa đông năm ngoái."
+      "exampleVi": "Tôi đã bị cúm mùa đông năm ngoái."
     },
     {
       "term": "headache",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈhedeɪk/",
       "ipaUs": "/ˈhedeɪk/",
       "example": "I have a bad headache.",
-      "exampleTranslation": "Tôi bị đau đầu dữ dội."
+      "exampleVi": "Tôi bị đau đầu dữ dội."
     },
     {
       "term": "heart",
@@ -173,7 +173,7 @@
       "ipaUk": "/hɑːt/",
       "ipaUs": "/hɑːrt/",
       "example": "My heart beats fast when I run.",
-      "exampleTranslation": "Tim tôi đập nhanh khi tôi chạy."
+      "exampleVi": "Tim tôi đập nhanh khi tôi chạy."
     },
     {
       "term": "hurt",
@@ -182,7 +182,7 @@
       "ipaUk": "/hɜːt/",
       "ipaUs": "/hɜːrt/",
       "example": "I hurt my leg playing football.",
-      "exampleTranslation": "Tôi bị đau chân khi chơi bóng đá."
+      "exampleVi": "Tôi bị đau chân khi chơi bóng đá."
     },
     {
       "term": "ill",
@@ -191,7 +191,7 @@
       "ipaUk": "/ɪl/",
       "ipaUs": "/ɪl/",
       "example": "She is ill and cannot come to work.",
-      "exampleTranslation": "Cô ấy bị ốm và không thể đi làm."
+      "exampleVi": "Cô ấy bị ốm và không thể đi làm."
     },
     {
       "term": "illness",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈɪlnəs/",
       "ipaUs": "/ˈɪlnəs/",
       "example": "She missed school due to a sudden illness.",
-      "exampleTranslation": "Cô ấy nghỉ học vì bị ốm đột ngột."
+      "exampleVi": "Cô ấy nghỉ học vì bị ốm đột ngột."
     },
     {
       "term": "injury",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈɪndʒəri/",
       "ipaUs": "/ˈɪndʒəri/",
       "example": "She had a serious injury on her leg.",
-      "exampleTranslation": "Cô ấy có một vết thương nghiêm trọng ở chân."
+      "exampleVi": "Cô ấy có một vết thương nghiêm trọng ở chân."
     },
     {
       "term": "knee",
@@ -218,7 +218,7 @@
       "ipaUk": "/niː/",
       "ipaUs": "/niː/",
       "example": "He fell and hurt his knee.",
-      "exampleTranslation": "Anh ấy bị ngã và đau đầu gối."
+      "exampleVi": "Anh ấy bị ngã và đau đầu gối."
     },
     {
       "term": "medicine",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈmedsn/",
       "ipaUs": "/ˈmedɪsn/",
       "example": "Take this medicine three times a day.",
-      "exampleTranslation": "Uống thuốc này ba lần một ngày."
+      "exampleVi": "Uống thuốc này ba lần một ngày."
     },
     {
       "term": "neck",
@@ -236,7 +236,7 @@
       "ipaUk": "/nek/",
       "ipaUs": "/nek/",
       "example": "She wears a scarf around her neck.",
-      "exampleTranslation": "Cô ấy quàng khăn quanh cổ."
+      "exampleVi": "Cô ấy quàng khăn quanh cổ."
     },
     {
       "term": "pain",
@@ -245,7 +245,7 @@
       "ipaUk": "/peɪn/",
       "ipaUs": "/peɪn/",
       "example": "He felt a sharp pain in his leg.",
-      "exampleTranslation": "Anh ấy cảm thấy một cơn đau nhói ở chân."
+      "exampleVi": "Anh ấy cảm thấy một cơn đau nhói ở chân."
     },
     {
       "term": "patient",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈpeɪʃnt/",
       "ipaUs": "/ˈpeɪʃnt/",
       "example": "The patient is waiting for the doctor.",
-      "exampleTranslation": "Bệnh nhân đang đợi bác sĩ."
+      "exampleVi": "Bệnh nhân đang đợi bác sĩ."
     },
     {
       "term": "shoulder",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈʃəʊldə(r)/",
       "ipaUs": "/ˈʃoʊldər/",
       "example": "He carried the bag on his shoulder.",
-      "exampleTranslation": "Anh ấy vác cái túi trên vai."
+      "exampleVi": "Anh ấy vác cái túi trên vai."
     },
     {
       "term": "skin",
@@ -272,7 +272,7 @@
       "ipaUk": "/skɪn/",
       "ipaUs": "/skɪn/",
       "example": "She has very fair skin that burns easily in the sun.",
-      "exampleTranslation": "Cô ấy có làn da rất trắng, dễ bị cháy nắng."
+      "exampleVi": "Cô ấy có làn da rất trắng, dễ bị cháy nắng."
     },
     {
       "term": "smell",
@@ -281,7 +281,7 @@
       "ipaUk": "/smel/",
       "ipaUs": "/smel/",
       "example": "The smell of fresh bread is wonderful.",
-      "exampleTranslation": "Mùi bánh mì mới nướng thật tuyệt."
+      "exampleVi": "Mùi bánh mì mới nướng thật tuyệt."
     },
     {
       "term": "smoking",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈsməʊkɪŋ/",
       "ipaUs": "/ˈsmoʊkɪŋ/",
       "example": "Smoking is not allowed in this building.",
-      "exampleTranslation": "Hút thuốc không được phép trong toà nhà này."
+      "exampleVi": "Hút thuốc không được phép trong toà nhà này."
     },
     {
       "term": "stomach",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈstʌmək/",
       "ipaUs": "/ˈstʌmək/",
       "example": "My stomach hurts after eating too much.",
-      "exampleTranslation": "Dạ dày tôi đau sau khi ăn quá nhiều."
+      "exampleVi": "Dạ dày tôi đau sau khi ăn quá nhiều."
     },
     {
       "term": "virus",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈvaɪrəs/",
       "ipaUs": "/ˈvaɪrəs/",
       "example": "A virus can make you sick.",
-      "exampleTranslation": "Vi-rút có thể khiến bạn bị bệnh."
+      "exampleVi": "Vi-rút có thể khiến bạn bị bệnh."
     },
     {
       "term": "weak",
@@ -317,7 +317,7 @@
       "ipaUk": "/wiːk/",
       "ipaUs": "/wiːk/",
       "example": "He is too weak to lift the box.",
-      "exampleTranslation": "Anh ấy quá yếu để nhấc cái hộp lên."
+      "exampleVi": "Anh ấy quá yếu để nhấc cái hộp lên."
     },
     {
       "term": "regular exercise",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈreɡjələ(r) ˈeksəsaɪz/",
       "ipaUs": "/ˈreɡjələr ˈeksərsaɪz/",
       "example": "Her doctor prescribed regular exercise for her blood pressure.",
-      "exampleTranslation": "Bác sĩ kê cho cô ấy việc vận động thường xuyên để điều trị huyết áp."
+      "exampleVi": "Bác sĩ kê cho cô ấy việc vận động thường xuyên để điều trị huyết áp."
     }
   ]
 }

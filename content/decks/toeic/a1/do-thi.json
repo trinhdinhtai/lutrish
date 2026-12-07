@@ -11,7 +11,7 @@
       "ipaUk": "/ˈeəriə/",
       "ipaUs": "/ˈeriə/",
       "example": "The park is a popular area for families.",
-      "exampleTranslation": "Công viên là một khu vực phổ biến cho các gia đình."
+      "exampleVi": "Công viên là một khu vực phổ biến cho các gia đình."
     },
     {
       "term": "address",
@@ -20,7 +20,7 @@
       "ipaUk": "/əˈdres/",
       "ipaUs": "/əˈdres/",
       "example": "What is your email address?",
-      "exampleTranslation": "Địa chỉ email của bạn là gì?"
+      "exampleVi": "Địa chỉ email của bạn là gì?"
     },
     {
       "term": "build",
@@ -29,7 +29,7 @@
       "ipaUk": "/bɪld/",
       "ipaUs": "/bɪld/",
       "example": "They build a new house every year.",
-      "exampleTranslation": "Họ xây một ngôi nhà mới mỗi năm."
+      "exampleVi": "Họ xây một ngôi nhà mới mỗi năm."
     },
     {
       "term": "building",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈbɪldɪŋ/",
       "ipaUs": "/ˈbɪldɪŋ/",
       "example": "The building is very tall.",
-      "exampleTranslation": "Toà nhà rất cao."
+      "exampleVi": "Toà nhà rất cao."
     },
     {
       "term": "capital",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈkæpɪtl/",
       "ipaUs": "/ˈkæpɪtl/",
       "example": "Hanoi is the capital of Vietnam.",
-      "exampleTranslation": "Hà Nội là thủ đô của Việt Nam."
+      "exampleVi": "Hà Nội là thủ đô của Việt Nam."
     },
     {
       "term": "centre",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈsentə(r)/",
       "ipaUs": "/ˈsentər/",
       "example": "The town centre is very busy on Saturdays.",
-      "exampleTranslation": "Trung tâm thị trấn rất nhộn nhịp vào các ngày thứ Bảy."
+      "exampleVi": "Trung tâm thị trấn rất nhộn nhịp vào các ngày thứ Bảy."
     },
     {
       "term": "city",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈsɪti/",
       "ipaUs": "/ˈsɪti/",
       "example": "I live in a big city.",
-      "exampleTranslation": "Tôi sống ở một thành phố lớn."
+      "exampleVi": "Tôi sống ở một thành phố lớn."
     },
     {
       "term": "country",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈkʌntri/",
       "ipaUs": "/ˈkʌntri/",
       "example": "I love my country.",
-      "exampleTranslation": "Tôi yêu đất nước của tôi."
+      "exampleVi": "Tôi yêu đất nước của tôi."
     },
     {
       "term": "east",
@@ -83,7 +83,7 @@
       "ipaUk": "/iːst/",
       "ipaUs": "/iːst/",
       "example": "The sun rises in the east.",
-      "exampleTranslation": "Mặt trời mọc ở hướng đông."
+      "exampleVi": "Mặt trời mọc ở hướng đông."
     },
     {
       "term": "local",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈləʊkl/",
       "ipaUs": "/ˈloʊkl/",
       "example": "I buy vegetables at the local market.",
-      "exampleTranslation": "Tôi mua rau ở chợ địa phương."
+      "exampleVi": "Tôi mua rau ở chợ địa phương."
     },
     {
       "term": "north",
@@ -101,7 +101,7 @@
       "ipaUk": "/nɔːθ/",
       "ipaUs": "/nɔːrθ/",
       "example": "The wind is blowing from the north.",
-      "exampleTranslation": "Gió đang thổi từ phía bắc."
+      "exampleVi": "Gió đang thổi từ phía bắc."
     },
     {
       "term": "park",
@@ -110,7 +110,7 @@
       "ipaUk": "/pɑːk/",
       "ipaUs": "/pɑːrk/",
       "example": "We play in the park.",
-      "exampleTranslation": "Chúng tôi chơi trong công viên."
+      "exampleVi": "Chúng tôi chơi trong công viên."
     },
     {
       "term": "south",
@@ -119,7 +119,7 @@
       "ipaUk": "/saʊθ/",
       "ipaUs": "/saʊθ/",
       "example": "The wind is blowing from the south.",
-      "exampleTranslation": "Gió đang thổi từ hướng nam."
+      "exampleVi": "Gió đang thổi từ hướng nam."
     },
     {
       "term": "town",
@@ -128,7 +128,7 @@
       "ipaUk": "/taʊn/",
       "ipaUs": "/taʊn/",
       "example": "I live in a small town near the mountains.",
-      "exampleTranslation": "Tôi sống ở một thị trấn nhỏ gần núi."
+      "exampleVi": "Tôi sống ở một thị trấn nhỏ gần núi."
     },
     {
       "term": "village",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈvɪlɪdʒ/",
       "ipaUs": "/ˈvɪlɪdʒ/",
       "example": "My grandparents live in a small village.",
-      "exampleTranslation": "Ông bà tôi sống trong một ngôi làng nhỏ."
+      "exampleVi": "Ông bà tôi sống trong một ngôi làng nhỏ."
     },
     {
       "term": "world",
@@ -146,7 +146,7 @@
       "ipaUk": "/wɜːld/",
       "ipaUs": "/wɜːrld/",
       "example": "The world is full of interesting places.",
-      "exampleTranslation": "Thế giới đầy những nơi thú vị."
+      "exampleVi": "Thế giới đầy những nơi thú vị."
     }
   ]
 }

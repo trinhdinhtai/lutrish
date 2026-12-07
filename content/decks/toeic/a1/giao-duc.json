@@ -11,7 +11,7 @@
       "ipaUk": "/ˈprɒdʒekt/",
       "ipaUs": "/ˈprɑːdʒekt/",
       "example": "We are working on a school project about animals.",
-      "exampleTranslation": "Chúng tôi đang làm một dự án trường học về động vật."
+      "exampleVi": "Chúng tôi đang làm một dự án trường học về động vật."
     },
     {
       "term": "class",
@@ -20,7 +20,7 @@
       "ipaUk": "/klɑːs/",
       "ipaUs": "/klæs/",
       "example": "There are thirty students in our class.",
-      "exampleTranslation": "Lớp chúng tôi có ba mươi học sinh."
+      "exampleVi": "Lớp chúng tôi có ba mươi học sinh."
     },
     {
       "term": "classroom",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈklɑːsruːm/",
       "ipaUs": "/ˈklæsruːm/",
       "example": "The students are in the classroom.",
-      "exampleTranslation": "Các học sinh đang ở trong phòng học."
+      "exampleVi": "Các học sinh đang ở trong phòng học."
     },
     {
       "term": "college",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈkɒlɪdʒ/",
       "ipaUs": "/ˈkɑːlɪdʒ/",
       "example": "My sister is at college studying art.",
-      "exampleTranslation": "Chị tôi đang học mỹ thuật ở trường cao đẳng."
+      "exampleVi": "Chị tôi đang học mỹ thuật ở trường cao đẳng."
     },
     {
       "term": "course",
@@ -47,7 +47,7 @@
       "ipaUk": "/kɔːs/",
       "ipaUs": "/kɔːrs/",
       "example": "I'm taking a French course.",
-      "exampleTranslation": "Tôi đang tham gia một khoá học tiếng Pháp."
+      "exampleVi": "Tôi đang tham gia một khoá học tiếng Pháp."
     },
     {
       "term": "dictionary",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈdɪkʃənri/",
       "ipaUs": "/ˈdɪkʃəneri/",
       "example": "I use a dictionary to look up new words.",
-      "exampleTranslation": "Tôi dùng từ điển để tra từ mới."
+      "exampleVi": "Tôi dùng từ điển để tra từ mới."
     },
     {
       "term": "exam",
@@ -65,7 +65,7 @@
       "ipaUk": "/ɪɡˈzæm/",
       "ipaUs": "/ɪɡˈzæm/",
       "example": "I have an exam tomorrow.",
-      "exampleTranslation": "Tôi có một kỳ thi vào ngày mai."
+      "exampleVi": "Tôi có một kỳ thi vào ngày mai."
     },
     {
       "term": "geography",
@@ -74,7 +74,7 @@
       "ipaUk": "/dʒiˈɒɡrəfi/",
       "ipaUs": "/dʒiˈɑːɡrəfi/",
       "example": "We learn about mountains and rivers in geography.",
-      "exampleTranslation": "Chúng tôi học về núi và sông trong môn địa lý."
+      "exampleVi": "Chúng tôi học về núi và sông trong môn địa lý."
     },
     {
       "term": "history",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈhɪstri/",
       "ipaUs": "/ˈhɪstri/",
       "example": "I like learning about history.",
-      "exampleTranslation": "Tôi thích học về lịch sử."
+      "exampleVi": "Tôi thích học về lịch sử."
     },
     {
       "term": "homework",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈhəʊmwɜːk/",
       "ipaUs": "/ˈhoʊmwɜːrk/",
       "example": "I do my homework every evening.",
-      "exampleTranslation": "Tôi làm bài tập về nhà mỗi tối."
+      "exampleVi": "Tôi làm bài tập về nhà mỗi tối."
     },
     {
       "term": "learn",
@@ -101,7 +101,7 @@
       "ipaUk": "/lɜːn/",
       "ipaUs": "/lɜːrn/",
       "example": "I learn English every day.",
-      "exampleTranslation": "Tôi học tiếng Anh mỗi ngày."
+      "exampleVi": "Tôi học tiếng Anh mỗi ngày."
     },
     {
       "term": "lesson",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈlesn/",
       "ipaUs": "/ˈlesn/",
       "example": "We have an English lesson every Monday.",
-      "exampleTranslation": "Chúng tôi có một bài học tiếng Anh mỗi thứ Hai."
+      "exampleVi": "Chúng tôi có một bài học tiếng Anh mỗi thứ Hai."
     },
     {
       "term": "library",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈlaɪbrəri/",
       "ipaUs": "/ˈlaɪbreri/",
       "example": "I go to the library every Saturday.",
-      "exampleTranslation": "Tôi đến thư viện mỗi thứ Bảy."
+      "exampleVi": "Tôi đến thư viện mỗi thứ Bảy."
     },
     {
       "term": "pen",
@@ -128,7 +128,7 @@
       "ipaUk": "/pen/",
       "ipaUs": "/pen/",
       "example": "I need a pen to sign this document.",
-      "exampleTranslation": "Tôi cần một cây bút mực để ký tài liệu này."
+      "exampleVi": "Tôi cần một cây bút mực để ký tài liệu này."
     },
     {
       "term": "pencil",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈpensl/",
       "ipaUs": "/ˈpensl/",
       "example": "I need a pencil to write this note.",
-      "exampleTranslation": "Tôi cần một cây bút chì để viết ghi chú này."
+      "exampleVi": "Tôi cần một cây bút chì để viết ghi chú này."
     },
     {
       "term": "practice",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈpræktɪs/",
       "ipaUs": "/ˈpræktɪs/",
       "example": "Practice makes perfect.",
-      "exampleTranslation": "Luyện tập tạo nên sự hoàn hảo."
+      "exampleVi": "Luyện tập tạo nên sự hoàn hảo."
     },
     {
       "term": "practise",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈpræktɪs/",
       "ipaUs": "/ˈpræktɪs/",
       "example": "She practises the piano every day.",
-      "exampleTranslation": "Cô ấy luyện tập piano mỗi ngày."
+      "exampleVi": "Cô ấy luyện tập piano mỗi ngày."
     },
     {
       "term": "school",
@@ -164,7 +164,7 @@
       "ipaUk": "/skuːl/",
       "ipaUs": "/skuːl/",
       "example": "The children go to school every morning.",
-      "exampleTranslation": "Bọn trẻ đến trường mỗi sáng."
+      "exampleVi": "Bọn trẻ đến trường mỗi sáng."
     },
     {
       "term": "science",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈsaɪəns/",
       "ipaUs": "/ˈsaɪəns/",
       "example": "Biology is a science that studies living things.",
-      "exampleTranslation": "Sinh học là một môn khoa học nghiên cứu các sinh vật sống."
+      "exampleVi": "Sinh học là một môn khoa học nghiên cứu các sinh vật sống."
     },
     {
       "term": "spelling",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈspelɪŋ/",
       "ipaUs": "/ˈspelɪŋ/",
       "example": "My spelling is not very good.",
-      "exampleTranslation": "Chính tả của tôi không được tốt lắm."
+      "exampleVi": "Chính tả của tôi không được tốt lắm."
     },
     {
       "term": "student",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈstjuːdnt/",
       "ipaUs": "/ˈstuːdnt/",
       "example": "She is a student at the university.",
-      "exampleTranslation": "Cô ấy là sinh viên tại trường đại học."
+      "exampleVi": "Cô ấy là sinh viên tại trường đại học."
     },
     {
       "term": "study",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈstʌdi/",
       "ipaUs": "/ˈstʌdi/",
       "example": "I study English every day.",
-      "exampleTranslation": "Tôi học tiếng Anh mỗi ngày."
+      "exampleVi": "Tôi học tiếng Anh mỗi ngày."
     },
     {
       "term": "teach",
@@ -209,7 +209,7 @@
       "ipaUk": "/tiːtʃ/",
       "ipaUs": "/tiːtʃ/",
       "example": "She teaches maths at the school.",
-      "exampleTranslation": "Cô ấy dạy toán ở trường."
+      "exampleVi": "Cô ấy dạy toán ở trường."
     },
     {
       "term": "teacher",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈtiːtʃə(r)/",
       "ipaUs": "/ˈtiːtʃər/",
       "example": "My teacher is very kind.",
-      "exampleTranslation": "Giáo viên của tôi rất tốt bụng."
+      "exampleVi": "Giáo viên của tôi rất tốt bụng."
     },
     {
       "term": "test",
@@ -227,7 +227,7 @@
       "ipaUk": "/test/",
       "ipaUs": "/test/",
       "example": "I have a test tomorrow.",
-      "exampleTranslation": "Ngày mai tôi có một bài kiểm tra."
+      "exampleVi": "Ngày mai tôi có một bài kiểm tra."
     },
     {
       "term": "university",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˌjuːnɪˈvɜːsəti/",
       "ipaUs": "/ˌjuːnɪˈvɜːrsəti/",
       "example": "She is studying medicine at the university.",
-      "exampleTranslation": "Cô ấy đang học y khoa tại trường đại học."
+      "exampleVi": "Cô ấy đang học y khoa tại trường đại học."
     }
   ]
 }

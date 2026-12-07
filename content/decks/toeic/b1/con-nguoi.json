@@ -11,7 +11,7 @@
       "ipaUk": "/seks/",
       "ipaUs": "/seks/",
       "example": "The doctor asked about the patient's sex.",
-      "exampleTranslation": "Bác sĩ hỏi về giới tính của bệnh nhân."
+      "exampleVi": "Bác sĩ hỏi về giới tính của bệnh nhân."
     },
     {
       "term": "aged",
@@ -20,7 +20,7 @@
       "ipaUk": "/eɪdʒd/",
       "ipaUs": "/eɪdʒd/",
       "example": "The competition is open to children aged 10 to 15.",
-      "exampleTranslation": "Cuộc thi dành cho trẻ em từ 10 đến 15 tuổi."
+      "exampleVi": "Cuộc thi dành cho trẻ em từ 10 đến 15 tuổi."
     },
     {
       "term": "beauty",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈbjuːti/",
       "ipaUs": "/ˈbjuːti/",
       "example": "The beauty of the sunset took my breath away.",
-      "exampleTranslation": "Vẻ đẹp của hoàng hôn khiến tôi nghẹt thở."
+      "exampleVi": "Vẻ đẹp của hoàng hôn khiến tôi nghẹt thở."
     },
     {
       "term": "bride",
@@ -38,7 +38,7 @@
       "ipaUk": "/braɪd/",
       "ipaUs": "/braɪd/",
       "example": "The bride looked beautiful in her white dress.",
-      "exampleTranslation": "Cô dâu trông thật xinh đẹp trong chiếc váy trắng."
+      "exampleVi": "Cô dâu trông thật xinh đẹp trong chiếc váy trắng."
     },
     {
       "term": "childhood",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈtʃaɪldhʊd/",
       "ipaUs": "/ˈtʃaɪldhʊd/",
       "example": "She had a happy childhood in the countryside.",
-      "exampleTranslation": "Cô ấy đã có một tuổi thơ hạnh phúc ở vùng quê."
+      "exampleVi": "Cô ấy đã có một tuổi thơ hạnh phúc ở vùng quê."
     },
     {
       "term": "engaged",
@@ -56,7 +56,7 @@
       "ipaUk": "/ɪnˈɡeɪdʒd/",
       "ipaUs": "/ɪnˈɡeɪdʒd/",
       "example": "They got engaged last summer.",
-      "exampleTranslation": "Họ đã đính hôn vào mùa hè năm ngoái."
+      "exampleVi": "Họ đã đính hôn vào mùa hè năm ngoái."
     },
     {
       "term": "folk",
@@ -65,7 +65,7 @@
       "ipaUk": "/fəʊk/",
       "ipaUs": "/foʊk/",
       "example": "Folk often say that laughter is the best medicine.",
-      "exampleTranslation": "Người ta thường nói rằng tiếng cười là liều thuốc tốt nhất."
+      "exampleVi": "Người ta thường nói rằng tiếng cười là liều thuốc tốt nhất."
     },
     {
       "term": "friendship",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈfrendʃɪp/",
       "ipaUs": "/ˈfrendʃɪp/",
       "example": "Their friendship has lasted for many years.",
-      "exampleTranslation": "Tình bạn của họ đã kéo dài nhiều năm."
+      "exampleVi": "Tình bạn của họ đã kéo dài nhiều năm."
     },
     {
       "term": "gentleman",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈdʒentlmən/",
       "ipaUs": "/ˈdʒentlmən/",
       "example": "He held the door open like a true gentleman.",
-      "exampleTranslation": "Anh ấy giữ cửa mở như một quý ông thực thụ."
+      "exampleVi": "Anh ấy giữ cửa mở như một quý ông thực thụ."
     },
     {
       "term": "host",
@@ -92,7 +92,7 @@
       "ipaUk": "/həʊst/",
       "ipaUs": "/hoʊst/",
       "example": "The host welcomed everyone to the party.",
-      "exampleTranslation": "Chủ nhà chào đón mọi người đến bữa tiệc."
+      "exampleVi": "Chủ nhà chào đón mọi người đến bữa tiệc."
     },
     {
       "term": "kiss",
@@ -101,7 +101,7 @@
       "ipaUk": "/kɪs/",
       "ipaUs": "/kɪs/",
       "example": "She kissed her mother on the cheek.",
-      "exampleTranslation": "Cô ấy hôn lên má mẹ."
+      "exampleVi": "Cô ấy hôn lên má mẹ."
     },
     {
       "term": "native",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈneɪtɪv/",
       "ipaUs": "/ˈneɪtɪv/",
       "example": "English is her native language.",
-      "exampleTranslation": "Tiếng Anh là tiếng mẹ đẻ của cô ấy."
+      "exampleVi": "Tiếng Anh là tiếng mẹ đẻ của cô ấy."
     },
     {
       "term": "relation",
@@ -119,7 +119,7 @@
       "ipaUk": "/rɪˈleɪʃn/",
       "ipaUs": "/rɪˈleɪʃn/",
       "example": "There is a close relation between diet and health.",
-      "exampleTranslation": "Có một mối quan hệ chặt chẽ giữa chế độ ăn uống và sức khoẻ."
+      "exampleVi": "Có một mối quan hệ chặt chẽ giữa chế độ ăn uống và sức khoẻ."
     },
     {
       "term": "sexual",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈsekʃuəl/",
       "ipaUs": "/ˈsekʃuəl/",
       "example": "The book discusses sexual differences in communication.",
-      "exampleTranslation": "Cuốn sách thảo luận về sự khác biệt giới tính trong giao tiếp."
+      "exampleVi": "Cuốn sách thảo luận về sự khác biệt giới tính trong giao tiếp."
     },
     {
       "term": "stranger",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈstreɪndʒə(r)/",
       "ipaUs": "/ˈstreɪndʒər/",
       "example": "My mother told me not to talk to strangers.",
-      "exampleTranslation": "Mẹ tôi bảo tôi không được nói chuyện với người lạ."
+      "exampleVi": "Mẹ tôi bảo tôi không được nói chuyện với người lạ."
     },
     {
       "term": "talent",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈtælənt/",
       "ipaUs": "/ˈtælənt/",
       "example": "He has a talent for playing the piano.",
-      "exampleTranslation": "Anh ấy có tài năng chơi đàn piano."
+      "exampleVi": "Anh ấy có tài năng chơi đàn piano."
     },
     {
       "term": "talented",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈtæləntɪd/",
       "ipaUs": "/ˈtæləntɪd/",
       "example": "She is a talented artist.",
-      "exampleTranslation": "Cô ấy là một nghệ sĩ tài năng."
+      "exampleVi": "Cô ấy là một nghệ sĩ tài năng."
     },
     {
       "term": "ugly",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈʌɡli/",
       "ipaUs": "/ˈʌɡli/",
       "example": "That is an ugly building.",
-      "exampleTranslation": "Đó là một toà nhà xấu xí."
+      "exampleVi": "Đó là một toà nhà xấu xí."
     },
     {
       "term": "youth",
@@ -173,7 +173,7 @@
       "ipaUk": "/juːθ/",
       "ipaUs": "/juːθ/",
       "example": "He spent his youth travelling the world.",
-      "exampleTranslation": "Anh ấy đã dành tuổi trẻ của mình để đi du lịch khắp thế giới."
+      "exampleVi": "Anh ấy đã dành tuổi trẻ của mình để đi du lịch khắp thế giới."
     }
   ]
 }

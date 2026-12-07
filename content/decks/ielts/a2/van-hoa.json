@@ -11,7 +11,7 @@
       "ipaUk": "/rəʊl/",
       "ipaUs": "/roʊl/",
       "example": "She played the role of Juliet in the play.",
-      "exampleTranslation": "Cô ấy đã đóng vai Juliet trong vở kịch."
+      "exampleVi": "Cô ấy đã đóng vai Juliet trong vở kịch."
     },
     {
       "term": "tradition",
@@ -20,7 +20,7 @@
       "ipaUk": "/trəˈdɪʃn/",
       "ipaUs": "/trəˈdɪʃn/",
       "example": "It is a tradition in my family to eat together on Sundays.",
-      "exampleTranslation": "Đó là truyền thống trong gia đình tôi khi ăn cùng nhau vào Chủ nhật."
+      "exampleVi": "Đó là truyền thống trong gia đình tôi khi ăn cùng nhau vào Chủ nhật."
     },
     {
       "term": "author",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈɔːθə(r)/",
       "ipaUs": "/ˈɔːθər/",
       "example": "J.K. Rowling is the author of the Harry Potter series.",
-      "exampleTranslation": "J.K. Rowling là tác giả của bộ truyện Harry Potter."
+      "exampleVi": "J.K. Rowling là tác giả của bộ truyện Harry Potter."
     },
     {
       "term": "drama",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈdrɑːmə/",
       "ipaUs": "/ˈdrɑːmə/",
       "example": "We watched a drama at the theatre.",
-      "exampleTranslation": "Chúng tôi đã xem một vở kịch ở nhà hát."
+      "exampleVi": "Chúng tôi đã xem một vở kịch ở nhà hát."
     },
     {
       "term": "ancient",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈeɪnʃənt/",
       "ipaUs": "/ˈeɪnʃənt/",
       "example": "They visited an ancient temple in Greece.",
-      "exampleTranslation": "Họ đã thăm một ngôi đền cổ ở Hy Lạp."
+      "exampleVi": "Họ đã thăm một ngôi đền cổ ở Hy Lạp."
     },
     {
       "term": "architecture",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈɑːkɪtektʃə(r)/",
       "ipaUs": "/ˈɑːrkɪtektʃər/",
       "example": "She studies architecture at university.",
-      "exampleTranslation": "Cô ấy học kiến trúc ở trường đại học."
+      "exampleVi": "Cô ấy học kiến trúc ở trường đại học."
     },
     {
       "term": "award",
@@ -65,7 +65,7 @@
       "ipaUk": "/əˈwɔːd/",
       "ipaUs": "/əˈwɔːrd/",
       "example": "She received an award for her outstanding performance.",
-      "exampleTranslation": "Cô ấy đã nhận được một giải thưởng cho thành tích xuất sắc của mình."
+      "exampleVi": "Cô ấy đã nhận được một giải thưởng cho thành tích xuất sắc của mình."
     },
     {
       "term": "cartoon",
@@ -74,7 +74,7 @@
       "ipaUk": "/kɑːˈtuːn/",
       "ipaUs": "/kɑːrˈtuːn/",
       "example": "The cartoon made fun of the politicians.",
-      "exampleTranslation": "Bức tranh biếm hoạ chế giễu các chính trị gia."
+      "exampleVi": "Bức tranh biếm hoạ chế giễu các chính trị gia."
     },
     {
       "term": "celebrate",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈselɪbreɪt/",
       "ipaUs": "/ˈselɪbreɪt/",
       "example": "We celebrate Christmas every year.",
-      "exampleTranslation": "Chúng tôi ăn mừng Giáng sinh hàng năm."
+      "exampleVi": "Chúng tôi ăn mừng Giáng sinh hàng năm."
     },
     {
       "term": "celebrity",
@@ -92,7 +92,7 @@
       "ipaUk": "/səˈlebrəti/",
       "ipaUs": "/səˈlebrəti/",
       "example": "She became a celebrity after her first film.",
-      "exampleTranslation": "Cô ấy trở thành người nổi tiếng sau bộ phim đầu tiên."
+      "exampleVi": "Cô ấy trở thành người nổi tiếng sau bộ phim đầu tiên."
     },
     {
       "term": "character",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈkærəktə(r)/",
       "ipaUs": "/ˈkærəktər/",
       "example": "Harry Potter is a famous character.",
-      "exampleTranslation": "Harry Potter là một nhân vật nổi tiếng."
+      "exampleVi": "Harry Potter là một nhân vật nổi tiếng."
     },
     {
       "term": "church",
@@ -110,7 +110,7 @@
       "ipaUk": "/tʃɜːtʃ/",
       "ipaUs": "/tʃɜːrtʃ/",
       "example": "They go to church every Sunday.",
-      "exampleTranslation": "Họ đi nhà thờ mỗi Chủ nhật."
+      "exampleVi": "Họ đi nhà thờ mỗi Chủ nhật."
     },
     {
       "term": "classical",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈklæsɪkl/",
       "ipaUs": "/ˈklæsɪkl/",
       "example": "I enjoy listening to classical music.",
-      "exampleTranslation": "Tôi thích nghe nhạc cổ điển."
+      "exampleVi": "Tôi thích nghe nhạc cổ điển."
     },
     {
       "term": "comedy",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈkɒmədi/",
       "ipaUs": "/ˈkɑːmədi/",
       "example": "We watched a funny comedy at the theatre.",
-      "exampleTranslation": "Chúng tôi đã xem một vở hài kịch vui nhộn ở rạp."
+      "exampleVi": "Chúng tôi đã xem một vở hài kịch vui nhộn ở rạp."
     },
     {
       "term": "creative",
@@ -137,7 +137,7 @@
       "ipaUk": "/kriˈeɪtɪv/",
       "ipaUs": "/kriˈeɪtɪv/",
       "example": "She is a very creative person.",
-      "exampleTranslation": "Cô ấy là một người rất sáng tạo."
+      "exampleVi": "Cô ấy là một người rất sáng tạo."
     },
     {
       "term": "drawing",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈdrɔːɪŋ/",
       "ipaUs": "/ˈdrɔːɪŋ/",
       "example": "She showed me a drawing of her cat.",
-      "exampleTranslation": "Cô ấy cho tôi xem một bức vẽ con mèo của cô ấy."
+      "exampleVi": "Cô ấy cho tôi xem một bức vẽ con mèo của cô ấy."
     },
     {
       "term": "ending",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈendɪŋ/",
       "ipaUs": "/ˈendɪŋ/",
       "example": "The film has a happy ending.",
-      "exampleTranslation": "Bộ phim có một kết thúc có hậu."
+      "exampleVi": "Bộ phim có một kết thúc có hậu."
     },
     {
       "term": "fiction",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈfɪkʃn/",
       "ipaUs": "/ˈfɪkʃn/",
       "example": "She enjoys reading science fiction.",
-      "exampleTranslation": "Cô ấy thích đọc truyện khoa học viễn tưởng."
+      "exampleVi": "Cô ấy thích đọc truyện khoa học viễn tưởng."
     },
     {
       "term": "gallery",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈɡæləri/",
       "ipaUs": "/ˈɡæləri/",
       "example": "We visited an art gallery last weekend.",
-      "exampleTranslation": "Cuối tuần trước chúng tôi đã thăm một phòng trưng bày nghệ thuật."
+      "exampleVi": "Cuối tuần trước chúng tôi đã thăm một phòng trưng bày nghệ thuật."
     },
     {
       "term": "god",
@@ -182,7 +182,7 @@
       "ipaUk": "/ɡɒd/",
       "ipaUs": "/ɡɑːd/",
       "example": "Many people believe in God.",
-      "exampleTranslation": "Nhiều người tin vào Chúa."
+      "exampleVi": "Nhiều người tin vào Chúa."
     },
     {
       "term": "hero",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈhɪərəʊ/",
       "ipaUs": "/ˈhɪroʊ/",
       "example": "The firefighter was a hero.",
-      "exampleTranslation": "Người lính cứu hoả là một anh hùng."
+      "exampleVi": "Người lính cứu hoả là một anh hùng."
     },
     {
       "term": "instrument",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈɪnstrəmənt/",
       "ipaUs": "/ˈɪnstrəmənt/",
       "example": "She can play three instruments: piano, guitar, and violin.",
-      "exampleTranslation": "Cô ấy có thể chơi ba nhạc cụ: piano, guitar và violin."
+      "exampleVi": "Cô ấy có thể chơi ba nhạc cụ: piano, guitar và violin."
     },
     {
       "term": "jazz",
@@ -209,7 +209,7 @@
       "ipaUk": "/dʒæz/",
       "ipaUs": "/dʒæz/",
       "example": "They listened to jazz at the club last night.",
-      "exampleTranslation": "Họ đã nghe nhạc jazz ở câu lạc bộ tối qua."
+      "exampleVi": "Họ đã nghe nhạc jazz ở câu lạc bộ tối qua."
     },
     {
       "term": "manner",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈmænə(r)/",
       "ipaUs": "/ˈmænər/",
       "example": "It's bad manners to talk with your mouth full.",
-      "exampleTranslation": "Nói chuyện khi miệng đầy thức ăn là bất lịch sự."
+      "exampleVi": "Nói chuyện khi miệng đầy thức ăn là bất lịch sự."
     },
     {
       "term": "musical",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈmjuːzɪkl/",
       "ipaUs": "/ˈmjuːzɪkl/",
       "example": "She has a great musical talent.",
-      "exampleTranslation": "Cô ấy có tài năng âm nhạc tuyệt vời."
+      "exampleVi": "Cô ấy có tài năng âm nhạc tuyệt vời."
     },
     {
       "term": "musician",
@@ -236,7 +236,7 @@
       "ipaUk": "/mjuˈzɪʃn/",
       "ipaUs": "/mjuˈzɪʃn/",
       "example": "He is a talented musician who plays the piano.",
-      "exampleTranslation": "Anh ấy là một nhạc sĩ tài năng chơi đàn piano."
+      "exampleVi": "Anh ấy là một nhạc sĩ tài năng chơi đàn piano."
     },
     {
       "term": "novel",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈnɒvl/",
       "ipaUs": "/ˈnɑːvl/",
       "example": "She is reading a novel by a famous author.",
-      "exampleTranslation": "Cô ấy đang đọc một cuốn tiểu thuyết của một tác giả nổi tiếng."
+      "exampleVi": "Cô ấy đang đọc một cuốn tiểu thuyết của một tác giả nổi tiếng."
     },
     {
       "term": "palace",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈpæləs/",
       "ipaUs": "/ˈpæləs/",
       "example": "The king lives in a palace.",
-      "exampleTranslation": "Nhà vua sống trong một cung điện."
+      "exampleVi": "Nhà vua sống trong một cung điện."
     },
     {
       "term": "perform",
@@ -263,7 +263,7 @@
       "ipaUk": "/pəˈfɔːm/",
       "ipaUs": "/pərˈfɔːrm/",
       "example": "The band will perform their new song tonight.",
-      "exampleTranslation": "Ban nhạc sẽ biểu diễn bài hát mới của họ tối nay."
+      "exampleVi": "Ban nhạc sẽ biểu diễn bài hát mới của họ tối nay."
     },
     {
       "term": "pop",
@@ -272,7 +272,7 @@
       "ipaUk": "/pɒp/",
       "ipaUs": "/pɑːp/",
       "example": "She likes listening to pop music.",
-      "exampleTranslation": "Cô ấy thích nghe nhạc pop."
+      "exampleVi": "Cô ấy thích nghe nhạc pop."
     },
     {
       "term": "queen",
@@ -281,7 +281,7 @@
       "ipaUk": "/kwiːn/",
       "ipaUs": "/kwiːn/",
       "example": "The queen lives in a palace.",
-      "exampleTranslation": "Nữ hoàng sống trong một cung điện."
+      "exampleVi": "Nữ hoàng sống trong một cung điện."
     },
     {
       "term": "scene",
@@ -290,7 +290,7 @@
       "ipaUk": "/siːn/",
       "ipaUs": "/siːn/",
       "example": "The police arrived at the scene of the accident.",
-      "exampleTranslation": "Cảnh sát đã đến hiện trường vụ tai nạn."
+      "exampleVi": "Cảnh sát đã đến hiện trường vụ tai nạn."
     },
     {
       "term": "singing",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈsɪŋɪŋ/",
       "ipaUs": "/ˈsɪŋɪŋ/",
       "example": "Her singing is very beautiful.",
-      "exampleTranslation": "Việc hát của cô ấy rất hay."
+      "exampleVi": "Việc hát của cô ấy rất hay."
     },
     {
       "term": "traditional",
@@ -308,7 +308,7 @@
       "ipaUk": "/trəˈdɪʃənl/",
       "ipaUs": "/trəˈdɪʃənl/",
       "example": "We had a traditional meal for the holiday.",
-      "exampleTranslation": "Chúng tôi đã có một bữa ăn truyền thống cho ngày lễ."
+      "exampleVi": "Chúng tôi đã có một bữa ăn truyền thống cho ngày lễ."
     },
     {
       "term": "local traditions",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈləʊkl trəˈdɪʃnz/",
       "ipaUs": "/ˈloʊkl trəˈdɪʃənz/",
       "example": "The festival revives local traditions each spring.",
-      "exampleTranslation": "Lễ hội làm sống lại các truyền thống địa phương vào mỗi dịp xuân về."
+      "exampleVi": "Lễ hội làm sống lại các truyền thống địa phương vào mỗi dịp xuân về."
     }
   ]
 }

@@ -11,7 +11,7 @@
       "ipaUk": "/əˈpɑːtmənt/",
       "ipaUs": "/əˈpɑːrtmənt/",
       "example": "She lives in a small apartment near the city centre.",
-      "exampleTranslation": "Cô ấy sống trong một căn hộ nhỏ gần trung tâm thành phố."
+      "exampleVi": "Cô ấy sống trong một căn hộ nhỏ gần trung tâm thành phố."
     },
     {
       "term": "aunt",
@@ -20,7 +20,7 @@
       "ipaUk": "/ɑːnt/",
       "ipaUs": "/ænt/",
       "example": "My aunt is visiting us this weekend.",
-      "exampleTranslation": "Dì của tôi sẽ đến thăm chúng tôi vào cuối tuần này."
+      "exampleVi": "Dì của tôi sẽ đến thăm chúng tôi vào cuối tuần này."
     },
     {
       "term": "baby",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈbeɪbi/",
       "ipaUs": "/ˈbeɪbi/",
       "example": "The baby is sleeping peacefully.",
-      "exampleTranslation": "Em bé đang ngủ yên bình."
+      "exampleVi": "Em bé đang ngủ yên bình."
     },
     {
       "term": "bag",
@@ -38,7 +38,7 @@
       "ipaUk": "/bæɡ/",
       "ipaUs": "/bæɡ/",
       "example": "I put my books in a bag.",
-      "exampleTranslation": "Tôi để sách vào một cái túi."
+      "exampleVi": "Tôi để sách vào một cái túi."
     },
     {
       "term": "bath",
@@ -47,7 +47,7 @@
       "ipaUk": "/bɑːθ/",
       "ipaUs": "/bæθ/",
       "example": "The bath in our hotel room was huge.",
-      "exampleTranslation": "Bồn tắm trong phòng khách sạn của chúng tôi rất rộng."
+      "exampleVi": "Bồn tắm trong phòng khách sạn của chúng tôi rất rộng."
     },
     {
       "term": "bathroom",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈbɑːθruːm/",
       "ipaUs": "/ˈbæθruːm/",
       "example": "The bathroom is next to the bedroom.",
-      "exampleTranslation": "Phòng tắm ở cạnh phòng ngủ."
+      "exampleVi": "Phòng tắm ở cạnh phòng ngủ."
     },
     {
       "term": "bed",
@@ -65,7 +65,7 @@
       "ipaUk": "/bed/",
       "ipaUs": "/bed/",
       "example": "I go to bed at ten o'clock.",
-      "exampleTranslation": "Tôi đi ngủ lúc mười giờ."
+      "exampleVi": "Tôi đi ngủ lúc mười giờ."
     },
     {
       "term": "bedroom",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈbedruːm/",
       "ipaUs": "/ˈbedruːm/",
       "example": "My bedroom is very small.",
-      "exampleTranslation": "Phòng ngủ của tôi rất nhỏ."
+      "exampleVi": "Phòng ngủ của tôi rất nhỏ."
     },
     {
       "term": "boot",
@@ -83,7 +83,7 @@
       "ipaUk": "/buːt/",
       "ipaUs": "/buːt/",
       "example": "She wore boots in the snow.",
-      "exampleTranslation": "Cô ấy đi ủng trong tuyết."
+      "exampleVi": "Cô ấy đi ủng trong tuyết."
     },
     {
       "term": "bottle",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈbɒtl/",
       "ipaUs": "/ˈbɑːtl/",
       "example": "I need a bottle of water.",
-      "exampleTranslation": "Tôi cần một chai nước."
+      "exampleVi": "Tôi cần một chai nước."
     },
     {
       "term": "box",
@@ -101,7 +101,7 @@
       "ipaUk": "/bɒks/",
       "ipaUs": "/bɑːks/",
       "example": "I put the toys in a box.",
-      "exampleTranslation": "Tôi để đồ chơi vào một cái hộp."
+      "exampleVi": "Tôi để đồ chơi vào một cái hộp."
     },
     {
       "term": "boyfriend",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈbɔɪfrend/",
       "ipaUs": "/ˈbɔɪfrend/",
       "example": "Her boyfriend is very nice.",
-      "exampleTranslation": "Bạn trai của cô ấy rất tốt."
+      "exampleVi": "Bạn trai của cô ấy rất tốt."
     },
     {
       "term": "brother",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈbrʌðə(r)/",
       "ipaUs": "/ˈbrʌðər/",
       "example": "My brother is taller than me.",
-      "exampleTranslation": "Anh trai tôi cao hơn tôi."
+      "exampleVi": "Anh trai tôi cao hơn tôi."
     },
     {
       "term": "chair",
@@ -128,7 +128,7 @@
       "ipaUk": "/tʃeə(r)/",
       "ipaUs": "/tʃer/",
       "example": "Please sit on the chair.",
-      "exampleTranslation": "Xin hãy ngồi lên ghế."
+      "exampleVi": "Xin hãy ngồi lên ghế."
     },
     {
       "term": "child",
@@ -137,7 +137,7 @@
       "ipaUk": "/tʃaɪld/",
       "ipaUs": "/tʃaɪld/",
       "example": "The child is playing in the park.",
-      "exampleTranslation": "Đứa trẻ đang chơi trong công viên."
+      "exampleVi": "Đứa trẻ đang chơi trong công viên."
     },
     {
       "term": "clean",
@@ -146,7 +146,7 @@
       "ipaUk": "/kliːn/",
       "ipaUs": "/kliːn/",
       "example": "The kitchen is clean.",
-      "exampleTranslation": "Nhà bếp sạch sẽ."
+      "exampleVi": "Nhà bếp sạch sẽ."
     },
     {
       "term": "clock",
@@ -155,7 +155,7 @@
       "ipaUk": "/klɒk/",
       "ipaUs": "/klɑːk/",
       "example": "The clock on the wall shows three o'clock.",
-      "exampleTranslation": "Đồng hồ trên tường chỉ ba giờ."
+      "exampleVi": "Đồng hồ trên tường chỉ ba giờ."
     },
     {
       "term": "clothes",
@@ -164,7 +164,7 @@
       "ipaUk": "/kləʊðz/",
       "ipaUs": "/kloʊðz/",
       "example": "I need to buy new clothes for summer.",
-      "exampleTranslation": "Tôi cần mua quần áo mới cho mùa hè."
+      "exampleVi": "Tôi cần mua quần áo mới cho mùa hè."
     },
     {
       "term": "coat",
@@ -173,7 +173,7 @@
       "ipaUk": "/kəʊt/",
       "ipaUs": "/koʊt/",
       "example": "She put on her coat because it was cold outside.",
-      "exampleTranslation": "Cô ấy mặc áo khoác vì bên ngoài trời lạnh."
+      "exampleVi": "Cô ấy mặc áo khoác vì bên ngoài trời lạnh."
     },
     {
       "term": "cousin",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈkʌzn/",
       "ipaUs": "/ˈkʌzn/",
       "example": "My cousin is coming to visit us.",
-      "exampleTranslation": "Anh họ của tôi sắp đến thăm chúng tôi."
+      "exampleVi": "Anh họ của tôi sắp đến thăm chúng tôi."
     },
     {
       "term": "cup",
@@ -191,7 +191,7 @@
       "ipaUk": "/kʌp/",
       "ipaUs": "/kʌp/",
       "example": "She drinks tea from a small cup.",
-      "exampleTranslation": "Cô ấy uống trà từ một chiếc tách nhỏ."
+      "exampleVi": "Cô ấy uống trà từ một chiếc tách nhỏ."
     },
     {
       "term": "dad",
@@ -200,7 +200,7 @@
       "ipaUk": "/dæd/",
       "ipaUs": "/dæd/",
       "example": "My dad is a teacher.",
-      "exampleTranslation": "Bố tôi là giáo viên."
+      "exampleVi": "Bố tôi là giáo viên."
     },
     {
       "term": "daughter",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈdɔːtə(r)/",
       "ipaUs": "/ˈdɔːtər/",
       "example": "My daughter is five years old.",
-      "exampleTranslation": "Con gái tôi năm tuổi."
+      "exampleVi": "Con gái tôi năm tuổi."
     },
     {
       "term": "desk",
@@ -218,7 +218,7 @@
       "ipaUk": "/desk/",
       "ipaUs": "/desk/",
       "example": "She puts her books on the desk.",
-      "exampleTranslation": "Cô ấy đặt sách lên bàn làm việc."
+      "exampleVi": "Cô ấy đặt sách lên bàn làm việc."
     },
     {
       "term": "dirty",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈdɜːti/",
       "ipaUs": "/ˈdɜːrti/",
       "example": "My hands are dirty from gardening.",
-      "exampleTranslation": "Tay tôi bị bẩn vì làm vườn."
+      "exampleVi": "Tay tôi bị bẩn vì làm vườn."
     },
     {
       "term": "door",
@@ -236,7 +236,7 @@
       "ipaUk": "/dɔː(r)/",
       "ipaUs": "/dɔːr/",
       "example": "Please close the door.",
-      "exampleTranslation": "Làm ơn đóng cửa lại."
+      "exampleVi": "Làm ơn đóng cửa lại."
     },
     {
       "term": "downstairs",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˌdaʊnˈsteəz/",
       "ipaUs": "/ˌdaʊnˈsterz/",
       "example": "She went downstairs to answer the door.",
-      "exampleTranslation": "Cô ấy đi xuống tầng dưới để mở cửa."
+      "exampleVi": "Cô ấy đi xuống tầng dưới để mở cửa."
     },
     {
       "term": "dress",
@@ -254,7 +254,7 @@
       "ipaUk": "/dres/",
       "ipaUs": "/dres/",
       "example": "She wore a beautiful red dress to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy liền đỏ đẹp đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy liền đỏ đẹp đến bữa tiệc."
     },
     {
       "term": "family",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈfæməli/",
       "ipaUs": "/ˈfæməli/",
       "example": "My family lives in a small town.",
-      "exampleTranslation": "Gia đình tôi sống ở một thị trấn nhỏ."
+      "exampleVi": "Gia đình tôi sống ở một thị trấn nhỏ."
     },
     {
       "term": "father",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈfɑːðə(r)/",
       "ipaUs": "/ˈfɑːðər/",
       "example": "My father is tall.",
-      "exampleTranslation": "Bố tôi cao."
+      "exampleVi": "Bố tôi cao."
     },
     {
       "term": "flat",
@@ -281,7 +281,7 @@
       "ipaUk": "/flæt/",
       "ipaUs": "/flæt/",
       "example": "They live in a flat on the third floor.",
-      "exampleTranslation": "Họ sống trong một căn hộ ở tầng ba."
+      "exampleVi": "Họ sống trong một căn hộ ở tầng ba."
     },
     {
       "term": "floor",
@@ -290,7 +290,7 @@
       "ipaUk": "/flɔː(r)/",
       "ipaUs": "/flɔːr/",
       "example": "The cat is sleeping on the floor.",
-      "exampleTranslation": "Con mèo đang ngủ trên sàn nhà."
+      "exampleVi": "Con mèo đang ngủ trên sàn nhà."
     },
     {
       "term": "garden",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈɡɑːdn/",
       "ipaUs": "/ˈɡɑːrdn/",
       "example": "My grandmother loves working in her garden.",
-      "exampleTranslation": "Bà tôi thích làm việc trong khu vườn của bà."
+      "exampleVi": "Bà tôi thích làm việc trong khu vườn của bà."
     },
     {
       "term": "girlfriend",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈɡɜːlfrend/",
       "ipaUs": "/ˈɡɜːrlfrend/",
       "example": "She is my girlfriend.",
-      "exampleTranslation": "Cô ấy là bạn gái của tôi."
+      "exampleVi": "Cô ấy là bạn gái của tôi."
     },
     {
       "term": "glass",
@@ -317,7 +317,7 @@
       "ipaUk": "/ɡlɑːs/",
       "ipaUs": "/ɡlæs/",
       "example": "The window is made of glass.",
-      "exampleTranslation": "Cửa sổ được làm bằng thuỷ tinh."
+      "exampleVi": "Cửa sổ được làm bằng thuỷ tinh."
     },
     {
       "term": "grandfather",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈɡrænfɑːðə(r)/",
       "ipaUs": "/ˈɡrænfɑːðər/",
       "example": "My grandfather tells wonderful stories.",
-      "exampleTranslation": "Ông tôi kể những câu chuyện tuyệt vời."
+      "exampleVi": "Ông tôi kể những câu chuyện tuyệt vời."
     },
     {
       "term": "grandmother",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈɡrænmʌðə(r)/",
       "ipaUs": "/ˈɡrænmʌðər/",
       "example": "My grandmother bakes delicious biscuits.",
-      "exampleTranslation": "Bà tôi nướng bánh quy rất ngon."
+      "exampleVi": "Bà tôi nướng bánh quy rất ngon."
     },
     {
       "term": "grandparent",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈɡrænpeərənt/",
       "ipaUs": "/ˈɡrænperənt/",
       "example": "My grandparents live in the countryside.",
-      "exampleTranslation": "Ông bà tôi sống ở nông thôn."
+      "exampleVi": "Ông bà tôi sống ở nông thôn."
     },
     {
       "term": "hat",
@@ -353,7 +353,7 @@
       "ipaUk": "/hæt/",
       "ipaUs": "/hæt/",
       "example": "She wore a red hat to the party.",
-      "exampleTranslation": "Cô ấy đội một chiếc mũ đỏ đến bữa tiệc."
+      "exampleVi": "Cô ấy đội một chiếc mũ đỏ đến bữa tiệc."
     },
     {
       "term": "home",
@@ -362,7 +362,7 @@
       "ipaUk": "/həʊm/",
       "ipaUs": "/hoʊm/",
       "example": "My home is near the school.",
-      "exampleTranslation": "Nhà tôi ở gần trường học."
+      "exampleVi": "Nhà tôi ở gần trường học."
     },
     {
       "term": "house",
@@ -371,7 +371,7 @@
       "ipaUk": "/haʊs/",
       "ipaUs": "/haʊs/",
       "example": "They live in a big house.",
-      "exampleTranslation": "Họ sống trong một ngôi nhà lớn."
+      "exampleVi": "Họ sống trong một ngôi nhà lớn."
     },
     {
       "term": "husband",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˈhʌzbənd/",
       "ipaUs": "/ˈhʌzbənd/",
       "example": "My husband and I have been married for ten years.",
-      "exampleTranslation": "Chồng tôi và tôi đã kết hôn được mười năm."
+      "exampleVi": "Chồng tôi và tôi đã kết hôn được mười năm."
     },
     {
       "term": "jacket",
@@ -389,7 +389,7 @@
       "ipaUk": "/ˈdʒækɪt/",
       "ipaUs": "/ˈdʒækɪt/",
       "example": "He wore a warm jacket because it was cold outside.",
-      "exampleTranslation": "Anh ấy mặc một chiếc áo khoác ấm vì bên ngoài trời lạnh."
+      "exampleVi": "Anh ấy mặc một chiếc áo khoác ấm vì bên ngoài trời lạnh."
     },
     {
       "term": "jeans",
@@ -398,7 +398,7 @@
       "ipaUk": "/dʒiːnz/",
       "ipaUs": "/dʒiːnz/",
       "example": "She wore blue jeans and a T-shirt.",
-      "exampleTranslation": "Cô ấy mặc quần jeans xanh và áo phông."
+      "exampleVi": "Cô ấy mặc quần jeans xanh và áo phông."
     },
     {
       "term": "key",
@@ -407,7 +407,7 @@
       "ipaUk": "/kiː/",
       "ipaUs": "/kiː/",
       "example": "I use my key to open the door.",
-      "exampleTranslation": "Tôi dùng chìa khoá để mở cửa."
+      "exampleVi": "Tôi dùng chìa khoá để mở cửa."
     },
     {
       "term": "kitchen",
@@ -416,7 +416,7 @@
       "ipaUk": "/ˈkɪtʃɪn/",
       "ipaUs": "/ˈkɪtʃɪn/",
       "example": "She is cooking dinner in the kitchen.",
-      "exampleTranslation": "Cô ấy đang nấu bữa tối trong nhà bếp."
+      "exampleVi": "Cô ấy đang nấu bữa tối trong nhà bếp."
     },
     {
       "term": "married",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˈmærid/",
       "ipaUs": "/ˈmærid/",
       "example": "She is married to a doctor.",
-      "exampleTranslation": "Cô ấy đã kết hôn với một bác sĩ."
+      "exampleVi": "Cô ấy đã kết hôn với một bác sĩ."
     },
     {
       "term": "mother",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈmʌðə(r)/",
       "ipaUs": "/ˈmʌðər/",
       "example": "My mother cooks delicious food.",
-      "exampleTranslation": "Mẹ tôi nấu đồ ăn ngon."
+      "exampleVi": "Mẹ tôi nấu đồ ăn ngon."
     },
     {
       "term": "mum",
@@ -443,7 +443,7 @@
       "ipaUk": "/mʌm/",
       "ipaUs": "/mʌm/",
       "example": "My mum makes the best biscuits.",
-      "exampleTranslation": "Mẹ tôi làm bánh quy ngon nhất."
+      "exampleVi": "Mẹ tôi làm bánh quy ngon nhất."
     },
     {
       "term": "neighbour",
@@ -452,7 +452,7 @@
       "ipaUk": "/ˈneɪbə(r)/",
       "ipaUs": "/ˈneɪbər/",
       "example": "My neighbour is very friendly.",
-      "exampleTranslation": "Hàng xóm của tôi rất thân thiện."
+      "exampleVi": "Hàng xóm của tôi rất thân thiện."
     },
     {
       "term": "paper",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈpeɪpə(r)/",
       "ipaUs": "/ˈpeɪpər/",
       "example": "I need a piece of paper.",
-      "exampleTranslation": "Tôi cần một mảnh giấy."
+      "exampleVi": "Tôi cần một mảnh giấy."
     },
     {
       "term": "parent",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈpeərənt/",
       "ipaUs": "/ˈperənt/",
       "example": "My parents are at home.",
-      "exampleTranslation": "Cha mẹ tôi đang ở nhà."
+      "exampleVi": "Cha mẹ tôi đang ở nhà."
     },
     {
       "term": "room",
@@ -479,7 +479,7 @@
       "ipaUk": "/ruːm/",
       "ipaUs": "/ruːm/",
       "example": "My room is on the second floor.",
-      "exampleTranslation": "Phòng của tôi ở tầng hai."
+      "exampleVi": "Phòng của tôi ở tầng hai."
     },
     {
       "term": "routine",
@@ -488,7 +488,7 @@
       "ipaUk": "/ruːˈtiːn/",
       "ipaUs": "/ruːˈtiːn/",
       "example": "My morning routine includes exercise.",
-      "exampleTranslation": "Thói quen buổi sáng của tôi bao gồm tập thể dục."
+      "exampleVi": "Thói quen buổi sáng của tôi bao gồm tập thể dục."
     },
     {
       "term": "shirt",
@@ -497,7 +497,7 @@
       "ipaUk": "/ʃɜːt/",
       "ipaUs": "/ʃɜːrt/",
       "example": "He wore a white shirt to the interview.",
-      "exampleTranslation": "Anh ấy mặc một chiếc áo sơ mi trắng đến buổi phỏng vấn."
+      "exampleVi": "Anh ấy mặc một chiếc áo sơ mi trắng đến buổi phỏng vấn."
     },
     {
       "term": "shoe",
@@ -506,7 +506,7 @@
       "ipaUk": "/ʃuː/",
       "ipaUs": "/ʃuː/",
       "example": "I need to buy a new pair of shoes.",
-      "exampleTranslation": "Tôi cần mua một đôi giày mới."
+      "exampleVi": "Tôi cần mua một đôi giày mới."
     },
     {
       "term": "shop",
@@ -515,7 +515,7 @@
       "ipaUk": "/ʃɒp/",
       "ipaUs": "/ʃɑːp/",
       "example": "I went to the shop to buy some milk.",
-      "exampleTranslation": "Tôi đến cửa hàng để mua ít sữa."
+      "exampleVi": "Tôi đến cửa hàng để mua ít sữa."
     },
     {
       "term": "shopping",
@@ -524,7 +524,7 @@
       "ipaUk": "/ˈʃɒpɪŋ/",
       "ipaUs": "/ˈʃɑːpɪŋ/",
       "example": "I do my shopping at the supermarket every Saturday.",
-      "exampleTranslation": "Tôi đi mua sắm ở siêu thị mỗi thứ Bảy."
+      "exampleVi": "Tôi đi mua sắm ở siêu thị mỗi thứ Bảy."
     },
     {
       "term": "shower",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˈʃaʊə(r)/",
       "ipaUs": "/ˈʃaʊər/",
       "example": "I take a shower every morning.",
-      "exampleTranslation": "Tôi tắm vòi sen mỗi sáng."
+      "exampleVi": "Tôi tắm vòi sen mỗi sáng."
     },
     {
       "term": "sister",
@@ -542,7 +542,7 @@
       "ipaUk": "/ˈsɪstə(r)/",
       "ipaUs": "/ˈsɪstər/",
       "example": "My sister is younger than me.",
-      "exampleTranslation": "Em gái tôi nhỏ tuổi hơn tôi."
+      "exampleVi": "Em gái tôi nhỏ tuổi hơn tôi."
     },
     {
       "term": "skirt",
@@ -551,7 +551,7 @@
       "ipaUk": "/skɜːt/",
       "ipaUs": "/skɜːrt/",
       "example": "She wore a long skirt to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy dài đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy dài đến bữa tiệc."
     },
     {
       "term": "sleep",
@@ -560,7 +560,7 @@
       "ipaUk": "/sliːp/",
       "ipaUs": "/sliːp/",
       "example": "I sleep eight hours every night.",
-      "exampleTranslation": "Tôi ngủ tám tiếng mỗi đêm."
+      "exampleVi": "Tôi ngủ tám tiếng mỗi đêm."
     },
     {
       "term": "son",
@@ -569,7 +569,7 @@
       "ipaUk": "/sʌn/",
       "ipaUs": "/sʌn/",
       "example": "My son is five years old.",
-      "exampleTranslation": "Con trai tôi năm tuổi."
+      "exampleVi": "Con trai tôi năm tuổi."
     },
     {
       "term": "sweater",
@@ -578,7 +578,7 @@
       "ipaUk": "/ˈswetə(r)/",
       "ipaUs": "/ˈswetər/",
       "example": "She wore a warm sweater in winter.",
-      "exampleTranslation": "Cô ấy mặc một chiếc áo len ấm vào mùa đông."
+      "exampleVi": "Cô ấy mặc một chiếc áo len ấm vào mùa đông."
     },
     {
       "term": "t-shirt",
@@ -587,7 +587,7 @@
       "ipaUk": "/ˈtiː ʃɜːt/",
       "ipaUs": "/ˈtiː ʃɜːrt/",
       "example": "He bought a new T-shirt yesterday.",
-      "exampleTranslation": "Anh ấy đã mua một chiếc áo thun mới hôm qua."
+      "exampleVi": "Anh ấy đã mua một chiếc áo thun mới hôm qua."
     },
     {
       "term": "table",
@@ -596,7 +596,7 @@
       "ipaUk": "/ˈteɪbl/",
       "ipaUs": "/ˈteɪbl/",
       "example": "There is a book on the table.",
-      "exampleTranslation": "Có một quyển sách trên bàn."
+      "exampleVi": "Có một quyển sách trên bàn."
     },
     {
       "term": "toilet",
@@ -605,7 +605,7 @@
       "ipaUk": "/ˈtɔɪlət/",
       "ipaUs": "/ˈtɔɪlət/",
       "example": "Where is the toilet?",
-      "exampleTranslation": "Nhà vệ sinh ở đâu?"
+      "exampleVi": "Nhà vệ sinh ở đâu?"
     },
     {
       "term": "trousers",
@@ -614,7 +614,7 @@
       "ipaUk": "/ˈtraʊzəz/",
       "ipaUs": "/ˈtraʊzərz/",
       "example": "He wore a blue shirt and black trousers.",
-      "exampleTranslation": "Anh ấy mặc áo sơ mi xanh và quần dài đen."
+      "exampleVi": "Anh ấy mặc áo sơ mi xanh và quần dài đen."
     },
     {
       "term": "umbrella",
@@ -623,7 +623,7 @@
       "ipaUk": "/ʌmˈbrelə/",
       "ipaUs": "/ʌmˈbrelə/",
       "example": "Take an umbrella; it's raining.",
-      "exampleTranslation": "Mang ô đi, trời đang mưa."
+      "exampleVi": "Mang ô đi, trời đang mưa."
     },
     {
       "term": "uncle",
@@ -632,7 +632,7 @@
       "ipaUk": "/ˈʌŋkl/",
       "ipaUs": "/ˈʌŋkl/",
       "example": "My uncle lives in London.",
-      "exampleTranslation": "Chú tôi sống ở Luân Đôn."
+      "exampleVi": "Chú tôi sống ở Luân Đôn."
     },
     {
       "term": "upstairs",
@@ -641,7 +641,7 @@
       "ipaUk": "/ˌʌpˈsteəz/",
       "ipaUs": "/ˌʌpˈsterz/",
       "example": "The bedroom is upstairs.",
-      "exampleTranslation": "Phòng ngủ ở trên gác."
+      "exampleVi": "Phòng ngủ ở trên gác."
     },
     {
       "term": "wake",
@@ -650,7 +650,7 @@
       "ipaUk": "/weɪk/",
       "ipaUs": "/weɪk/",
       "example": "I usually wake at 7 a.m. every day.",
-      "exampleTranslation": "Tôi thường thức dậy lúc 7 giờ sáng mỗi ngày."
+      "exampleVi": "Tôi thường thức dậy lúc 7 giờ sáng mỗi ngày."
     },
     {
       "term": "wall",
@@ -659,7 +659,7 @@
       "ipaUk": "/wɔːl/",
       "ipaUs": "/wɔːl/",
       "example": "The wall around the city is very old.",
-      "exampleTranslation": "Bức tường quanh thành phố rất cũ."
+      "exampleVi": "Bức tường quanh thành phố rất cũ."
     },
     {
       "term": "wash",
@@ -668,7 +668,7 @@
       "ipaUk": "/wɒʃ/",
       "ipaUs": "/wɑːʃ/",
       "example": "I wash my hands before eating.",
-      "exampleTranslation": "Tôi rửa tay trước khi ăn."
+      "exampleVi": "Tôi rửa tay trước khi ăn."
     },
     {
       "term": "wear",
@@ -677,7 +677,7 @@
       "ipaUk": "/weə(r)/",
       "ipaUs": "/wer/",
       "example": "I wear a coat when it is cold.",
-      "exampleTranslation": "Tôi mặc áo khoác khi trời lạnh."
+      "exampleVi": "Tôi mặc áo khoác khi trời lạnh."
     },
     {
       "term": "wife",
@@ -686,7 +686,7 @@
       "ipaUk": "/waɪf/",
       "ipaUs": "/waɪf/",
       "example": "My wife and I have been married for ten years.",
-      "exampleTranslation": "Vợ tôi và tôi đã kết hôn được mười năm."
+      "exampleVi": "Vợ tôi và tôi đã kết hôn được mười năm."
     },
     {
       "term": "window",
@@ -695,7 +695,7 @@
       "ipaUk": "/ˈwɪndəʊ/",
       "ipaUs": "/ˈwɪndoʊ/",
       "example": "Please open the window; it's hot in here.",
-      "exampleTranslation": "Làm ơn mở cửa sổ; trong này nóng quá."
+      "exampleVi": "Làm ơn mở cửa sổ; trong này nóng quá."
     }
   ]
 }

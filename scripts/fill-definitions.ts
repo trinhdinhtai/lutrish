@@ -25,9 +25,12 @@ import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
 import {
   createCore,
+  deckFileWord,
   DEFINITION_BATCH_SIZE,
   sameWordKey,
+  wordFromDeckFile,
   writeDefinitionsInBatches,
+  type DeckFileWord,
   type Definition,
   type DefinitionRequest,
   type DefinitionRun,
@@ -37,7 +40,10 @@ import {
 import * as schema from "@/db/schema";
 import { createGeminiDefinitionWriter } from "@/server/gemini-definition-writer";
 
-/** A Curated Deck file as read, to write back in the same format. */
+/**
+ * A Curated Deck file as read, with its Words as LibraryWordInput, to write
+ * back in the same format.
+ */
 type DeckFile = {
   file: string;
   crlf: boolean;
@@ -53,13 +59,19 @@ function readDecks(): DeckFile[] {
     .map((name) => {
       const file = path.join(DECKS, name);
       const text = readFileSync(file, "utf8");
-      return { file, crlf: text.includes("\r\n"), content: JSON.parse(text) };
+      const content = JSON.parse(text) as { words: DeckFileWord[] };
+      return {
+        file,
+        crlf: text.includes("\r\n"),
+        content: { ...content, words: content.words.map(wordFromDeckFile) },
+      };
     });
 }
 
 /** Writes `deck` as the files are written: two-space JSON, ending in a newline. */
 function writeDeck({ file, crlf, content }: DeckFile) {
-  const text = `${JSON.stringify(content, null, 2)}\n`;
+  const deck = { ...content, words: content.words.map(deckFileWord) };
+  const text = `${JSON.stringify(deck, null, 2)}\n`;
   writeFileSync(file, crlf ? text.replaceAll("\n", "\r\n") : text);
 }
 

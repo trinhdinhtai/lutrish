@@ -11,7 +11,7 @@
       "ipaUk": "/ˈsentrəl/",
       "ipaUs": "/ˈsentrəl/",
       "example": "The hotel is in a central location near the station.",
-      "exampleTranslation": "Khách sạn nằm ở vị trí trung tâm gần nhà ga."
+      "exampleVi": "Khách sạn nằm ở vị trí trung tâm gần nhà ga."
     },
     {
       "term": "eastern",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈiːstən/",
       "ipaUs": "/ˈiːstərn/",
       "example": "They travelled to the eastern part of the country.",
-      "exampleTranslation": "Họ đã đi du lịch đến phần phía đông của đất nước."
+      "exampleVi": "Họ đã đi du lịch đến phần phía đông của đất nước."
     },
     {
       "term": "entrance",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈentrəns/",
       "ipaUs": "/ˈentrəns/",
       "example": "The entrance to the museum is on the left.",
-      "exampleTranslation": "Lối vào bảo tàng nằm ở bên trái."
+      "exampleVi": "Lối vào bảo tàng nằm ở bên trái."
     },
     {
       "term": "located",
@@ -38,7 +38,7 @@
       "ipaUk": "/ləʊˈkeɪtɪd/",
       "ipaUs": "/ˈloʊkeɪtɪd/",
       "example": "The hotel is located near the beach.",
-      "exampleTranslation": "Khách sạn nằm gần bãi biển."
+      "exampleVi": "Khách sạn nằm gần bãi biển."
     },
     {
       "term": "location",
@@ -47,7 +47,7 @@
       "ipaUk": "/ləʊˈkeɪʃn/",
       "ipaUs": "/loʊˈkeɪʃn/",
       "example": "The location of the meeting has changed.",
-      "exampleTranslation": "Địa điểm cuộc họp đã thay đổi."
+      "exampleVi": "Địa điểm cuộc họp đã thay đổi."
     },
     {
       "term": "northern",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈnɔːðən/",
       "ipaUs": "/ˈnɔːrðərn/",
       "example": "We visited the northern part of the country.",
-      "exampleTranslation": "Chúng tôi đã thăm phần phía bắc của đất nước."
+      "exampleVi": "Chúng tôi đã thăm phần phía bắc của đất nước."
     },
     {
       "term": "path",
@@ -65,7 +65,7 @@
       "ipaUk": "/pɑːθ/",
       "ipaUs": "/pæθ/",
       "example": "We walked along a narrow path.",
-      "exampleTranslation": "Chúng tôi đi dọc theo một con đường hẹp."
+      "exampleVi": "Chúng tôi đi dọc theo một con đường hẹp."
     },
     {
       "term": "remote",
@@ -74,7 +74,7 @@
       "ipaUk": "/rɪˈməʊt/",
       "ipaUs": "/rɪˈmoʊt/",
       "example": "They live in a remote village.",
-      "exampleTranslation": "Họ sống ở một ngôi làng xa xôi."
+      "exampleVi": "Họ sống ở một ngôi làng xa xôi."
     },
     {
       "term": "southern",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈsʌðən/",
       "ipaUs": "/ˈsʌðərn/",
       "example": "We visited a southern city in Italy.",
-      "exampleTranslation": "Chúng tôi đã thăm một thành phố phía nam ở Ý."
+      "exampleVi": "Chúng tôi đã thăm một thành phố phía nam ở Ý."
     },
     {
       "term": "western",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈwestən/",
       "ipaUs": "/ˈwestərn/",
       "example": "It will be sunny in western Scotland tomorrow.",
-      "exampleTranslation": "Ngày mai miền tây Scotland sẽ có nắng."
+      "exampleVi": "Ngày mai miền tây Scotland sẽ có nắng."
     },
     {
       "term": "public space",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈpʌblɪk speɪs/",
       "ipaUs": "/ˈpʌblɪk speɪs/",
       "example": "The redesign turned a car park into welcoming public space.",
-      "exampleTranslation": "Việc thiết kế lại đã biến một bãi đỗ xe thành không gian công cộng thân thiện."
+      "exampleVi": "Việc thiết kế lại đã biến một bãi đỗ xe thành không gian công cộng thân thiện."
     },
     {
       "term": "street lighting",
@@ -110,7 +110,7 @@
       "ipaUk": "/striːt ˈlaɪtɪŋ/",
       "ipaUs": "/striːt ˈlaɪtɪŋ/",
       "example": "Better street lighting made the alley feel safe again.",
-      "exampleTranslation": "Hệ thống chiếu sáng đường phố tốt hơn khiến con hẻm trở nên an toàn trở lại."
+      "exampleVi": "Hệ thống chiếu sáng đường phố tốt hơn khiến con hẻm trở nên an toàn trở lại."
     }
   ]
 }

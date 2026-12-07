@@ -11,7 +11,7 @@
       "ipaUk": "/ˈbenɪfɪt/",
       "ipaUs": "/ˈbenɪfɪt/",
       "example": "One benefit of exercise is better sleep.",
-      "exampleTranslation": "Một lợi ích của việc tập thể dục là ngủ ngon hơn."
+      "exampleVi": "Một lợi ích của việc tập thể dục là ngủ ngon hơn."
     },
     {
       "term": "region",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈriːdʒən/",
       "ipaUs": "/ˈriːdʒən/",
       "example": "They live in a mountainous region.",
-      "exampleTranslation": "Họ sống ở một vùng núi."
+      "exampleVi": "Họ sống ở một vùng núi."
     },
     {
       "term": "site",
@@ -29,7 +29,7 @@
       "ipaUk": "/saɪt/",
       "ipaUs": "/saɪt/",
       "example": "This is the site of the new school.",
-      "exampleTranslation": "Đây là địa điểm của trường học mới."
+      "exampleVi": "Đây là địa điểm của trường học mới."
     },
     {
       "term": "borrow",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈbɒrəʊ/",
       "ipaUs": "/ˈbɔːroʊ/",
       "example": "Can I borrow your pen?",
-      "exampleTranslation": "Tôi có thể mượn bút của bạn không?"
+      "exampleVi": "Tôi có thể mượn bút của bạn không?"
     },
     {
       "term": "crowded",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈkraʊdɪd/",
       "ipaUs": "/ˈkraʊdɪd/",
       "example": "The bus was so crowded that I couldn't find a seat.",
-      "exampleTranslation": "Xe buýt đông đúc đến nỗi tôi không tìm được chỗ ngồi."
+      "exampleVi": "Xe buýt đông đúc đến nỗi tôi không tìm được chỗ ngồi."
     },
     {
       "term": "lend",
@@ -56,7 +56,7 @@
       "ipaUk": "/lend/",
       "ipaUs": "/lend/",
       "example": "Can you lend me your pen, please?",
-      "exampleTranslation": "Bạn có thể cho tôi mượn bút của bạn được không?"
+      "exampleVi": "Bạn có thể cho tôi mượn bút của bạn được không?"
     },
     {
       "term": "owner",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈəʊnə(r)/",
       "ipaUs": "/ˈoʊnər/",
       "example": "The owner of the shop is very friendly.",
-      "exampleTranslation": "Chủ cửa hàng rất thân thiện."
+      "exampleVi": "Chủ cửa hàng rất thân thiện."
     },
     {
       "term": "penny",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈpeni/",
       "ipaUs": "/ˈpeni/",
       "example": "I found a penny on the street.",
-      "exampleTranslation": "Tôi tìm thấy một đồng xu trên phố."
+      "exampleVi": "Tôi tìm thấy một đồng xu trên phố."
     },
     {
       "term": "possession",
@@ -83,7 +83,7 @@
       "ipaUk": "/pəˈzeʃn/",
       "ipaUs": "/pəˈzeʃn/",
       "example": "The fire destroyed all their possessions.",
-      "exampleTranslation": "Trận hoả hoạn đã thiêu rụi toàn bộ tài sản của họ."
+      "exampleVi": "Trận hoả hoạn đã thiêu rụi toàn bộ tài sản của họ."
     },
     {
       "term": "tower",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈtaʊə(r)/",
       "ipaUs": "/ˈtaʊər/",
       "example": "The tower of the church is very old.",
-      "exampleTranslation": "Toà tháp của nhà thờ rất cổ."
+      "exampleVi": "Toà tháp của nhà thờ rất cổ."
     },
     {
       "term": "underground",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˌʌndəˈɡraʊnd/",
       "ipaUs": "/ˌʌndərˈɡraʊnd/",
       "example": "There is an underground car park near the station.",
-      "exampleTranslation": "Có một bãi đỗ xe ngầm gần nhà ga."
+      "exampleVi": "Có một bãi đỗ xe ngầm gần nhà ga."
     }
   ]
 }

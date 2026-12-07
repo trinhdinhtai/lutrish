@@ -11,7 +11,7 @@
       "ipaUk": "/ˈbɪtə(r)/",
       "ipaUs": "/ˈbɪtər/",
       "example": "The medicine tastes bitter.",
-      "exampleTranslation": "Thuốc có vị đắng."
+      "exampleVi": "Thuốc có vị đắng."
     },
     {
       "term": "chop",
@@ -20,7 +20,7 @@
       "ipaUk": "/tʃɒp/",
       "ipaUs": "/tʃɑːp/",
       "example": "She chopped the onions finely.",
-      "exampleTranslation": "Cô ấy băm nhỏ hành tây."
+      "exampleVi": "Cô ấy băm nhỏ hành tây."
     },
     {
       "term": "dairy",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈdeəri/",
       "ipaUs": "/ˈderi/",
       "example": "The store sells dairy products like milk and cheese.",
-      "exampleTranslation": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai."
+      "exampleVi": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai."
     },
     {
       "term": "flavour",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈfleɪvə(r)/",
       "ipaUs": "/ˈfleɪvər/",
       "example": "I love the flavour of chocolate ice cream.",
-      "exampleTranslation": "Tôi thích hương vị kem sô cô la."
+      "exampleVi": "Tôi thích hương vị kem sô cô la."
     },
     {
       "term": "grocery",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈɡrəʊsəri/",
       "ipaUs": "/ˈɡroʊsəri/",
       "example": "I need to buy groceries for the week.",
-      "exampleTranslation": "Tôi cần mua hàng tạp hoá cho tuần này."
+      "exampleVi": "Tôi cần mua hàng tạp hoá cho tuần này."
     },
     {
       "term": "herb",
@@ -56,7 +56,7 @@
       "ipaUk": "/hɜːb/",
       "ipaUs": "/ɜːrb/",
       "example": "Basil is a common herb used in cooking.",
-      "exampleTranslation": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn."
+      "exampleVi": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn."
     },
     {
       "term": "raw",
@@ -65,7 +65,7 @@
       "ipaUk": "/rɔː/",
       "ipaUs": "/rɔː/",
       "example": "Sushi is made with raw fish.",
-      "exampleTranslation": "Sushi được làm từ cá sống."
+      "exampleVi": "Sushi được làm từ cá sống."
     },
     {
       "term": "organic",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɔːˈɡænɪk/",
       "ipaUs": "/ɔːrˈɡænɪk/",
       "example": "I prefer organic vegetables.",
-      "exampleTranslation": "Tôi thích rau hữu cơ hơn."
+      "exampleVi": "Tôi thích rau hữu cơ hơn."
     },
     {
       "term": "protein",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈprəʊtiːn/",
       "ipaUs": "/ˈproʊtiːn/",
       "example": "Eggs are a good source of protein.",
-      "exampleTranslation": "Trứng là nguồn protein tốt."
+      "exampleVi": "Trứng là nguồn protein tốt."
     },
     {
       "term": "spice",
@@ -92,7 +92,7 @@
       "ipaUk": "/spaɪs/",
       "ipaUs": "/spaɪs/",
       "example": "She added some spice to the soup to give it more flavour.",
-      "exampleTranslation": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn."
+      "exampleVi": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn."
     },
     {
       "term": "swallow",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈswɒləʊ/",
       "ipaUs": "/ˈswɑːloʊ/",
       "example": "He swallowed the pill with a glass of water.",
-      "exampleTranslation": "Anh ấy nuốt viên thuốc với một cốc nước."
+      "exampleVi": "Anh ấy nuốt viên thuốc với một cốc nước."
     },
     {
       "term": "wheat",
@@ -110,7 +110,7 @@
       "ipaUk": "/wiːt/",
       "ipaUs": "/wiːt/",
       "example": "Farmers harvest wheat in the summer.",
-      "exampleTranslation": "Nông dân thu hoạch lúa mì vào mùa hè."
+      "exampleVi": "Nông dân thu hoạch lúa mì vào mùa hè."
     }
   ]
 }

@@ -11,7 +11,7 @@
       "ipaUk": "/ɪnˈvaɪrənmənt/",
       "ipaUs": "/ɪnˈvaɪrənmənt/",
       "example": "We should protect the environment from pollution.",
-      "exampleTranslation": "Chúng ta nên bảo vệ môi trường khỏi ô nhiễm."
+      "exampleVi": "Chúng ta nên bảo vệ môi trường khỏi ô nhiễm."
     },
     {
       "term": "energy",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈenədʒi/",
       "ipaUs": "/ˈenərdʒi/",
       "example": "I don't have much energy after work.",
-      "exampleTranslation": "Tôi không có nhiều năng lượng sau giờ làm."
+      "exampleVi": "Tôi không có nhiều năng lượng sau giờ làm."
     },
     {
       "term": "bear",
@@ -29,7 +29,7 @@
       "ipaUk": "/beə(r)/",
       "ipaUs": "/ber/",
       "example": "We saw a brown bear in the forest.",
-      "exampleTranslation": "Chúng tôi đã thấy một con gấu nâu trong rừng."
+      "exampleVi": "Chúng tôi đã thấy một con gấu nâu trong rừng."
     },
     {
       "term": "blow",
@@ -38,7 +38,7 @@
       "ipaUk": "/bləʊ/",
       "ipaUs": "/bloʊ/",
       "example": "She blew out the candles on her cake.",
-      "exampleTranslation": "Cô ấy thổi tắt nến trên bánh sinh nhật."
+      "exampleVi": "Cô ấy thổi tắt nến trên bánh sinh nhật."
     },
     {
       "term": "climate",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈklaɪmət/",
       "ipaUs": "/ˈklaɪmət/",
       "example": "The climate in this region is very hot and dry.",
-      "exampleTranslation": "Khí hậu ở vùng này rất nóng và khô."
+      "exampleVi": "Khí hậu ở vùng này rất nóng và khô."
     },
     {
       "term": "cloud",
@@ -56,7 +56,7 @@
       "ipaUk": "/klaʊd/",
       "ipaUs": "/klaʊd/",
       "example": "There are many white clouds in the sky.",
-      "exampleTranslation": "Có nhiều đám mây trắng trên bầu trời."
+      "exampleVi": "Có nhiều đám mây trắng trên bầu trời."
     },
     {
       "term": "coast",
@@ -65,7 +65,7 @@
       "ipaUk": "/kəʊst/",
       "ipaUs": "/koʊst/",
       "example": "We walked along the coast and watched the sunset.",
-      "exampleTranslation": "Chúng tôi đi dọc bờ biển và ngắm hoàng hôn."
+      "exampleVi": "Chúng tôi đi dọc bờ biển và ngắm hoàng hôn."
     },
     {
       "term": "continent",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈkɒntɪnənt/",
       "ipaUs": "/ˈkɑːntɪnənt/",
       "example": "Africa is a large continent.",
-      "exampleTranslation": "Châu Phi là một lục địa lớn."
+      "exampleVi": "Châu Phi là một lục địa lớn."
     },
     {
       "term": "desert",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈdezət/",
       "ipaUs": "/ˈdezərt/",
       "example": "The Sahara is the largest hot desert in the world.",
-      "exampleTranslation": "Sahara là sa mạc nóng lớn nhất thế giới."
+      "exampleVi": "Sahara là sa mạc nóng lớn nhất thế giới."
     },
     {
       "term": "disaster",
@@ -92,7 +92,7 @@
       "ipaUk": "/dɪˈzɑːstə(r)/",
       "ipaUs": "/dɪˈzæstər/",
       "example": "The flood was a terrible disaster.",
-      "exampleTranslation": "Trận lụt là một thảm hoạ khủng khiếp."
+      "exampleVi": "Trận lụt là một thảm hoạ khủng khiếp."
     },
     {
       "term": "dry",
@@ -101,7 +101,7 @@
       "ipaUk": "/draɪ/",
       "ipaUs": "/draɪ/",
       "example": "The towel is dry now.",
-      "exampleTranslation": "Cái khăn bây giờ đã khô."
+      "exampleVi": "Cái khăn bây giờ đã khô."
     },
     {
       "term": "earth",
@@ -110,7 +110,7 @@
       "ipaUk": "/ɜːθ/",
       "ipaUs": "/ɜːrθ/",
       "example": "The earth goes round the sun.",
-      "exampleTranslation": "Trái Đất quay quanh Mặt Trời."
+      "exampleVi": "Trái Đất quay quanh Mặt Trời."
     },
     {
       "term": "electricity",
@@ -119,7 +119,7 @@
       "ipaUk": "/ɪˌlekˈtrɪsəti/",
       "ipaUs": "/ɪˌlekˈtrɪsəti/",
       "example": "We use electricity to light our homes.",
-      "exampleTranslation": "Chúng tôi dùng điện để thắp sáng nhà."
+      "exampleVi": "Chúng tôi dùng điện để thắp sáng nhà."
     },
     {
       "term": "field",
@@ -128,7 +128,7 @@
       "ipaUk": "/fiːld/",
       "ipaUs": "/fiːld/",
       "example": "The children are playing in the field.",
-      "exampleTranslation": "Bọn trẻ đang chơi trên cánh đồng."
+      "exampleVi": "Bọn trẻ đang chơi trên cánh đồng."
     },
     {
       "term": "forest",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈfɒrɪst/",
       "ipaUs": "/ˈfɔːrɪst/",
       "example": "We walked through the forest and saw many birds.",
-      "exampleTranslation": "Chúng tôi đi bộ qua khu rừng và thấy nhiều chim."
+      "exampleVi": "Chúng tôi đi bộ qua khu rừng và thấy nhiều chim."
     },
     {
       "term": "frog",
@@ -146,7 +146,7 @@
       "ipaUk": "/frɒɡ/",
       "ipaUs": "/frɑːɡ/",
       "example": "We saw a green frog near the pond.",
-      "exampleTranslation": "Chúng tôi thấy một con ếch xanh gần ao."
+      "exampleVi": "Chúng tôi thấy một con ếch xanh gần ao."
     },
     {
       "term": "gas",
@@ -155,7 +155,7 @@
       "ipaUk": "/ɡæs/",
       "ipaUs": "/ɡæs/",
       "example": "Oxygen is a gas that we need to breathe.",
-      "exampleTranslation": "Oxy là chất khí mà chúng ta cần để thở."
+      "exampleVi": "Oxy là chất khí mà chúng ta cần để thở."
     },
     {
       "term": "grass",
@@ -164,7 +164,7 @@
       "ipaUk": "/ɡrɑːs/",
       "ipaUs": "/ɡræs/",
       "example": "The grass is green in the spring.",
-      "exampleTranslation": "Cỏ xanh vào mùa xuân."
+      "exampleVi": "Cỏ xanh vào mùa xuân."
     },
     {
       "term": "heat",
@@ -173,7 +173,7 @@
       "ipaUk": "/hiːt/",
       "ipaUs": "/hiːt/",
       "example": "The heat from the sun is very strong.",
-      "exampleTranslation": "Nhiệt từ mặt trời rất mạnh."
+      "exampleVi": "Nhiệt từ mặt trời rất mạnh."
     },
     {
       "term": "hill",
@@ -182,7 +182,7 @@
       "ipaUk": "/hɪl/",
       "ipaUs": "/hɪl/",
       "example": "The children love to roll down the hill.",
-      "exampleTranslation": "Bọn trẻ thích lăn xuống ngọn đồi."
+      "exampleVi": "Bọn trẻ thích lăn xuống ngọn đồi."
     },
     {
       "term": "insect",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈɪnsekt/",
       "ipaUs": "/ˈɪnsekt/",
       "example": "A bee is an insect.",
-      "exampleTranslation": "Ong là một loài côn trùng."
+      "exampleVi": "Ong là một loài côn trùng."
     },
     {
       "term": "lake",
@@ -200,7 +200,7 @@
       "ipaUk": "/leɪk/",
       "ipaUs": "/leɪk/",
       "example": "We went swimming in the lake.",
-      "exampleTranslation": "Chúng tôi đi bơi trong hồ."
+      "exampleVi": "Chúng tôi đi bơi trong hồ."
     },
     {
       "term": "monkey",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈmʌŋki/",
       "ipaUs": "/ˈmʌŋki/",
       "example": "The monkey climbed the tree quickly.",
-      "exampleTranslation": "Con khỉ trèo cây nhanh chóng."
+      "exampleVi": "Con khỉ trèo cây nhanh chóng."
     },
     {
       "term": "moon",
@@ -218,7 +218,7 @@
       "ipaUk": "/muːn/",
       "ipaUs": "/muːn/",
       "example": "The moon shines brightly at night.",
-      "exampleTranslation": "Mặt trăng toả sáng rực rỡ vào ban đêm."
+      "exampleVi": "Mặt trăng toả sáng rực rỡ vào ban đêm."
     },
     {
       "term": "nature",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈneɪtʃə(r)/",
       "ipaUs": "/ˈneɪtʃər/",
       "example": "I love walking in nature.",
-      "exampleTranslation": "Tôi thích đi dạo trong thiên nhiên."
+      "exampleVi": "Tôi thích đi dạo trong thiên nhiên."
     },
     {
       "term": "ocean",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈəʊʃn/",
       "ipaUs": "/ˈoʊʃn/",
       "example": "The Pacific Ocean is very large.",
-      "exampleTranslation": "Thái Bình Dương rất lớn."
+      "exampleVi": "Thái Bình Dương rất lớn."
     },
     {
       "term": "pet",
@@ -245,7 +245,7 @@
       "ipaUk": "/pet/",
       "ipaUs": "/pet/",
       "example": "My pet is a small dog.",
-      "exampleTranslation": "Thú cưng của tôi là một chú chó nhỏ."
+      "exampleVi": "Thú cưng của tôi là một chú chó nhỏ."
     },
     {
       "term": "planet",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈplænɪt/",
       "ipaUs": "/ˈplænɪt/",
       "example": "Earth is the third planet from the Sun.",
-      "exampleTranslation": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
+      "exampleVi": "Trái Đất là hành tinh thứ ba tính từ Mặt Trời."
     },
     {
       "term": "plastic",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈplæstɪk/",
       "ipaUs": "/ˈplæstɪk/",
       "example": "This bottle is made of plastic.",
-      "exampleTranslation": "Cái chai này được làm bằng nhựa."
+      "exampleVi": "Cái chai này được làm bằng nhựa."
     },
     {
       "term": "pollution",
@@ -272,7 +272,7 @@
       "ipaUk": "/pəˈluːʃn/",
       "ipaUs": "/pəˈluːʃn/",
       "example": "Air pollution is a serious problem in big cities.",
-      "exampleTranslation": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở các thành phố lớn."
+      "exampleVi": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở các thành phố lớn."
     },
     {
       "term": "recycle",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˌriːˈsaɪkl/",
       "ipaUs": "/ˌriːˈsaɪkl/",
       "example": "We should recycle plastic bottles to help the environment.",
-      "exampleTranslation": "Chúng ta nên tái chế chai nhựa để giúp bảo vệ môi trường."
+      "exampleVi": "Chúng ta nên tái chế chai nhựa để giúp bảo vệ môi trường."
     },
     {
       "term": "rock",
@@ -290,7 +290,7 @@
       "ipaUk": "/rɒk/",
       "ipaUs": "/rɑːk/",
       "example": "He threw a rock into the lake.",
-      "exampleTranslation": "Anh ấy ném một hòn đá xuống hồ."
+      "exampleVi": "Anh ấy ném một hòn đá xuống hồ."
     },
     {
       "term": "season",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈsiːzn/",
       "ipaUs": "/ˈsiːzn/",
       "example": "My favourite season is summer because I love the beach.",
-      "exampleTranslation": "Mùa yêu thích của tôi là mùa hè vì tôi thích bãi biển."
+      "exampleVi": "Mùa yêu thích của tôi là mùa hè vì tôi thích bãi biển."
     },
     {
       "term": "sky",
@@ -308,7 +308,7 @@
       "ipaUk": "/skaɪ/",
       "ipaUs": "/skaɪ/",
       "example": "The sky is clear and blue today.",
-      "exampleTranslation": "Bầu trời hôm nay trong xanh."
+      "exampleVi": "Bầu trời hôm nay trong xanh."
     },
     {
       "term": "smoke",
@@ -317,7 +317,7 @@
       "ipaUk": "/sməʊk/",
       "ipaUs": "/smoʊk/",
       "example": "Smoke came out of the chimney.",
-      "exampleTranslation": "Khói bốc ra từ ống khói."
+      "exampleVi": "Khói bốc ra từ ống khói."
     },
     {
       "term": "spider",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈspaɪdə(r)/",
       "ipaUs": "/ˈspaɪdər/",
       "example": "A spider is making a web in the corner.",
-      "exampleTranslation": "Một con nhện đang giăng mạng ở góc nhà."
+      "exampleVi": "Một con nhện đang giăng mạng ở góc nhà."
     },
     {
       "term": "stone",
@@ -335,7 +335,7 @@
       "ipaUk": "/stəʊn/",
       "ipaUs": "/stoʊn/",
       "example": "The house is built of stone.",
-      "exampleTranslation": "Ngôi nhà được xây bằng đá."
+      "exampleVi": "Ngôi nhà được xây bằng đá."
     },
     {
       "term": "storm",
@@ -344,7 +344,7 @@
       "ipaUk": "/stɔːm/",
       "ipaUs": "/stɔːrm/",
       "example": "The storm caused many trees to fall.",
-      "exampleTranslation": "Cơn bão đã làm nhiều cây đổ."
+      "exampleVi": "Cơn bão đã làm nhiều cây đổ."
     },
     {
       "term": "temperature",
@@ -353,7 +353,7 @@
       "ipaUk": "/ˈtemprətʃə(r)/",
       "ipaUs": "/ˈtemprətʃər/",
       "example": "The temperature is high today.",
-      "exampleTranslation": "Nhiệt độ hôm nay cao."
+      "exampleVi": "Nhiệt độ hôm nay cao."
     },
     {
       "term": "valley",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈvæli/",
       "ipaUs": "/ˈvæli/",
       "example": "The village is located in a beautiful valley.",
-      "exampleTranslation": "Ngôi làng nằm trong một thung lũng xinh đẹp."
+      "exampleVi": "Ngôi làng nằm trong một thung lũng xinh đẹp."
     },
     {
       "term": "wave",
@@ -371,7 +371,7 @@
       "ipaUk": "/weɪv/",
       "ipaUs": "/weɪv/",
       "example": "The waves crashed against the shore.",
-      "exampleTranslation": "Những con sóng đập vào bờ."
+      "exampleVi": "Những con sóng đập vào bờ."
     },
     {
       "term": "wet",
@@ -380,7 +380,7 @@
       "ipaUk": "/wet/",
       "ipaUs": "/wet/",
       "example": "The grass is wet after the rain.",
-      "exampleTranslation": "Cỏ ướt sau cơn mưa."
+      "exampleVi": "Cỏ ướt sau cơn mưa."
     },
     {
       "term": "wild",
@@ -389,7 +389,7 @@
       "ipaUk": "/waɪld/",
       "ipaUs": "/waɪld/",
       "example": "We saw many wild animals in the forest.",
-      "exampleTranslation": "Chúng tôi đã thấy nhiều động vật hoang dã trong rừng."
+      "exampleVi": "Chúng tôi đã thấy nhiều động vật hoang dã trong rừng."
     },
     {
       "term": "wind",
@@ -398,7 +398,7 @@
       "ipaUk": "/wɪnd/",
       "ipaUs": "/wɪnd/",
       "example": "The wind blew the leaves off the tree.",
-      "exampleTranslation": "Gió thổi lá rụng khỏi cây."
+      "exampleVi": "Gió thổi lá rụng khỏi cây."
     },
     {
       "term": "wood",
@@ -407,7 +407,7 @@
       "ipaUk": "/wʊd/",
       "ipaUs": "/wʊd/",
       "example": "The table is made of wood.",
-      "exampleTranslation": "Cái bàn được làm bằng gỗ."
+      "exampleVi": "Cái bàn được làm bằng gỗ."
     }
   ]
 }

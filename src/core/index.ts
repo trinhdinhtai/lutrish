@@ -80,7 +80,8 @@ export function createCore(deps: CoreDeps) {
 export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
-export type { ContentFile, LibraryWordInput } from "./curated-deck-file";
+export type { ContentFile, DeckFileWord, LibraryWordInput } from "./curated-deck-file";
+export { deckFileWord, wordFromDeckFile } from "./curated-deck-file";
 export {
   DEFINITION_FIELDS,
   DEFINITION_MAX_LENGTH,

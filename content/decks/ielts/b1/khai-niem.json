@@ -11,7 +11,7 @@
       "ipaUk": "/kənˈsɪst/",
       "ipaUs": "/kənˈsɪst/",
       "example": "The team consists of five members.",
-      "exampleTranslation": "Đội gồm có năm thành viên."
+      "exampleVi": "Đội gồm có năm thành viên."
     },
     {
       "term": "indicate",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈɪndɪkeɪt/",
       "ipaUs": "/ˈɪndɪkeɪt/",
       "example": "Recent studies indicate that exercise improves sleep.",
-      "exampleTranslation": "Các nghiên cứu gần đây cho thấy tập thể dục giúp ngủ ngon hơn."
+      "exampleVi": "Các nghiên cứu gần đây cho thấy tập thể dục giúp ngủ ngon hơn."
     },
     {
       "term": "issue",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈɪʃuː/",
       "ipaUs": "/ˈɪʃuː/",
       "example": "Climate change is an important issue.",
-      "exampleTranslation": "Biến đổi khí hậu là một vấn đề quan trọng."
+      "exampleVi": "Biến đổi khí hậu là một vấn đề quan trọng."
     },
     {
       "term": "category",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈkætəɡəri/",
       "ipaUs": "/ˈkætəɡɔːri/",
       "example": "This book falls into the fiction category.",
-      "exampleTranslation": "Cuốn sách này thuộc hạng mục tiểu thuyết."
+      "exampleVi": "Cuốn sách này thuộc hạng mục tiểu thuyết."
     },
     {
       "term": "conclude",
@@ -47,7 +47,7 @@
       "ipaUk": "/kənˈkluːd/",
       "ipaUs": "/kənˈkluːd/",
       "example": "From the evidence, we can conclude that he is innocent.",
-      "exampleTranslation": "Từ bằng chứng, chúng ta có thể kết luận rằng anh ấy vô tội."
+      "exampleVi": "Từ bằng chứng, chúng ta có thể kết luận rằng anh ấy vô tội."
     },
     {
       "term": "element",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈelɪmənt/",
       "ipaUs": "/ˈelɪmənt/",
       "example": "Honesty is an important element of friendship.",
-      "exampleTranslation": "Sự trung thực là một yếu tố quan trọng của tình bạn."
+      "exampleVi": "Sự trung thực là một yếu tố quan trọng của tình bạn."
     },
     {
       "term": "impact",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈɪmpækt/",
       "ipaUs": "/ˈɪmpækt/",
       "example": "Social media has a big impact on young people.",
-      "exampleTranslation": "Mạng xã hội có tác động lớn đến giới trẻ."
+      "exampleVi": "Mạng xã hội có tác động lớn đến giới trẻ."
     },
     {
       "term": "range",
@@ -74,7 +74,7 @@
       "ipaUk": "/reɪndʒ/",
       "ipaUs": "/reɪndʒ/",
       "example": "The store offers a wide range of products.",
-      "exampleTranslation": "Cửa hàng cung cấp nhiều loại sản phẩm."
+      "exampleVi": "Cửa hàng cung cấp nhiều loại sản phẩm."
     },
     {
       "term": "layer",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈleɪə(r)/",
       "ipaUs": "/ˈleɪər/",
       "example": "There is a layer of dust on the table.",
-      "exampleTranslation": "Có một lớp bụi trên bàn."
+      "exampleVi": "Có một lớp bụi trên bàn."
     },
     {
       "term": "shift",
@@ -92,7 +92,7 @@
       "ipaUk": "/ʃɪft/",
       "ipaUs": "/ʃɪft/",
       "example": "There has been a shift in public opinion.",
-      "exampleTranslation": "Đã có một sự thay đổi trong dư luận."
+      "exampleVi": "Đã có một sự thay đổi trong dư luận."
     },
     {
       "term": "technique",
@@ -101,7 +101,7 @@
       "ipaUk": "/tekˈniːk/",
       "ipaUs": "/tekˈniːk/",
       "example": "She learned a new painting technique in art class.",
-      "exampleTranslation": "Cô ấy đã học một kỹ thuật vẽ mới trong lớp mỹ thuật."
+      "exampleVi": "Cô ấy đã học một kỹ thuật vẽ mới trong lớp mỹ thuật."
     },
     {
       "term": "access",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈækses/",
       "ipaUs": "/ˈækses/",
       "example": "The only access to the building is through the front door.",
-      "exampleTranslation": "Lối vào duy nhất của toà nhà là qua cửa trước."
+      "exampleVi": "Lối vào duy nhất của toà nhà là qua cửa trước."
     },
     {
       "term": "contrast",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈkɒntrɑːst/",
       "ipaUs": "/ˈkɑːntræst/",
       "example": "The contrast between the two colours is striking.",
-      "exampleTranslation": "Sự tương phản giữa hai màu sắc thật nổi bật."
+      "exampleVi": "Sự tương phản giữa hai màu sắc thật nổi bật."
     },
     {
       "term": "aware",
@@ -128,7 +128,7 @@
       "ipaUk": "/əˈweə(r)/",
       "ipaUs": "/əˈwer/",
       "example": "Are you aware of the risks involved?",
-      "exampleTranslation": "Bạn có nhận thức được những rủi ro liên quan không?"
+      "exampleVi": "Bạn có nhận thức được những rủi ro liên quan không?"
     },
     {
       "term": "challenge",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈtʃælɪndʒ/",
       "ipaUs": "/ˈtʃælɪndʒ/",
       "example": "Learning a new language is a challenge.",
-      "exampleTranslation": "Học một ngôn ngữ mới là một thử thách."
+      "exampleVi": "Học một ngôn ngữ mới là một thử thách."
     },
     {
       "term": "version",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈvɜːʃn/",
       "ipaUs": "/ˈvɜːrʒn/",
       "example": "I prefer the original version of the song.",
-      "exampleTranslation": "Tôi thích phiên bản gốc của bài hát hơn."
+      "exampleVi": "Tôi thích phiên bản gốc của bài hát hơn."
     },
     {
       "term": "achievement",
@@ -155,7 +155,7 @@
       "ipaUk": "/əˈtʃiːvmənt/",
       "ipaUs": "/əˈtʃiːvmənt/",
       "example": "Winning the championship was a great achievement for the team.",
-      "exampleTranslation": "Chiến thắng chức vô địch là một thành tựu lớn đối với đội."
+      "exampleVi": "Chiến thắng chức vô địch là một thành tựu lớn đối với đội."
     },
     {
       "term": "addition",
@@ -164,7 +164,7 @@
       "ipaUk": "/əˈdɪʃn/",
       "ipaUs": "/əˈdɪʃn/",
       "example": "The addition of a new member improved the team.",
-      "exampleTranslation": "Sự bổ sung thành viên mới đã cải thiện đội nhóm."
+      "exampleVi": "Sự bổ sung thành viên mới đã cải thiện đội nhóm."
     },
     {
       "term": "aim",
@@ -173,7 +173,7 @@
       "ipaUk": "/eɪm/",
       "ipaUs": "/eɪm/",
       "example": "His aim is to become a doctor.",
-      "exampleTranslation": "Mục tiêu của anh ấy là trở thành bác sĩ."
+      "exampleVi": "Mục tiêu của anh ấy là trở thành bác sĩ."
     },
     {
       "term": "alarm",
@@ -182,7 +182,7 @@
       "ipaUk": "/əˈlɑːm/",
       "ipaUs": "/əˈlɑːrm/",
       "example": "The fire alarm rang loudly.",
-      "exampleTranslation": "Chuông báo cháy reo to."
+      "exampleVi": "Chuông báo cháy reo to."
     },
     {
       "term": "balance",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈbæləns/",
       "ipaUs": "/ˈbæləns/",
       "example": "It's important to have a good balance between work and life.",
-      "exampleTranslation": "Cân bằng tốt giữa công việc và cuộc sống là điều quan trọng."
+      "exampleVi": "Cân bằng tốt giữa công việc và cuộc sống là điều quan trọng."
     },
     {
       "term": "base",
@@ -200,7 +200,7 @@
       "ipaUk": "/beɪs/",
       "ipaUs": "/beɪs/",
       "example": "The base of the statue is made of marble.",
-      "exampleTranslation": "Đế của bức tượng được làm bằng đá cẩm thạch."
+      "exampleVi": "Đế của bức tượng được làm bằng đá cẩm thạch."
     },
     {
       "term": "basis",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈbeɪsɪs/",
       "ipaUs": "/ˈbeɪsɪs/",
       "example": "Trust is the basis of a good relationship.",
-      "exampleTranslation": "Niềm tin là cơ sở của một mối quan hệ tốt."
+      "exampleVi": "Niềm tin là cơ sở của một mối quan hệ tốt."
     },
     {
       "term": "bubble",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈbʌbl/",
       "ipaUs": "/ˈbʌbl/",
       "example": "The child blew a big bubble with soap.",
-      "exampleTranslation": "Đứa trẻ thổi một quả bong bóng lớn bằng xà phòng."
+      "exampleVi": "Đứa trẻ thổi một quả bong bóng lớn bằng xà phòng."
     },
     {
       "term": "chain",
@@ -227,7 +227,7 @@
       "ipaUk": "/tʃeɪn/",
       "ipaUs": "/tʃeɪn/",
       "example": "The dog was tied to a tree with a chain.",
-      "exampleTranslation": "Con chó bị xích vào một cái cây."
+      "exampleVi": "Con chó bị xích vào một cái cây."
     },
     {
       "term": "comparison",
@@ -236,7 +236,7 @@
       "ipaUk": "/kəmˈpærɪsn/",
       "ipaUs": "/kəmˈpærɪsn/",
       "example": "The comparison between the two cities shows many differences.",
-      "exampleTranslation": "Sự so sánh giữa hai thành phố cho thấy nhiều điểm khác biệt."
+      "exampleVi": "Sự so sánh giữa hai thành phố cho thấy nhiều điểm khác biệt."
     },
     {
       "term": "conclusion",
@@ -245,7 +245,7 @@
       "ipaUk": "/kənˈkluːʒn/",
       "ipaUs": "/kənˈkluːʒn/",
       "example": "What is your conclusion after reading the report?",
-      "exampleTranslation": "Kết luận của bạn sau khi đọc báo cáo là gì?"
+      "exampleVi": "Kết luận của bạn sau khi đọc báo cáo là gì?"
     },
     {
       "term": "consequence",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈkɒnsɪkwəns/",
       "ipaUs": "/ˈkɑːnsɪkwens/",
       "example": "He broke the law and now must face the consequences.",
-      "exampleTranslation": "Anh ta đã phạm luật và giờ phải đối mặt với hậu quả."
+      "exampleVi": "Anh ta đã phạm luật và giờ phải đối mặt với hậu quả."
     },
     {
       "term": "damage",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈdæmɪdʒ/",
       "ipaUs": "/ˈdæmɪdʒ/",
       "example": "The storm caused a lot of damage.",
-      "exampleTranslation": "Cơn bão đã gây ra nhiều thiệt hại."
+      "exampleVi": "Cơn bão đã gây ra nhiều thiệt hại."
     },
     {
       "term": "development",
@@ -272,7 +272,7 @@
       "ipaUk": "/dɪˈveləpmənt/",
       "ipaUs": "/dɪˈveləpmənt/",
       "example": "The development of new technology is very fast.",
-      "exampleTranslation": "Sự phát triển của công nghệ mới rất nhanh."
+      "exampleVi": "Sự phát triển của công nghệ mới rất nhanh."
     },
     {
       "term": "difficulty",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈdɪfɪkəlti/",
       "ipaUs": "/ˈdɪfɪkəlti/",
       "example": "He had difficulty understanding the instructions.",
-      "exampleTranslation": "Anh ấy gặp khó khăn trong việc hiểu các hướng dẫn."
+      "exampleVi": "Anh ấy gặp khó khăn trong việc hiểu các hướng dẫn."
     },
     {
       "term": "due",
@@ -290,7 +290,7 @@
       "ipaUk": "/djuː/",
       "ipaUs": "/duː/",
       "example": "The accident was due to bad weather.",
-      "exampleTranslation": "Tai nạn là do thời tiết xấu."
+      "exampleVi": "Tai nạn là do thời tiết xấu."
     },
     {
       "term": "imaginary",
@@ -299,7 +299,7 @@
       "ipaUk": "/ɪˈmædʒɪnəri/",
       "ipaUs": "/ɪˈmædʒɪneri/",
       "example": "The child had an imaginary friend.",
-      "exampleTranslation": "Đứa trẻ có một người bạn tưởng tượng."
+      "exampleVi": "Đứa trẻ có một người bạn tưởng tượng."
     },
     {
       "term": "improvement",
@@ -308,7 +308,7 @@
       "ipaUk": "/ɪmˈpruːvmənt/",
       "ipaUs": "/ɪmˈpruːvmənt/",
       "example": "There has been a great improvement in his health.",
-      "exampleTranslation": "Sức khoẻ của anh ấy đã có sự cải thiện lớn."
+      "exampleVi": "Sức khoẻ của anh ấy đã có sự cải thiện lớn."
     },
     {
       "term": "influence",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈɪnfluəns/",
       "ipaUs": "/ˈɪnfluəns/",
       "example": "Her parents had a big influence on her career choice.",
-      "exampleTranslation": "Bố mẹ cô ấy có ảnh hưởng lớn đến lựa chọn nghề nghiệp của cô."
+      "exampleVi": "Bố mẹ cô ấy có ảnh hưởng lớn đến lựa chọn nghề nghiệp của cô."
     },
     {
       "term": "lack",
@@ -326,7 +326,7 @@
       "ipaUk": "/læk/",
       "ipaUs": "/læk/",
       "example": "There is a lack of water in this area.",
-      "exampleTranslation": "Có sự thiếu nước ở khu vực này."
+      "exampleVi": "Có sự thiếu nước ở khu vực này."
     },
     {
       "term": "limit",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈlɪmɪt/",
       "ipaUs": "/ˈlɪmɪt/",
       "example": "There is a limit to how much I can carry.",
-      "exampleTranslation": "Có giới hạn về số lượng tôi có thể mang."
+      "exampleVi": "Có giới hạn về số lượng tôi có thể mang."
     },
     {
       "term": "liquid",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈlɪkwɪd/",
       "ipaUs": "/ˈlɪkwɪd/",
       "example": "Water is a liquid.",
-      "exampleTranslation": "Nước là một chất lỏng."
+      "exampleVi": "Nước là một chất lỏng."
     },
     {
       "term": "loss",
@@ -353,7 +353,7 @@
       "ipaUk": "/lɒs/",
       "ipaUs": "/lɔːs/",
       "example": "The company reported a loss of revenue this quarter.",
-      "exampleTranslation": "Công ty đã báo cáo sự sụt giảm doanh thu trong quý này."
+      "exampleVi": "Công ty đã báo cáo sự sụt giảm doanh thu trong quý này."
     },
     {
       "term": "mixture",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈmɪkstʃə(r)/",
       "ipaUs": "/ˈmɪkstʃər/",
       "example": "The cake recipe requires a mixture of flour, eggs, and milk.",
-      "exampleTranslation": "Công thức làm bánh yêu cầu một hỗn hợp gồm bột mì, trứng và sữa."
+      "exampleVi": "Công thức làm bánh yêu cầu một hỗn hợp gồm bột mì, trứng và sữa."
     },
     {
       "term": "mystery",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈmɪstri/",
       "ipaUs": "/ˈmɪstəri/",
       "example": "The disappearance of the ship remains a mystery.",
-      "exampleTranslation": "Sự biến mất của con tàu vẫn là một bí ẩn."
+      "exampleVi": "Sự biến mất của con tàu vẫn là một bí ẩn."
     },
     {
       "term": "ought",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˈɔːt/",
       "ipaUs": "/ˈɔːt/",
       "example": "You ought to apologise for your mistake.",
-      "exampleTranslation": "Bạn nên xin lỗi vì lỗi của mình."
+      "exampleVi": "Bạn nên xin lỗi vì lỗi của mình."
     },
     {
       "term": "pressure",
@@ -389,7 +389,7 @@
       "ipaUk": "/ˈpreʃə(r)/",
       "ipaUs": "/ˈpreʃər/",
       "example": "She was under pressure to accept the job.",
-      "exampleTranslation": "Cô ấy bị áp lực phải nhận công việc đó."
+      "exampleVi": "Cô ấy bị áp lực phải nhận công việc đó."
     },
     {
       "term": "reality",
@@ -398,7 +398,7 @@
       "ipaUk": "/riˈæləti/",
       "ipaUs": "/riˈæləti/",
       "example": "He lost touch with reality.",
-      "exampleTranslation": "Anh ấy mất liên lạc với thực tế."
+      "exampleVi": "Anh ấy mất liên lạc với thực tế."
     },
     {
       "term": "recommendation",
@@ -407,7 +407,7 @@
       "ipaUk": "/ˌrekəmenˈdeɪʃn/",
       "ipaUs": "/ˌrekəmenˈdeɪʃn/",
       "example": "She gave me a recommendation for a good book.",
-      "exampleTranslation": "Cô ấy đã cho tôi một lời giới thiệu về một cuốn sách hay."
+      "exampleVi": "Cô ấy đã cho tôi một lời giới thiệu về một cuốn sách hay."
     },
     {
       "term": "rope",
@@ -416,7 +416,7 @@
       "ipaUk": "/rəʊp/",
       "ipaUs": "/roʊp/",
       "example": "They tied the boat with a rope.",
-      "exampleTranslation": "Họ buộc thuyền bằng một sợi dây thừng."
+      "exampleVi": "Họ buộc thuyền bằng một sợi dây thừng."
     },
     {
       "term": "safety",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˈseɪfti/",
       "ipaUs": "/ˈseɪfti/",
       "example": "The company puts a strong emphasis on workplace safety.",
-      "exampleTranslation": "Công ty đặt trọng tâm mạnh mẽ vào sự an toàn tại nơi làm việc."
+      "exampleVi": "Công ty đặt trọng tâm mạnh mẽ vào sự an toàn tại nơi làm việc."
     },
     {
       "term": "standard",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈstændəd/",
       "ipaUs": "/ˈstændərd/",
       "example": "The hotel has high standards of service.",
-      "exampleTranslation": "Khách sạn có tiêu chuẩn dịch vụ cao."
+      "exampleVi": "Khách sạn có tiêu chuẩn dịch vụ cao."
     },
     {
       "term": "string",
@@ -443,7 +443,7 @@
       "ipaUk": "/strɪŋ/",
       "ipaUs": "/strɪŋ/",
       "example": "She tied the package with a piece of string.",
-      "exampleTranslation": "Cô ấy buộc gói hàng bằng một đoạn dây."
+      "exampleVi": "Cô ấy buộc gói hàng bằng một đoạn dây."
     },
     {
       "term": "stuff",
@@ -452,7 +452,7 @@
       "ipaUk": "/stʌf/",
       "ipaUs": "/stʌf/",
       "example": "I put all my stuff in the bag.",
-      "exampleTranslation": "Tôi để tất cả đồ đạc của mình vào túi."
+      "exampleVi": "Tôi để tất cả đồ đạc của mình vào túi."
     },
     {
       "term": "surface",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈsɜːfɪs/",
       "ipaUs": "/ˈsɜːrfɪs/",
       "example": "The surface of the table is smooth.",
-      "exampleTranslation": "Bề mặt của cái bàn thì nhẵn."
+      "exampleVi": "Bề mặt của cái bàn thì nhẵn."
     },
     {
       "term": "therefore",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈðeəfɔː(r)/",
       "ipaUs": "/ˈðerfɔːr/",
       "example": "It was raining; therefore, we stayed home.",
-      "exampleTranslation": "Trời đang mưa, vì vậy chúng tôi ở nhà."
+      "exampleVi": "Trời đang mưa, vì vậy chúng tôi ở nhà."
     },
     {
       "term": "truth",
@@ -479,7 +479,7 @@
       "ipaUk": "/truːθ/",
       "ipaUs": "/truːθ/",
       "example": "He always tells the truth.",
-      "exampleTranslation": "Anh ấy luôn nói sự thật."
+      "exampleVi": "Anh ấy luôn nói sự thật."
     },
     {
       "term": "tube",
@@ -488,7 +488,7 @@
       "ipaUk": "/tjuːb/",
       "ipaUs": "/tuːb/",
       "example": "The liquid flows through a thin plastic tube.",
-      "exampleTranslation": "Chất lỏng chảy qua một ống nhựa nhỏ."
+      "exampleVi": "Chất lỏng chảy qua một ống nhựa nhỏ."
     },
     {
       "term": "worldwide",
@@ -497,7 +497,7 @@
       "ipaUk": "/ˌwɜːldˈwaɪd/",
       "ipaUs": "/ˌwɜːrldˈwaɪd/",
       "example": "The company has a worldwide reputation for quality.",
-      "exampleTranslation": "Công ty có danh tiếng toàn cầu về chất lượng."
+      "exampleVi": "Công ty có danh tiếng toàn cầu về chất lượng."
     }
   ]
 }

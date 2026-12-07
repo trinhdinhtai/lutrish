@@ -11,7 +11,7 @@
       "ipaUk": "/kriˈeɪt/",
       "ipaUs": "/kriˈeɪt/",
       "example": "She creates beautiful paintings.",
-      "exampleTranslation": "Cô ấy tạo ra những bức tranh đẹp."
+      "exampleVi": "Cô ấy tạo ra những bức tranh đẹp."
     },
     {
       "term": "action",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈækʃn/",
       "ipaUs": "/ˈækʃn/",
       "example": "We need to take action to solve this problem.",
-      "exampleTranslation": "Chúng ta cần hành động để giải quyết vấn đề này."
+      "exampleVi": "Chúng ta cần hành động để giải quyết vấn đề này."
     },
     {
       "term": "activity",
@@ -29,7 +29,7 @@
       "ipaUk": "/ækˈtɪvəti/",
       "ipaUs": "/ækˈtɪvəti/",
       "example": "There are many activities for children at the park.",
-      "exampleTranslation": "Có nhiều hoạt động cho trẻ em ở công viên."
+      "exampleVi": "Có nhiều hoạt động cho trẻ em ở công viên."
     },
     {
       "term": "add",
@@ -38,7 +38,7 @@
       "ipaUk": "/æd/",
       "ipaUs": "/æd/",
       "example": "Please add some sugar to my coffee.",
-      "exampleTranslation": "Làm ơn thêm đường vào cà phê của tôi."
+      "exampleVi": "Làm ơn thêm đường vào cà phê của tôi."
     },
     {
       "term": "agree",
@@ -47,7 +47,7 @@
       "ipaUk": "/əˈɡriː/",
       "ipaUs": "/əˈɡriː/",
       "example": "I agree with you.",
-      "exampleTranslation": "Tôi đồng ý với bạn."
+      "exampleVi": "Tôi đồng ý với bạn."
     },
     {
       "term": "become",
@@ -56,7 +56,7 @@
       "ipaUk": "/bɪˈkʌm/",
       "ipaUs": "/bɪˈkʌm/",
       "example": "She wants to become a doctor.",
-      "exampleTranslation": "Cô ấy muốn trở thành bác sĩ."
+      "exampleVi": "Cô ấy muốn trở thành bác sĩ."
     },
     {
       "term": "begin",
@@ -65,7 +65,7 @@
       "ipaUk": "/bɪˈɡɪn/",
       "ipaUs": "/bɪˈɡɪn/",
       "example": "The film begins at 7 o'clock.",
-      "exampleTranslation": "Bộ phim bắt đầu lúc 7 giờ."
+      "exampleVi": "Bộ phim bắt đầu lúc 7 giờ."
     },
     {
       "term": "break",
@@ -74,7 +74,7 @@
       "ipaUk": "/breɪk/",
       "ipaUs": "/breɪk/",
       "example": "The cup broke when it fell.",
-      "exampleTranslation": "Cái cốc vỡ khi rơi."
+      "exampleVi": "Cái cốc vỡ khi rơi."
     },
     {
       "term": "bring",
@@ -83,7 +83,7 @@
       "ipaUk": "/brɪŋ/",
       "ipaUs": "/brɪŋ/",
       "example": "Please bring me a glass of water.",
-      "exampleTranslation": "Làm ơn mang cho tôi một cốc nước."
+      "exampleVi": "Làm ơn mang cho tôi một cốc nước."
     },
     {
       "term": "carry",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈkæri/",
       "ipaUs": "/ˈkæri/",
       "example": "Can you carry this bag for me?",
-      "exampleTranslation": "Bạn có thể mang cái túi này giúp tôi không?"
+      "exampleVi": "Bạn có thể mang cái túi này giúp tôi không?"
     },
     {
       "term": "change",
@@ -101,7 +101,7 @@
       "ipaUk": "/tʃeɪndʒ/",
       "ipaUs": "/tʃeɪndʒ/",
       "example": "The weather changed suddenly.",
-      "exampleTranslation": "Thời tiết thay đổi đột ngột."
+      "exampleVi": "Thời tiết thay đổi đột ngột."
     },
     {
       "term": "check",
@@ -110,7 +110,7 @@
       "ipaUk": "/tʃek/",
       "ipaUs": "/tʃek/",
       "example": "Please check your answers before submitting.",
-      "exampleTranslation": "Vui lòng kiểm tra câu trả lời của bạn trước khi nộp."
+      "exampleVi": "Vui lòng kiểm tra câu trả lời của bạn trước khi nộp."
     },
     {
       "term": "choose",
@@ -119,7 +119,7 @@
       "ipaUk": "/tʃuːz/",
       "ipaUs": "/tʃuːz/",
       "example": "Please choose a book from the shelf.",
-      "exampleTranslation": "Làm ơn chọn một cuốn sách từ trên kệ."
+      "exampleVi": "Làm ơn chọn một cuốn sách từ trên kệ."
     },
     {
       "term": "climb",
@@ -128,7 +128,7 @@
       "ipaUk": "/klaɪm/",
       "ipaUs": "/klaɪm/",
       "example": "The cat climbed the tree quickly.",
-      "exampleTranslation": "Con mèo leo lên cây nhanh chóng."
+      "exampleVi": "Con mèo leo lên cây nhanh chóng."
     },
     {
       "term": "close",
@@ -137,7 +137,7 @@
       "ipaUk": "/kləʊz/",
       "ipaUs": "/kloʊz/",
       "example": "Please close the door when you leave.",
-      "exampleTranslation": "Làm ơn đóng cửa khi bạn rời đi."
+      "exampleVi": "Làm ơn đóng cửa khi bạn rời đi."
     },
     {
       "term": "come",
@@ -146,7 +146,7 @@
       "ipaUk": "/kʌm/",
       "ipaUs": "/kʌm/",
       "example": "Please come here and sit down.",
-      "exampleTranslation": "Làm ơn đến đây và ngồi xuống."
+      "exampleVi": "Làm ơn đến đây và ngồi xuống."
     },
     {
       "term": "cut",
@@ -155,7 +155,7 @@
       "ipaUk": "/kʌt/",
       "ipaUs": "/kʌt/",
       "example": "He cut the paper with scissors.",
-      "exampleTranslation": "Anh ấy cắt giấy bằng kéo."
+      "exampleVi": "Anh ấy cắt giấy bằng kéo."
     },
     {
       "term": "decide",
@@ -164,7 +164,7 @@
       "ipaUk": "/dɪˈsaɪd/",
       "ipaUs": "/dɪˈsaɪd/",
       "example": "I can't decide what to eat.",
-      "exampleTranslation": "Tôi không thể quyết định nên ăn gì."
+      "exampleVi": "Tôi không thể quyết định nên ăn gì."
     },
     {
       "term": "do",
@@ -173,7 +173,7 @@
       "ipaUk": "/duː/",
       "ipaUs": "/duː/",
       "example": "What are you doing this weekend?",
-      "exampleTranslation": "Cuối tuần này bạn làm gì?"
+      "exampleVi": "Cuối tuần này bạn làm gì?"
     },
     {
       "term": "fall",
@@ -182,7 +182,7 @@
       "ipaUk": "/fɔːl/",
       "ipaUs": "/fɔːl/",
       "example": "The leaves fall from the trees in autumn.",
-      "exampleTranslation": "Lá rơi khỏi cây vào mùa thu."
+      "exampleVi": "Lá rơi khỏi cây vào mùa thu."
     },
     {
       "term": "fill",
@@ -191,7 +191,7 @@
       "ipaUk": "/fɪl/",
       "ipaUs": "/fɪl/",
       "example": "Please fill the glass with water.",
-      "exampleTranslation": "Vui lòng đổ đầy nước vào ly."
+      "exampleVi": "Vui lòng đổ đầy nước vào ly."
     },
     {
       "term": "find",
@@ -200,7 +200,7 @@
       "ipaUk": "/faɪnd/",
       "ipaUs": "/faɪnd/",
       "example": "I found my keys under the sofa.",
-      "exampleTranslation": "Tôi tìm thấy chìa khoá dưới ghế sofa."
+      "exampleVi": "Tôi tìm thấy chìa khoá dưới ghế sofa."
     },
     {
       "term": "finish",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈfɪnɪʃ/",
       "ipaUs": "/ˈfɪnɪʃ/",
       "example": "I finish my homework before dinner.",
-      "exampleTranslation": "Tôi hoàn thành bài tập về nhà trước bữa tối."
+      "exampleVi": "Tôi hoàn thành bài tập về nhà trước bữa tối."
     },
     {
       "term": "follow",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈfɒləʊ/",
       "ipaUs": "/ˈfɑːloʊ/",
       "example": "The dog follows the boy to school.",
-      "exampleTranslation": "Con chó đi theo cậu bé đến trường."
+      "exampleVi": "Con chó đi theo cậu bé đến trường."
     },
     {
       "term": "forget",
@@ -227,7 +227,7 @@
       "ipaUk": "/fəˈɡet/",
       "ipaUs": "/fərˈɡet/",
       "example": "I often forget my keys at home.",
-      "exampleTranslation": "Tôi thường quên chìa khoá ở nhà."
+      "exampleVi": "Tôi thường quên chìa khoá ở nhà."
     },
     {
       "term": "get",
@@ -236,7 +236,7 @@
       "ipaUk": "/ɡet/",
       "ipaUs": "/ɡet/",
       "example": "I get a letter from my friend every week.",
-      "exampleTranslation": "Tôi nhận được một lá thư từ bạn tôi mỗi tuần."
+      "exampleVi": "Tôi nhận được một lá thư từ bạn tôi mỗi tuần."
     },
     {
       "term": "give",
@@ -245,7 +245,7 @@
       "ipaUk": "/ɡɪv/",
       "ipaUs": "/ɡɪv/",
       "example": "Can you give me the book?",
-      "exampleTranslation": "Bạn có thể đưa tôi cuốn sách không?"
+      "exampleVi": "Bạn có thể đưa tôi cuốn sách không?"
     },
     {
       "term": "go",
@@ -254,7 +254,7 @@
       "ipaUk": "/ɡəʊ/",
       "ipaUs": "/ɡoʊ/",
       "example": "I go to school by bus.",
-      "exampleTranslation": "Tôi đi học bằng xe buýt."
+      "exampleVi": "Tôi đi học bằng xe buýt."
     },
     {
       "term": "grow",
@@ -263,7 +263,7 @@
       "ipaUk": "/ɡrəʊ/",
       "ipaUs": "/ɡroʊ/",
       "example": "Plants need water and sunlight to grow.",
-      "exampleTranslation": "Cây cần nước và ánh nắng để lớn lên."
+      "exampleVi": "Cây cần nước và ánh nắng để lớn lên."
     },
     {
       "term": "guess",
@@ -272,7 +272,7 @@
       "ipaUk": "/ɡes/",
       "ipaUs": "/ɡes/",
       "example": "Can you guess my age?",
-      "exampleTranslation": "Bạn có thể đoán tuổi của tôi không?"
+      "exampleVi": "Bạn có thể đoán tuổi của tôi không?"
     },
     {
       "term": "happen",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈhæpən/",
       "ipaUs": "/ˈhæpən/",
       "example": "What happened at the meeting?",
-      "exampleTranslation": "Chuyện gì đã xảy ra ở cuộc họp?"
+      "exampleVi": "Chuyện gì đã xảy ra ở cuộc họp?"
     },
     {
       "term": "have",
@@ -290,7 +290,7 @@
       "ipaUk": "/hæv/",
       "ipaUs": "/hæv/",
       "example": "I have a new book.",
-      "exampleTranslation": "Tôi có một cuốn sách mới."
+      "exampleVi": "Tôi có một cuốn sách mới."
     },
     {
       "term": "have to",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈhæv tə/",
       "ipaUs": "/ˈhæv tə/",
       "example": "I have to go to school today.",
-      "exampleTranslation": "Hôm nay tôi phải đi học."
+      "exampleVi": "Hôm nay tôi phải đi học."
     },
     {
       "term": "hear",
@@ -308,7 +308,7 @@
       "ipaUk": "/hɪə(r)/",
       "ipaUs": "/hɪr/",
       "example": "I can hear the birds singing.",
-      "exampleTranslation": "Tôi có thể nghe thấy tiếng chim hót."
+      "exampleVi": "Tôi có thể nghe thấy tiếng chim hót."
     },
     {
       "term": "help",
@@ -317,7 +317,7 @@
       "ipaUk": "/help/",
       "ipaUs": "/help/",
       "example": "Can you help me carry this box?",
-      "exampleTranslation": "Bạn có thể giúp tôi mang cái hộp này không?"
+      "exampleVi": "Bạn có thể giúp tôi mang cái hộp này không?"
     },
     {
       "term": "improve",
@@ -326,7 +326,7 @@
       "ipaUk": "/ɪmˈpruːv/",
       "ipaUs": "/ɪmˈpruːv/",
       "example": "I want to improve my English skills.",
-      "exampleTranslation": "Tôi muốn cải thiện kỹ năng tiếng Anh của mình."
+      "exampleVi": "Tôi muốn cải thiện kỹ năng tiếng Anh của mình."
     },
     {
       "term": "include",
@@ -335,7 +335,7 @@
       "ipaUk": "/ɪnˈkluːd/",
       "ipaUs": "/ɪnˈkluːd/",
       "example": "The price includes breakfast and dinner.",
-      "exampleTranslation": "Giá bao gồm bữa sáng và bữa tối."
+      "exampleVi": "Giá bao gồm bữa sáng và bữa tối."
     },
     {
       "term": "join",
@@ -344,7 +344,7 @@
       "ipaUk": "/dʒɔɪn/",
       "ipaUs": "/dʒɔɪn/",
       "example": "Please join the two pieces of wood together.",
-      "exampleTranslation": "Làm ơn nối hai mảnh gỗ lại với nhau."
+      "exampleVi": "Làm ơn nối hai mảnh gỗ lại với nhau."
     },
     {
       "term": "keep",
@@ -353,7 +353,7 @@
       "ipaUk": "/kiːp/",
       "ipaUs": "/kiːp/",
       "example": "You can keep the book – I don't need it.",
-      "exampleTranslation": "Bạn cứ giữ cuốn sách đi, tôi không cần nó."
+      "exampleVi": "Bạn cứ giữ cuốn sách đi, tôi không cần nó."
     },
     {
       "term": "leave",
@@ -362,7 +362,7 @@
       "ipaUk": "/liːv/",
       "ipaUs": "/liːv/",
       "example": "He left the room quietly.",
-      "exampleTranslation": "Anh ấy lặng lẽ rời khỏi phòng."
+      "exampleVi": "Anh ấy lặng lẽ rời khỏi phòng."
     },
     {
       "term": "let",
@@ -371,7 +371,7 @@
       "ipaUk": "/let/",
       "ipaUs": "/let/",
       "example": "Her parents let her go to the party.",
-      "exampleTranslation": "Bố mẹ cho phép cô ấy đi dự tiệc."
+      "exampleVi": "Bố mẹ cho phép cô ấy đi dự tiệc."
     },
     {
       "term": "lie",
@@ -380,7 +380,7 @@
       "ipaUk": "/laɪ/",
       "ipaUs": "/laɪ/",
       "example": "I lie on the bed when I am tired.",
-      "exampleTranslation": "Tôi nằm trên giường khi mệt."
+      "exampleVi": "Tôi nằm trên giường khi mệt."
     },
     {
       "term": "look",
@@ -389,7 +389,7 @@
       "ipaUk": "/lʊk/",
       "ipaUs": "/lʊk/",
       "example": "Look at the blackboard.",
-      "exampleTranslation": "Hãy nhìn lên bảng."
+      "exampleVi": "Hãy nhìn lên bảng."
     },
     {
       "term": "lose",
@@ -398,7 +398,7 @@
       "ipaUk": "/luːz/",
       "ipaUs": "/luːz/",
       "example": "I always lose my keys.",
-      "exampleTranslation": "Tôi luôn làm mất chìa khoá của mình."
+      "exampleVi": "Tôi luôn làm mất chìa khoá của mình."
     },
     {
       "term": "make",
@@ -407,7 +407,7 @@
       "ipaUk": "/meɪk/",
       "ipaUs": "/meɪk/",
       "example": "I make a cake every Sunday.",
-      "exampleTranslation": "Tôi làm bánh mỗi Chủ nhật."
+      "exampleVi": "Tôi làm bánh mỗi Chủ nhật."
     },
     {
       "term": "miss",
@@ -416,7 +416,7 @@
       "ipaUk": "/mɪs/",
       "ipaUs": "/mɪs/",
       "example": "I missed the bus this morning.",
-      "exampleTranslation": "Sáng nay tôi bị nhỡ xe buýt."
+      "exampleVi": "Sáng nay tôi bị nhỡ xe buýt."
     },
     {
       "term": "move",
@@ -425,7 +425,7 @@
       "ipaUk": "/muːv/",
       "ipaUs": "/muːv/",
       "example": "Please move your chair closer to the table.",
-      "exampleTranslation": "Làm ơn di chuyển ghế của bạn lại gần bàn hơn."
+      "exampleVi": "Làm ơn di chuyển ghế của bạn lại gần bàn hơn."
     },
     {
       "term": "need",
@@ -434,7 +434,7 @@
       "ipaUk": "/niːd/",
       "ipaUs": "/niːd/",
       "example": "I need a pen to write.",
-      "exampleTranslation": "Tôi cần một cây bút để viết."
+      "exampleVi": "Tôi cần một cây bút để viết."
     },
     {
       "term": "off",
@@ -443,7 +443,7 @@
       "ipaUk": "/ɒf/",
       "ipaUs": "/ɔːf/",
       "example": "Take your coat off and sit down.",
-      "exampleTranslation": "Cởi áo khoác ra rồi ngồi xuống đi."
+      "exampleVi": "Cởi áo khoác ra rồi ngồi xuống đi."
     },
     {
       "term": "prepare",
@@ -452,7 +452,7 @@
       "ipaUk": "/prɪˈpeə(r)/",
       "ipaUs": "/prɪˈper/",
       "example": "I prepare breakfast every morning.",
-      "exampleTranslation": "Tôi chuẩn bị bữa sáng mỗi sáng."
+      "exampleVi": "Tôi chuẩn bị bữa sáng mỗi sáng."
     },
     {
       "term": "put",
@@ -461,7 +461,7 @@
       "ipaUk": "/pʊt/",
       "ipaUs": "/pʊt/",
       "example": "Put the book on the table, please.",
-      "exampleTranslation": "Làm ơn đặt quyển sách lên bàn."
+      "exampleVi": "Làm ơn đặt quyển sách lên bàn."
     },
     {
       "term": "remember",
@@ -470,7 +470,7 @@
       "ipaUk": "/rɪˈmembə(r)/",
       "ipaUs": "/rɪˈmembər/",
       "example": "I remember your name.",
-      "exampleTranslation": "Tôi nhớ tên bạn."
+      "exampleVi": "Tôi nhớ tên bạn."
     },
     {
       "term": "repeat",
@@ -479,7 +479,7 @@
       "ipaUk": "/rɪˈpiːt/",
       "ipaUs": "/rɪˈpiːt/",
       "example": "Please repeat the word after me.",
-      "exampleTranslation": "Hãy lặp lại từ đó theo tôi."
+      "exampleVi": "Hãy lặp lại từ đó theo tôi."
     },
     {
       "term": "return",
@@ -488,7 +488,7 @@
       "ipaUk": "/rɪˈtɜːn/",
       "ipaUs": "/rɪˈtɜːrn/",
       "example": "I will return home after work.",
-      "exampleTranslation": "Tôi sẽ trở về nhà sau giờ làm."
+      "exampleVi": "Tôi sẽ trở về nhà sau giờ làm."
     },
     {
       "term": "share",
@@ -497,7 +497,7 @@
       "ipaUk": "/ʃeə(r)/",
       "ipaUs": "/ʃer/",
       "example": "I share a room with my sister.",
-      "exampleTranslation": "Tôi ở chung phòng với chị gái."
+      "exampleVi": "Tôi ở chung phòng với chị gái."
     },
     {
       "term": "show",
@@ -506,7 +506,7 @@
       "ipaUk": "/ʃəʊ/",
       "ipaUs": "/ʃoʊ/",
       "example": "The study shows that exercise is important.",
-      "exampleTranslation": "Nghiên cứu cho thấy tập thể dục là quan trọng."
+      "exampleVi": "Nghiên cứu cho thấy tập thể dục là quan trọng."
     },
     {
       "term": "sit",
@@ -515,7 +515,7 @@
       "ipaUk": "/sɪt/",
       "ipaUs": "/sɪt/",
       "example": "Please sit on the chair.",
-      "exampleTranslation": "Làm ơn ngồi lên ghế."
+      "exampleVi": "Làm ơn ngồi lên ghế."
     },
     {
       "term": "stand",
@@ -524,7 +524,7 @@
       "ipaUk": "/stænd/",
       "ipaUs": "/stænd/",
       "example": "Please stand up.",
-      "exampleTranslation": "Làm ơn đứng lên."
+      "exampleVi": "Làm ơn đứng lên."
     },
     {
       "term": "start",
@@ -533,7 +533,7 @@
       "ipaUk": "/stɑːt/",
       "ipaUs": "/stɑːrt/",
       "example": "I start work at 9 a.m.",
-      "exampleTranslation": "Tôi bắt đầu làm việc lúc 9 giờ sáng."
+      "exampleVi": "Tôi bắt đầu làm việc lúc 9 giờ sáng."
     },
     {
       "term": "stay",
@@ -542,7 +542,7 @@
       "ipaUk": "/steɪ/",
       "ipaUs": "/steɪ/",
       "example": "We stayed at home all day.",
-      "exampleTranslation": "Chúng tôi đã ở nhà cả ngày."
+      "exampleVi": "Chúng tôi đã ở nhà cả ngày."
     },
     {
       "term": "stop",
@@ -551,7 +551,7 @@
       "ipaUk": "/stɒp/",
       "ipaUs": "/stɑːp/",
       "example": "The bus stops near my house.",
-      "exampleTranslation": "Xe buýt dừng gần nhà tôi."
+      "exampleVi": "Xe buýt dừng gần nhà tôi."
     },
     {
       "term": "success",
@@ -560,7 +560,7 @@
       "ipaUk": "/səkˈses/",
       "ipaUs": "/səkˈses/",
       "example": "His success made his family proud.",
-      "exampleTranslation": "Thành công của anh ấy khiến gia đình tự hào."
+      "exampleVi": "Thành công của anh ấy khiến gia đình tự hào."
     },
     {
       "term": "take",
@@ -569,7 +569,7 @@
       "ipaUk": "/teɪk/",
       "ipaUs": "/teɪk/",
       "example": "Please take a biscuit from the jar.",
-      "exampleTranslation": "Làm ơn lấy một cái bánh quy từ lọ."
+      "exampleVi": "Làm ơn lấy một cái bánh quy từ lọ."
     },
     {
       "term": "think",
@@ -578,7 +578,7 @@
       "ipaUk": "/θɪŋk/",
       "ipaUs": "/θɪŋk/",
       "example": "I think it is a good idea.",
-      "exampleTranslation": "Tôi nghĩ đó là một ý kiến hay."
+      "exampleVi": "Tôi nghĩ đó là một ý kiến hay."
     },
     {
       "term": "try",
@@ -587,7 +587,7 @@
       "ipaUk": "/traɪ/",
       "ipaUs": "/traɪ/",
       "example": "I will try to finish my homework.",
-      "exampleTranslation": "Tôi sẽ cố gắng hoàn thành bài tập về nhà."
+      "exampleVi": "Tôi sẽ cố gắng hoàn thành bài tập về nhà."
     },
     {
       "term": "turn",
@@ -596,7 +596,7 @@
       "ipaUk": "/tɜːn/",
       "ipaUs": "/tɜːrn/",
       "example": "Turn the key to open the door.",
-      "exampleTranslation": "Xoay chìa khoá để mở cửa."
+      "exampleVi": "Xoay chìa khoá để mở cửa."
     },
     {
       "term": "use",
@@ -605,7 +605,7 @@
       "ipaUk": "/juːz/",
       "ipaUs": "/juːz/",
       "example": "I use a pen to write.",
-      "exampleTranslation": "Tôi dùng bút để viết."
+      "exampleVi": "Tôi dùng bút để viết."
     },
     {
       "term": "wait",
@@ -614,7 +614,7 @@
       "ipaUk": "/weɪt/",
       "ipaUs": "/weɪt/",
       "example": "Please wait for me at the bus stop.",
-      "exampleTranslation": "Làm ơn đợi tôi ở trạm xe buýt."
+      "exampleVi": "Làm ơn đợi tôi ở trạm xe buýt."
     },
     {
       "term": "walk",
@@ -623,7 +623,7 @@
       "ipaUk": "/wɔːk/",
       "ipaUs": "/wɔːk/",
       "example": "I walk to school every day.",
-      "exampleTranslation": "Tôi đi bộ đến trường mỗi ngày."
+      "exampleVi": "Tôi đi bộ đến trường mỗi ngày."
     }
   ]
 }

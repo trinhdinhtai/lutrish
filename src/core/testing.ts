@@ -5,7 +5,11 @@ import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Accent, type Clock } from ".";
-import type { ContentFile } from "./curated-deck-file";
+import {
+  deckFileWord,
+  type ContentFile,
+  type LibraryWordInput,
+} from "./curated-deck-file";
 import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { PassageWriter, SentencePair } from "./passage-writer";
@@ -132,17 +136,26 @@ export function deckFile(
 ): ContentFile {
   const n = VOCABULARY_TOPICS.length;
   const topic = VOCABULARY_TOPICS[n - 1 - (defaultTopics++ % n)].key;
+  const content = {
+    slug,
+    course: "toeic",
+    level: "550-784",
+    topic,
+    words: terms.map((term) => wordInput(term)),
+    ...overrides,
+  };
   return {
     source: `decks/${slug}.json`,
-    content: {
-      slug,
-      course: "toeic",
-      level: "550-784",
-      topic,
-      words: terms.map((term) => wordInput(term)),
-      ...overrides,
-    },
+    content: { ...content, words: inDeckFile(content.words as object[]) },
   };
+}
+
+/**
+ * Words given as LibraryWordInput, as a deck file writes them (see
+ * deckFileWord); anything else in them, right or wrong, is kept.
+ */
+export function inDeckFile(words: object[]): unknown[] {
+  return words.map((w) => deckFileWord(w as LibraryWordInput));
 }
 
 type WriteBrief = Parameters<PassageWriter["writePassage"]>[0];

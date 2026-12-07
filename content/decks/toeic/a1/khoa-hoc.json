@@ -11,7 +11,7 @@
       "ipaUk": "/blɒɡ/",
       "ipaUs": "/blɑːɡ/",
       "example": "I write a blog about my travels.",
-      "exampleTranslation": "Tôi viết một blog về những chuyến đi của mình."
+      "exampleVi": "Tôi viết một blog về những chuyến đi của mình."
     },
     {
       "term": "camera",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈkæmrə/",
       "ipaUs": "/ˈkæmrə/",
       "example": "I took a photo with my new camera.",
-      "exampleTranslation": "Tôi đã chụp một bức ảnh bằng máy ảnh mới."
+      "exampleVi": "Tôi đã chụp một bức ảnh bằng máy ảnh mới."
     },
     {
       "term": "computer",
@@ -29,7 +29,7 @@
       "ipaUk": "/kəmˈpjuːtə(r)/",
       "ipaUs": "/kəmˈpjuːtər/",
       "example": "I use my computer for work every day.",
-      "exampleTranslation": "Tôi sử dụng máy tính của mình để làm việc mỗi ngày."
+      "exampleVi": "Tôi sử dụng máy tính của mình để làm việc mỗi ngày."
     },
     {
       "term": "email",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈiːmeɪl/",
       "ipaUs": "/ˈiːmeɪl/",
       "example": "I sent you an email yesterday.",
-      "exampleTranslation": "Tôi đã gửi cho bạn một thư điện tử hôm qua."
+      "exampleVi": "Tôi đã gửi cho bạn một thư điện tử hôm qua."
     },
     {
       "term": "internet",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈɪntənet/",
       "ipaUs": "/ˈɪntərnet/",
       "example": "I use the internet every day.",
-      "exampleTranslation": "Tôi sử dụng internet mỗi ngày."
+      "exampleVi": "Tôi sử dụng internet mỗi ngày."
     },
     {
       "term": "machine",
@@ -56,7 +56,7 @@
       "ipaUk": "/məˈʃiːn/",
       "ipaUs": "/məˈʃiːn/",
       "example": "This machine washes clothes quickly.",
-      "exampleTranslation": "Cái máy này giặt quần áo nhanh chóng."
+      "exampleVi": "Cái máy này giặt quần áo nhanh chóng."
     },
     {
       "term": "online",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˌɒnˈlaɪn/",
       "ipaUs": "/ˌɑːnˈlaɪn/",
       "example": "More and more people use online banking.",
-      "exampleTranslation": "Ngày càng nhiều người dùng dịch vụ ngân hàng trực tuyến."
+      "exampleVi": "Ngày càng nhiều người dùng dịch vụ ngân hàng trực tuyến."
     },
     {
       "term": "phone",
@@ -74,7 +74,7 @@
       "ipaUk": "/fəʊn/",
       "ipaUs": "/foʊn/",
       "example": "I use my phone to call my friends.",
-      "exampleTranslation": "Tôi dùng điện thoại để gọi cho bạn bè."
+      "exampleVi": "Tôi dùng điện thoại để gọi cho bạn bè."
     },
     {
       "term": "scientist",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈsaɪəntɪst/",
       "ipaUs": "/ˈsaɪəntɪst/",
       "example": "The scientist works in a laboratory.",
-      "exampleTranslation": "Nhà khoa học làm việc trong phòng thí nghiệm."
+      "exampleVi": "Nhà khoa học làm việc trong phòng thí nghiệm."
     },
     {
       "term": "telephone",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈtelɪfəʊn/",
       "ipaUs": "/ˈtelɪfoʊn/",
       "example": "I answer the telephone every morning.",
-      "exampleTranslation": "Tôi trả lời điện thoại mỗi sáng."
+      "exampleVi": "Tôi trả lời điện thoại mỗi sáng."
     },
     {
       "term": "video",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈvɪdiəʊ/",
       "ipaUs": "/ˈvɪdioʊ/",
       "example": "I watched a funny video on my phone.",
-      "exampleTranslation": "Tôi đã xem một video hài hước trên điện thoại."
+      "exampleVi": "Tôi đã xem một video hài hước trên điện thoại."
     },
     {
       "term": "website",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈwebsaɪt/",
       "ipaUs": "/ˈwebsaɪt/",
       "example": "I visit that website every day.",
-      "exampleTranslation": "Tôi truy cập trang web đó mỗi ngày."
+      "exampleVi": "Tôi truy cập trang web đó mỗi ngày."
     }
   ]
 }

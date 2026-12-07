@@ -11,7 +11,7 @@
       "ipaUk": "/ˈæɡrɪkʌltʃə(r)/",
       "ipaUs": "/ˈæɡrɪkʌltʃər/",
       "example": "Agriculture is vital for food production.",
-      "exampleTranslation": "Nông nghiệp rất quan trọng cho sản xuất lương thực."
+      "exampleVi": "Nông nghiệp rất quan trọng cho sản xuất lương thực."
     },
     {
       "term": "bush",
@@ -20,7 +20,7 @@
       "ipaUk": "/bʊʃ/",
       "ipaUs": "/bʊʃ/",
       "example": "A bird hid in the bush.",
-      "exampleTranslation": "Một con chim trốn trong bụi cây."
+      "exampleVi": "Một con chim trốn trong bụi cây."
     },
     {
       "term": "bug",
@@ -29,7 +29,7 @@
       "ipaUk": "/bʌɡ/",
       "ipaUs": "/bʌɡ/",
       "example": "A bug landed on the window sill.",
-      "exampleTranslation": "Một con bọ đậu trên bệ cửa sổ."
+      "exampleVi": "Một con bọ đậu trên bệ cửa sổ."
     },
     {
       "term": "creature",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈkriːtʃə(r)/",
       "ipaUs": "/ˈkriːtʃər/",
       "example": "The forest is full of strange creatures.",
-      "exampleTranslation": "Khu rừng đầy những sinh vật kỳ lạ."
+      "exampleVi": "Khu rừng đầy những sinh vật kỳ lạ."
     },
     {
       "term": "carbon",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈkɑːbən/",
       "ipaUs": "/ˈkɑːrbən/",
       "example": "Diamond is a form of carbon.",
-      "exampleTranslation": "Kim cương là một dạng của cacbon."
+      "exampleVi": "Kim cương là một dạng của cacbon."
     },
     {
       "term": "crop",
@@ -56,7 +56,7 @@
       "ipaUk": "/krɒp/",
       "ipaUs": "/krɑːp/",
       "example": "Rice is an important crop in many Asian countries.",
-      "exampleTranslation": "Lúa là một cây trồng quan trọng ở nhiều nước châu Á."
+      "exampleVi": "Lúa là một cây trồng quan trọng ở nhiều nước châu Á."
     },
     {
       "term": "cave",
@@ -65,7 +65,7 @@
       "ipaUk": "/keɪv/",
       "ipaUs": "/keɪv/",
       "example": "They explored a dark cave.",
-      "exampleTranslation": "Họ khám phá một hang động tối tăm."
+      "exampleVi": "Họ khám phá một hang động tối tăm."
     },
     {
       "term": "cliff",
@@ -74,7 +74,7 @@
       "ipaUk": "/klɪf/",
       "ipaUs": "/klɪf/",
       "example": "They stood at the edge of the cliff.",
-      "exampleTranslation": "Họ đứng ở mép vách đá."
+      "exampleVi": "Họ đứng ở mép vách đá."
     },
     {
       "term": "conservation",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˌkɒnsəˈveɪʃn/",
       "ipaUs": "/ˌkɑːnsərˈveɪʃn/",
       "example": "The group works for wildlife conservation.",
-      "exampleTranslation": "Nhóm này hoạt động vì việc bảo tồn động vật hoang dã."
+      "exampleVi": "Nhóm này hoạt động vì việc bảo tồn động vật hoang dã."
     },
     {
       "term": "feather",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈfeðə(r)/",
       "ipaUs": "/ˈfeðər/",
       "example": "The bird has a blue feather.",
-      "exampleTranslation": "Con chim có một chiếc lông vũ màu xanh."
+      "exampleVi": "Con chim có một chiếc lông vũ màu xanh."
     },
     {
       "term": "flame",
@@ -101,7 +101,7 @@
       "ipaUk": "/fleɪm/",
       "ipaUs": "/fleɪm/",
       "example": "The flame of the candle flickered.",
-      "exampleTranslation": "Ngọn lửa nến lung linh."
+      "exampleVi": "Ngọn lửa nến lung linh."
     },
     {
       "term": "flash",
@@ -110,7 +110,7 @@
       "ipaUk": "/flæʃ/",
       "ipaUs": "/flæʃ/",
       "example": "There was a bright flash of lightning.",
-      "exampleTranslation": "Có một ánh chớp sáng của tia sét."
+      "exampleVi": "Có một ánh chớp sáng của tia sét."
     },
     {
       "term": "darkness",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈdɑːknəs/",
       "ipaUs": "/ˈdɑːrknəs/",
       "example": "The darkness of the cave was frightening.",
-      "exampleTranslation": "Bóng tối của hang động thật đáng sợ."
+      "exampleVi": "Bóng tối của hang động thật đáng sợ."
     },
     {
       "term": "hunting",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈhʌntɪŋ/",
       "ipaUs": "/ˈhʌntɪŋ/",
       "example": "Hunting is a popular activity in some rural areas.",
-      "exampleTranslation": "Săn bắn là một hoạt động phổ biến ở một số vùng nông thôn."
+      "exampleVi": "Săn bắn là một hoạt động phổ biến ở một số vùng nông thôn."
     },
     {
       "term": "drought",
@@ -137,7 +137,7 @@
       "ipaUk": "/draʊt/",
       "ipaUs": "/draʊt/",
       "example": "The drought caused crops to fail.",
-      "exampleTranslation": "Hạn hán khiến mùa màng thất bát."
+      "exampleVi": "Hạn hán khiến mùa màng thất bát."
     },
     {
       "term": "landscape",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈlændskeɪp/",
       "ipaUs": "/ˈlændskeɪp/",
       "example": "The landscape was breathtaking.",
-      "exampleTranslation": "Phong cảnh thật ngoạn mục."
+      "exampleVi": "Phong cảnh thật ngoạn mục."
     },
     {
       "term": "emission",
@@ -155,7 +155,7 @@
       "ipaUk": "/ɪˈmɪʃn/",
       "ipaUs": "/ɪˈmɪʃn/",
       "example": "The factory reduces its carbon emissions.",
-      "exampleTranslation": "Nhà máy giảm lượng khí thải carbon."
+      "exampleVi": "Nhà máy giảm lượng khí thải carbon."
     },
     {
       "term": "erupt",
@@ -164,7 +164,7 @@
       "ipaUk": "/ɪˈrʌpt/",
       "ipaUs": "/ɪˈrʌpt/",
       "example": "The volcano erupted and destroyed the village.",
-      "exampleTranslation": "Núi lửa phun trào và phá huỷ ngôi làng."
+      "exampleVi": "Núi lửa phun trào và phá huỷ ngôi làng."
     },
     {
       "term": "melt",
@@ -173,7 +173,7 @@
       "ipaUk": "/melt/",
       "ipaUs": "/melt/",
       "example": "The ice cream started to melt in the sun.",
-      "exampleTranslation": "Kem bắt đầu tan chảy dưới nắng."
+      "exampleVi": "Kem bắt đầu tan chảy dưới nắng."
     },
     {
       "term": "mineral",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈmɪnərəl/",
       "ipaUs": "/ˈmɪnərəl/",
       "example": "Calcium is an essential mineral for bone health.",
-      "exampleTranslation": "Canxi là một khoáng chất thiết yếu cho sức khoẻ xương."
+      "exampleVi": "Canxi là một khoáng chất thiết yếu cho sức khoẻ xương."
     },
     {
       "term": "forecast",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈfɔːkɑːst/",
       "ipaUs": "/ˈfɔːrkæst/",
       "example": "The weather forecast says it will rain tomorrow.",
-      "exampleTranslation": "Dự báo thời tiết nói ngày mai trời sẽ mưa."
+      "exampleVi": "Dự báo thời tiết nói ngày mai trời sẽ mưa."
     },
     {
       "term": "fossil",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈfɒsl/",
       "ipaUs": "/ˈfɑːsl/",
       "example": "The museum has a large collection of dinosaur fossils.",
-      "exampleTranslation": "Bảo tàng có một bộ sưu tập lớn hoá thạch khủng long."
+      "exampleVi": "Bảo tàng có một bộ sưu tập lớn hoá thạch khủng long."
     },
     {
       "term": "preserve",
@@ -209,7 +209,7 @@
       "ipaUk": "/prɪˈzɜːv/",
       "ipaUs": "/prɪˈzɜːrv/",
       "example": "We must preserve our natural resources.",
-      "exampleTranslation": "Chúng ta phải bảo tồn tài nguyên thiên nhiên."
+      "exampleVi": "Chúng ta phải bảo tồn tài nguyên thiên nhiên."
     },
     {
       "term": "greenhouse",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈɡriːnhaʊs/",
       "ipaUs": "/ˈɡriːnhaʊs/",
       "example": "Tomatoes grow well in a greenhouse.",
-      "exampleTranslation": "Cà chua phát triển tốt trong nhà kính."
+      "exampleVi": "Cà chua phát triển tốt trong nhà kính."
     },
     {
       "term": "habitat",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈhæbɪtæt/",
       "ipaUs": "/ˈhæbɪtæt/",
       "example": "The rainforest is the natural habitat of many species.",
-      "exampleTranslation": "Rừng mưa nhiệt đới là môi trường sống tự nhiên của nhiều loài."
+      "exampleVi": "Rừng mưa nhiệt đới là môi trường sống tự nhiên của nhiều loài."
     },
     {
       "term": "root",
@@ -236,7 +236,7 @@
       "ipaUk": "/ruːt/",
       "ipaUs": "/ruːt/",
       "example": "The roots of the tree spread deep into the soil.",
-      "exampleTranslation": "Rễ cây lan sâu vào lòng đất."
+      "exampleVi": "Rễ cây lan sâu vào lòng đất."
     },
     {
       "term": "shade",
@@ -245,7 +245,7 @@
       "ipaUk": "/ʃeɪd/",
       "ipaUs": "/ʃeɪd/",
       "example": "We sat in the shade of a large tree.",
-      "exampleTranslation": "Chúng tôi ngồi dưới bóng râm của một cái cây lớn."
+      "exampleVi": "Chúng tôi ngồi dưới bóng râm của một cái cây lớn."
     },
     {
       "term": "shadow",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈʃædəʊ/",
       "ipaUs": "/ˈʃædoʊ/",
       "example": "The child was afraid of his own shadow.",
-      "exampleTranslation": "Đứa trẻ sợ cái bóng của chính mình."
+      "exampleVi": "Đứa trẻ sợ cái bóng của chính mình."
     },
     {
       "term": "slope",
@@ -263,7 +263,7 @@
       "ipaUk": "/sləʊp/",
       "ipaUs": "/sloʊp/",
       "example": "The house is built on a steep slope.",
-      "exampleTranslation": "Ngôi nhà được xây trên một con dốc đứng."
+      "exampleVi": "Ngôi nhà được xây trên một con dốc đứng."
     },
     {
       "term": "solar",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈsəʊlə(r)/",
       "ipaUs": "/ˈsoʊlər/",
       "example": "Solar panels convert sunlight into electricity.",
-      "exampleTranslation": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng."
+      "exampleVi": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng."
     },
     {
       "term": "species",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈspiːʃiːz/",
       "ipaUs": "/ˈspiːʃiːz/",
       "example": "Many species are at risk of extinction.",
-      "exampleTranslation": "Nhiều loài đang có nguy cơ tuyệt chủng."
+      "exampleVi": "Nhiều loài đang có nguy cơ tuyệt chủng."
     },
     {
       "term": "stream",
@@ -290,7 +290,7 @@
       "ipaUk": "/striːm/",
       "ipaUs": "/striːm/",
       "example": "We crossed a shallow stream.",
-      "exampleTranslation": "Chúng tôi băng qua một dòng suối cạn."
+      "exampleVi": "Chúng tôi băng qua một dòng suối cạn."
     },
     {
       "term": "litter",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈlɪtə(r)/",
       "ipaUs": "/ˈlɪtər/",
       "example": "Please do not drop litter in the park.",
-      "exampleTranslation": "Xin đừng vứt rác trong công viên."
+      "exampleVi": "Xin đừng vứt rác trong công viên."
     },
     {
       "term": "tropical",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈtrɒpɪkl/",
       "ipaUs": "/ˈtrɑːpɪkl/",
       "example": "They went on holiday to a tropical island.",
-      "exampleTranslation": "Họ đi nghỉ ở một hòn đảo nhiệt đới."
+      "exampleVi": "Họ đi nghỉ ở một hòn đảo nhiệt đới."
     },
     {
       "term": "wildlife",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈwaɪldlaɪf/",
       "ipaUs": "/ˈwaɪldlaɪf/",
       "example": "The national park is home to a rich variety of wildlife.",
-      "exampleTranslation": "Vườn quốc gia là nơi sinh sống của nhiều loài động vật hoang dã phong phú."
+      "exampleVi": "Vườn quốc gia là nơi sinh sống của nhiều loài động vật hoang dã phong phú."
     },
     {
       "term": "oxygen",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈɒksɪdʒən/",
       "ipaUs": "/ˈɑːksɪdʒən/",
       "example": "Plants produce oxygen during photosynthesis.",
-      "exampleTranslation": "Thực vật tạo ra ôxy trong quá trình quang hợp."
+      "exampleVi": "Thực vật tạo ra ôxy trong quá trình quang hợp."
     },
     {
       "term": "radiation",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˌreɪdiˈeɪʃn/",
       "ipaUs": "/ˌreɪdiˈeɪʃn/",
       "example": "The sun emits ultraviolet radiation.",
-      "exampleTranslation": "Mặt trời phát ra bức xạ cực tím."
+      "exampleVi": "Mặt trời phát ra bức xạ cực tím."
     },
     {
       "term": "rat",
@@ -344,7 +344,7 @@
       "ipaUk": "/ræt/",
       "ipaUs": "/ræt/",
       "example": "A rat ran across the kitchen floor.",
-      "exampleTranslation": "Một con chuột chạy qua sàn bếp."
+      "exampleVi": "Một con chuột chạy qua sàn bếp."
     },
     {
       "term": "rose",
@@ -353,7 +353,7 @@
       "ipaUk": "/rəʊz/",
       "ipaUs": "/roʊz/",
       "example": "He gave her a red rose.",
-      "exampleTranslation": "Anh ấy tặng cô ấy một bông hồng đỏ."
+      "exampleVi": "Anh ấy tặng cô ấy một bông hồng đỏ."
     },
     {
       "term": "shore",
@@ -362,7 +362,7 @@
       "ipaUk": "/ʃɔː(r)/",
       "ipaUs": "/ʃɔːr/",
       "example": "We walked along the shore of the lake.",
-      "exampleTranslation": "Chúng tôi đi dạo dọc theo bờ hồ."
+      "exampleVi": "Chúng tôi đi dạo dọc theo bờ hồ."
     },
     {
       "term": "steam",
@@ -371,7 +371,7 @@
       "ipaUk": "/stiːm/",
       "ipaUs": "/stiːm/",
       "example": "Steam rose from the hot cup of tea.",
-      "exampleTranslation": "Hơi nước bốc lên từ tách trà nóng."
+      "exampleVi": "Hơi nước bốc lên từ tách trà nóng."
     },
     {
       "term": "sustainable",
@@ -380,7 +380,7 @@
       "ipaUk": "/səˈsteɪnəbl/",
       "ipaUs": "/səˈsteɪnəbl/",
       "example": "We need to find a sustainable solution to this problem.",
-      "exampleTranslation": "Chúng ta cần tìm một giải pháp bền vững cho vấn đề này."
+      "exampleVi": "Chúng ta cần tìm một giải pháp bền vững cho vấn đề này."
     },
     {
       "term": "tsunami",
@@ -389,7 +389,7 @@
       "ipaUk": "/tsuːˈnɑːmi/",
       "ipaUs": "/tsuːˈnɑːmi/",
       "example": "The tsunami destroyed many coastal villages.",
-      "exampleTranslation": "Sóng thần đã phá huỷ nhiều ngôi làng ven biển."
+      "exampleVi": "Sóng thần đã phá huỷ nhiều ngôi làng ven biển."
     },
     {
       "term": "warming",
@@ -398,7 +398,7 @@
       "ipaUk": "/ˈwɔːmɪŋ/",
       "ipaUs": "/ˈwɔːrmɪŋ/",
       "example": "Global warming is a serious environmental issue.",
-      "exampleTranslation": "Sự ấm lên toàn cầu là một vấn đề môi trường nghiêm trọng."
+      "exampleVi": "Sự ấm lên toàn cầu là một vấn đề môi trường nghiêm trọng."
     },
     {
       "term": "worm",
@@ -407,7 +407,7 @@
       "ipaUk": "/wɜːm/",
       "ipaUs": "/wɜːrm/",
       "example": "The bird pulled a worm out of the ground.",
-      "exampleTranslation": "Con chim kéo một con giun ra khỏi mặt đất."
+      "exampleVi": "Con chim kéo một con giun ra khỏi mặt đất."
     },
     {
       "term": "renewable energy",
@@ -416,7 +416,7 @@
       "ipaUk": "/rɪˈnjuːəbl ˈenədʒi/",
       "ipaUs": "/riˈnuːəbl ˈenərdʒi/",
       "example": "Solar power is a form of renewable energy.",
-      "exampleTranslation": "Năng lượng mặt trời là một dạng năng lượng tái tạo."
+      "exampleVi": "Năng lượng mặt trời là một dạng năng lượng tái tạo."
     },
     {
       "term": "animal welfare",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˈænɪml ˈwelfeə(r)/",
       "ipaUs": "/ˈænɪml ˈwelfer/",
       "example": "The farm earned an animal welfare label for its free-range barns.",
-      "exampleTranslation": "Trang trại đã giành được nhãn phúc lợi động vật cho các chuồng nuôi thả tự do."
+      "exampleVi": "Trang trại đã giành được nhãn phúc lợi động vật cho các chuồng nuôi thả tự do."
     },
     {
       "term": "carbon dioxide",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˌkɑːbən daɪˈɒksaɪd/",
       "ipaUs": "/ˌkɑːrbən daɪˈɑːksaɪd/",
       "example": "Trees absorb carbon dioxide from the air.",
-      "exampleTranslation": "Cây xanh hấp thụ khí CO2 từ không khí."
+      "exampleVi": "Cây xanh hấp thụ khí CO2 từ không khí."
     },
     {
       "term": "carbon reduction",
@@ -443,7 +443,7 @@
       "ipaUk": "/ˈkɑːbən rɪˈdʌkʃn/",
       "ipaUs": "/ˈkɑːrbən rɪˈdʌkʃn/",
       "example": "The steel plant tied bonuses to carbon reduction targets.",
-      "exampleTranslation": "Nhà máy thép gắn tiền thưởng với các mục tiêu cắt giảm khí thải carbon."
+      "exampleVi": "Nhà máy thép gắn tiền thưởng với các mục tiêu cắt giảm khí thải carbon."
     },
     {
       "term": "clean cooking",
@@ -452,7 +452,7 @@
       "ipaUk": "/kliːn ˈkʊkɪŋ/",
       "ipaUs": "/kliːn ˈkʊkɪŋ/",
       "example": "Gas stoves brought clean cooking to villages that burned firewood.",
-      "exampleTranslation": "Bếp gas đã mang lại cách nấu ăn bằng năng lượng sạch cho những ngôi làng trước đây đốt củi."
+      "exampleVi": "Bếp gas đã mang lại cách nấu ăn bằng năng lượng sạch cho những ngôi làng trước đây đốt củi."
     },
     {
       "term": "coastal protection",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈkəʊstl prəˈtekʃn/",
       "ipaUs": "/ˈkoʊstl prəˈtekʃn/",
       "example": "Restored dunes now provide natural coastal protection.",
-      "exampleTranslation": "Những cồn cát được khôi phục nay mang lại sự bảo vệ tự nhiên cho vùng ven biển."
+      "exampleVi": "Những cồn cát được khôi phục nay mang lại sự bảo vệ tự nhiên cho vùng ven biển."
     },
     {
       "term": "endangered",
@@ -470,7 +470,7 @@
       "ipaUk": "/ɪnˈdeɪndʒəd/",
       "ipaUs": "/ɪnˈdeɪndʒərd/",
       "example": "The tiger is an endangered species.",
-      "exampleTranslation": "Hổ là một loài có nguy cơ tuyệt chủng."
+      "exampleVi": "Hổ là một loài có nguy cơ tuyệt chủng."
     },
     {
       "term": "energy efficiency",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈenədʒi ɪˈfɪʃnsi/",
       "ipaUs": "/ˈenərdʒi ɪˈfɪʃnsi/",
       "example": "New boilers raised the building's energy efficiency overnight.",
-      "exampleTranslation": "Những nồi hơi mới đã nâng cao hiệu quả sử dụng năng lượng của toà nhà chỉ sau một đêm."
+      "exampleVi": "Những nồi hơi mới đã nâng cao hiệu quả sử dụng năng lượng của toà nhà chỉ sau một đêm."
     },
     {
       "term": "environmental standards",
@@ -488,7 +488,7 @@
       "ipaUk": "/ɪnˌvaɪrənˈmentl ˈstændədz/",
       "ipaUs": "/ɪnˌvaɪrənˈmentl ˈstændərdz/",
       "example": "Suppliers must meet strict environmental standards to win contracts.",
-      "exampleTranslation": "Nhà cung cấp phải đáp ứng tiêu chuẩn môi trường nghiêm ngặt để giành được hợp đồng."
+      "exampleVi": "Nhà cung cấp phải đáp ứng tiêu chuẩn môi trường nghiêm ngặt để giành được hợp đồng."
     },
     {
       "term": "environmentally friendly",
@@ -497,7 +497,7 @@
       "ipaUk": "/ɪnˌvaɪrənˌmentəli ˈfrendli/",
       "ipaUs": "/ɪnˌvaɪrənˌmentəli ˈfrendli/",
       "example": "We only use environmentally friendly cleaning products.",
-      "exampleTranslation": "Chúng tôi chỉ dùng các sản phẩm tẩy rửa thân thiện với môi trường."
+      "exampleVi": "Chúng tôi chỉ dùng các sản phẩm tẩy rửa thân thiện với môi trường."
     },
     {
       "term": "extinct",
@@ -506,7 +506,7 @@
       "ipaUk": "/ɪkˈstɪŋkt/",
       "ipaUs": "/ɪkˈstɪŋkt/",
       "example": "Dinosaurs became extinct millions of years ago.",
-      "exampleTranslation": "Khủng long đã tuyệt chủng từ hàng triệu năm trước."
+      "exampleVi": "Khủng long đã tuyệt chủng từ hàng triệu năm trước."
     },
     {
       "term": "fossil fuel",
@@ -515,7 +515,7 @@
       "ipaUk": "/ˈfɒsl fjuːəl/",
       "ipaUs": "/ˈfɑːsl fjuːəl/",
       "example": "Burning fossil fuels releases carbon dioxide into the atmosphere.",
-      "exampleTranslation": "Việc đốt nhiên liệu hoá thạch thải khí CO2 vào bầu khí quyển."
+      "exampleVi": "Việc đốt nhiên liệu hoá thạch thải khí CO2 vào bầu khí quyển."
     },
     {
       "term": "glacier",
@@ -524,7 +524,7 @@
       "ipaUk": "/ˈɡlæsiə(r)/",
       "ipaUs": "/ˈɡleɪʃər/",
       "example": "Many of the world's glaciers are melting because of rising temperatures.",
-      "exampleTranslation": "Nhiều sông băng trên thế giới đang tan chảy do nhiệt độ tăng."
+      "exampleVi": "Nhiều sông băng trên thế giới đang tan chảy do nhiệt độ tăng."
     },
     {
       "term": "go green",
@@ -533,7 +533,7 @@
       "ipaUk": "/ɡəʊ ɡriːn/",
       "ipaUs": "/ɡoʊ ɡriːn/",
       "example": "More households are trying to go green.",
-      "exampleTranslation": "Ngày càng nhiều hộ gia đình đang cố gắng chuyển sang lối sống thân thiện môi trường."
+      "exampleVi": "Ngày càng nhiều hộ gia đình đang cố gắng chuyển sang lối sống thân thiện môi trường."
     },
     {
       "term": "greenhouse gas",
@@ -542,7 +542,7 @@
       "ipaUk": "/ˌɡriːnhaʊs ˈɡæs/",
       "ipaUs": "/ˌɡriːnhaʊs ˈɡæs/",
       "example": "Cars and factories produce large amounts of greenhouse gases.",
-      "exampleTranslation": "Ô tô và nhà máy thải ra một lượng lớn khí nhà kính."
+      "exampleVi": "Ô tô và nhà máy thải ra một lượng lớn khí nhà kính."
     },
     {
       "term": "household energy saving",
@@ -551,7 +551,7 @@
       "ipaUk": "/ˈhaʊshəʊld ˈenədʒi ˈseɪvɪŋ/",
       "ipaUs": "/ˈhaʊshoʊld ˈenərdʒi ˈseɪvɪŋ/",
       "example": "Simple draught-proofing drives real household energy saving.",
-      "exampleTranslation": "Việc bịt kín các khe hở đơn giản mang lại hiệu quả tiết kiệm năng lượng thực sự trong gia đình."
+      "exampleVi": "Việc bịt kín các khe hở đơn giản mang lại hiệu quả tiết kiệm năng lượng thực sự trong gia đình."
     },
     {
       "term": "plastic reduction",
@@ -560,7 +560,7 @@
       "ipaUk": "/ˈplæstɪk rɪˈdʌkʃn/",
       "ipaUs": "/ˈplæstɪk rɪˈdʌkʃn/",
       "example": "A deposit scheme drove sharp plastic reduction.",
-      "exampleTranslation": "Một chương trình đặt cọc đã thúc đẩy việc cắt giảm rác thải nhựa mạnh mẽ."
+      "exampleVi": "Một chương trình đặt cọc đã thúc đẩy việc cắt giảm rác thải nhựa mạnh mẽ."
     },
     {
       "term": "protected area",
@@ -569,7 +569,7 @@
       "ipaUk": "/prəˈtektɪd ˈeəriə/",
       "ipaUs": "/prəˈtektɪd ˈeriə/",
       "example": "Poaching fell once the forest became a protected area; protected areas now cover a tenth of the country.",
-      "exampleTranslation": "Nạn săn trộm giảm sau khi khu rừng trở thành khu vực được bảo tồn; các khu bảo tồn nay bao phủ một phần mười diện tích cả nước."
+      "exampleVi": "Nạn săn trộm giảm sau khi khu rừng trở thành khu vực được bảo tồn; các khu bảo tồn nay bao phủ một phần mười diện tích cả nước."
     },
     {
       "term": "renewable",
@@ -578,7 +578,7 @@
       "ipaUk": "/rɪˈnjuːəbl/",
       "ipaUs": "/rɪˈnuːəbl/",
       "example": "Wind and solar power are renewable sources of energy.",
-      "exampleTranslation": "Năng lượng gió và năng lượng mặt trời là những nguồn năng lượng tái tạo."
+      "exampleVi": "Năng lượng gió và năng lượng mặt trời là những nguồn năng lượng tái tạo."
     },
     {
       "term": "seed diversity",
@@ -587,7 +587,7 @@
       "ipaUk": "/siːd daɪˈvɜːsəti/",
       "ipaUs": "/siːd daɪˈvɜːrsəti/",
       "example": "A village seed bank protects local seed diversity.",
-      "exampleTranslation": "Một ngân hàng hạt giống của làng bảo vệ sự đa dạng nguồn giống tại địa phương."
+      "exampleVi": "Một ngân hàng hạt giống của làng bảo vệ sự đa dạng nguồn giống tại địa phương."
     },
     {
       "term": "soil conservation",
@@ -596,7 +596,7 @@
       "ipaUk": "/sɔɪl ˌkɒnsəˈveɪʃn/",
       "ipaUs": "/sɔɪl ˌkɑːnsərˈveɪʃn/",
       "example": "Terracing is the oldest form of soil conservation here.",
-      "exampleTranslation": "Làm ruộng bậc thang là hình thức bảo tồn đất lâu đời nhất ở đây."
+      "exampleVi": "Làm ruộng bậc thang là hình thức bảo tồn đất lâu đời nhất ở đây."
     },
     {
       "term": "waste management",
@@ -605,7 +605,7 @@
       "ipaUk": "/weɪst ˈmænɪdʒmənt/",
       "ipaUs": "/weɪst ˈmænɪdʒmənt/",
       "example": "The city's waste management turns food scraps into compost.",
-      "exampleTranslation": "Hệ thống quản lý chất thải của thành phố biến thức ăn thừa thành phân hữu cơ."
+      "exampleVi": "Hệ thống quản lý chất thải của thành phố biến thức ăn thừa thành phân hữu cơ."
     },
     {
       "term": "water conservation",
@@ -614,7 +614,7 @@
       "ipaUk": "/ˈwɔːtə(r) ˌkɒnsəˈveɪʃn/",
       "ipaUs": "/ˈwɔːtər ˌkɑːnsərˈveɪʃn/",
       "example": "Drip lines made water conservation easy for the orchard.",
-      "exampleTranslation": "Hệ thống tưới nhỏ giọt giúp việc bảo tồn nguồn nước trở nên dễ dàng cho vườn cây ăn quả."
+      "exampleVi": "Hệ thống tưới nhỏ giọt giúp việc bảo tồn nguồn nước trở nên dễ dàng cho vườn cây ăn quả."
     },
     {
       "term": "wildlife protection",
@@ -623,7 +623,7 @@
       "ipaUk": "/ˈwaɪldlaɪf prəˈtekʃn/",
       "ipaUs": "/ˈwaɪldlaɪf prəˈtekʃn/",
       "example": "Rangers enforce wildlife protection in the reserve.",
-      "exampleTranslation": "Các kiểm lâm thực thi việc bảo vệ động vật hoang dã trong khu bảo tồn."
+      "exampleVi": "Các kiểm lâm thực thi việc bảo vệ động vật hoang dã trong khu bảo tồn."
     }
   ]
 }

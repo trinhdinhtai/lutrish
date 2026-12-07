@@ -11,7 +11,7 @@
       "ipaUk": "/ɡreɪd/",
       "ipaUs": "/ɡreɪd/",
       "example": "I got a good grade on my test.",
-      "exampleTranslation": "Tôi đã đạt điểm tốt trong bài kiểm tra."
+      "exampleVi": "Tôi đã đạt điểm tốt trong bài kiểm tra."
     },
     {
       "term": "revise",
@@ -20,7 +20,7 @@
       "ipaUk": "/rɪˈvaɪz/",
       "ipaUs": "/rɪˈvaɪz/",
       "example": "She needs to revise her essay before submitting it.",
-      "exampleTranslation": "Cô ấy cần sửa đổi bài luận trước khi nộp."
+      "exampleVi": "Cô ấy cần sửa đổi bài luận trước khi nộp."
     },
     {
       "term": "academic",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˌækəˈdemɪk/",
       "ipaUs": "/ˌækəˈdemɪk/",
       "example": "She has a strong academic background.",
-      "exampleTranslation": "Cô ấy có nền tảng học thuật vững chắc."
+      "exampleVi": "Cô ấy có nền tảng học thuật vững chắc."
     },
     {
       "term": "advanced",
@@ -38,7 +38,7 @@
       "ipaUk": "/ədˈvɑːnst/",
       "ipaUs": "/ədˈvænst/",
       "example": "She is taking an advanced English course this term.",
-      "exampleTranslation": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao."
+      "exampleVi": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao."
     },
     {
       "term": "assignment",
@@ -47,7 +47,7 @@
       "ipaUk": "/əˈsaɪnmənt/",
       "ipaUs": "/əˈsaɪnmənt/",
       "example": "I have a maths assignment due tomorrow.",
-      "exampleTranslation": "Tôi có bài tập toán phải nộp vào ngày mai."
+      "exampleVi": "Tôi có bài tập toán phải nộp vào ngày mai."
     },
     {
       "term": "campus",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈkæmpəs/",
       "ipaUs": "/ˈkæmpəs/",
       "example": "The students walked across the campus.",
-      "exampleTranslation": "Các sinh viên đi bộ qua khuôn viên trường."
+      "exampleVi": "Các sinh viên đi bộ qua khuôn viên trường."
     },
     {
       "term": "educate",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈedʒukeɪt/",
       "ipaUs": "/ˈedʒukeɪt/",
       "example": "She was educated at a school in London.",
-      "exampleTranslation": "Cô ấy được học ở một trường tại London."
+      "exampleVi": "Cô ấy được học ở một trường tại London."
     },
     {
       "term": "educated",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈedʒukeɪtɪd/",
       "ipaUs": "/ˈedʒukeɪtɪd/",
       "example": "She is an educated woman with a master's degree.",
-      "exampleTranslation": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ."
+      "exampleVi": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ."
     },
     {
       "term": "educational",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˌedʒuˈkeɪʃənl/",
       "ipaUs": "/ˌedʒuˈkeɪʃənl/",
       "example": "We watched an educational video about animals.",
-      "exampleTranslation": "Chúng tôi đã xem một video giáo dục về động vật."
+      "exampleVi": "Chúng tôi đã xem một video giáo dục về động vật."
     },
     {
       "term": "graduate",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈɡrædʒueɪt/",
       "ipaUs": "/ˈɡrædʒueɪt/",
       "example": "She graduated from university last year.",
-      "exampleTranslation": "Cô ấy đã tốt nghiệp đại học năm ngoái."
+      "exampleVi": "Cô ấy đã tốt nghiệp đại học năm ngoái."
     },
     {
       "term": "laboratory",
@@ -101,7 +101,7 @@
       "ipaUk": "/ləˈbɒrətri/",
       "ipaUs": "/ˈlæbrətɔːri/",
       "example": "The scientist works in a laboratory.",
-      "exampleTranslation": "Nhà khoa học làm việc trong một phòng thí nghiệm."
+      "exampleVi": "Nhà khoa học làm việc trong một phòng thí nghiệm."
     },
     {
       "term": "literature",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈlɪtrətʃə(r)/",
       "ipaUs": "/ˈlɪtrətʃər/",
       "example": "She studied English literature at university.",
-      "exampleTranslation": "Cô ấy học văn học Anh ở đại học."
+      "exampleVi": "Cô ấy học văn học Anh ở đại học."
     },
     {
       "term": "qualification",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˌkwɒlɪfɪˈkeɪʃn/",
       "ipaUs": "/ˌkwɑːlɪfɪˈkeɪʃn/",
       "example": "He has the necessary qualifications for the job.",
-      "exampleTranslation": "Anh ấy có các bằng cấp cần thiết cho công việc."
+      "exampleVi": "Anh ấy có các bằng cấp cần thiết cho công việc."
     },
     {
       "term": "qualified",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈkwɒlɪfaɪd/",
       "ipaUs": "/ˈkwɑːlɪfaɪd/",
       "example": "He is a qualified teacher.",
-      "exampleTranslation": "Anh ấy là một giáo viên đủ tiêu chuẩn."
+      "exampleVi": "Anh ấy là một giáo viên đủ tiêu chuẩn."
     },
     {
       "term": "qualify",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈkwɒlɪfaɪ/",
       "ipaUs": "/ˈkwɑːlɪfaɪ/",
       "example": "She qualified as a doctor last year.",
-      "exampleTranslation": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái."
+      "exampleVi": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái."
     },
     {
       "term": "reference",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈrefrəns/",
       "ipaUs": "/ˈrefrəns/",
       "example": "You need to include a list of references at the end of your essay.",
-      "exampleTranslation": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận."
+      "exampleVi": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận."
     },
     {
       "term": "secondary",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈsekəndri/",
       "ipaUs": "/ˈsekənderi/",
       "example": "She teaches at a secondary school.",
-      "exampleTranslation": "Cô ấy dạy ở một trường trung học."
+      "exampleVi": "Cô ấy dạy ở một trường trung học."
     }
   ]
 }

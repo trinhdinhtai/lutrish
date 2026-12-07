@@ -11,7 +11,7 @@
       "ipaUk": "/ˈtrænzɪt/",
       "ipaUs": "/ˈtrænzɪt/",
       "example": "The goods are in transit.",
-      "exampleTranslation": "Hàng hoá đang được vận chuyển."
+      "exampleVi": "Hàng hoá đang được vận chuyển."
     },
     {
       "term": "anchor",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈæŋkə(r)/",
       "ipaUs": "/ˈæŋkər/",
       "example": "The ship dropped anchor in the bay.",
-      "exampleTranslation": "Con tàu thả neo trong vịnh."
+      "exampleVi": "Con tàu thả neo trong vịnh."
     },
     {
       "term": "auto",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈɔːtəʊ/",
       "ipaUs": "/ˈɔːtoʊ/",
       "example": "He drives an auto to work.",
-      "exampleTranslation": "Anh ấy lái xe hơi đi làm."
+      "exampleVi": "Anh ấy lái xe hơi đi làm."
     },
     {
       "term": "breakdown",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈbreɪkdaʊn/",
       "ipaUs": "/ˈbreɪkdaʊn/",
       "example": "The car had a breakdown on the motorway.",
-      "exampleTranslation": "Chiếc xe bị hỏng trên đường cao tốc."
+      "exampleVi": "Chiếc xe bị hỏng trên đường cao tốc."
     },
     {
       "term": "carriage",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈkærɪdʒ/",
       "ipaUs": "/ˈkærɪdʒ/",
       "example": "The first-class carriage was very comfortable.",
-      "exampleTranslation": "Toa hạng nhất rất thoải mái."
+      "exampleVi": "Toa hạng nhất rất thoải mái."
     },
     {
       "term": "collision",
@@ -56,7 +56,7 @@
       "ipaUk": "/kəˈlɪʒn/",
       "ipaUs": "/kəˈlɪʒn/",
       "example": "The collision between the two cars caused a traffic jam.",
-      "exampleTranslation": "Vụ va chạm giữa hai chiếc xe hơi đã gây tắc đường."
+      "exampleVi": "Vụ va chạm giữa hai chiếc xe hơi đã gây tắc đường."
     },
     {
       "term": "embark",
@@ -65,7 +65,7 @@
       "ipaUk": "/ɪmˈbɑːk/",
       "ipaUs": "/ɪmˈbɑːrk/",
       "example": "We will embark on the ship at noon.",
-      "exampleTranslation": "Chúng tôi sẽ lên tàu vào buổi trưa."
+      "exampleVi": "Chúng tôi sẽ lên tàu vào buổi trưa."
     },
     {
       "term": "fleet",
@@ -74,7 +74,7 @@
       "ipaUk": "/fliːt/",
       "ipaUs": "/fliːt/",
       "example": "The fleet of ships sailed into the harbour.",
-      "exampleTranslation": "Hạm đội tàu tiến vào bến cảng."
+      "exampleVi": "Hạm đội tàu tiến vào bến cảng."
     },
     {
       "term": "foreigner",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈfɒrənə(r)/",
       "ipaUs": "/ˈfɔːrənər/",
       "example": "As a foreigner, she had to learn the local customs.",
-      "exampleTranslation": "Là một người nước ngoài, cô ấy phải học các phong tục địa phương."
+      "exampleVi": "Là một người nước ngoài, cô ấy phải học các phong tục địa phương."
     },
     {
       "term": "gear",
@@ -92,7 +92,7 @@
       "ipaUk": "/ɡɪə(r)/",
       "ipaUs": "/ɡɪr/",
       "example": "He shifted into first gear and drove away.",
-      "exampleTranslation": "Anh ấy chuyển sang số một và lái xe đi."
+      "exampleVi": "Anh ấy chuyển sang số một và lái xe đi."
     },
     {
       "term": "junction",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈdʒʌŋkʃn/",
       "ipaUs": "/ˈdʒʌŋkʃn/",
       "example": "Turn left at the junction of the two roads.",
-      "exampleTranslation": "Rẽ trái tại giao lộ của hai con đường."
+      "exampleVi": "Rẽ trái tại giao lộ của hai con đường."
     },
     {
       "term": "landmark",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈlændmɑːk/",
       "ipaUs": "/ˈlændmɑːrk/",
       "example": "The tower is a famous landmark.",
-      "exampleTranslation": "Toà tháp là một cột mốc nổi tiếng."
+      "exampleVi": "Toà tháp là một cột mốc nổi tiếng."
     },
     {
       "term": "lobby",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈlɒbi/",
       "ipaUs": "/ˈlɑːbi/",
       "example": "We waited in the hotel lobby.",
-      "exampleTranslation": "Chúng tôi đợi ở sảnh khách sạn."
+      "exampleVi": "Chúng tôi đợi ở sảnh khách sạn."
     },
     {
       "term": "motorist",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈməʊtərɪst/",
       "ipaUs": "/ˈmoʊtərɪst/",
       "example": "The motorist stopped at the red light.",
-      "exampleTranslation": "Người lái xe dừng lại ở đèn đỏ."
+      "exampleVi": "Người lái xe dừng lại ở đèn đỏ."
     },
     {
       "term": "outing",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈaʊtɪŋ/",
       "ipaUs": "/ˈaʊtɪŋ/",
       "example": "The school organised an outing to the zoo.",
-      "exampleTranslation": "Trường đã tổ chức một chuyến đi chơi đến sở thú."
+      "exampleVi": "Trường đã tổ chức một chuyến đi chơi đến sở thú."
     },
     {
       "term": "shipping",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈʃɪpɪŋ/",
       "ipaUs": "/ˈʃɪpɪŋ/",
       "example": "The shipping industry is vital to the economy.",
-      "exampleTranslation": "Ngành tàu bè rất quan trọng với nền kinh tế."
+      "exampleVi": "Ngành tàu bè rất quan trọng với nền kinh tế."
     },
     {
       "term": "steer",
@@ -155,7 +155,7 @@
       "ipaUk": "/stɪə(r)/",
       "ipaUs": "/stɪr/",
       "example": "He steered the boat towards the shore.",
-      "exampleTranslation": "Anh ấy lái con thuyền về phía bờ."
+      "exampleVi": "Anh ấy lái con thuyền về phía bờ."
     },
     {
       "term": "suite",
@@ -164,7 +164,7 @@
       "ipaUk": "/swiːt/",
       "ipaUs": "/swiːt/",
       "example": "We booked a suite at the hotel.",
-      "exampleTranslation": "Chúng tôi đã đặt một dãy phòng tại khách sạn."
+      "exampleVi": "Chúng tôi đã đặt một dãy phòng tại khách sạn."
     },
     {
       "term": "toll",
@@ -173,7 +173,7 @@
       "ipaUk": "/təʊl/",
       "ipaUs": "/toʊl/",
       "example": "You have to pay a toll to cross the bridge.",
-      "exampleTranslation": "Bạn phải trả phí cầu đường để qua cầu."
+      "exampleVi": "Bạn phải trả phí cầu đường để qua cầu."
     },
     {
       "term": "trailer",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈtreɪlə(r)/",
       "ipaUs": "/ˈtreɪlər/",
       "example": "The lorry was pulling a trailer full of goods.",
-      "exampleTranslation": "Chiếc xe tải đang kéo một rơ moóc đầy hàng hoá."
+      "exampleVi": "Chiếc xe tải đang kéo một rơ moóc đầy hàng hoá."
     },
     {
       "term": "vessel",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈvesl/",
       "ipaUs": "/ˈvesl/",
       "example": "The fishing vessel returned to port after a long trip.",
-      "exampleTranslation": "Tàu đánh cá trở về cảng sau chuyến đi dài."
+      "exampleVi": "Tàu đánh cá trở về cảng sau chuyến đi dài."
     }
   ]
 }

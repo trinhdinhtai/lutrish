@@ -11,7 +11,7 @@
       "ipaUk": "/aɪˈdentɪfaɪ/",
       "ipaUs": "/aɪˈdentɪfaɪ/",
       "example": "Can you identify the man in this photo?",
-      "exampleTranslation": "Bạn có thể nhận dạng người đàn ông trong bức ảnh này không?"
+      "exampleVi": "Bạn có thể nhận dạng người đàn ông trong bức ảnh này không?"
     },
     {
       "term": "involve",
@@ -20,7 +20,7 @@
       "ipaUk": "/ɪnˈvɒlv/",
       "ipaUs": "/ɪnˈvɑːlv/",
       "example": "The job involves a lot of travel.",
-      "exampleTranslation": "Công việc này bao gồm nhiều chuyến đi."
+      "exampleVi": "Công việc này bao gồm nhiều chuyến đi."
     },
     {
       "term": "achieve",
@@ -29,7 +29,7 @@
       "ipaUk": "/əˈtʃiːv/",
       "ipaUs": "/əˈtʃiːv/",
       "example": "She worked hard and achieved good grades this term.",
-      "exampleTranslation": "Cô ấy học chăm chỉ và đạt điểm cao trong học kỳ này."
+      "exampleVi": "Cô ấy học chăm chỉ và đạt điểm cao trong học kỳ này."
     },
     {
       "term": "affect",
@@ -38,7 +38,7 @@
       "ipaUk": "/əˈfekt/",
       "ipaUs": "/əˈfekt/",
       "example": "The weather can affect your mood.",
-      "exampleTranslation": "Thời tiết có thể ảnh hưởng đến tâm trạng của bạn."
+      "exampleVi": "Thời tiết có thể ảnh hưởng đến tâm trạng của bạn."
     },
     {
       "term": "remove",
@@ -47,7 +47,7 @@
       "ipaUk": "/rɪˈmuːv/",
       "ipaUs": "/rɪˈmuːv/",
       "example": "The police removed the protesters from the building.",
-      "exampleTranslation": "Cảnh sát đã đưa những người biểu tình ra khỏi toà nhà."
+      "exampleVi": "Cảnh sát đã đưa những người biểu tình ra khỏi toà nhà."
     },
     {
       "term": "accept",
@@ -56,7 +56,7 @@
       "ipaUk": "/əkˈsept/",
       "ipaUs": "/əkˈsept/",
       "example": "I accept your invitation to the party.",
-      "exampleTranslation": "Tôi chấp nhận lời mời dự tiệc của bạn."
+      "exampleVi": "Tôi chấp nhận lời mời dự tiệc của bạn."
     },
     {
       "term": "act",
@@ -65,7 +65,7 @@
       "ipaUk": "/ækt/",
       "ipaUs": "/ækt/",
       "example": "We must act quickly to solve the problem.",
-      "exampleTranslation": "Chúng ta phải hành động nhanh chóng để giải quyết vấn đề."
+      "exampleVi": "Chúng ta phải hành động nhanh chóng để giải quyết vấn đề."
     },
     {
       "term": "allow",
@@ -74,7 +74,7 @@
       "ipaUk": "/əˈlaʊ/",
       "ipaUs": "/əˈlaʊ/",
       "example": "My parents allow me to stay up late.",
-      "exampleTranslation": "Bố mẹ tôi cho phép tôi thức khuya."
+      "exampleVi": "Bố mẹ tôi cho phép tôi thức khuya."
     },
     {
       "term": "appear",
@@ -83,7 +83,7 @@
       "ipaUk": "/əˈpɪə(r)/",
       "ipaUs": "/əˈpɪr/",
       "example": "A rainbow appeared after the rain.",
-      "exampleTranslation": "Một cầu vồng xuất hiện sau cơn mưa."
+      "exampleVi": "Một cầu vồng xuất hiện sau cơn mưa."
     },
     {
       "term": "avoid",
@@ -92,7 +92,7 @@
       "ipaUk": "/əˈvɔɪd/",
       "ipaUs": "/əˈvɔɪd/",
       "example": "She avoids eating fast food to stay healthy.",
-      "exampleTranslation": "Cô ấy tránh ăn đồ ăn nhanh để giữ sức khoẻ."
+      "exampleVi": "Cô ấy tránh ăn đồ ăn nhanh để giữ sức khoẻ."
     },
     {
       "term": "burn",
@@ -101,7 +101,7 @@
       "ipaUk": "/bɜːn/",
       "ipaUs": "/bɜːrn/",
       "example": "The fire burned brightly.",
-      "exampleTranslation": "Ngọn lửa cháy sáng."
+      "exampleVi": "Ngọn lửa cháy sáng."
     },
     {
       "term": "catch",
@@ -110,7 +110,7 @@
       "ipaUk": "/kætʃ/",
       "ipaUs": "/kætʃ/",
       "example": "She caught the ball with one hand.",
-      "exampleTranslation": "Cô ấy bắt bóng bằng một tay."
+      "exampleVi": "Cô ấy bắt bóng bằng một tay."
     },
     {
       "term": "collect",
@@ -119,7 +119,7 @@
       "ipaUk": "/kəˈlekt/",
       "ipaUs": "/kəˈlekt/",
       "example": "She collects stamps from different countries.",
-      "exampleTranslation": "Cô ấy sưu tầm tem từ các quốc gia khác nhau."
+      "exampleVi": "Cô ấy sưu tầm tem từ các quốc gia khác nhau."
     },
     {
       "term": "consider",
@@ -128,7 +128,7 @@
       "ipaUk": "/kənˈsɪdə(r)/",
       "ipaUs": "/kənˈsɪdər/",
       "example": "Please consider my proposal before you decide.",
-      "exampleTranslation": "Vui lòng xem xét đề xuất của tôi trước khi bạn quyết định."
+      "exampleVi": "Vui lòng xem xét đề xuất của tôi trước khi bạn quyết định."
     },
     {
       "term": "contain",
@@ -137,7 +137,7 @@
       "ipaUk": "/kənˈteɪn/",
       "ipaUs": "/kənˈteɪn/",
       "example": "This box contains old photographs.",
-      "exampleTranslation": "Chiếc hộp này chứa những bức ảnh cũ."
+      "exampleVi": "Chiếc hộp này chứa những bức ảnh cũ."
     },
     {
       "term": "continue",
@@ -146,7 +146,7 @@
       "ipaUk": "/kənˈtɪnjuː/",
       "ipaUs": "/kənˈtɪnjuː/",
       "example": "Please continue reading the book.",
-      "exampleTranslation": "Xin hãy tiếp tục đọc cuốn sách."
+      "exampleVi": "Xin hãy tiếp tục đọc cuốn sách."
     },
     {
       "term": "cover",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈkʌvə(r)/",
       "ipaUs": "/ˈkʌvər/",
       "example": "She covered the table with a cloth.",
-      "exampleTranslation": "Cô ấy phủ một tấm vải lên bàn."
+      "exampleVi": "Cô ấy phủ một tấm vải lên bàn."
     },
     {
       "term": "develop",
@@ -164,7 +164,7 @@
       "ipaUk": "/dɪˈveləp/",
       "ipaUs": "/dɪˈveləp/",
       "example": "Children develop quickly when they are young.",
-      "exampleTranslation": "Trẻ em phát triển nhanh khi chúng còn nhỏ."
+      "exampleVi": "Trẻ em phát triển nhanh khi chúng còn nhỏ."
     },
     {
       "term": "disappear",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˌdɪsəˈpɪə(r)/",
       "ipaUs": "/ˌdɪsəˈpɪr/",
       "example": "The sun disappeared behind a cloud.",
-      "exampleTranslation": "Mặt trời biến mất sau một đám mây."
+      "exampleVi": "Mặt trời biến mất sau một đám mây."
     },
     {
       "term": "drop",
@@ -182,7 +182,7 @@
       "ipaUk": "/drɒp/",
       "ipaUs": "/drɑːp/",
       "example": "Be careful not to drop the glass.",
-      "exampleTranslation": "Cẩn thận đừng làm rơi cái cốc."
+      "exampleVi": "Cẩn thận đừng làm rơi cái cốc."
     },
     {
       "term": "enter",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈentə(r)/",
       "ipaUs": "/ˈentər/",
       "example": "Please knock before you enter the room.",
-      "exampleTranslation": "Vui lòng gõ cửa trước khi bạn bước vào phòng."
+      "exampleVi": "Vui lòng gõ cửa trước khi bạn bước vào phòng."
     },
     {
       "term": "fail",
@@ -200,7 +200,7 @@
       "ipaUk": "/feɪl/",
       "ipaUs": "/feɪl/",
       "example": "I failed my driving test.",
-      "exampleTranslation": "Tôi đã thất bại bài kiểm tra lái xe."
+      "exampleVi": "Tôi đã thất bại bài kiểm tra lái xe."
     },
     {
       "term": "hide",
@@ -209,7 +209,7 @@
       "ipaUk": "/haɪd/",
       "ipaUs": "/haɪd/",
       "example": "She hides her diary under the bed.",
-      "exampleTranslation": "Cô ấy giấu nhật ký dưới gầm giường."
+      "exampleVi": "Cô ấy giấu nhật ký dưới gầm giường."
     },
     {
       "term": "hit",
@@ -218,7 +218,7 @@
       "ipaUk": "/hɪt/",
       "ipaUs": "/hɪt/",
       "example": "He hit the ball with the bat.",
-      "exampleTranslation": "Anh ấy đánh quả bóng bằng gậy."
+      "exampleVi": "Anh ấy đánh quả bóng bằng gậy."
     },
     {
       "term": "hold",
@@ -227,7 +227,7 @@
       "ipaUk": "/həʊld/",
       "ipaUs": "/hoʊld/",
       "example": "She held the baby in her arms.",
-      "exampleTranslation": "Cô ấy bế em bé trong vòng tay."
+      "exampleVi": "Cô ấy bế em bé trong vòng tay."
     },
     {
       "term": "increase",
@@ -236,7 +236,7 @@
       "ipaUk": "/ɪnˈkriːs/",
       "ipaUs": "/ɪnˈkriːs/",
       "example": "The price of food has increased.",
-      "exampleTranslation": "Giá thực phẩm đã tăng lên."
+      "exampleVi": "Giá thực phẩm đã tăng lên."
     },
     {
       "term": "jump",
@@ -245,7 +245,7 @@
       "ipaUk": "/dʒʌmp/",
       "ipaUs": "/dʒʌmp/",
       "example": "The cat jumped onto the table.",
-      "exampleTranslation": "Con mèo nhảy lên bàn."
+      "exampleVi": "Con mèo nhảy lên bàn."
     },
     {
       "term": "knock",
@@ -254,7 +254,7 @@
       "ipaUk": "/nɒk/",
       "ipaUs": "/nɑːk/",
       "example": "Please knock before you enter.",
-      "exampleTranslation": "Vui lòng gõ cửa trước khi vào."
+      "exampleVi": "Vui lòng gõ cửa trước khi vào."
     },
     {
       "term": "lift",
@@ -263,7 +263,7 @@
       "ipaUk": "/lɪft/",
       "ipaUs": "/lɪft/",
       "example": "She lifted the box onto the shelf.",
-      "exampleTranslation": "Cô ấy nâng cái hộp lên kệ."
+      "exampleVi": "Cô ấy nâng cái hộp lên kệ."
     },
     {
       "term": "notice",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈnəʊtɪs/",
       "ipaUs": "/ˈnoʊtɪs/",
       "example": "I noticed a strange sound.",
-      "exampleTranslation": "Tôi nhận thấy một âm thanh lạ."
+      "exampleVi": "Tôi nhận thấy một âm thanh lạ."
     },
     {
       "term": "offer",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈɒfə(r)/",
       "ipaUs": "/ˈɔːfər/",
       "example": "She offered me a cup of tea.",
-      "exampleTranslation": "Cô ấy mời tôi một tách trà."
+      "exampleVi": "Cô ấy mời tôi một tách trà."
     },
     {
       "term": "pick",
@@ -290,7 +290,7 @@
       "ipaUk": "/pɪk/",
       "ipaUs": "/pɪk/",
       "example": "She picked the red dress for the party.",
-      "exampleTranslation": "Cô ấy đã chọn chiếc váy đỏ cho bữa tiệc."
+      "exampleVi": "Cô ấy đã chọn chiếc váy đỏ cho bữa tiệc."
     },
     {
       "term": "prevent",
@@ -299,7 +299,7 @@
       "ipaUk": "/prɪˈvent/",
       "ipaUs": "/prɪˈvent/",
       "example": "Seat belts help prevent injuries in car accidents.",
-      "exampleTranslation": "Dây an toàn giúp ngăn chặn thương tích trong tai nạn xe hơi."
+      "exampleVi": "Dây an toàn giúp ngăn chặn thương tích trong tai nạn xe hơi."
     },
     {
       "term": "protect",
@@ -308,7 +308,7 @@
       "ipaUk": "/prəˈtekt/",
       "ipaUs": "/prəˈtekt/",
       "example": "Parents protect their children from danger.",
-      "exampleTranslation": "Cha mẹ bảo vệ con cái khỏi nguy hiểm."
+      "exampleVi": "Cha mẹ bảo vệ con cái khỏi nguy hiểm."
     },
     {
       "term": "provide",
@@ -317,7 +317,7 @@
       "ipaUk": "/prəˈvaɪd/",
       "ipaUs": "/prəˈvaɪd/",
       "example": "The school provides students with books.",
-      "exampleTranslation": "Trường cung cấp sách cho học sinh."
+      "exampleVi": "Trường cung cấp sách cho học sinh."
     },
     {
       "term": "pull",
@@ -326,7 +326,7 @@
       "ipaUk": "/pʊl/",
       "ipaUs": "/pʊl/",
       "example": "He pulled the door open.",
-      "exampleTranslation": "Anh ấy kéo cửa mở ra."
+      "exampleVi": "Anh ấy kéo cửa mở ra."
     },
     {
       "term": "push",
@@ -335,7 +335,7 @@
       "ipaUk": "/pʊʃ/",
       "ipaUs": "/pʊʃ/",
       "example": "She pushed the pushchair up the hill.",
-      "exampleTranslation": "Cô ấy đẩy xe nôi lên đồi."
+      "exampleVi": "Cô ấy đẩy xe nôi lên đồi."
     },
     {
       "term": "raise",
@@ -344,7 +344,7 @@
       "ipaUk": "/reɪz/",
       "ipaUs": "/reɪz/",
       "example": "She raised her hand to ask a question.",
-      "exampleTranslation": "Cô ấy giơ tay lên để hỏi một câu hỏi."
+      "exampleVi": "Cô ấy giơ tay lên để hỏi một câu hỏi."
     },
     {
       "term": "reach",
@@ -353,7 +353,7 @@
       "ipaUk": "/riːtʃ/",
       "ipaUs": "/riːtʃ/",
       "example": "We reached the hotel at midnight.",
-      "exampleTranslation": "Chúng tôi đến khách sạn lúc nửa đêm."
+      "exampleVi": "Chúng tôi đến khách sạn lúc nửa đêm."
     },
     {
       "term": "receive",
@@ -362,7 +362,7 @@
       "ipaUk": "/rɪˈsiːv/",
       "ipaUs": "/rɪˈsiːv/",
       "example": "I received a letter from my friend.",
-      "exampleTranslation": "Tôi đã nhận được một lá thư từ bạn tôi."
+      "exampleVi": "Tôi đã nhận được một lá thư từ bạn tôi."
     },
     {
       "term": "recognise",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈrekəɡnaɪz/",
       "ipaUs": "/ˈrekəɡnaɪz/",
       "example": "I didn't recognise her with her new haircut.",
-      "exampleTranslation": "Tôi đã không nhận ra cô ấy với kiểu tóc mới."
+      "exampleVi": "Tôi đã không nhận ra cô ấy với kiểu tóc mới."
     },
     {
       "term": "recommend",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˌrekəˈmend/",
       "ipaUs": "/ˌrekəˈmend/",
       "example": "I recommend this restaurant for its excellent food.",
-      "exampleTranslation": "Tôi giới thiệu nhà hàng này vì đồ ăn tuyệt vời."
+      "exampleVi": "Tôi giới thiệu nhà hàng này vì đồ ăn tuyệt vời."
     },
     {
       "term": "reduce",
@@ -389,7 +389,7 @@
       "ipaUk": "/rɪˈdjuːs/",
       "ipaUs": "/rɪˈduːs/",
       "example": "We need to reduce the amount of sugar in our diet.",
-      "exampleTranslation": "Chúng ta cần giảm lượng đường trong chế độ ăn uống."
+      "exampleVi": "Chúng ta cần giảm lượng đường trong chế độ ăn uống."
     },
     {
       "term": "refuse",
@@ -398,7 +398,7 @@
       "ipaUk": "/rɪˈfjuːz/",
       "ipaUs": "/rɪˈfjuːz/",
       "example": "He refused to answer the question.",
-      "exampleTranslation": "Anh ấy từ chối trả lời câu hỏi."
+      "exampleVi": "Anh ấy từ chối trả lời câu hỏi."
     },
     {
       "term": "replace",
@@ -407,7 +407,7 @@
       "ipaUk": "/rɪˈpleɪs/",
       "ipaUs": "/rɪˈpleɪs/",
       "example": "I need to replace the batteries.",
-      "exampleTranslation": "Tôi cần thay pin."
+      "exampleVi": "Tôi cần thay pin."
     },
     {
       "term": "rise",
@@ -416,7 +416,7 @@
       "ipaUk": "/raɪz/",
       "ipaUs": "/raɪz/",
       "example": "The sun rises in the east.",
-      "exampleTranslation": "Mặt trời mọc ở phía đông."
+      "exampleVi": "Mặt trời mọc ở phía đông."
     },
     {
       "term": "save",
@@ -425,7 +425,7 @@
       "ipaUk": "/seɪv/",
       "ipaUs": "/seɪv/",
       "example": "The firefighter saved the child from the burning building.",
-      "exampleTranslation": "Lính cứu hoả đã cứu đứa trẻ khỏi toà nhà đang cháy."
+      "exampleVi": "Lính cứu hoả đã cứu đứa trẻ khỏi toà nhà đang cháy."
     },
     {
       "term": "search",
@@ -434,7 +434,7 @@
       "ipaUk": "/sɜːtʃ/",
       "ipaUs": "/sɜːrtʃ/",
       "example": "I searched my room for my keys.",
-      "exampleTranslation": "Tôi đã tìm chìa khoá trong phòng của mình."
+      "exampleVi": "Tôi đã tìm chìa khoá trong phòng của mình."
     },
     {
       "term": "shake",
@@ -443,7 +443,7 @@
       "ipaUk": "/ʃeɪk/",
       "ipaUs": "/ʃeɪk/",
       "example": "Shake the bottle before opening.",
-      "exampleTranslation": "Lắc chai trước khi mở."
+      "exampleVi": "Lắc chai trước khi mở."
     },
     {
       "term": "shut",
@@ -452,7 +452,7 @@
       "ipaUk": "/ʃʌt/",
       "ipaUs": "/ʃʌt/",
       "example": "Please shut the door.",
-      "exampleTranslation": "Làm ơn đóng cửa lại."
+      "exampleVi": "Làm ơn đóng cửa lại."
     },
     {
       "term": "solve",
@@ -461,7 +461,7 @@
       "ipaUk": "/sɒlv/",
       "ipaUs": "/sɑːlv/",
       "example": "Can you solve this maths problem?",
-      "exampleTranslation": "Bạn có thể giải bài toán này không?"
+      "exampleVi": "Bạn có thể giải bài toán này không?"
     },
     {
       "term": "step",
@@ -470,7 +470,7 @@
       "ipaUk": "/step/",
       "ipaUs": "/step/",
       "example": "Take a step forward.",
-      "exampleTranslation": "Bước lên phía trước một bước."
+      "exampleVi": "Bước lên phía trước một bước."
     },
     {
       "term": "succeed",
@@ -479,7 +479,7 @@
       "ipaUk": "/səkˈsiːd/",
       "ipaUs": "/səkˈsiːd/",
       "example": "She worked hard and succeeded.",
-      "exampleTranslation": "Cô ấy làm việc chăm chỉ và đã thành công."
+      "exampleVi": "Cô ấy làm việc chăm chỉ và đã thành công."
     },
     {
       "term": "support",
@@ -488,7 +488,7 @@
       "ipaUk": "/səˈpɔːt/",
       "ipaUs": "/səˈpɔːrt/",
       "example": "My parents support my decision to study abroad.",
-      "exampleTranslation": "Bố mẹ tôi ủng hộ quyết định đi du học của tôi."
+      "exampleVi": "Bố mẹ tôi ủng hộ quyết định đi du học của tôi."
     },
     {
       "term": "throw",
@@ -497,7 +497,7 @@
       "ipaUk": "/θrəʊ/",
       "ipaUs": "/θroʊ/",
       "example": "He throws the ball to his friend.",
-      "exampleTranslation": "Anh ấy ném quả bóng cho bạn mình."
+      "exampleVi": "Anh ấy ném quả bóng cho bạn mình."
     },
     {
       "term": "tool",
@@ -506,7 +506,7 @@
       "ipaUk": "/tuːl/",
       "ipaUs": "/tuːl/",
       "example": "A hammer is a useful tool.",
-      "exampleTranslation": "Búa là một dụng cụ hữu ích."
+      "exampleVi": "Búa là một dụng cụ hữu ích."
     },
     {
       "term": "touch",
@@ -515,7 +515,7 @@
       "ipaUk": "/tʌtʃ/",
       "ipaUs": "/tʌtʃ/",
       "example": "She touched the cat gently.",
-      "exampleTranslation": "Cô ấy chạm nhẹ vào con mèo."
+      "exampleVi": "Cô ấy chạm nhẹ vào con mèo."
     },
     {
       "term": "track",
@@ -524,7 +524,7 @@
       "ipaUk": "/træk/",
       "ipaUs": "/træk/",
       "example": "We walked along a narrow track through the forest.",
-      "exampleTranslation": "Chúng tôi đi dọc theo một con đường mòn hẹp xuyên qua khu rừng."
+      "exampleVi": "Chúng tôi đi dọc theo một con đường mòn hẹp xuyên qua khu rừng."
     }
   ]
 }

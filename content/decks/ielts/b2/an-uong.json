@@ -11,7 +11,7 @@
       "ipaUk": "/ˈbɪtə(r)/",
       "ipaUs": "/ˈbɪtər/",
       "example": "The medicine tastes bitter.",
-      "exampleTranslation": "Thuốc có vị đắng."
+      "exampleVi": "Thuốc có vị đắng."
     },
     {
       "term": "chop",
@@ -20,7 +20,7 @@
       "ipaUk": "/tʃɒp/",
       "ipaUs": "/tʃɑːp/",
       "example": "She chopped the onions finely.",
-      "exampleTranslation": "Cô ấy băm nhỏ hành tây."
+      "exampleVi": "Cô ấy băm nhỏ hành tây."
     },
     {
       "term": "dairy",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈdeəri/",
       "ipaUs": "/ˈderi/",
       "example": "The store sells dairy products like milk and cheese.",
-      "exampleTranslation": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai."
+      "exampleVi": "Cửa hàng bán các sản phẩm từ sữa như sữa và phô mai."
     },
     {
       "term": "flavour",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈfleɪvə(r)/",
       "ipaUs": "/ˈfleɪvər/",
       "example": "I love the flavour of chocolate ice cream.",
-      "exampleTranslation": "Tôi thích hương vị kem sô cô la."
+      "exampleVi": "Tôi thích hương vị kem sô cô la."
     },
     {
       "term": "grocery",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈɡrəʊsəri/",
       "ipaUs": "/ˈɡroʊsəri/",
       "example": "I need to buy groceries for the week.",
-      "exampleTranslation": "Tôi cần mua hàng tạp hoá cho tuần này."
+      "exampleVi": "Tôi cần mua hàng tạp hoá cho tuần này."
     },
     {
       "term": "herb",
@@ -56,7 +56,7 @@
       "ipaUk": "/hɜːb/",
       "ipaUs": "/ɜːrb/",
       "example": "Basil is a common herb used in cooking.",
-      "exampleTranslation": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn."
+      "exampleVi": "Húng quế là một loại thảo mộc phổ biến dùng trong nấu ăn."
     },
     {
       "term": "raw",
@@ -65,7 +65,7 @@
       "ipaUk": "/rɔː/",
       "ipaUs": "/rɔː/",
       "example": "Sushi is made with raw fish.",
-      "exampleTranslation": "Sushi được làm từ cá sống."
+      "exampleVi": "Sushi được làm từ cá sống."
     },
     {
       "term": "organic",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɔːˈɡænɪk/",
       "ipaUs": "/ɔːrˈɡænɪk/",
       "example": "I prefer organic vegetables.",
-      "exampleTranslation": "Tôi thích rau hữu cơ hơn."
+      "exampleVi": "Tôi thích rau hữu cơ hơn."
     },
     {
       "term": "protein",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈprəʊtiːn/",
       "ipaUs": "/ˈproʊtiːn/",
       "example": "Eggs are a good source of protein.",
-      "exampleTranslation": "Trứng là nguồn protein tốt."
+      "exampleVi": "Trứng là nguồn protein tốt."
     },
     {
       "term": "spice",
@@ -92,7 +92,7 @@
       "ipaUk": "/spaɪs/",
       "ipaUs": "/spaɪs/",
       "example": "She added some spice to the soup to give it more flavour.",
-      "exampleTranslation": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn."
+      "exampleVi": "Cô ấy thêm một ít gia vị vào súp để làm cho nó đậm đà hơn."
     },
     {
       "term": "swallow",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈswɒləʊ/",
       "ipaUs": "/ˈswɑːloʊ/",
       "example": "He swallowed the pill with a glass of water.",
-      "exampleTranslation": "Anh ấy nuốt viên thuốc với một cốc nước."
+      "exampleVi": "Anh ấy nuốt viên thuốc với một cốc nước."
     },
     {
       "term": "wheat",
@@ -110,7 +110,7 @@
       "ipaUk": "/wiːt/",
       "ipaUs": "/wiːt/",
       "example": "Farmers harvest wheat in the summer.",
-      "exampleTranslation": "Nông dân thu hoạch lúa mì vào mùa hè."
+      "exampleVi": "Nông dân thu hoạch lúa mì vào mùa hè."
     },
     {
       "term": "acquire a taste",
@@ -119,7 +119,7 @@
       "ipaUk": "/əˈkwaɪə(r) ə teɪst/",
       "ipaUs": "/əˈkwaɪər ə teɪst/",
       "example": "Visitors may acquire a taste for local dishes.",
-      "exampleTranslation": "Du khách có thể dần quen và thích các món ăn địa phương."
+      "exampleVi": "Du khách có thể dần quen và thích các món ăn địa phương."
     },
     {
       "term": "crop diversity",
@@ -128,7 +128,7 @@
       "ipaUk": "/krɒp daɪˈvɜːsəti/",
       "ipaUs": "/krɑːp daɪˈvɜːrsəti/",
       "example": "Crop diversity protects farmers when one harvest fails.",
-      "exampleTranslation": "Đa dạng cây trồng bảo vệ nông dân khi một vụ mùa thất bại."
+      "exampleVi": "Đa dạng cây trồng bảo vệ nông dân khi một vụ mùa thất bại."
     },
     {
       "term": "food waste reduction",
@@ -137,7 +137,7 @@
       "ipaUk": "/fuːd weɪst rɪˈdʌkʃn/",
       "ipaUs": "/fuːd weɪst rɪˈdʌkʃn/",
       "example": "Discount shelves are a small win for food waste reduction.",
-      "exampleTranslation": "Các quầy hàng giảm giá là một bước tiến nhỏ trong việc cắt giảm lãng phí thực phẩm."
+      "exampleVi": "Các quầy hàng giảm giá là một bước tiến nhỏ trong việc cắt giảm lãng phí thực phẩm."
     },
     {
       "term": "organic farming",
@@ -146,7 +146,7 @@
       "ipaUk": "/ɔːˈɡænɪk ˈfɑːmɪŋ/",
       "ipaUs": "/ɔːrˈɡænɪk ˈfɑːrmɪŋ/",
       "example": "Organic farming restored earthworms to the depleted soil.",
-      "exampleTranslation": "Nông nghiệp hữu cơ đã giúp giun đất quay trở lại vùng đất bạc màu."
+      "exampleVi": "Nông nghiệp hữu cơ đã giúp giun đất quay trở lại vùng đất bạc màu."
     },
     {
       "term": "responsible fishing",
@@ -155,7 +155,7 @@
       "ipaUk": "/rɪˈspɒnsəbl ˈfɪʃɪŋ/",
       "ipaUs": "/rɪˈspɑːnsəbl ˈfɪʃɪŋ/",
       "example": "Quotas and seasons define responsible fishing here.",
-      "exampleTranslation": "Hạn ngạch và mùa vụ định hình việc đánh bắt có trách nhiệm ở đây."
+      "exampleVi": "Hạn ngạch và mùa vụ định hình việc đánh bắt có trách nhiệm ở đây."
     },
     {
       "term": "sustainable agriculture",
@@ -164,7 +164,7 @@
       "ipaUk": "/səˈsteɪnəbl ˈæɡrɪkʌltʃə(r)/",
       "ipaUs": "/səˈsteɪnəbl ˈæɡrɪkʌltʃər/",
       "example": "Crop rotation is at the heart of sustainable agriculture.",
-      "exampleTranslation": "Luân canh cây trồng là trọng tâm của nông nghiệp bền vững."
+      "exampleVi": "Luân canh cây trồng là trọng tâm của nông nghiệp bền vững."
     },
     {
       "term": "sustainable farming",
@@ -173,7 +173,7 @@
       "ipaUk": "/səˈsteɪnəbl ˈfɑːmɪŋ/",
       "ipaUs": "/səˈsteɪnəbl ˈfɑːrmɪŋ/",
       "example": "Sustainable farming kept the soil fertile without chemicals.",
-      "exampleTranslation": "Nông nghiệp bền vững giữ đất màu mỡ mà không cần hoá chất."
+      "exampleVi": "Nông nghiệp bền vững giữ đất màu mỡ mà không cần hoá chất."
     }
   ]
 }

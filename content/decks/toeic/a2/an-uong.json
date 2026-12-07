@@ -11,7 +11,7 @@
       "ipaUk": "/bɑː(r)/",
       "ipaUs": "/bɑːr/",
       "example": "We met at a bar after work.",
-      "exampleTranslation": "Chúng tôi gặp nhau ở một quán rượu sau giờ làm."
+      "exampleVi": "Chúng tôi gặp nhau ở một quán rượu sau giờ làm."
     },
     {
       "term": "bean",
@@ -20,7 +20,7 @@
       "ipaUk": "/biːn/",
       "ipaUs": "/biːn/",
       "example": "I like to eat green beans with my dinner.",
-      "exampleTranslation": "Tôi thích ăn đậu que vào bữa tối."
+      "exampleVi": "Tôi thích ăn đậu que vào bữa tối."
     },
     {
       "term": "beef",
@@ -29,7 +29,7 @@
       "ipaUk": "/biːf/",
       "ipaUs": "/biːf/",
       "example": "We had beef for dinner last night.",
-      "exampleTranslation": "Tối qua chúng tôi đã ăn thịt bò."
+      "exampleVi": "Tối qua chúng tôi đã ăn thịt bò."
     },
     {
       "term": "biscuit",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈbɪskɪt/",
       "ipaUs": "/ˈbɪskɪt/",
       "example": "I ate a biscuit with my tea.",
-      "exampleTranslation": "Tôi đã ăn một chiếc bánh quy với trà."
+      "exampleVi": "Tôi đã ăn một chiếc bánh quy với trà."
     },
     {
       "term": "boil",
@@ -47,7 +47,7 @@
       "ipaUk": "/bɔɪl/",
       "ipaUs": "/bɔɪl/",
       "example": "The water is boiling.",
-      "exampleTranslation": "Nước đang sôi."
+      "exampleVi": "Nước đang sôi."
     },
     {
       "term": "chef",
@@ -56,7 +56,7 @@
       "ipaUk": "/ʃef/",
       "ipaUs": "/ʃef/",
       "example": "The chef prepared a delicious meal for the guests.",
-      "exampleTranslation": "Đầu bếp đã chuẩn bị một bữa ăn ngon cho khách."
+      "exampleVi": "Đầu bếp đã chuẩn bị một bữa ăn ngon cho khách."
     },
     {
       "term": "chip",
@@ -65,7 +65,7 @@
       "ipaUk": "/tʃɪp/",
       "ipaUs": "/tʃɪp/",
       "example": "I'd like a portion of chips with my fish.",
-      "exampleTranslation": "Tôi muốn một phần khoai tây chiên với cá."
+      "exampleVi": "Tôi muốn một phần khoai tây chiên với cá."
     },
     {
       "term": "cooker",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈkʊkə(r)/",
       "ipaUs": "/ˈkʊkər/",
       "example": "We bought a new electric cooker for the kitchen.",
-      "exampleTranslation": "Chúng tôi đã mua một cái bếp điện mới cho nhà bếp."
+      "exampleVi": "Chúng tôi đã mua một cái bếp điện mới cho nhà bếp."
     },
     {
       "term": "farming",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈfɑːmɪŋ/",
       "ipaUs": "/ˈfɑːrmɪŋ/",
       "example": "Farming is hard work.",
-      "exampleTranslation": "Nghề nông là công việc vất vả."
+      "exampleVi": "Nghề nông là công việc vất vả."
     },
     {
       "term": "feed",
@@ -92,7 +92,7 @@
       "ipaUk": "/fiːd/",
       "ipaUs": "/fiːd/",
       "example": "I feed my cat every morning.",
-      "exampleTranslation": "Tôi cho mèo ăn mỗi sáng."
+      "exampleVi": "Tôi cho mèo ăn mỗi sáng."
     },
     {
       "term": "fork",
@@ -101,7 +101,7 @@
       "ipaUk": "/fɔːk/",
       "ipaUs": "/fɔːrk/",
       "example": "Please use a fork to eat your salad.",
-      "exampleTranslation": "Làm ơn dùng nĩa để ăn salad."
+      "exampleVi": "Làm ơn dùng nĩa để ăn salad."
     },
     {
       "term": "fresh",
@@ -110,7 +110,7 @@
       "ipaUk": "/freʃ/",
       "ipaUs": "/freʃ/",
       "example": "I bought some fresh bread from the bakery.",
-      "exampleTranslation": "Tôi đã mua một ít bánh mì tươi từ tiệm bánh."
+      "exampleVi": "Tôi đã mua một ít bánh mì tươi từ tiệm bánh."
     },
     {
       "term": "jam",
@@ -119,7 +119,7 @@
       "ipaUk": "/dʒæm/",
       "ipaUs": "/dʒæm/",
       "example": "I like to spread jam on my toast for breakfast.",
-      "exampleTranslation": "Tôi thích phết mứt lên bánh mì nướng vào bữa sáng."
+      "exampleVi": "Tôi thích phết mứt lên bánh mì nướng vào bữa sáng."
     },
     {
       "term": "lemon",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈlemən/",
       "ipaUs": "/ˈlemən/",
       "example": "She added a slice of lemon to her tea.",
-      "exampleTranslation": "Cô ấy thêm một lát chanh vào trà."
+      "exampleVi": "Cô ấy thêm một lát chanh vào trà."
     },
     {
       "term": "nut",
@@ -137,7 +137,7 @@
       "ipaUk": "/nʌt/",
       "ipaUs": "/nʌt/",
       "example": "I eat a handful of nuts every day.",
-      "exampleTranslation": "Mỗi ngày tôi ăn một nắm hạt."
+      "exampleVi": "Mỗi ngày tôi ăn một nắm hạt."
     },
     {
       "term": "oil",
@@ -146,7 +146,7 @@
       "ipaUk": "/ɔɪl/",
       "ipaUs": "/ɔɪl/",
       "example": "We cook with vegetable oil.",
-      "exampleTranslation": "Chúng tôi nấu ăn bằng dầu thực vật."
+      "exampleVi": "Chúng tôi nấu ăn bằng dầu thực vật."
     },
     {
       "term": "oven",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈʌvn/",
       "ipaUs": "/ˈʌvn/",
       "example": "She baked a cake in the oven.",
-      "exampleTranslation": "Cô ấy đã nướng một chiếc bánh trong lò nướng."
+      "exampleVi": "Cô ấy đã nướng một chiếc bánh trong lò nướng."
     },
     {
       "term": "plate",
@@ -164,7 +164,7 @@
       "ipaUk": "/pleɪt/",
       "ipaUs": "/pleɪt/",
       "example": "She put the sandwich on a plate.",
-      "exampleTranslation": "Cô ấy đặt bánh sandwich lên một chiếc đĩa."
+      "exampleVi": "Cô ấy đặt bánh sandwich lên một chiếc đĩa."
     },
     {
       "term": "pub",
@@ -173,7 +173,7 @@
       "ipaUk": "/pʌb/",
       "ipaUs": "/pʌb/",
       "example": "They went to the pub for a drink.",
-      "exampleTranslation": "Họ đã đến quán rượu để uống một ly."
+      "exampleVi": "Họ đã đến quán rượu để uống một ly."
     },
     {
       "term": "recipe",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈresəpi/",
       "ipaUs": "/ˈresəpi/",
       "example": "I followed a simple recipe to make a cake.",
-      "exampleTranslation": "Tôi đã làm theo một công thức đơn giản để làm bánh."
+      "exampleVi": "Tôi đã làm theo một công thức đơn giản để làm bánh."
     },
     {
       "term": "sauce",
@@ -191,7 +191,7 @@
       "ipaUk": "/sɔːs/",
       "ipaUs": "/sɔːs/",
       "example": "I like pasta with tomato sauce.",
-      "exampleTranslation": "Tôi thích mì ống với nước sốt cà chua."
+      "exampleVi": "Tôi thích mì ống với nước sốt cà chua."
     },
     {
       "term": "serve",
@@ -200,7 +200,7 @@
       "ipaUk": "/sɜːv/",
       "ipaUs": "/sɜːrv/",
       "example": "The waiter served the food quickly.",
-      "exampleTranslation": "Người phục vụ mang đồ ăn ra nhanh chóng."
+      "exampleVi": "Người phục vụ mang đồ ăn ra nhanh chóng."
     },
     {
       "term": "spoon",
@@ -209,7 +209,7 @@
       "ipaUk": "/spuːn/",
       "ipaUs": "/spuːn/",
       "example": "Please put a spoon next to the plate.",
-      "exampleTranslation": "Làm ơn đặt một cái thìa bên cạnh đĩa."
+      "exampleVi": "Làm ơn đặt một cái thìa bên cạnh đĩa."
     },
     {
       "term": "sweet",
@@ -218,7 +218,7 @@
       "ipaUk": "/swiːt/",
       "ipaUs": "/swiːt/",
       "example": "This cake is very sweet.",
-      "exampleTranslation": "Cái bánh này rất ngọt."
+      "exampleVi": "Cái bánh này rất ngọt."
     },
     {
       "term": "taste",
@@ -227,7 +227,7 @@
       "ipaUk": "/teɪst/",
       "ipaUs": "/teɪst/",
       "example": "The soup has a salty taste.",
-      "exampleTranslation": "Món súp có vị mặn."
+      "exampleVi": "Món súp có vị mặn."
     }
   ]
 }

@@ -11,7 +11,7 @@
       "ipaUk": "/bɒnd/",
       "ipaUs": "/bɑːnd/",
       "example": "They formed a strong bond.",
-      "exampleTranslation": "Họ đã hình thành một mối liên kết mạnh mẽ."
+      "exampleVi": "Họ đã hình thành một mối liên kết mạnh mẽ."
     },
     {
       "term": "alien",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈeɪliən/",
       "ipaUs": "/ˈeɪliən/",
       "example": "He is an alien and needs a work permit.",
-      "exampleTranslation": "Anh ấy là người nước ngoài và cần giấy phép lao động."
+      "exampleVi": "Anh ấy là người nước ngoài và cần giấy phép lao động."
     },
     {
       "term": "ancestor",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈænsestə(r)/",
       "ipaUs": "/ˈænsestər/",
       "example": "My ancestors came from Ireland.",
-      "exampleTranslation": "Tổ tiên của tôi đến từ Ireland."
+      "exampleVi": "Tổ tiên của tôi đến từ Ireland."
     },
     {
       "term": "elderly",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈeldəli/",
       "ipaUs": "/ˈeldərli/",
       "example": "The elderly woman walked slowly across the street.",
-      "exampleTranslation": "Người phụ nữ cao tuổi đi chậm qua đường."
+      "exampleVi": "Người phụ nữ cao tuổi đi chậm qua đường."
     },
     {
       "term": "fellow",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈfeləʊ/",
       "ipaUs": "/ˈfeloʊ/",
       "example": "She had lunch with her fellow students.",
-      "exampleTranslation": "Cô ấy ăn trưa cùng các bạn học."
+      "exampleVi": "Cô ấy ăn trưa cùng các bạn học."
     },
     {
       "term": "cute",
@@ -56,7 +56,7 @@
       "ipaUk": "/kjuːt/",
       "ipaUs": "/kjuːt/",
       "example": "The puppy is so cute with its big eyes.",
-      "exampleTranslation": "Chú chó con thật dễ thương với đôi mắt to."
+      "exampleVi": "Chú chó con thật dễ thương với đôi mắt to."
     },
     {
       "term": "fool",
@@ -65,7 +65,7 @@
       "ipaUk": "/fuːl/",
       "ipaUs": "/fuːl/",
       "example": "Don't be such a fool!",
-      "exampleTranslation": "Đừng ngốc nghếch như vậy!"
+      "exampleVi": "Đừng ngốc nghếch như vậy!"
     },
     {
       "term": "genius",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈdʒiːniəs/",
       "ipaUs": "/ˈdʒiːniəs/",
       "example": "Leonardo da Vinci was a genius in both art and science.",
-      "exampleTranslation": "Leonardo da Vinci là một thiên tài trong cả nghệ thuật và khoa học."
+      "exampleVi": "Leonardo da Vinci là một thiên tài trong cả nghệ thuật và khoa học."
     },
     {
       "term": "gorgeous",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈɡɔːdʒəs/",
       "ipaUs": "/ˈɡɔːrdʒəs/",
       "example": "She looked gorgeous in that dress.",
-      "exampleTranslation": "Cô ấy trông thật lộng lẫy trong chiếc váy đó."
+      "exampleVi": "Cô ấy trông thật lộng lẫy trong chiếc váy đó."
     },
     {
       "term": "inherit",
@@ -92,7 +92,7 @@
       "ipaUk": "/ɪnˈherɪt/",
       "ipaUs": "/ɪnˈherɪt/",
       "example": "She will inherit the house from her grandmother.",
-      "exampleTranslation": "Cô ấy sẽ thừa kế ngôi nhà từ bà của mình."
+      "exampleVi": "Cô ấy sẽ thừa kế ngôi nhà từ bà của mình."
     },
     {
       "term": "self",
@@ -101,7 +101,7 @@
       "ipaUk": "/self/",
       "ipaUs": "/self/",
       "example": "He is trying to find his true self.",
-      "exampleTranslation": "Anh ấy đang cố gắng tìm ra bản thân thật sự của mình."
+      "exampleVi": "Anh ấy đang cố gắng tìm ra bản thân thật sự của mình."
     },
     {
       "term": "mate",
@@ -110,7 +110,7 @@
       "ipaUk": "/meɪt/",
       "ipaUs": "/meɪt/",
       "example": "He is my work mate.",
-      "exampleTranslation": "Anh ấy là đồng nghiệp của tôi."
+      "exampleVi": "Anh ấy là đồng nghiệp của tôi."
     },
     {
       "term": "membership",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈmembəʃɪp/",
       "ipaUs": "/ˈmembərʃɪp/",
       "example": "Membership of the gym costs £50 per month.",
-      "exampleTranslation": "Phí hội viên phòng tập là 50 bảng mỗi tháng."
+      "exampleVi": "Phí hội viên phòng tập là 50 bảng mỗi tháng."
     },
     {
       "term": "naked",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈneɪkɪd/",
       "ipaUs": "/ˈneɪkɪd/",
       "example": "The baby was naked after his bath.",
-      "exampleTranslation": "Đứa bé trần truồng sau khi tắm."
+      "exampleVi": "Đứa bé trần truồng sau khi tắm."
     },
     {
       "term": "romance",
@@ -137,7 +137,7 @@
       "ipaUk": "/rəʊˈmæns/",
       "ipaUs": "/ˈroʊmæns/",
       "example": "Their romance began in Paris.",
-      "exampleTranslation": "Chuyện tình của họ bắt đầu ở Paris."
+      "exampleVi": "Chuyện tình của họ bắt đầu ở Paris."
     },
     {
       "term": "seeker",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈsiːkə(r)/",
       "ipaUs": "/ˈsiːkər/",
       "example": "He is a seeker of truth.",
-      "exampleTranslation": "Anh ấy là một người tìm kiếm sự thật."
+      "exampleVi": "Anh ấy là một người tìm kiếm sự thật."
     },
     {
       "term": "settler",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈsetlə(r)/",
       "ipaUs": "/ˈsetlər/",
       "example": "The settlers built a small village near the river.",
-      "exampleTranslation": "Những người định cư đã xây dựng một ngôi làng nhỏ gần sông."
+      "exampleVi": "Những người định cư đã xây dựng một ngôi làng nhỏ gần sông."
     },
     {
       "term": "sexy",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈseksi/",
       "ipaUs": "/ˈseksi/",
       "example": "She wore a sexy dress to the party.",
-      "exampleTranslation": "Cô ấy mặc một chiếc váy gợi cảm đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy gợi cảm đến bữa tiệc."
     },
     {
       "term": "survivor",
@@ -173,7 +173,7 @@
       "ipaUk": "/səˈvaɪvə(r)/",
       "ipaUs": "/sərˈvaɪvər/",
       "example": "She was the only survivor of the crash.",
-      "exampleTranslation": "Cô ấy là người sống sót duy nhất sau vụ tai nạn."
+      "exampleVi": "Cô ấy là người sống sót duy nhất sau vụ tai nạn."
     },
     {
       "term": "teens",
@@ -182,7 +182,7 @@
       "ipaUk": "/tiːnz/",
       "ipaUs": "/tiːnz/",
       "example": "She is in her teens.",
-      "exampleTranslation": "Cô ấy đang ở tuổi thiếu niên."
+      "exampleVi": "Cô ấy đang ở tuổi thiếu niên."
     },
     {
       "term": "affordable childcare",
@@ -191,7 +191,7 @@
       "ipaUk": "/əˈfɔːdəbl ˈtʃaɪldkeə(r)/",
       "ipaUs": "/əˈfɔːrdəbl ˈtʃaɪldker/",
       "example": "Affordable childcare lets both parents return to full-time work.",
-      "exampleTranslation": "Dịch vụ chăm sóc trẻ có chi phí phù hợp giúp cả hai bố mẹ trở lại làm việc toàn thời gian."
+      "exampleVi": "Dịch vụ chăm sóc trẻ có chi phí phù hợp giúp cả hai bố mẹ trở lại làm việc toàn thời gian."
     },
     {
       "term": "family counselling",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈfæməli ˈkaʊnsəlɪŋ/",
       "ipaUs": "/ˈfæməli ˈkaʊnsəlɪŋ/",
       "example": "Family counselling helped them manage the teenager's anxiety.",
-      "exampleTranslation": "Tư vấn gia đình đã giúp họ xử lý chứng lo âu của đứa con tuổi teen."
+      "exampleVi": "Tư vấn gia đình đã giúp họ xử lý chứng lo âu của đứa con tuổi teen."
     },
     {
       "term": "financial support for families",
@@ -209,7 +209,7 @@
       "ipaUk": "/faɪˈnænʃl səˈpɔːt fə(r) ˈfæməliz/",
       "ipaUs": "/faɪˈnænʃl səˈpɔːrt fər ˈfæməliz/",
       "example": "The grant offers financial support for families with newborns.",
-      "exampleTranslation": "Khoản trợ cấp cung cấp hỗ trợ tài chính cho các gia đình có trẻ sơ sinh."
+      "exampleVi": "Khoản trợ cấp cung cấp hỗ trợ tài chính cho các gia đình có trẻ sơ sinh."
     },
     {
       "term": "positive parenting",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈpɒzətɪv ˈpeərəntɪŋ/",
       "ipaUs": "/ˈpɑːzətɪv ˈperəntɪŋ/",
       "example": "Workshops teach positive parenting without harsh punishment.",
-      "exampleTranslation": "Các buổi hội thảo dạy phương pháp nuôi dạy con tích cực mà không dùng hình phạt nghiêm khắc."
+      "exampleVi": "Các buổi hội thảo dạy phương pháp nuôi dạy con tích cực mà không dùng hình phạt nghiêm khắc."
     },
     {
       "term": "run in the family",
@@ -227,7 +227,7 @@
       "ipaUk": "/rʌn ɪn ðə ˈfæməli/",
       "ipaUs": "/rʌn ɪn ðə ˈfæməli/",
       "example": "Musical ability seems to run in the family.",
-      "exampleTranslation": "Khả năng âm nhạc dường như là đặc điểm thường gặp trong gia đình này."
+      "exampleVi": "Khả năng âm nhạc dường như là đặc điểm thường gặp trong gia đình này."
     }
   ]
 }

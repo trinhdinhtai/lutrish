@@ -11,7 +11,7 @@
       "ipaUk": "/əˌkɒməˈdeɪʃn/",
       "ipaUs": "/əˌkɑːməˈdeɪʃn/",
       "example": "We need to find accommodation for our trip.",
-      "exampleTranslation": "Chúng tôi cần tìm chỗ ở cho chuyến đi."
+      "exampleVi": "Chúng tôi cần tìm chỗ ở cho chuyến đi."
     },
     {
       "term": "arrival",
@@ -20,7 +20,7 @@
       "ipaUk": "/əˈraɪvl/",
       "ipaUs": "/əˈraɪvl/",
       "example": "We waited for the arrival of the train.",
-      "exampleTranslation": "Chúng tôi chờ sự đến của tàu."
+      "exampleVi": "Chúng tôi chờ sự đến của tàu."
     },
     {
       "term": "attraction",
@@ -29,7 +29,7 @@
       "ipaUk": "/əˈtrækʃn/",
       "ipaUs": "/əˈtrækʃn/",
       "example": "The Eiffel Tower is a famous tourist attraction.",
-      "exampleTranslation": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng."
+      "exampleVi": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng."
     },
     {
       "term": "border",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈbɔːdə(r)/",
       "ipaUs": "/ˈbɔːrdər/",
       "example": "They crossed the border into France.",
-      "exampleTranslation": "Họ đã vượt biên giới vào Pháp."
+      "exampleVi": "Họ đã vượt biên giới vào Pháp."
     },
     {
       "term": "captain",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈkæptɪn/",
       "ipaUs": "/ˈkæptɪn/",
       "example": "The captain welcomed everyone on board.",
-      "exampleTranslation": "Thuyền trưởng chào đón mọi người lên tàu."
+      "exampleVi": "Thuyền trưởng chào đón mọi người lên tàu."
     },
     {
       "term": "departure",
@@ -56,7 +56,7 @@
       "ipaUk": "/dɪˈpɑːtʃə(r)/",
       "ipaUs": "/dɪˈpɑːrtʃər/",
       "example": "The departure of the flight was delayed by two hours.",
-      "exampleTranslation": "Sự khởi hành của chuyến bay bị hoãn hai giờ."
+      "exampleVi": "Sự khởi hành của chuyến bay bị hoãn hai giờ."
     },
     {
       "term": "destination",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˌdestɪˈneɪʃn/",
       "ipaUs": "/ˌdestɪˈneɪʃn/",
       "example": "Our destination is Paris.",
-      "exampleTranslation": "Điểm đến của chúng tôi là Paris."
+      "exampleVi": "Điểm đến của chúng tôi là Paris."
     },
     {
       "term": "expedition",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˌekspəˈdɪʃn/",
       "ipaUs": "/ˌekspəˈdɪʃn/",
       "example": "The expedition set out to explore the unknown territory.",
-      "exampleTranslation": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết."
+      "exampleVi": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết."
     },
     {
       "term": "explore",
@@ -83,7 +83,7 @@
       "ipaUk": "/ɪkˈsplɔː(r)/",
       "ipaUs": "/ɪkˈsplɔːr/",
       "example": "We explored the forest and found a hidden waterfall.",
-      "exampleTranslation": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn."
+      "exampleVi": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn."
     },
     {
       "term": "helicopter",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈhelɪkɒptə(r)/",
       "ipaUs": "/ˈhelɪkɑːptər/",
       "example": "A helicopter landed on the roof.",
-      "exampleTranslation": "Một chiếc trực thăng đã hạ cánh trên mái nhà."
+      "exampleVi": "Một chiếc trực thăng đã hạ cánh trên mái nhà."
     },
     {
       "term": "hire",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈhaɪə(r)/",
       "ipaUs": "/ˈhaɪər/",
       "example": "We hired a car for the trip.",
-      "exampleTranslation": "Chúng tôi đã thuê một chiếc xe cho chuyến đi."
+      "exampleVi": "Chúng tôi đã thuê một chiếc xe cho chuyến đi."
     },
     {
       "term": "port",
@@ -110,7 +110,7 @@
       "ipaUk": "/pɔːt/",
       "ipaUs": "/pɔːrt/",
       "example": "The ship arrived at the port early in the morning.",
-      "exampleTranslation": "Con tàu cập cảng vào sáng sớm."
+      "exampleVi": "Con tàu cập cảng vào sáng sớm."
     },
     {
       "term": "reservation",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˌrezəˈveɪʃn/",
       "ipaUs": "/ˌrezərˈveɪʃn/",
       "example": "I made a reservation at the restaurant.",
-      "exampleTranslation": "Tôi đã đặt bàn trước ở nhà hàng."
+      "exampleVi": "Tôi đã đặt bàn trước ở nhà hàng."
     },
     {
       "term": "sailor",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈseɪlə(r)/",
       "ipaUs": "/ˈseɪlər/",
       "example": "My uncle is a sailor and he travels all over the world.",
-      "exampleTranslation": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới."
+      "exampleVi": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới."
     },
     {
       "term": "tent",
@@ -137,7 +137,7 @@
       "ipaUk": "/tent/",
       "ipaUs": "/tent/",
       "example": "We slept in a tent during our camping trip.",
-      "exampleTranslation": "Chúng tôi ngủ trong lều trong chuyến cắm trại."
+      "exampleVi": "Chúng tôi ngủ trong lều trong chuyến cắm trại."
     },
     {
       "term": "tyre",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈtaɪə(r)/",
       "ipaUs": "/ˈtaɪər/",
       "example": "The car needs new tyres.",
-      "exampleTranslation": "Chiếc xe cần lốp mới."
+      "exampleVi": "Chiếc xe cần lốp mới."
     }
   ]
 }

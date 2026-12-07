@@ -11,7 +11,7 @@
       "ipaUk": "/ˈkɒntrækt/",
       "ipaUs": "/ˈkɑːntrækt/",
       "example": "They signed a contract to build the house.",
-      "exampleTranslation": "Họ đã ký hợp đồng để xây ngôi nhà."
+      "exampleVi": "Họ đã ký hợp đồng để xây ngôi nhà."
     },
     {
       "term": "finance",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈfaɪnæns/",
       "ipaUs": "/ˈfaɪnæns/",
       "example": "She studied finance at university.",
-      "exampleTranslation": "Cô ấy học tài chính ở đại học."
+      "exampleVi": "Cô ấy học tài chính ở đại học."
     },
     {
       "term": "income",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈɪnkʌm/",
       "ipaUs": "/ˈɪnkʌm/",
       "example": "Her monthly income is enough to support her family.",
-      "exampleTranslation": "Thu nhập hàng tháng của cô ấy đủ để hỗ trợ gia đình."
+      "exampleVi": "Thu nhập hàng tháng của cô ấy đủ để hỗ trợ gia đình."
     },
     {
       "term": "labour",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈleɪbə(r)/",
       "ipaUs": "/ˈleɪbər/",
       "example": "The construction required a lot of labour.",
-      "exampleTranslation": "Việc xây dựng đòi hỏi nhiều lao động."
+      "exampleVi": "Việc xây dựng đòi hỏi nhiều lao động."
     },
     {
       "term": "sector",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈsektə(r)/",
       "ipaUs": "/ˈsektər/",
       "example": "The technology sector has grown rapidly in recent years.",
-      "exampleTranslation": "Khu vực công nghệ đã phát triển nhanh chóng trong những năm gần đây."
+      "exampleVi": "Khu vực công nghệ đã phát triển nhanh chóng trong những năm gần đây."
     },
     {
       "term": "purchase",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈpɜːtʃəs/",
       "ipaUs": "/ˈpɜːrtʃəs/",
       "example": "The purchase of the new house took several months to complete.",
-      "exampleTranslation": "Việc mua căn nhà mới mất vài tháng để hoàn tất."
+      "exampleVi": "Việc mua căn nhà mới mất vài tháng để hoàn tất."
     },
     {
       "term": "corporate",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈkɔːpərət/",
       "ipaUs": "/ˈkɔːrpərət/",
       "example": "The corporate office is in New York.",
-      "exampleTranslation": "Văn phòng công ty ở New York."
+      "exampleVi": "Văn phòng công ty ở New York."
     },
     {
       "term": "fund",
@@ -74,7 +74,7 @@
       "ipaUk": "/fʌnd/",
       "ipaUs": "/fʌnd/",
       "example": "They set up a fund to help the victims.",
-      "exampleTranslation": "Họ lập một quỹ để giúp đỡ các nạn nhân."
+      "exampleVi": "Họ lập một quỹ để giúp đỡ các nạn nhân."
     },
     {
       "term": "implement",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈɪmplɪment/",
       "ipaUs": "/ˈɪmplɪment/",
       "example": "The company plans to implement new safety measures.",
-      "exampleTranslation": "Công ty dự định thực hiện các biện pháp an toàn mới."
+      "exampleVi": "Công ty dự định thực hiện các biện pháp an toàn mới."
     },
     {
       "term": "output",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈaʊtpʊt/",
       "ipaUs": "/ˈaʊtpʊt/",
       "example": "The factory increased its output by 20%.",
-      "exampleTranslation": "Nhà máy đã tăng sản lượng lên 20%."
+      "exampleVi": "Nhà máy đã tăng sản lượng lên 20%."
     },
     {
       "term": "undertake",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˌʌndəˈteɪk/",
       "ipaUs": "/ˌʌndərˈteɪk/",
       "example": "She decided to undertake the project despite the challenges.",
-      "exampleTranslation": "Cô ấy quyết định đảm nhận dự án bất chấp những thách thức."
+      "exampleVi": "Cô ấy quyết định đảm nhận dự án bất chấp những thách thức."
     },
     {
       "term": "consult",
@@ -110,7 +110,7 @@
       "ipaUk": "/kənˈsʌlt/",
       "ipaUs": "/kənˈsʌlt/",
       "example": "You should consult a doctor if the symptoms persist.",
-      "exampleTranslation": "Bạn nên hỏi ý kiến bác sĩ nếu các triệu chứng vẫn tiếp diễn."
+      "exampleVi": "Bạn nên hỏi ý kiến bác sĩ nếu các triệu chứng vẫn tiếp diễn."
     },
     {
       "term": "revenue",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈrevənjuː/",
       "ipaUs": "/ˈrevənuː/",
       "example": "The company's revenue increased by 10% this year.",
-      "exampleTranslation": "Doanh thu của công ty tăng 10% trong năm nay."
+      "exampleVi": "Doanh thu của công ty tăng 10% trong năm nay."
     },
     {
       "term": "assign",
@@ -128,7 +128,7 @@
       "ipaUk": "/əˈsaɪn/",
       "ipaUs": "/əˈsaɪn/",
       "example": "The teacher will assign homework.",
-      "exampleTranslation": "Giáo viên sẽ giao bài tập về nhà."
+      "exampleVi": "Giáo viên sẽ giao bài tập về nhà."
     },
     {
       "term": "capable",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈkeɪpəbl/",
       "ipaUs": "/ˈkeɪpəbl/",
       "example": "She is a capable manager who handles crises well.",
-      "exampleTranslation": "Cô ấy là một quản lý có năng lực, xử lý khủng hoảng tốt."
+      "exampleVi": "Cô ấy là một quản lý có năng lực, xử lý khủng hoảng tốt."
     },
     {
       "term": "fee",
@@ -146,7 +146,7 @@
       "ipaUk": "/fiː/",
       "ipaUs": "/fiː/",
       "example": "There is a small fee for entry.",
-      "exampleTranslation": "Có một khoản phí nhỏ để vào cửa."
+      "exampleVi": "Có một khoản phí nhỏ để vào cửa."
     },
     {
       "term": "submit",
@@ -155,7 +155,7 @@
       "ipaUk": "/səbˈmɪt/",
       "ipaUs": "/səbˈmɪt/",
       "example": "Please submit your application by Friday.",
-      "exampleTranslation": "Vui lòng nộp đơn trước thứ Sáu."
+      "exampleVi": "Vui lòng nộp đơn trước thứ Sáu."
     },
     {
       "term": "found",
@@ -164,7 +164,7 @@
       "ipaUk": "/faʊnd/",
       "ipaUs": "/faʊnd/",
       "example": "She founded a charity to help homeless people.",
-      "exampleTranslation": "Cô ấy đã thành lập một tổ chức từ thiện để giúp đỡ người vô gia cư."
+      "exampleVi": "Cô ấy đã thành lập một tổ chức từ thiện để giúp đỡ người vô gia cư."
     },
     {
       "term": "administration",
@@ -173,7 +173,7 @@
       "ipaUk": "/ədˌmɪnɪˈstreɪʃn/",
       "ipaUs": "/ədˌmɪnɪˈstreɪʃn/",
       "example": "The administration of the company is very efficient.",
-      "exampleTranslation": "Sự quản lý của công ty rất hiệu quả."
+      "exampleVi": "Sự quản lý của công ty rất hiệu quả."
     },
     {
       "term": "accountant",
@@ -182,7 +182,7 @@
       "ipaUk": "/əˈkaʊntənt/",
       "ipaUs": "/əˈkaʊntənt/",
       "example": "Our accountant prepares the tax returns every year.",
-      "exampleTranslation": "Kế toán viên của chúng tôi chuẩn bị tờ khai thuế hàng năm."
+      "exampleVi": "Kế toán viên của chúng tôi chuẩn bị tờ khai thuế hàng năm."
     },
     {
       "term": "agency",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈeɪdʒənsi/",
       "ipaUs": "/ˈeɪdʒənsi/",
       "example": "She works for a travel agency.",
-      "exampleTranslation": "Cô ấy làm việc cho một đại lý du lịch."
+      "exampleVi": "Cô ấy làm việc cho một đại lý du lịch."
     },
     {
       "term": "agenda",
@@ -200,7 +200,7 @@
       "ipaUk": "/əˈdʒendə/",
       "ipaUs": "/əˈdʒendə/",
       "example": "The first item on the agenda is the budget.",
-      "exampleTranslation": "Mục đầu tiên trong chương trình nghị sự là ngân sách."
+      "exampleVi": "Mục đầu tiên trong chương trình nghị sự là ngân sách."
     },
     {
       "term": "analyst",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈænəlɪst/",
       "ipaUs": "/ˈænəlɪst/",
       "example": "The financial analyst predicted a market downturn.",
-      "exampleTranslation": "Nhà phân tích tài chính dự đoán thị trường suy thoái."
+      "exampleVi": "Nhà phân tích tài chính dự đoán thị trường suy thoái."
     },
     {
       "term": "applicant",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈæplɪkənt/",
       "ipaUs": "/ˈæplɪkənt/",
       "example": "The applicant submitted her CV online.",
-      "exampleTranslation": "Người nộp đơn đã gửi CV trực tuyến."
+      "exampleVi": "Người nộp đơn đã gửi CV trực tuyến."
     },
     {
       "term": "budget",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈbʌdʒɪt/",
       "ipaUs": "/ˈbʌdʒɪt/",
       "example": "We need to plan the budget for next year.",
-      "exampleTranslation": "Chúng ta cần lên kế hoạch ngân sách cho năm tới."
+      "exampleVi": "Chúng ta cần lên kế hoạch ngân sách cho năm tới."
     },
     {
       "term": "cancel",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈkænsl/",
       "ipaUs": "/ˈkænsl/",
       "example": "They had to cancel the meeting.",
-      "exampleTranslation": "Họ phải huỷ cuộc họp."
+      "exampleVi": "Họ phải huỷ cuộc họp."
     },
     {
       "term": "bargain",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈbɑːɡən/",
       "ipaUs": "/ˈbɑːrɡən/",
       "example": "I got this jacket at a bargain price.",
-      "exampleTranslation": "Tôi mua chiếc áo khoác này với giá hời."
+      "exampleVi": "Tôi mua chiếc áo khoác này với giá hời."
     },
     {
       "term": "chairman",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈtʃeəmən/",
       "ipaUs": "/ˈtʃermən/",
       "example": "The chairman opened the meeting with a speech.",
-      "exampleTranslation": "Chủ toạ khai mạc cuộc họp bằng một bài phát biểu."
+      "exampleVi": "Chủ toạ khai mạc cuộc họp bằng một bài phát biểu."
     },
     {
       "term": "debt",
@@ -263,7 +263,7 @@
       "ipaUk": "/det/",
       "ipaUs": "/det/",
       "example": "He finally paid off all his debts.",
-      "exampleTranslation": "Anh ấy cuối cùng đã trả hết các món nợ của mình."
+      "exampleVi": "Anh ấy cuối cùng đã trả hết các món nợ của mình."
     },
     {
       "term": "delivery",
@@ -272,7 +272,7 @@
       "ipaUk": "/dɪˈlɪvəri/",
       "ipaUs": "/dɪˈlɪvəri/",
       "example": "The delivery of the package was delayed.",
-      "exampleTranslation": "Việc giao hàng bị trì hoãn."
+      "exampleVi": "Việc giao hàng bị trì hoãn."
     },
     {
       "term": "demand",
@@ -281,7 +281,7 @@
       "ipaUk": "/dɪˈmɑːnd/",
       "ipaUs": "/dɪˈmænd/",
       "example": "The demand for electric cars is increasing.",
-      "exampleTranslation": "Nhu cầu về ô tô điện đang tăng lên."
+      "exampleVi": "Nhu cầu về ô tô điện đang tăng lên."
     },
     {
       "term": "clerk",
@@ -290,7 +290,7 @@
       "ipaUk": "/klɑːk/",
       "ipaUs": "/klɜːrk/",
       "example": "The clerk helped me find the file.",
-      "exampleTranslation": "Nhân viên văn phòng đã giúp tôi tìm tập tin."
+      "exampleVi": "Nhân viên văn phòng đã giúp tôi tìm tập tin."
     },
     {
       "term": "commander",
@@ -299,7 +299,7 @@
       "ipaUk": "/kəˈmɑːndə(r)/",
       "ipaUs": "/kəˈmændər/",
       "example": "The commander led the troops into battle.",
-      "exampleTranslation": "Người chỉ huy dẫn quân vào trận chiến."
+      "exampleVi": "Người chỉ huy dẫn quân vào trận chiến."
     },
     {
       "term": "efficient",
@@ -308,7 +308,7 @@
       "ipaUk": "/ɪˈfɪʃnt/",
       "ipaUs": "/ɪˈfɪʃnt/",
       "example": "An efficient worker gets more done in less time.",
-      "exampleTranslation": "Một công nhân hiệu quả làm được nhiều việc hơn trong thời gian ít hơn."
+      "exampleVi": "Một công nhân hiệu quả làm được nhiều việc hơn trong thời gian ít hơn."
     },
     {
       "term": "enquiry",
@@ -317,7 +317,7 @@
       "ipaUk": "/ɪnˈkwaɪəri/",
       "ipaUs": "/ˈɪnkwəri/",
       "example": "We received an enquiry about our services.",
-      "exampleTranslation": "Chúng tôi đã nhận được một yêu cầu về dịch vụ của mình."
+      "exampleVi": "Chúng tôi đã nhận được một yêu cầu về dịch vụ của mình."
     },
     {
       "term": "consultant",
@@ -326,7 +326,7 @@
       "ipaUk": "/kənˈsʌltənt/",
       "ipaUs": "/kənˈsʌltənt/",
       "example": "The company hired a consultant to improve efficiency.",
-      "exampleTranslation": "Công ty đã thuê một nhà tư vấn để cải thiện hiệu quả."
+      "exampleVi": "Công ty đã thuê một nhà tư vấn để cải thiện hiệu quả."
     },
     {
       "term": "executive",
@@ -335,7 +335,7 @@
       "ipaUk": "/ɪɡˈzekjətɪv/",
       "ipaUs": "/ɪɡˈzekjətɪv/",
       "example": "She is a senior executive at a large corporation.",
-      "exampleTranslation": "Cô ấy là một nhà điều hành cấp cao tại một tập đoàn lớn."
+      "exampleVi": "Cô ấy là một nhà điều hành cấp cao tại một tập đoàn lớn."
     },
     {
       "term": "expense",
@@ -344,7 +344,7 @@
       "ipaUk": "/ɪkˈspens/",
       "ipaUs": "/ɪkˈspens/",
       "example": "The company is trying to reduce its operating expenses.",
-      "exampleTranslation": "Công ty đang cố gắng giảm chi phí hoạt động."
+      "exampleVi": "Công ty đang cố gắng giảm chi phí hoạt động."
     },
     {
       "term": "corporation",
@@ -353,7 +353,7 @@
       "ipaUk": "/ˌkɔːpəˈreɪʃn/",
       "ipaUs": "/ˌkɔːrpəˈreɪʃn/",
       "example": "She works for a large multinational corporation.",
-      "exampleTranslation": "Cô ấy làm việc cho một tập đoàn đa quốc gia lớn."
+      "exampleVi": "Cô ấy làm việc cho một tập đoàn đa quốc gia lớn."
     },
     {
       "term": "feedback",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈfiːdbæk/",
       "ipaUs": "/ˈfiːdbæk/",
       "example": "I received positive feedback on my work.",
-      "exampleTranslation": "Tôi nhận được phản hồi tích cực về công việc của mình."
+      "exampleVi": "Tôi nhận được phản hồi tích cực về công việc của mình."
     },
     {
       "term": "firm",
@@ -371,7 +371,7 @@
       "ipaUk": "/fɜːm/",
       "ipaUs": "/fɜːrm/",
       "example": "She works for a law firm.",
-      "exampleTranslation": "Cô ấy làm việc cho một công ty luật."
+      "exampleVi": "Cô ấy làm việc cho một công ty luật."
     },
     {
       "term": "funding",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˈfʌndɪŋ/",
       "ipaUs": "/ˈfʌndɪŋ/",
       "example": "The project received funding from the government.",
-      "exampleTranslation": "Dự án đã nhận được tài trợ từ chính phủ."
+      "exampleVi": "Dự án đã nhận được tài trợ từ chính phủ."
     },
     {
       "term": "deadline",
@@ -389,7 +389,7 @@
       "ipaUk": "/ˈdedlaɪn/",
       "ipaUs": "/ˈdedlaɪn/",
       "example": "The deadline for the project is next Friday.",
-      "exampleTranslation": "Hạn chót cho dự án là thứ Sáu tới."
+      "exampleVi": "Hạn chót cho dự án là thứ Sáu tới."
     },
     {
       "term": "industrial",
@@ -398,7 +398,7 @@
       "ipaUk": "/ɪnˈdʌstriəl/",
       "ipaUs": "/ɪnˈdʌstriəl/",
       "example": "The city has a large industrial area with many factories.",
-      "exampleTranslation": "Thành phố có một khu công nghiệp lớn với nhiều nhà máy."
+      "exampleVi": "Thành phố có một khu công nghiệp lớn với nhiều nhà máy."
     },
     {
       "term": "insurance",
@@ -407,7 +407,7 @@
       "ipaUk": "/ɪnˈʃʊərəns/",
       "ipaUs": "/ɪnˈʃʊrəns/",
       "example": "You should have health insurance in case of emergencies.",
-      "exampleTranslation": "Bạn nên có bảo hiểm y tế phòng trường hợp khẩn cấp."
+      "exampleVi": "Bạn nên có bảo hiểm y tế phòng trường hợp khẩn cấp."
     },
     {
       "term": "investment",
@@ -416,7 +416,7 @@
       "ipaUk": "/ɪnˈvestmənt/",
       "ipaUs": "/ɪnˈvestmənt/",
       "example": "His investment in real estate paid off.",
-      "exampleTranslation": "Sự đầu tư vào bất động sản của anh ấy đã mang lại lợi nhuận."
+      "exampleVi": "Sự đầu tư vào bất động sản của anh ấy đã mang lại lợi nhuận."
     },
     {
       "term": "economist",
@@ -425,7 +425,7 @@
       "ipaUk": "/ɪˈkɒnəmɪst/",
       "ipaUs": "/ɪˈkɑːnəmɪst/",
       "example": "The economist predicted a rise in inflation.",
-      "exampleTranslation": "Nhà kinh tế học dự đoán lạm phát sẽ tăng."
+      "exampleVi": "Nhà kinh tế học dự đoán lạm phát sẽ tăng."
     },
     {
       "term": "junior",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈdʒuːniə(r)/",
       "ipaUs": "/ˈdʒuːniər/",
       "example": "She started as a junior assistant in the company.",
-      "exampleTranslation": "Cô ấy bắt đầu với vị trí trợ lý cấp thấp trong công ty."
+      "exampleVi": "Cô ấy bắt đầu với vị trí trợ lý cấp thấp trong công ty."
     },
     {
       "term": "launch",
@@ -443,7 +443,7 @@
       "ipaUk": "/lɔːntʃ/",
       "ipaUs": "/lɔːntʃ/",
       "example": "The company launched a new product last week.",
-      "exampleTranslation": "Công ty đã ra mắt sản phẩm mới vào tuần trước."
+      "exampleVi": "Công ty đã ra mắt sản phẩm mới vào tuần trước."
     },
     {
       "term": "leadership",
@@ -452,7 +452,7 @@
       "ipaUk": "/ˈliːdəʃɪp/",
       "ipaUs": "/ˈliːdərʃɪp/",
       "example": "Good leadership is essential for a successful team.",
-      "exampleTranslation": "Khả năng lãnh đạo tốt là cần thiết cho một đội thành công."
+      "exampleVi": "Khả năng lãnh đạo tốt là cần thiết cho một đội thành công."
     },
     {
       "term": "loan",
@@ -461,7 +461,7 @@
       "ipaUk": "/ləʊn/",
       "ipaUs": "/loʊn/",
       "example": "He took out a loan to buy a car.",
-      "exampleTranslation": "Anh ấy vay một khoản để mua xe hơi."
+      "exampleVi": "Anh ấy vay một khoản để mua xe hơi."
     },
     {
       "term": "entrepreneur",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˌɒntrəprəˈnɜː(r)/",
       "ipaUs": "/ˌɑːntrəprəˈnɜːr/",
       "example": "The young entrepreneur launched a successful tech startup.",
-      "exampleTranslation": "Doanh nhân trẻ đã ra mắt một công ty khởi nghiệp công nghệ thành công."
+      "exampleVi": "Doanh nhân trẻ đã ra mắt một công ty khởi nghiệp công nghệ thành công."
     },
     {
       "term": "master",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈmɑːstə(r)/",
       "ipaUs": "/ˈmæstər/",
       "example": "The servants were afraid of their master.",
-      "exampleTranslation": "Những người hầu sợ ông chủ của họ."
+      "exampleVi": "Những người hầu sợ ông chủ của họ."
     },
     {
       "term": "mission",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˈmɪʃn/",
       "ipaUs": "/ˈmɪʃn/",
       "example": "Her mission was to improve the company's environmental policies.",
-      "exampleTranslation": "Nhiệm vụ của cô ấy là cải thiện các chính sách môi trường của công ty."
+      "exampleVi": "Nhiệm vụ của cô ấy là cải thiện các chính sách môi trường của công ty."
     },
     {
       "term": "expertise",
@@ -497,7 +497,7 @@
       "ipaUk": "/ˌekspɜːˈtiːz/",
       "ipaUs": "/ˌekspɜːrˈtiːz/",
       "example": "His expertise in finance helped the company grow.",
-      "exampleTranslation": "Chuyên môn về tài chính của anh ấy đã giúp công ty phát triển."
+      "exampleVi": "Chuyên môn về tài chính của anh ấy đã giúp công ty phát triển."
     },
     {
       "term": "firefighter",
@@ -506,7 +506,7 @@
       "ipaUk": "/ˈfaɪəfaɪtə(r)/",
       "ipaUs": "/ˈfaɪərfaɪtər/",
       "example": "The firefighter saved the cat from the tree.",
-      "exampleTranslation": "Lính cứu hoả đã cứu con mèo khỏi cái cây."
+      "exampleVi": "Lính cứu hoả đã cứu con mèo khỏi cái cây."
     },
     {
       "term": "operate",
@@ -515,7 +515,7 @@
       "ipaUk": "/ˈɒpəreɪt/",
       "ipaUs": "/ˈɑːpəreɪt/",
       "example": "He knows how to operate the machine.",
-      "exampleTranslation": "Anh ấy biết cách vận hành chiếc máy."
+      "exampleVi": "Anh ấy biết cách vận hành chiếc máy."
     },
     {
       "term": "founder",
@@ -524,7 +524,7 @@
       "ipaUk": "/ˈfaʊndə(r)/",
       "ipaUs": "/ˈfaʊndər/",
       "example": "Steve Jobs was a co-founder of Apple Inc.",
-      "exampleTranslation": "Steve Jobs là đồng sáng lập của Apple Inc."
+      "exampleVi": "Steve Jobs là đồng sáng lập của Apple Inc."
     },
     {
       "term": "pension",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˈpenʃn/",
       "ipaUs": "/ˈpenʃn/",
       "example": "He receives a pension from his former employer.",
-      "exampleTranslation": "Ông ấy nhận lương hưu từ chủ cũ."
+      "exampleVi": "Ông ấy nhận lương hưu từ chủ cũ."
     },
     {
       "term": "full-time",
@@ -542,7 +542,7 @@
       "ipaUk": "/ˌfʊl ˈtaɪm/",
       "ipaUs": "/ˌfʊl ˈtaɪm/",
       "example": "She has a full-time job at the hospital.",
-      "exampleTranslation": "Cô ấy có một công việc toàn thời gian ở bệnh viện."
+      "exampleVi": "Cô ấy có một công việc toàn thời gian ở bệnh viện."
     },
     {
       "term": "globalisation",
@@ -551,7 +551,7 @@
       "ipaUk": "/ˌɡləʊbəlaɪˈzeɪʃn/",
       "ipaUs": "/ˌɡloʊbələˈzeɪʃn/",
       "example": "Globalisation has both positive and negative effects.",
-      "exampleTranslation": "Toàn cầu hoá có cả tác động tích cực và tiêu cực."
+      "exampleVi": "Toàn cầu hoá có cả tác động tích cực và tiêu cực."
     },
     {
       "term": "proposal",
@@ -560,7 +560,7 @@
       "ipaUk": "/prəˈpəʊzl/",
       "ipaUs": "/prəˈpoʊzl/",
       "example": "The committee approved the proposal for a new park.",
-      "exampleTranslation": "Uỷ ban đã phê duyệt đề xuất xây công viên mới."
+      "exampleVi": "Uỷ ban đã phê duyệt đề xuất xây công viên mới."
     },
     {
       "term": "propose",
@@ -569,7 +569,7 @@
       "ipaUk": "/prəˈpəʊz/",
       "ipaUs": "/prəˈpoʊz/",
       "example": "I propose we start the meeting earlier.",
-      "exampleTranslation": "Tôi đề xuất chúng ta bắt đầu cuộc họp sớm hơn."
+      "exampleVi": "Tôi đề xuất chúng ta bắt đầu cuộc họp sớm hơn."
     },
     {
       "term": "headquarters",
@@ -578,7 +578,7 @@
       "ipaUk": "/ˌhedˈkwɔːtəz/",
       "ipaUs": "/ˈhedkwɔːrtərz/",
       "example": "The company's headquarters are in New York.",
-      "exampleTranslation": "Trụ sở chính của công ty đặt tại New York."
+      "exampleVi": "Trụ sở chính của công ty đặt tại New York."
     },
     {
       "term": "rank",
@@ -587,7 +587,7 @@
       "ipaUk": "/ræŋk/",
       "ipaUs": "/ræŋk/",
       "example": "He holds the rank of captain.",
-      "exampleTranslation": "Anh ấy giữ cấp bậc đại uý."
+      "exampleVi": "Anh ấy giữ cấp bậc đại uý."
     },
     {
       "term": "inflation",
@@ -596,7 +596,7 @@
       "ipaUk": "/ɪnˈfleɪʃn/",
       "ipaUs": "/ɪnˈfleɪʃn/",
       "example": "Inflation is currently running at 3%.",
-      "exampleTranslation": "Lạm phát hiện đang ở mức 3%."
+      "exampleVi": "Lạm phát hiện đang ở mức 3%."
     },
     {
       "term": "senior",
@@ -605,7 +605,7 @@
       "ipaUk": "/ˈsiːniə(r)/",
       "ipaUs": "/ˈsiːniər/",
       "example": "She is a senior manager at the company.",
-      "exampleTranslation": "Cô ấy là quản lý cấp cao ở công ty."
+      "exampleVi": "Cô ấy là quản lý cấp cao ở công ty."
     },
     {
       "term": "investor",
@@ -614,7 +614,7 @@
       "ipaUk": "/ɪnˈvestə(r)/",
       "ipaUs": "/ɪnˈvestər/",
       "example": "The investor bought shares in the company.",
-      "exampleTranslation": "Nhà đầu tư đã mua cổ phần trong công ty."
+      "exampleVi": "Nhà đầu tư đã mua cổ phần trong công ty."
     },
     {
       "term": "sponsor",
@@ -623,7 +623,7 @@
       "ipaUk": "/ˈspɒnsə(r)/",
       "ipaUs": "/ˈspɑːnsər/",
       "example": "The event was made possible by a generous sponsor.",
-      "exampleTranslation": "Sự kiện được tổ chức nhờ một nhà tài trợ hào phóng."
+      "exampleVi": "Sự kiện được tổ chức nhờ một nhà tài trợ hào phóng."
     },
     {
       "term": "leaflet",
@@ -632,7 +632,7 @@
       "ipaUk": "/ˈliːflət/",
       "ipaUs": "/ˈliːflət/",
       "example": "They handed out leaflets in the street.",
-      "exampleTranslation": "Họ phát tờ rơi trên phố."
+      "exampleVi": "Họ phát tờ rơi trên phố."
     },
     {
       "term": "stock",
@@ -641,7 +641,7 @@
       "ipaUk": "/stɒk/",
       "ipaUs": "/stɑːk/",
       "example": "We have a large stock of food.",
-      "exampleTranslation": "Chúng tôi có một kho dự trữ thực phẩm lớn."
+      "exampleVi": "Chúng tôi có một kho dự trữ thực phẩm lớn."
     },
     {
       "term": "logo",
@@ -650,7 +650,7 @@
       "ipaUk": "/ˈləʊɡəʊ/",
       "ipaUs": "/ˈloʊɡoʊ/",
       "example": "The company's logo is recognised worldwide.",
-      "exampleTranslation": "Biểu trưng của công ty được nhận diện trên toàn thế giới."
+      "exampleVi": "Biểu trưng của công ty được nhận diện trên toàn thế giới."
     },
     {
       "term": "manufacture",
@@ -659,7 +659,7 @@
       "ipaUk": "/ˌmænjuˈfæktʃə(r)/",
       "ipaUs": "/ˌmænjuˈfæktʃər/",
       "example": "The company manufactures cars.",
-      "exampleTranslation": "Công ty sản xuất ô tô."
+      "exampleVi": "Công ty sản xuất ô tô."
     },
     {
       "term": "manufacturing",
@@ -668,7 +668,7 @@
       "ipaUk": "/ˌmænjuˈfæktʃərɪŋ/",
       "ipaUs": "/ˌmænjuˈfæktʃərɪŋ/",
       "example": "Manufacturing is a key part of the economy.",
-      "exampleTranslation": "Ngành sản xuất là một phần quan trọng của nền kinh tế."
+      "exampleVi": "Ngành sản xuất là một phần quan trọng của nền kinh tế."
     },
     {
       "term": "mechanic",
@@ -677,7 +677,7 @@
       "ipaUk": "/məˈkænɪk/",
       "ipaUs": "/məˈkænɪk/",
       "example": "The mechanic fixed my car's engine.",
-      "exampleTranslation": "Người thợ máy đã sửa động cơ xe của tôi."
+      "exampleVi": "Người thợ máy đã sửa động cơ xe của tôi."
     },
     {
       "term": "miner",
@@ -686,7 +686,7 @@
       "ipaUk": "/ˈmaɪnə(r)/",
       "ipaUs": "/ˈmaɪnər/",
       "example": "The miner spent hours underground extracting coal.",
-      "exampleTranslation": "Người thợ mỏ đã dành nhiều giờ dưới lòng đất để khai thác than."
+      "exampleVi": "Người thợ mỏ đã dành nhiều giờ dưới lòng đất để khai thác than."
     },
     {
       "term": "mortgage",
@@ -695,7 +695,7 @@
       "ipaUk": "/ˈmɔːɡɪdʒ/",
       "ipaUs": "/ˈmɔːrɡɪdʒ/",
       "example": "They took out a mortgage to buy their first house.",
-      "exampleTranslation": "Họ vay thế chấp để mua căn nhà đầu tiên."
+      "exampleVi": "Họ vay thế chấp để mua căn nhà đầu tiên."
     },
     {
       "term": "wage",
@@ -704,7 +704,7 @@
       "ipaUk": "/weɪdʒ/",
       "ipaUs": "/weɪdʒ/",
       "example": "The company increased the minimum wage for all employees.",
-      "exampleTranslation": "Công ty đã tăng lương tối thiểu cho tất cả nhân viên."
+      "exampleVi": "Công ty đã tăng lương tối thiểu cho tất cả nhân viên."
     },
     {
       "term": "negotiate",
@@ -713,7 +713,7 @@
       "ipaUk": "/nɪˈɡəʊʃieɪt/",
       "ipaUs": "/nɪˈɡoʊʃieɪt/",
       "example": "The union is negotiating a new contract with the management.",
-      "exampleTranslation": "Công đoàn đang đàm phán hợp đồng mới với ban quản lý."
+      "exampleVi": "Công đoàn đang đàm phán hợp đồng mới với ban quản lý."
     },
     {
       "term": "negotiation",
@@ -722,7 +722,7 @@
       "ipaUk": "/nɪˌɡəʊʃiˈeɪʃn/",
       "ipaUs": "/nɪˌɡoʊʃiˈeɪʃn/",
       "example": "The negotiation between the two companies lasted for weeks.",
-      "exampleTranslation": "Cuộc đàm phán giữa hai công ty kéo dài hàng tuần."
+      "exampleVi": "Cuộc đàm phán giữa hai công ty kéo dài hàng tuần."
     },
     {
       "term": "occupation",
@@ -731,7 +731,7 @@
       "ipaUk": "/ˌɒkjuˈpeɪʃn/",
       "ipaUs": "/ˌɑːkjuˈpeɪʃn/",
       "example": "Please state your occupation on the form.",
-      "exampleTranslation": "Vui lòng ghi nghề nghiệp của bạn vào mẫu đơn."
+      "exampleVi": "Vui lòng ghi nghề nghiệp của bạn vào mẫu đơn."
     },
     {
       "term": "operator",
@@ -740,7 +740,7 @@
       "ipaUk": "/ˈɒpəreɪtə(r)/",
       "ipaUs": "/ˈɑːpəreɪtər/",
       "example": "The machine operator checked the controls.",
-      "exampleTranslation": "Người vận hành máy kiểm tra bảng điều khiển."
+      "exampleVi": "Người vận hành máy kiểm tra bảng điều khiển."
     },
     {
       "term": "ownership",
@@ -749,7 +749,7 @@
       "ipaUk": "/ˈəʊnəʃɪp/",
       "ipaUs": "/ˈoʊnərʃɪp/",
       "example": "The ownership of the land was transferred to the new buyer.",
-      "exampleTranslation": "Quyền sở hữu mảnh đất đã được chuyển cho người mua mới."
+      "exampleVi": "Quyền sở hữu mảnh đất đã được chuyển cho người mua mới."
     },
     {
       "term": "part-time",
@@ -758,7 +758,7 @@
       "ipaUk": "/ˌpɑːt ˈtaɪm/",
       "ipaUs": "/ˌpɑːrt ˈtaɪm/",
       "example": "She has a part-time job at the library.",
-      "exampleTranslation": "Cô ấy có một công việc bán thời gian ở thư viện."
+      "exampleVi": "Cô ấy có một công việc bán thời gian ở thư viện."
     },
     {
       "term": "partnership",
@@ -767,7 +767,7 @@
       "ipaUk": "/ˈpɑːtnəʃɪp/",
       "ipaUs": "/ˈpɑːrtnərʃɪp/",
       "example": "They formed a partnership to start the company.",
-      "exampleTranslation": "Họ lập quan hệ đối tác để thành lập công ty."
+      "exampleVi": "Họ lập quan hệ đối tác để thành lập công ty."
     },
     {
       "term": "placement",
@@ -776,7 +776,7 @@
       "ipaUk": "/ˈpleɪsmənt/",
       "ipaUs": "/ˈpleɪsmənt/",
       "example": "The agency offers job placement services.",
-      "exampleTranslation": "Cơ quan cung cấp dịch vụ sắp xếp việc làm."
+      "exampleVi": "Cơ quan cung cấp dịch vụ sắp xếp việc làm."
     },
     {
       "term": "promotion",
@@ -785,7 +785,7 @@
       "ipaUk": "/prəˈməʊʃn/",
       "ipaUs": "/prəˈmoʊʃn/",
       "example": "He got a promotion after only six months at the company.",
-      "exampleTranslation": "Anh ấy đã được thăng chức chỉ sau sáu tháng làm việc tại công ty."
+      "exampleVi": "Anh ấy đã được thăng chức chỉ sau sáu tháng làm việc tại công ty."
     },
     {
       "term": "rating",
@@ -794,7 +794,7 @@
       "ipaUk": "/ˈreɪtɪŋ/",
       "ipaUs": "/ˈreɪtɪŋ/",
       "example": "The hotel has a five-star rating.",
-      "exampleTranslation": "Khách sạn có xếp hạng năm sao."
+      "exampleVi": "Khách sạn có xếp hạng năm sao."
     },
     {
       "term": "recession",
@@ -803,7 +803,7 @@
       "ipaUk": "/rɪˈseʃn/",
       "ipaUs": "/rɪˈseʃn/",
       "example": "The country faced a severe recession last year.",
-      "exampleTranslation": "Đất nước đã đối mặt với một cuộc suy thoái nghiêm trọng năm ngoái."
+      "exampleVi": "Đất nước đã đối mặt với một cuộc suy thoái nghiêm trọng năm ngoái."
     },
     {
       "term": "recruit",
@@ -812,7 +812,7 @@
       "ipaUk": "/rɪˈkruːt/",
       "ipaUs": "/rɪˈkruːt/",
       "example": "The army is training new recruits.",
-      "exampleTranslation": "Quân đội đang huấn luyện tân binh."
+      "exampleVi": "Quân đội đang huấn luyện tân binh."
     },
     {
       "term": "recruitment",
@@ -821,7 +821,7 @@
       "ipaUk": "/rɪˈkruːtmənt/",
       "ipaUs": "/rɪˈkruːtmənt/",
       "example": "The recruitment process for the new positions will start next week.",
-      "exampleTranslation": "Quá trình tuyển dụng cho các vị trí mới sẽ bắt đầu vào tuần tới."
+      "exampleVi": "Quá trình tuyển dụng cho các vị trí mới sẽ bắt đầu vào tuần tới."
     },
     {
       "term": "resign",
@@ -830,7 +830,7 @@
       "ipaUk": "/rɪˈzaɪn/",
       "ipaUs": "/rɪˈzaɪn/",
       "example": "He decided to resign from his job due to stress.",
-      "exampleTranslation": "Anh ấy quyết định từ chức vì căng thẳng."
+      "exampleVi": "Anh ấy quyết định từ chức vì căng thẳng."
     },
     {
       "term": "retail",
@@ -839,7 +839,7 @@
       "ipaUk": "/ˈriːteɪl/",
       "ipaUs": "/ˈriːteɪl/",
       "example": "She works in retail, managing a clothing store.",
-      "exampleTranslation": "Cô ấy làm việc trong lĩnh vực bán lẻ, quản lý một cửa hàng quần áo."
+      "exampleVi": "Cô ấy làm việc trong lĩnh vực bán lẻ, quản lý một cửa hàng quần áo."
     },
     {
       "term": "retirement",
@@ -848,7 +848,7 @@
       "ipaUk": "/rɪˈtaɪəmənt/",
       "ipaUs": "/rɪˈtaɪərmənt/",
       "example": "She is looking forward to her retirement next month.",
-      "exampleTranslation": "Cô ấy mong chờ sự nghỉ hưu vào tháng tới."
+      "exampleVi": "Cô ấy mong chờ sự nghỉ hưu vào tháng tới."
     },
     {
       "term": "rival",
@@ -857,7 +857,7 @@
       "ipaUk": "/ˈraɪvl/",
       "ipaUs": "/ˈraɪvl/",
       "example": "The two companies are rivals in the market.",
-      "exampleTranslation": "Hai công ty là đối thủ trên thị trường."
+      "exampleVi": "Hai công ty là đối thủ trên thị trường."
     },
     {
       "term": "signature",
@@ -866,7 +866,7 @@
       "ipaUk": "/ˈsɪɡnətʃə(r)/",
       "ipaUs": "/ˈsɪɡnətʃər/",
       "example": "Please put your signature at the bottom of the contract.",
-      "exampleTranslation": "Vui lòng đặt chữ ký của bạn ở cuối hợp đồng."
+      "exampleVi": "Vui lòng đặt chữ ký của bạn ở cuối hợp đồng."
     },
     {
       "term": "skilled",
@@ -875,7 +875,7 @@
       "ipaUk": "/skɪld/",
       "ipaUs": "/skɪld/",
       "example": "He is a skilled carpenter.",
-      "exampleTranslation": "Ông ấy là một thợ mộc lành nghề."
+      "exampleVi": "Ông ấy là một thợ mộc lành nghề."
     },
     {
       "term": "workforce",
@@ -884,7 +884,7 @@
       "ipaUk": "/ˈwɜːkfɔːs/",
       "ipaUs": "/ˈwɜːrkfɔːrs/",
       "example": "The company's workforce has grown significantly this year.",
-      "exampleTranslation": "Lực lượng lao động của công ty đã tăng đáng kể trong năm nay."
+      "exampleVi": "Lực lượng lao động của công ty đã tăng đáng kể trong năm nay."
     },
     {
       "term": "workplace",
@@ -893,7 +893,7 @@
       "ipaUk": "/ˈwɜːkpleɪs/",
       "ipaUs": "/ˈwɜːrkpleɪs/",
       "example": "A safe workplace is important for all employees.",
-      "exampleTranslation": "Một nơi làm việc an toàn là quan trọng đối với tất cả nhân viên."
+      "exampleVi": "Một nơi làm việc an toàn là quan trọng đối với tất cả nhân viên."
     },
     {
       "term": "workshop",
@@ -902,7 +902,7 @@
       "ipaUk": "/ˈwɜːkʃɒp/",
       "ipaUs": "/ˈwɜːrkʃɑːp/",
       "example": "We attended a workshop on creative writing.",
-      "exampleTranslation": "Chúng tôi đã tham dự một hội thảo về viết sáng tạo."
+      "exampleVi": "Chúng tôi đã tham dự một hội thảo về viết sáng tạo."
     },
     {
       "term": "accounting",
@@ -911,7 +911,7 @@
       "ipaUk": "/əˈkaʊntɪŋ/",
       "ipaUs": "/əˈkaʊntɪŋ/",
       "example": "He studied accounting at university.",
-      "exampleTranslation": "Anh ấy học kế toán ở trường đại học."
+      "exampleVi": "Anh ấy học kế toán ở trường đại học."
     },
     {
       "term": "internship",
@@ -920,7 +920,7 @@
       "ipaUk": "/ˈɪntɜːnʃɪp/",
       "ipaUs": "/ˈɪntɜːrnʃɪp/",
       "example": "She did a three-month internship at a law firm.",
-      "exampleTranslation": "Cô ấy đã thực tập ba tháng tại một công ty luật."
+      "exampleVi": "Cô ấy đã thực tập ba tháng tại một công ty luật."
     },
     {
       "term": "invoice",
@@ -929,7 +929,7 @@
       "ipaUk": "/ˈɪnvɔɪs/",
       "ipaUs": "/ˈɪnvɔɪs/",
       "example": "Please pay the invoice within 30 days.",
-      "exampleTranslation": "Vui lòng thanh toán hoá đơn trong vòng 30 ngày."
+      "exampleVi": "Vui lòng thanh toán hoá đơn trong vòng 30 ngày."
     },
     {
       "term": "overtime",
@@ -938,7 +938,7 @@
       "ipaUk": "/ˈəʊvətaɪm/",
       "ipaUs": "/ˈoʊvərtaɪm/",
       "example": "I've done ten hours' overtime this week.",
-      "exampleTranslation": "Tuần này tôi đã làm thêm mười tiếng."
+      "exampleVi": "Tuần này tôi đã làm thêm mười tiếng."
     },
     {
       "term": "shipment",
@@ -947,7 +947,7 @@
       "ipaUk": "/ˈʃɪpmənt/",
       "ipaUs": "/ˈʃɪpmənt/",
       "example": "The next shipment of printers will arrive on Monday.",
-      "exampleTranslation": "Lô máy in tiếp theo sẽ đến vào thứ Hai."
+      "exampleVi": "Lô máy in tiếp theo sẽ đến vào thứ Hai."
     },
     {
       "term": "supplier",
@@ -956,7 +956,7 @@
       "ipaUk": "/səˈplaɪə(r)/",
       "ipaUs": "/səˈplaɪər/",
       "example": "We have found a new supplier for our office furniture.",
-      "exampleTranslation": "Chúng tôi đã tìm được một nhà cung cấp mới cho đồ nội thất văn phòng."
+      "exampleVi": "Chúng tôi đã tìm được một nhà cung cấp mới cho đồ nội thất văn phòng."
     },
     {
       "term": "trainee",
@@ -965,7 +965,7 @@
       "ipaUk": "/ˌtreɪˈniː/",
       "ipaUs": "/ˌtreɪˈniː/",
       "example": "The bank takes on twenty graduate trainees every year.",
-      "exampleTranslation": "Mỗi năm ngân hàng nhận hai mươi thực tập sinh vừa tốt nghiệp đại học."
+      "exampleVi": "Mỗi năm ngân hàng nhận hai mươi thực tập sinh vừa tốt nghiệp đại học."
     },
     {
       "term": "vacancy",
@@ -974,7 +974,7 @@
       "ipaUk": "/ˈveɪkənsi/",
       "ipaUs": "/ˈveɪkənsi/",
       "example": "We have several vacancies in our sales department.",
-      "exampleTranslation": "Chúng tôi đang có một vài vị trí còn trống ở phòng kinh doanh."
+      "exampleVi": "Chúng tôi đang có một vài vị trí còn trống ở phòng kinh doanh."
     },
     {
       "term": "warranty",
@@ -983,7 +983,7 @@
       "ipaUk": "/ˈwɒrənti/",
       "ipaUs": "/ˈwɔːrənti/",
       "example": "The laptop comes with a two-year warranty.",
-      "exampleTranslation": "Chiếc máy tính xách tay được bảo hành hai năm."
+      "exampleVi": "Chiếc máy tính xách tay được bảo hành hai năm."
     }
   ]
 }

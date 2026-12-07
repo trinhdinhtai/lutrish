@@ -11,7 +11,7 @@
       "ipaUk": "/kəˈmɪʃn/",
       "ipaUs": "/kəˈmɪʃn/",
       "example": "The commission will investigate the issue.",
-      "exampleTranslation": "Uỷ ban sẽ điều tra vấn đề."
+      "exampleVi": "Uỷ ban sẽ điều tra vấn đề."
     },
     {
       "term": "regulate",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈreɡjuleɪt/",
       "ipaUs": "/ˈreɡjuleɪt/",
       "example": "The government needs to regulate the banking industry.",
-      "exampleTranslation": "Chính phủ cần điều chỉnh ngành ngân hàng."
+      "exampleVi": "Chính phủ cần điều chỉnh ngành ngân hàng."
     },
     {
       "term": "restrict",
@@ -29,7 +29,7 @@
       "ipaUk": "/rɪˈstrɪkt/",
       "ipaUs": "/rɪˈstrɪkt/",
       "example": "The new law restricts the sale of alcohol.",
-      "exampleTranslation": "Luật mới hạn chế việc bán rượu."
+      "exampleVi": "Luật mới hạn chế việc bán rượu."
     },
     {
       "term": "contribute",
@@ -38,7 +38,7 @@
       "ipaUk": "/kənˈtrɪbjuːt/",
       "ipaUs": "/kənˈtrɪbjuːt/",
       "example": "Everyone contributed £5 towards the present.",
-      "exampleTranslation": "Mỗi người góp 5 bảng để mua quà."
+      "exampleVi": "Mỗi người góp 5 bảng để mua quà."
     },
     {
       "term": "dominate",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈdɒmɪneɪt/",
       "ipaUs": "/ˈdɑːmɪneɪt/",
       "example": "The champion continues to dominate the sport.",
-      "exampleTranslation": "Nhà vô địch tiếp tục thống trị môn thể thao này."
+      "exampleVi": "Nhà vô địch tiếp tục thống trị môn thể thao này."
     },
     {
       "term": "civil",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈsɪvl/",
       "ipaUs": "/ˈsɪvl/",
       "example": "They got married in a civil ceremony.",
-      "exampleTranslation": "Họ kết hôn trong một nghi lễ dân sự."
+      "exampleVi": "Họ kết hôn trong một nghi lễ dân sự."
     },
     {
       "term": "debate",
@@ -65,7 +65,7 @@
       "ipaUk": "/dɪˈbeɪt/",
       "ipaUs": "/dɪˈbeɪt/",
       "example": "There was a heated debate about the new law.",
-      "exampleTranslation": "Đã có một cuộc tranh luận sôi nổi về luật mới."
+      "exampleVi": "Đã có một cuộc tranh luận sôi nổi về luật mới."
     },
     {
       "term": "impose",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɪmˈpəʊz/",
       "ipaUs": "/ɪmˈpoʊz/",
       "example": "The government decided to impose a new tax.",
-      "exampleTranslation": "Chính phủ quyết định áp đặt một loại thuế mới."
+      "exampleVi": "Chính phủ quyết định áp đặt một loại thuế mới."
     },
     {
       "term": "integrate",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈɪntɪɡreɪt/",
       "ipaUs": "/ˈɪntɪɡreɪt/",
       "example": "The new software integrates seamlessly with existing systems.",
-      "exampleTranslation": "Phần mềm mới tích hợp liền mạch với các hệ thống hiện có."
+      "exampleVi": "Phần mềm mới tích hợp liền mạch với các hệ thống hiện có."
     },
     {
       "term": "status",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈsteɪtəs/",
       "ipaUs": "/ˈsteɪtəs/",
       "example": "His status in the company has improved.",
-      "exampleTranslation": "Địa vị của anh ấy trong công ty đã được cải thiện."
+      "exampleVi": "Địa vị của anh ấy trong công ty đã được cải thiện."
     },
     {
       "term": "conflict",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈkɒnflɪkt/",
       "ipaUs": "/ˈkɑːnflɪkt/",
       "example": "The conflict between the two countries lasted for years.",
-      "exampleTranslation": "Xung đột giữa hai quốc gia kéo dài nhiều năm."
+      "exampleVi": "Xung đột giữa hai quốc gia kéo dài nhiều năm."
     },
     {
       "term": "licence",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈlaɪsns/",
       "ipaUs": "/ˈlaɪsns/",
       "example": "You need a driving licence to drive a car.",
-      "exampleTranslation": "Bạn cần bằng lái xe để lái ô tô."
+      "exampleVi": "Bạn cần bằng lái xe để lái ô tô."
     },
     {
       "term": "welfare",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈwelfeə(r)/",
       "ipaUs": "/ˈwelfer/",
       "example": "The government should prioritise the welfare of its citizens.",
-      "exampleTranslation": "Chính phủ nên ưu tiên phúc lợi của công dân."
+      "exampleVi": "Chính phủ nên ưu tiên phúc lợi của công dân."
     },
     {
       "term": "diverse",
@@ -128,7 +128,7 @@
       "ipaUk": "/daɪˈvɜːs/",
       "ipaUs": "/daɪˈvɜːrs/",
       "example": "Our team is very diverse, with members from five countries.",
-      "exampleTranslation": "Nhóm của chúng tôi rất đa dạng, với các thành viên đến từ năm quốc gia."
+      "exampleVi": "Nhóm của chúng tôi rất đa dạng, với các thành viên đến từ năm quốc gia."
     },
     {
       "term": "federal",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈfedərəl/",
       "ipaUs": "/ˈfedərəl/",
       "example": "The federal law applies to all states.",
-      "exampleTranslation": "Luật liên bang áp dụng cho tất cả các bang."
+      "exampleVi": "Luật liên bang áp dụng cho tất cả các bang."
     },
     {
       "term": "gender",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈdʒendə(r)/",
       "ipaUs": "/ˈdʒendər/",
       "example": "The school promotes gender equality in all activities.",
-      "exampleTranslation": "Trường học thúc đẩy bình đẳng giới trong mọi hoạt động."
+      "exampleVi": "Trường học thúc đẩy bình đẳng giới trong mọi hoạt động."
     },
     {
       "term": "neutral",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈnjuːtrəl/",
       "ipaUs": "/ˈnuːtrəl/",
       "example": "Switzerland remained neutral during the war.",
-      "exampleTranslation": "Thuỵ Sĩ vẫn giữ trung lập trong suốt cuộc chiến."
+      "exampleVi": "Thuỵ Sĩ vẫn giữ trung lập trong suốt cuộc chiến."
     },
     {
       "term": "trace",
@@ -164,7 +164,7 @@
       "ipaUk": "/treɪs/",
       "ipaUs": "/treɪs/",
       "example": "The police traced the missing person to a nearby town.",
-      "exampleTranslation": "Cảnh sát đã truy tìm người mất tích đến một thị trấn gần đó."
+      "exampleVi": "Cảnh sát đã truy tìm người mất tích đến một thị trấn gần đó."
     },
     {
       "term": "aid",
@@ -173,7 +173,7 @@
       "ipaUk": "/eɪd/",
       "ipaUs": "/eɪd/",
       "example": "The country received international aid after the disaster.",
-      "exampleTranslation": "Đất nước đã nhận viện trợ quốc tế sau thảm hoạ."
+      "exampleVi": "Đất nước đã nhận viện trợ quốc tế sau thảm hoạ."
     },
     {
       "term": "isolate",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈaɪsəleɪt/",
       "ipaUs": "/ˈaɪsəleɪt/",
       "example": "The village was isolated by the flood.",
-      "exampleTranslation": "Ngôi làng bị cô lập bởi trận lụt."
+      "exampleVi": "Ngôi làng bị cô lập bởi trận lụt."
     },
     {
       "term": "prohibit",
@@ -191,7 +191,7 @@
       "ipaUk": "/prəˈhɪbɪt/",
       "ipaUs": "/prəˈhɪbɪt/",
       "example": "The law prohibits smoking in public places.",
-      "exampleTranslation": "Luật cấm hút thuốc ở nơi công cộng."
+      "exampleVi": "Luật cấm hút thuốc ở nơi công cộng."
     },
     {
       "term": "voluntary",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈvɒləntri/",
       "ipaUs": "/ˈvɑːlənteri/",
       "example": "She does voluntary work at the hospital.",
-      "exampleTranslation": "Cô ấy làm công việc tình nguyện ở bệnh viện."
+      "exampleVi": "Cô ấy làm công việc tình nguyện ở bệnh viện."
     },
     {
       "term": "abandon",
@@ -209,7 +209,7 @@
       "ipaUk": "/əˈbændən/",
       "ipaUs": "/əˈbændən/",
       "example": "The baby had been abandoned by its mother.",
-      "exampleTranslation": "Đứa bé đã bị mẹ bỏ rơi."
+      "exampleVi": "Đứa bé đã bị mẹ bỏ rơi."
     },
     {
       "term": "bias",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈbaɪəs/",
       "ipaUs": "/ˈbaɪəs/",
       "example": "The judge must avoid any bias in the trial.",
-      "exampleTranslation": "Thẩm phán phải tránh mọi sự thiên vị trong phiên toà."
+      "exampleVi": "Thẩm phán phải tránh mọi sự thiên vị trong phiên toà."
     },
     {
       "term": "exploit",
@@ -227,7 +227,7 @@
       "ipaUk": "/ɪkˈsplɔɪt/",
       "ipaUs": "/ɪkˈsplɔɪt/",
       "example": "The company exploited its workers by paying low wages.",
-      "exampleTranslation": "Công ty đã bóc lột công nhân bằng cách trả lương thấp."
+      "exampleVi": "Công ty đã bóc lột công nhân bằng cách trả lương thấp."
     },
     {
       "term": "controversy",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈkɒntrəvɜːsi/",
       "ipaUs": "/ˈkɑːntrəvɜːrsi/",
       "example": "The new law caused a lot of controversy.",
-      "exampleTranslation": "Luật mới đã gây ra nhiều cuộc tranh cãi."
+      "exampleVi": "Luật mới đã gây ra nhiều cuộc tranh cãi."
     },
     {
       "term": "ethic",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈeθɪk/",
       "ipaUs": "/ˈeθɪk/",
       "example": "He has a strong work ethic.",
-      "exampleTranslation": "Anh ấy có đạo đức nghề nghiệp mạnh mẽ."
+      "exampleVi": "Anh ấy có đạo đức nghề nghiệp mạnh mẽ."
     },
     {
       "term": "military",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈmɪlətri/",
       "ipaUs": "/ˈmɪləteri/",
       "example": "He wants a military career.",
-      "exampleTranslation": "Anh ấy muốn theo đuổi sự nghiệp quân sự."
+      "exampleVi": "Anh ấy muốn theo đuổi sự nghiệp quân sự."
     },
     {
       "term": "norm",
@@ -263,7 +263,7 @@
       "ipaUk": "/nɔːm/",
       "ipaUs": "/nɔːrm/",
       "example": "Wearing a suit is the norm in this office.",
-      "exampleTranslation": "Mặc vest là chuẩn mực ở văn phòng này."
+      "exampleVi": "Mặc vest là chuẩn mực ở văn phòng này."
     },
     {
       "term": "revolution",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˌrevəˈluːʃn/",
       "ipaUs": "/ˌrevəˈluːʃn/",
       "example": "The French Revolution changed the course of history.",
-      "exampleTranslation": "Cuộc cách mạng Pháp đã thay đổi tiến trình lịch sử."
+      "exampleVi": "Cuộc cách mạng Pháp đã thay đổi tiến trình lịch sử."
     },
     {
       "term": "collapse",
@@ -281,7 +281,7 @@
       "ipaUk": "/kəˈlæps/",
       "ipaUs": "/kəˈlæps/",
       "example": "The old bridge collapsed under the weight of the lorry.",
-      "exampleTranslation": "Cây cầu cũ sập dưới sức nặng của chiếc xe tải."
+      "exampleVi": "Cây cầu cũ sập dưới sức nặng của chiếc xe tải."
     },
     {
       "term": "accuse",
@@ -290,7 +290,7 @@
       "ipaUk": "/əˈkjuːz/",
       "ipaUs": "/əˈkjuːz/",
       "example": "She accused him of lying about his whereabouts.",
-      "exampleTranslation": "Cô ấy buộc tội anh ta nói dối về nơi ở của mình."
+      "exampleVi": "Cô ấy buộc tội anh ta nói dối về nơi ở của mình."
     },
     {
       "term": "appeal",
@@ -299,7 +299,7 @@
       "ipaUk": "/əˈpiːl/",
       "ipaUs": "/əˈpiːl/",
       "example": "The lawyer filed an appeal against the verdict.",
-      "exampleTranslation": "Luật sư đã nộp đơn kháng cáo bản án."
+      "exampleVi": "Luật sư đã nộp đơn kháng cáo bản án."
     },
     {
       "term": "armed",
@@ -308,7 +308,7 @@
       "ipaUk": "/ɑːmd/",
       "ipaUs": "/ɑːrmd/",
       "example": "The police were armed with guns.",
-      "exampleTranslation": "Cảnh sát được trang bị súng."
+      "exampleVi": "Cảnh sát được trang bị súng."
     },
     {
       "term": "arms",
@@ -317,7 +317,7 @@
       "ipaUk": "/ɑːmz/",
       "ipaUs": "/ɑːrmz/",
       "example": "The rebels laid down their arms.",
-      "exampleTranslation": "Phiến quân đã hạ vũ khí."
+      "exampleVi": "Phiến quân đã hạ vũ khí."
     },
     {
       "term": "association",
@@ -326,7 +326,7 @@
       "ipaUk": "/əˌsəʊsiˈeɪʃn/",
       "ipaUs": "/əˌsoʊsiˈeɪʃn/",
       "example": "She joined the local residents' association.",
-      "exampleTranslation": "Cô ấy tham gia hội cư dân địa phương."
+      "exampleVi": "Cô ấy tham gia hội cư dân địa phương."
     },
     {
       "term": "arrow",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈærəʊ/",
       "ipaUs": "/ˈæroʊ/",
       "example": "He shot an arrow at the target.",
-      "exampleTranslation": "Anh ấy bắn một mũi tên vào mục tiêu."
+      "exampleVi": "Anh ấy bắn một mũi tên vào mục tiêu."
     },
     {
       "term": "bullet",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈbʊlɪt/",
       "ipaUs": "/ˈbʊlɪt/",
       "example": "The bullet hit the target accurately.",
-      "exampleTranslation": "Viên đạn trúng mục tiêu chính xác."
+      "exampleVi": "Viên đạn trúng mục tiêu chính xác."
     },
     {
       "term": "awareness",
@@ -353,7 +353,7 @@
       "ipaUk": "/əˈweənəs/",
       "ipaUs": "/əˈwernəs/",
       "example": "The campaign aims to raise awareness about climate change.",
-      "exampleTranslation": "Chiến dịch nhằm nâng cao nhận thức về biến đổi khí hậu."
+      "exampleVi": "Chiến dịch nhằm nâng cao nhận thức về biến đổi khí hậu."
     },
     {
       "term": "capture",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈkæptʃə(r)/",
       "ipaUs": "/ˈkæptʃər/",
       "example": "The police captured the thief.",
-      "exampleTranslation": "Cảnh sát đã bắt giữ tên trộm."
+      "exampleVi": "Cảnh sát đã bắt giữ tên trộm."
     },
     {
       "term": "citizen",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈsɪtɪzn/",
       "ipaUs": "/ˈsɪtɪzn/",
       "example": "Every citizen has the right to vote.",
-      "exampleTranslation": "Mỗi công dân đều có quyền bầu cử."
+      "exampleVi": "Mỗi công dân đều có quyền bầu cử."
     },
     {
       "term": "bombing",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˈbɒmɪŋ/",
       "ipaUs": "/ˈbɑːmɪŋ/",
       "example": "The bombing destroyed many buildings.",
-      "exampleTranslation": "Cuộc ném bom đã phá huỷ nhiều toà nhà."
+      "exampleVi": "Cuộc ném bom đã phá huỷ nhiều toà nhà."
     },
     {
       "term": "command",
@@ -389,7 +389,7 @@
       "ipaUk": "/kəˈmɑːnd/",
       "ipaUs": "/kəˈmænd/",
       "example": "The officer gave a command to the soldiers.",
-      "exampleTranslation": "Sĩ quan ra lệnh cho binh lính."
+      "exampleVi": "Sĩ quan ra lệnh cho binh lính."
     },
     {
       "term": "committee",
@@ -398,7 +398,7 @@
       "ipaUk": "/kəˈmɪti/",
       "ipaUs": "/kəˈmɪti/",
       "example": "The committee meets every Monday to discuss new policies.",
-      "exampleTranslation": "Uỷ ban họp vào mỗi thứ Hai để thảo luận các chính sách mới."
+      "exampleVi": "Uỷ ban họp vào mỗi thứ Hai để thảo luận các chính sách mới."
     },
     {
       "term": "conservative",
@@ -407,7 +407,7 @@
       "ipaUk": "/kənˈsɜːvətɪv/",
       "ipaUs": "/kənˈsɜːrvətɪv/",
       "example": "My parents have very conservative views.",
-      "exampleTranslation": "Bố mẹ tôi có quan điểm rất bảo thủ."
+      "exampleVi": "Bố mẹ tôi có quan điểm rất bảo thủ."
     },
     {
       "term": "contribution",
@@ -416,7 +416,7 @@
       "ipaUk": "/ˌkɒntrɪˈbjuːʃn/",
       "ipaUs": "/ˌkɑːntrɪˈbjuːʃn/",
       "example": "She made a contribution of £100 to the charity.",
-      "exampleTranslation": "Cô ấy đóng góp 100 bảng cho tổ chức từ thiện."
+      "exampleVi": "Cô ấy đóng góp 100 bảng cho tổ chức từ thiện."
     },
     {
       "term": "council",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˈkaʊnsl/",
       "ipaUs": "/ˈkaʊnsl/",
       "example": "The city council approved the new budget.",
-      "exampleTranslation": "Hội đồng thành phố đã phê duyệt ngân sách mới."
+      "exampleVi": "Hội đồng thành phố đã phê duyệt ngân sách mới."
     },
     {
       "term": "crisis",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈkraɪsɪs/",
       "ipaUs": "/ˈkraɪsɪs/",
       "example": "The country faced an economic crisis.",
-      "exampleTranslation": "Đất nước đối mặt với một cuộc khủng hoảng kinh tế."
+      "exampleVi": "Đất nước đối mặt với một cuộc khủng hoảng kinh tế."
     },
     {
       "term": "declare",
@@ -443,7 +443,7 @@
       "ipaUk": "/dɪˈkleə(r)/",
       "ipaUs": "/dɪˈkler/",
       "example": "The president declared a state of emergency.",
-      "exampleTranslation": "Tổng thống đã tuyên bố tình trạng khẩn cấp."
+      "exampleVi": "Tổng thống đã tuyên bố tình trạng khẩn cấp."
     },
     {
       "term": "defence",
@@ -452,7 +452,7 @@
       "ipaUk": "/dɪˈfens/",
       "ipaUs": "/dɪˈfens/",
       "example": "The castle was built for defence.",
-      "exampleTranslation": "Lâu đài được xây dựng để phòng thủ."
+      "exampleVi": "Lâu đài được xây dựng để phòng thủ."
     },
     {
       "term": "defend",
@@ -461,7 +461,7 @@
       "ipaUk": "/dɪˈfend/",
       "ipaUs": "/dɪˈfend/",
       "example": "They defended their city from invaders.",
-      "exampleTranslation": "Họ đã bảo vệ thành phố của mình khỏi quân xâm lược."
+      "exampleVi": "Họ đã bảo vệ thành phố của mình khỏi quân xâm lược."
     },
     {
       "term": "colony",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈkɒləni/",
       "ipaUs": "/ˈkɑːləni/",
       "example": "Australia was once a British colony.",
-      "exampleTranslation": "Úc từng là một thuộc địa của Anh."
+      "exampleVi": "Úc từng là một thuộc địa của Anh."
     },
     {
       "term": "elect",
@@ -479,7 +479,7 @@
       "ipaUk": "/ɪˈlekt/",
       "ipaUs": "/ɪˈlekt/",
       "example": "The people will elect a new president next year.",
-      "exampleTranslation": "Người dân sẽ bầu một tổng thống mới vào năm tới."
+      "exampleVi": "Người dân sẽ bầu một tổng thống mới vào năm tới."
     },
     {
       "term": "compulsory",
@@ -488,7 +488,7 @@
       "ipaUk": "/kəmˈpʌlsəri/",
       "ipaUs": "/kəmˈpʌlsəri/",
       "example": "Wearing a seatbelt is compulsory in many countries.",
-      "exampleTranslation": "Thắt dây an toàn là bắt buộc ở nhiều quốc gia."
+      "exampleVi": "Thắt dây an toàn là bắt buộc ở nhiều quốc gia."
     },
     {
       "term": "confess",
@@ -497,7 +497,7 @@
       "ipaUk": "/kənˈfes/",
       "ipaUs": "/kənˈfes/",
       "example": "He confessed to stealing the money.",
-      "exampleTranslation": "Anh ấy đã thú nhận ăn cắp tiền."
+      "exampleVi": "Anh ấy đã thú nhận ăn cắp tiền."
     },
     {
       "term": "ethical",
@@ -506,7 +506,7 @@
       "ipaUk": "/ˈeθɪkl/",
       "ipaUs": "/ˈeθɪkl/",
       "example": "Using animals in experiments raises difficult ethical questions.",
-      "exampleTranslation": "Việc dùng động vật trong thí nghiệm đặt ra những câu hỏi khó về mặt đạo đức."
+      "exampleVi": "Việc dùng động vật trong thí nghiệm đặt ra những câu hỏi khó về mặt đạo đức."
     },
     {
       "term": "conspiracy",
@@ -515,7 +515,7 @@
       "ipaUk": "/kənˈspɪrəsi/",
       "ipaUs": "/kənˈspɪrəsi/",
       "example": "They were accused of conspiracy to commit fraud.",
-      "exampleTranslation": "Họ bị buộc tội âm mưu lừa đảo."
+      "exampleVi": "Họ bị buộc tội âm mưu lừa đảo."
     },
     {
       "term": "controversial",
@@ -524,7 +524,7 @@
       "ipaUk": "/ˌkɒntrəˈvɜːʃl/",
       "ipaUs": "/ˌkɑːntrəˈvɜːrʃl/",
       "example": "The controversial decision angered many people.",
-      "exampleTranslation": "Quyết định gây tranh cãi đã khiến nhiều người tức giận."
+      "exampleVi": "Quyết định gây tranh cãi đã khiến nhiều người tức giận."
     },
     {
       "term": "freedom",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˈfriːdəm/",
       "ipaUs": "/ˈfriːdəm/",
       "example": "Freedom of speech is a fundamental right.",
-      "exampleTranslation": "Tự do ngôn luận là một quyền cơ bản."
+      "exampleVi": "Tự do ngôn luận là một quyền cơ bản."
     },
     {
       "term": "gang",
@@ -542,7 +542,7 @@
       "ipaUk": "/ɡæŋ/",
       "ipaUs": "/ɡæŋ/",
       "example": "The police arrested several members of the gang.",
-      "exampleTranslation": "Cảnh sát đã bắt giữ một số thành viên của băng nhóm."
+      "exampleVi": "Cảnh sát đã bắt giữ một số thành viên của băng nhóm."
     },
     {
       "term": "govern",
@@ -551,7 +551,7 @@
       "ipaUk": "/ˈɡʌvn/",
       "ipaUs": "/ˈɡʌvərn/",
       "example": "The country is governed by a president.",
-      "exampleTranslation": "Đất nước được cai trị bởi một tổng thống."
+      "exampleVi": "Đất nước được cai trị bởi một tổng thống."
     },
     {
       "term": "democracy",
@@ -560,7 +560,7 @@
       "ipaUk": "/dɪˈmɒkrəsi/",
       "ipaUs": "/dɪˈmɑːkrəsi/",
       "example": "Democracy allows citizens to vote for their leaders.",
-      "exampleTranslation": "Dân chủ cho phép công dân bầu ra lãnh đạo của họ."
+      "exampleVi": "Dân chủ cho phép công dân bầu ra lãnh đạo của họ."
     },
     {
       "term": "democratic",
@@ -569,7 +569,7 @@
       "ipaUk": "/ˌdeməˈkrætɪk/",
       "ipaUs": "/ˌdeməˈkrætɪk/",
       "example": "The country held democratic elections.",
-      "exampleTranslation": "Quốc gia đã tổ chức bầu cử dân chủ."
+      "exampleVi": "Quốc gia đã tổ chức bầu cử dân chủ."
     },
     {
       "term": "demonstration",
@@ -578,7 +578,7 @@
       "ipaUk": "/ˌdemənˈstreɪʃn/",
       "ipaUs": "/ˌdemənˈstreɪʃn/",
       "example": "Thousands joined the demonstration against the new law.",
-      "exampleTranslation": "Hàng nghìn người tham gia cuộc biểu tình phản đối luật mới."
+      "exampleVi": "Hàng nghìn người tham gia cuộc biểu tình phản đối luật mới."
     },
     {
       "term": "destruction",
@@ -587,7 +587,7 @@
       "ipaUk": "/dɪˈstrʌkʃn/",
       "ipaUs": "/dɪˈstrʌkʃn/",
       "example": "The destruction of the forest is alarming.",
-      "exampleTranslation": "Sự phá huỷ rừng đang ở mức báo động."
+      "exampleVi": "Sự phá huỷ rừng đang ở mức báo động."
     },
     {
       "term": "honour",
@@ -596,7 +596,7 @@
       "ipaUk": "/ˈɒnə(r)/",
       "ipaUs": "/ˈɑːnər/",
       "example": "It is an honour to meet you.",
-      "exampleTranslation": "Thật vinh dự được gặp bạn."
+      "exampleVi": "Thật vinh dự được gặp bạn."
     },
     {
       "term": "incident",
@@ -605,7 +605,7 @@
       "ipaUk": "/ˈɪnsɪdənt/",
       "ipaUs": "/ˈɪnsɪdənt/",
       "example": "There was a minor incident at the airport.",
-      "exampleTranslation": "Có một sự cố nhỏ ở sân bay."
+      "exampleVi": "Có một sự cố nhỏ ở sân bay."
     },
     {
       "term": "diversity",
@@ -614,7 +614,7 @@
       "ipaUk": "/daɪˈvɜːsəti/",
       "ipaUs": "/daɪˈvɜːrsəti/",
       "example": "The company values diversity in its workforce.",
-      "exampleTranslation": "Công ty coi trọng sự đa dạng trong lực lượng lao động."
+      "exampleVi": "Công ty coi trọng sự đa dạng trong lực lượng lao động."
     },
     {
       "term": "initiative",
@@ -623,7 +623,7 @@
       "ipaUk": "/ɪˈnɪʃətɪv/",
       "ipaUs": "/ɪˈnɪʃətɪv/",
       "example": "The government launched a new initiative to help small businesses.",
-      "exampleTranslation": "Chính phủ đưa ra một sáng kiến mới để hỗ trợ doanh nghiệp nhỏ."
+      "exampleVi": "Chính phủ đưa ra một sáng kiến mới để hỗ trợ doanh nghiệp nhỏ."
     },
     {
       "term": "donation",
@@ -632,7 +632,7 @@
       "ipaUk": "/dəʊˈneɪʃn/",
       "ipaUs": "/doʊˈneɪʃn/",
       "example": "The hospital received a large donation from an anonymous donor.",
-      "exampleTranslation": "Bệnh viện đã nhận được một khoản quyên góp lớn từ một nhà hảo tâm ẩn danh."
+      "exampleVi": "Bệnh viện đã nhận được một khoản quyên góp lớn từ một nhà hảo tâm ẩn danh."
     },
     {
       "term": "inquiry",
@@ -641,7 +641,7 @@
       "ipaUk": "/ɪnˈkwaɪəri/",
       "ipaUs": "/ˈɪnkwəri/",
       "example": "The police launched an inquiry into the incident.",
-      "exampleTranslation": "Cảnh sát đã mở một cuộc điều tra về vụ việc."
+      "exampleVi": "Cảnh sát đã mở một cuộc điều tra về vụ việc."
     },
     {
       "term": "institution",
@@ -650,7 +650,7 @@
       "ipaUk": "/ˌɪnstɪˈtjuːʃn/",
       "ipaUs": "/ˌɪnstɪˈtuːʃn/",
       "example": "Harvard University is a prestigious institution.",
-      "exampleTranslation": "Đại học Harvard là một tổ chức lớn có uy tín."
+      "exampleVi": "Đại học Harvard là một tổ chức lớn có uy tín."
     },
     {
       "term": "investigation",
@@ -659,7 +659,7 @@
       "ipaUk": "/ɪnˌvestɪˈɡeɪʃn/",
       "ipaUs": "/ɪnˌvestɪˈɡeɪʃn/",
       "example": "The investigation into the accident took several months.",
-      "exampleTranslation": "Cuộc điều tra về vụ tai nạn kéo dài vài tháng."
+      "exampleVi": "Cuộc điều tra về vụ tai nạn kéo dài vài tháng."
     },
     {
       "term": "justice",
@@ -668,7 +668,7 @@
       "ipaUk": "/ˈdʒʌstɪs/",
       "ipaUs": "/ˈdʒʌstɪs/",
       "example": "Everyone deserves justice under the law.",
-      "exampleTranslation": "Mọi người đều xứng đáng được công lý theo luật pháp."
+      "exampleVi": "Mọi người đều xứng đáng được công lý theo luật pháp."
     },
     {
       "term": "empire",
@@ -677,7 +677,7 @@
       "ipaUk": "/ˈempaɪə(r)/",
       "ipaUs": "/ˈempaɪər/",
       "example": "The Roman Empire was vast and powerful.",
-      "exampleTranslation": "Đế chế La Mã rộng lớn và hùng mạnh."
+      "exampleVi": "Đế chế La Mã rộng lớn và hùng mạnh."
     },
     {
       "term": "lord",
@@ -686,7 +686,7 @@
       "ipaUk": "/lɔːd/",
       "ipaUs": "/lɔːrd/",
       "example": "The lord of the manor owned vast lands.",
-      "exampleTranslation": "Vị lãnh chúa của trang viên sở hữu những vùng đất rộng lớn."
+      "exampleVi": "Vị lãnh chúa của trang viên sở hữu những vùng đất rộng lớn."
     },
     {
       "term": "majority",
@@ -695,7 +695,7 @@
       "ipaUk": "/məˈdʒɒrəti/",
       "ipaUs": "/məˈdʒɔːrəti/",
       "example": "The majority of students passed the exam.",
-      "exampleTranslation": "Đa số học sinh đã vượt qua kỳ thi."
+      "exampleVi": "Đa số học sinh đã vượt qua kỳ thi."
     },
     {
       "term": "minister",
@@ -704,7 +704,7 @@
       "ipaUk": "/ˈmɪnɪstə(r)/",
       "ipaUs": "/ˈmɪnɪstər/",
       "example": "The minister announced new policies.",
-      "exampleTranslation": "Bộ trưởng đã công bố các chính sách mới."
+      "exampleVi": "Bộ trưởng đã công bố các chính sách mới."
     },
     {
       "term": "minority",
@@ -713,7 +713,7 @@
       "ipaUk": "/maɪˈnɒrəti/",
       "ipaUs": "/maɪˈnɔːrəti/",
       "example": "The company is working to increase minority representation.",
-      "exampleTranslation": "Công ty đang nỗ lực tăng cường sự đại diện của nhóm thiểu số."
+      "exampleVi": "Công ty đang nỗ lực tăng cường sự đại diện của nhóm thiểu số."
     },
     {
       "term": "moral",
@@ -722,7 +722,7 @@
       "ipaUk": "/ˈmɒrəl/",
       "ipaUs": "/ˈmɔːrəl/",
       "example": "It is a moral duty to help those in need.",
-      "exampleTranslation": "Giúp đỡ những người gặp khó khăn là một nghĩa vụ đạo đức."
+      "exampleVi": "Giúp đỡ những người gặp khó khăn là một nghĩa vụ đạo đức."
     },
     {
       "term": "obey",
@@ -731,7 +731,7 @@
       "ipaUk": "/əˈbeɪ/",
       "ipaUs": "/əˈbeɪ/",
       "example": "Children should obey their parents.",
-      "exampleTranslation": "Trẻ em nên tuân theo cha mẹ."
+      "exampleVi": "Trẻ em nên tuân theo cha mẹ."
     },
     {
       "term": "obligation",
@@ -740,7 +740,7 @@
       "ipaUk": "/ˌɒblɪˈɡeɪʃn/",
       "ipaUs": "/ˌɑːblɪˈɡeɪʃn/",
       "example": "You have an obligation to tell the truth.",
-      "exampleTranslation": "Bạn có nghĩa vụ nói sự thật."
+      "exampleVi": "Bạn có nghĩa vụ nói sự thật."
     },
     {
       "term": "offence",
@@ -749,7 +749,7 @@
       "ipaUk": "/əˈfens/",
       "ipaUs": "/əˈfens/",
       "example": "He was charged with a serious offence.",
-      "exampleTranslation": "Anh ta bị buộc tội với một tội danh nghiêm trọng."
+      "exampleVi": "Anh ta bị buộc tội với một tội danh nghiêm trọng."
     },
     {
       "term": "opponent",
@@ -758,7 +758,7 @@
       "ipaUk": "/əˈpəʊnənt/",
       "ipaUs": "/əˈpoʊnənt/",
       "example": "He faced a strong opponent in the debate.",
-      "exampleTranslation": "Anh ấy đối mặt với một đối thủ mạnh trong cuộc tranh luận."
+      "exampleVi": "Anh ấy đối mặt với một đối thủ mạnh trong cuộc tranh luận."
     },
     {
       "term": "oppose",
@@ -767,7 +767,7 @@
       "ipaUk": "/əˈpəʊz/",
       "ipaUs": "/əˈpoʊz/",
       "example": "Many people oppose the new law.",
-      "exampleTranslation": "Nhiều người phản đối luật mới."
+      "exampleVi": "Nhiều người phản đối luật mới."
     },
     {
       "term": "opposed",
@@ -776,7 +776,7 @@
       "ipaUk": "/əˈpəʊzd/",
       "ipaUs": "/əˈpoʊzd/",
       "example": "They are opposed to the plan.",
-      "exampleTranslation": "Họ phản đối kế hoạch."
+      "exampleVi": "Họ phản đối kế hoạch."
     },
     {
       "term": "opposition",
@@ -785,7 +785,7 @@
       "ipaUk": "/ˌɒpəˈzɪʃn/",
       "ipaUs": "/ˌɑːpəˈzɪʃn/",
       "example": "There was strong opposition to the new law.",
-      "exampleTranslation": "Có sự phản đối mạnh mẽ đối với luật mới."
+      "exampleVi": "Có sự phản đối mạnh mẽ đối với luật mới."
     },
     {
       "term": "forbid",
@@ -794,7 +794,7 @@
       "ipaUk": "/fəˈbɪd/",
       "ipaUs": "/fərˈbɪd/",
       "example": "The school forbids students from using phones in class.",
-      "exampleTranslation": "Trường học cấm học sinh sử dụng điện thoại trong lớp."
+      "exampleVi": "Trường học cấm học sinh sử dụng điện thoại trong lớp."
     },
     {
       "term": "parliament",
@@ -803,7 +803,7 @@
       "ipaUk": "/ˈpɑːləmənt/",
       "ipaUs": "/ˈpɑːrləmənt/",
       "example": "The parliament passed a new law.",
-      "exampleTranslation": "Quốc hội đã thông qua một luật mới."
+      "exampleVi": "Quốc hội đã thông qua một luật mới."
     },
     {
       "term": "participant",
@@ -812,7 +812,7 @@
       "ipaUk": "/pɑːˈtɪsɪpənt/",
       "ipaUs": "/pɑːrˈtɪsɪpənt/",
       "example": "All participants must register before the event.",
-      "exampleTranslation": "Tất cả người tham gia phải đăng ký trước sự kiện."
+      "exampleVi": "Tất cả người tham gia phải đăng ký trước sự kiện."
     },
     {
       "term": "fraud",
@@ -821,7 +821,7 @@
       "ipaUk": "/frɔːd/",
       "ipaUs": "/frɔːd/",
       "example": "He was arrested for credit card fraud.",
-      "exampleTranslation": "Anh ta bị bắt vì tội gian lận thẻ tín dụng."
+      "exampleVi": "Anh ta bị bắt vì tội gian lận thẻ tín dụng."
     },
     {
       "term": "permit",
@@ -830,7 +830,7 @@
       "ipaUk": "/pəˈmɪt/",
       "ipaUs": "/pərˈmɪt/",
       "example": "Smoking is not permitted in this building.",
-      "exampleTranslation": "Hút thuốc không được phép trong toà nhà này."
+      "exampleVi": "Hút thuốc không được phép trong toà nhà này."
     },
     {
       "term": "gay",
@@ -839,7 +839,7 @@
       "ipaUk": "/ɡeɪ/",
       "ipaUs": "/ɡeɪ/",
       "example": "He came out as gay to his family.",
-      "exampleTranslation": "Anh ấy đã công khai là người đồng tính với gia đình."
+      "exampleVi": "Anh ấy đã công khai là người đồng tính với gia đình."
     },
     {
       "term": "popularity",
@@ -848,7 +848,7 @@
       "ipaUk": "/ˌpɒpjuˈlærəti/",
       "ipaUs": "/ˌpɑːpjuˈlærəti/",
       "example": "The popularity of the new product exceeded expectations.",
-      "exampleTranslation": "Sự nổi tiếng của sản phẩm mới vượt quá mong đợi."
+      "exampleVi": "Sự nổi tiếng của sản phẩm mới vượt quá mong đợi."
     },
     {
       "term": "governor",
@@ -857,7 +857,7 @@
       "ipaUk": "/ˈɡʌvənə(r)/",
       "ipaUs": "/ˈɡʌvərnər/",
       "example": "The governor signed the new law yesterday.",
-      "exampleTranslation": "Thống đốc đã ký luật mới ngày hôm qua."
+      "exampleVi": "Thống đốc đã ký luật mới ngày hôm qua."
     },
     {
       "term": "privacy",
@@ -866,7 +866,7 @@
       "ipaUk": "/ˈprɪvəsi/",
       "ipaUs": "/ˈpraɪvəsi/",
       "example": "I value my privacy and don't share personal details online.",
-      "exampleTranslation": "Tôi coi trọng sự riêng tư và không chia sẻ chi tiết cá nhân trên mạng."
+      "exampleVi": "Tôi coi trọng sự riêng tư và không chia sẻ chi tiết cá nhân trên mạng."
     },
     {
       "term": "proof",
@@ -875,7 +875,7 @@
       "ipaUk": "/pruːf/",
       "ipaUs": "/pruːf/",
       "example": "Do you have any proof that he was there?",
-      "exampleTranslation": "Bạn có bằng chứng nào cho thấy anh ta đã ở đó không?"
+      "exampleVi": "Bạn có bằng chứng nào cho thấy anh ta đã ở đó không?"
     },
     {
       "term": "homeless",
@@ -884,7 +884,7 @@
       "ipaUk": "/ˈhəʊmləs/",
       "ipaUs": "/ˈhoʊmləs/",
       "example": "The charity helps homeless people find shelter.",
-      "exampleTranslation": "Tổ chức từ thiện giúp người vô gia cư tìm nơi trú ẩn."
+      "exampleVi": "Tổ chức từ thiện giúp người vô gia cư tìm nơi trú ẩn."
     },
     {
       "term": "regulation",
@@ -893,7 +893,7 @@
       "ipaUk": "/ˌreɡjuˈleɪʃn/",
       "ipaUs": "/ˌreɡjuˈleɪʃn/",
       "example": "New safety regulations were introduced.",
-      "exampleTranslation": "Các quy định an toàn mới đã được đưa ra."
+      "exampleVi": "Các quy định an toàn mới đã được đưa ra."
     },
     {
       "term": "representative",
@@ -902,7 +902,7 @@
       "ipaUk": "/ˌreprɪˈzentətɪv/",
       "ipaUs": "/ˌreprɪˈzentətɪv/",
       "example": "The company sent a representative to the meeting.",
-      "exampleTranslation": "Công ty đã cử một đại diện đến cuộc họp."
+      "exampleVi": "Công ty đã cử một đại diện đến cuộc họp."
     },
     {
       "term": "reputation",
@@ -911,7 +911,7 @@
       "ipaUk": "/ˌrepjuˈteɪʃn/",
       "ipaUs": "/ˌrepjuˈteɪʃn/",
       "example": "She has a reputation for being honest.",
-      "exampleTranslation": "Cô ấy nổi tiếng là người trung thực."
+      "exampleVi": "Cô ấy nổi tiếng là người trung thực."
     },
     {
       "term": "id",
@@ -920,7 +920,7 @@
       "ipaUk": "/ˌaɪ ˈdiː/",
       "ipaUs": "/ˌaɪ ˈdiː/",
       "example": "You need to show your ID to enter the building.",
-      "exampleTranslation": "Bạn cần xuất trình thẻ căn cước để vào toà nhà."
+      "exampleVi": "Bạn cần xuất trình thẻ căn cước để vào toà nhà."
     },
     {
       "term": "rescue",
@@ -929,7 +929,7 @@
       "ipaUk": "/ˈreskjuː/",
       "ipaUs": "/ˈreskjuː/",
       "example": "The firefighters rescued the cat from the tree.",
-      "exampleTranslation": "Lính cứu hoả đã giải cứu con mèo khỏi cái cây."
+      "exampleVi": "Lính cứu hoả đã giải cứu con mèo khỏi cái cây."
     },
     {
       "term": "resist",
@@ -938,7 +938,7 @@
       "ipaUk": "/rɪˈzɪst/",
       "ipaUs": "/rɪˈzɪst/",
       "example": "They resisted the new rules.",
-      "exampleTranslation": "Họ phản đối các quy định mới."
+      "exampleVi": "Họ phản đối các quy định mới."
     },
     {
       "term": "immigration",
@@ -947,7 +947,7 @@
       "ipaUk": "/ˌɪmɪˈɡreɪʃn/",
       "ipaUs": "/ˌɪmɪˈɡreɪʃn/",
       "example": "Immigration has increased significantly in recent years.",
-      "exampleTranslation": "Sự nhập cư đã tăng đáng kể trong những năm gần đây."
+      "exampleVi": "Sự nhập cư đã tăng đáng kể trong những năm gần đây."
     },
     {
       "term": "independence",
@@ -956,7 +956,7 @@
       "ipaUk": "/ˌɪndɪˈpendəns/",
       "ipaUs": "/ˌɪndɪˈpendəns/",
       "example": "The country gained independence in 1945.",
-      "exampleTranslation": "Đất nước giành được độc lập vào năm 1945."
+      "exampleVi": "Đất nước giành được độc lập vào năm 1945."
     },
     {
       "term": "scream",
@@ -965,7 +965,7 @@
       "ipaUk": "/skriːm/",
       "ipaUs": "/skriːm/",
       "example": "She screamed when she saw the spider.",
-      "exampleTranslation": "Cô ấy hét lên khi nhìn thấy con nhện."
+      "exampleVi": "Cô ấy hét lên khi nhìn thấy con nhện."
     },
     {
       "term": "shooting",
@@ -974,7 +974,7 @@
       "ipaUk": "/ˈʃuːtɪŋ/",
       "ipaUs": "/ˈʃuːtɪŋ/",
       "example": "There was a shooting in the city centre last night.",
-      "exampleTranslation": "Tối qua có một vụ nổ súng ở trung tâm thành phố."
+      "exampleVi": "Tối qua có một vụ nổ súng ở trung tâm thành phố."
     },
     {
       "term": "shot",
@@ -983,7 +983,7 @@
       "ipaUk": "/ʃɒt/",
       "ipaUs": "/ʃɑːt/",
       "example": "The hunter fired a shot at the deer.",
-      "exampleTranslation": "Người thợ săn đã bắn một phát súng vào con nai."
+      "exampleVi": "Người thợ săn đã bắn một phát súng vào con nai."
     },
     {
       "term": "invade",
@@ -992,7 +992,7 @@
       "ipaUk": "/ɪnˈveɪd/",
       "ipaUs": "/ɪnˈveɪd/",
       "example": "The army decided to invade the neighbouring country.",
-      "exampleTranslation": "Quân đội quyết định xâm lược nước láng giềng."
+      "exampleVi": "Quân đội quyết định xâm lược nước láng giềng."
     },
     {
       "term": "invasion",
@@ -1001,7 +1001,7 @@
       "ipaUk": "/ɪnˈveɪʒn/",
       "ipaUs": "/ɪnˈveɪʒn/",
       "example": "The invasion caused widespread panic among the citizens.",
-      "exampleTranslation": "Cuộc xâm lược gây ra sự hoảng loạn lan rộng trong người dân."
+      "exampleVi": "Cuộc xâm lược gây ra sự hoảng loạn lan rộng trong người dân."
     },
     {
       "term": "isolated",
@@ -1010,7 +1010,7 @@
       "ipaUk": "/ˈaɪsəleɪtɪd/",
       "ipaUs": "/ˈaɪsəleɪtɪd/",
       "example": "The house stood isolated on the hill.",
-      "exampleTranslation": "Ngôi nhà đứng cô lập trên đồi."
+      "exampleVi": "Ngôi nhà đứng cô lập trên đồi."
     },
     {
       "term": "slave",
@@ -1019,7 +1019,7 @@
       "ipaUk": "/sleɪv/",
       "ipaUs": "/sleɪv/",
       "example": "In ancient times, many people were taken as slaves.",
-      "exampleTranslation": "Vào thời cổ đại, nhiều người bị bắt làm nô lệ."
+      "exampleVi": "Vào thời cổ đại, nhiều người bị bắt làm nô lệ."
     },
     {
       "term": "jail",
@@ -1028,7 +1028,7 @@
       "ipaUk": "/dʒeɪl/",
       "ipaUs": "/dʒeɪl/",
       "example": "He spent a night in jail for a minor offence.",
-      "exampleTranslation": "Anh ta đã qua một đêm trong nhà tù vì một tội nhẹ."
+      "exampleVi": "Anh ta đã qua một đêm trong nhà tù vì một tội nhẹ."
     },
     {
       "term": "jury",
@@ -1037,7 +1037,7 @@
       "ipaUk": "/ˈdʒʊəri/",
       "ipaUs": "/ˈdʒʊri/",
       "example": "The jury found the defendant not guilty.",
-      "exampleTranslation": "Bồi thẩm đoàn tuyên bị cáo không có tội."
+      "exampleVi": "Bồi thẩm đoàn tuyên bị cáo không có tội."
     },
     {
       "term": "struggle",
@@ -1046,7 +1046,7 @@
       "ipaUk": "/ˈstrʌɡl/",
       "ipaUs": "/ˈstrʌɡl/",
       "example": "He struggled to lift the heavy box.",
-      "exampleTranslation": "Anh ấy vật lộn để nâng chiếc hộp nặng."
+      "exampleVi": "Anh ấy vật lộn để nâng chiếc hộp nặng."
     },
     {
       "term": "swear",
@@ -1055,7 +1055,7 @@
       "ipaUk": "/sweə(r)/",
       "ipaUs": "/swer/",
       "example": "She had to swear on the Bible before testifying in court.",
-      "exampleTranslation": "Cô ấy phải thề trên Kinh Thánh trước khi làm chứng trước toà."
+      "exampleVi": "Cô ấy phải thề trên Kinh Thánh trước khi làm chứng trước toà."
     },
     {
       "term": "threat",
@@ -1064,7 +1064,7 @@
       "ipaUk": "/θret/",
       "ipaUs": "/θret/",
       "example": "He made a threat against his neighbour.",
-      "exampleTranslation": "Anh ta đã đe doạ hàng xóm của mình."
+      "exampleVi": "Anh ta đã đe doạ hàng xóm của mình."
     },
     {
       "term": "threaten",
@@ -1073,7 +1073,7 @@
       "ipaUk": "/ˈθretn/",
       "ipaUs": "/ˈθretn/",
       "example": "The bully threatened to hit the smaller boy.",
-      "exampleTranslation": "Tên bắt nạt đe doạ sẽ đánh cậu bé nhỏ hơn."
+      "exampleVi": "Tên bắt nạt đe doạ sẽ đánh cậu bé nhỏ hơn."
     },
     {
       "term": "martial",
@@ -1082,7 +1082,7 @@
       "ipaUk": "/ˈmɑːʃl/",
       "ipaUs": "/ˈmɑːrʃl/",
       "example": "The country declared martial law.",
-      "exampleTranslation": "Đất nước đã ban bố thiết quân luật."
+      "exampleVi": "Đất nước đã ban bố thiết quân luật."
     },
     {
       "term": "mayor",
@@ -1091,7 +1091,7 @@
       "ipaUk": "/meə(r)/",
       "ipaUs": "/ˈmeɪər/",
       "example": "The mayor gave a speech at the event.",
-      "exampleTranslation": "Thị trưởng đã phát biểu tại sự kiện."
+      "exampleVi": "Thị trưởng đã phát biểu tại sự kiện."
     },
     {
       "term": "trial",
@@ -1100,7 +1100,7 @@
       "ipaUk": "/ˈtraɪəl/",
       "ipaUs": "/ˈtraɪəl/",
       "example": "The trial lasted for three weeks.",
-      "exampleTranslation": "Phiên toà kéo dài ba tuần."
+      "exampleVi": "Phiên toà kéo dài ba tuần."
     },
     {
       "term": "violence",
@@ -1109,7 +1109,7 @@
       "ipaUk": "/ˈvaɪələns/",
       "ipaUs": "/ˈvaɪələns/",
       "example": "The film contains scenes of graphic violence.",
-      "exampleTranslation": "Bộ phim có những cảnh bạo lực rùng rợn."
+      "exampleVi": "Bộ phim có những cảnh bạo lực rùng rợn."
     },
     {
       "term": "witness",
@@ -1118,7 +1118,7 @@
       "ipaUk": "/ˈwɪtnəs/",
       "ipaUs": "/ˈwɪtnəs/",
       "example": "The witness described what she saw.",
-      "exampleTranslation": "Nhân chứng đã mô tả những gì cô ấy thấy."
+      "exampleVi": "Nhân chứng đã mô tả những gì cô ấy thấy."
     },
     {
       "term": "offender",
@@ -1127,7 +1127,7 @@
       "ipaUk": "/əˈfendə(r)/",
       "ipaUs": "/əˈfendər/",
       "example": "The offender was sentenced to prison.",
-      "exampleTranslation": "Người phạm tội đã bị kết án tù."
+      "exampleVi": "Người phạm tội đã bị kết án tù."
     },
     {
       "term": "participation",
@@ -1136,7 +1136,7 @@
       "ipaUk": "/pɑːˌtɪsɪˈpeɪʃn/",
       "ipaUs": "/pɑːrˌtɪsɪˈpeɪʃn/",
       "example": "Your participation in the survey is greatly appreciated.",
-      "exampleTranslation": "Sự tham gia của bạn vào cuộc khảo sát được đánh giá cao."
+      "exampleVi": "Sự tham gia của bạn vào cuộc khảo sát được đánh giá cao."
     },
     {
       "term": "penalty",
@@ -1145,7 +1145,7 @@
       "ipaUk": "/ˈpenəlti/",
       "ipaUs": "/ˈpenəlti/",
       "example": "The penalty for speeding is a fine.",
-      "exampleTranslation": "Hình phạt cho việc chạy quá tốc độ là phạt tiền."
+      "exampleVi": "Hình phạt cho việc chạy quá tốc độ là phạt tiền."
     },
     {
       "term": "progressive",
@@ -1154,7 +1154,7 @@
       "ipaUk": "/prəˈɡresɪv/",
       "ipaUs": "/prəˈɡresɪv/",
       "example": "The company has a progressive policy on working from home.",
-      "exampleTranslation": "Công ty có chính sách tiến bộ về làm việc tại nhà."
+      "exampleVi": "Công ty có chính sách tiến bộ về làm việc tại nhà."
     },
     {
       "term": "protester",
@@ -1163,7 +1163,7 @@
       "ipaUk": "/prəˈtestə(r)/",
       "ipaUs": "/prəˈtestər/",
       "example": "The protesters marched through the streets with signs.",
-      "exampleTranslation": "Những người biểu tình diễu hành qua các đường phố với biểu ngữ."
+      "exampleVi": "Những người biểu tình diễu hành qua các đường phố với biểu ngữ."
     },
     {
       "term": "racial",
@@ -1172,7 +1172,7 @@
       "ipaUk": "/ˈreɪʃl/",
       "ipaUs": "/ˈreɪʃl/",
       "example": "Racial discrimination is illegal in many countries.",
-      "exampleTranslation": "Phân biệt chủng tộc là bất hợp pháp ở nhiều quốc gia."
+      "exampleVi": "Phân biệt chủng tộc là bất hợp pháp ở nhiều quốc gia."
     },
     {
       "term": "racism",
@@ -1181,7 +1181,7 @@
       "ipaUk": "/ˈreɪsɪzəm/",
       "ipaUs": "/ˈreɪsɪzəm/",
       "example": "Racism has no place in modern society.",
-      "exampleTranslation": "Chủ nghĩa phân biệt chủng tộc không có chỗ trong xã hội hiện đại."
+      "exampleVi": "Chủ nghĩa phân biệt chủng tộc không có chỗ trong xã hội hiện đại."
     },
     {
       "term": "racist",
@@ -1190,7 +1190,7 @@
       "ipaUk": "/ˈreɪsɪst/",
       "ipaUs": "/ˈreɪsɪst/",
       "example": "He made a racist comment.",
-      "exampleTranslation": "Anh ta đã đưa ra một bình luận phân biệt chủng tộc."
+      "exampleVi": "Anh ta đã đưa ra một bình luận phân biệt chủng tộc."
     },
     {
       "term": "refugee",
@@ -1199,7 +1199,7 @@
       "ipaUk": "/ˌrefjuˈdʒiː/",
       "ipaUs": "/ˌrefjuˈdʒiː/",
       "example": "The country accepted thousands of refugees fleeing the war.",
-      "exampleTranslation": "Quốc gia này đã tiếp nhận hàng ngàn người tị nạn chạy trốn chiến tranh."
+      "exampleVi": "Quốc gia này đã tiếp nhận hàng ngàn người tị nạn chạy trốn chiến tranh."
     },
     {
       "term": "restriction",
@@ -1208,7 +1208,7 @@
       "ipaUk": "/rɪˈstrɪkʃn/",
       "ipaUs": "/rɪˈstrɪkʃn/",
       "example": "There are strict restrictions on travel during the pandemic.",
-      "exampleTranslation": "Có những hạn chế nghiêm ngặt về đi lại trong đại dịch."
+      "exampleVi": "Có những hạn chế nghiêm ngặt về đi lại trong đại dịch."
     },
     {
       "term": "rob",
@@ -1217,7 +1217,7 @@
       "ipaUk": "/rɒb/",
       "ipaUs": "/rɑːb/",
       "example": "Someone tried to rob the bank last night.",
-      "exampleTranslation": "Tối qua có kẻ đã cố cướp ngân hàng."
+      "exampleVi": "Tối qua có kẻ đã cố cướp ngân hàng."
     },
     {
       "term": "robbery",
@@ -1226,7 +1226,7 @@
       "ipaUk": "/ˈrɒbəri/",
       "ipaUs": "/ˈrɑːbəri/",
       "example": "The robbery took place in broad daylight.",
-      "exampleTranslation": "Vụ cướp xảy ra giữa ban ngày."
+      "exampleVi": "Vụ cướp xảy ra giữa ban ngày."
     },
     {
       "term": "scandal",
@@ -1235,7 +1235,7 @@
       "ipaUk": "/ˈskændl/",
       "ipaUs": "/ˈskændl/",
       "example": "The politician resigned after the scandal.",
-      "exampleTranslation": "Chính trị gia đã từ chức sau vụ bê bối."
+      "exampleVi": "Chính trị gia đã từ chức sau vụ bê bối."
     },
     {
       "term": "terms",
@@ -1244,7 +1244,7 @@
       "ipaUk": "/tɜːmz/",
       "ipaUs": "/tɜːrmz/",
       "example": "We need to agree on the terms of the agreement.",
-      "exampleTranslation": "Chúng ta cần đồng ý về các điều khoản của thoả thuận."
+      "exampleVi": "Chúng ta cần đồng ý về các điều khoản của thoả thuận."
     },
     {
       "term": "territory",
@@ -1253,7 +1253,7 @@
       "ipaUk": "/ˈterətri/",
       "ipaUs": "/ˈterətɔːri/",
       "example": "The plane was flying over enemy territory.",
-      "exampleTranslation": "Chiếc máy bay đang bay qua lãnh thổ của đối phương."
+      "exampleVi": "Chiếc máy bay đang bay qua lãnh thổ của đối phương."
     },
     {
       "term": "terrorism",
@@ -1262,7 +1262,7 @@
       "ipaUk": "/ˈterərɪzəm/",
       "ipaUs": "/ˈterərɪzəm/",
       "example": "The government is fighting against terrorism.",
-      "exampleTranslation": "Chính phủ đang chiến đấu chống lại chủ nghĩa khủng bố."
+      "exampleVi": "Chính phủ đang chiến đấu chống lại chủ nghĩa khủng bố."
     },
     {
       "term": "terrorist",
@@ -1271,7 +1271,7 @@
       "ipaUk": "/ˈterərɪst/",
       "ipaUs": "/ˈterərɪst/",
       "example": "The terrorist was arrested by the police.",
-      "exampleTranslation": "Tên khủng bố đã bị cảnh sát bắt giữ."
+      "exampleVi": "Tên khủng bố đã bị cảnh sát bắt giữ."
     },
     {
       "term": "theft",
@@ -1280,7 +1280,7 @@
       "ipaUk": "/θeft/",
       "ipaUs": "/θeft/",
       "example": "He was arrested for theft.",
-      "exampleTranslation": "Anh ta bị bắt vì tội trộm cắp."
+      "exampleVi": "Anh ta bị bắt vì tội trộm cắp."
     },
     {
       "term": "troop",
@@ -1289,7 +1289,7 @@
       "ipaUk": "/truːp/",
       "ipaUs": "/truːp/",
       "example": "Troops were sent to the border.",
-      "exampleTranslation": "Quân lính được gửi đến biên giới."
+      "exampleVi": "Quân lính được gửi đến biên giới."
     },
     {
       "term": "unite",
@@ -1298,7 +1298,7 @@
       "ipaUk": "/juˈnaɪt/",
       "ipaUs": "/juˈnaɪt/",
       "example": "The crisis helped unite the community.",
-      "exampleTranslation": "Cuộc khủng hoảng đã giúp hợp nhất cộng đồng."
+      "exampleVi": "Cuộc khủng hoảng đã giúp hợp nhất cộng đồng."
     },
     {
       "term": "unity",
@@ -1307,7 +1307,7 @@
       "ipaUk": "/ˈjuːnəti/",
       "ipaUs": "/ˈjuːnəti/",
       "example": "The team showed great unity during the match.",
-      "exampleTranslation": "Đội đã thể hiện sự thống nhất tuyệt vời trong trận đấu."
+      "exampleVi": "Đội đã thể hiện sự thống nhất tuyệt vời trong trận đấu."
     },
     {
       "term": "voting",
@@ -1316,7 +1316,7 @@
       "ipaUk": "/ˈvəʊtɪŋ/",
       "ipaUs": "/ˈvoʊtɪŋ/",
       "example": "Voting is an important right in a democracy.",
-      "exampleTranslation": "Việc bỏ phiếu là một quyền quan trọng trong nền dân chủ."
+      "exampleVi": "Việc bỏ phiếu là một quyền quan trọng trong nền dân chủ."
     },
     {
       "term": "behind bars",
@@ -1325,7 +1325,7 @@
       "ipaUk": "/bɪˈhaɪnd ˈbɑːz/",
       "ipaUs": "/bɪˈhaɪnd bɑːrz/",
       "example": "The criminal spent ten years behind bars.",
-      "exampleTranslation": "Tên tội phạm đã ở tù mười năm."
+      "exampleVi": "Tên tội phạm đã ở tù mười năm."
     },
     {
       "term": "gender equality",
@@ -1334,7 +1334,7 @@
       "ipaUk": "/ˈdʒendə(r) iˈkwɒləti/",
       "ipaUs": "/ˈdʒendər iˈkwɑːləti/",
       "example": "Gender equality is essential for a fair society.",
-      "exampleTranslation": "Bình đẳng giới là cần thiết cho một xã hội công bằng."
+      "exampleVi": "Bình đẳng giới là cần thiết cho một xã hội công bằng."
     },
     {
       "term": "in the fast lane",
@@ -1343,7 +1343,7 @@
       "ipaUk": "/ɪn ðə fɑːst leɪn/",
       "ipaUs": "/ɪn ðə fæst leɪn/",
       "example": "He has been living in the fast lane since he became a rock star.",
-      "exampleTranslation": "Anh ấy đã sống nhanh và mạo hiểm kể từ khi trở thành ngôi sao nhạc rock."
+      "exampleVi": "Anh ấy đã sống nhanh và mạo hiểm kể từ khi trở thành ngôi sao nhạc rock."
     },
     {
       "term": "get away with",
@@ -1352,7 +1352,7 @@
       "ipaUk": "/ɡet əˈweɪ wɪð/",
       "ipaUs": "/ɡet əˈweɪ wɪð/",
       "example": "He cheated on the test and got away with it.",
-      "exampleTranslation": "Anh ta gian lận trong bài kiểm tra và đã thoát tội."
+      "exampleVi": "Anh ta gian lận trong bài kiểm tra và đã thoát tội."
     },
     {
       "term": "conflict resolution",
@@ -1361,7 +1361,7 @@
       "ipaUk": "/ˈkɒnflɪkt ˌrezəˈluːʃn/",
       "ipaUs": "/ˈkɑːnflɪkt ˌrezəˈluːʃn/",
       "example": "Conflict resolution skills are important in the workplace.",
-      "exampleTranslation": "Kỹ năng giải quyết xung đột rất quan trọng ở nơi làm việc."
+      "exampleVi": "Kỹ năng giải quyết xung đột rất quan trọng ở nơi làm việc."
     },
     {
       "term": "above the law",
@@ -1370,7 +1370,7 @@
       "ipaUk": "/əˈbʌv ðə lɔː/",
       "ipaUs": "/əˈbʌv ðə lɔː/",
       "example": "No public official should be above the law.",
-      "exampleTranslation": "Không một công chức nào được đứng ngoài sự trừng phạt của pháp luật."
+      "exampleVi": "Không một công chức nào được đứng ngoài sự trừng phạt của pháp luật."
     },
     {
       "term": "accessible services",
@@ -1379,7 +1379,7 @@
       "ipaUk": "/əkˈsesəbl ˈsɜːvɪsɪz/",
       "ipaUs": "/əkˈsesəbl ˈsɜːrvəsəz/",
       "example": "The local council is working to provide accessible services for all residents.",
-      "exampleTranslation": "Hội đồng địa phương đang nỗ lực cung cấp các dịch vụ dễ tiếp cận cho mọi người dân."
+      "exampleVi": "Hội đồng địa phương đang nỗ lực cung cấp các dịch vụ dễ tiếp cận cho mọi người dân."
     },
     {
       "term": "affordable services",
@@ -1388,7 +1388,7 @@
       "ipaUk": "/əˈfɔːdəbl ˈsɜːvɪsɪz/",
       "ipaUs": "/əˈfɔːrdəbl ˈsɜːrvəsəz/",
       "example": "The clinic provides affordable services on a sliding fee scale.",
-      "exampleTranslation": "Phòng khám cung cấp dịch vụ có chi phí phù hợp theo thang phí linh hoạt."
+      "exampleVi": "Phòng khám cung cấp dịch vụ có chi phí phù hợp theo thang phí linh hoạt."
     },
     {
       "term": "break down barriers",
@@ -1397,7 +1397,7 @@
       "ipaUk": "/breɪk daʊn ˈbæriəz/",
       "ipaUs": "/breɪk daʊn ˈbæriərz/",
       "example": "Accessible design can break down barriers.",
-      "exampleTranslation": "Thiết kế dễ tiếp cận có thể gỡ bỏ những rào cản."
+      "exampleVi": "Thiết kế dễ tiếp cận có thể gỡ bỏ những rào cản."
     },
     {
       "term": "bridge the gap",
@@ -1406,7 +1406,7 @@
       "ipaUk": "/brɪdʒ ðə ɡæp/",
       "ipaUs": "/brɪdʒ ðə ɡæp/",
       "example": "Trade can help bridge the gap between regions.",
-      "exampleTranslation": "Thương mại có thể giúp thu hẹp khoảng cách giữa các vùng."
+      "exampleVi": "Thương mại có thể giúp thu hẹp khoảng cách giữa các vùng."
     },
     {
       "term": "child protection",
@@ -1415,7 +1415,7 @@
       "ipaUk": "/tʃaɪld prəˈtekʃn/",
       "ipaUs": "/tʃaɪld prəˈtekʃn/",
       "example": "Teachers receive annual child protection training.",
-      "exampleTranslation": "Giáo viên được đào tạo về bảo vệ trẻ em hàng năm."
+      "exampleVi": "Giáo viên được đào tạo về bảo vệ trẻ em hàng năm."
     },
     {
       "term": "community participation",
@@ -1424,7 +1424,7 @@
       "ipaUk": "/kəˈmjuːnəti pɑːˌtɪsɪˈpeɪʃn/",
       "ipaUs": "/kəˈmjuːnəti pɑːrˌtɪsɪˈpeɪʃn/",
       "example": "Community participation shaped the design of the new park.",
-      "exampleTranslation": "Sự tham gia của cộng đồng đã định hình thiết kế của công viên mới."
+      "exampleVi": "Sự tham gia của cộng đồng đã định hình thiết kế của công viên mới."
     },
     {
       "term": "community policing",
@@ -1433,7 +1433,7 @@
       "ipaUk": "/kəˈmjuːnəti pəˈliːsɪŋ/",
       "ipaUs": "/kəˈmjuːnəti pəˈliːsɪŋ/",
       "example": "Community policing put the same two officers on this street for years.",
-      "exampleTranslation": "Mô hình cảnh sát cộng đồng đã phân công hai cảnh sát phụ trách con phố này trong nhiều năm."
+      "exampleVi": "Mô hình cảnh sát cộng đồng đã phân công hai cảnh sát phụ trách con phố này trong nhiều năm."
     },
     {
       "term": "cross-border cooperation",
@@ -1442,7 +1442,7 @@
       "ipaUk": "/krɒs ˈbɔːdə(r) kəʊˌɒpəˈreɪʃn/",
       "ipaUs": "/krɔːs ˈbɔːrdər koʊˌɑːpəˈreɪʃn/",
       "example": "Flood warnings depend on cross-border cooperation along the river.",
-      "exampleTranslation": "Cảnh báo lũ lụt phụ thuộc vào hợp tác xuyên biên giới dọc theo con sông."
+      "exampleVi": "Cảnh báo lũ lụt phụ thuộc vào hợp tác xuyên biên giới dọc theo con sông."
     },
     {
       "term": "crowd management",
@@ -1451,7 +1451,7 @@
       "ipaUk": "/kraʊd ˈmænɪdʒmənt/",
       "ipaUs": "/kraʊd ˈmænɪdʒmənt/",
       "example": "Timed tickets improved crowd management at the temple festival.",
-      "exampleTranslation": "Vé theo khung giờ đã cải thiện việc quản lý đám đông tại lễ hội chùa."
+      "exampleVi": "Vé theo khung giờ đã cải thiện việc quản lý đám đông tại lễ hội chùa."
     },
     {
       "term": "development aid",
@@ -1460,7 +1460,7 @@
       "ipaUk": "/dɪˈveləpmənt eɪd/",
       "ipaUs": "/dɪˈveləpmənt eɪd/",
       "example": "Development aid funded wells in three drought-hit provinces.",
-      "exampleTranslation": "Viện trợ phát triển đã tài trợ giếng nước ở ba tỉnh bị hạn hán."
+      "exampleVi": "Viện trợ phát triển đã tài trợ giếng nước ở ba tỉnh bị hạn hán."
     },
     {
       "term": "emergency planning",
@@ -1469,7 +1469,7 @@
       "ipaUk": "/ɪˈmɜːdʒənsi ˈplænɪŋ/",
       "ipaUs": "/ɪˈmɜːrdʒənsi ˈplænɪŋ/",
       "example": "Emergency planning assigns each ward a flood shelter.",
-      "exampleTranslation": "Công tác lập kế hoạch ứng phó khẩn cấp phân bổ cho mỗi phường một nơi trú ẩn khi có lũ."
+      "exampleVi": "Công tác lập kế hoạch ứng phó khẩn cấp phân bổ cho mỗi phường một nơi trú ẩn khi có lũ."
     },
     {
       "term": "emergency response",
@@ -1478,7 +1478,7 @@
       "ipaUk": "/ɪˈmɜːdʒənsi rɪˈspɒns/",
       "ipaUs": "/ɪˈmɜːrdʒənsi rɪˈspɑːns/",
       "example": "A faster emergency response saved the burning warehouse.",
-      "exampleTranslation": "Việc ứng phó khẩn cấp nhanh hơn đã cứu được kho hàng đang cháy."
+      "exampleVi": "Việc ứng phó khẩn cấp nhanh hơn đã cứu được kho hàng đang cháy."
     },
     {
       "term": "environmental regulation",
@@ -1487,7 +1487,7 @@
       "ipaUk": "/ɪnˌvaɪrənˈmentl ˌreɡjuˈleɪʃn/",
       "ipaUs": "/ɪnˌvaɪrənˈmentl ˌreɡjuˈleɪʃn/",
       "example": "Tighter environmental regulation cleaned up the river within years.",
-      "exampleTranslation": "Quy định về môi trường chặt chẽ hơn đã làm sạch dòng sông trong vòng vài năm."
+      "exampleVi": "Quy định về môi trường chặt chẽ hơn đã làm sạch dòng sông trong vòng vài năm."
     },
     {
       "term": "fraud prevention",
@@ -1496,7 +1496,7 @@
       "ipaUk": "/frɔːd prɪˈvenʃn/",
       "ipaUs": "/frɔːd prɪˈvenʃn/",
       "example": "Two-factor logins are basic fraud prevention.",
-      "exampleTranslation": "Đăng nhập hai yếu tố là biện pháp phòng ngừa gian lận cơ bản."
+      "exampleVi": "Đăng nhập hai yếu tố là biện pháp phòng ngừa gian lận cơ bản."
     },
     {
       "term": "give someone a voice",
@@ -1505,7 +1505,7 @@
       "ipaUk": "/ɡɪv ˈsʌmwʌn ə vɔɪs/",
       "ipaUs": "/ɡɪv ˈsʌmwʌn ə vɔɪs/",
       "example": "Community forums give residents a voice.",
-      "exampleTranslation": "Các diễn đàn cộng đồng tạo cơ hội để cư dân được lên tiếng."
+      "exampleVi": "Các diễn đàn cộng đồng tạo cơ hội để cư dân được lên tiếng."
     },
     {
       "term": "homelessness support",
@@ -1514,7 +1514,7 @@
       "ipaUk": "/ˈhəʊmləsnəs səˈpɔːt/",
       "ipaUs": "/ˈhoʊmləsnəs səˈpɔːrt/",
       "example": "Winter shelters are one strand of homelessness support.",
-      "exampleTranslation": "Các trại tạm trú mùa đông là một phần của hỗ trợ người vô gia cư."
+      "exampleVi": "Các trại tạm trú mùa đông là một phần của hỗ trợ người vô gia cư."
     },
     {
       "term": "legal aid",
@@ -1523,7 +1523,7 @@
       "ipaUk": "/ˈliːɡl eɪd/",
       "ipaUs": "/ˈliːɡl eɪd/",
       "example": "Cuts to legal aid left tenants facing eviction alone.",
-      "exampleTranslation": "Việc cắt giảm trợ giúp pháp lý khiến những người thuê nhà phải đối mặt với việc bị đuổi nhà một mình."
+      "exampleVi": "Việc cắt giảm trợ giúp pháp lý khiến những người thuê nhà phải đối mặt với việc bị đuổi nhà một mình."
     },
     {
       "term": "level playing field",
@@ -1532,7 +1532,7 @@
       "ipaUk": "/ˈlevl ˈpleɪɪŋ fiːld/",
       "ipaUs": "/ˈlevl ˈpleɪɪŋ fiːld/",
       "example": "Fair recruitment creates a level playing field.",
-      "exampleTranslation": "Tuyển dụng công bằng tạo ra điều kiện cạnh tranh công bằng."
+      "exampleVi": "Tuyển dụng công bằng tạo ra điều kiện cạnh tranh công bằng."
     },
     {
       "term": "migration support",
@@ -1541,7 +1541,7 @@
       "ipaUk": "/maɪˈɡreɪʃn səˈpɔːt/",
       "ipaUs": "/maɪˈɡreɪʃn səˈpɔːrt/",
       "example": "Language classes are the core of the city's migration support.",
-      "exampleTranslation": "Các lớp học ngôn ngữ là phần cốt lõi trong hỗ trợ người di cư của thành phố."
+      "exampleVi": "Các lớp học ngôn ngữ là phần cốt lõi trong hỗ trợ người di cư của thành phố."
     },
     {
       "term": "neighbourhood watch",
@@ -1550,7 +1550,7 @@
       "ipaUk": "/ˈneɪbəhʊd wɒtʃ/",
       "ipaUs": "/ˈneɪbərhʊd wɑːtʃ/",
       "example": "A neighbourhood watch scheme cut break-ins on the street.",
-      "exampleTranslation": "Một chương trình giám sát khu dân cư đã giảm các vụ đột nhập trên con phố."
+      "exampleVi": "Một chương trình giám sát khu dân cư đã giảm các vụ đột nhập trên con phố."
     },
     {
       "term": "red tape",
@@ -1559,7 +1559,7 @@
       "ipaUk": "/red teɪp/",
       "ipaUs": "/red teɪp/",
       "example": "Small firms often complain about red tape.",
-      "exampleTranslation": "Các công ty nhỏ thường phàn nàn về thủ tục hành chính rườm rà."
+      "exampleVi": "Các công ty nhỏ thường phàn nàn về thủ tục hành chính rườm rà."
     },
     {
       "term": "regional partnership",
@@ -1568,7 +1568,7 @@
       "ipaUk": "/ˈriːdʒənl ˈpɑːtnəʃɪp/",
       "ipaUs": "/ˈriːdʒənl ˈpɑːrtnərʃɪp/",
       "example": "Regional partnerships funded the shared flood barrier.",
-      "exampleTranslation": "Các quan hệ đối tác khu vực đã tài trợ cho đê chắn lũ dùng chung."
+      "exampleVi": "Các quan hệ đối tác khu vực đã tài trợ cho đê chắn lũ dùng chung."
     },
     {
       "term": "rural development",
@@ -1577,7 +1577,7 @@
       "ipaUk": "/ˈrʊərəl dɪˈveləpmənt/",
       "ipaUs": "/ˈrʊrəl dɪˈveləpmənt/",
       "example": "Paved roads and clinics drove rural development in the valley.",
-      "exampleTranslation": "Đường trải nhựa và trạm xá đã thúc đẩy phát triển nông thôn trong thung lũng."
+      "exampleVi": "Đường trải nhựa và trạm xá đã thúc đẩy phát triển nông thôn trong thung lũng."
     },
     {
       "term": "social enterprise",
@@ -1586,7 +1586,7 @@
       "ipaUk": "/ˈsəʊʃl ˈentəpraɪz/",
       "ipaUs": "/ˈsoʊʃl ˈentərpraɪz/",
       "example": "The café is a social enterprise that trains young refugees.",
-      "exampleTranslation": "Quán cà phê này là một doanh nghiệp xã hội đào tạo những người tị nạn trẻ."
+      "exampleVi": "Quán cà phê này là một doanh nghiệp xã hội đào tạo những người tị nạn trẻ."
     },
     {
       "term": "social protection",
@@ -1595,7 +1595,7 @@
       "ipaUk": "/ˈsəʊʃl prəˈtekʃn/",
       "ipaUs": "/ˈsoʊʃl prəˈtekʃn/",
       "example": "Cash transfers gave families basic social protection.",
-      "exampleTranslation": "Các khoản chuyển tiền mặt đã mang lại bảo trợ xã hội cơ bản cho các gia đình."
+      "exampleVi": "Các khoản chuyển tiền mặt đã mang lại bảo trợ xã hội cơ bản cho các gia đình."
     },
     {
       "term": "tax fairness",
@@ -1604,7 +1604,7 @@
       "ipaUk": "/tæks ˈfeənəs/",
       "ipaUs": "/tæks ˈfernəs/",
       "example": "Closing loopholes was sold as a matter of tax fairness.",
-      "exampleTranslation": "Việc bịt các lỗ hổng được quảng bá như một vấn đề về tính công bằng của hệ thống thuế."
+      "exampleVi": "Việc bịt các lỗ hổng được quảng bá như một vấn đề về tính công bằng của hệ thống thuế."
     },
     {
       "term": "witness protection",
@@ -1613,7 +1613,7 @@
       "ipaUk": "/ˈwɪtnəs prəˈtekʃn/",
       "ipaUs": "/ˈwɪtnəs prəˈtekʃn/",
       "example": "Witness protection moved the family to a new city.",
-      "exampleTranslation": "Chương trình bảo vệ nhân chứng đã chuyển gia đình đến một thành phố mới."
+      "exampleVi": "Chương trình bảo vệ nhân chứng đã chuyển gia đình đến một thành phố mới."
     },
     {
       "term": "youth intervention",
@@ -1622,7 +1622,7 @@
       "ipaUk": "/juːθ ˌɪntəˈvenʃn/",
       "ipaUs": "/juːθ ˌɪntərˈvenʃn/",
       "example": "Early youth intervention steered teenagers away from gangs.",
-      "exampleTranslation": "Can thiệp sớm cho thanh thiếu niên đã giúp các em tránh xa các băng nhóm."
+      "exampleVi": "Can thiệp sớm cho thanh thiếu niên đã giúp các em tránh xa các băng nhóm."
     },
     {
       "term": "youth mentoring",
@@ -1631,7 +1631,7 @@
       "ipaUk": "/juːθ ˈmentɔːrɪŋ/",
       "ipaUs": "/juːθ ˈmentərɪŋ/",
       "example": "A youth mentoring scheme paired students with local engineers.",
-      "exampleTranslation": "Một chương trình cố vấn cho thanh thiếu niên đã ghép học sinh với các kỹ sư địa phương."
+      "exampleVi": "Một chương trình cố vấn cho thanh thiếu niên đã ghép học sinh với các kỹ sư địa phương."
     },
     {
       "term": "youth participation",
@@ -1640,7 +1640,7 @@
       "ipaUk": "/juːθ pɑːˌtɪsɪˈpeɪʃn/",
       "ipaUs": "/juːθ pɑːrˌtɪsɪˈpeɪʃn/",
       "example": "A youth council gave real youth participation in city planning.",
-      "exampleTranslation": "Một hội đồng thanh niên đã mang lại sự tham gia thực sự của thanh niên vào quy hoạch thành phố."
+      "exampleVi": "Một hội đồng thanh niên đã mang lại sự tham gia thực sự của thanh niên vào quy hoạch thành phố."
     }
   ]
 }

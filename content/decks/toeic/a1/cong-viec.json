@@ -11,7 +11,7 @@
       "ipaUk": "/dʒɒb/",
       "ipaUs": "/dʒɑːb/",
       "example": "My brother has a new job at a bank.",
-      "exampleTranslation": "Anh trai tôi có công việc mới ở một ngân hàng."
+      "exampleVi": "Anh trai tôi có công việc mới ở một ngân hàng."
     },
     {
       "term": "team",
@@ -20,7 +20,7 @@
       "ipaUk": "/tiːm/",
       "ipaUs": "/tiːm/",
       "example": "Our team won the football match.",
-      "exampleTranslation": "Đội của chúng tôi đã thắng trận bóng đá."
+      "exampleVi": "Đội của chúng tôi đã thắng trận bóng đá."
     },
     {
       "term": "bank",
@@ -29,7 +29,7 @@
       "ipaUk": "/bæŋk/",
       "ipaUs": "/bæŋk/",
       "example": "I need to go to the bank to withdraw money.",
-      "exampleTranslation": "Tôi cần đến ngân hàng để rút tiền."
+      "exampleVi": "Tôi cần đến ngân hàng để rút tiền."
     },
     {
       "term": "bill",
@@ -38,7 +38,7 @@
       "ipaUk": "/bɪl/",
       "ipaUs": "/bɪl/",
       "example": "Can I have the bill, please?",
-      "exampleTranslation": "Làm ơn cho tôi xin hoá đơn."
+      "exampleVi": "Làm ơn cho tôi xin hoá đơn."
     },
     {
       "term": "business",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈbɪznəs/",
       "ipaUs": "/ˈbɪznəs/",
       "example": "She runs a small business.",
-      "exampleTranslation": "Cô ấy điều hành một doanh nghiệp nhỏ."
+      "exampleVi": "Cô ấy điều hành một doanh nghiệp nhỏ."
     },
     {
       "term": "buy",
@@ -56,7 +56,7 @@
       "ipaUk": "/baɪ/",
       "ipaUs": "/baɪ/",
       "example": "I want to buy a new book.",
-      "exampleTranslation": "Tôi muốn mua một cuốn sách mới."
+      "exampleVi": "Tôi muốn mua một cuốn sách mới."
     },
     {
       "term": "career",
@@ -65,7 +65,7 @@
       "ipaUk": "/kəˈrɪə(r)/",
       "ipaUs": "/kəˈrɪr/",
       "example": "He has a successful career in medicine.",
-      "exampleTranslation": "Anh ấy có một sự nghiệp thành công trong ngành y."
+      "exampleVi": "Anh ấy có một sự nghiệp thành công trong ngành y."
     },
     {
       "term": "company",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈkʌmpəni/",
       "ipaUs": "/ˈkʌmpəni/",
       "example": "She works for a big company.",
-      "exampleTranslation": "Cô ấy làm việc cho một công ty lớn."
+      "exampleVi": "Cô ấy làm việc cho một công ty lớn."
     },
     {
       "term": "cost",
@@ -83,7 +83,7 @@
       "ipaUk": "/kɒst/",
       "ipaUs": "/kɔːst/",
       "example": "The cost of living has risen.",
-      "exampleTranslation": "Chi phí sinh hoạt đã tăng."
+      "exampleVi": "Chi phí sinh hoạt đã tăng."
     },
     {
       "term": "customer",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈkʌstəmə(r)/",
       "ipaUs": "/ˈkʌstəmər/",
       "example": "The customer bought a new phone.",
-      "exampleTranslation": "Khách hàng đã mua một chiếc điện thoại mới."
+      "exampleVi": "Khách hàng đã mua một chiếc điện thoại mới."
     },
     {
       "term": "interview",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈɪntəvjuː/",
       "ipaUs": "/ˈɪntərvjuː/",
       "example": "I have a job interview tomorrow.",
-      "exampleTranslation": "Ngày mai tôi có một cuộc phỏng vấn xin việc."
+      "exampleVi": "Ngày mai tôi có một cuộc phỏng vấn xin việc."
     },
     {
       "term": "meeting",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈmiːtɪŋ/",
       "ipaUs": "/ˈmiːtɪŋ/",
       "example": "We have a meeting at 10 o'clock.",
-      "exampleTranslation": "Chúng tôi có một cuộc họp lúc 10 giờ."
+      "exampleVi": "Chúng tôi có một cuộc họp lúc 10 giờ."
     },
     {
       "term": "money",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈmʌni/",
       "ipaUs": "/ˈmʌni/",
       "example": "I need some money to buy lunch.",
-      "exampleTranslation": "Tôi cần một ít tiền để mua bữa trưa."
+      "exampleVi": "Tôi cần một ít tiền để mua bữa trưa."
     },
     {
       "term": "office",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈɒfɪs/",
       "ipaUs": "/ˈɑːfɪs/",
       "example": "I work in an office in the city centre.",
-      "exampleTranslation": "Tôi làm việc ở một văn phòng trong trung tâm thành phố."
+      "exampleVi": "Tôi làm việc ở một văn phòng trong trung tâm thành phố."
     },
     {
       "term": "pay",
@@ -137,7 +137,7 @@
       "ipaUk": "/peɪ/",
       "ipaUs": "/peɪ/",
       "example": "I pay the rent every month.",
-      "exampleTranslation": "Tôi trả tiền thuê nhà mỗi tháng."
+      "exampleVi": "Tôi trả tiền thuê nhà mỗi tháng."
     },
     {
       "term": "price",
@@ -146,7 +146,7 @@
       "ipaUk": "/praɪs/",
       "ipaUs": "/praɪs/",
       "example": "The price of milk is two dollars.",
-      "exampleTranslation": "Giá sữa là hai đô la."
+      "exampleVi": "Giá sữa là hai đô la."
     },
     {
       "term": "product",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈprɒdʌkt/",
       "ipaUs": "/ˈprɑːdʌkt/",
       "example": "This store sells many different products.",
-      "exampleTranslation": "Cửa hàng này bán nhiều sản phẩm khác nhau."
+      "exampleVi": "Cửa hàng này bán nhiều sản phẩm khác nhau."
     },
     {
       "term": "sell",
@@ -164,7 +164,7 @@
       "ipaUk": "/sel/",
       "ipaUs": "/sel/",
       "example": "They sell fresh fruit at the market.",
-      "exampleTranslation": "Họ bán trái cây tươi ở chợ."
+      "exampleVi": "Họ bán trái cây tươi ở chợ."
     },
     {
       "term": "skill",
@@ -173,7 +173,7 @@
       "ipaUk": "/skɪl/",
       "ipaUs": "/skɪl/",
       "example": "She has great skill in painting.",
-      "exampleTranslation": "Cô ấy có kỹ năng tuyệt vời trong hội hoạ."
+      "exampleVi": "Cô ấy có kỹ năng tuyệt vời trong hội hoạ."
     },
     {
       "term": "work",
@@ -182,7 +182,7 @@
       "ipaUk": "/wɜːk/",
       "ipaUs": "/wɜːrk/",
       "example": "I work in an office.",
-      "exampleTranslation": "Tôi làm việc trong một văn phòng."
+      "exampleVi": "Tôi làm việc trong một văn phòng."
     },
     {
       "term": "worker",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈwɜːkə(r)/",
       "ipaUs": "/ˈwɜːrkər/",
       "example": "The worker is building a house.",
-      "exampleTranslation": "Người công nhân đang xây một ngôi nhà."
+      "exampleVi": "Người công nhân đang xây một ngôi nhà."
     }
   ]
 }

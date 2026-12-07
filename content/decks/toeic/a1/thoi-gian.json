@@ -11,7 +11,7 @@
       "ipaUk": "/ˈpɪəriəd/",
       "ipaUs": "/ˈpɪriəd/",
       "example": "He lived in Paris for a short period.",
-      "exampleTranslation": "Anh ấy sống ở Paris trong một khoảng thời gian ngắn."
+      "exampleVi": "Anh ấy sống ở Paris trong một khoảng thời gian ngắn."
     },
     {
       "term": "final",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈfaɪnl/",
       "ipaUs": "/ˈfaɪnl/",
       "example": "I have a final exam tomorrow.",
-      "exampleTranslation": "Tôi có một kỳ thi cuối kỳ vào ngày mai."
+      "exampleVi": "Tôi có một kỳ thi cuối kỳ vào ngày mai."
     },
     {
       "term": "afternoon",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˌɑːftəˈnuːn/",
       "ipaUs": "/ˌæftərˈnuːn/",
       "example": "I have a meeting this afternoon.",
-      "exampleTranslation": "Tôi có một cuộc họp vào chiều nay."
+      "exampleVi": "Tôi có một cuộc họp vào chiều nay."
     },
     {
       "term": "again",
@@ -38,7 +38,7 @@
       "ipaUk": "/əˈɡen/",
       "ipaUs": "/əˈɡen/",
       "example": "Can you say that again, please?",
-      "exampleTranslation": "Bạn có thể nói lại điều đó được không?"
+      "exampleVi": "Bạn có thể nói lại điều đó được không?"
     },
     {
       "term": "ago",
@@ -47,7 +47,7 @@
       "ipaUk": "/əˈɡəʊ/",
       "ipaUs": "/əˈɡoʊ/",
       "example": "I saw her two days ago.",
-      "exampleTranslation": "Tôi đã gặp cô ấy hai ngày trước."
+      "exampleVi": "Tôi đã gặp cô ấy hai ngày trước."
     },
     {
       "term": "always",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈɔːlweɪz/",
       "ipaUs": "/ˈɔːlweɪz/",
       "example": "She always eats breakfast.",
-      "exampleTranslation": "Cô ấy luôn luôn ăn sáng."
+      "exampleVi": "Cô ấy luôn luôn ăn sáng."
     },
     {
       "term": "april",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈeɪprəl/",
       "ipaUs": "/ˈeɪprəl/",
       "example": "My birthday is in April.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng tư."
+      "exampleVi": "Sinh nhật của tôi vào tháng tư."
     },
     {
       "term": "august",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈɔːɡəst/",
       "ipaUs": "/ˈɔːɡəst/",
       "example": "We usually go on holiday in August.",
-      "exampleTranslation": "Chúng tôi thường đi nghỉ vào tháng tám."
+      "exampleVi": "Chúng tôi thường đi nghỉ vào tháng tám."
     },
     {
       "term": "away",
@@ -83,7 +83,7 @@
       "ipaUk": "/əˈweɪ/",
       "ipaUs": "/əˈweɪ/",
       "example": "He walked away without saying goodbye.",
-      "exampleTranslation": "Anh ấy bỏ đi mà không nói lời tạm biệt."
+      "exampleVi": "Anh ấy bỏ đi mà không nói lời tạm biệt."
     },
     {
       "term": "back",
@@ -92,7 +92,7 @@
       "ipaUk": "/bæk/",
       "ipaUs": "/bæk/",
       "example": "He went back to his hometown.",
-      "exampleTranslation": "Anh ấy trở về quê hương của mình."
+      "exampleVi": "Anh ấy trở về quê hương của mình."
     },
     {
       "term": "beginning",
@@ -101,7 +101,7 @@
       "ipaUk": "/bɪˈɡɪnɪŋ/",
       "ipaUs": "/bɪˈɡɪnɪŋ/",
       "example": "The beginning of the story was very exciting.",
-      "exampleTranslation": "Phần đầu của câu chuyện rất thú vị."
+      "exampleVi": "Phần đầu của câu chuyện rất thú vị."
     },
     {
       "term": "big",
@@ -110,7 +110,7 @@
       "ipaUk": "/bɪɡ/",
       "ipaUs": "/bɪɡ/",
       "example": "They live in a big house with a garden.",
-      "exampleTranslation": "Họ sống trong một ngôi nhà to lớn có vườn."
+      "exampleVi": "Họ sống trong một ngôi nhà to lớn có vườn."
     },
     {
       "term": "century",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈsentʃəri/",
       "ipaUs": "/ˈsentʃəri/",
       "example": "We live in the twenty-first century.",
-      "exampleTranslation": "Chúng ta đang sống ở thế kỷ hai mươi mốt."
+      "exampleVi": "Chúng ta đang sống ở thế kỷ hai mươi mốt."
     },
     {
       "term": "date",
@@ -128,7 +128,7 @@
       "ipaUk": "/deɪt/",
       "ipaUs": "/deɪt/",
       "example": "What is the date today?",
-      "exampleTranslation": "Hôm nay là ngày mấy?"
+      "exampleVi": "Hôm nay là ngày mấy?"
     },
     {
       "term": "day",
@@ -137,7 +137,7 @@
       "ipaUk": "/deɪ/",
       "ipaUs": "/deɪ/",
       "example": "There are seven days in a week.",
-      "exampleTranslation": "Có bảy ngày trong một tuần."
+      "exampleVi": "Có bảy ngày trong một tuần."
     },
     {
       "term": "december",
@@ -146,7 +146,7 @@
       "ipaUk": "/dɪˈsembə(r)/",
       "ipaUs": "/dɪˈsembər/",
       "example": "My birthday is in December.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng Mười Hai."
+      "exampleVi": "Sinh nhật của tôi vào tháng Mười Hai."
     },
     {
       "term": "down",
@@ -155,7 +155,7 @@
       "ipaUk": "/daʊn/",
       "ipaUs": "/daʊn/",
       "example": "Please sit down.",
-      "exampleTranslation": "Làm ơn ngồi xuống."
+      "exampleVi": "Làm ơn ngồi xuống."
     },
     {
       "term": "early",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈɜːli/",
       "ipaUs": "/ˈɜːrli/",
       "example": "We caught the early train.",
-      "exampleTranslation": "Chúng tôi bắt chuyến tàu sớm."
+      "exampleVi": "Chúng tôi bắt chuyến tàu sớm."
     },
     {
       "term": "end",
@@ -173,7 +173,7 @@
       "ipaUk": "/end/",
       "ipaUs": "/end/",
       "example": "I'm going on holiday at the end of the month.",
-      "exampleTranslation": "Tôi sẽ đi nghỉ vào cuối tháng."
+      "exampleVi": "Tôi sẽ đi nghỉ vào cuối tháng."
     },
     {
       "term": "evening",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈiːvnɪŋ/",
       "ipaUs": "/ˈiːvnɪŋ/",
       "example": "I like to read a book in the evening.",
-      "exampleTranslation": "Tôi thích đọc sách vào buổi tối."
+      "exampleVi": "Tôi thích đọc sách vào buổi tối."
     },
     {
       "term": "ever",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈevə(r)/",
       "ipaUs": "/ˈevər/",
       "example": "Have you ever been to Paris?",
-      "exampleTranslation": "Bạn đã từng đến Paris chưa?"
+      "exampleVi": "Bạn đã từng đến Paris chưa?"
     },
     {
       "term": "far",
@@ -200,7 +200,7 @@
       "ipaUk": "/fɑː(r)/",
       "ipaUs": "/fɑːr/",
       "example": "The school is far from my house.",
-      "exampleTranslation": "Trường học cách xa nhà tôi."
+      "exampleVi": "Trường học cách xa nhà tôi."
     },
     {
       "term": "february",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈfebruəri/",
       "ipaUs": "/ˈfebrueri/",
       "example": "My birthday is in February.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng hai."
+      "exampleVi": "Sinh nhật của tôi vào tháng hai."
     },
     {
       "term": "form",
@@ -218,7 +218,7 @@
       "ipaUk": "/fɔːm/",
       "ipaUs": "/fɔːrm/",
       "example": "The form of the building is very modern.",
-      "exampleTranslation": "Hình dạng của toà nhà rất hiện đại."
+      "exampleVi": "Hình dạng của toà nhà rất hiện đại."
     },
     {
       "term": "friday",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈfraɪdeɪ/",
       "ipaUs": "/ˈfraɪdeɪ/",
       "example": "We have a meeting on Friday morning.",
-      "exampleTranslation": "Chúng tôi có một cuộc họp vào sáng thứ Sáu."
+      "exampleVi": "Chúng tôi có một cuộc họp vào sáng thứ Sáu."
     },
     {
       "term": "front",
@@ -236,7 +236,7 @@
       "ipaUk": "/frʌnt/",
       "ipaUs": "/frʌnt/",
       "example": "The front of the house is painted white.",
-      "exampleTranslation": "Mặt trước của ngôi nhà được sơn màu trắng."
+      "exampleVi": "Mặt trước của ngôi nhà được sơn màu trắng."
     },
     {
       "term": "future",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈfjuːtʃə(r)/",
       "ipaUs": "/ˈfjuːtʃər/",
       "example": "In the future, I want to be a doctor.",
-      "exampleTranslation": "Trong tương lai, tôi muốn trở thành bác sĩ."
+      "exampleVi": "Trong tương lai, tôi muốn trở thành bác sĩ."
     },
     {
       "term": "half",
@@ -254,7 +254,7 @@
       "ipaUk": "/hɑːf/",
       "ipaUs": "/hæf/",
       "example": "I ate half of the cake.",
-      "exampleTranslation": "Tôi đã ăn một nửa cái bánh."
+      "exampleVi": "Tôi đã ăn một nửa cái bánh."
     },
     {
       "term": "here",
@@ -263,7 +263,7 @@
       "ipaUk": "/hɪə(r)/",
       "ipaUs": "/hɪr/",
       "example": "Please come here.",
-      "exampleTranslation": "Làm ơn đến đây."
+      "exampleVi": "Làm ơn đến đây."
     },
     {
       "term": "high",
@@ -272,7 +272,7 @@
       "ipaUk": "/haɪ/",
       "ipaUs": "/haɪ/",
       "example": "The mountain is very high.",
-      "exampleTranslation": "Ngọn núi rất cao."
+      "exampleVi": "Ngọn núi rất cao."
     },
     {
       "term": "hour",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈaʊə(r)/",
       "ipaUs": "/ˈaʊər/",
       "example": "I will be back in an hour.",
-      "exampleTranslation": "Tôi sẽ trở lại trong một giờ."
+      "exampleVi": "Tôi sẽ trở lại trong một giờ."
     },
     {
       "term": "january",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈdʒænjuəri/",
       "ipaUs": "/ˈdʒænjueri/",
       "example": "My birthday is in January.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng Một."
+      "exampleVi": "Sinh nhật của tôi vào tháng Một."
     },
     {
       "term": "july",
@@ -299,7 +299,7 @@
       "ipaUk": "/dʒuˈlaɪ/",
       "ipaUs": "/dʒuˈlaɪ/",
       "example": "My birthday is in July.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng Bảy."
+      "exampleVi": "Sinh nhật của tôi vào tháng Bảy."
     },
     {
       "term": "june",
@@ -308,7 +308,7 @@
       "ipaUk": "/dʒuːn/",
       "ipaUs": "/dʒuːn/",
       "example": "School ends in June.",
-      "exampleTranslation": "Trường học kết thúc vào tháng Sáu."
+      "exampleVi": "Trường học kết thúc vào tháng Sáu."
     },
     {
       "term": "kilometre",
@@ -317,7 +317,7 @@
       "ipaUk": "/kɪˈlɒmɪtə(r)/",
       "ipaUs": "/kɪˈlɑːmɪtər/",
       "example": "The school is one kilometre away.",
-      "exampleTranslation": "Trường học cách đó một ki-lô-mét."
+      "exampleVi": "Trường học cách đó một ki-lô-mét."
     },
     {
       "term": "large",
@@ -326,7 +326,7 @@
       "ipaUk": "/lɑːdʒ/",
       "ipaUs": "/lɑːrdʒ/",
       "example": "They have a large house with a garden.",
-      "exampleTranslation": "Họ có một ngôi nhà lớn với một khu vườn."
+      "exampleVi": "Họ có một ngôi nhà lớn với một khu vườn."
     },
     {
       "term": "late",
@@ -335,7 +335,7 @@
       "ipaUk": "/leɪt/",
       "ipaUs": "/leɪt/",
       "example": "I am sorry I am late for the meeting.",
-      "exampleTranslation": "Tôi xin lỗi vì tôi đến muộn cuộc họp."
+      "exampleVi": "Tôi xin lỗi vì tôi đến muộn cuộc họp."
     },
     {
       "term": "later",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈleɪtə(r)/",
       "ipaUs": "/ˈleɪtər/",
       "example": "I will call you later.",
-      "exampleTranslation": "Tôi sẽ gọi cho bạn sau."
+      "exampleVi": "Tôi sẽ gọi cho bạn sau."
     },
     {
       "term": "left",
@@ -353,7 +353,7 @@
       "ipaUk": "/left/",
       "ipaUs": "/left/",
       "example": "She writes with her left hand.",
-      "exampleTranslation": "Cô ấy viết bằng tay trái."
+      "exampleVi": "Cô ấy viết bằng tay trái."
     },
     {
       "term": "line",
@@ -362,7 +362,7 @@
       "ipaUk": "/laɪn/",
       "ipaUs": "/laɪn/",
       "example": "Draw a straight line on the paper.",
-      "exampleTranslation": "Hãy vẽ một đường thẳng trên giấy."
+      "exampleVi": "Hãy vẽ một đường thẳng trên giấy."
     },
     {
       "term": "little",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈlɪtl/",
       "ipaUs": "/ˈlɪtl/",
       "example": "She has a little dog.",
-      "exampleTranslation": "Cô ấy có một con chó nhỏ."
+      "exampleVi": "Cô ấy có một con chó nhỏ."
     },
     {
       "term": "long",
@@ -380,7 +380,7 @@
       "ipaUk": "/lɒŋ/",
       "ipaUs": "/lɔːŋ/",
       "example": "The river is very long.",
-      "exampleTranslation": "Con sông rất dài."
+      "exampleVi": "Con sông rất dài."
     },
     {
       "term": "march",
@@ -389,7 +389,7 @@
       "ipaUk": "/mɑːtʃ/",
       "ipaUs": "/mɑːrtʃ/",
       "example": "Spring begins in March.",
-      "exampleTranslation": "Mùa xuân bắt đầu vào tháng Ba."
+      "exampleVi": "Mùa xuân bắt đầu vào tháng Ba."
     },
     {
       "term": "metre",
@@ -398,7 +398,7 @@
       "ipaUk": "/ˈmiːtə(r)/",
       "ipaUs": "/ˈmiːtər/",
       "example": "The table is one metre long.",
-      "exampleTranslation": "Cái bàn dài một mét."
+      "exampleVi": "Cái bàn dài một mét."
     },
     {
       "term": "midnight",
@@ -407,7 +407,7 @@
       "ipaUk": "/ˈmɪdnaɪt/",
       "ipaUs": "/ˈmɪdnaɪt/",
       "example": "We stayed up until midnight.",
-      "exampleTranslation": "Chúng tôi thức đến nửa đêm."
+      "exampleVi": "Chúng tôi thức đến nửa đêm."
     },
     {
       "term": "mile",
@@ -416,7 +416,7 @@
       "ipaUk": "/maɪl/",
       "ipaUs": "/maɪl/",
       "example": "The school is two miles away.",
-      "exampleTranslation": "Trường cách đây hai dặm."
+      "exampleVi": "Trường cách đây hai dặm."
     },
     {
       "term": "minute",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˈmɪnɪt/",
       "ipaUs": "/ˈmɪnɪt/",
       "example": "I'll be ready in a minute.",
-      "exampleTranslation": "Tôi sẽ sẵn sàng trong một phút nữa."
+      "exampleVi": "Tôi sẽ sẵn sàng trong một phút nữa."
     },
     {
       "term": "moment",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈməʊmənt/",
       "ipaUs": "/ˈmoʊmənt/",
       "example": "Wait a moment, please.",
-      "exampleTranslation": "Làm ơn đợi một chút."
+      "exampleVi": "Làm ơn đợi một chút."
     },
     {
       "term": "monday",
@@ -443,7 +443,7 @@
       "ipaUk": "/ˈmʌndeɪ/",
       "ipaUs": "/ˈmʌndeɪ/",
       "example": "I have a meeting on Monday morning.",
-      "exampleTranslation": "Tôi có một cuộc họp vào sáng thứ Hai."
+      "exampleVi": "Tôi có một cuộc họp vào sáng thứ Hai."
     },
     {
       "term": "month",
@@ -452,7 +452,7 @@
       "ipaUk": "/mʌnθ/",
       "ipaUs": "/mʌnθ/",
       "example": "January is the first month of the year.",
-      "exampleTranslation": "Tháng Một là tháng đầu tiên của năm."
+      "exampleVi": "Tháng Một là tháng đầu tiên của năm."
     },
     {
       "term": "morning",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈmɔːnɪŋ/",
       "ipaUs": "/ˈmɔːrnɪŋ/",
       "example": "I like to go jogging in the morning.",
-      "exampleTranslation": "Tôi thích chạy bộ vào buổi sáng."
+      "exampleVi": "Tôi thích chạy bộ vào buổi sáng."
     },
     {
       "term": "never",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈnevə(r)/",
       "ipaUs": "/ˈnevər/",
       "example": "I have never been to Japan.",
-      "exampleTranslation": "Tôi chưa bao giờ đến Nhật Bản."
+      "exampleVi": "Tôi chưa bao giờ đến Nhật Bản."
     },
     {
       "term": "next",
@@ -479,7 +479,7 @@
       "ipaUk": "/nekst/",
       "ipaUs": "/nekst/",
       "example": "The next bus will arrive in five minutes.",
-      "exampleTranslation": "Xe buýt tiếp theo sẽ đến trong năm phút."
+      "exampleVi": "Xe buýt tiếp theo sẽ đến trong năm phút."
     },
     {
       "term": "next to",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˈnekst tə/",
       "ipaUs": "/ˈnekst tə/",
       "example": "The library is next to the park.",
-      "exampleTranslation": "Thư viện ở bên cạnh công viên."
+      "exampleVi": "Thư viện ở bên cạnh công viên."
     },
     {
       "term": "night",
@@ -497,7 +497,7 @@
       "ipaUk": "/naɪt/",
       "ipaUs": "/naɪt/",
       "example": "I sleep at night.",
-      "exampleTranslation": "Tôi ngủ vào ban đêm."
+      "exampleVi": "Tôi ngủ vào ban đêm."
     },
     {
       "term": "november",
@@ -506,7 +506,7 @@
       "ipaUk": "/nəʊˈvembə(r)/",
       "ipaUs": "/noʊˈvembər/",
       "example": "My birthday is in November.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng Mười Một."
+      "exampleVi": "Sinh nhật của tôi vào tháng Mười Một."
     },
     {
       "term": "now",
@@ -515,7 +515,7 @@
       "ipaUk": "/naʊ/",
       "ipaUs": "/naʊ/",
       "example": "I am busy now.",
-      "exampleTranslation": "Tôi đang bận bây giờ."
+      "exampleVi": "Tôi đang bận bây giờ."
     },
     {
       "term": "number",
@@ -524,7 +524,7 @@
       "ipaUk": "/ˈnʌmbə(r)/",
       "ipaUs": "/ˈnʌmbər/",
       "example": "Think of a number between one and ten.",
-      "exampleTranslation": "Hãy nghĩ ra một số từ một đến mười."
+      "exampleVi": "Hãy nghĩ ra một số từ một đến mười."
     },
     {
       "term": "o'clock",
@@ -533,7 +533,7 @@
       "ipaUk": "/əˈklɒk/",
       "ipaUs": "/əˈklɑːk/",
       "example": "I wake up at seven o'clock.",
-      "exampleTranslation": "Tôi thức dậy lúc bảy giờ."
+      "exampleVi": "Tôi thức dậy lúc bảy giờ."
     },
     {
       "term": "october",
@@ -542,7 +542,7 @@
       "ipaUk": "/ɒkˈtəʊbə(r)/",
       "ipaUs": "/ɑːkˈtoʊbər/",
       "example": "My birthday is in October.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng Mười."
+      "exampleVi": "Sinh nhật của tôi vào tháng Mười."
     },
     {
       "term": "often",
@@ -551,7 +551,7 @@
       "ipaUk": "/ˈɒfn/",
       "ipaUs": "/ˈɔːfn/",
       "example": "I often go to the park.",
-      "exampleTranslation": "Tôi thường xuyên đi công viên."
+      "exampleVi": "Tôi thường xuyên đi công viên."
     },
     {
       "term": "once",
@@ -560,7 +560,7 @@
       "ipaUk": "/wʌns/",
       "ipaUs": "/wʌns/",
       "example": "I have been to Paris once.",
-      "exampleTranslation": "Tôi đã đến Paris một lần."
+      "exampleVi": "Tôi đã đến Paris một lần."
     },
     {
       "term": "order",
@@ -569,7 +569,7 @@
       "ipaUk": "/ˈɔːdə(r)/",
       "ipaUs": "/ˈɔːrdər/",
       "example": "Please put the books in order.",
-      "exampleTranslation": "Vui lòng sắp xếp sách theo thứ tự."
+      "exampleVi": "Vui lòng sắp xếp sách theo thứ tự."
     },
     {
       "term": "out",
@@ -578,7 +578,7 @@
       "ipaUk": "/aʊt/",
       "ipaUs": "/aʊt/",
       "example": "She went out to buy some milk.",
-      "exampleTranslation": "Cô ấy ra ngoài để mua sữa."
+      "exampleVi": "Cô ấy ra ngoài để mua sữa."
     },
     {
       "term": "outside",
@@ -587,7 +587,7 @@
       "ipaUk": "/ˈaʊtsaɪd/",
       "ipaUs": "/ˈaʊtsaɪd/",
       "example": "The children are playing outside.",
-      "exampleTranslation": "Bọn trẻ đang chơi bên ngoài."
+      "exampleVi": "Bọn trẻ đang chơi bên ngoài."
     },
     {
       "term": "past",
@@ -596,7 +596,7 @@
       "ipaUk": "/pɑːst/",
       "ipaUs": "/pæst/",
       "example": "The past year has been difficult for everyone.",
-      "exampleTranslation": "Năm vừa qua thật khó khăn với mọi người."
+      "exampleVi": "Năm vừa qua thật khó khăn với mọi người."
     },
     {
       "term": "present",
@@ -605,7 +605,7 @@
       "ipaUk": "/ˈpreznt/",
       "ipaUs": "/ˈpreznt/",
       "example": "I live in the present moment.",
-      "exampleTranslation": "Tôi sống trong khoảnh khắc hiện tại."
+      "exampleVi": "Tôi sống trong khoảnh khắc hiện tại."
     },
     {
       "term": "quarter",
@@ -614,7 +614,7 @@
       "ipaUk": "/ˈkwɔːtə(r)/",
       "ipaUs": "/ˈkwɔːrtər/",
       "example": "I ate a quarter of the pizza.",
-      "exampleTranslation": "Tôi đã ăn một phần tư chiếc bánh pizza."
+      "exampleVi": "Tôi đã ăn một phần tư chiếc bánh pizza."
     },
     {
       "term": "right",
@@ -623,7 +623,7 @@
       "ipaUk": "/raɪt/",
       "ipaUs": "/raɪt/",
       "example": "Raise your right hand.",
-      "exampleTranslation": "Hãy giơ tay phải lên."
+      "exampleVi": "Hãy giơ tay phải lên."
     },
     {
       "term": "saturday",
@@ -632,7 +632,7 @@
       "ipaUk": "/ˈsætədeɪ/",
       "ipaUs": "/ˈsætərdeɪ/",
       "example": "We usually go shopping on Saturday.",
-      "exampleTranslation": "Chúng tôi thường đi mua sắm vào thứ Bảy."
+      "exampleVi": "Chúng tôi thường đi mua sắm vào thứ Bảy."
     },
     {
       "term": "september",
@@ -641,7 +641,7 @@
       "ipaUk": "/sepˈtembə(r)/",
       "ipaUs": "/sepˈtembər/",
       "example": "My birthday is in September.",
-      "exampleTranslation": "Sinh nhật của tôi vào tháng Chín."
+      "exampleVi": "Sinh nhật của tôi vào tháng Chín."
     },
     {
       "term": "short",
@@ -650,7 +650,7 @@
       "ipaUk": "/ʃɔːt/",
       "ipaUs": "/ʃɔːrt/",
       "example": "She has short hair.",
-      "exampleTranslation": "Cô ấy có mái tóc ngắn."
+      "exampleVi": "Cô ấy có mái tóc ngắn."
     },
     {
       "term": "small",
@@ -659,7 +659,7 @@
       "ipaUk": "/smɔːl/",
       "ipaUs": "/smɔːl/",
       "example": "The cat is small.",
-      "exampleTranslation": "Con mèo nhỏ."
+      "exampleVi": "Con mèo nhỏ."
     },
     {
       "term": "sometimes",
@@ -668,7 +668,7 @@
       "ipaUk": "/ˈsʌmtaɪmz/",
       "ipaUs": "/ˈsʌmtaɪmz/",
       "example": "Sometimes I go to the park after school.",
-      "exampleTranslation": "Thỉnh thoảng tôi đến công viên sau giờ học."
+      "exampleVi": "Thỉnh thoảng tôi đến công viên sau giờ học."
     },
     {
       "term": "soon",
@@ -677,7 +677,7 @@
       "ipaUk": "/suːn/",
       "ipaUs": "/suːn/",
       "example": "I will call you soon.",
-      "exampleTranslation": "Tôi sẽ gọi cho bạn sớm."
+      "exampleVi": "Tôi sẽ gọi cho bạn sớm."
     },
     {
       "term": "space",
@@ -686,7 +686,7 @@
       "ipaUk": "/speɪs/",
       "ipaUs": "/speɪs/",
       "example": "There is not enough space for a table.",
-      "exampleTranslation": "Không có đủ không gian cho một cái bàn."
+      "exampleVi": "Không có đủ không gian cho một cái bàn."
     },
     {
       "term": "still",
@@ -695,7 +695,7 @@
       "ipaUk": "/stɪl/",
       "ipaUs": "/stɪl/",
       "example": "I still live with my parents.",
-      "exampleTranslation": "Tôi vẫn sống với bố mẹ."
+      "exampleVi": "Tôi vẫn sống với bố mẹ."
     },
     {
       "term": "sunday",
@@ -704,7 +704,7 @@
       "ipaUk": "/ˈsʌndeɪ/",
       "ipaUs": "/ˈsʌndeɪ/",
       "example": "We go to church on Sunday.",
-      "exampleTranslation": "Chúng tôi đi nhà thờ vào chủ nhật."
+      "exampleVi": "Chúng tôi đi nhà thờ vào chủ nhật."
     },
     {
       "term": "tall",
@@ -713,7 +713,7 @@
       "ipaUk": "/tɔːl/",
       "ipaUs": "/tɔːl/",
       "example": "My brother is very tall.",
-      "exampleTranslation": "Anh trai tôi rất cao."
+      "exampleVi": "Anh trai tôi rất cao."
     },
     {
       "term": "then",
@@ -722,7 +722,7 @@
       "ipaUk": "/ðen/",
       "ipaUs": "/ðen/",
       "example": "I was at school then.",
-      "exampleTranslation": "Lúc đó tôi đang ở trường."
+      "exampleVi": "Lúc đó tôi đang ở trường."
     },
     {
       "term": "there",
@@ -731,7 +731,7 @@
       "ipaUk": "/ðeə(r)/",
       "ipaUs": "/ðer/",
       "example": "The book is over there.",
-      "exampleTranslation": "Cuốn sách ở đằng kia."
+      "exampleVi": "Cuốn sách ở đằng kia."
     },
     {
       "term": "thursday",
@@ -740,7 +740,7 @@
       "ipaUk": "/ˈθɜːzdeɪ/",
       "ipaUs": "/ˈθɜːrzdeɪ/",
       "example": "We have a meeting on Thursday.",
-      "exampleTranslation": "Chúng tôi có một cuộc họp vào thứ Năm."
+      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Năm."
     },
     {
       "term": "time",
@@ -749,7 +749,7 @@
       "ipaUk": "/taɪm/",
       "ipaUs": "/taɪm/",
       "example": "Time passes quickly when you're having fun.",
-      "exampleTranslation": "Thời gian trôi nhanh khi bạn đang vui."
+      "exampleVi": "Thời gian trôi nhanh khi bạn đang vui."
     },
     {
       "term": "today",
@@ -758,7 +758,7 @@
       "ipaUk": "/təˈdeɪ/",
       "ipaUs": "/təˈdeɪ/",
       "example": "I am going to school today.",
-      "exampleTranslation": "Hôm nay tôi đi học."
+      "exampleVi": "Hôm nay tôi đi học."
     },
     {
       "term": "tomorrow",
@@ -767,7 +767,7 @@
       "ipaUk": "/təˈmɒrəʊ/",
       "ipaUs": "/təˈmɑːroʊ/",
       "example": "I will see you tomorrow.",
-      "exampleTranslation": "Tôi sẽ gặp bạn vào ngày mai."
+      "exampleVi": "Tôi sẽ gặp bạn vào ngày mai."
     },
     {
       "term": "tonight",
@@ -776,7 +776,7 @@
       "ipaUk": "/təˈnaɪt/",
       "ipaUs": "/təˈnaɪt/",
       "example": "We are going to a party tonight.",
-      "exampleTranslation": "Tối nay chúng tôi sẽ đi dự tiệc."
+      "exampleVi": "Tối nay chúng tôi sẽ đi dự tiệc."
     },
     {
       "term": "tuesday",
@@ -785,7 +785,7 @@
       "ipaUk": "/ˈtjuːzdeɪ/",
       "ipaUs": "/ˈtuːzdeɪ/",
       "example": "We have a meeting on Tuesday.",
-      "exampleTranslation": "Chúng tôi có một cuộc họp vào thứ Ba."
+      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Ba."
     },
     {
       "term": "twice",
@@ -794,7 +794,7 @@
       "ipaUk": "/twaɪs/",
       "ipaUs": "/twaɪs/",
       "example": "I brush my teeth twice a day.",
-      "exampleTranslation": "Tôi đánh răng hai lần một ngày."
+      "exampleVi": "Tôi đánh răng hai lần một ngày."
     },
     {
       "term": "up",
@@ -803,7 +803,7 @@
       "ipaUk": "/ʌp/",
       "ipaUs": "/ʌp/",
       "example": "The balloon floated up into the sky.",
-      "exampleTranslation": "Quả bóng bay lên trên bầu trời."
+      "exampleVi": "Quả bóng bay lên trên bầu trời."
     },
     {
       "term": "wednesday",
@@ -812,7 +812,7 @@
       "ipaUk": "/ˈwenzdeɪ/",
       "ipaUs": "/ˈwenzdeɪ/",
       "example": "We have a meeting on Wednesday.",
-      "exampleTranslation": "Chúng tôi có một cuộc họp vào thứ Tư."
+      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Tư."
     },
     {
       "term": "week",
@@ -821,7 +821,7 @@
       "ipaUk": "/wiːk/",
       "ipaUs": "/wiːk/",
       "example": "I go to the gym three times a week.",
-      "exampleTranslation": "Tôi đi tập gym ba lần một tuần."
+      "exampleVi": "Tôi đi tập gym ba lần một tuần."
     },
     {
       "term": "weekend",
@@ -830,7 +830,7 @@
       "ipaUk": "/ˌwiːkˈend/",
       "ipaUs": "/ˈwiːkend/",
       "example": "We are going to the beach this weekend.",
-      "exampleTranslation": "Chúng tôi sẽ đi biển vào cuối tuần này."
+      "exampleVi": "Chúng tôi sẽ đi biển vào cuối tuần này."
     },
     {
       "term": "west",
@@ -839,7 +839,7 @@
       "ipaUk": "/west/",
       "ipaUs": "/west/",
       "example": "The sun sets in the west.",
-      "exampleTranslation": "Mặt trời lặn ở hướng tây."
+      "exampleVi": "Mặt trời lặn ở hướng tây."
     },
     {
       "term": "when",
@@ -848,7 +848,7 @@
       "ipaUk": "/wen/",
       "ipaUs": "/wen/",
       "example": "When is your birthday?",
-      "exampleTranslation": "Sinh nhật của bạn khi nào?"
+      "exampleVi": "Sinh nhật của bạn khi nào?"
     },
     {
       "term": "where",
@@ -857,7 +857,7 @@
       "ipaUk": "/weə(r)/",
       "ipaUs": "/wer/",
       "example": "Where do you live?",
-      "exampleTranslation": "Bạn sống ở đâu?"
+      "exampleVi": "Bạn sống ở đâu?"
     },
     {
       "term": "year",
@@ -866,7 +866,7 @@
       "ipaUk": "/jɪə(r)/",
       "ipaUs": "/jɪr/",
       "example": "We moved to Manchester last year.",
-      "exampleTranslation": "Năm ngoái chúng tôi chuyển đến Manchester."
+      "exampleVi": "Năm ngoái chúng tôi chuyển đến Manchester."
     },
     {
       "term": "yesterday",
@@ -875,7 +875,7 @@
       "ipaUk": "/ˈjestədeɪ/",
       "ipaUs": "/ˈjestərdeɪ/",
       "example": "I went to the park yesterday.",
-      "exampleTranslation": "Hôm qua tôi đã đi công viên."
+      "exampleVi": "Hôm qua tôi đã đi công viên."
     }
   ]
 }

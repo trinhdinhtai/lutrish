@@ -11,7 +11,7 @@
       "ipaUk": "/ˈɪnstɪtjuːt/",
       "ipaUs": "/ˈɪnstɪtuːt/",
       "example": "She works at a research institute.",
-      "exampleTranslation": "Cô ấy làm việc tại một viện nghiên cứu."
+      "exampleVi": "Cô ấy làm việc tại một viện nghiên cứu."
     },
     {
       "term": "philosophy",
@@ -20,7 +20,7 @@
       "ipaUk": "/fəˈlɒsəfi/",
       "ipaUs": "/fəˈlɑːsəfi/",
       "example": "She studied philosophy at Oxford.",
-      "exampleTranslation": "Cô ấy học triết học ở Oxford."
+      "exampleVi": "Cô ấy học triết học ở Oxford."
     },
     {
       "term": "psychology",
@@ -29,7 +29,7 @@
       "ipaUk": "/saɪˈkɒlədʒi/",
       "ipaUs": "/saɪˈkɑːlədʒi/",
       "example": "She is studying psychology at university.",
-      "exampleTranslation": "Cô ấy đang học tâm lý học ở trường đại học."
+      "exampleVi": "Cô ấy đang học tâm lý học ở trường đại học."
     },
     {
       "term": "cite",
@@ -38,7 +38,7 @@
       "ipaUk": "/saɪt/",
       "ipaUs": "/saɪt/",
       "example": "She cited a famous study to support her argument.",
-      "exampleTranslation": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình."
+      "exampleVi": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình."
     },
     {
       "term": "thesis",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈθiːsɪs/",
       "ipaUs": "/ˈθiːsɪs/",
       "example": "She is writing her PhD thesis on climate change.",
-      "exampleTranslation": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu."
+      "exampleVi": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu."
     },
     {
       "term": "certificate",
@@ -56,7 +56,7 @@
       "ipaUk": "/səˈtɪfɪkət/",
       "ipaUs": "/sərˈtɪfɪkət/",
       "example": "She received a certificate for completing the course.",
-      "exampleTranslation": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học."
+      "exampleVi": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học."
     },
     {
       "term": "discipline",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈdɪsəplɪn/",
       "ipaUs": "/ˈdɪsəplɪn/",
       "example": "The school is known for its strict discipline.",
-      "exampleTranslation": "Trường này nổi tiếng với kỷ luật nghiêm khắc."
+      "exampleVi": "Trường này nổi tiếng với kỷ luật nghiêm khắc."
     },
     {
       "term": "examination",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɪɡˌzæmɪˈneɪʃn/",
       "ipaUs": "/ɪɡˌzæmɪˈneɪʃn/",
       "example": "She passed the examination with high marks.",
-      "exampleTranslation": "Cô ấy đã vượt qua kỳ thi với điểm cao."
+      "exampleVi": "Cô ấy đã vượt qua kỳ thi với điểm cao."
     },
     {
       "term": "curriculum",
@@ -83,7 +83,7 @@
       "ipaUk": "/kəˈrɪkjələm/",
       "ipaUs": "/kəˈrɪkjələm/",
       "example": "The school updated its curriculum to include digital skills.",
-      "exampleTranslation": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số."
+      "exampleVi": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số."
     },
     {
       "term": "economics",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˌiːkəˈnɒmɪks/",
       "ipaUs": "/ˌiːkəˈnɑːmɪks/",
       "example": "She is studying economics at university.",
-      "exampleTranslation": "Cô ấy đang học kinh tế học tại trường đại học."
+      "exampleVi": "Cô ấy đang học kinh tế học tại trường đại học."
     },
     {
       "term": "elementary",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˌelɪˈmentri/",
       "ipaUs": "/ˌelɪˈmentri/",
       "example": "She has an elementary understanding of physics.",
-      "exampleTranslation": "Cô ấy có hiểu biết cơ bản về vật lý."
+      "exampleVi": "Cô ấy có hiểu biết cơ bản về vật lý."
     },
     {
       "term": "pupil",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈpjuːpl/",
       "ipaUs": "/ˈpjuːpl/",
       "example": "The pupil raised her hand to answer the question.",
-      "exampleTranslation": "Cô học sinh giơ tay để trả lời câu hỏi."
+      "exampleVi": "Cô học sinh giơ tay để trả lời câu hỏi."
     },
     {
       "term": "inspector",
@@ -119,7 +119,7 @@
       "ipaUk": "/ɪnˈspektə(r)/",
       "ipaUs": "/ɪnˈspektər/",
       "example": "The inspector visited the school to check the facilities.",
-      "exampleTranslation": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất."
+      "exampleVi": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất."
     },
     {
       "term": "notebook",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈnəʊtbʊk/",
       "ipaUs": "/ˈnoʊtbʊk/",
       "example": "He always carries a notebook to write down ideas.",
-      "exampleTranslation": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng."
+      "exampleVi": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng."
     },
     {
       "term": "peer",
@@ -137,7 +137,7 @@
       "ipaUk": "/pɪə(r)/",
       "ipaUs": "/pɪr/",
       "example": "She enjoys spending time with her peers at school.",
-      "exampleTranslation": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường."
+      "exampleVi": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường."
     },
     {
       "term": "revision",
@@ -146,7 +146,7 @@
       "ipaUk": "/rɪˈvɪʒn/",
       "ipaUs": "/rɪˈvɪʒn/",
       "example": "He made some minor revisions to the report.",
-      "exampleTranslation": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo."
+      "exampleVi": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo."
     },
     {
       "term": "scholar",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈskɒlə(r)/",
       "ipaUs": "/ˈskɑːlər/",
       "example": "She is a leading scholar in ancient history.",
-      "exampleTranslation": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại."
+      "exampleVi": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại."
     },
     {
       "term": "scholarship",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈskɒləʃɪp/",
       "ipaUs": "/ˈskɑːlərʃɪp/",
       "example": "She received a scholarship to study abroad.",
-      "exampleTranslation": "Cô ấy đã nhận được học bổng để du học."
+      "exampleVi": "Cô ấy đã nhận được học bổng để du học."
     },
     {
       "term": "seminar",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈsemɪnɑː(r)/",
       "ipaUs": "/ˈsemɪnɑːr/",
       "example": "We attended a seminar on climate change.",
-      "exampleTranslation": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu."
+      "exampleVi": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu."
     },
     {
       "term": "specialise",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈspeʃəlaɪz/",
       "ipaUs": "/ˈspeʃəlaɪz/",
       "example": "She specialises in environmental law.",
-      "exampleTranslation": "Cô ấy chuyên về luật môi trường."
+      "exampleVi": "Cô ấy chuyên về luật môi trường."
     },
     {
       "term": "textbook",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈtekstbʊk/",
       "ipaUs": "/ˈtekstbʊk/",
       "example": "I need to buy a new textbook for my maths class.",
-      "exampleTranslation": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán."
+      "exampleVi": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán."
     }
   ]
 }

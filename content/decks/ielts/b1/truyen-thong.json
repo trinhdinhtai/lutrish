@@ -11,7 +11,7 @@
       "ipaUk": "/dɪˈfaɪn/",
       "ipaUs": "/dɪˈfaɪn/",
       "example": "Can you define this word for me?",
-      "exampleTranslation": "Bạn có thể định nghĩa từ này cho tôi không?"
+      "exampleVi": "Bạn có thể định nghĩa từ này cho tôi không?"
     },
     {
       "term": "journal",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈdʒɜːnl/",
       "ipaUs": "/ˈdʒɜːrnl/",
       "example": "She writes for a medical journal.",
-      "exampleTranslation": "Cô ấy viết cho một tạp chí y khoa."
+      "exampleVi": "Cô ấy viết cho một tạp chí y khoa."
     },
     {
       "term": "label",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈleɪbl/",
       "ipaUs": "/ˈleɪbl/",
       "example": "Read the label on the bottle before taking the medicine.",
-      "exampleTranslation": "Đọc nhãn trên chai trước khi uống thuốc."
+      "exampleVi": "Đọc nhãn trên chai trước khi uống thuốc."
     },
     {
       "term": "summary",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈsʌməri/",
       "ipaUs": "/ˈsʌməri/",
       "example": "Please give me a summary of the report.",
-      "exampleTranslation": "Làm ơn cho tôi bản tóm tắt của báo cáo."
+      "exampleVi": "Làm ơn cho tôi bản tóm tắt của báo cáo."
     },
     {
       "term": "clause",
@@ -47,7 +47,7 @@
       "ipaUk": "/klɔːz/",
       "ipaUs": "/klɔːz/",
       "example": "A clause must have a subject and a verb.",
-      "exampleTranslation": "Một mệnh đề phải có chủ ngữ và động từ."
+      "exampleVi": "Một mệnh đề phải có chủ ngữ và động từ."
     },
     {
       "term": "contact",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈkɒntækt/",
       "ipaUs": "/ˈkɑːntækt/",
       "example": "We stay in contact by email.",
-      "exampleTranslation": "Chúng tôi giữ liên lạc qua email."
+      "exampleVi": "Chúng tôi giữ liên lạc qua email."
     },
     {
       "term": "channel",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈtʃænl/",
       "ipaUs": "/ˈtʃænl/",
       "example": "What's on the other channel?",
-      "exampleTranslation": "Có gì trên kênh kia vậy?"
+      "exampleVi": "Có gì trên kênh kia vậy?"
     },
     {
       "term": "quote",
@@ -74,7 +74,7 @@
       "ipaUk": "/kwəʊt/",
       "ipaUs": "/kwoʊt/",
       "example": "The book begins with a quote from Shakespeare.",
-      "exampleTranslation": "Cuốn sách mở đầu bằng một câu trích dẫn của Shakespeare."
+      "exampleVi": "Cuốn sách mở đầu bằng một câu trích dẫn của Shakespeare."
     },
     {
       "term": "highlight",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈhaɪlaɪt/",
       "ipaUs": "/ˈhaɪlaɪt/",
       "example": "The report highlights the need for better training.",
-      "exampleTranslation": "Báo cáo làm nổi bật nhu cầu đào tạo tốt hơn."
+      "exampleVi": "Báo cáo làm nổi bật nhu cầu đào tạo tốt hơn."
     },
     {
       "term": "advise",
@@ -92,7 +92,7 @@
       "ipaUk": "/ədˈvaɪz/",
       "ipaUs": "/ədˈvaɪz/",
       "example": "I would advise you to check the weather before travelling.",
-      "exampleTranslation": "Tôi khuyên bạn nên kiểm tra thời tiết trước khi đi du lịch."
+      "exampleVi": "Tôi khuyên bạn nên kiểm tra thời tiết trước khi đi du lịch."
     },
     {
       "term": "album",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈælbəm/",
       "ipaUs": "/ˈælbəm/",
       "example": "She keeps her wedding photos in an album.",
-      "exampleTranslation": "Cô ấy giữ ảnh cưới trong một cuốn tập ảnh."
+      "exampleVi": "Cô ấy giữ ảnh cưới trong một cuốn tập ảnh."
     },
     {
       "term": "announce",
@@ -110,7 +110,7 @@
       "ipaUk": "/əˈnaʊns/",
       "ipaUs": "/əˈnaʊns/",
       "example": "The principal will announce the winner tomorrow.",
-      "exampleTranslation": "Hiệu trưởng sẽ thông báo người chiến thắng vào ngày mai."
+      "exampleVi": "Hiệu trưởng sẽ thông báo người chiến thắng vào ngày mai."
     },
     {
       "term": "announcement",
@@ -119,7 +119,7 @@
       "ipaUk": "/əˈnaʊnsmənt/",
       "ipaUs": "/əˈnaʊnsmənt/",
       "example": "The company made an important announcement about the new product.",
-      "exampleTranslation": "Công ty đã đưa ra một thông báo quan trọng về sản phẩm mới."
+      "exampleVi": "Công ty đã đưa ra một thông báo quan trọng về sản phẩm mới."
     },
     {
       "term": "apologise",
@@ -128,7 +128,7 @@
       "ipaUk": "/əˈpɒlədʒaɪz/",
       "ipaUs": "/əˈpɑːlədʒaɪz/",
       "example": "He apologised for being late to the meeting.",
-      "exampleTranslation": "Anh ấy đã xin lỗi vì đến trễ cuộc họp."
+      "exampleVi": "Anh ấy đã xin lỗi vì đến trễ cuộc họp."
     },
     {
       "term": "claim",
@@ -137,7 +137,7 @@
       "ipaUk": "/kleɪm/",
       "ipaUs": "/kleɪm/",
       "example": "She claims that she saw a ghost in the old house.",
-      "exampleTranslation": "Cô ấy khẳng định rằng cô đã nhìn thấy ma trong ngôi nhà cũ."
+      "exampleVi": "Cô ấy khẳng định rằng cô đã nhìn thấy ma trong ngôi nhà cũ."
     },
     {
       "term": "communication",
@@ -146,7 +146,7 @@
       "ipaUk": "/kəˌmjuːnɪˈkeɪʃn/",
       "ipaUs": "/kəˌmjuːnɪˈkeɪʃn/",
       "example": "Effective communication is essential in the workplace.",
-      "exampleTranslation": "Giao tiếp hiệu quả là điều cần thiết ở nơi làm việc."
+      "exampleVi": "Giao tiếp hiệu quả là điều cần thiết ở nơi làm việc."
     },
     {
       "term": "content",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈkɒntent/",
       "ipaUs": "/ˈkɑːntent/",
       "example": "The content of the book is very interesting.",
-      "exampleTranslation": "Nội dung của cuốn sách rất thú vị."
+      "exampleVi": "Nội dung của cuốn sách rất thú vị."
     },
     {
       "term": "definition",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˌdefɪˈnɪʃn/",
       "ipaUs": "/ˌdefɪˈnɪʃn/",
       "example": "Can you give me the definition of this word?",
-      "exampleTranslation": "Bạn có thể cho tôi định nghĩa của từ này không?"
+      "exampleVi": "Bạn có thể cho tôi định nghĩa của từ này không?"
     },
     {
       "term": "editor",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈedɪtə(r)/",
       "ipaUs": "/ˈedɪtər/",
       "example": "She is the editor of a fashion magazine.",
-      "exampleTranslation": "Cô ấy là tổng biên tập một tạp chí thời trang."
+      "exampleVi": "Cô ấy là tổng biên tập một tạp chí thời trang."
     },
     {
       "term": "episode",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈepɪsəʊd/",
       "ipaUs": "/ˈepɪsoʊd/",
       "example": "I watched the latest episode of my favourite show.",
-      "exampleTranslation": "Tôi đã xem tập mới nhất của chương trình yêu thích."
+      "exampleVi": "Tôi đã xem tập mới nhất của chương trình yêu thích."
     },
     {
       "term": "headline",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˈhedlaɪn/",
       "ipaUs": "/ˈhedlaɪn/",
       "example": "The headline on the front page was very shocking.",
-      "exampleTranslation": "Tiêu đề trên trang nhất rất gây sốc."
+      "exampleVi": "Tiêu đề trên trang nhất rất gây sốc."
     },
     {
       "term": "narrative",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈnærətɪv/",
       "ipaUs": "/ˈnærətɪv/",
       "example": "The book is a narrative of his travels.",
-      "exampleTranslation": "Cuốn sách là một bài tường thuật về những chuyến đi của anh ấy."
+      "exampleVi": "Cuốn sách là một bài tường thuật về những chuyến đi của anh ấy."
     },
     {
       "term": "persuade",
@@ -209,7 +209,7 @@
       "ipaUk": "/pəˈsweɪd/",
       "ipaUs": "/pərˈsweɪd/",
       "example": "I persuaded him to come with us.",
-      "exampleTranslation": "Tôi đã thuyết phục anh ấy đi cùng chúng tôi."
+      "exampleVi": "Tôi đã thuyết phục anh ấy đi cùng chúng tôi."
     },
     {
       "term": "press",
@@ -218,7 +218,7 @@
       "ipaUk": "/pres/",
       "ipaUs": "/pres/",
       "example": "The press covered the event extensively.",
-      "exampleTranslation": "Báo chí đưa tin rộng rãi về sự kiện."
+      "exampleVi": "Báo chí đưa tin rộng rãi về sự kiện."
     },
     {
       "term": "printing",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈprɪntɪŋ/",
       "ipaUs": "/ˈprɪntɪŋ/",
       "example": "Printing has evolved with digital technology.",
-      "exampleTranslation": "Việc in ấn đã phát triển cùng công nghệ số."
+      "exampleVi": "Việc in ấn đã phát triển cùng công nghệ số."
     },
     {
       "term": "quotation",
@@ -236,7 +236,7 @@
       "ipaUk": "/kwəʊˈteɪʃn/",
       "ipaUs": "/kwoʊˈteɪʃn/",
       "example": "She began her speech with a quotation from Shakespeare.",
-      "exampleTranslation": "Cô ấy bắt đầu bài phát biểu bằng một đoạn trích dẫn từ Shakespeare."
+      "exampleVi": "Cô ấy bắt đầu bài phát biểu bằng một đoạn trích dẫn từ Shakespeare."
     },
     {
       "term": "remind",
@@ -245,7 +245,7 @@
       "ipaUk": "/rɪˈmaɪnd/",
       "ipaUs": "/rɪˈmaɪnd/",
       "example": "Please remind me to call her.",
-      "exampleTranslation": "Làm ơn nhắc tôi gọi cho cô ấy."
+      "exampleVi": "Làm ơn nhắc tôi gọi cho cô ấy."
     },
     {
       "term": "scan",
@@ -254,7 +254,7 @@
       "ipaUk": "/skæn/",
       "ipaUs": "/skæn/",
       "example": "I scanned the newspaper for any interesting news.",
-      "exampleTranslation": "Tôi đọc lướt tờ báo để tìm tin tức thú vị."
+      "exampleVi": "Tôi đọc lướt tờ báo để tìm tin tức thú vị."
     },
     {
       "term": "signal",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈsɪɡnəl/",
       "ipaUs": "/ˈsɪɡnəl/",
       "example": "The guide raised her hand as a signal for us to stop.",
-      "exampleTranslation": "Hướng dẫn viên giơ tay lên ra hiệu cho chúng tôi dừng lại."
+      "exampleVi": "Hướng dẫn viên giơ tay lên ra hiệu cho chúng tôi dừng lại."
     },
     {
       "term": "silent",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈsaɪlənt/",
       "ipaUs": "/ˈsaɪlənt/",
       "example": "The room was silent after the announcement.",
-      "exampleTranslation": "Căn phòng im lặng sau thông báo."
+      "exampleVi": "Căn phòng im lặng sau thông báo."
     },
     {
       "term": "spoken",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈspəʊkən/",
       "ipaUs": "/ˈspoʊkən/",
       "example": "Her spoken English has improved a lot this year.",
-      "exampleTranslation": "Tiếng Anh nói của cô ấy đã cải thiện rất nhiều trong năm nay."
+      "exampleVi": "Tiếng Anh nói của cô ấy đã cải thiện rất nhiều trong năm nay."
     },
     {
       "term": "summarise",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈsʌməraɪz/",
       "ipaUs": "/ˈsʌməraɪz/",
       "example": "Can you summarise the article for me?",
-      "exampleTranslation": "Bạn có thể tóm tắt bài báo cho tôi được không?"
+      "exampleVi": "Bạn có thể tóm tắt bài báo cho tôi được không?"
     },
     {
       "term": "translate",
@@ -299,7 +299,7 @@
       "ipaUk": "/trænzˈleɪt/",
       "ipaUs": "/trænzˈleɪt/",
       "example": "She translates English novels into Vietnamese.",
-      "exampleTranslation": "Cô ấy dịch tiểu thuyết tiếng Anh sang tiếng Việt."
+      "exampleVi": "Cô ấy dịch tiểu thuyết tiếng Anh sang tiếng Việt."
     },
     {
       "term": "translation",
@@ -308,7 +308,7 @@
       "ipaUk": "/trænzˈleɪʃn/",
       "ipaUs": "/trænzˈleɪʃn/",
       "example": "Translation is a complex skill.",
-      "exampleTranslation": "Dịch thuật là một kỹ năng phức tạp."
+      "exampleVi": "Dịch thuật là một kỹ năng phức tạp."
     },
     {
       "term": "viewer",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈvjuːə(r)/",
       "ipaUs": "/ˈvjuːər/",
       "example": "The TV show has millions of viewers every week.",
-      "exampleTranslation": "Chương trình TV có hàng triệu người xem mỗi tuần."
+      "exampleVi": "Chương trình TV có hàng triệu người xem mỗi tuần."
     },
     {
       "term": "warn",
@@ -326,7 +326,7 @@
       "ipaUk": "/wɔːn/",
       "ipaUs": "/wɔːrn/",
       "example": "The teacher warned the students about the difficult exam.",
-      "exampleTranslation": "Giáo viên đã cảnh báo học sinh về bài kiểm tra khó."
+      "exampleVi": "Giáo viên đã cảnh báo học sinh về bài kiểm tra khó."
     },
     {
       "term": "warning",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈwɔːnɪŋ/",
       "ipaUs": "/ˈwɔːrnɪŋ/",
       "example": "There was a warning sign on the wet floor.",
-      "exampleTranslation": "Có một biển cảnh báo trên sàn ướt."
+      "exampleVi": "Có một biển cảnh báo trên sàn ướt."
     },
     {
       "term": "written",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈrɪtn/",
       "ipaUs": "/ˈrɪtn/",
       "example": "She gave me a written note.",
-      "exampleTranslation": "Cô ấy đưa cho tôi một tờ ghi chú viết tay."
+      "exampleVi": "Cô ấy đưa cho tôi một tờ ghi chú viết tay."
     },
     {
       "term": "public information",
@@ -353,7 +353,7 @@
       "ipaUk": "/ˈpʌblɪk ˌɪnfəˈmeɪʃn/",
       "ipaUs": "/ˈpʌblɪk ˌɪnfərˈmeɪʃn/",
       "example": "Clear public information helped residents prepare for the storm.",
-      "exampleTranslation": "Thông tin công khai rõ ràng đã giúp cư dân chuẩn bị cho cơn bão."
+      "exampleVi": "Thông tin công khai rõ ràng đã giúp cư dân chuẩn bị cho cơn bão."
     }
   ]
 }

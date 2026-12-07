@@ -11,7 +11,7 @@
       "ipaUk": "/rɪˈsɔːs/",
       "ipaUs": "/ˈriːsɔːrs/",
       "example": "The country has abundant natural resources like oil and gas.",
-      "exampleTranslation": "Đất nước này có nguồn tài nguyên thiên nhiên dồi dào như dầu mỏ và khí đốt."
+      "exampleVi": "Đất nước này có nguồn tài nguyên thiên nhiên dồi dào như dầu mỏ và khí đốt."
     },
     {
       "term": "chemical",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈkemɪkl/",
       "ipaUs": "/ˈkemɪkl/",
       "example": "The factory produces chemicals for cleaning products.",
-      "exampleTranslation": "Nhà máy sản xuất hoá chất cho các sản phẩm tẩy rửa."
+      "exampleVi": "Nhà máy sản xuất hoá chất cho các sản phẩm tẩy rửa."
     },
     {
       "term": "nuclear",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈnjuːkliə(r)/",
       "ipaUs": "/ˈnuːkliər/",
       "example": "Nuclear energy is a powerful source.",
-      "exampleTranslation": "Năng lượng hạt nhân là một nguồn mạnh mẽ."
+      "exampleVi": "Năng lượng hạt nhân là một nguồn mạnh mẽ."
     },
     {
       "term": "atmosphere",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈætməsfɪə(r)/",
       "ipaUs": "/ˈætməsfɪr/",
       "example": "The Earth's atmosphere is mostly nitrogen and oxygen.",
-      "exampleTranslation": "Bầu khí quyển của Trái Đất chủ yếu là nitơ và oxy."
+      "exampleVi": "Bầu khí quyển của Trái Đất chủ yếu là nitơ và oxy."
     },
     {
       "term": "bee",
@@ -47,7 +47,7 @@
       "ipaUk": "/biː/",
       "ipaUs": "/biː/",
       "example": "A bee is buzzing around the flowers.",
-      "exampleTranslation": "Một con ong đang vo ve quanh những bông hoa."
+      "exampleVi": "Một con ong đang vo ve quanh những bông hoa."
     },
     {
       "term": "branch",
@@ -56,7 +56,7 @@
       "ipaUk": "/brɑːntʃ/",
       "ipaUs": "/bræntʃ/",
       "example": "A bird sat on a branch.",
-      "exampleTranslation": "Một con chim đậu trên cành cây."
+      "exampleVi": "Một con chim đậu trên cành cây."
     },
     {
       "term": "coal",
@@ -65,7 +65,7 @@
       "ipaUk": "/kəʊl/",
       "ipaUs": "/koʊl/",
       "example": "They used coal to heat their home in winter.",
-      "exampleTranslation": "Họ dùng than đá để sưởi ấm nhà vào mùa đông."
+      "exampleVi": "Họ dùng than đá để sưởi ấm nhà vào mùa đông."
     },
     {
       "term": "countryside",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈkʌntrisaɪd/",
       "ipaUs": "/ˈkʌntrisaɪd/",
       "example": "We spent the weekend in the countryside.",
-      "exampleTranslation": "Chúng tôi đã dành cuối tuần ở nông thôn."
+      "exampleVi": "Chúng tôi đã dành cuối tuần ở nông thôn."
     },
     {
       "term": "dirt",
@@ -83,7 +83,7 @@
       "ipaUk": "/dɜːt/",
       "ipaUs": "/dɜːrt/",
       "example": "His shoes were covered in dirt.",
-      "exampleTranslation": "Giày của anh ấy dính đầy đất bẩn."
+      "exampleVi": "Giày của anh ấy dính đầy đất bẩn."
     },
     {
       "term": "earthquake",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈɜːθkweɪk/",
       "ipaUs": "/ˈɜːrθkweɪk/",
       "example": "The earthquake destroyed many buildings in the city.",
-      "exampleTranslation": "Trận động đất đã phá huỷ nhiều toà nhà trong thành phố."
+      "exampleVi": "Trận động đất đã phá huỷ nhiều toà nhà trong thành phố."
     },
     {
       "term": "environmental",
@@ -101,7 +101,7 @@
       "ipaUk": "/ɪnˌvaɪrənˈmentl/",
       "ipaUs": "/ɪnˌvaɪrənˈmentl/",
       "example": "Environmental protection is important for our future.",
-      "exampleTranslation": "Bảo vệ môi trường rất quan trọng cho tương lai của chúng ta."
+      "exampleVi": "Bảo vệ môi trường rất quan trọng cho tương lai của chúng ta."
     },
     {
       "term": "flood",
@@ -110,7 +110,7 @@
       "ipaUk": "/flʌd/",
       "ipaUs": "/flʌd/",
       "example": "The heavy rain caused a flood in the village.",
-      "exampleTranslation": "Mưa lớn gây ra lũ lụt trong làng."
+      "exampleVi": "Mưa lớn gây ra lũ lụt trong làng."
     },
     {
       "term": "freeze",
@@ -119,7 +119,7 @@
       "ipaUk": "/friːz/",
       "ipaUs": "/friːz/",
       "example": "Water freezes at zero degrees Celsius.",
-      "exampleTranslation": "Nước đóng băng ở 0 độ C."
+      "exampleVi": "Nước đóng băng ở 0 độ C."
     },
     {
       "term": "fuel",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈfjuːəl/",
       "ipaUs": "/ˈfjuːəl/",
       "example": "The car needs fuel to run.",
-      "exampleTranslation": "Xe cần nhiên liệu để chạy."
+      "exampleVi": "Xe cần nhiên liệu để chạy."
     },
     {
       "term": "fur",
@@ -137,7 +137,7 @@
       "ipaUk": "/fɜː(r)/",
       "ipaUs": "/fɜːr/",
       "example": "The cat has soft fur.",
-      "exampleTranslation": "Con mèo có bộ lông mềm mại."
+      "exampleVi": "Con mèo có bộ lông mềm mại."
     },
     {
       "term": "hunt",
@@ -146,7 +146,7 @@
       "ipaUk": "/hʌnt/",
       "ipaUs": "/hʌnt/",
       "example": "They hunt deer in the forest.",
-      "exampleTranslation": "Họ săn hươu trong rừng."
+      "exampleVi": "Họ săn hươu trong rừng."
     },
     {
       "term": "hurricane",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈhʌrɪkən/",
       "ipaUs": "/ˈhɜːrəkeɪn/",
       "example": "The hurricane caused severe damage to the coastal towns.",
-      "exampleTranslation": "Cơn bão đã gây thiệt hại nặng nề cho các thị trấn ven biển."
+      "exampleVi": "Cơn bão đã gây thiệt hại nặng nề cho các thị trấn ven biển."
     },
     {
       "term": "iron",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈaɪən/",
       "ipaUs": "/ˈaɪərn/",
       "example": "The gate is made of iron.",
-      "exampleTranslation": "Cánh cổng được làm bằng sắt."
+      "exampleVi": "Cánh cổng được làm bằng sắt."
     },
     {
       "term": "leaf",
@@ -173,7 +173,7 @@
       "ipaUk": "/liːf/",
       "ipaUs": "/liːf/",
       "example": "A green leaf fell from the tree.",
-      "exampleTranslation": "Một chiếc lá xanh rơi khỏi cây."
+      "exampleVi": "Một chiếc lá xanh rơi khỏi cây."
     },
     {
       "term": "mild",
@@ -182,7 +182,7 @@
       "ipaUk": "/maɪld/",
       "ipaUs": "/maɪld/",
       "example": "It was a mild winter this year.",
-      "exampleTranslation": "Năm nay mùa đông khá ôn hoà."
+      "exampleVi": "Năm nay mùa đông khá ôn hoà."
     },
     {
       "term": "mud",
@@ -191,7 +191,7 @@
       "ipaUk": "/mʌd/",
       "ipaUs": "/mʌd/",
       "example": "The children played in the mud after the rain.",
-      "exampleTranslation": "Bọn trẻ chơi trong bùn sau cơn mưa."
+      "exampleVi": "Bọn trẻ chơi trong bùn sau cơn mưa."
     },
     {
       "term": "net",
@@ -200,7 +200,7 @@
       "ipaUk": "/net/",
       "ipaUs": "/net/",
       "example": "The fisherman cast his net into the sea.",
-      "exampleTranslation": "Ngư dân quăng lưới xuống biển."
+      "exampleVi": "Ngư dân quăng lưới xuống biển."
     },
     {
       "term": "outdoor",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈaʊtdɔː(r)/",
       "ipaUs": "/ˈaʊtdɔːr/",
       "example": "They enjoyed an outdoor picnic in the park.",
-      "exampleTranslation": "Họ đã tận hưởng một buổi dã ngoại ngoài trời trong công viên."
+      "exampleVi": "Họ đã tận hưởng một buổi dã ngoại ngoài trời trong công viên."
     },
     {
       "term": "outdoors",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˌaʊtˈdɔːz/",
       "ipaUs": "/ˌaʊtˈdɔːrz/",
       "example": "The children love playing outdoors.",
-      "exampleTranslation": "Bọn trẻ thích chơi ở ngoài trời."
+      "exampleVi": "Bọn trẻ thích chơi ở ngoài trời."
     },
     {
       "term": "sand",
@@ -227,7 +227,7 @@
       "ipaUk": "/sænd/",
       "ipaUs": "/sænd/",
       "example": "The children played in the sand at the beach.",
-      "exampleTranslation": "Lũ trẻ chơi trên cát ở bãi biển."
+      "exampleVi": "Lũ trẻ chơi trên cát ở bãi biển."
     },
     {
       "term": "seed",
@@ -236,7 +236,7 @@
       "ipaUk": "/siːd/",
       "ipaUs": "/siːd/",
       "example": "Farmers sow seeds in the spring.",
-      "exampleTranslation": "Nông dân gieo hạt giống vào mùa xuân."
+      "exampleVi": "Nông dân gieo hạt giống vào mùa xuân."
     },
     {
       "term": "shell",
@@ -245,7 +245,7 @@
       "ipaUk": "/ʃel/",
       "ipaUs": "/ʃel/",
       "example": "She collected colourful shells on the beach.",
-      "exampleTranslation": "Cô ấy đã nhặt những vỏ sò đầy màu sắc trên bãi biển."
+      "exampleVi": "Cô ấy đã nhặt những vỏ sò đầy màu sắc trên bãi biển."
     },
     {
       "term": "soil",
@@ -254,7 +254,7 @@
       "ipaUk": "/sɔɪl/",
       "ipaUs": "/sɔɪl/",
       "example": "The soil in this garden is rich.",
-      "exampleTranslation": "Đất trong khu vườn này rất màu mỡ."
+      "exampleVi": "Đất trong khu vườn này rất màu mỡ."
     },
     {
       "term": "tail",
@@ -263,7 +263,7 @@
       "ipaUk": "/teɪl/",
       "ipaUs": "/teɪl/",
       "example": "The dog wagged its tail happily.",
-      "exampleTranslation": "Con chó vẫy đuôi vui mừng."
+      "exampleVi": "Con chó vẫy đuôi vui mừng."
     },
     {
       "term": "wing",
@@ -272,7 +272,7 @@
       "ipaUk": "/wɪŋ/",
       "ipaUs": "/wɪŋ/",
       "example": "The bird spread its wings and flew away.",
-      "exampleTranslation": "Con chim dang rộng đôi cánh và bay đi."
+      "exampleVi": "Con chim dang rộng đôi cánh và bay đi."
     }
   ]
 }

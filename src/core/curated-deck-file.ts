@@ -21,6 +21,35 @@ export type CuratedDeckFile = {
   words: LibraryWordInput[];
 };
 
+/**
+ * A Word as a deck file writes it: as LibraryWordInput, but with the
+ * Vietnamese of its example and Definition named `exampleVi` and
+ * `definitionVi`.
+ */
+export type DeckFileWord = Omit<LibraryWordInput, "exampleTranslation" | "definitionTranslation"> & {
+  exampleVi: string;
+  definitionVi?: string;
+};
+
+/** The name of each field of a Word in a deck file, where it differs. */
+const FILE_NAMES = { exampleTranslation: "exampleVi", definitionTranslation: "definitionVi" } as const;
+
+/** `word` with its fields renamed by `names`, keeping their order. */
+function renamed(word: object, names: Record<string, string>) {
+  return Object.fromEntries(Object.entries(word).map(([k, v]) => [names[k] ?? k, v]));
+}
+
+/** `word` as a deck file writes it. */
+export function deckFileWord(word: LibraryWordInput): DeckFileWord {
+  return renamed(word, FILE_NAMES) as DeckFileWord;
+}
+
+/** The Word a deck file writes as `word`. */
+export function wordFromDeckFile(word: DeckFileWord): LibraryWordInput {
+  const names = Object.fromEntries(Object.entries(FILE_NAMES).map(([k, v]) => [v, k]));
+  return renamed(word, names) as LibraryWordInput;
+}
+
 export type LibraryWordInput = {
   term: string;
   partOfSpeech: string;
@@ -73,9 +102,10 @@ const WORD_TEXT_FIELDS = [
   "ipaUk",
   "ipaUs",
   "example",
-  "exampleTranslation",
+  "exampleVi",
 ] as const;
-const WORD_FIELDS = ["partOfSpeech", ...WORD_TEXT_FIELDS, ...DEFINITION_FIELDS];
+const FILE_DEFINITION_FIELDS = ["definition", "definitionVi"] as const;
+const WORD_FIELDS = ["partOfSpeech", ...WORD_TEXT_FIELDS, ...FILE_DEFINITION_FIELDS];
 
 /** A term with single spaces between its words and none around them. */
 export function normalizeTerm(term: string) {
@@ -222,7 +252,7 @@ export function parseContentFiles(
           problem(`${at}.${field}`, "must be a non-empty string");
         }
       }
-      for (const field of DEFINITION_FIELDS) {
+      for (const field of FILE_DEFINITION_FIELDS) {
         const definition = word[field];
         if (definition === undefined) continue;
         if (typeof definition !== "string") {
@@ -247,6 +277,9 @@ export function parseContentFiles(
   if (problems.length > 0) throw new CuratedDeckValidationError(problems);
   return {
     courses: files.courses.map((f) => f.content as CourseFile),
-    decks: files.decks.map((f) => f.content as CuratedDeckFile),
+    decks: files.decks.map((f) => {
+      const deck = f.content as Omit<CuratedDeckFile, "words"> & { words: DeckFileWord[] };
+      return { ...deck, words: deck.words.map(wordFromDeckFile) };
+    }),
   };
 }

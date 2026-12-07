@@ -11,7 +11,7 @@
       "ipaUk": "/ˈkɒntekst/",
       "ipaUs": "/ˈkɑːntekst/",
       "example": "You need to understand the context of the story.",
-      "exampleTranslation": "Bạn cần hiểu bối cảnh của câu chuyện."
+      "exampleVi": "Bạn cần hiểu bối cảnh của câu chuyện."
     },
     {
       "term": "factor",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈfæktə(r)/",
       "ipaUs": "/ˈfæktər/",
       "example": "Price is an important factor when buying a car.",
-      "exampleTranslation": "Giá cả là một yếu tố quan trọng khi mua xe."
+      "exampleVi": "Giá cả là một yếu tố quan trọng khi mua xe."
     },
     {
       "term": "process",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈprəʊses/",
       "ipaUs": "/ˈprɑːses/",
       "example": "Learning a language is a slow process.",
-      "exampleTranslation": "Học một ngôn ngữ là một quá trình chậm."
+      "exampleVi": "Học một ngôn ngữ là một quá trình chậm."
     },
     {
       "term": "structure",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈstrʌktʃə(r)/",
       "ipaUs": "/ˈstrʌktʃər/",
       "example": "The structure of the bridge is very strong.",
-      "exampleTranslation": "Cấu trúc của cây cầu rất vững chắc."
+      "exampleVi": "Cấu trúc của cây cầu rất vững chắc."
     },
     {
       "term": "feature",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈfiːtʃə(r)/",
       "ipaUs": "/ˈfiːtʃər/",
       "example": "The phone has a new feature.",
-      "exampleTranslation": "Chiếc điện thoại có một đặc điểm mới."
+      "exampleVi": "Chiếc điện thoại có một đặc điểm mới."
     },
     {
       "term": "focus",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈfəʊkəs/",
       "ipaUs": "/ˈfoʊkəs/",
       "example": "The focus of the meeting was the new budget.",
-      "exampleTranslation": "Trọng tâm của cuộc họp là ngân sách mới."
+      "exampleVi": "Trọng tâm của cuộc họp là ngân sách mới."
     },
     {
       "term": "item",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈaɪtəm/",
       "ipaUs": "/ˈaɪtəm/",
       "example": "The first item on the list is milk.",
-      "exampleTranslation": "Món đầu tiên trong danh sách là sữa."
+      "exampleVi": "Món đầu tiên trong danh sách là sữa."
     },
     {
       "term": "ability",
@@ -74,7 +74,7 @@
       "ipaUk": "/əˈbɪləti/",
       "ipaUs": "/əˈbɪləti/",
       "example": "She has the ability to learn quickly.",
-      "exampleTranslation": "Cô ấy có khả năng học nhanh."
+      "exampleVi": "Cô ấy có khả năng học nhanh."
     },
     {
       "term": "alternative",
@@ -83,7 +83,7 @@
       "ipaUk": "/ɔːlˈtɜːnətɪv/",
       "ipaUs": "/ɔːlˈtɜːrnətɪv/",
       "example": "We have no alternative but to wait.",
-      "exampleTranslation": "Chúng tôi không có lựa chọn nào khác ngoài việc chờ đợi."
+      "exampleVi": "Chúng tôi không có lựa chọn nào khác ngoài việc chờ đợi."
     },
     {
       "term": "link",
@@ -92,7 +92,7 @@
       "ipaUk": "/lɪŋk/",
       "ipaUs": "/lɪŋk/",
       "example": "There is a strong link between diet and health.",
-      "exampleTranslation": "Có một mối liên kết mạnh mẽ giữa chế độ ăn uống và sức khoẻ."
+      "exampleVi": "Có một mối liên kết mạnh mẽ giữa chế độ ăn uống và sức khoẻ."
     },
     {
       "term": "able",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈeɪbl/",
       "ipaUs": "/ˈeɪbl/",
       "example": "He is able to speak three languages.",
-      "exampleTranslation": "Anh ấy có thể nói ba ngôn ngữ."
+      "exampleVi": "Anh ấy có thể nói ba ngôn ngữ."
     },
     {
       "term": "error",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈerə(r)/",
       "ipaUs": "/ˈerər/",
       "example": "I made an error in my calculation.",
-      "exampleTranslation": "Tôi đã mắc một lỗi trong phép tính của mình."
+      "exampleVi": "Tôi đã mắc một lỗi trong phép tính của mình."
     },
     {
       "term": "option",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈɒpʃn/",
       "ipaUs": "/ˈɑːpʃn/",
       "example": "You have the option to pay by card.",
-      "exampleTranslation": "Bạn có lựa chọn thanh toán bằng thẻ."
+      "exampleVi": "Bạn có lựa chọn thanh toán bằng thẻ."
     },
     {
       "term": "according to",
@@ -128,7 +128,7 @@
       "ipaUk": "/əˈkɔːdɪŋ tə/",
       "ipaUs": "/əˈkɔːrdɪŋ tə/",
       "example": "According to the weather report, it will rain tomorrow.",
-      "exampleTranslation": "Theo như bản tin thời tiết, ngày mai trời sẽ mưa."
+      "exampleVi": "Theo như bản tin thời tiết, ngày mai trời sẽ mưa."
     },
     {
       "term": "advantage",
@@ -137,7 +137,7 @@
       "ipaUk": "/ədˈvɑːntɪdʒ/",
       "ipaUs": "/ədˈvæntɪdʒ/",
       "example": "Being tall is an advantage in basketball.",
-      "exampleTranslation": "Cao là một lợi thế trong bóng rổ."
+      "exampleVi": "Cao là một lợi thế trong bóng rổ."
     },
     {
       "term": "anyway",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈeniweɪ/",
       "ipaUs": "/ˈeniweɪ/",
       "example": "It was raining, but we went anyway.",
-      "exampleTranslation": "Trời đang mưa, nhưng dù sao chúng tôi vẫn đi."
+      "exampleVi": "Trời đang mưa, nhưng dù sao chúng tôi vẫn đi."
     },
     {
       "term": "arrangement",
@@ -155,7 +155,7 @@
       "ipaUk": "/əˈreɪndʒmənt/",
       "ipaUs": "/əˈreɪndʒmənt/",
       "example": "We made arrangements for the wedding.",
-      "exampleTranslation": "Chúng tôi đã chuẩn bị mọi thứ cho đám cưới."
+      "exampleVi": "Chúng tôi đã chuẩn bị mọi thứ cho đám cưới."
     },
     {
       "term": "attention",
@@ -164,7 +164,7 @@
       "ipaUk": "/əˈtenʃn/",
       "ipaUs": "/əˈtenʃn/",
       "example": "Please pay attention to the teacher.",
-      "exampleTranslation": "Hãy chú ý đến giáo viên."
+      "exampleVi": "Hãy chú ý đến giáo viên."
     },
     {
       "term": "belong",
@@ -173,7 +173,7 @@
       "ipaUk": "/bɪˈlɒŋ/",
       "ipaUs": "/bɪˈlɔːŋ/",
       "example": "This book belongs on the shelf.",
-      "exampleTranslation": "Chỗ của cuốn sách này là ở trên kệ."
+      "exampleVi": "Chỗ của cuốn sách này là ở trên kệ."
     },
     {
       "term": "case",
@@ -182,7 +182,7 @@
       "ipaUk": "/keɪs/",
       "ipaUs": "/keɪs/",
       "example": "In this case, we should wait and see.",
-      "exampleTranslation": "Trong trường hợp này, chúng ta nên chờ xem."
+      "exampleVi": "Trong trường hợp này, chúng ta nên chờ xem."
     },
     {
       "term": "cause",
@@ -191,7 +191,7 @@
       "ipaUk": "/kɔːz/",
       "ipaUs": "/kɔːz/",
       "example": "The cause of the fire is unknown.",
-      "exampleTranslation": "Nguyên nhân của vụ cháy chưa được biết."
+      "exampleVi": "Nguyên nhân của vụ cháy chưa được biết."
     },
     {
       "term": "chance",
@@ -200,7 +200,7 @@
       "ipaUk": "/tʃɑːns/",
       "ipaUs": "/tʃæns/",
       "example": "I had the chance to travel abroad.",
-      "exampleTranslation": "Tôi đã có cơ hội đi du lịch nước ngoài."
+      "exampleVi": "Tôi đã có cơ hội đi du lịch nước ngoài."
     },
     {
       "term": "choice",
@@ -209,7 +209,7 @@
       "ipaUk": "/tʃɔɪs/",
       "ipaUs": "/tʃɔɪs/",
       "example": "You have a choice between tea and coffee.",
-      "exampleTranslation": "Bạn có một sự lựa chọn giữa trà và cà phê."
+      "exampleVi": "Bạn có một sự lựa chọn giữa trà và cà phê."
     },
     {
       "term": "condition",
@@ -218,7 +218,7 @@
       "ipaUk": "/kənˈdɪʃn/",
       "ipaUs": "/kənˈdɪʃn/",
       "example": "The car is in excellent condition.",
-      "exampleTranslation": "Chiếc xe đang trong tình trạng tuyệt vời."
+      "exampleVi": "Chiếc xe đang trong tình trạng tuyệt vời."
     },
     {
       "term": "connected",
@@ -227,7 +227,7 @@
       "ipaUk": "/kəˈnektɪd/",
       "ipaUs": "/kəˈnektɪd/",
       "example": "The two problems are closely connected.",
-      "exampleTranslation": "Hai vấn đề này có liên quan chặt chẽ với nhau."
+      "exampleVi": "Hai vấn đề này có liên quan chặt chẽ với nhau."
     },
     {
       "term": "control",
@@ -236,7 +236,7 @@
       "ipaUk": "/kənˈtrəʊl/",
       "ipaUs": "/kənˈtroʊl/",
       "example": "The government has control of the army.",
-      "exampleTranslation": "Chính phủ nắm quyền kiểm soát quân đội."
+      "exampleVi": "Chính phủ nắm quyền kiểm soát quân đội."
     },
     {
       "term": "danger",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈdeɪndʒə(r)/",
       "ipaUs": "/ˈdeɪndʒər/",
       "example": "There is danger in crossing the street.",
-      "exampleTranslation": "Có nguy hiểm khi băng qua đường."
+      "exampleVi": "Có nguy hiểm khi băng qua đường."
     },
     {
       "term": "decision",
@@ -254,7 +254,7 @@
       "ipaUk": "/dɪˈsɪʒn/",
       "ipaUs": "/dɪˈsɪʒn/",
       "example": "Making a decision can be difficult.",
-      "exampleTranslation": "Việc đưa ra quyết định có thể khó khăn."
+      "exampleVi": "Việc đưa ra quyết định có thể khó khăn."
     },
     {
       "term": "depend",
@@ -263,7 +263,7 @@
       "ipaUk": "/dɪˈpend/",
       "ipaUs": "/dɪˈpend/",
       "example": "Success depends on hard work.",
-      "exampleTranslation": "Thành công phụ thuộc vào sự chăm chỉ."
+      "exampleVi": "Thành công phụ thuộc vào sự chăm chỉ."
     },
     {
       "term": "dream",
@@ -272,7 +272,7 @@
       "ipaUk": "/driːm/",
       "ipaUs": "/driːm/",
       "example": "I had a strange dream last night.",
-      "exampleTranslation": "Tôi đã có một giấc mơ kỳ lạ đêm qua."
+      "exampleVi": "Tôi đã có một giấc mơ kỳ lạ đêm qua."
     },
     {
       "term": "effect",
@@ -281,7 +281,7 @@
       "ipaUk": "/ɪˈfekt/",
       "ipaUs": "/ɪˈfekt/",
       "example": "The medicine had a positive effect on his health.",
-      "exampleTranslation": "Thuốc có tác động tích cực đến sức khoẻ của anh ấy."
+      "exampleVi": "Thuốc có tác động tích cực đến sức khoẻ của anh ấy."
     },
     {
       "term": "equipment",
@@ -290,7 +290,7 @@
       "ipaUk": "/ɪˈkwɪpmənt/",
       "ipaUs": "/ɪˈkwɪpmənt/",
       "example": "The gym has a lot of new equipment.",
-      "exampleTranslation": "Phòng tập có rất nhiều thiết bị mới."
+      "exampleVi": "Phòng tập có rất nhiều thiết bị mới."
     },
     {
       "term": "exist",
@@ -299,7 +299,7 @@
       "ipaUk": "/ɪɡˈzɪst/",
       "ipaUs": "/ɪɡˈzɪst/",
       "example": "Do ghosts exist?",
-      "exampleTranslation": "Ma có tồn tại không?"
+      "exampleVi": "Ma có tồn tại không?"
     },
     {
       "term": "gap",
@@ -308,7 +308,7 @@
       "ipaUk": "/ɡæp/",
       "ipaUs": "/ɡæp/",
       "example": "There is a gap between the two buildings.",
-      "exampleTranslation": "Có một khoảng trống giữa hai toà nhà."
+      "exampleVi": "Có một khoảng trống giữa hai toà nhà."
     },
     {
       "term": "habit",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈhæbɪt/",
       "ipaUs": "/ˈhæbɪt/",
       "example": "She has a habit of reading before bed.",
-      "exampleTranslation": "Cô ấy có thói quen đọc sách trước khi ngủ."
+      "exampleVi": "Cô ấy có thói quen đọc sách trước khi ngủ."
     },
     {
       "term": "instead",
@@ -326,7 +326,7 @@
       "ipaUk": "/ɪnˈsted/",
       "ipaUs": "/ɪnˈsted/",
       "example": "I don't want coffee; I'll have tea instead.",
-      "exampleTranslation": "Tôi không muốn cà phê; thay vào đó tôi sẽ uống trà."
+      "exampleVi": "Tôi không muốn cà phê; thay vào đó tôi sẽ uống trà."
     },
     {
       "term": "likely",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈlaɪkli/",
       "ipaUs": "/ˈlaɪkli/",
       "example": "It is likely to rain later.",
-      "exampleTranslation": "Có khả năng trời sẽ mưa sau đó."
+      "exampleVi": "Có khả năng trời sẽ mưa sau đó."
     },
     {
       "term": "luck",
@@ -344,7 +344,7 @@
       "ipaUk": "/lʌk/",
       "ipaUs": "/lʌk/",
       "example": "It was pure luck that I found my keys.",
-      "exampleTranslation": "Tìm lại được chùm chìa khoá hoàn toàn là nhờ may mắn."
+      "exampleVi": "Tìm lại được chùm chìa khoá hoàn toàn là nhờ may mắn."
     },
     {
       "term": "mark",
@@ -353,7 +353,7 @@
       "ipaUk": "/mɑːk/",
       "ipaUs": "/mɑːrk/",
       "example": "She put a mark next to the correct answer.",
-      "exampleTranslation": "Cô ấy đánh dấu bên cạnh câu trả lời đúng."
+      "exampleVi": "Cô ấy đánh dấu bên cạnh câu trả lời đúng."
     },
     {
       "term": "material",
@@ -362,7 +362,7 @@
       "ipaUk": "/məˈtɪəriəl/",
       "ipaUs": "/məˈtɪriəl/",
       "example": "The bag is made of strong material.",
-      "exampleTranslation": "Chiếc túi được làm bằng chất liệu bền."
+      "exampleVi": "Chiếc túi được làm bằng chất liệu bền."
     },
     {
       "term": "matter",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈmætə(r)/",
       "ipaUs": "/ˈmætər/",
       "example": "What's the matter with you?",
-      "exampleTranslation": "Có chuyện gì với bạn vậy?"
+      "exampleVi": "Có chuyện gì với bạn vậy?"
     },
     {
       "term": "memory",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˈmeməri/",
       "ipaUs": "/ˈmeməri/",
       "example": "She has a good memory for names.",
-      "exampleTranslation": "Cô ấy có trí nhớ tốt về tên người."
+      "exampleVi": "Cô ấy có trí nhớ tốt về tên người."
     },
     {
       "term": "might",
@@ -389,7 +389,7 @@
       "ipaUk": "/maɪt/",
       "ipaUs": "/maɪt/",
       "example": "It might rain later.",
-      "exampleTranslation": "Trời có thể mưa sau đó."
+      "exampleVi": "Trời có thể mưa sau đó."
     },
     {
       "term": "mind",
@@ -398,7 +398,7 @@
       "ipaUk": "/maɪnd/",
       "ipaUs": "/maɪnd/",
       "example": "She has a sharp mind.",
-      "exampleTranslation": "Cô ấy có một tâm trí sắc bén."
+      "exampleVi": "Cô ấy có một tâm trí sắc bén."
     },
     {
       "term": "noise",
@@ -407,7 +407,7 @@
       "ipaUk": "/nɔɪz/",
       "ipaUs": "/nɔɪz/",
       "example": "The noise from the street kept me awake.",
-      "exampleTranslation": "Tiếng ồn từ đường phố khiến tôi thức giấc."
+      "exampleVi": "Tiếng ồn từ đường phố khiến tôi thức giấc."
     },
     {
       "term": "opportunity",
@@ -416,7 +416,7 @@
       "ipaUk": "/ˌɒpəˈtjuːnəti/",
       "ipaUs": "/ˌɑːpərˈtuːnəti/",
       "example": "This job is a great opportunity for me.",
-      "exampleTranslation": "Công việc này là một cơ hội lớn cho tôi."
+      "exampleVi": "Công việc này là một cơ hội lớn cho tôi."
     },
     {
       "term": "particular",
@@ -425,7 +425,7 @@
       "ipaUk": "/pəˈtɪkjələ(r)/",
       "ipaUs": "/pərˈtɪkjələr/",
       "example": "Is there a particular reason for your decision?",
-      "exampleTranslation": "Có lý do cụ thể nào cho quyết định của bạn không?"
+      "exampleVi": "Có lý do cụ thể nào cho quyết định của bạn không?"
     },
     {
       "term": "pattern",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈpætn/",
       "ipaUs": "/ˈpætərn/",
       "example": "The weather pattern is changing due to climate change.",
-      "exampleTranslation": "Mô hình thời tiết đang thay đổi do biến đổi khí hậu."
+      "exampleVi": "Mô hình thời tiết đang thay đổi do biến đổi khí hậu."
     },
     {
       "term": "perhaps",
@@ -443,7 +443,7 @@
       "ipaUk": "/pəˈhæps/",
       "ipaUs": "/pərˈhæps/",
       "example": "Perhaps we will go to the beach tomorrow.",
-      "exampleTranslation": "Có lẽ ngày mai chúng tôi sẽ đi biển."
+      "exampleVi": "Có lẽ ngày mai chúng tôi sẽ đi biển."
     },
     {
       "term": "possibility",
@@ -452,7 +452,7 @@
       "ipaUk": "/ˌpɒsəˈbɪləti/",
       "ipaUs": "/ˌpɑːsəˈbɪləti/",
       "example": "There is a possibility of rain this afternoon.",
-      "exampleTranslation": "Có khả năng trời sẽ mưa vào chiều nay."
+      "exampleVi": "Có khả năng trời sẽ mưa vào chiều nay."
     },
     {
       "term": "profile",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈprəʊfaɪl/",
       "ipaUs": "/ˈproʊfaɪl/",
       "example": "The newspaper published a profile of the new mayor.",
-      "exampleTranslation": "Tờ báo đã đăng một bài mô tả về thị trưởng mới."
+      "exampleVi": "Tờ báo đã đăng một bài mô tả về thị trưởng mới."
     },
     {
       "term": "progress",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈprəʊɡres/",
       "ipaUs": "/ˈprɑːɡres/",
       "example": "She is making good progress in her English class.",
-      "exampleTranslation": "Cô ấy đang tiến bộ tốt trong lớp tiếng Anh."
+      "exampleVi": "Cô ấy đang tiến bộ tốt trong lớp tiếng Anh."
     },
     {
       "term": "purpose",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈpɜːpəs/",
       "ipaUs": "/ˈpɜːrpəs/",
       "example": "The purpose of this meeting is to discuss the new project.",
-      "exampleTranslation": "Mục đích của cuộc họp này là thảo luận về dự án mới."
+      "exampleVi": "Mục đích của cuộc họp này là thảo luận về dự án mới."
     },
     {
       "term": "record",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˈrekɔːd/",
       "ipaUs": "/ˈrekərd/",
       "example": "I keep a record of all my expenses.",
-      "exampleTranslation": "Tôi giữ một bản ghi tất cả các khoản chi tiêu của mình."
+      "exampleVi": "Tôi giữ một bản ghi tất cả các khoản chi tiêu của mình."
     },
     {
       "term": "secondly",
@@ -497,7 +497,7 @@
       "ipaUk": "/ˈsekəndli/",
       "ipaUs": "/ˈsekəndli/",
       "example": "Firstly, we need to plan; secondly, we need to act.",
-      "exampleTranslation": "Thứ nhất, chúng ta cần lập kế hoạch; thứ hai là, chúng ta cần hành động."
+      "exampleVi": "Thứ nhất, chúng ta cần lập kế hoạch; thứ hai là, chúng ta cần hành động."
     },
     {
       "term": "seem",
@@ -506,7 +506,7 @@
       "ipaUk": "/siːm/",
       "ipaUs": "/siːm/",
       "example": "She seems happy today.",
-      "exampleTranslation": "Hôm nay cô ấy dường như vui vẻ."
+      "exampleVi": "Hôm nay cô ấy dường như vui vẻ."
     },
     {
       "term": "shall",
@@ -515,7 +515,7 @@
       "ipaUk": "/ʃæl/",
       "ipaUs": "/ʃæl/",
       "example": "I shall call you tomorrow.",
-      "exampleTranslation": "Tôi sẽ gọi cho bạn vào ngày mai."
+      "exampleVi": "Tôi sẽ gọi cho bạn vào ngày mai."
     },
     {
       "term": "sign",
@@ -524,7 +524,7 @@
       "ipaUk": "/saɪn/",
       "ipaUs": "/saɪn/",
       "example": "Dark clouds are a sign of rain.",
-      "exampleTranslation": "Mây đen là dấu hiệu của mưa."
+      "exampleVi": "Mây đen là dấu hiệu của mưa."
     },
     {
       "term": "solution",
@@ -533,7 +533,7 @@
       "ipaUk": "/səˈluːʃn/",
       "ipaUs": "/səˈluːʃn/",
       "example": "We need to find a solution to this problem.",
-      "exampleTranslation": "Chúng ta cần tìm giải pháp cho vấn đề này."
+      "exampleVi": "Chúng ta cần tìm giải pháp cho vấn đề này."
     },
     {
       "term": "sort",
@@ -542,7 +542,7 @@
       "ipaUk": "/sɔːt/",
       "ipaUs": "/sɔːrt/",
       "example": "What sort of music do you like?",
-      "exampleTranslation": "Bạn thích loại nhạc nào?"
+      "exampleVi": "Bạn thích loại nhạc nào?"
     },
     {
       "term": "suppose",
@@ -551,7 +551,7 @@
       "ipaUk": "/səˈpəʊz/",
       "ipaUs": "/səˈpoʊz/",
       "example": "I suppose you are right.",
-      "exampleTranslation": "Tôi cho rằng bạn đúng."
+      "exampleVi": "Tôi cho rằng bạn đúng."
     },
     {
       "term": "thinking",
@@ -560,7 +560,7 @@
       "ipaUk": "/ˈθɪŋkɪŋ/",
       "ipaUs": "/ˈθɪŋkɪŋ/",
       "example": "His thinking is very clear.",
-      "exampleTranslation": "Sự suy nghĩ của anh ấy rất rõ ràng."
+      "exampleVi": "Sự suy nghĩ của anh ấy rất rõ ràng."
     },
     {
       "term": "thought",
@@ -569,7 +569,7 @@
       "ipaUk": "/θɔːt/",
       "ipaUs": "/θɔːt/",
       "example": "I had a strange thought last night.",
-      "exampleTranslation": "Tôi đã có một ý nghĩ kỳ lạ tối qua."
+      "exampleVi": "Tôi đã có một ý nghĩ kỳ lạ tối qua."
     },
     {
       "term": "tip",
@@ -578,7 +578,7 @@
       "ipaUk": "/tɪp/",
       "ipaUs": "/tɪp/",
       "example": "He gave me a useful tip on how to save money.",
-      "exampleTranslation": "Anh ấy cho tôi một lời khuyên hữu ích về cách tiết kiệm tiền."
+      "exampleVi": "Anh ấy cho tôi một lời khuyên hữu ích về cách tiết kiệm tiền."
     },
     {
       "term": "trouble",
@@ -587,7 +587,7 @@
       "ipaUk": "/ˈtrʌbl/",
       "ipaUs": "/ˈtrʌbl/",
       "example": "I'm having trouble with my car.",
-      "exampleTranslation": "Tôi đang gặp rắc rối với chiếc xe của mình."
+      "exampleVi": "Tôi đang gặp rắc rối với chiếc xe của mình."
     },
     {
       "term": "understanding",
@@ -596,7 +596,7 @@
       "ipaUk": "/ˌʌndəˈstændɪŋ/",
       "ipaUs": "/ˌʌndərˈstændɪŋ/",
       "example": "She has a good understanding of the problem.",
-      "exampleTranslation": "Cô ấy có sự hiểu biết tốt về vấn đề."
+      "exampleVi": "Cô ấy có sự hiểu biết tốt về vấn đề."
     },
     {
       "term": "unit",
@@ -605,7 +605,7 @@
       "ipaUk": "/ˈjuːnɪt/",
       "ipaUs": "/ˈjuːnɪt/",
       "example": "A metre is a unit of length.",
-      "exampleTranslation": "Mét là một đơn vị đo chiều dài."
+      "exampleVi": "Mét là một đơn vị đo chiều dài."
     },
     {
       "term": "variety",
@@ -614,7 +614,7 @@
       "ipaUk": "/vəˈraɪəti/",
       "ipaUs": "/vəˈraɪəti/",
       "example": "We need more variety in our diet.",
-      "exampleTranslation": "Chúng ta cần thêm sự đa dạng trong chế độ ăn uống."
+      "exampleVi": "Chúng ta cần thêm sự đa dạng trong chế độ ăn uống."
     }
   ]
 }

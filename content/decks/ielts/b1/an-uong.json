@@ -11,7 +11,7 @@
       "ipaUk": "/ˈælkəhɒl/",
       "ipaUs": "/ˈælkəhɔːl/",
       "example": "This drink contains alcohol.",
-      "exampleTranslation": "Đồ uống này có chứa rượu."
+      "exampleVi": "Đồ uống này có chứa rượu."
     },
     {
       "term": "alcoholic",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˌælkəˈhɒlɪk/",
       "ipaUs": "/ˌælkəˈhɑːlɪk/",
       "example": "This drink is non-alcoholic.",
-      "exampleTranslation": "Đồ uống này không có cồn."
+      "exampleVi": "Đồ uống này không có cồn."
     },
     {
       "term": "bake",
@@ -29,7 +29,7 @@
       "ipaUk": "/beɪk/",
       "ipaUs": "/beɪk/",
       "example": "I will bake a cake for your birthday.",
-      "exampleTranslation": "Tôi sẽ nướng một cái bánh cho sinh nhật của bạn."
+      "exampleVi": "Tôi sẽ nướng một cái bánh cho sinh nhật của bạn."
     },
     {
       "term": "bite",
@@ -38,7 +38,7 @@
       "ipaUk": "/baɪt/",
       "ipaUs": "/baɪt/",
       "example": "The dog bit the postman's leg.",
-      "exampleTranslation": "Con chó cắn vào chân người đưa thư."
+      "exampleVi": "Con chó cắn vào chân người đưa thư."
     },
     {
       "term": "flour",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈflaʊə(r)/",
       "ipaUs": "/ˈflaʊər/",
       "example": "She bought some flour to bake a cake.",
-      "exampleTranslation": "Cô ấy đã mua một ít bột mì để nướng bánh."
+      "exampleVi": "Cô ấy đã mua một ít bột mì để nướng bánh."
     },
     {
       "term": "frozen",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈfrəʊzn/",
       "ipaUs": "/ˈfroʊzn/",
       "example": "I bought some frozen vegetables.",
-      "exampleTranslation": "Tôi mua một ít rau củ đông lạnh."
+      "exampleVi": "Tôi mua một ít rau củ đông lạnh."
     },
     {
       "term": "fry",
@@ -65,7 +65,7 @@
       "ipaUk": "/fraɪ/",
       "ipaUs": "/fraɪ/",
       "example": "I will fry some eggs for breakfast.",
-      "exampleTranslation": "Tôi sẽ rán vài quả trứng cho bữa sáng."
+      "exampleVi": "Tôi sẽ rán vài quả trứng cho bữa sáng."
     },
     {
       "term": "grain",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɡreɪn/",
       "ipaUs": "/ɡreɪn/",
       "example": "Farmers store grain in large silos.",
-      "exampleTranslation": "Nông dân trữ ngũ cốc trong các silo lớn."
+      "exampleVi": "Nông dân trữ ngũ cốc trong các silo lớn."
     },
     {
       "term": "ingredient",
@@ -83,7 +83,7 @@
       "ipaUk": "/ɪnˈɡriːdiənt/",
       "ipaUs": "/ɪnˈɡriːdiənt/",
       "example": "Flour is a basic ingredient in bread.",
-      "exampleTranslation": "Bột mì là một thành phần cơ bản trong bánh mì."
+      "exampleVi": "Bột mì là một thành phần cơ bản trong bánh mì."
     },
     {
       "term": "mix",
@@ -92,7 +92,7 @@
       "ipaUk": "/mɪks/",
       "ipaUs": "/mɪks/",
       "example": "Mix the flour and water together.",
-      "exampleTranslation": "Trộn bột mì và nước với nhau."
+      "exampleVi": "Trộn bột mì và nước với nhau."
     },
     {
       "term": "pan",
@@ -101,7 +101,7 @@
       "ipaUk": "/pæn/",
       "ipaUs": "/pæn/",
       "example": "I cook eggs in a pan.",
-      "exampleTranslation": "Tôi nấu trứng trong một cái chảo."
+      "exampleVi": "Tôi nấu trứng trong một cái chảo."
     },
     {
       "term": "pot",
@@ -110,7 +110,7 @@
       "ipaUk": "/pɒt/",
       "ipaUs": "/pɑːt/",
       "example": "She put the pot on the stove to boil water.",
-      "exampleTranslation": "Cô ấy đặt cái nồi lên bếp để đun nước."
+      "exampleVi": "Cô ấy đặt cái nồi lên bếp để đun nước."
     },
     {
       "term": "pour",
@@ -119,7 +119,7 @@
       "ipaUk": "/pɔː(r)/",
       "ipaUs": "/pɔːr/",
       "example": "She poured milk into the glass.",
-      "exampleTranslation": "Cô ấy rót sữa vào ly."
+      "exampleVi": "Cô ấy rót sữa vào ly."
     },
     {
       "term": "powder",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈpaʊdə(r)/",
       "ipaUs": "/ˈpaʊdər/",
       "example": "She added powder to the mixture.",
-      "exampleTranslation": "Cô ấy thêm bột vào hỗn hợp."
+      "exampleVi": "Cô ấy thêm bột vào hỗn hợp."
     },
     {
       "term": "slice",
@@ -137,7 +137,7 @@
       "ipaUk": "/slaɪs/",
       "ipaUs": "/slaɪs/",
       "example": "Can I have a slice of bread?",
-      "exampleTranslation": "Cho tôi xin một lát bánh mì được không?"
+      "exampleVi": "Cho tôi xin một lát bánh mì được không?"
     },
     {
       "term": "spicy",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈspaɪsi/",
       "ipaUs": "/ˈspaɪsi/",
       "example": "I love spicy food, especially Thai curry.",
-      "exampleTranslation": "Tôi thích đồ ăn cay, đặc biệt là cà ri Thái."
+      "exampleVi": "Tôi thích đồ ăn cay, đặc biệt là cà ri Thái."
     },
     {
       "term": "tin",
@@ -155,7 +155,7 @@
       "ipaUk": "/tɪn/",
       "ipaUs": "/tɪn/",
       "example": "She opened a tin of beans.",
-      "exampleTranslation": "Cô ấy mở một hộp đậu."
+      "exampleVi": "Cô ấy mở một hộp đậu."
     },
     {
       "term": "fair food prices",
@@ -164,7 +164,7 @@
       "ipaUk": "/feə(r) fuːd ˈpraɪsɪz/",
       "ipaUs": "/fer fuːd ˈpraɪsəz/",
       "example": "Cooperatives help farmers negotiate fair food prices.",
-      "exampleTranslation": "Các hợp tác xã giúp nông dân thương lượng để có giá thực phẩm hợp lý."
+      "exampleVi": "Các hợp tác xã giúp nông dân thương lượng để có giá thực phẩm hợp lý."
     },
     {
       "term": "food safety",
@@ -173,7 +173,7 @@
       "ipaUk": "/fuːd ˈseɪfti/",
       "ipaUs": "/fuːd ˈseɪfti/",
       "example": "Random inspections tightened food safety at street stalls.",
-      "exampleTranslation": "Các cuộc kiểm tra đột xuất đã siết chặt an toàn thực phẩm tại các quầy hàng rong."
+      "exampleVi": "Các cuộc kiểm tra đột xuất đã siết chặt an toàn thực phẩm tại các quầy hàng rong."
     },
     {
       "term": "grab a bite",
@@ -182,7 +182,7 @@
       "ipaUk": "/ɡræb ə baɪt/",
       "ipaUs": "/ɡræb ə baɪt/",
       "example": "We grabbed a bite before the lecture.",
-      "exampleTranslation": "Chúng tôi ăn nhanh một chút trước buổi giảng."
+      "exampleVi": "Chúng tôi ăn nhanh một chút trước buổi giảng."
     }
   ]
 }

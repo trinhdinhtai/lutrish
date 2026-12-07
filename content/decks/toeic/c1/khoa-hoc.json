@@ -11,7 +11,7 @@
       "ipaUk": "/ˈfɔːmjələ/",
       "ipaUs": "/ˈfɔːrmjələ/",
       "example": "The formula for the area of a circle is πr².",
-      "exampleTranslation": "Công thức tính diện tích hình tròn là πr²."
+      "exampleVi": "Công thức tính diện tích hình tròn là πr²."
     },
     {
       "term": "compute",
@@ -20,7 +20,7 @@
       "ipaUk": "/kəmˈpjuːt/",
       "ipaUs": "/kəmˈpjuːt/",
       "example": "The program can compute complex equations quickly.",
-      "exampleTranslation": "Chương trình có thể tính toán các phương trình phức tạp một cách nhanh chóng."
+      "exampleVi": "Chương trình có thể tính toán các phương trình phức tạp một cách nhanh chóng."
     },
     {
       "term": "parameter",
@@ -29,7 +29,7 @@
       "ipaUk": "/pəˈræmɪtə(r)/",
       "ipaUs": "/pəˈræmɪtər/",
       "example": "We need to set the parameters for the experiment.",
-      "exampleTranslation": "Chúng ta cần thiết lập các tham số cho thí nghiệm."
+      "exampleVi": "Chúng ta cần thiết lập các tham số cho thí nghiệm."
     },
     {
       "term": "empirical",
@@ -38,7 +38,7 @@
       "ipaUk": "/ɪmˈpɪrɪkl/",
       "ipaUs": "/ɪmˈpɪrɪkl/",
       "example": "We need empirical evidence to support the claim.",
-      "exampleTranslation": "Chúng ta cần bằng chứng thực nghiệm để hỗ trợ cho tuyên bố."
+      "exampleVi": "Chúng ta cần bằng chứng thực nghiệm để hỗ trợ cho tuyên bố."
     },
     {
       "term": "simulate",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈsɪmjuleɪt/",
       "ipaUs": "/ˈsɪmjuleɪt/",
       "example": "The software can simulate real-world conditions.",
-      "exampleTranslation": "Phần mềm có thể mô phỏng các điều kiện thực tế."
+      "exampleVi": "Phần mềm có thể mô phỏng các điều kiện thực tế."
     },
     {
       "term": "activation",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˌæktɪˈveɪʃn/",
       "ipaUs": "/ˌæktɪˈveɪʃn/",
       "example": "The activation of the alarm system alerted the guards.",
-      "exampleTranslation": "Sự kích hoạt hệ thống báo động đã cảnh báo các nhân viên bảo vệ."
+      "exampleVi": "Sự kích hoạt hệ thống báo động đã cảnh báo các nhân viên bảo vệ."
     },
     {
       "term": "apparatus",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˌæpəˈreɪtəs/",
       "ipaUs": "/ˌæpəˈrætəs/",
       "example": "The laboratory is equipped with modern apparatus.",
-      "exampleTranslation": "Phòng thí nghiệm được trang bị thiết bị hiện đại."
+      "exampleVi": "Phòng thí nghiệm được trang bị thiết bị hiện đại."
     },
     {
       "term": "backup",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈbækʌp/",
       "ipaUs": "/ˈbækʌp/",
       "example": "We always keep a backup of important files on an external drive.",
-      "exampleTranslation": "Chúng tôi luôn giữ một bản dự phòng các tệp quan trọng trên ổ đĩa ngoài."
+      "exampleVi": "Chúng tôi luôn giữ một bản dự phòng các tệp quan trọng trên ổ đĩa ngoài."
     },
     {
       "term": "breakthrough",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈbreɪkθruː/",
       "ipaUs": "/ˈbreɪkθruː/",
       "example": "The scientists made a breakthrough in cancer research.",
-      "exampleTranslation": "Các nhà khoa học đã đạt được bước đột phá trong nghiên cứu ung thư."
+      "exampleVi": "Các nhà khoa học đã đạt được bước đột phá trong nghiên cứu ung thư."
     },
     {
       "term": "broadband",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈbrɔːdbænd/",
       "ipaUs": "/ˈbrɔːdbænd/",
       "example": "We need broadband to stream videos smoothly.",
-      "exampleTranslation": "Chúng tôi cần băng thông rộng để phát video mượt mà."
+      "exampleVi": "Chúng tôi cần băng thông rộng để phát video mượt mà."
     },
     {
       "term": "browser",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈbraʊzə(r)/",
       "ipaUs": "/ˈbraʊzər/",
       "example": "I use a browser to surf the internet.",
-      "exampleTranslation": "Tôi sử dụng trình duyệt để lướt internet."
+      "exampleVi": "Tôi sử dụng trình duyệt để lướt internet."
     },
     {
       "term": "classification",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˌklæsɪfɪˈkeɪʃn/",
       "ipaUs": "/ˌklæsɪfɪˈkeɪʃn/",
       "example": "The classification of animals is based on their characteristics.",
-      "exampleTranslation": "Việc phân loại động vật dựa trên đặc điểm của chúng."
+      "exampleVi": "Việc phân loại động vật dựa trên đặc điểm của chúng."
     },
     {
       "term": "cognitive",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈkɒɡnətɪv/",
       "ipaUs": "/ˈkɑːɡnətɪv/",
       "example": "Cognitive skills are important for problem-solving.",
-      "exampleTranslation": "Kỹ năng nhận thức rất quan trọng để giải quyết vấn đề."
+      "exampleVi": "Kỹ năng nhận thức rất quan trọng để giải quyết vấn đề."
     },
     {
       "term": "configuration",
@@ -128,7 +128,7 @@
       "ipaUk": "/kənˌfɪɡəˈreɪʃn/",
       "ipaUs": "/kənˌfɪɡjəˈreɪʃn/",
       "example": "The configuration of the new computer is impressive.",
-      "exampleTranslation": "Cấu hình của máy tính mới thật ấn tượng."
+      "exampleVi": "Cấu hình của máy tính mới thật ấn tượng."
     },
     {
       "term": "correlate",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈkɒrəleɪt/",
       "ipaUs": "/ˈkɔːrəleɪt/",
       "example": "Poor housing correlates with poor health.",
-      "exampleTranslation": "Nhà ở tồi tàn có tương quan với sức khoẻ kém."
+      "exampleVi": "Nhà ở tồi tàn có tương quan với sức khoẻ kém."
     },
     {
       "term": "correlation",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˌkɒrəˈleɪʃn/",
       "ipaUs": "/ˌkɔːrəˈleɪʃn/",
       "example": "There is a strong correlation between smoking and lung cancer.",
-      "exampleTranslation": "Có một mối tương quan mạnh mẽ giữa hút thuốc và ung thư phổi."
+      "exampleVi": "Có một mối tương quan mạnh mẽ giữa hút thuốc và ung thư phổi."
     },
     {
       "term": "crystal",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈkrɪstl/",
       "ipaUs": "/ˈkrɪstl/",
       "example": "Salt forms small crystals when the water evaporates.",
-      "exampleTranslation": "Muối tạo thành những tinh thể nhỏ khi nước bay hơi."
+      "exampleVi": "Muối tạo thành những tinh thể nhỏ khi nước bay hơi."
     },
     {
       "term": "default",
@@ -164,7 +164,7 @@
       "ipaUk": "/dɪˈfɔːlt/",
       "ipaUs": "/dɪˈfɔːlt/",
       "example": "The default setting is to save files automatically.",
-      "exampleTranslation": "Cài đặt mặc định là tự động lưu tệp."
+      "exampleVi": "Cài đặt mặc định là tự động lưu tệp."
     },
     {
       "term": "desktop",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈdesktɒp/",
       "ipaUs": "/ˈdesktɑːp/",
       "example": "She saved the file to her desktop.",
-      "exampleTranslation": "Cô ấy lưu tệp vào màn hình máy tính."
+      "exampleVi": "Cô ấy lưu tệp vào màn hình máy tính."
     },
     {
       "term": "detection",
@@ -182,7 +182,7 @@
       "ipaUk": "/dɪˈtekʃn/",
       "ipaUs": "/dɪˈtekʃn/",
       "example": "Early detection of the disease improves survival rates.",
-      "exampleTranslation": "Phát hiện sớm căn bệnh giúp cải thiện tỷ lệ sống sót."
+      "exampleVi": "Phát hiện sớm căn bệnh giúp cải thiện tỷ lệ sống sót."
     },
     {
       "term": "devise",
@@ -191,7 +191,7 @@
       "ipaUk": "/dɪˈvaɪz/",
       "ipaUs": "/dɪˈvaɪz/",
       "example": "She devised a clever plan to solve the problem.",
-      "exampleTranslation": "Cô ấy đã nghĩ ra một kế hoạch thông minh để giải quyết vấn đề."
+      "exampleVi": "Cô ấy đã nghĩ ra một kế hoạch thông minh để giải quyết vấn đề."
     },
     {
       "term": "dissolve",
@@ -200,7 +200,7 @@
       "ipaUk": "/dɪˈzɒlv/",
       "ipaUs": "/dɪˈzɑːlv/",
       "example": "Sugar dissolves in water.",
-      "exampleTranslation": "Đường hoà tan trong nước."
+      "exampleVi": "Đường hoà tan trong nước."
     },
     {
       "term": "embed",
@@ -209,7 +209,7 @@
       "ipaUk": "/ɪmˈbed/",
       "ipaUs": "/ɪmˈbed/",
       "example": "The fossil was embedded in the rock.",
-      "exampleTranslation": "Hoá thạch được gắn trong đá."
+      "exampleVi": "Hoá thạch được gắn trong đá."
     },
     {
       "term": "equation",
@@ -218,7 +218,7 @@
       "ipaUk": "/ɪˈkweɪʒn/",
       "ipaUs": "/ɪˈkweɪʒn/",
       "example": "The equation 2x + 3 = 7 is easy to solve.",
-      "exampleTranslation": "Phương trình 2x + 3 = 7 thì dễ giải."
+      "exampleVi": "Phương trình 2x + 3 = 7 thì dễ giải."
     },
     {
       "term": "evolutionary",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˌiːvəˈluːʃənri/",
       "ipaUs": "/ˌevəˈluːʃəneri/",
       "example": "Evolutionary biology helps us understand the diversity of life.",
-      "exampleTranslation": "Sinh học tiến hoá giúp chúng ta hiểu về sự đa dạng của sự sống."
+      "exampleVi": "Sinh học tiến hoá giúp chúng ta hiểu về sự đa dạng của sự sống."
     },
     {
       "term": "experimental",
@@ -236,7 +236,7 @@
       "ipaUk": "/ɪkˌsperɪˈmentl/",
       "ipaUs": "/ɪkˌsperɪˈmentl/",
       "example": "The band's new album is very experimental.",
-      "exampleTranslation": "Album mới của ban nhạc mang tính thử nghiệm cao."
+      "exampleVi": "Album mới của ban nhạc mang tính thử nghiệm cao."
     },
     {
       "term": "explosive",
@@ -245,7 +245,7 @@
       "ipaUk": "/ɪkˈspləʊsɪv/",
       "ipaUs": "/ɪkˈsploʊsɪv/",
       "example": "The bomb contained a large amount of explosive.",
-      "exampleTranslation": "Quả bom chứa một lượng lớn chất nổ."
+      "exampleVi": "Quả bom chứa một lượng lớn chất nổ."
     },
     {
       "term": "filter",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈfɪltə(r)/",
       "ipaUs": "/ˈfɪltər/",
       "example": "You need to change the water filter every month.",
-      "exampleTranslation": "Bạn cần thay bộ lọc nước mỗi tháng."
+      "exampleVi": "Bạn cần thay bộ lọc nước mỗi tháng."
     },
     {
       "term": "fluid",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈfluːɪd/",
       "ipaUs": "/ˈfluːɪd/",
       "example": "Water is a clear fluid.",
-      "exampleTranslation": "Nước là một chất lỏng trong suốt."
+      "exampleVi": "Nước là một chất lỏng trong suốt."
     },
     {
       "term": "gravity",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈɡrævəti/",
       "ipaUs": "/ˈɡrævəti/",
       "example": "Gravity keeps us on the ground.",
-      "exampleTranslation": "Trọng lực giữ chúng ta trên mặt đất."
+      "exampleVi": "Trọng lực giữ chúng ta trên mặt đất."
     },
     {
       "term": "hardware",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈhɑːdweə(r)/",
       "ipaUs": "/ˈhɑːrdwer/",
       "example": "We need to upgrade our computer hardware.",
-      "exampleTranslation": "Chúng ta cần nâng cấp phần cứng máy tính."
+      "exampleVi": "Chúng ta cần nâng cấp phần cứng máy tính."
     },
     {
       "term": "hydrogen",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈhaɪdrədʒən/",
       "ipaUs": "/ˈhaɪdrədʒən/",
       "example": "Hydrogen is the most abundant element in the universe.",
-      "exampleTranslation": "Hydro là nguyên tố phổ biến nhất trong vũ trụ."
+      "exampleVi": "Hydro là nguyên tố phổ biến nhất trong vũ trụ."
     },
     {
       "term": "interactive",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˌɪntərˈæktɪv/",
       "ipaUs": "/ˌɪntərˈæktɪv/",
       "example": "The museum has many interactive exhibits for children.",
-      "exampleTranslation": "Bảo tàng có nhiều triển lãm tương tác cho trẻ em."
+      "exampleVi": "Bảo tàng có nhiều triển lãm tương tác cho trẻ em."
     },
     {
       "term": "interface",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈɪntəfeɪs/",
       "ipaUs": "/ˈɪntərfeɪs/",
       "example": "The user interface of the app is easy to use.",
-      "exampleTranslation": "Giao diện người dùng của ứng dụng rất dễ sử dụng."
+      "exampleVi": "Giao diện người dùng của ứng dụng rất dễ sử dụng."
     },
     {
       "term": "laser",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈleɪzə(r)/",
       "ipaUs": "/ˈleɪzər/",
       "example": "The surgeon used a laser to perform the operation.",
-      "exampleTranslation": "Bác sĩ phẫu thuật đã sử dụng tia la-de để thực hiện ca mổ."
+      "exampleVi": "Bác sĩ phẫu thuật đã sử dụng tia la-de để thực hiện ca mổ."
     },
     {
       "term": "machinery",
@@ -326,7 +326,7 @@
       "ipaUk": "/məˈʃiːnəri/",
       "ipaUs": "/məˈʃiːnəri/",
       "example": "The factory invested in new machinery to increase production.",
-      "exampleTranslation": "Nhà máy đã đầu tư vào máy móc mới để tăng sản lượng."
+      "exampleVi": "Nhà máy đã đầu tư vào máy móc mới để tăng sản lượng."
     },
     {
       "term": "magnetic",
@@ -335,7 +335,7 @@
       "ipaUk": "/mæɡˈnetɪk/",
       "ipaUs": "/mæɡˈnetɪk/",
       "example": "The magnetic field of the Earth protects us from solar wind.",
-      "exampleTranslation": "Từ trường của Trái Đất bảo vệ chúng ta khỏi gió mặt trời."
+      "exampleVi": "Từ trường của Trái Đất bảo vệ chúng ta khỏi gió mặt trời."
     },
     {
       "term": "methodology",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˌmeθəˈdɒlədʒi/",
       "ipaUs": "/ˌmeθəˈdɑːlədʒi/",
       "example": "The researcher explained the methodology used in the study.",
-      "exampleTranslation": "Nhà nghiên cứu đã giải thích phương pháp luận được sử dụng trong nghiên cứu."
+      "exampleVi": "Nhà nghiên cứu đã giải thích phương pháp luận được sử dụng trong nghiên cứu."
     },
     {
       "term": "momentum",
@@ -353,7 +353,7 @@
       "ipaUk": "/məˈmentəm/",
       "ipaUs": "/moʊˈmentəm/",
       "example": "The campaign is gaining momentum.",
-      "exampleTranslation": "Chiến dịch đang có đà phát triển."
+      "exampleVi": "Chiến dịch đang có đà phát triển."
     },
     {
       "term": "patent",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈpætnt/",
       "ipaUs": "/ˈpætnt/",
       "example": "He filed a patent for his invention.",
-      "exampleTranslation": "Anh ấy đã nộp đơn xin cấp bằng sáng chế cho phát minh của mình."
+      "exampleVi": "Anh ấy đã nộp đơn xin cấp bằng sáng chế cho phát minh của mình."
     },
     {
       "term": "processor",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈprəʊsesə(r)/",
       "ipaUs": "/ˈprɑːsesər/",
       "example": "The computer's processor is very fast.",
-      "exampleTranslation": "Bộ xử lý của máy tính rất nhanh."
+      "exampleVi": "Bộ xử lý của máy tính rất nhanh."
     },
     {
       "term": "pump",
@@ -380,7 +380,7 @@
       "ipaUk": "/pʌmp/",
       "ipaUs": "/pʌmp/",
       "example": "They used a pump to remove water from the flooded basement.",
-      "exampleTranslation": "Họ dùng máy bơm để hút nước ra khỏi tầng hầm bị ngập."
+      "exampleVi": "Họ dùng máy bơm để hút nước ra khỏi tầng hầm bị ngập."
     },
     {
       "term": "radar",
@@ -389,7 +389,7 @@
       "ipaUk": "/ˈreɪdɑː(r)/",
       "ipaUs": "/ˈreɪdɑːr/",
       "example": "The ship's radar detected an iceberg ahead.",
-      "exampleTranslation": "Ra-đa của tàu đã phát hiện một tảng băng trôi phía trước."
+      "exampleVi": "Ra-đa của tàu đã phát hiện một tảng băng trôi phía trước."
     },
     {
       "term": "reliability",
@@ -398,7 +398,7 @@
       "ipaUk": "/rɪˌlaɪəˈbɪləti/",
       "ipaUs": "/rɪˌlaɪəˈbɪləti/",
       "example": "The reliability of the data is crucial.",
-      "exampleTranslation": "Độ tin cậy của dữ liệu là rất quan trọng."
+      "exampleVi": "Độ tin cậy của dữ liệu là rất quan trọng."
     },
     {
       "term": "simulation",
@@ -407,7 +407,7 @@
       "ipaUk": "/ˌsɪmjuˈleɪʃn/",
       "ipaUs": "/ˌsɪmjuˈleɪʃn/",
       "example": "The pilot trained using a flight simulation.",
-      "exampleTranslation": "Phi công đã huấn luyện bằng cách sử dụng một mô phỏng bay."
+      "exampleVi": "Phi công đã huấn luyện bằng cách sử dụng một mô phỏng bay."
     },
     {
       "term": "spam",
@@ -416,7 +416,7 @@
       "ipaUk": "/spæm/",
       "ipaUs": "/spæm/",
       "example": "I receive a lot of spam emails every day.",
-      "exampleTranslation": "Tôi nhận được rất nhiều thư rác mỗi ngày."
+      "exampleVi": "Tôi nhận được rất nhiều thư rác mỗi ngày."
     },
     {
       "term": "specification",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˌspesɪfɪˈkeɪʃn/",
       "ipaUs": "/ˌspesɪfɪˈkeɪʃn/",
       "example": "The engineer checked the specification before starting the project.",
-      "exampleTranslation": "Kỹ sư đã kiểm tra thông số kỹ thuật trước khi bắt đầu dự án."
+      "exampleVi": "Kỹ sư đã kiểm tra thông số kỹ thuật trước khi bắt đầu dự án."
     },
     {
       "term": "specimen",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈspesɪmən/",
       "ipaUs": "/ˈspesɪmən/",
       "example": "The museum has a rare specimen of a butterfly from the Amazon.",
-      "exampleTranslation": "Bảo tàng có một mẫu vật hiếm của một loài bướm từ Amazon."
+      "exampleVi": "Bảo tàng có một mẫu vật hiếm của một loài bướm từ Amazon."
     },
     {
       "term": "spectrum",
@@ -443,7 +443,7 @@
       "ipaUk": "/ˈspektrəm/",
       "ipaUs": "/ˈspektrəm/",
       "example": "A rainbow shows the colours of the spectrum.",
-      "exampleTranslation": "Cầu vồng thể hiện các màu của quang phổ."
+      "exampleVi": "Cầu vồng thể hiện các màu của quang phổ."
     },
     {
       "term": "statistical",
@@ -452,7 +452,7 @@
       "ipaUk": "/stəˈtɪstɪkl/",
       "ipaUs": "/stəˈtɪstɪkl/",
       "example": "We need statistical evidence to support the claim.",
-      "exampleTranslation": "Chúng ta cần bằng chứng thống kê để hỗ trợ tuyên bố."
+      "exampleVi": "Chúng ta cần bằng chứng thống kê để hỗ trợ tuyên bố."
     },
     {
       "term": "storage",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈstɔːrɪdʒ/",
       "ipaUs": "/ˈstɔːrɪdʒ/",
       "example": "We need more storage space for our files.",
-      "exampleTranslation": "Chúng tôi cần thêm không gian lưu trữ cho các tập tin."
+      "exampleVi": "Chúng tôi cần thêm không gian lưu trữ cho các tập tin."
     },
     {
       "term": "synthesis",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈsɪnθəsɪs/",
       "ipaUs": "/ˈsɪnθəsɪs/",
       "example": "The synthesis of data led to new insights.",
-      "exampleTranslation": "Sự tổng hợp dữ liệu dẫn đến hiểu biết mới."
+      "exampleVi": "Sự tổng hợp dữ liệu dẫn đến hiểu biết mới."
     },
     {
       "term": "systematic",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˌsɪstəˈmætɪk/",
       "ipaUs": "/ˌsɪstəˈmætɪk/",
       "example": "We need a systematic approach to solve this.",
-      "exampleTranslation": "Chúng ta cần một cách tiếp cận có hệ thống để giải quyết việc này."
+      "exampleVi": "Chúng ta cần một cách tiếp cận có hệ thống để giải quyết việc này."
     },
     {
       "term": "theoretical",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˌθɪəˈretɪkl/",
       "ipaUs": "/ˌθiːəˈretɪkl/",
       "example": "This is a theoretical concept.",
-      "exampleTranslation": "Đây là một khái niệm thuộc lý thuyết."
+      "exampleVi": "Đây là một khái niệm thuộc lý thuyết."
     },
     {
       "term": "upgrade",
@@ -497,7 +497,7 @@
       "ipaUk": "/ʌpˈɡreɪd/",
       "ipaUs": "/ʌpˈɡreɪd/",
       "example": "We upgraded our computer system to improve performance.",
-      "exampleTranslation": "Chúng tôi đã nâng cấp hệ thống máy tính để cải thiện hiệu suất."
+      "exampleVi": "Chúng tôi đã nâng cấp hệ thống máy tính để cải thiện hiệu suất."
     },
     {
       "term": "vacuum",
@@ -506,7 +506,7 @@
       "ipaUk": "/ˈvækjuːm/",
       "ipaUs": "/ˈvækjuːm/",
       "example": "The experiment was conducted in a vacuum.",
-      "exampleTranslation": "Thí nghiệm được tiến hành trong chân không."
+      "exampleVi": "Thí nghiệm được tiến hành trong chân không."
     },
     {
       "term": "variable",
@@ -515,7 +515,7 @@
       "ipaUk": "/ˈveəriəbl/",
       "ipaUs": "/ˈveriəbl/",
       "example": "The temperature is a variable in this experiment.",
-      "exampleTranslation": "Nhiệt độ là một biến số trong thí nghiệm này."
+      "exampleVi": "Nhiệt độ là một biến số trong thí nghiệm này."
     }
   ]
 }

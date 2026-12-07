@@ -11,7 +11,7 @@
       "ipaUk": "/eə(r)/",
       "ipaUs": "/er/",
       "example": "We need fresh air.",
-      "exampleTranslation": "Chúng ta cần không khí trong lành."
+      "exampleVi": "Chúng ta cần không khí trong lành."
     },
     {
       "term": "animal",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈænɪml/",
       "ipaUs": "/ˈænɪml/",
       "example": "The zoo has many different animals.",
-      "exampleTranslation": "Sở thú có nhiều loài động vật khác nhau."
+      "exampleVi": "Sở thú có nhiều loài động vật khác nhau."
     },
     {
       "term": "autumn",
@@ -29,7 +29,7 @@
       "ipaUk": "/ˈɔːtəm/",
       "ipaUs": "/ˈɔːtəm/",
       "example": "The leaves turn red and gold in autumn.",
-      "exampleTranslation": "Lá cây chuyển sang màu đỏ và vàng vào mùa thu."
+      "exampleVi": "Lá cây chuyển sang màu đỏ và vàng vào mùa thu."
     },
     {
       "term": "bird",
@@ -38,7 +38,7 @@
       "ipaUk": "/bɜːd/",
       "ipaUs": "/bɜːrd/",
       "example": "A bird can fly in the sky.",
-      "exampleTranslation": "Một con chim có thể bay trên bầu trời."
+      "exampleVi": "Một con chim có thể bay trên bầu trời."
     },
     {
       "term": "cat",
@@ -47,7 +47,7 @@
       "ipaUk": "/kæt/",
       "ipaUs": "/kæt/",
       "example": "The cat is sleeping on the sofa.",
-      "exampleTranslation": "Con mèo đang ngủ trên ghế sofa."
+      "exampleVi": "Con mèo đang ngủ trên ghế sofa."
     },
     {
       "term": "cold",
@@ -56,7 +56,7 @@
       "ipaUk": "/kəʊld/",
       "ipaUs": "/koʊld/",
       "example": "The water is very cold.",
-      "exampleTranslation": "Nước rất lạnh."
+      "exampleVi": "Nước rất lạnh."
     },
     {
       "term": "cool",
@@ -65,7 +65,7 @@
       "ipaUk": "/kuːl/",
       "ipaUs": "/kuːl/",
       "example": "The water in the pool is cool.",
-      "exampleTranslation": "Nước trong hồ bơi mát mẻ."
+      "exampleVi": "Nước trong hồ bơi mát mẻ."
     },
     {
       "term": "cow",
@@ -74,7 +74,7 @@
       "ipaUk": "/kaʊ/",
       "ipaUs": "/kaʊ/",
       "example": "The cow is eating grass.",
-      "exampleTranslation": "Con bò cái đang ăn cỏ."
+      "exampleVi": "Con bò cái đang ăn cỏ."
     },
     {
       "term": "dog",
@@ -83,7 +83,7 @@
       "ipaUk": "/dɒɡ/",
       "ipaUs": "/dɔːɡ/",
       "example": "I have a small dog.",
-      "exampleTranslation": "Tôi có một con chó nhỏ."
+      "exampleVi": "Tôi có một con chó nhỏ."
     },
     {
       "term": "elephant",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈelɪfənt/",
       "ipaUs": "/ˈelɪfənt/",
       "example": "The elephant is a very big animal.",
-      "exampleTranslation": "Con voi là một loài động vật rất lớn."
+      "exampleVi": "Con voi là một loài động vật rất lớn."
     },
     {
       "term": "fire",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈfaɪə(r)/",
       "ipaUs": "/ˈfaɪər/",
       "example": "Most animals are afraid of fire.",
-      "exampleTranslation": "Hầu hết các loài động vật đều sợ lửa."
+      "exampleVi": "Hầu hết các loài động vật đều sợ lửa."
     },
     {
       "term": "flower",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈflaʊə(r)/",
       "ipaUs": "/ˈflaʊər/",
       "example": "She gave me a beautiful flower.",
-      "exampleTranslation": "Cô ấy đã tặng tôi một bông hoa đẹp."
+      "exampleVi": "Cô ấy đã tặng tôi một bông hoa đẹp."
     },
     {
       "term": "horse",
@@ -119,7 +119,7 @@
       "ipaUk": "/hɔːs/",
       "ipaUs": "/hɔːrs/",
       "example": "The horse runs fast.",
-      "exampleTranslation": "Con ngựa chạy nhanh."
+      "exampleVi": "Con ngựa chạy nhanh."
     },
     {
       "term": "hot",
@@ -128,7 +128,7 @@
       "ipaUk": "/hɒt/",
       "ipaUs": "/hɑːt/",
       "example": "The soup is very hot.",
-      "exampleTranslation": "Món súp rất nóng."
+      "exampleVi": "Món súp rất nóng."
     },
     {
       "term": "ice",
@@ -137,7 +137,7 @@
       "ipaUk": "/aɪs/",
       "ipaUs": "/aɪs/",
       "example": "I put some ice in my drink to keep it cold.",
-      "exampleTranslation": "Tôi cho một ít đá vào đồ uống để giữ lạnh."
+      "exampleVi": "Tôi cho một ít đá vào đồ uống để giữ lạnh."
     },
     {
       "term": "island",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈaɪlənd/",
       "ipaUs": "/ˈaɪlənd/",
       "example": "We spent our holiday on a beautiful island.",
-      "exampleTranslation": "Chúng tôi đã đi nghỉ ở một hòn đảo xinh đẹp."
+      "exampleVi": "Chúng tôi đã đi nghỉ ở một hòn đảo xinh đẹp."
     },
     {
       "term": "land",
@@ -155,7 +155,7 @@
       "ipaUk": "/lænd/",
       "ipaUs": "/lænd/",
       "example": "After two weeks at sea, we saw land.",
-      "exampleTranslation": "Sau hai tuần lênh đênh trên biển, chúng tôi đã nhìn thấy đất liền."
+      "exampleVi": "Sau hai tuần lênh đênh trên biển, chúng tôi đã nhìn thấy đất liền."
     },
     {
       "term": "light",
@@ -164,7 +164,7 @@
       "ipaUk": "/laɪt/",
       "ipaUs": "/laɪt/",
       "example": "The sun gives us light.",
-      "exampleTranslation": "Mặt trời cho chúng ta ánh sáng."
+      "exampleVi": "Mặt trời cho chúng ta ánh sáng."
     },
     {
       "term": "lion",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈlaɪən/",
       "ipaUs": "/ˈlaɪən/",
       "example": "The lion is the king of the jungle.",
-      "exampleTranslation": "Sư tử là chúa tể rừng xanh."
+      "exampleVi": "Sư tử là chúa tể rừng xanh."
     },
     {
       "term": "mountain",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈmaʊntən/",
       "ipaUs": "/ˈmaʊntn/",
       "example": "We went hiking in the mountains.",
-      "exampleTranslation": "Chúng tôi đã đi bộ đường dài trên núi."
+      "exampleVi": "Chúng tôi đã đi bộ đường dài trên núi."
     },
     {
       "term": "mouse",
@@ -191,7 +191,7 @@
       "ipaUk": "/maʊs/",
       "ipaUs": "/maʊs/",
       "example": "A mouse ran across the kitchen floor.",
-      "exampleTranslation": "Một con chuột chạy qua sàn bếp."
+      "exampleVi": "Một con chuột chạy qua sàn bếp."
     },
     {
       "term": "natural",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈnætʃrəl/",
       "ipaUs": "/ˈnætʃrəl/",
       "example": "The country is rich in natural resources.",
-      "exampleTranslation": "Đất nước này giàu tài nguyên thiên nhiên."
+      "exampleVi": "Đất nước này giàu tài nguyên thiên nhiên."
     },
     {
       "term": "pig",
@@ -209,7 +209,7 @@
       "ipaUk": "/pɪɡ/",
       "ipaUs": "/pɪɡ/",
       "example": "The pig is eating from a trough.",
-      "exampleTranslation": "Con lợn đang ăn trong máng."
+      "exampleVi": "Con lợn đang ăn trong máng."
     },
     {
       "term": "plant",
@@ -218,7 +218,7 @@
       "ipaUk": "/plɑːnt/",
       "ipaUs": "/plænt/",
       "example": "I water the plants in my garden every day.",
-      "exampleTranslation": "Tôi tưới cây trong vườn mỗi ngày."
+      "exampleVi": "Tôi tưới cây trong vườn mỗi ngày."
     },
     {
       "term": "rain",
@@ -227,7 +227,7 @@
       "ipaUk": "/reɪn/",
       "ipaUs": "/reɪn/",
       "example": "The rain stopped after an hour.",
-      "exampleTranslation": "Mưa tạnh sau một giờ."
+      "exampleVi": "Mưa tạnh sau một giờ."
     },
     {
       "term": "river",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈrɪvə(r)/",
       "ipaUs": "/ˈrɪvər/",
       "example": "The river flows through the city.",
-      "exampleTranslation": "Con sông chảy qua thành phố."
+      "exampleVi": "Con sông chảy qua thành phố."
     },
     {
       "term": "sea",
@@ -245,7 +245,7 @@
       "ipaUk": "/siː/",
       "ipaUs": "/siː/",
       "example": "We swam in the sea during our holiday.",
-      "exampleTranslation": "Chúng tôi đã bơi ở biển trong kỳ nghỉ."
+      "exampleVi": "Chúng tôi đã bơi ở biển trong kỳ nghỉ."
     },
     {
       "term": "sheep",
@@ -254,7 +254,7 @@
       "ipaUk": "/ʃiːp/",
       "ipaUs": "/ʃiːp/",
       "example": "The farmer has a flock of sheep.",
-      "exampleTranslation": "Người nông dân có một đàn cừu."
+      "exampleVi": "Người nông dân có một đàn cừu."
     },
     {
       "term": "snake",
@@ -263,7 +263,7 @@
       "ipaUk": "/sneɪk/",
       "ipaUs": "/sneɪk/",
       "example": "A snake is in the garden.",
-      "exampleTranslation": "Có một con rắn trong vườn."
+      "exampleVi": "Có một con rắn trong vườn."
     },
     {
       "term": "snow",
@@ -272,7 +272,7 @@
       "ipaUk": "/snəʊ/",
       "ipaUs": "/snoʊ/",
       "example": "Snow is falling outside.",
-      "exampleTranslation": "Tuyết đang rơi bên ngoài."
+      "exampleVi": "Tuyết đang rơi bên ngoài."
     },
     {
       "term": "spring",
@@ -281,7 +281,7 @@
       "ipaUk": "/sprɪŋ/",
       "ipaUs": "/sprɪŋ/",
       "example": "Flowers bloom in spring.",
-      "exampleTranslation": "Hoa nở vào mùa xuân."
+      "exampleVi": "Hoa nở vào mùa xuân."
     },
     {
       "term": "summer",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈsʌmə(r)/",
       "ipaUs": "/ˈsʌmər/",
       "example": "We go to the beach every summer.",
-      "exampleTranslation": "Chúng tôi đi biển mỗi mùa hè."
+      "exampleVi": "Chúng tôi đi biển mỗi mùa hè."
     },
     {
       "term": "sun",
@@ -299,7 +299,7 @@
       "ipaUk": "/sʌn/",
       "ipaUs": "/sʌn/",
       "example": "The sun is shining today.",
-      "exampleTranslation": "Hôm nay mặt trời chiếu sáng."
+      "exampleVi": "Hôm nay mặt trời chiếu sáng."
     },
     {
       "term": "tree",
@@ -308,7 +308,7 @@
       "ipaUk": "/triː/",
       "ipaUs": "/triː/",
       "example": "There is a big tree in the garden.",
-      "exampleTranslation": "Có một cái cây to trong vườn."
+      "exampleVi": "Có một cái cây to trong vườn."
     },
     {
       "term": "warm",
@@ -317,7 +317,7 @@
       "ipaUk": "/wɔːm/",
       "ipaUs": "/wɔːrm/",
       "example": "The sun feels warm on my skin.",
-      "exampleTranslation": "Ánh nắng mặt trời cảm thấy ấm áp trên da tôi."
+      "exampleVi": "Ánh nắng mặt trời cảm thấy ấm áp trên da tôi."
     },
     {
       "term": "water",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈwɔːtə(r)/",
       "ipaUs": "/ˈwɔːtər/",
       "example": "I drink water every day.",
-      "exampleTranslation": "Tôi uống nước mỗi ngày."
+      "exampleVi": "Tôi uống nước mỗi ngày."
     },
     {
       "term": "weather",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈweðə(r)/",
       "ipaUs": "/ˈweðər/",
       "example": "The weather is sunny today.",
-      "exampleTranslation": "Thời tiết hôm nay nắng đẹp."
+      "exampleVi": "Thời tiết hôm nay nắng đẹp."
     },
     {
       "term": "winter",
@@ -344,7 +344,7 @@
       "ipaUk": "/ˈwɪntə(r)/",
       "ipaUs": "/ˈwɪntər/",
       "example": "It often snows in winter.",
-      "exampleTranslation": "Trời thường có tuyết vào mùa đông."
+      "exampleVi": "Trời thường có tuyết vào mùa đông."
     }
   ]
 }

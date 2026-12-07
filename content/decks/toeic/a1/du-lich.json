@@ -11,7 +11,7 @@
       "ipaUk": "/ˈeəpɔːt/",
       "ipaUs": "/ˈerpɔːrt/",
       "example": "We arrived at the airport early.",
-      "exampleTranslation": "Chúng tôi đến sân bay sớm."
+      "exampleVi": "Chúng tôi đến sân bay sớm."
     },
     {
       "term": "arrive",
@@ -20,7 +20,7 @@
       "ipaUk": "/əˈraɪv/",
       "ipaUs": "/əˈraɪv/",
       "example": "They arrived at the airport on time.",
-      "exampleTranslation": "Họ đến sân bay đúng giờ."
+      "exampleVi": "Họ đến sân bay đúng giờ."
     },
     {
       "term": "beach",
@@ -29,7 +29,7 @@
       "ipaUk": "/biːtʃ/",
       "ipaUs": "/biːtʃ/",
       "example": "We played on the beach all day.",
-      "exampleTranslation": "Chúng tôi chơi trên bãi biển cả ngày."
+      "exampleVi": "Chúng tôi chơi trên bãi biển cả ngày."
     },
     {
       "term": "bicycle",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈbaɪsɪkl/",
       "ipaUs": "/ˈbaɪsɪkl/",
       "example": "I ride my bicycle to school every day.",
-      "exampleTranslation": "Tôi đạp xe đạp đến trường mỗi ngày."
+      "exampleVi": "Tôi đạp xe đạp đến trường mỗi ngày."
     },
     {
       "term": "bike",
@@ -47,7 +47,7 @@
       "ipaUk": "/baɪk/",
       "ipaUs": "/baɪk/",
       "example": "He learned to ride a bike when he was five.",
-      "exampleTranslation": "Cậu ấy học đi xe đạp khi lên năm."
+      "exampleVi": "Cậu ấy học đi xe đạp khi lên năm."
     },
     {
       "term": "boat",
@@ -56,7 +56,7 @@
       "ipaUk": "/bəʊt/",
       "ipaUs": "/boʊt/",
       "example": "We went fishing in a small boat.",
-      "exampleTranslation": "Chúng tôi đi câu cá trên một chiếc thuyền nhỏ."
+      "exampleVi": "Chúng tôi đi câu cá trên một chiếc thuyền nhỏ."
     },
     {
       "term": "bus",
@@ -65,7 +65,7 @@
       "ipaUk": "/bʌs/",
       "ipaUs": "/bʌs/",
       "example": "I go to school by bus.",
-      "exampleTranslation": "Tôi đi học bằng xe buýt."
+      "exampleVi": "Tôi đi học bằng xe buýt."
     },
     {
       "term": "car",
@@ -74,7 +74,7 @@
       "ipaUk": "/kɑː(r)/",
       "ipaUs": "/kɑːr/",
       "example": "She drives a red car.",
-      "exampleTranslation": "Cô ấy lái một chiếc xe hơi màu đỏ."
+      "exampleVi": "Cô ấy lái một chiếc xe hơi màu đỏ."
     },
     {
       "term": "drive",
@@ -83,7 +83,7 @@
       "ipaUk": "/draɪv/",
       "ipaUs": "/draɪv/",
       "example": "She drives to work every day.",
-      "exampleTranslation": "Cô ấy lái xe đi làm mỗi ngày."
+      "exampleVi": "Cô ấy lái xe đi làm mỗi ngày."
     },
     {
       "term": "driver",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈdraɪvə(r)/",
       "ipaUs": "/ˈdraɪvər/",
       "example": "The driver stopped the bus.",
-      "exampleTranslation": "Người lái xe dừng xe buýt lại."
+      "exampleVi": "Người lái xe dừng xe buýt lại."
     },
     {
       "term": "flight",
@@ -101,7 +101,7 @@
       "ipaUk": "/flaɪt/",
       "ipaUs": "/flaɪt/",
       "example": "The flight from Hanoi to Ho Chi Minh City takes two hours.",
-      "exampleTranslation": "Chuyến bay từ Hà Nội đến Thành phố Hồ Chí Minh mất hai giờ."
+      "exampleVi": "Chuyến bay từ Hà Nội đến Thành phố Hồ Chí Minh mất hai giờ."
     },
     {
       "term": "fly",
@@ -110,7 +110,7 @@
       "ipaUk": "/flaɪ/",
       "ipaUs": "/flaɪ/",
       "example": "Birds fly high in the sky.",
-      "exampleTranslation": "Những chú chim bay cao trên bầu trời."
+      "exampleVi": "Những chú chim bay cao trên bầu trời."
     },
     {
       "term": "holiday",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈhɒlədeɪ/",
       "ipaUs": "/ˈhɑːlədeɪ/",
       "example": "We are going on holiday next week.",
-      "exampleTranslation": "Chúng tôi sẽ đi nghỉ vào tuần tới."
+      "exampleVi": "Chúng tôi sẽ đi nghỉ vào tuần tới."
     },
     {
       "term": "hotel",
@@ -128,7 +128,7 @@
       "ipaUk": "/həʊˈtel/",
       "ipaUs": "/hoʊˈtel/",
       "example": "We stayed at a hotel near the beach.",
-      "exampleTranslation": "Chúng tôi ở tại một khách sạn gần bãi biển."
+      "exampleVi": "Chúng tôi ở tại một khách sạn gần bãi biển."
     },
     {
       "term": "journey",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈdʒɜːni/",
       "ipaUs": "/ˈdʒɜːrni/",
       "example": "The journey to the mountains took three hours.",
-      "exampleTranslation": "Chuyến đi đến núi mất ba giờ."
+      "exampleVi": "Chuyến đi đến núi mất ba giờ."
     },
     {
       "term": "map",
@@ -146,7 +146,7 @@
       "ipaUk": "/mæp/",
       "ipaUs": "/mæp/",
       "example": "We used a map to find the park.",
-      "exampleTranslation": "Chúng tôi dùng bản đồ để tìm công viên."
+      "exampleVi": "Chúng tôi dùng bản đồ để tìm công viên."
     },
     {
       "term": "museum",
@@ -155,7 +155,7 @@
       "ipaUk": "/mjuˈziːəm/",
       "ipaUs": "/mjuˈziːəm/",
       "example": "We visited the museum to see the dinosaur fossils.",
-      "exampleTranslation": "Chúng tôi đến bảo tàng để xem hoá thạch khủng long."
+      "exampleVi": "Chúng tôi đến bảo tàng để xem hoá thạch khủng long."
     },
     {
       "term": "passport",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈpɑːspɔːt/",
       "ipaUs": "/ˈpæspɔːrt/",
       "example": "I need to renew my passport.",
-      "exampleTranslation": "Tôi cần gia hạn hộ chiếu."
+      "exampleVi": "Tôi cần gia hạn hộ chiếu."
     },
     {
       "term": "plane",
@@ -173,7 +173,7 @@
       "ipaUk": "/pleɪn/",
       "ipaUs": "/pleɪn/",
       "example": "The plane landed safely.",
-      "exampleTranslation": "Máy bay đã hạ cánh an toàn."
+      "exampleVi": "Máy bay đã hạ cánh an toàn."
     },
     {
       "term": "ride",
@@ -182,7 +182,7 @@
       "ipaUk": "/raɪd/",
       "ipaUs": "/raɪd/",
       "example": "She rides her horse every morning.",
-      "exampleTranslation": "Cô ấy cưỡi ngựa mỗi sáng."
+      "exampleVi": "Cô ấy cưỡi ngựa mỗi sáng."
     },
     {
       "term": "road",
@@ -191,7 +191,7 @@
       "ipaUk": "/rəʊd/",
       "ipaUs": "/roʊd/",
       "example": "We walked along the road to the village.",
-      "exampleTranslation": "Chúng tôi đi bộ dọc theo con đường đến ngôi làng."
+      "exampleVi": "Chúng tôi đi bộ dọc theo con đường đến ngôi làng."
     },
     {
       "term": "station",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈsteɪʃn/",
       "ipaUs": "/ˈsteɪʃn/",
       "example": "The train station is very busy.",
-      "exampleTranslation": "Nhà ga xe lửa rất đông đúc."
+      "exampleVi": "Nhà ga xe lửa rất đông đúc."
     },
     {
       "term": "street",
@@ -209,7 +209,7 @@
       "ipaUk": "/striːt/",
       "ipaUs": "/striːt/",
       "example": "I live on a quiet street.",
-      "exampleTranslation": "Tôi sống trên một con phố yên tĩnh."
+      "exampleVi": "Tôi sống trên một con phố yên tĩnh."
     },
     {
       "term": "taxi",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈtæksi/",
       "ipaUs": "/ˈtæksi/",
       "example": "We took a taxi to the airport.",
-      "exampleTranslation": "Chúng tôi đã đi taxi đến sân bay."
+      "exampleVi": "Chúng tôi đã đi taxi đến sân bay."
     },
     {
       "term": "ticket",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈtɪkɪt/",
       "ipaUs": "/ˈtɪkɪt/",
       "example": "I bought a ticket for the concert.",
-      "exampleTranslation": "Tôi đã mua một vé cho buổi hoà nhạc."
+      "exampleVi": "Tôi đã mua một vé cho buổi hoà nhạc."
     },
     {
       "term": "tourist",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈtʊərɪst/",
       "ipaUs": "/ˈtʊrɪst/",
       "example": "The tourist took many photos of the beach.",
-      "exampleTranslation": "Khách du lịch đã chụp nhiều ảnh về bãi biển."
+      "exampleVi": "Khách du lịch đã chụp nhiều ảnh về bãi biển."
     },
     {
       "term": "traffic",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈtræfɪk/",
       "ipaUs": "/ˈtræfɪk/",
       "example": "There is a lot of traffic on the road.",
-      "exampleTranslation": "Trên đường có rất nhiều xe cộ."
+      "exampleVi": "Trên đường có rất nhiều xe cộ."
     },
     {
       "term": "train",
@@ -254,7 +254,7 @@
       "ipaUk": "/treɪn/",
       "ipaUs": "/treɪn/",
       "example": "I take the train to work every day.",
-      "exampleTranslation": "Tôi đi tàu hoả đến chỗ làm mỗi ngày."
+      "exampleVi": "Tôi đi tàu hoả đến chỗ làm mỗi ngày."
     },
     {
       "term": "travel",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈtrævl/",
       "ipaUs": "/ˈtrævl/",
       "example": "I travel to work by bus.",
-      "exampleTranslation": "Tôi đi làm bằng xe buýt."
+      "exampleVi": "Tôi đi làm bằng xe buýt."
     },
     {
       "term": "trip",
@@ -272,7 +272,7 @@
       "ipaUk": "/trɪp/",
       "ipaUs": "/trɪp/",
       "example": "We went on a trip to the beach.",
-      "exampleTranslation": "Chúng tôi đã có một chuyến đi đến bãi biển."
+      "exampleVi": "Chúng tôi đã có một chuyến đi đến bãi biển."
     },
     {
       "term": "vacation",
@@ -281,7 +281,7 @@
       "ipaUk": "/vəˈkeɪʃn/",
       "ipaUs": "/veɪˈkeɪʃn/",
       "example": "We are going on vacation next week.",
-      "exampleTranslation": "Chúng tôi sẽ đi nghỉ vào tuần tới."
+      "exampleVi": "Chúng tôi sẽ đi nghỉ vào tuần tới."
     },
     {
       "term": "visit",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈvɪzɪt/",
       "ipaUs": "/ˈvɪzɪt/",
       "example": "We will visit our grandparents on Sunday.",
-      "exampleTranslation": "Chúng tôi sẽ thăm ông bà vào Chủ nhật."
+      "exampleVi": "Chúng tôi sẽ thăm ông bà vào Chủ nhật."
     },
     {
       "term": "visitor",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈvɪzɪtə(r)/",
       "ipaUs": "/ˈvɪzɪtər/",
       "example": "We have a visitor from Japan.",
-      "exampleTranslation": "Chúng tôi có một vị khách đến từ Nhật Bản."
+      "exampleVi": "Chúng tôi có một vị khách đến từ Nhật Bản."
     }
   ]
 }

@@ -11,7 +11,7 @@
       "ipaUk": "/tekst/",
       "ipaUs": "/tekst/",
       "example": "Please read the text on page 10.",
-      "exampleTranslation": "Vui lòng đọc văn bản ở trang 10."
+      "exampleVi": "Vui lòng đọc văn bản ở trang 10."
     },
     {
       "term": "topic",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈtɒpɪk/",
       "ipaUs": "/ˈtɑːpɪk/",
       "example": "The teacher asked us to choose a topic for our project.",
-      "exampleTranslation": "Giáo viên yêu cầu chúng tôi chọn một chủ đề cho dự án."
+      "exampleVi": "Giáo viên yêu cầu chúng tôi chọn một chủ đề cho dự án."
     },
     {
       "term": "chart",
@@ -29,7 +29,7 @@
       "ipaUk": "/tʃɑːt/",
       "ipaUs": "/tʃɑːrt/",
       "example": "The chart shows the weather patterns.",
-      "exampleTranslation": "Biểu đồ cho thấy các kiểu thời tiết."
+      "exampleVi": "Biểu đồ cho thấy các kiểu thời tiết."
     },
     {
       "term": "paragraph",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈpærəɡrɑːf/",
       "ipaUs": "/ˈpærəɡræf/",
       "example": "Write a short paragraph about your family.",
-      "exampleTranslation": "Viết một đoạn văn ngắn về gia đình bạn."
+      "exampleVi": "Viết một đoạn văn ngắn về gia đình bạn."
     },
     {
       "term": "advice",
@@ -47,7 +47,7 @@
       "ipaUk": "/ədˈvaɪs/",
       "ipaUs": "/ədˈvaɪs/",
       "example": "My mother gave me good advice about saving money.",
-      "exampleTranslation": "Mẹ tôi đã cho tôi lời khuyên hay về việc tiết kiệm tiền."
+      "exampleVi": "Mẹ tôi đã cho tôi lời khuyên hay về việc tiết kiệm tiền."
     },
     {
       "term": "answer",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈɑːnsə(r)/",
       "ipaUs": "/ˈænsər/",
       "example": "She gave a clear answer to the question.",
-      "exampleTranslation": "Cô ấy đã đưa ra một câu trả lời rõ ràng cho câu hỏi."
+      "exampleVi": "Cô ấy đã đưa ra một câu trả lời rõ ràng cho câu hỏi."
     },
     {
       "term": "article",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈɑːtɪkl/",
       "ipaUs": "/ˈɑːrtɪkl/",
       "example": "I read an interesting article about space.",
-      "exampleTranslation": "Tôi đọc một bài báo thú vị về không gian."
+      "exampleVi": "Tôi đọc một bài báo thú vị về không gian."
     },
     {
       "term": "ask",
@@ -74,7 +74,7 @@
       "ipaUk": "/ɑːsk/",
       "ipaUs": "/æsk/",
       "example": "Can I ask you a question?",
-      "exampleTranslation": "Tôi có thể hỏi bạn một câu hỏi không?"
+      "exampleVi": "Tôi có thể hỏi bạn một câu hỏi không?"
     },
     {
       "term": "book",
@@ -83,7 +83,7 @@
       "ipaUk": "/bʊk/",
       "ipaUs": "/bʊk/",
       "example": "I am reading a book about history.",
-      "exampleTranslation": "Tôi đang đọc một cuốn sách về lịch sử."
+      "exampleVi": "Tôi đang đọc một cuốn sách về lịch sử."
     },
     {
       "term": "call",
@@ -92,7 +92,7 @@
       "ipaUk": "/kɔːl/",
       "ipaUs": "/kɔːl/",
       "example": "They call their dog Max.",
-      "exampleTranslation": "Họ gọi con chó của họ là Max."
+      "exampleVi": "Họ gọi con chó của họ là Max."
     },
     {
       "term": "cd",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˌsiː ˈdiː/",
       "ipaUs": "/ˌsiː ˈdiː/",
       "example": "I bought a new CD.",
-      "exampleTranslation": "Tôi đã mua một đĩa CD mới."
+      "exampleVi": "Tôi đã mua một đĩa CD mới."
     },
     {
       "term": "conversation",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˌkɒnvəˈseɪʃn/",
       "ipaUs": "/ˌkɑːnvərˈseɪʃn/",
       "example": "We had a nice conversation over coffee.",
-      "exampleTranslation": "Chúng tôi đã có một cuộc trò chuyện vui vẻ bên tách cà phê."
+      "exampleVi": "Chúng tôi đã có một cuộc trò chuyện vui vẻ bên tách cà phê."
     },
     {
       "term": "describe",
@@ -119,7 +119,7 @@
       "ipaUk": "/dɪˈskraɪb/",
       "ipaUs": "/dɪˈskraɪb/",
       "example": "Can you describe the man you saw?",
-      "exampleTranslation": "Bạn có thể mô tả người đàn ông bạn đã thấy không?"
+      "exampleVi": "Bạn có thể mô tả người đàn ông bạn đã thấy không?"
     },
     {
       "term": "description",
@@ -128,7 +128,7 @@
       "ipaUk": "/dɪˈskrɪpʃn/",
       "ipaUs": "/dɪˈskrɪpʃn/",
       "example": "He gave a detailed description of the suspect.",
-      "exampleTranslation": "Anh ta đã đưa ra một mô tả chi tiết về nghi phạm."
+      "exampleVi": "Anh ta đã đưa ra một mô tả chi tiết về nghi phạm."
     },
     {
       "term": "dialogue",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈdaɪəlɒɡ/",
       "ipaUs": "/ˈdaɪəlɔːɡ/",
       "example": "The students practised a short dialogue in English.",
-      "exampleTranslation": "Các học sinh đã thực hành một đoạn hội thoại ngắn bằng tiếng Anh."
+      "exampleVi": "Các học sinh đã thực hành một đoạn hội thoại ngắn bằng tiếng Anh."
     },
     {
       "term": "discuss",
@@ -146,7 +146,7 @@
       "ipaUk": "/dɪˈskʌs/",
       "ipaUs": "/dɪˈskʌs/",
       "example": "We discuss our plans every morning.",
-      "exampleTranslation": "Chúng tôi thảo luận kế hoạch của mình mỗi sáng."
+      "exampleVi": "Chúng tôi thảo luận kế hoạch của mình mỗi sáng."
     },
     {
       "term": "dvd",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˌdiː viː ˈdiː/",
       "ipaUs": "/ˌdiː viː ˈdiː/",
       "example": "I bought a new DVD to watch tonight.",
-      "exampleTranslation": "Tôi đã mua một đĩa DVD mới để xem tối nay."
+      "exampleVi": "Tôi đã mua một đĩa DVD mới để xem tối nay."
     },
     {
       "term": "explain",
@@ -164,7 +164,7 @@
       "ipaUk": "/ɪkˈspleɪn/",
       "ipaUs": "/ɪkˈspleɪn/",
       "example": "Can you explain this word to me?",
-      "exampleTranslation": "Bạn có thể giải thích từ này cho tôi được không?"
+      "exampleVi": "Bạn có thể giải thích từ này cho tôi được không?"
     },
     {
       "term": "famous",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈfeɪməs/",
       "ipaUs": "/ˈfeɪməs/",
       "example": "She is a famous actress.",
-      "exampleTranslation": "Cô ấy là một nữ diễn viên nổi tiếng."
+      "exampleVi": "Cô ấy là một nữ diễn viên nổi tiếng."
     },
     {
       "term": "information",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˌɪnfəˈmeɪʃn/",
       "ipaUs": "/ˌɪnfərˈmeɪʃn/",
       "example": "I need more information about the course.",
-      "exampleTranslation": "Tôi cần thêm thông tin về khoá học."
+      "exampleVi": "Tôi cần thêm thông tin về khoá học."
     },
     {
       "term": "introduce",
@@ -191,7 +191,7 @@
       "ipaUk": "/ˌɪntrəˈdjuːs/",
       "ipaUs": "/ˌɪntrəˈduːs/",
       "example": "Let me introduce my friend.",
-      "exampleTranslation": "Để tôi giới thiệu bạn tôi."
+      "exampleVi": "Để tôi giới thiệu bạn tôi."
     },
     {
       "term": "language",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈlæŋɡwɪdʒ/",
       "ipaUs": "/ˈlæŋɡwɪdʒ/",
       "example": "English is a global language.",
-      "exampleTranslation": "Tiếng Anh là một ngôn ngữ toàn cầu."
+      "exampleVi": "Tiếng Anh là một ngôn ngữ toàn cầu."
     },
     {
       "term": "letter",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈletə(r)/",
       "ipaUs": "/ˈletər/",
       "example": "I received a letter from my friend.",
-      "exampleTranslation": "Tôi nhận được một lá thư từ bạn tôi."
+      "exampleVi": "Tôi nhận được một lá thư từ bạn tôi."
     },
     {
       "term": "list",
@@ -218,7 +218,7 @@
       "ipaUk": "/lɪst/",
       "ipaUs": "/lɪst/",
       "example": "I made a list of things to buy.",
-      "exampleTranslation": "Tôi đã lập một danh sách những thứ cần mua."
+      "exampleVi": "Tôi đã lập một danh sách những thứ cần mua."
     },
     {
       "term": "listen",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈlɪsn/",
       "ipaUs": "/ˈlɪsn/",
       "example": "Please listen carefully to the instructions.",
-      "exampleTranslation": "Hãy lắng nghe hướng dẫn một cách cẩn thận."
+      "exampleVi": "Hãy lắng nghe hướng dẫn một cách cẩn thận."
     },
     {
       "term": "magazine",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˌmæɡəˈziːn/",
       "ipaUs": "/ˈmæɡəziːn/",
       "example": "I read a fashion magazine every month.",
-      "exampleTranslation": "Tôi đọc một tạp chí thời trang mỗi tháng."
+      "exampleVi": "Tôi đọc một tạp chí thời trang mỗi tháng."
     },
     {
       "term": "mean",
@@ -245,7 +245,7 @@
       "ipaUk": "/miːn/",
       "ipaUs": "/miːn/",
       "example": "What does this word mean?",
-      "exampleTranslation": "Từ này có nghĩa là gì?"
+      "exampleVi": "Từ này có nghĩa là gì?"
     },
     {
       "term": "meaning",
@@ -254,7 +254,7 @@
       "ipaUk": "/ˈmiːnɪŋ/",
       "ipaUs": "/ˈmiːnɪŋ/",
       "example": "What is the meaning of this word?",
-      "exampleTranslation": "Nghĩa của từ này là gì?"
+      "exampleVi": "Nghĩa của từ này là gì?"
     },
     {
       "term": "message",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈmesɪdʒ/",
       "ipaUs": "/ˈmesɪdʒ/",
       "example": "I sent you a message this morning.",
-      "exampleTranslation": "Tôi đã gửi cho bạn một tin nhắn sáng nay."
+      "exampleVi": "Tôi đã gửi cho bạn một tin nhắn sáng nay."
     },
     {
       "term": "name",
@@ -272,7 +272,7 @@
       "ipaUk": "/neɪm/",
       "ipaUs": "/neɪm/",
       "example": "My name is John.",
-      "exampleTranslation": "Tên tôi là John."
+      "exampleVi": "Tên tôi là John."
     },
     {
       "term": "news",
@@ -281,7 +281,7 @@
       "ipaUk": "/njuːz/",
       "ipaUs": "/nuːz/",
       "example": "I watch the news every morning.",
-      "exampleTranslation": "Tôi xem tin tức mỗi sáng."
+      "exampleVi": "Tôi xem tin tức mỗi sáng."
     },
     {
       "term": "newspaper",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈnjuːzpeɪpə(r)/",
       "ipaUs": "/ˈnuːzpeɪpər/",
       "example": "My grandfather reads the newspaper every day.",
-      "exampleTranslation": "Ông tôi đọc báo mỗi ngày."
+      "exampleVi": "Ông tôi đọc báo mỗi ngày."
     },
     {
       "term": "note",
@@ -299,7 +299,7 @@
       "ipaUk": "/nəʊt/",
       "ipaUs": "/noʊt/",
       "example": "I made a note of her phone number.",
-      "exampleTranslation": "Tôi đã ghi lại số điện thoại của cô ấy."
+      "exampleVi": "Tôi đã ghi lại số điện thoại của cô ấy."
     },
     {
       "term": "page",
@@ -308,7 +308,7 @@
       "ipaUk": "/peɪdʒ/",
       "ipaUs": "/peɪdʒ/",
       "example": "Please turn to page 10.",
-      "exampleTranslation": "Vui lòng mở trang 10."
+      "exampleVi": "Vui lòng mở trang 10."
     },
     {
       "term": "photo",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈfəʊtəʊ/",
       "ipaUs": "/ˈfoʊtoʊ/",
       "example": "She took a photo of the sunset.",
-      "exampleTranslation": "Cô ấy chụp một bức ảnh hoàng hôn."
+      "exampleVi": "Cô ấy chụp một bức ảnh hoàng hôn."
     },
     {
       "term": "photograph",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈfəʊtəɡrɑːf/",
       "ipaUs": "/ˈfoʊtəɡræf/",
       "example": "He hung a photograph on the wall.",
-      "exampleTranslation": "Anh ấy treo một bức ảnh lên tường."
+      "exampleVi": "Anh ấy treo một bức ảnh lên tường."
     },
     {
       "term": "phrase",
@@ -335,7 +335,7 @@
       "ipaUk": "/freɪz/",
       "ipaUs": "/freɪz/",
       "example": "Can you repeat that phrase?",
-      "exampleTranslation": "Bạn có thể lặp lại cụm từ đó không?"
+      "exampleVi": "Bạn có thể lặp lại cụm từ đó không?"
     },
     {
       "term": "post",
@@ -344,7 +344,7 @@
       "ipaUk": "/pəʊst/",
       "ipaUs": "/poʊst/",
       "example": "I sent the letter by post.",
-      "exampleTranslation": "Tôi đã gửi thư qua bưu điện."
+      "exampleVi": "Tôi đã gửi thư qua bưu điện."
     },
     {
       "term": "programme",
@@ -353,7 +353,7 @@
       "ipaUk": "/ˈprəʊɡræm/",
       "ipaUs": "/ˈproʊɡræm/",
       "example": "The programme starts at 7 o'clock.",
-      "exampleTranslation": "Chương trình bắt đầu lúc 7 giờ."
+      "exampleVi": "Chương trình bắt đầu lúc 7 giờ."
     },
     {
       "term": "question",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈkwestʃən/",
       "ipaUs": "/ˈkwestʃən/",
       "example": "Can I ask a question?",
-      "exampleTranslation": "Tôi có thể hỏi một câu hỏi không?"
+      "exampleVi": "Tôi có thể hỏi một câu hỏi không?"
     },
     {
       "term": "radio",
@@ -371,7 +371,7 @@
       "ipaUk": "/ˈreɪdiəʊ/",
       "ipaUs": "/ˈreɪdioʊ/",
       "example": "I listen to the radio every morning.",
-      "exampleTranslation": "Tôi nghe đài phát thanh mỗi sáng."
+      "exampleVi": "Tôi nghe đài phát thanh mỗi sáng."
     },
     {
       "term": "read",
@@ -380,7 +380,7 @@
       "ipaUk": "/riːd/",
       "ipaUs": "/riːd/",
       "example": "I read a book every night before bed.",
-      "exampleTranslation": "Tôi đọc một cuốn sách mỗi tối trước khi ngủ."
+      "exampleVi": "Tôi đọc một cuốn sách mỗi tối trước khi ngủ."
     },
     {
       "term": "reader",
@@ -389,7 +389,7 @@
       "ipaUk": "/ˈriːdə(r)/",
       "ipaUs": "/ˈriːdər/",
       "example": "She is an avid reader of science fiction.",
-      "exampleTranslation": "Cô ấy là người rất mê đọc truyện khoa học viễn tưởng."
+      "exampleVi": "Cô ấy là người rất mê đọc truyện khoa học viễn tưởng."
     },
     {
       "term": "reading",
@@ -398,7 +398,7 @@
       "ipaUk": "/ˈriːdɪŋ/",
       "ipaUs": "/ˈriːdɪŋ/",
       "example": "She enjoys reading books in the evening.",
-      "exampleTranslation": "Cô ấy thích đọc sách vào buổi tối."
+      "exampleVi": "Cô ấy thích đọc sách vào buổi tối."
     },
     {
       "term": "report",
@@ -407,7 +407,7 @@
       "ipaUk": "/rɪˈpɔːt/",
       "ipaUs": "/rɪˈpɔːrt/",
       "example": "I read a report about the storm in the newspaper.",
-      "exampleTranslation": "Tôi đọc một bản tin về cơn bão trên báo."
+      "exampleVi": "Tôi đọc một bản tin về cơn bão trên báo."
     },
     {
       "term": "say",
@@ -416,7 +416,7 @@
       "ipaUk": "/seɪ/",
       "ipaUs": "/seɪ/",
       "example": "She said hello to me.",
-      "exampleTranslation": "Cô ấy nói xin chào với tôi."
+      "exampleVi": "Cô ấy nói xin chào với tôi."
     },
     {
       "term": "send",
@@ -425,7 +425,7 @@
       "ipaUk": "/send/",
       "ipaUs": "/send/",
       "example": "I send a letter to my friend every month.",
-      "exampleTranslation": "Tôi gửi một lá thư cho bạn tôi mỗi tháng."
+      "exampleVi": "Tôi gửi một lá thư cho bạn tôi mỗi tháng."
     },
     {
       "term": "sentence",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈsentəns/",
       "ipaUs": "/ˈsentəns/",
       "example": "Please write a complete sentence.",
-      "exampleTranslation": "Hãy viết một câu hoàn chỉnh."
+      "exampleVi": "Hãy viết một câu hoàn chỉnh."
     },
     {
       "term": "sound",
@@ -443,7 +443,7 @@
       "ipaUk": "/saʊnd/",
       "ipaUs": "/saʊnd/",
       "example": "I could hear the sound of waves crashing on the shore.",
-      "exampleTranslation": "Tôi có thể nghe thấy âm thanh của sóng vỗ bờ."
+      "exampleVi": "Tôi có thể nghe thấy âm thanh của sóng vỗ bờ."
     },
     {
       "term": "speak",
@@ -452,7 +452,7 @@
       "ipaUk": "/spiːk/",
       "ipaUs": "/spiːk/",
       "example": "Can I speak to you for a minute?",
-      "exampleTranslation": "Tôi nói chuyện với bạn một lát được không?"
+      "exampleVi": "Tôi nói chuyện với bạn một lát được không?"
     },
     {
       "term": "spell",
@@ -461,7 +461,7 @@
       "ipaUk": "/spel/",
       "ipaUs": "/spel/",
       "example": "Can you spell your name for me?",
-      "exampleTranslation": "Bạn có thể đánh vần tên của bạn cho tôi không?"
+      "exampleVi": "Bạn có thể đánh vần tên của bạn cho tôi không?"
     },
     {
       "term": "statement",
@@ -470,7 +470,7 @@
       "ipaUk": "/ˈsteɪtmənt/",
       "ipaUs": "/ˈsteɪtmənt/",
       "example": "He made a statement about the incident.",
-      "exampleTranslation": "Anh ấy đã đưa ra một lời phát biểu về vụ việc."
+      "exampleVi": "Anh ấy đã đưa ra một lời phát biểu về vụ việc."
     },
     {
       "term": "story",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈstɔːri/",
       "ipaUs": "/ˈstɔːri/",
       "example": "She told a funny story.",
-      "exampleTranslation": "Cô ấy kể một câu chuyện hài hước."
+      "exampleVi": "Cô ấy kể một câu chuyện hài hước."
     },
     {
       "term": "subject",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˈsʌbdʒɪkt/",
       "ipaUs": "/ˈsʌbdʒɪkt/",
       "example": "The subject of the lecture was climate change.",
-      "exampleTranslation": "Chủ đề của bài giảng là biến đổi khí hậu."
+      "exampleVi": "Chủ đề của bài giảng là biến đổi khí hậu."
     },
     {
       "term": "talk",
@@ -497,7 +497,7 @@
       "ipaUk": "/tɔːk/",
       "ipaUs": "/tɔːk/",
       "example": "We talked about the weather.",
-      "exampleTranslation": "Chúng tôi nói chuyện về thời tiết."
+      "exampleVi": "Chúng tôi nói chuyện về thời tiết."
     },
     {
       "term": "television",
@@ -506,7 +506,7 @@
       "ipaUk": "/ˈtelɪvɪʒn/",
       "ipaUs": "/ˈtelɪvɪʒn/",
       "example": "We watch television in the evening.",
-      "exampleTranslation": "Chúng tôi xem tivi vào buổi tối."
+      "exampleVi": "Chúng tôi xem tivi vào buổi tối."
     },
     {
       "term": "tell",
@@ -515,7 +515,7 @@
       "ipaUk": "/tel/",
       "ipaUs": "/tel/",
       "example": "Please tell me your name.",
-      "exampleTranslation": "Hãy cho tôi biết tên của bạn."
+      "exampleVi": "Hãy cho tôi biết tên của bạn."
     },
     {
       "term": "thank",
@@ -524,7 +524,7 @@
       "ipaUk": "/θæŋk/",
       "ipaUs": "/θæŋk/",
       "example": "I want to thank you for your help.",
-      "exampleTranslation": "Tôi muốn cảm ơn bạn vì sự giúp đỡ."
+      "exampleVi": "Tôi muốn cảm ơn bạn vì sự giúp đỡ."
     },
     {
       "term": "title",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˈtaɪtl/",
       "ipaUs": "/ˈtaɪtl/",
       "example": "What is the title of the book?",
-      "exampleTranslation": "Tên của cuốn sách là gì?"
+      "exampleVi": "Tên của cuốn sách là gì?"
     },
     {
       "term": "tv",
@@ -542,7 +542,7 @@
       "ipaUk": "/ˌtiː ˈviː/",
       "ipaUs": "/ˌtiː ˈviː/",
       "example": "I watch TV every evening.",
-      "exampleTranslation": "Tôi xem tivi mỗi tối."
+      "exampleVi": "Tôi xem tivi mỗi tối."
     },
     {
       "term": "word",
@@ -551,7 +551,7 @@
       "ipaUk": "/wɜːd/",
       "ipaUs": "/wɜːrd/",
       "example": "I don't understand this word.",
-      "exampleTranslation": "Tôi không hiểu từ này."
+      "exampleVi": "Tôi không hiểu từ này."
     },
     {
       "term": "write",
@@ -560,7 +560,7 @@
       "ipaUk": "/raɪt/",
       "ipaUs": "/raɪt/",
       "example": "I write in my diary every night.",
-      "exampleTranslation": "Tôi viết vào nhật ký mỗi tối."
+      "exampleVi": "Tôi viết vào nhật ký mỗi tối."
     },
     {
       "term": "writer",
@@ -569,7 +569,7 @@
       "ipaUk": "/ˈraɪtə(r)/",
       "ipaUs": "/ˈraɪtər/",
       "example": "The writer is working on a new novel.",
-      "exampleTranslation": "Nhà văn đang viết một cuốn tiểu thuyết mới."
+      "exampleVi": "Nhà văn đang viết một cuốn tiểu thuyết mới."
     },
     {
       "term": "writing",
@@ -578,7 +578,7 @@
       "ipaUk": "/ˈraɪtɪŋ/",
       "ipaUs": "/ˈraɪtɪŋ/",
       "example": "I find writing much harder than speaking.",
-      "exampleTranslation": "Tôi thấy viết khó hơn nói nhiều."
+      "exampleVi": "Tôi thấy viết khó hơn nói nhiều."
     }
   ]
 }

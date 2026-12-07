@@ -11,7 +11,7 @@
       "ipaUk": "/əˈveɪləbl/",
       "ipaUs": "/əˈveɪləbl/",
       "example": "Is this seat available?",
-      "exampleTranslation": "Chỗ ngồi này có trống không?"
+      "exampleVi": "Chỗ ngồi này có trống không?"
     },
     {
       "term": "major",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈmeɪdʒə(r)/",
       "ipaUs": "/ˈmeɪdʒər/",
       "example": "This is a major problem.",
-      "exampleTranslation": "Đây là một vấn đề lớn."
+      "exampleVi": "Đây là một vấn đề lớn."
     },
     {
       "term": "specific",
@@ -29,7 +29,7 @@
       "ipaUk": "/spəˈsɪfɪk/",
       "ipaUs": "/spəˈsɪfɪk/",
       "example": "Can you give me a specific example?",
-      "exampleTranslation": "Bạn có thể cho tôi một ví dụ cụ thể không?"
+      "exampleVi": "Bạn có thể cho tôi một ví dụ cụ thể không?"
     },
     {
       "term": "normal",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈnɔːml/",
       "ipaUs": "/ˈnɔːrml/",
       "example": "It's normal to feel nervous before an exam.",
-      "exampleTranslation": "Cảm thấy lo lắng trước kỳ thi là bình thường."
+      "exampleVi": "Cảm thấy lo lắng trước kỳ thi là bình thường."
     },
     {
       "term": "actually",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈæktʃuəli/",
       "ipaUs": "/ˈæktʃuəli/",
       "example": "I actually enjoyed the film, even though I thought I wouldn't.",
-      "exampleTranslation": "Tôi thực sự thích bộ phim, mặc dù tôi đã nghĩ là mình sẽ không thích."
+      "exampleVi": "Tôi thực sự thích bộ phim, mặc dù tôi đã nghĩ là mình sẽ không thích."
     },
     {
       "term": "all right",
@@ -56,7 +56,7 @@
       "ipaUk": "/ɔːl ˈraɪt/",
       "ipaUs": "/ɔːl ˈraɪt/",
       "example": "Is everything all right?",
-      "exampleTranslation": "Mọi thứ ổn chứ?"
+      "exampleVi": "Mọi thứ ổn chứ?"
     },
     {
       "term": "almost",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈɔːlməʊst/",
       "ipaUs": "/ˈɔːlmoʊst/",
       "example": "I almost missed the bus.",
-      "exampleTranslation": "Tôi gần như lỡ chuyến xe buýt."
+      "exampleVi": "Tôi gần như lỡ chuyến xe buýt."
     },
     {
       "term": "attractive",
@@ -74,7 +74,7 @@
       "ipaUk": "/əˈtræktɪv/",
       "ipaUs": "/əˈtræktɪv/",
       "example": "She has an attractive smile.",
-      "exampleTranslation": "Cô ấy có nụ cười hấp dẫn."
+      "exampleVi": "Cô ấy có nụ cười hấp dẫn."
     },
     {
       "term": "badly",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈbædli/",
       "ipaUs": "/ˈbædli/",
       "example": "She sang badly at the concert.",
-      "exampleTranslation": "Cô ấy hát một cách tồi tệ tại buổi hoà nhạc."
+      "exampleVi": "Cô ấy hát một cách tồi tệ tại buổi hoà nhạc."
     },
     {
       "term": "based",
@@ -92,7 +92,7 @@
       "ipaUk": "/beɪst/",
       "ipaUs": "/beɪst/",
       "example": "The film is based on a true story.",
-      "exampleTranslation": "Bộ phim dựa trên một câu chuyện có thật."
+      "exampleVi": "Bộ phim dựa trên một câu chuyện có thật."
     },
     {
       "term": "blank",
@@ -101,7 +101,7 @@
       "ipaUk": "/blæŋk/",
       "ipaUs": "/blæŋk/",
       "example": "Please write your name on the blank line.",
-      "exampleTranslation": "Vui lòng viết tên bạn vào dòng trống."
+      "exampleVi": "Vui lòng viết tên bạn vào dòng trống."
     },
     {
       "term": "bright",
@@ -110,7 +110,7 @@
       "ipaUk": "/braɪt/",
       "ipaUs": "/braɪt/",
       "example": "The sun is very bright today.",
-      "exampleTranslation": "Hôm nay mặt trời rất sáng."
+      "exampleVi": "Hôm nay mặt trời rất sáng."
     },
     {
       "term": "brilliant",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈbrɪliənt/",
       "ipaUs": "/ˈbrɪliənt/",
       "example": "She had a brilliant idea.",
-      "exampleTranslation": "Cô ấy có một ý tưởng rất thông minh."
+      "exampleVi": "Cô ấy có một ý tưởng rất thông minh."
     },
     {
       "term": "broken",
@@ -128,7 +128,7 @@
       "ipaUk": "/ˈbrəʊkən/",
       "ipaUs": "/ˈbroʊkən/",
       "example": "The window is broken.",
-      "exampleTranslation": "Cửa sổ bị vỡ."
+      "exampleVi": "Cửa sổ bị vỡ."
     },
     {
       "term": "carefully",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈkeəfəli/",
       "ipaUs": "/ˈkerfəli/",
       "example": "She carefully placed the vase on the shelf.",
-      "exampleTranslation": "Cô ấy đặt chiếc bình lên kệ một cách cẩn thận."
+      "exampleVi": "Cô ấy đặt chiếc bình lên kệ một cách cẩn thận."
     },
     {
       "term": "certain",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈsɜːtn/",
       "ipaUs": "/ˈsɜːrtn/",
       "example": "I am certain that I locked the door.",
-      "exampleTranslation": "Tôi chắc chắn rằng tôi đã khoá cửa."
+      "exampleVi": "Tôi chắc chắn rằng tôi đã khoá cửa."
     },
     {
       "term": "certainly",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈsɜːtnli/",
       "ipaUs": "/ˈsɜːrtnli/",
       "example": "She will certainly pass the exam.",
-      "exampleTranslation": "Cô ấy chắc chắn sẽ đỗ kỳ thi."
+      "exampleVi": "Cô ấy chắc chắn sẽ đỗ kỳ thi."
     },
     {
       "term": "clear",
@@ -164,7 +164,7 @@
       "ipaUk": "/klɪə(r)/",
       "ipaUs": "/klɪr/",
       "example": "The instructions were clear and easy to follow.",
-      "exampleTranslation": "Hướng dẫn rất rõ ràng và dễ làm theo."
+      "exampleVi": "Hướng dẫn rất rõ ràng và dễ làm theo."
     },
     {
       "term": "clearly",
@@ -173,7 +173,7 @@
       "ipaUk": "/ˈklɪəli/",
       "ipaUs": "/ˈklɪrli/",
       "example": "She spoke clearly so everyone could understand.",
-      "exampleTranslation": "Cô ấy nói rõ ràng để mọi người có thể hiểu."
+      "exampleVi": "Cô ấy nói rõ ràng để mọi người có thể hiểu."
     },
     {
       "term": "closed",
@@ -182,7 +182,7 @@
       "ipaUk": "/kləʊzd/",
       "ipaUs": "/kloʊzd/",
       "example": "The store is closed on Sundays.",
-      "exampleTranslation": "Cửa hàng đóng cửa vào Chủ nhật."
+      "exampleVi": "Cửa hàng đóng cửa vào Chủ nhật."
     },
     {
       "term": "completely",
@@ -191,7 +191,7 @@
       "ipaUk": "/kəmˈpliːtli/",
       "ipaUs": "/kəmˈpliːtli/",
       "example": "I completely forgot about the meeting.",
-      "exampleTranslation": "Tôi đã hoàn toàn quên mất cuộc họp."
+      "exampleVi": "Tôi đã hoàn toàn quên mất cuộc họp."
     },
     {
       "term": "correctly",
@@ -200,7 +200,7 @@
       "ipaUk": "/kəˈrektli/",
       "ipaUs": "/kəˈrektli/",
       "example": "She answered the question correctly.",
-      "exampleTranslation": "Cô ấy đã trả lời câu hỏi một cách đúng."
+      "exampleVi": "Cô ấy đã trả lời câu hỏi một cách đúng."
     },
     {
       "term": "definitely",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈdefɪnətli/",
       "ipaUs": "/ˈdefɪnətli/",
       "example": "I will definitely come to your party.",
-      "exampleTranslation": "Tôi chắc chắn sẽ đến bữa tiệc của bạn."
+      "exampleVi": "Tôi chắc chắn sẽ đến bữa tiệc của bạn."
     },
     {
       "term": "differently",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˈdɪfrəntli/",
       "ipaUs": "/ˈdɪfrəntli/",
       "example": "She thinks differently from her brother.",
-      "exampleTranslation": "Cô ấy suy nghĩ một cách khác với anh trai mình."
+      "exampleVi": "Cô ấy suy nghĩ một cách khác với anh trai mình."
     },
     {
       "term": "easily",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈiːzəli/",
       "ipaUs": "/ˈiːzəli/",
       "example": "He easily finished his homework before dinner.",
-      "exampleTranslation": "Anh ấy đã dễ dàng hoàn thành bài tập về nhà trước bữa tối."
+      "exampleVi": "Anh ấy đã dễ dàng hoàn thành bài tập về nhà trước bữa tối."
     },
     {
       "term": "empty",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈempti/",
       "ipaUs": "/ˈempti/",
       "example": "The box is empty.",
-      "exampleTranslation": "Cái hộp trống rỗng."
+      "exampleVi": "Cái hộp trống rỗng."
     },
     {
       "term": "especially",
@@ -245,7 +245,7 @@
       "ipaUk": "/ɪˈspeʃəli/",
       "ipaUs": "/ɪˈspeʃəli/",
       "example": "I love fruit, especially apples.",
-      "exampleTranslation": "Tôi thích trái cây, đặc biệt là táo."
+      "exampleVi": "Tôi thích trái cây, đặc biệt là táo."
     },
     {
       "term": "exact",
@@ -254,7 +254,7 @@
       "ipaUk": "/ɪɡˈzækt/",
       "ipaUs": "/ɪɡˈzækt/",
       "example": "Please give me the exact amount of money.",
-      "exampleTranslation": "Vui lòng đưa cho tôi số tiền chính xác."
+      "exampleVi": "Vui lòng đưa cho tôi số tiền chính xác."
     },
     {
       "term": "exactly",
@@ -263,7 +263,7 @@
       "ipaUk": "/ɪɡˈzæktli/",
       "ipaUs": "/ɪɡˈzæktli/",
       "example": "That is exactly what I wanted.",
-      "exampleTranslation": "Đó chính xác là những gì tôi muốn."
+      "exampleVi": "Đó chính xác là những gì tôi muốn."
     },
     {
       "term": "excellent",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈeksələnt/",
       "ipaUs": "/ˈeksələnt/",
       "example": "She did an excellent job on the project.",
-      "exampleTranslation": "Cô ấy đã làm một công việc xuất sắc trong dự án."
+      "exampleVi": "Cô ấy đã làm một công việc xuất sắc trong dự án."
     },
     {
       "term": "extreme",
@@ -281,7 +281,7 @@
       "ipaUk": "/ɪkˈstriːm/",
       "ipaUs": "/ɪkˈstriːm/",
       "example": "The weather in the desert is extreme.",
-      "exampleTranslation": "Thời tiết ở sa mạc rất khắc nghiệt."
+      "exampleVi": "Thời tiết ở sa mạc rất khắc nghiệt."
     },
     {
       "term": "extremely",
@@ -290,7 +290,7 @@
       "ipaUk": "/ɪkˈstriːmli/",
       "ipaUs": "/ɪkˈstriːmli/",
       "example": "It is extremely cold today.",
-      "exampleTranslation": "Hôm nay trời cực kỳ lạnh."
+      "exampleVi": "Hôm nay trời cực kỳ lạnh."
     },
     {
       "term": "flying",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈflaɪɪŋ/",
       "ipaUs": "/ˈflaɪɪŋ/",
       "example": "Bats are the only flying mammals.",
-      "exampleTranslation": "Dơi là loài thú duy nhất biết bay."
+      "exampleVi": "Dơi là loài thú duy nhất biết bay."
     },
     {
       "term": "formal",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˈfɔːml/",
       "ipaUs": "/ˈfɔːrml/",
       "example": "He wore a formal suit to the wedding.",
-      "exampleTranslation": "Anh ấy mặc một bộ vest trang trọng đến đám cưới."
+      "exampleVi": "Anh ấy mặc một bộ vest trang trọng đến đám cưới."
     },
     {
       "term": "further",
@@ -317,7 +317,7 @@
       "ipaUk": "/ˈfɜːðə(r)/",
       "ipaUs": "/ˈfɜːrðər/",
       "example": "Do you have any further questions?",
-      "exampleTranslation": "Bạn có câu hỏi nào thêm nữa không?"
+      "exampleVi": "Bạn có câu hỏi nào thêm nữa không?"
     },
     {
       "term": "general",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈdʒenrəl/",
       "ipaUs": "/ˈdʒenrəl/",
       "example": "This is a general rule that applies to everyone.",
-      "exampleTranslation": "Đây là một quy tắc chung áp dụng cho mọi người."
+      "exampleVi": "Đây là một quy tắc chung áp dụng cho mọi người."
     },
     {
       "term": "helpful",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈhelpfl/",
       "ipaUs": "/ˈhelpfl/",
       "example": "She gave me some helpful advice.",
-      "exampleTranslation": "Cô ấy đã cho tôi một vài lời khuyên hữu ích."
+      "exampleVi": "Cô ấy đã cho tôi một vài lời khuyên hữu ích."
     },
     {
       "term": "ideal",
@@ -344,7 +344,7 @@
       "ipaUk": "/aɪˈdiːəl/",
       "ipaUs": "/aɪˈdiːəl/",
       "example": "This is an ideal place for a picnic.",
-      "exampleTranslation": "Đây là một nơi lý tưởng cho một buổi dã ngoại."
+      "exampleVi": "Đây là một nơi lý tưởng cho một buổi dã ngoại."
     },
     {
       "term": "impossible",
@@ -353,7 +353,7 @@
       "ipaUk": "/ɪmˈpɒsəbl/",
       "ipaUs": "/ɪmˈpɑːsəbl/",
       "example": "It is impossible to finish this work today.",
-      "exampleTranslation": "Không thể hoàn thành công việc này hôm nay."
+      "exampleVi": "Không thể hoàn thành công việc này hôm nay."
     },
     {
       "term": "included",
@@ -362,7 +362,7 @@
       "ipaUk": "/ɪnˈkluːdɪd/",
       "ipaUs": "/ɪnˈkluːdɪd/",
       "example": "Breakfast is included in the hotel price.",
-      "exampleTranslation": "Bữa sáng được bao gồm trong giá phòng khách sạn."
+      "exampleVi": "Bữa sáng được bao gồm trong giá phòng khách sạn."
     },
     {
       "term": "incredible",
@@ -371,7 +371,7 @@
       "ipaUk": "/ɪnˈkredəbl/",
       "ipaUs": "/ɪnˈkredəbl/",
       "example": "The view from the top of the mountain was incredible.",
-      "exampleTranslation": "Cảnh từ đỉnh núi thật không thể tin được."
+      "exampleVi": "Cảnh từ đỉnh núi thật không thể tin được."
     },
     {
       "term": "independent",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˌɪndɪˈpendənt/",
       "ipaUs": "/ˌɪndɪˈpendənt/",
       "example": "She is an independent woman who travels alone.",
-      "exampleTranslation": "Cô ấy là một người phụ nữ độc lập, thường đi du lịch một mình."
+      "exampleVi": "Cô ấy là một người phụ nữ độc lập, thường đi du lịch một mình."
     },
     {
       "term": "loud",
@@ -389,7 +389,7 @@
       "ipaUk": "/laʊd/",
       "ipaUs": "/laʊd/",
       "example": "The music is too loud.",
-      "exampleTranslation": "Nhạc to quá."
+      "exampleVi": "Nhạc to quá."
     },
     {
       "term": "loudly",
@@ -398,7 +398,7 @@
       "ipaUk": "/ˈlaʊdli/",
       "ipaUs": "/ˈlaʊdli/",
       "example": "She spoke loudly so everyone could hear.",
-      "exampleTranslation": "Cô ấy nói to để mọi người có thể nghe thấy."
+      "exampleVi": "Cô ấy nói to để mọi người có thể nghe thấy."
     },
     {
       "term": "lucky",
@@ -407,7 +407,7 @@
       "ipaUk": "/ˈlʌki/",
       "ipaUs": "/ˈlʌki/",
       "example": "You are very lucky to win the prize.",
-      "exampleTranslation": "Bạn rất may mắn khi giành được giải thưởng."
+      "exampleVi": "Bạn rất may mắn khi giành được giải thưởng."
     },
     {
       "term": "missing",
@@ -416,7 +416,7 @@
       "ipaUk": "/ˈmɪsɪŋ/",
       "ipaUs": "/ˈmɪsɪŋ/",
       "example": "My keys are missing; I can't find them anywhere.",
-      "exampleTranslation": "Chìa khoá của tôi bị mất rồi; tôi không thể tìm thấy chúng ở đâu cả."
+      "exampleVi": "Chìa khoá của tôi bị mất rồi; tôi không thể tìm thấy chúng ở đâu cả."
     },
     {
       "term": "mostly",
@@ -425,7 +425,7 @@
       "ipaUk": "/ˈməʊstli/",
       "ipaUs": "/ˈmoʊstli/",
       "example": "I mostly read books in the evening.",
-      "exampleTranslation": "Tôi chủ yếu đọc sách vào buổi tối."
+      "exampleVi": "Tôi chủ yếu đọc sách vào buổi tối."
     },
     {
       "term": "necessary",
@@ -434,7 +434,7 @@
       "ipaUk": "/ˈnesəsəri/",
       "ipaUs": "/ˈnesəseri/",
       "example": "Water is necessary for life.",
-      "exampleTranslation": "Nước là cần thiết cho sự sống."
+      "exampleVi": "Nước là cần thiết cho sự sống."
     },
     {
       "term": "noisy",
@@ -443,7 +443,7 @@
       "ipaUk": "/ˈnɔɪzi/",
       "ipaUs": "/ˈnɔɪzi/",
       "example": "The classroom was very noisy during the break.",
-      "exampleTranslation": "Lớp học rất ồn ào trong giờ giải lao."
+      "exampleVi": "Lớp học rất ồn ào trong giờ giải lao."
     },
     {
       "term": "normally",
@@ -452,7 +452,7 @@
       "ipaUk": "/ˈnɔːməli/",
       "ipaUs": "/ˈnɔːrməli/",
       "example": "I normally wake up at 7 a.m.",
-      "exampleTranslation": "Tôi thường thức dậy lúc 7 giờ sáng."
+      "exampleVi": "Tôi thường thức dậy lúc 7 giờ sáng."
     },
     {
       "term": "ordinary",
@@ -461,7 +461,7 @@
       "ipaUk": "/ˈɔːdnri/",
       "ipaUs": "/ˈɔːrdneri/",
       "example": "It was just an ordinary day.",
-      "exampleTranslation": "Đó chỉ là một ngày bình thường."
+      "exampleVi": "Đó chỉ là một ngày bình thường."
     },
     {
       "term": "original",
@@ -470,7 +470,7 @@
       "ipaUk": "/əˈrɪdʒənl/",
       "ipaUs": "/əˈrɪdʒənl/",
       "example": "The original plan was to leave at 6 a.m.",
-      "exampleTranslation": "Kế hoạch ban đầu là khởi hành lúc 6 giờ sáng."
+      "exampleVi": "Kế hoạch ban đầu là khởi hành lúc 6 giờ sáng."
     },
     {
       "term": "quality",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈkwɒləti/",
       "ipaUs": "/ˈkwɑːləti/",
       "example": "This phone is of very good quality.",
-      "exampleTranslation": "Chiếc điện thoại này có chất lượng rất tốt."
+      "exampleVi": "Chiếc điện thoại này có chất lượng rất tốt."
     },
     {
       "term": "quietly",
@@ -488,7 +488,7 @@
       "ipaUk": "/ˈkwaɪətli/",
       "ipaUs": "/ˈkwaɪətli/",
       "example": "She spoke quietly so as not to wake the baby.",
-      "exampleTranslation": "Cô ấy nói khẽ để không đánh thức em bé."
+      "exampleVi": "Cô ấy nói khẽ để không đánh thức em bé."
     },
     {
       "term": "rather",
@@ -497,7 +497,7 @@
       "ipaUk": "/ˈrɑːðə(r)/",
       "ipaUs": "/ˈræðər/",
       "example": "I would rather stay home than go out in the rain.",
-      "exampleTranslation": "Tôi thà ở nhà hơn là ra ngoài trời mưa."
+      "exampleVi": "Tôi thà ở nhà hơn là ra ngoài trời mưa."
     },
     {
       "term": "regular",
@@ -506,7 +506,7 @@
       "ipaUk": "/ˈreɡjələ(r)/",
       "ipaUs": "/ˈreɡjələr/",
       "example": "Take regular breaks when you study.",
-      "exampleTranslation": "Hãy nghỉ giải lao đều đặn khi học."
+      "exampleVi": "Hãy nghỉ giải lao đều đặn khi học."
     },
     {
       "term": "safe",
@@ -515,7 +515,7 @@
       "ipaUk": "/seɪf/",
       "ipaUs": "/seɪf/",
       "example": "The children are safe at home with their parents.",
-      "exampleTranslation": "Bọn trẻ an toàn ở nhà với bố mẹ."
+      "exampleVi": "Bọn trẻ an toàn ở nhà với bố mẹ."
     },
     {
       "term": "secret",
@@ -524,7 +524,7 @@
       "ipaUk": "/ˈsiːkrət/",
       "ipaUs": "/ˈsiːkrət/",
       "example": "They have a secret plan.",
-      "exampleTranslation": "Họ có một kế hoạch bí mật."
+      "exampleVi": "Họ có một kế hoạch bí mật."
     },
     {
       "term": "separate",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˈseprət/",
       "ipaUs": "/ˈseprət/",
       "example": "They have separate rooms.",
-      "exampleTranslation": "Họ có những căn phòng riêng biệt."
+      "exampleVi": "Họ có những căn phòng riêng biệt."
     },
     {
       "term": "serious",
@@ -542,7 +542,7 @@
       "ipaUk": "/ˈsɪəriəs/",
       "ipaUs": "/ˈsɪriəs/",
       "example": "He was in a serious accident.",
-      "exampleTranslation": "Anh ấy gặp một tai nạn nghiêm trọng."
+      "exampleVi": "Anh ấy gặp một tai nạn nghiêm trọng."
     },
     {
       "term": "simple",
@@ -551,7 +551,7 @@
       "ipaUk": "/ˈsɪmpl/",
       "ipaUs": "/ˈsɪmpl/",
       "example": "This is a simple question.",
-      "exampleTranslation": "Đây là một câu hỏi đơn giản."
+      "exampleVi": "Đây là một câu hỏi đơn giản."
     },
     {
       "term": "single",
@@ -560,7 +560,7 @@
       "ipaUk": "/ˈsɪŋɡl/",
       "ipaUs": "/ˈsɪŋɡl/",
       "example": "Not a single person came to the meeting.",
-      "exampleTranslation": "Không một người nào đến cuộc họp."
+      "exampleVi": "Không một người nào đến cuộc họp."
     },
     {
       "term": "slowly",
@@ -569,7 +569,7 @@
       "ipaUk": "/ˈsləʊli/",
       "ipaUs": "/ˈsloʊli/",
       "example": "She walked slowly to the door.",
-      "exampleTranslation": "Cô ấy bước chậm rãi về phía cửa."
+      "exampleVi": "Cô ấy bước chậm rãi về phía cửa."
     },
     {
       "term": "soft",
@@ -578,7 +578,7 @@
       "ipaUk": "/sɒft/",
       "ipaUs": "/sɔːft/",
       "example": "The pillow is very soft.",
-      "exampleTranslation": "Cái gối rất mềm."
+      "exampleVi": "Cái gối rất mềm."
     },
     {
       "term": "strange",
@@ -587,7 +587,7 @@
       "ipaUk": "/streɪndʒ/",
       "ipaUs": "/streɪndʒ/",
       "example": "That's a strange noise.",
-      "exampleTranslation": "Đó là một tiếng động lạ."
+      "exampleVi": "Đó là một tiếng động lạ."
     },
     {
       "term": "successful",
@@ -596,7 +596,7 @@
       "ipaUk": "/səkˈsesfl/",
       "ipaUs": "/səkˈsesfl/",
       "example": "She is a successful businesswoman.",
-      "exampleTranslation": "Cô ấy là một nữ doanh nhân thành công."
+      "exampleVi": "Cô ấy là một nữ doanh nhân thành công."
     },
     {
       "term": "thin",
@@ -605,7 +605,7 @@
       "ipaUk": "/θɪn/",
       "ipaUs": "/θɪn/",
       "example": "The paper is very thin.",
-      "exampleTranslation": "Tờ giấy rất mỏng."
+      "exampleVi": "Tờ giấy rất mỏng."
     },
     {
       "term": "typical",
@@ -614,7 +614,7 @@
       "ipaUk": "/ˈtɪpɪkl/",
       "ipaUs": "/ˈtɪpɪkl/",
       "example": "This is a typical Italian restaurant.",
-      "exampleTranslation": "Đây là một nhà hàng Ý điển hình."
+      "exampleVi": "Đây là một nhà hàng Ý điển hình."
     },
     {
       "term": "unfortunately",
@@ -623,7 +623,7 @@
       "ipaUk": "/ʌnˈfɔːtʃənətli/",
       "ipaUs": "/ʌnˈfɔːrtʃənətli/",
       "example": "Unfortunately, we missed the bus.",
-      "exampleTranslation": "Thật không may, chúng tôi đã lỡ xe buýt."
+      "exampleVi": "Thật không may, chúng tôi đã lỡ xe buýt."
     },
     {
       "term": "unusual",
@@ -632,7 +632,7 @@
       "ipaUk": "/ʌnˈjuːʒuəl/",
       "ipaUs": "/ʌnˈjuːʒuəl/",
       "example": "It's unusual to see snow in this region.",
-      "exampleTranslation": "Thật bất thường khi thấy tuyết ở vùng này."
+      "exampleVi": "Thật bất thường khi thấy tuyết ở vùng này."
     },
     {
       "term": "usual",
@@ -641,7 +641,7 @@
       "ipaUk": "/ˈjuːʒuəl/",
       "ipaUs": "/ˈjuːʒuəl/",
       "example": "It is usual for him to arrive early.",
-      "exampleTranslation": "Việc anh ấy đến sớm là chuyện thông thường."
+      "exampleVi": "Việc anh ấy đến sớm là chuyện thông thường."
     },
     {
       "term": "whole",
@@ -650,7 +650,7 @@
       "ipaUk": "/həʊl/",
       "ipaUs": "/hoʊl/",
       "example": "I ate the whole cake.",
-      "exampleTranslation": "Tôi đã ăn toàn bộ cái bánh."
+      "exampleVi": "Tôi đã ăn toàn bộ cái bánh."
     },
     {
       "term": "wide",
@@ -659,7 +659,7 @@
       "ipaUk": "/waɪd/",
       "ipaUs": "/waɪd/",
       "example": "The river is very wide.",
-      "exampleTranslation": "Con sông rất rộng."
+      "exampleVi": "Con sông rất rộng."
     },
     {
       "term": "worse",
@@ -668,7 +668,7 @@
       "ipaUk": "/wɜːs/",
       "ipaUs": "/wɜːrs/",
       "example": "The weather is worse today than yesterday.",
-      "exampleTranslation": "Hôm nay thời tiết tệ hơn hôm qua."
+      "exampleVi": "Hôm nay thời tiết tệ hơn hôm qua."
     },
     {
       "term": "worst",
@@ -677,7 +677,7 @@
       "ipaUk": "/wɜːst/",
       "ipaUs": "/wɜːrst/",
       "example": "This is the worst film I have ever seen.",
-      "exampleTranslation": "Đây là bộ phim tệ nhất mà tôi từng xem."
+      "exampleVi": "Đây là bộ phim tệ nhất mà tôi từng xem."
     }
   ]
 }

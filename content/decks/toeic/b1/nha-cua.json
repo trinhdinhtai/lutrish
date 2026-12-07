@@ -11,7 +11,7 @@
       "ipaUk": "/teɪp/",
       "ipaUs": "/teɪp/",
       "example": "I need some tape to fix the poster.",
-      "exampleTranslation": "Tôi cần một ít băng dính để dán tấm áp phích."
+      "exampleVi": "Tôi cần một ít băng dính để dán tấm áp phích."
     },
     {
       "term": "appointment",
@@ -20,7 +20,7 @@
       "ipaUk": "/əˈpɔɪntmənt/",
       "ipaUs": "/əˈpɔɪntmənt/",
       "example": "I have a doctor's appointment at 3 p.m.",
-      "exampleTranslation": "Tôi có một cuộc hẹn với bác sĩ lúc 3 giờ chiều."
+      "exampleVi": "Tôi có một cuộc hẹn với bác sĩ lúc 3 giờ chiều."
     },
     {
       "term": "bell",
@@ -29,7 +29,7 @@
       "ipaUk": "/bel/",
       "ipaUs": "/bel/",
       "example": "The church bell rings every hour.",
-      "exampleTranslation": "Chuông nhà thờ reo mỗi giờ."
+      "exampleVi": "Chuông nhà thờ reo mỗi giờ."
     },
     {
       "term": "cap",
@@ -38,7 +38,7 @@
       "ipaUk": "/kæp/",
       "ipaUs": "/kæp/",
       "example": "He wore a baseball cap to the game.",
-      "exampleTranslation": "Anh ấy đội mũ lưỡi trai đến trận đấu."
+      "exampleVi": "Anh ấy đội mũ lưỡi trai đến trận đấu."
     },
     {
       "term": "ceiling",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈsiːlɪŋ/",
       "ipaUs": "/ˈsiːlɪŋ/",
       "example": "The ceiling is painted white.",
-      "exampleTranslation": "Trần nhà được sơn màu trắng."
+      "exampleVi": "Trần nhà được sơn màu trắng."
     },
     {
       "term": "cloth",
@@ -56,7 +56,7 @@
       "ipaUk": "/klɒθ/",
       "ipaUs": "/klɔːθ/",
       "example": "She bought some cloth to make a dress.",
-      "exampleTranslation": "Cô ấy đã mua một ít vải để may váy."
+      "exampleVi": "Cô ấy đã mua một ít vải để may váy."
     },
     {
       "term": "container",
@@ -65,7 +65,7 @@
       "ipaUk": "/kənˈteɪnə(r)/",
       "ipaUs": "/kənˈteɪnər/",
       "example": "She put the leftovers in a plastic container.",
-      "exampleTranslation": "Cô ấy để thức ăn thừa vào một hộp nhựa."
+      "exampleVi": "Cô ấy để thức ăn thừa vào một hộp nhựa."
     },
     {
       "term": "convenient",
@@ -74,7 +74,7 @@
       "ipaUk": "/kənˈviːniənt/",
       "ipaUs": "/kənˈviːniənt/",
       "example": "Is it convenient for you to meet at 3 PM?",
-      "exampleTranslation": "Có tiện cho bạn gặp lúc 3 giờ chiều không?"
+      "exampleVi": "Có tiện cho bạn gặp lúc 3 giờ chiều không?"
     },
     {
       "term": "cottage",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈkɒtɪdʒ/",
       "ipaUs": "/ˈkɑːtɪdʒ/",
       "example": "They spent the weekend in a cosy cottage by the lake.",
-      "exampleTranslation": "Họ đã dành cuối tuần trong một ngôi nhà nhỏ ấm cúng bên hồ."
+      "exampleVi": "Họ đã dành cuối tuần trong một ngôi nhà nhỏ ấm cúng bên hồ."
     },
     {
       "term": "cotton",
@@ -92,7 +92,7 @@
       "ipaUk": "/ˈkɒtn/",
       "ipaUs": "/ˈkɑːtn/",
       "example": "This shirt is made of cotton.",
-      "exampleTranslation": "Chiếc áo này được làm từ bông."
+      "exampleVi": "Chiếc áo này được làm từ bông."
     },
     {
       "term": "curtain",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˈkɜːtn/",
       "ipaUs": "/ˈkɜːrtn/",
       "example": "She opened the curtains to let in the sunlight.",
-      "exampleTranslation": "Cô ấy kéo rèm cửa để ánh nắng chiếu vào."
+      "exampleVi": "Cô ấy kéo rèm cửa để ánh nắng chiếu vào."
     },
     {
       "term": "decorate",
@@ -110,7 +110,7 @@
       "ipaUk": "/ˈdekəreɪt/",
       "ipaUs": "/ˈdekəreɪt/",
       "example": "We decorate the house with lights for the holiday.",
-      "exampleTranslation": "Chúng tôi trang trí nhà bằng đèn cho ngày lễ."
+      "exampleVi": "Chúng tôi trang trí nhà bằng đèn cho ngày lễ."
     },
     {
       "term": "diamond",
@@ -119,7 +119,7 @@
       "ipaUk": "/ˈdaɪmənd/",
       "ipaUs": "/ˈdaɪmənd/",
       "example": "She wore a beautiful diamond ring on her finger.",
-      "exampleTranslation": "Cô ấy đeo một chiếc nhẫn kim cương đẹp trên ngón tay."
+      "exampleVi": "Cô ấy đeo một chiếc nhẫn kim cương đẹp trên ngón tay."
     },
     {
       "term": "dressed",
@@ -128,7 +128,7 @@
       "ipaUk": "/drest/",
       "ipaUs": "/drest/",
       "example": "Hurry up, you need to get dressed for school.",
-      "exampleTranslation": "Nhanh lên, con cần mặc quần áo để đi học."
+      "exampleVi": "Nhanh lên, con cần mặc quần áo để đi học."
     },
     {
       "term": "dust",
@@ -137,7 +137,7 @@
       "ipaUk": "/dʌst/",
       "ipaUs": "/dʌst/",
       "example": "She wiped the dust off the shelf with a cloth.",
-      "exampleTranslation": "Cô ấy lau bụi trên kệ bằng một miếng vải."
+      "exampleVi": "Cô ấy lau bụi trên kệ bằng một miếng vải."
     },
     {
       "term": "fashionable",
@@ -146,7 +146,7 @@
       "ipaUk": "/ˈfæʃnəbl/",
       "ipaUs": "/ˈfæʃnəbl/",
       "example": "That coat is very fashionable.",
-      "exampleTranslation": "Cái áo khoác đó rất hợp thời trang."
+      "exampleVi": "Cái áo khoác đó rất hợp thời trang."
     },
     {
       "term": "fence",
@@ -155,7 +155,7 @@
       "ipaUk": "/fens/",
       "ipaUs": "/fens/",
       "example": "They built a wooden fence around the garden.",
-      "exampleTranslation": "Họ đã dựng một hàng rào gỗ quanh khu vườn."
+      "exampleVi": "Họ đã dựng một hàng rào gỗ quanh khu vườn."
     },
     {
       "term": "fold",
@@ -164,7 +164,7 @@
       "ipaUk": "/fəʊld/",
       "ipaUs": "/foʊld/",
       "example": "She folded the letter and put it in an envelope.",
-      "exampleTranslation": "Cô ấy gấp lá thư và cho vào phong bì."
+      "exampleVi": "Cô ấy gấp lá thư và cho vào phong bì."
     },
     {
       "term": "frame",
@@ -173,7 +173,7 @@
       "ipaUk": "/freɪm/",
       "ipaUs": "/freɪm/",
       "example": "The picture frame is made of wood.",
-      "exampleTranslation": "Khung ảnh được làm bằng gỗ."
+      "exampleVi": "Khung ảnh được làm bằng gỗ."
     },
     {
       "term": "garage",
@@ -182,7 +182,7 @@
       "ipaUk": "/ˈɡærɑːʒ/",
       "ipaUs": "/ɡəˈrɑːʒ/",
       "example": "He parked his car in the garage.",
-      "exampleTranslation": "Anh ấy đỗ xe trong nhà để xe."
+      "exampleVi": "Anh ấy đỗ xe trong nhà để xe."
     },
     {
       "term": "glove",
@@ -191,7 +191,7 @@
       "ipaUk": "/ɡlʌv/",
       "ipaUs": "/ɡlʌv/",
       "example": "She put on her gloves before going outside.",
-      "exampleTranslation": "Cô ấy đeo găng tay trước khi ra ngoài."
+      "exampleVi": "Cô ấy đeo găng tay trước khi ra ngoài."
     },
     {
       "term": "heating",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈhiːtɪŋ/",
       "ipaUs": "/ˈhiːtɪŋ/",
       "example": "The heating is on in the winter.",
-      "exampleTranslation": "Hệ thống sưởi được bật vào mùa đông."
+      "exampleVi": "Hệ thống sưởi được bật vào mùa đông."
     },
     {
       "term": "indoor",
@@ -209,7 +209,7 @@
       "ipaUk": "/ˈɪndɔː(r)/",
       "ipaUs": "/ˈɪndɔːr/",
       "example": "We have an indoor swimming pool.",
-      "exampleTranslation": "Chúng tôi có một hồ bơi trong nhà."
+      "exampleVi": "Chúng tôi có một hồ bơi trong nhà."
     },
     {
       "term": "indoors",
@@ -218,7 +218,7 @@
       "ipaUk": "/ˌɪnˈdɔːz/",
       "ipaUs": "/ˌɪnˈdɔːrz/",
       "example": "Let's go indoors; it's starting to rain.",
-      "exampleTranslation": "Chúng ta vào trong nhà đi; trời bắt đầu mưa rồi."
+      "exampleVi": "Chúng ta vào trong nhà đi; trời bắt đầu mưa rồi."
     },
     {
       "term": "leather",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˈleðə(r)/",
       "ipaUs": "/ˈleðər/",
       "example": "She bought a leather jacket.",
-      "exampleTranslation": "Cô ấy đã mua một chiếc áo khoác da."
+      "exampleVi": "Cô ấy đã mua một chiếc áo khoác da."
     },
     {
       "term": "mall",
@@ -236,7 +236,7 @@
       "ipaUk": "/mɔːl/",
       "ipaUs": "/mɔːl/",
       "example": "We went to the mall to buy new clothes.",
-      "exampleTranslation": "Chúng tôi đến trung tâm mua sắm để mua quần áo mới."
+      "exampleVi": "Chúng tôi đến trung tâm mua sắm để mua quần áo mới."
     },
     {
       "term": "marriage",
@@ -245,7 +245,7 @@
       "ipaUk": "/ˈmærɪdʒ/",
       "ipaUs": "/ˈmærɪdʒ/",
       "example": "Their marriage lasted for fifty years.",
-      "exampleTranslation": "Cuộc hôn nhân của họ kéo dài năm mươi năm."
+      "exampleVi": "Cuộc hôn nhân của họ kéo dài năm mươi năm."
     },
     {
       "term": "mess",
@@ -254,7 +254,7 @@
       "ipaUk": "/mes/",
       "ipaUs": "/mes/",
       "example": "The room was a mess after the party.",
-      "exampleTranslation": "Căn phòng là một mớ hỗn độn sau bữa tiệc."
+      "exampleVi": "Căn phòng là một mớ hỗn độn sau bữa tiệc."
     },
     {
       "term": "needle",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈniːdl/",
       "ipaUs": "/ˈniːdl/",
       "example": "She used a needle to sew the button.",
-      "exampleTranslation": "Cô ấy dùng kim để khâu cúc."
+      "exampleVi": "Cô ấy dùng kim để khâu cúc."
     },
     {
       "term": "neighbourhood",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈneɪbəhʊd/",
       "ipaUs": "/ˈneɪbərhʊd/",
       "example": "There is a nice park in our neighbourhood.",
-      "exampleTranslation": "Có một công viên đẹp trong khu phố của chúng tôi."
+      "exampleVi": "Có một công viên đẹp trong khu phố của chúng tôi."
     },
     {
       "term": "pin",
@@ -281,7 +281,7 @@
       "ipaUk": "/pɪn/",
       "ipaUs": "/pɪn/",
       "example": "She used a pin to attach the note to the board.",
-      "exampleTranslation": "Cô ấy dùng ghim để gắn tờ giấy lên bảng."
+      "exampleVi": "Cô ấy dùng ghim để gắn tờ giấy lên bảng."
     },
     {
       "term": "pipe",
@@ -290,7 +290,7 @@
       "ipaUk": "/paɪp/",
       "ipaUs": "/paɪp/",
       "example": "Water flows through the pipe.",
-      "exampleTranslation": "Nước chảy qua đường ống."
+      "exampleVi": "Nước chảy qua đường ống."
     },
     {
       "term": "relative",
@@ -299,7 +299,7 @@
       "ipaUk": "/ˈrelətɪv/",
       "ipaUs": "/ˈrelətɪv/",
       "example": "My relatives live in the countryside.",
-      "exampleTranslation": "Họ hàng của tôi sống ở nông thôn."
+      "exampleVi": "Họ hàng của tôi sống ở nông thôn."
     },
     {
       "term": "rent",
@@ -308,7 +308,7 @@
       "ipaUk": "/rent/",
       "ipaUs": "/rent/",
       "example": "I pay rent every month.",
-      "exampleTranslation": "Tôi trả tiền thuê nhà hàng tháng."
+      "exampleVi": "Tôi trả tiền thuê nhà hàng tháng."
     },
     {
       "term": "shelf",
@@ -317,7 +317,7 @@
       "ipaUk": "/ʃelf/",
       "ipaUs": "/ʃelf/",
       "example": "Put the books back on the shelf.",
-      "exampleTranslation": "Đặt những cuốn sách trở lại kệ."
+      "exampleVi": "Đặt những cuốn sách trở lại kệ."
     },
     {
       "term": "smart",
@@ -326,7 +326,7 @@
       "ipaUk": "/smɑːt/",
       "ipaUs": "/smɑːrt/",
       "example": "He looked very smart in his new suit.",
-      "exampleTranslation": "Anh ấy trông rất lịch sự trong bộ com lê mới."
+      "exampleVi": "Anh ấy trông rất lịch sự trong bộ com lê mới."
     },
     {
       "term": "underwear",
@@ -335,7 +335,7 @@
       "ipaUk": "/ˈʌndəweə(r)/",
       "ipaUs": "/ˈʌndərwer/",
       "example": "He bought new underwear for his trip.",
-      "exampleTranslation": "Anh ấy đã mua đồ lót mới cho chuyến đi của mình."
+      "exampleVi": "Anh ấy đã mua đồ lót mới cho chuyến đi của mình."
     },
     {
       "term": "wool",
@@ -344,7 +344,7 @@
       "ipaUk": "/wʊl/",
       "ipaUs": "/wʊl/",
       "example": "This sweater is made of wool.",
-      "exampleTranslation": "Chiếc áo len này được làm từ len."
+      "exampleVi": "Chiếc áo len này được làm từ len."
     },
     {
       "term": "yard",
@@ -353,7 +353,7 @@
       "ipaUk": "/jɑːd/",
       "ipaUs": "/jɑːrd/",
       "example": "The children are playing in the yard.",
-      "exampleTranslation": "Bọn trẻ đang chơi trong sân."
+      "exampleVi": "Bọn trẻ đang chơi trong sân."
     }
   ]
 }

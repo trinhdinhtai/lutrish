@@ -11,7 +11,7 @@
       "ipaUk": "/ɑːm/",
       "ipaUs": "/ɑːrm/",
       "example": "She broke her arm while playing football.",
-      "exampleTranslation": "Cô ấy bị gãy cánh tay khi chơi bóng đá."
+      "exampleVi": "Cô ấy bị gãy cánh tay khi chơi bóng đá."
     },
     {
       "term": "body",
@@ -20,7 +20,7 @@
       "ipaUk": "/ˈbɒdi/",
       "ipaUs": "/ˈbɑːdi/",
       "example": "Exercise is good for your body.",
-      "exampleTranslation": "Tập thể dục tốt cho cơ thể của bạn."
+      "exampleVi": "Tập thể dục tốt cho cơ thể của bạn."
     },
     {
       "term": "die",
@@ -29,7 +29,7 @@
       "ipaUk": "/daɪ/",
       "ipaUs": "/daɪ/",
       "example": "My grandfather died last year.",
-      "exampleTranslation": "Ông tôi đã chết năm ngoái."
+      "exampleVi": "Ông tôi đã chết năm ngoái."
     },
     {
       "term": "doctor",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈdɒktə(r)/",
       "ipaUs": "/ˈdɑːktər/",
       "example": "The doctor gave me some medicine.",
-      "exampleTranslation": "Bác sĩ đưa cho tôi một ít thuốc."
+      "exampleVi": "Bác sĩ đưa cho tôi một ít thuốc."
     },
     {
       "term": "ear",
@@ -47,7 +47,7 @@
       "ipaUk": "/ɪə(r)/",
       "ipaUs": "/ɪr/",
       "example": "She whispered something in my ear.",
-      "exampleTranslation": "Cô ấy thì thầm điều gì đó vào tai tôi."
+      "exampleVi": "Cô ấy thì thầm điều gì đó vào tai tôi."
     },
     {
       "term": "exercise",
@@ -56,7 +56,7 @@
       "ipaUk": "/ˈeksəsaɪz/",
       "ipaUs": "/ˈeksərsaɪz/",
       "example": "I do exercise every morning.",
-      "exampleTranslation": "Tôi tập thể dục mỗi sáng."
+      "exampleVi": "Tôi tập thể dục mỗi sáng."
     },
     {
       "term": "eye",
@@ -65,7 +65,7 @@
       "ipaUk": "/aɪ/",
       "ipaUs": "/aɪ/",
       "example": "She has beautiful blue eyes.",
-      "exampleTranslation": "Cô ấy có đôi mắt xanh tuyệt đẹp."
+      "exampleVi": "Cô ấy có đôi mắt xanh tuyệt đẹp."
     },
     {
       "term": "face",
@@ -74,7 +74,7 @@
       "ipaUk": "/feɪs/",
       "ipaUs": "/feɪs/",
       "example": "She has a smile on her face.",
-      "exampleTranslation": "Cô ấy có một nụ cười trên khuôn mặt."
+      "exampleVi": "Cô ấy có một nụ cười trên khuôn mặt."
     },
     {
       "term": "fat",
@@ -83,7 +83,7 @@
       "ipaUk": "/fæt/",
       "ipaUs": "/fæt/",
       "example": "The cat is fat.",
-      "exampleTranslation": "Con mèo béo."
+      "exampleVi": "Con mèo béo."
     },
     {
       "term": "fine",
@@ -92,7 +92,7 @@
       "ipaUk": "/faɪn/",
       "ipaUs": "/faɪn/",
       "example": "I'm fine, thank you.",
-      "exampleTranslation": "Tôi khoẻ, cảm ơn bạn."
+      "exampleVi": "Tôi khoẻ, cảm ơn bạn."
     },
     {
       "term": "foot",
@@ -101,7 +101,7 @@
       "ipaUk": "/fʊt/",
       "ipaUs": "/fʊt/",
       "example": "My foot hurts.",
-      "exampleTranslation": "Bàn chân tôi đau."
+      "exampleVi": "Bàn chân tôi đau."
     },
     {
       "term": "gym",
@@ -110,7 +110,7 @@
       "ipaUk": "/dʒɪm/",
       "ipaUs": "/dʒɪm/",
       "example": "I go to the gym every morning before work.",
-      "exampleTranslation": "Tôi đến phòng tập thể dục mỗi sáng trước khi đi làm."
+      "exampleVi": "Tôi đến phòng tập thể dục mỗi sáng trước khi đi làm."
     },
     {
       "term": "hair",
@@ -119,7 +119,7 @@
       "ipaUk": "/heə(r)/",
       "ipaUs": "/her/",
       "example": "She has long brown hair.",
-      "exampleTranslation": "Cô ấy có mái tóc dài màu nâu."
+      "exampleVi": "Cô ấy có mái tóc dài màu nâu."
     },
     {
       "term": "hand",
@@ -128,7 +128,7 @@
       "ipaUk": "/hænd/",
       "ipaUs": "/hænd/",
       "example": "She raised her hand to ask a question.",
-      "exampleTranslation": "Cô ấy giơ tay để hỏi một câu hỏi."
+      "exampleVi": "Cô ấy giơ tay để hỏi một câu hỏi."
     },
     {
       "term": "head",
@@ -137,7 +137,7 @@
       "ipaUk": "/hed/",
       "ipaUs": "/hed/",
       "example": "She has a hat on her head.",
-      "exampleTranslation": "Cô ấy có một chiếc mũ trên đầu."
+      "exampleVi": "Cô ấy có một chiếc mũ trên đầu."
     },
     {
       "term": "health",
@@ -146,7 +146,7 @@
       "ipaUk": "/helθ/",
       "ipaUs": "/helθ/",
       "example": "She is in good health.",
-      "exampleTranslation": "Cô ấy có sức khoẻ tốt."
+      "exampleVi": "Cô ấy có sức khoẻ tốt."
     },
     {
       "term": "healthy",
@@ -155,7 +155,7 @@
       "ipaUk": "/ˈhelθi/",
       "ipaUs": "/ˈhelθi/",
       "example": "My grandfather is 80 but still very healthy.",
-      "exampleTranslation": "Ông tôi đã 80 tuổi nhưng vẫn rất khoẻ mạnh."
+      "exampleVi": "Ông tôi đã 80 tuổi nhưng vẫn rất khoẻ mạnh."
     },
     {
       "term": "hospital",
@@ -164,7 +164,7 @@
       "ipaUk": "/ˈhɒspɪtl/",
       "ipaUs": "/ˈhɑːspɪtl/",
       "example": "She works at the hospital.",
-      "exampleTranslation": "Cô ấy làm việc ở bệnh viện."
+      "exampleVi": "Cô ấy làm việc ở bệnh viện."
     },
     {
       "term": "leg",
@@ -173,7 +173,7 @@
       "ipaUk": "/leɡ/",
       "ipaUs": "/leɡ/",
       "example": "She broke her leg while skiing.",
-      "exampleTranslation": "Cô ấy bị gãy chân khi trượt tuyết."
+      "exampleVi": "Cô ấy bị gãy chân khi trượt tuyết."
     },
     {
       "term": "mouth",
@@ -182,7 +182,7 @@
       "ipaUk": "/maʊθ/",
       "ipaUs": "/maʊθ/",
       "example": "Open your mouth and say 'Ah'.",
-      "exampleTranslation": "Há miệng ra và nói 'A'."
+      "exampleVi": "Há miệng ra và nói 'A'."
     },
     {
       "term": "nose",
@@ -191,7 +191,7 @@
       "ipaUk": "/nəʊz/",
       "ipaUs": "/noʊz/",
       "example": "She has a small nose.",
-      "exampleTranslation": "Cô ấy có cái mũi nhỏ."
+      "exampleVi": "Cô ấy có cái mũi nhỏ."
     },
     {
       "term": "nurse",
@@ -200,7 +200,7 @@
       "ipaUk": "/nɜːs/",
       "ipaUs": "/nɜːrs/",
       "example": "The nurse takes care of the patients.",
-      "exampleTranslation": "Y tá chăm sóc bệnh nhân."
+      "exampleVi": "Y tá chăm sóc bệnh nhân."
     },
     {
       "term": "see",
@@ -209,7 +209,7 @@
       "ipaUk": "/siː/",
       "ipaUs": "/siː/",
       "example": "I can see the mountains from my window.",
-      "exampleTranslation": "Tôi có thể nhìn thấy những ngọn núi từ cửa sổ của mình."
+      "exampleVi": "Tôi có thể nhìn thấy những ngọn núi từ cửa sổ của mình."
     },
     {
       "term": "sick",
@@ -218,7 +218,7 @@
       "ipaUk": "/sɪk/",
       "ipaUs": "/sɪk/",
       "example": "She is sick and cannot come to school.",
-      "exampleTranslation": "Cô ấy bị ốm và không thể đến trường."
+      "exampleVi": "Cô ấy bị ốm và không thể đến trường."
     },
     {
       "term": "strong",
@@ -227,7 +227,7 @@
       "ipaUk": "/strɒŋ/",
       "ipaUs": "/strɔːŋ/",
       "example": "He is very strong and can lift heavy boxes.",
-      "exampleTranslation": "Anh ấy rất khoẻ và có thể nâng những chiếc hộp nặng."
+      "exampleVi": "Anh ấy rất khoẻ và có thể nâng những chiếc hộp nặng."
     },
     {
       "term": "tired",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈtaɪəd/",
       "ipaUs": "/ˈtaɪərd/",
       "example": "I am tired after work.",
-      "exampleTranslation": "Tôi mệt mỏi sau giờ làm."
+      "exampleVi": "Tôi mệt mỏi sau giờ làm."
     },
     {
       "term": "tooth",
@@ -245,7 +245,7 @@
       "ipaUk": "/tuːθ/",
       "ipaUs": "/tuːθ/",
       "example": "I broke a tooth when I fell.",
-      "exampleTranslation": "Tôi bị gãy một chiếc răng khi ngã."
+      "exampleVi": "Tôi bị gãy một chiếc răng khi ngã."
     }
   ]
 }

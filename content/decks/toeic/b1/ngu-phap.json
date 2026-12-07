@@ -11,7 +11,7 @@
       "ipaUk": "/dɪˈspaɪt/",
       "ipaUs": "/dɪˈspaɪt/",
       "example": "Despite the rain, we went out.",
-      "exampleTranslation": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+      "exampleVi": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
     },
     {
       "term": "plus",
@@ -20,7 +20,7 @@
       "ipaUk": "/plʌs/",
       "ipaUs": "/plʌs/",
       "example": "Two plus three equals five.",
-      "exampleTranslation": "Hai cộng ba bằng năm."
+      "exampleVi": "Hai cộng ba bằng năm."
     },
     {
       "term": "nor",
@@ -29,7 +29,7 @@
       "ipaUk": "/nɔː(r)/",
       "ipaUs": "/nɔːr/",
       "example": "He doesn't like tea, nor does he like coffee.",
-      "exampleTranslation": "Anh ấy không thích trà, cũng không thích cà phê."
+      "exampleVi": "Anh ấy không thích trà, cũng không thích cà phê."
     },
     {
       "term": "ours",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈaʊəz/",
       "ipaUs": "/ˈaʊərz/",
       "example": "That car is ours.",
-      "exampleTranslation": "Chiếc xe đó là của chúng tôi."
+      "exampleVi": "Chiếc xe đó là của chúng tôi."
     },
     {
       "term": "plenty",
@@ -47,7 +47,7 @@
       "ipaUk": "/ˈplenti/",
       "ipaUs": "/ˈplenti/",
       "example": "There is plenty of food for everyone.",
-      "exampleTranslation": "Có nhiều thức ăn cho mọi người."
+      "exampleVi": "Có nhiều thức ăn cho mọi người."
     },
     {
       "term": "theirs",
@@ -56,7 +56,7 @@
       "ipaUk": "/ðeəz/",
       "ipaUs": "/ðerz/",
       "example": "That car is theirs.",
-      "exampleTranslation": "Chiếc xe đó là của họ."
+      "exampleVi": "Chiếc xe đó là của họ."
     },
     {
       "term": "though",
@@ -65,7 +65,7 @@
       "ipaUk": "/ðəʊ/",
       "ipaUs": "/ðoʊ/",
       "example": "Though it was raining, we went out.",
-      "exampleTranslation": "Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài."
+      "exampleVi": "Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài."
     },
     {
       "term": "throughout",
@@ -74,7 +74,7 @@
       "ipaUk": "/θruːˈaʊt/",
       "ipaUs": "/θruːˈaʊt/",
       "example": "The news spread throughout the country.",
-      "exampleTranslation": "Tin tức lan truyền khắp cả nước."
+      "exampleVi": "Tin tức lan truyền khắp cả nước."
     },
     {
       "term": "till",
@@ -83,7 +83,7 @@
       "ipaUk": "/tɪl/",
       "ipaUs": "/tɪl/",
       "example": "Wait till I come back.",
-      "exampleTranslation": "Đợi cho đến khi tôi quay lại."
+      "exampleVi": "Đợi cho đến khi tôi quay lại."
     },
     {
       "term": "unless",
@@ -92,7 +92,7 @@
       "ipaUk": "/ənˈles/",
       "ipaUs": "/ənˈles/",
       "example": "You won't pass the exam unless you study harder.",
-      "exampleTranslation": "Bạn sẽ không qua được kỳ thi trừ khi bạn học chăm chỉ hơn."
+      "exampleVi": "Bạn sẽ không qua được kỳ thi trừ khi bạn học chăm chỉ hơn."
     },
     {
       "term": "unlike",
@@ -101,7 +101,7 @@
       "ipaUk": "/ˌʌnˈlaɪk/",
       "ipaUs": "/ˌʌnˈlaɪk/",
       "example": "Unlike his brother, he is very outgoing.",
-      "exampleTranslation": "Không giống anh trai mình, anh ấy rất hướng ngoại."
+      "exampleVi": "Không giống anh trai mình, anh ấy rất hướng ngoại."
     },
     {
       "term": "upon",
@@ -110,7 +110,7 @@
       "ipaUk": "/əˈpɒn/",
       "ipaUs": "/əˈpɑːn/",
       "example": "Upon arrival, please check in at the front desk.",
-      "exampleTranslation": "Khi đến nơi, vui lòng làm thủ tục tại quầy lễ tân."
+      "exampleVi": "Khi đến nơi, vui lòng làm thủ tục tại quầy lễ tân."
     },
     {
       "term": "whatever",
@@ -119,7 +119,7 @@
       "ipaUk": "/wɒtˈevə(r)/",
       "ipaUs": "/wətˈevər/",
       "example": "You can choose whatever you like.",
-      "exampleTranslation": "Bạn có thể chọn bất cứ cái gì bạn thích."
+      "exampleVi": "Bạn có thể chọn bất cứ cái gì bạn thích."
     },
     {
       "term": "whenever",
@@ -128,7 +128,7 @@
       "ipaUk": "/wenˈevə(r)/",
       "ipaUs": "/wenˈevər/",
       "example": "You can call me whenever you need help.",
-      "exampleTranslation": "Bạn có thể gọi tôi bất cứ khi nào bạn cần giúp đỡ."
+      "exampleVi": "Bạn có thể gọi tôi bất cứ khi nào bạn cần giúp đỡ."
     },
     {
       "term": "whether",
@@ -137,7 +137,7 @@
       "ipaUk": "/ˈweðə(r)/",
       "ipaUs": "/ˈweðər/",
       "example": "I don't know whether she will come.",
-      "exampleTranslation": "Tôi không biết liệu cô ấy có đến không."
+      "exampleVi": "Tôi không biết liệu cô ấy có đến không."
     },
     {
       "term": "within",
@@ -146,7 +146,7 @@
       "ipaUk": "/wɪˈðɪn/",
       "ipaUs": "/wɪˈðɪn/",
       "example": "You should receive a reply within a week.",
-      "exampleTranslation": "Bạn sẽ nhận được phản hồi trong vòng một tuần."
+      "exampleVi": "Bạn sẽ nhận được phản hồi trong vòng một tuần."
     }
   ]
 }

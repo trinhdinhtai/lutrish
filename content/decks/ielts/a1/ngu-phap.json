@@ -11,7 +11,7 @@
       "ipaUk": "/əˈbaʊt/",
       "ipaUs": "/əˈbaʊt/",
       "example": "This book is about animals.",
-      "exampleTranslation": "Cuốn sách này nói về động vật."
+      "exampleVi": "Cuốn sách này nói về động vật."
     },
     {
       "term": "above",
@@ -20,7 +20,7 @@
       "ipaUk": "/əˈbʌv/",
       "ipaUs": "/əˈbʌv/",
       "example": "The picture is above the sofa.",
-      "exampleTranslation": "Bức tranh ở trên ghế sofa."
+      "exampleVi": "Bức tranh ở trên ghế sofa."
     },
     {
       "term": "across",
@@ -29,7 +29,7 @@
       "ipaUk": "/əˈkrɒs/",
       "ipaUs": "/əˈkrɔːs/",
       "example": "She walked across the street.",
-      "exampleTranslation": "Cô ấy đi bộ qua đường."
+      "exampleVi": "Cô ấy đi bộ qua đường."
     },
     {
       "term": "after",
@@ -38,7 +38,7 @@
       "ipaUk": "/ˈɑːftə(r)/",
       "ipaUs": "/ˈæftər/",
       "example": "We went home after the film.",
-      "exampleTranslation": "Chúng tôi về nhà sau bộ phim."
+      "exampleVi": "Chúng tôi về nhà sau bộ phim."
     },
     {
       "term": "all",
@@ -47,7 +47,7 @@
       "ipaUk": "/ɔːl/",
       "ipaUs": "/ɔːl/",
       "example": "All the students passed the exam.",
-      "exampleTranslation": "Tất cả học sinh đều đỗ kỳ thi."
+      "exampleVi": "Tất cả học sinh đều đỗ kỳ thi."
     },
     {
       "term": "another",
@@ -56,7 +56,7 @@
       "ipaUk": "/əˈnʌðə(r)/",
       "ipaUs": "/əˈnʌðər/",
       "example": "Can I have another glass of water, please?",
-      "exampleTranslation": "Làm ơn cho tôi một cốc nước nữa được không?"
+      "exampleVi": "Làm ơn cho tôi một cốc nước nữa được không?"
     },
     {
       "term": "any",
@@ -65,7 +65,7 @@
       "ipaUk": "/ˈeni/",
       "ipaUs": "/ˈeni/",
       "example": "Do you have any questions?",
-      "exampleTranslation": "Bạn có câu hỏi nào không?"
+      "exampleVi": "Bạn có câu hỏi nào không?"
     },
     {
       "term": "anyone",
@@ -74,7 +74,7 @@
       "ipaUk": "/ˈeniwʌn/",
       "ipaUs": "/ˈeniwʌn/",
       "example": "Anyone can join the club.",
-      "exampleTranslation": "Bất kỳ ai cũng có thể tham gia câu lạc bộ."
+      "exampleVi": "Bất kỳ ai cũng có thể tham gia câu lạc bộ."
     },
     {
       "term": "anything",
@@ -83,7 +83,7 @@
       "ipaUk": "/ˈeniθɪŋ/",
       "ipaUs": "/ˈeniθɪŋ/",
       "example": "Is there anything I can do to help?",
-      "exampleTranslation": "Có điều gì tôi có thể giúp không?"
+      "exampleVi": "Có điều gì tôi có thể giúp không?"
     },
     {
       "term": "around",
@@ -92,7 +92,7 @@
       "ipaUk": "/əˈraʊnd/",
       "ipaUs": "/əˈraʊnd/",
       "example": "There are trees around the house.",
-      "exampleTranslation": "Có những cái cây xung quanh ngôi nhà."
+      "exampleVi": "Có những cái cây xung quanh ngôi nhà."
     },
     {
       "term": "as",
@@ -101,7 +101,7 @@
       "ipaUk": "/æz/",
       "ipaUs": "/æz/",
       "example": "She works as a teacher.",
-      "exampleTranslation": "Cô ấy làm giáo viên."
+      "exampleVi": "Cô ấy làm giáo viên."
     },
     {
       "term": "at",
@@ -110,7 +110,7 @@
       "ipaUk": "/æt/",
       "ipaUs": "/æt/",
       "example": "She is at the door.",
-      "exampleTranslation": "Cô ấy đang ở cửa."
+      "exampleVi": "Cô ấy đang ở cửa."
     },
     {
       "term": "because",
@@ -119,7 +119,7 @@
       "ipaUk": "/bɪˈkɒz/",
       "ipaUs": "/bɪˈkɔːz/",
       "example": "I stayed home because it was raining.",
-      "exampleTranslation": "Tôi ở nhà bởi vì trời đang mưa."
+      "exampleVi": "Tôi ở nhà bởi vì trời đang mưa."
     },
     {
       "term": "before",
@@ -128,7 +128,7 @@
       "ipaUk": "/bɪˈfɔː(r)/",
       "ipaUs": "/bɪˈfɔːr/",
       "example": "Wash your hands before dinner.",
-      "exampleTranslation": "Rửa tay trước bữa tối."
+      "exampleVi": "Rửa tay trước bữa tối."
     },
     {
       "term": "behind",
@@ -137,7 +137,7 @@
       "ipaUk": "/bɪˈhaɪnd/",
       "ipaUs": "/bɪˈhaɪnd/",
       "example": "The cat is hiding behind the door.",
-      "exampleTranslation": "Con mèo đang trốn phía sau cánh cửa."
+      "exampleVi": "Con mèo đang trốn phía sau cánh cửa."
     },
     {
       "term": "below",
@@ -146,7 +146,7 @@
       "ipaUk": "/bɪˈləʊ/",
       "ipaUs": "/bɪˈloʊ/",
       "example": "The temperature is below zero.",
-      "exampleTranslation": "Nhiệt độ ở dưới không độ."
+      "exampleVi": "Nhiệt độ ở dưới không độ."
     },
     {
       "term": "between",
@@ -155,7 +155,7 @@
       "ipaUk": "/bɪˈtwiːn/",
       "ipaUs": "/bɪˈtwiːn/",
       "example": "The ball is between the two boxes.",
-      "exampleTranslation": "Quả bóng ở giữa hai cái hộp."
+      "exampleVi": "Quả bóng ở giữa hai cái hộp."
     },
     {
       "term": "both",
@@ -164,7 +164,7 @@
       "ipaUk": "/bəʊθ/",
       "ipaUs": "/boʊθ/",
       "example": "Both of my parents are teachers.",
-      "exampleTranslation": "Cả bố và mẹ tôi đều là giáo viên."
+      "exampleVi": "Cả bố và mẹ tôi đều là giáo viên."
     },
     {
       "term": "but",
@@ -173,7 +173,7 @@
       "ipaUk": "/bʌt/",
       "ipaUs": "/bʌt/",
       "example": "I want to go, but I'm too tired.",
-      "exampleTranslation": "Tôi muốn đi, nhưng tôi quá mệt."
+      "exampleVi": "Tôi muốn đi, nhưng tôi quá mệt."
     },
     {
       "term": "by",
@@ -182,7 +182,7 @@
       "ipaUk": "/baɪ/",
       "ipaUs": "/baɪ/",
       "example": "The book was written by a famous author.",
-      "exampleTranslation": "Cuốn sách được viết bởi một tác giả nổi tiếng."
+      "exampleVi": "Cuốn sách được viết bởi một tác giả nổi tiếng."
     },
     {
       "term": "bye",
@@ -191,7 +191,7 @@
       "ipaUk": "/baɪ/",
       "ipaUs": "/baɪ/",
       "example": "Bye! See you tomorrow.",
-      "exampleTranslation": "Tạm biệt! Hẹn gặp bạn ngày mai."
+      "exampleVi": "Tạm biệt! Hẹn gặp bạn ngày mai."
     },
     {
       "term": "during",
@@ -200,7 +200,7 @@
       "ipaUk": "/ˈdjʊərɪŋ/",
       "ipaUs": "/ˈdʊrɪŋ/",
       "example": "I stayed at home during the storm.",
-      "exampleTranslation": "Tôi đã ở nhà trong suốt cơn bão."
+      "exampleVi": "Tôi đã ở nhà trong suốt cơn bão."
     },
     {
       "term": "each",
@@ -209,7 +209,7 @@
       "ipaUk": "/iːtʃ/",
       "ipaUs": "/iːtʃ/",
       "example": "Each student has a book.",
-      "exampleTranslation": "Mỗi học sinh có một quyển sách."
+      "exampleVi": "Mỗi học sinh có một quyển sách."
     },
     {
       "term": "eight",
@@ -218,7 +218,7 @@
       "ipaUk": "/eɪt/",
       "ipaUs": "/eɪt/",
       "example": "I have eight books.",
-      "exampleTranslation": "Tôi có tám quyển sách."
+      "exampleVi": "Tôi có tám quyển sách."
     },
     {
       "term": "eighteen",
@@ -227,7 +227,7 @@
       "ipaUk": "/ˌeɪˈtiːn/",
       "ipaUs": "/ˌeɪˈtiːn/",
       "example": "She is eighteen years old.",
-      "exampleTranslation": "Cô ấy mười tám tuổi."
+      "exampleVi": "Cô ấy mười tám tuổi."
     },
     {
       "term": "eighty",
@@ -236,7 +236,7 @@
       "ipaUk": "/ˈeɪti/",
       "ipaUs": "/ˈeɪti/",
       "example": "My grandfather is eighty years old.",
-      "exampleTranslation": "Ông tôi tám mươi tuổi."
+      "exampleVi": "Ông tôi tám mươi tuổi."
     },
     {
       "term": "eleven",
@@ -245,7 +245,7 @@
       "ipaUk": "/ɪˈlevn/",
       "ipaUs": "/ɪˈlevn/",
       "example": "I have eleven pencils.",
-      "exampleTranslation": "Tôi có mười một cây bút chì."
+      "exampleVi": "Tôi có mười một cây bút chì."
     },
     {
       "term": "enough",
@@ -254,7 +254,7 @@
       "ipaUk": "/ɪˈnʌf/",
       "ipaUs": "/ɪˈnʌf/",
       "example": "We have enough food for everyone.",
-      "exampleTranslation": "Chúng ta có đủ thức ăn cho mọi người."
+      "exampleVi": "Chúng ta có đủ thức ăn cho mọi người."
     },
     {
       "term": "every",
@@ -263,7 +263,7 @@
       "ipaUk": "/ˈevri/",
       "ipaUs": "/ˈevri/",
       "example": "Every student must complete the assignment.",
-      "exampleTranslation": "Mỗi học sinh phải hoàn thành bài tập."
+      "exampleVi": "Mỗi học sinh phải hoàn thành bài tập."
     },
     {
       "term": "everybody",
@@ -272,7 +272,7 @@
       "ipaUk": "/ˈevribɒdi/",
       "ipaUs": "/ˈevribɑːdi/",
       "example": "Everybody enjoyed the party.",
-      "exampleTranslation": "Mọi người đều thích bữa tiệc."
+      "exampleVi": "Mọi người đều thích bữa tiệc."
     },
     {
       "term": "everyone",
@@ -281,7 +281,7 @@
       "ipaUk": "/ˈevriwʌn/",
       "ipaUs": "/ˈevriwʌn/",
       "example": "Everyone is invited to the meeting.",
-      "exampleTranslation": "Mọi người đều được mời đến cuộc họp."
+      "exampleVi": "Mọi người đều được mời đến cuộc họp."
     },
     {
       "term": "everything",
@@ -290,7 +290,7 @@
       "ipaUk": "/ˈevriθɪŋ/",
       "ipaUs": "/ˈevriθɪŋ/",
       "example": "She packed everything she needed for the trip.",
-      "exampleTranslation": "Cô ấy đã đóng gói mọi thứ cần thiết cho chuyến đi."
+      "exampleVi": "Cô ấy đã đóng gói mọi thứ cần thiết cho chuyến đi."
     },
     {
       "term": "few",
@@ -299,7 +299,7 @@
       "ipaUk": "/fjuː/",
       "ipaUs": "/fjuː/",
       "example": "I have a few friends in this city.",
-      "exampleTranslation": "Tôi có một vài người bạn ở thành phố này."
+      "exampleVi": "Tôi có một vài người bạn ở thành phố này."
     },
     {
       "term": "fifteen",
@@ -308,7 +308,7 @@
       "ipaUk": "/ˌfɪfˈtiːn/",
       "ipaUs": "/ˌfɪfˈtiːn/",
       "example": "She made fifteen cupcakes for the party.",
-      "exampleTranslation": "Cô ấy đã làm mười lăm chiếc bánh nướng nhỏ cho bữa tiệc."
+      "exampleVi": "Cô ấy đã làm mười lăm chiếc bánh nướng nhỏ cho bữa tiệc."
     },
     {
       "term": "fifth",
@@ -317,7 +317,7 @@
       "ipaUk": "/fɪfθ/",
       "ipaUs": "/fɪfθ/",
       "example": "He finished in fifth place in the race.",
-      "exampleTranslation": "Anh ấy đã về đích ở vị trí thứ năm trong cuộc đua."
+      "exampleVi": "Anh ấy đã về đích ở vị trí thứ năm trong cuộc đua."
     },
     {
       "term": "fifty",
@@ -326,7 +326,7 @@
       "ipaUk": "/ˈfɪfti/",
       "ipaUs": "/ˈfɪfti/",
       "example": "She is fifty years old.",
-      "exampleTranslation": "Bà ấy năm mươi tuổi."
+      "exampleVi": "Bà ấy năm mươi tuổi."
     },
     {
       "term": "first",
@@ -335,7 +335,7 @@
       "ipaUk": "/fɜːst/",
       "ipaUs": "/fɜːrst/",
       "example": "This is my first time visiting Hanoi.",
-      "exampleTranslation": "Đây là lần đầu tiên tôi đến Hà Nội."
+      "exampleVi": "Đây là lần đầu tiên tôi đến Hà Nội."
     },
     {
       "term": "five",
@@ -344,7 +344,7 @@
       "ipaUk": "/faɪv/",
       "ipaUs": "/faɪv/",
       "example": "I have five apples.",
-      "exampleTranslation": "Tôi có năm quả táo."
+      "exampleVi": "Tôi có năm quả táo."
     },
     {
       "term": "for",
@@ -353,7 +353,7 @@
       "ipaUk": "/fɔː(r)/",
       "ipaUs": "/fɔːr/",
       "example": "This present is for you.",
-      "exampleTranslation": "Món quà này là dành cho bạn."
+      "exampleVi": "Món quà này là dành cho bạn."
     },
     {
       "term": "forty",
@@ -362,7 +362,7 @@
       "ipaUk": "/ˈfɔːti/",
       "ipaUs": "/ˈfɔːrti/",
       "example": "She is forty years old.",
-      "exampleTranslation": "Cô ấy bốn mươi tuổi."
+      "exampleVi": "Cô ấy bốn mươi tuổi."
     },
     {
       "term": "four",
@@ -371,7 +371,7 @@
       "ipaUk": "/fɔː(r)/",
       "ipaUs": "/fɔːr/",
       "example": "I have four apples in my bag.",
-      "exampleTranslation": "Tôi có bốn quả táo trong túi."
+      "exampleVi": "Tôi có bốn quả táo trong túi."
     },
     {
       "term": "fourteen",
@@ -380,7 +380,7 @@
       "ipaUk": "/ˌfɔːˈtiːn/",
       "ipaUs": "/ˌfɔːrˈtiːn/",
       "example": "She is fourteen years old.",
-      "exampleTranslation": "Cô ấy mười bốn tuổi."
+      "exampleVi": "Cô ấy mười bốn tuổi."
     },
     {
       "term": "fourth",
@@ -389,7 +389,7 @@
       "ipaUk": "/fɔːθ/",
       "ipaUs": "/fɔːrθ/",
       "example": "He finished in fourth place in the race.",
-      "exampleTranslation": "Anh ấy về đích ở vị trí thứ tư trong cuộc đua."
+      "exampleVi": "Anh ấy về đích ở vị trí thứ tư trong cuộc đua."
     },
     {
       "term": "from",
@@ -398,7 +398,7 @@
       "ipaUk": "/frɒm/",
       "ipaUs": "/frʌm/",
       "example": "I am from Vietnam.",
-      "exampleTranslation": "Tôi đến từ Việt Nam."
+      "exampleVi": "Tôi đến từ Việt Nam."
     },
     {
       "term": "goodbye",
@@ -407,7 +407,7 @@
       "ipaUk": "/ˌɡʊdˈbaɪ/",
       "ipaUs": "/ˌɡʊdˈbaɪ/",
       "example": "Goodbye! See you tomorrow.",
-      "exampleTranslation": "Tạm biệt! Hẹn gặp lại vào ngày mai."
+      "exampleVi": "Tạm biệt! Hẹn gặp lại vào ngày mai."
     },
     {
       "term": "her",
@@ -416,7 +416,7 @@
       "ipaUk": "/hɜː(r)/",
       "ipaUs": "/hɜːr/",
       "example": "This is her bag.",
-      "exampleTranslation": "Đây là túi của cô ấy."
+      "exampleVi": "Đây là túi của cô ấy."
     },
     {
       "term": "hey",
@@ -425,7 +425,7 @@
       "ipaUk": "/heɪ/",
       "ipaUs": "/heɪ/",
       "example": "Hey, how are you?",
-      "exampleTranslation": "Này, bạn khoẻ không?"
+      "exampleVi": "Này, bạn khoẻ không?"
     },
     {
       "term": "him",
@@ -434,7 +434,7 @@
       "ipaUk": "/hɪm/",
       "ipaUs": "/hɪm/",
       "example": "I saw him at the park yesterday.",
-      "exampleTranslation": "Tôi đã thấy anh ấy ở công viên hôm qua."
+      "exampleVi": "Tôi đã thấy anh ấy ở công viên hôm qua."
     },
     {
       "term": "his",
@@ -443,7 +443,7 @@
       "ipaUk": "/hɪz/",
       "ipaUs": "/hɪz/",
       "example": "This is his book.",
-      "exampleTranslation": "Đây là cuốn sách của anh ấy."
+      "exampleVi": "Đây là cuốn sách của anh ấy."
     },
     {
       "term": "hundred",
@@ -452,7 +452,7 @@
       "ipaUk": "/ˈhʌndrəd/",
       "ipaUs": "/ˈhʌndrəd/",
       "example": "I need a hundred dollars.",
-      "exampleTranslation": "Tôi cần một trăm đô la."
+      "exampleVi": "Tôi cần một trăm đô la."
     },
     {
       "term": "if",
@@ -461,7 +461,7 @@
       "ipaUk": "/ɪf/",
       "ipaUs": "/ɪf/",
       "example": "I will go out if it stops raining.",
-      "exampleTranslation": "Tôi sẽ ra ngoài nếu trời tạnh mưa."
+      "exampleVi": "Tôi sẽ ra ngoài nếu trời tạnh mưa."
     },
     {
       "term": "in",
@@ -470,7 +470,7 @@
       "ipaUk": "/ɪn/",
       "ipaUs": "/ɪn/",
       "example": "The cat is in the box.",
-      "exampleTranslation": "Con mèo ở trong hộp."
+      "exampleVi": "Con mèo ở trong hộp."
     },
     {
       "term": "into",
@@ -479,7 +479,7 @@
       "ipaUk": "/ˈɪntə/",
       "ipaUs": "/ˈɪntə/",
       "example": "She walked into the room.",
-      "exampleTranslation": "Cô ấy bước vào phòng."
+      "exampleVi": "Cô ấy bước vào phòng."
     },
     {
       "term": "its",
@@ -488,7 +488,7 @@
       "ipaUk": "/ɪts/",
       "ipaUs": "/ɪts/",
       "example": "The cat licked its paw.",
-      "exampleTranslation": "Con mèo liếm chân của nó."
+      "exampleVi": "Con mèo liếm chân của nó."
     },
     {
       "term": "last",
@@ -497,7 +497,7 @@
       "ipaUk": "/lɑːst/",
       "ipaUs": "/læst/",
       "example": "December is the last month of the year.",
-      "exampleTranslation": "Tháng mười hai là tháng cuối cùng của năm."
+      "exampleVi": "Tháng mười hai là tháng cuối cùng của năm."
     },
     {
       "term": "lot",
@@ -506,7 +506,7 @@
       "ipaUk": "/lɒt/",
       "ipaUs": "/lɑːt/",
       "example": "She has a lot of friends.",
-      "exampleTranslation": "Cô ấy có nhiều bạn bè."
+      "exampleVi": "Cô ấy có nhiều bạn bè."
     },
     {
       "term": "many",
@@ -515,7 +515,7 @@
       "ipaUk": "/ˈmeni/",
       "ipaUs": "/ˈmeni/",
       "example": "There are many books on the shelf.",
-      "exampleTranslation": "Có nhiều sách trên kệ."
+      "exampleVi": "Có nhiều sách trên kệ."
     },
     {
       "term": "me",
@@ -524,7 +524,7 @@
       "ipaUk": "/miː/",
       "ipaUs": "/miː/",
       "example": "She gave me a book.",
-      "exampleTranslation": "Cô ấy đưa cho tôi một cuốn sách."
+      "exampleVi": "Cô ấy đưa cho tôi một cuốn sách."
     },
     {
       "term": "million",
@@ -533,7 +533,7 @@
       "ipaUk": "/ˈmɪljən/",
       "ipaUs": "/ˈmɪljən/",
       "example": "The city has a million people.",
-      "exampleTranslation": "Thành phố có một triệu người."
+      "exampleVi": "Thành phố có một triệu người."
     },
     {
       "term": "more",
@@ -542,7 +542,7 @@
       "ipaUk": "/mɔː(r)/",
       "ipaUs": "/mɔːr/",
       "example": "I need more time to finish.",
-      "exampleTranslation": "Tôi cần thêm thời gian để hoàn thành."
+      "exampleVi": "Tôi cần thêm thời gian để hoàn thành."
     },
     {
       "term": "most",
@@ -551,7 +551,7 @@
       "ipaUk": "/məʊst/",
       "ipaUs": "/moʊst/",
       "example": "Most students love the summer holidays.",
-      "exampleTranslation": "Hầu hết học sinh đều thích kỳ nghỉ hè."
+      "exampleVi": "Hầu hết học sinh đều thích kỳ nghỉ hè."
     },
     {
       "term": "much",
@@ -560,7 +560,7 @@
       "ipaUk": "/mʌtʃ/",
       "ipaUs": "/mʌtʃ/",
       "example": "I don't have much money.",
-      "exampleTranslation": "Tôi không có nhiều tiền."
+      "exampleVi": "Tôi không có nhiều tiền."
     },
     {
       "term": "near",
@@ -569,7 +569,7 @@
       "ipaUk": "/nɪə(r)/",
       "ipaUs": "/nɪr/",
       "example": "The school is near my house.",
-      "exampleTranslation": "Trường học gần nhà tôi."
+      "exampleVi": "Trường học gần nhà tôi."
     },
     {
       "term": "nine",
@@ -578,7 +578,7 @@
       "ipaUk": "/naɪn/",
       "ipaUs": "/naɪn/",
       "example": "I have nine apples.",
-      "exampleTranslation": "Tôi có chín quả táo."
+      "exampleVi": "Tôi có chín quả táo."
     },
     {
       "term": "nineteen",
@@ -587,7 +587,7 @@
       "ipaUk": "/ˌnaɪnˈtiːn/",
       "ipaUs": "/ˌnaɪnˈtiːn/",
       "example": "She is nineteen years old.",
-      "exampleTranslation": "Cô ấy mười chín tuổi."
+      "exampleVi": "Cô ấy mười chín tuổi."
     },
     {
       "term": "ninety",
@@ -596,7 +596,7 @@
       "ipaUk": "/ˈnaɪnti/",
       "ipaUs": "/ˈnaɪnti/",
       "example": "My grandmother is ninety years old.",
-      "exampleTranslation": "Bà tôi chín mươi tuổi."
+      "exampleVi": "Bà tôi chín mươi tuổi."
     },
     {
       "term": "nobody",
@@ -605,7 +605,7 @@
       "ipaUk": "/ˈnəʊbədi/",
       "ipaUs": "/ˈnoʊbədi/",
       "example": "Nobody answered the phone.",
-      "exampleTranslation": "Không ai nghe máy."
+      "exampleVi": "Không ai nghe máy."
     },
     {
       "term": "nothing",
@@ -614,7 +614,7 @@
       "ipaUk": "/ˈnʌθɪŋ/",
       "ipaUs": "/ˈnʌθɪŋ/",
       "example": "There is nothing in the box.",
-      "exampleTranslation": "Không có gì trong hộp cả."
+      "exampleVi": "Không có gì trong hộp cả."
     },
     {
       "term": "of",
@@ -623,7 +623,7 @@
       "ipaUk": "/ɒv/",
       "ipaUs": "/ʌv/",
       "example": "She is a friend of my sister.",
-      "exampleTranslation": "Cô ấy là bạn của chị gái tôi."
+      "exampleVi": "Cô ấy là bạn của chị gái tôi."
     },
     {
       "term": "oh",
@@ -632,7 +632,7 @@
       "ipaUk": "/əʊ/",
       "ipaUs": "/oʊ/",
       "example": "Oh, I didn't see you there!",
-      "exampleTranslation": "Ồ, tôi không thấy bạn ở đó!"
+      "exampleVi": "Ồ, tôi không thấy bạn ở đó!"
     },
     {
       "term": "on",
@@ -641,7 +641,7 @@
       "ipaUk": "/ɒn/",
       "ipaUs": "/ɑːn/",
       "example": "The book is on the table.",
-      "exampleTranslation": "Cuốn sách ở trên bàn."
+      "exampleVi": "Cuốn sách ở trên bàn."
     },
     {
       "term": "one",
@@ -650,7 +650,7 @@
       "ipaUk": "/wʌn/",
       "ipaUs": "/wʌn/",
       "example": "I have one brother.",
-      "exampleTranslation": "Tôi có một người anh trai."
+      "exampleVi": "Tôi có một người anh trai."
     },
     {
       "term": "opposite",
@@ -659,7 +659,7 @@
       "ipaUk": "/ˈɒpəzɪt/",
       "ipaUs": "/ˈɑːpəzɪt/",
       "example": "The bank is opposite the supermarket.",
-      "exampleTranslation": "Ngân hàng đối diện siêu thị."
+      "exampleVi": "Ngân hàng đối diện siêu thị."
     },
     {
       "term": "our",
@@ -668,7 +668,7 @@
       "ipaUk": "/ˈaʊə(r)/",
       "ipaUs": "/ˈaʊər/",
       "example": "Our house is near the park.",
-      "exampleTranslation": "Nhà của chúng tôi ở gần công viên."
+      "exampleVi": "Nhà của chúng tôi ở gần công viên."
     },
     {
       "term": "over",
@@ -677,7 +677,7 @@
       "ipaUk": "/ˈəʊvə(r)/",
       "ipaUs": "/ˈoʊvər/",
       "example": "She put a blanket over the sleeping child.",
-      "exampleTranslation": "Cô ấy đắp một chiếc chăn lên đứa trẻ đang ngủ."
+      "exampleVi": "Cô ấy đắp một chiếc chăn lên đứa trẻ đang ngủ."
     },
     {
       "term": "please",
@@ -686,7 +686,7 @@
       "ipaUk": "/pliːz/",
       "ipaUs": "/pliːz/",
       "example": "Please sit down.",
-      "exampleTranslation": "Xin vui lòng ngồi xuống."
+      "exampleVi": "Xin vui lòng ngồi xuống."
     },
     {
       "term": "second",
@@ -695,7 +695,7 @@
       "ipaUk": "/ˈsekənd/",
       "ipaUs": "/ˈsekənd/",
       "example": "This is my second cup of coffee.",
-      "exampleTranslation": "Đây là tách cà phê thứ hai của tôi."
+      "exampleVi": "Đây là tách cà phê thứ hai của tôi."
     },
     {
       "term": "seven",
@@ -704,7 +704,7 @@
       "ipaUk": "/ˈsevn/",
       "ipaUs": "/ˈsevn/",
       "example": "I have seven apples.",
-      "exampleTranslation": "Tôi có bảy quả táo."
+      "exampleVi": "Tôi có bảy quả táo."
     },
     {
       "term": "seventeen",
@@ -713,7 +713,7 @@
       "ipaUk": "/ˌsevnˈtiːn/",
       "ipaUs": "/ˌsevnˈtiːn/",
       "example": "She is seventeen years old.",
-      "exampleTranslation": "Cô ấy mười bảy tuổi."
+      "exampleVi": "Cô ấy mười bảy tuổi."
     },
     {
       "term": "seventy",
@@ -722,7 +722,7 @@
       "ipaUk": "/ˈsevnti/",
       "ipaUs": "/ˈsevnti/",
       "example": "My grandmother is seventy years old.",
-      "exampleTranslation": "Bà tôi bảy mươi tuổi."
+      "exampleVi": "Bà tôi bảy mươi tuổi."
     },
     {
       "term": "six",
@@ -731,7 +731,7 @@
       "ipaUk": "/sɪks/",
       "ipaUs": "/sɪks/",
       "example": "I have six apples.",
-      "exampleTranslation": "Tôi có sáu quả táo."
+      "exampleVi": "Tôi có sáu quả táo."
     },
     {
       "term": "sixteen",
@@ -740,7 +740,7 @@
       "ipaUk": "/ˌsɪksˈtiːn/",
       "ipaUs": "/ˌsɪksˈtiːn/",
       "example": "She is sixteen years old.",
-      "exampleTranslation": "Cô ấy mười sáu tuổi."
+      "exampleVi": "Cô ấy mười sáu tuổi."
     },
     {
       "term": "sixty",
@@ -749,7 +749,7 @@
       "ipaUk": "/ˈsɪksti/",
       "ipaUs": "/ˈsɪksti/",
       "example": "My father is sixty years old.",
-      "exampleTranslation": "Bố tôi sáu mươi tuổi."
+      "exampleVi": "Bố tôi sáu mươi tuổi."
     },
     {
       "term": "some",
@@ -758,7 +758,7 @@
       "ipaUk": "/sʌm/",
       "ipaUs": "/sʌm/",
       "example": "There are some apples on the table.",
-      "exampleTranslation": "Có một vài quả táo trên bàn."
+      "exampleVi": "Có một vài quả táo trên bàn."
     },
     {
       "term": "somebody",
@@ -767,7 +767,7 @@
       "ipaUk": "/ˈsʌmbədi/",
       "ipaUs": "/ˈsʌmbədi/",
       "example": "Somebody left their bag here.",
-      "exampleTranslation": "Ai đó đã để quên túi ở đây."
+      "exampleVi": "Ai đó đã để quên túi ở đây."
     },
     {
       "term": "someone",
@@ -776,7 +776,7 @@
       "ipaUk": "/ˈsʌmwʌn/",
       "ipaUs": "/ˈsʌmwʌn/",
       "example": "Someone is knocking on the door.",
-      "exampleTranslation": "Có ai đó đang gõ cửa."
+      "exampleVi": "Có ai đó đang gõ cửa."
     },
     {
       "term": "something",
@@ -785,7 +785,7 @@
       "ipaUk": "/ˈsʌmθɪŋ/",
       "ipaUs": "/ˈsʌmθɪŋ/",
       "example": "I want to eat something sweet.",
-      "exampleTranslation": "Tôi muốn ăn cái gì đó ngọt."
+      "exampleVi": "Tôi muốn ăn cái gì đó ngọt."
     },
     {
       "term": "ten",
@@ -794,7 +794,7 @@
       "ipaUk": "/ten/",
       "ipaUs": "/ten/",
       "example": "I have ten fingers.",
-      "exampleTranslation": "Tôi có mười ngón tay."
+      "exampleVi": "Tôi có mười ngón tay."
     },
     {
       "term": "than",
@@ -803,7 +803,7 @@
       "ipaUk": "/ðæn/",
       "ipaUs": "/ðæn/",
       "example": "She is taller than me.",
-      "exampleTranslation": "Cô ấy cao hơn tôi."
+      "exampleVi": "Cô ấy cao hơn tôi."
     },
     {
       "term": "thanks",
@@ -812,7 +812,7 @@
       "ipaUk": "/θæŋks/",
       "ipaUs": "/θæŋks/",
       "example": "Thanks for your help!",
-      "exampleTranslation": "Cảm ơn sự giúp đỡ của bạn!"
+      "exampleVi": "Cảm ơn sự giúp đỡ của bạn!"
     },
     {
       "term": "that",
@@ -821,7 +821,7 @@
       "ipaUk": "/ðæt/",
       "ipaUs": "/ðæt/",
       "example": "That is my car.",
-      "exampleTranslation": "Đó là xe của tôi."
+      "exampleVi": "Đó là xe của tôi."
     },
     {
       "term": "their",
@@ -830,7 +830,7 @@
       "ipaUk": "/ðeə(r)/",
       "ipaUs": "/ðer/",
       "example": "Their house is big.",
-      "exampleTranslation": "Nhà của họ thì lớn."
+      "exampleVi": "Nhà của họ thì lớn."
     },
     {
       "term": "them",
@@ -839,7 +839,7 @@
       "ipaUk": "/ðem/",
       "ipaUs": "/ðem/",
       "example": "I saw them at the park.",
-      "exampleTranslation": "Tôi đã thấy họ ở công viên."
+      "exampleVi": "Tôi đã thấy họ ở công viên."
     },
     {
       "term": "third",
@@ -848,7 +848,7 @@
       "ipaUk": "/θɜːd/",
       "ipaUs": "/θɜːrd/",
       "example": "This is my third cup of coffee.",
-      "exampleTranslation": "Đây là tách cà phê thứ ba của tôi."
+      "exampleVi": "Đây là tách cà phê thứ ba của tôi."
     },
     {
       "term": "thirteen",
@@ -857,7 +857,7 @@
       "ipaUk": "/ˌθɜːˈtiːn/",
       "ipaUs": "/ˌθɜːrˈtiːn/",
       "example": "She is thirteen years old.",
-      "exampleTranslation": "Cô ấy mười ba tuổi."
+      "exampleVi": "Cô ấy mười ba tuổi."
     },
     {
       "term": "thirty",
@@ -866,7 +866,7 @@
       "ipaUk": "/ˈθɜːti/",
       "ipaUs": "/ˈθɜːrti/",
       "example": "There are thirty students in the class.",
-      "exampleTranslation": "Có ba mươi học sinh trong lớp."
+      "exampleVi": "Có ba mươi học sinh trong lớp."
     },
     {
       "term": "thousand",
@@ -875,7 +875,7 @@
       "ipaUk": "/ˈθaʊznd/",
       "ipaUs": "/ˈθaʊznd/",
       "example": "There are a thousand people in the hall.",
-      "exampleTranslation": "Có một nghìn người trong hội trường."
+      "exampleVi": "Có một nghìn người trong hội trường."
     },
     {
       "term": "three",
@@ -884,7 +884,7 @@
       "ipaUk": "/θriː/",
       "ipaUs": "/θriː/",
       "example": "I have three apples.",
-      "exampleTranslation": "Tôi có ba quả táo."
+      "exampleVi": "Tôi có ba quả táo."
     },
     {
       "term": "through",
@@ -893,7 +893,7 @@
       "ipaUk": "/θruː/",
       "ipaUs": "/θruː/",
       "example": "The train goes through the tunnel.",
-      "exampleTranslation": "Tàu đi qua đường hầm."
+      "exampleVi": "Tàu đi qua đường hầm."
     },
     {
       "term": "to",
@@ -902,7 +902,7 @@
       "ipaUk": "/tuː/",
       "ipaUs": "/tuː/",
       "example": "She is going to the shop.",
-      "exampleTranslation": "Cô ấy đang đi đến cửa hàng."
+      "exampleVi": "Cô ấy đang đi đến cửa hàng."
     },
     {
       "term": "twelve",
@@ -911,7 +911,7 @@
       "ipaUk": "/twelv/",
       "ipaUs": "/twelv/",
       "example": "There are twelve months in a year.",
-      "exampleTranslation": "Có mười hai tháng trong một năm."
+      "exampleVi": "Có mười hai tháng trong một năm."
     },
     {
       "term": "twenty",
@@ -920,7 +920,7 @@
       "ipaUk": "/ˈtwenti/",
       "ipaUs": "/ˈtwenti/",
       "example": "She is twenty years old.",
-      "exampleTranslation": "Cô ấy hai mươi tuổi."
+      "exampleVi": "Cô ấy hai mươi tuổi."
     },
     {
       "term": "two",
@@ -929,7 +929,7 @@
       "ipaUk": "/tuː/",
       "ipaUs": "/tuː/",
       "example": "I have two cats.",
-      "exampleTranslation": "Tôi có hai con mèo."
+      "exampleVi": "Tôi có hai con mèo."
     },
     {
       "term": "under",
@@ -938,7 +938,7 @@
       "ipaUk": "/ˈʌndə(r)/",
       "ipaUs": "/ˈʌndər/",
       "example": "The cat is under the table.",
-      "exampleTranslation": "Con mèo ở dưới bàn."
+      "exampleVi": "Con mèo ở dưới bàn."
     },
     {
       "term": "until",
@@ -947,7 +947,7 @@
       "ipaUk": "/ənˈtɪl/",
       "ipaUs": "/ənˈtɪl/",
       "example": "The shop is open until 8 p.m.",
-      "exampleTranslation": "Cửa hàng mở cửa đến 8 giờ tối."
+      "exampleVi": "Cửa hàng mở cửa đến 8 giờ tối."
     },
     {
       "term": "us",
@@ -956,7 +956,7 @@
       "ipaUk": "/ʌs/",
       "ipaUs": "/ʌs/",
       "example": "They invited us to the party.",
-      "exampleTranslation": "Họ đã mời chúng tôi đến bữa tiệc."
+      "exampleVi": "Họ đã mời chúng tôi đến bữa tiệc."
     },
     {
       "term": "what",
@@ -965,7 +965,7 @@
       "ipaUk": "/wɒt/",
       "ipaUs": "/wʌt/",
       "example": "What do you mean?",
-      "exampleTranslation": "Ý bạn là gì?"
+      "exampleVi": "Ý bạn là gì?"
     },
     {
       "term": "which",
@@ -974,7 +974,7 @@
       "ipaUk": "/wɪtʃ/",
       "ipaUs": "/wɪtʃ/",
       "example": "Which book is yours?",
-      "exampleTranslation": "Cuốn sách nào là của bạn?"
+      "exampleVi": "Cuốn sách nào là của bạn?"
     },
     {
       "term": "who",
@@ -983,7 +983,7 @@
       "ipaUk": "/huː/",
       "ipaUs": "/huː/",
       "example": "Who is that woman?",
-      "exampleTranslation": "Người phụ nữ đó là ai?"
+      "exampleVi": "Người phụ nữ đó là ai?"
     },
     {
       "term": "with",
@@ -992,7 +992,7 @@
       "ipaUk": "/wɪð/",
       "ipaUs": "/wɪð/",
       "example": "I went to the park with my friends.",
-      "exampleTranslation": "Tôi đã đi công viên với bạn bè."
+      "exampleVi": "Tôi đã đi công viên với bạn bè."
     },
     {
       "term": "without",
@@ -1001,7 +1001,7 @@
       "ipaUk": "/wɪˈðaʊt/",
       "ipaUs": "/wɪˈðaʊt/",
       "example": "I can't live without music.",
-      "exampleTranslation": "Tôi không thể sống thiếu âm nhạc."
+      "exampleVi": "Tôi không thể sống thiếu âm nhạc."
     },
     {
       "term": "yeah",
@@ -1010,7 +1010,7 @@
       "ipaUk": "/jeə/",
       "ipaUs": "/jæ/",
       "example": "Yeah, I will come to the party.",
-      "exampleTranslation": "Ừ, tôi sẽ đến bữa tiệc."
+      "exampleVi": "Ừ, tôi sẽ đến bữa tiệc."
     },
     {
       "term": "your",
@@ -1019,7 +1019,7 @@
       "ipaUk": "/jɔː(r)/",
       "ipaUs": "/jʊr/",
       "example": "This is your book.",
-      "exampleTranslation": "Đây là sách của bạn."
+      "exampleVi": "Đây là sách của bạn."
     },
     {
       "term": "yourself",
@@ -1028,7 +1028,7 @@
       "ipaUk": "/jɔːˈself/",
       "ipaUs": "/jɔːrˈself/",
       "example": "You can do it yourself.",
-      "exampleTranslation": "Bạn có thể tự làm điều đó."
+      "exampleVi": "Bạn có thể tự làm điều đó."
     }
   ]
 }
