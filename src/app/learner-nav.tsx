@@ -34,11 +34,11 @@ type NavItem = {
 const ITEMS: NavItem[] = [
   { href: "/", label: "Trang chủ", short: "Trang chủ", icon: House, matches: (p) => p === "/" },
   {
-    href: "/hoc/on-tap",
+    href: "/tu-vung/on-tap",
     label: "Ôn tập",
     short: "Ôn tập",
     icon: Layers,
-    matches: (p) => p.startsWith("/hoc/on-tap"),
+    matches: (p) => p.startsWith("/tu-vung/on-tap"),
     soon: true,
   },
   {

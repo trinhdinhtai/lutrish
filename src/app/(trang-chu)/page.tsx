@@ -100,7 +100,7 @@ function ReviewToday({
       </dl>
       {review.next ? (
         <Link
-          href="/hoc/on-tap"
+          href="/tu-vung/on-tap"
           className={buttonVariants({
             size: "lg",
             className: "h-11 w-full sm:w-auto sm:self-start sm:px-8",
