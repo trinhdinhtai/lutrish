@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
+import { Kbd } from "@/components/ui/kbd";
 import type { Accent, Rating, ReviewItem } from "@/core";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
@@ -17,7 +18,25 @@ import { rateAction } from "./actions";
  * side facing away is hidden, so only one is ever seen.
  */
 const face =
-  "flex flex-col items-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 backface-hidden";
+  "relative flex flex-col items-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 backface-hidden";
+
+/** Content over a face's FlipButton, so its own buttons stay on top. */
+const onTop = "relative z-10";
+
+/**
+ * The whole of a face, so the Card can be turned from the keyboard and
+ * named for a screen reader; its click is the Card's, caught above it.
+ */
+function FlipButton({ label }: { label: string }) {
+  return (
+    <button
+      type="button"
+      data-flip
+      aria-label={label}
+      className="absolute inset-0 rounded-2xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+    />
+  );
+}
 
 const ratings: { rating: Rating; label: string }[] = [
   { rating: "again", label: "Quên" },
@@ -28,25 +47,38 @@ const ratings: { rating: Rating; label: string }[] = [
 
 export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent }) {
   const [flipped, setFlipped] = useState(false);
+  /** Whether the Card turns with a flip; off for the reset after a rating. */
+  const [animate, setAnimate] = useState(false);
   const [pending, startTransition] = useTransition();
   const { word } = item;
+
+  function flip() {
+    setAnimate(true);
+    setFlipped((f) => !f);
+  }
 
   function rate(rating: Rating) {
     if (pending) return;
     startTransition(async () => {
       await rateAction(item.wordId, rating);
-      // The same Card can come straight back, so start face down again.
+      // The same Card can come straight back: start face down at once, so
+      // its answer never shows on the way round.
+      setAnimate(false);
       setFlipped(false);
     });
   }
 
-  // Space flips the Card; 1–4 rate it.
+  // Space or Enter turns the Card either way; 1–4 rate it.
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
       if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
-      if (!flipped && (event.key === " " || event.key === "Enter")) {
+      // Leave Space and Enter to another control in focus, such as a rating.
+      const target = event.target as HTMLElement;
+      const onOtherControl =
+        target.closest("button, a, input, textarea, select") && !target.closest("[data-flip]");
+      if ((event.key === " " || event.key === "Enter") && !onOtherControl) {
         event.preventDefault();
-        setFlipped(true);
+        flip();
       } else if (flipped && ["1", "2", "3", "4"].includes(event.key)) {
         rate(ratings[Number(event.key) - 1].rating);
       }
@@ -56,7 +88,7 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
   });
 
   const term = (
-    <div className="relative z-10 flex items-center gap-1">
+    <div className={cn(onTop, "flex items-center gap-1")}>
       <h1 lang="en" className="font-term text-4xl font-bold break-words">
         {word.term}
       </h1>
@@ -68,25 +100,23 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
     <div className="flex flex-1 flex-col gap-4">
       {/* Both faces share one grid cell, so the Card is as tall as its back. */}
       <div className="flex flex-1 flex-col perspective-[1600px]">
+        {/* A tap anywhere on the Card turns it, bar its own buttons and links.
+            It is caught here: once turned, a tap lands on this, not on a face. */}
         <div
+          onClick={(event) => {
+            const target = event.target as HTMLElement;
+            if (target.closest("a, button") && !target.closest("[data-flip]")) return;
+            flip();
+          }}
           className={cn(
-            "grid flex-1 transform-3d *:col-start-1 *:row-start-1",
-            flipped && "rotate-y-180 transition-transform duration-500 ease-out motion-reduce:transition-none",
+            "grid flex-1 cursor-pointer transform-3d *:col-start-1 *:row-start-1",
+            flipped && "rotate-y-180",
+            animate && "transition-transform duration-500 ease-out motion-reduce:transition-none",
           )}
         >
-          <section
-            aria-hidden={flipped}
-            inert={flipped}
-            className={cn(face, "relative justify-center")}
-          >
+          <section aria-hidden={flipped} inert={flipped} className={cn(face, "justify-center")}>
             {term}
-            {/* The whole front is the way to turn the Card over. */}
-            <button
-              type="button"
-              aria-label="Lật thẻ"
-              onClick={() => setFlipped(true)}
-              className="absolute inset-0 rounded-2xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
-            />
+            <FlipButton label="Lật thẻ" />
           </section>
           <section
             aria-hidden={!flipped}
@@ -94,8 +124,9 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
             inert={!flipped}
             className={cn(face, "rotate-y-180 justify-center")}
           >
+            <FlipButton label="Lật lại mặt trước" />
             {term}
-            <div className="flex w-full flex-col items-center gap-4">
+            <div className={cn(onTop, "flex w-full flex-col items-center gap-4")}>
               <p className="text-muted-foreground">
                 <Ipa word={word} accent={accent} />
                 <span aria-hidden> · </span>
@@ -132,15 +163,23 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
       ) : (
         // Where the ratings will be, so nothing jumps when the Card turns.
         <p className="flex h-14 items-center justify-center text-sm text-muted-foreground">
-          <span>
-            Nhớ nghĩa của từ rồi lật thẻ để kiểm tra
-            <span className="hidden sm:inline">
-              {" · "}
-              <kbd className="font-sans">Space</kbd>
-            </span>
-          </span>
+          Nhớ nghĩa của từ rồi chạm vào thẻ để kiểm tra
         </p>
       )}
+
+      {/* The keys, for those with a keyboard; one line whichever face is up. */}
+      <p
+        aria-hidden
+        className="-mt-1 hidden items-center justify-center gap-1.5 text-xs text-muted-foreground sm:flex"
+      >
+        <Kbd>Space</Kbd> {flipped ? "lật lại" : "lật thẻ"}
+        {flipped && (
+          <>
+            <span className="mx-1">·</span>
+            <Kbd>1</Kbd>–<Kbd>4</Kbd> chấm
+          </>
+        )}
+      </p>
     </div>
   );
 }
