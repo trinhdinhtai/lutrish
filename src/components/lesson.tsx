@@ -55,7 +55,7 @@ import {
 import { Ipa } from "@/app/ipa";
 import { sayWord, WordAudioButton } from "@/components/word-audio-button";
 import { WordDefinition } from "@/components/word-definition";
-import { WordExample } from "@/components/word-example";
+import { ExampleBox } from "@/components/word-example";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 // Lessons on Words, shared by Học từ mới and Luyện lại.
@@ -400,22 +400,12 @@ export function WordFace({
 /** The meaning, Definition and example of the Word, as the back of its Card shows them. */
 export function WordBack({ word }: { word: LibraryWord }) {
   return (
-    <div className="flex w-full flex-col items-center gap-4">
-      <p className="text-2xl font-semibold text-balance sm:text-3xl">{word.meaning}</p>
-      <WordDefinition word={word} />
-      <ExampleBox word={word} />
-    </div>
-  );
-}
-
-/** The Word in its example sentence, with the sentence in Vietnamese. */
-function ExampleBox({ word }: { word: LibraryWord }) {
-  return (
-    <div className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left">
-      <p lang="en" className="font-medium">
-        <WordExample word={word} />
-      </p>
-      <p className="text-sm text-muted-foreground">{word.exampleTranslation}</p>
+    <div className="flex w-full flex-col gap-4 text-left">
+      <p className="text-2xl font-semibold text-pretty sm:text-3xl">{word.meaning}</p>
+      <div className="flex w-full flex-col gap-3">
+        <WordDefinition word={word} />
+        <ExampleBox word={word} />
+      </div>
     </div>
   );
 }
