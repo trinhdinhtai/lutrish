@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { CircleCheck, Flame, Play } from "lucide-react";
+import type { ReactNode } from "react";
+import { CircleCheck, Play } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -17,15 +18,12 @@ const panel = "grid rounded-2xl bg-card ring-1 ring-foreground/10";
 export function TodayPanel({
   progress,
   resume,
-  withStats = true,
 }: {
   progress: LearnerProgress;
   /** The Deck in progress the Learner last sorted a Word of, if any. */
   resume?: DeckInProgress;
-  /** Words learned and the Streak; off where the page shows them already. */
-  withStats?: boolean;
 }) {
-  const { dueToday, learnedWordCount, streak } = progress;
+  const { dueToday, learnedWordCount, reviewCount, accuracy } = progress;
   const dueTomorrow = progress.forecast[0]?.dueCount ?? 0;
   const due = dueToday > 0;
 
@@ -34,14 +32,28 @@ export function TodayPanel({
       aria-labelledby="thong-ke-hoc-tap"
       className={cn(panel, resume && "md:grid-cols-2")}
     >
-      <div className="flex flex-col gap-4 p-5 sm:p-6">
+      <div className="@container flex flex-col gap-4 p-5 sm:p-6">
         <h2 id="thong-ke-hoc-tap" className="font-medium">
           Thống kê học tập
         </h2>
-        <p className="flex items-baseline gap-2">
-          <span className="text-4xl font-semibold tracking-tight tabular-nums">{dueToday}</span>
-          <span className="text-muted-foreground">thẻ đến hạn</span>
-        </p>
+        <dl className="grid grid-cols-2 gap-x-6 gap-y-4 @md:grid-cols-4">
+          <Figure label="Tổng số thẻ" value={count(learnedWordCount)} />
+          <Figure label="Đến hạn" value={count(dueToday)} />
+          <Figure label="Lần ôn tập" value={count(reviewCount)} />
+          <Figure
+            label="Độ chính xác"
+            value={
+              accuracy === null ? (
+                <>
+                  <span aria-hidden>—</span>
+                  <span className="sr-only">chưa có lượt ôn nào trong 30 ngày</span>
+                </>
+              ) : (
+                `${Math.round(accuracy * 100)}%`
+              )
+            }
+          />
+        </dl>
         {due ? (
           <Link
             href="/tu-vung/on-tap"
@@ -63,23 +75,23 @@ export function TodayPanel({
             </span>
           </p>
         )}
-        {withStats && (
-          <p className="mt-auto flex flex-wrap items-center gap-x-1.5 text-sm text-muted-foreground">
-            <span>
-              <span className="font-medium text-foreground tabular-nums">{learnedWordCount}</span>{" "}
-              từ đã học
-            </span>
-            <span aria-hidden>·</span>
-            <span className="inline-flex items-center gap-1">
-              <Flame aria-hidden className="size-4 text-primary" />
-              Chuỗi{" "}
-              <span className="font-medium text-foreground tabular-nums">{streak}</span> ngày
-            </span>
-          </p>
-        )}
       </div>
       {resume && <Resume deck={resume} primary={!due} />}
     </section>
+  );
+}
+
+/** A count as Vietnamese write it: 1.204. */
+function count(n: number) {
+  return n.toLocaleString("vi-VN");
+}
+
+function Figure({ label, value }: { label: string; value: ReactNode }) {
+  return (
+    <div className="flex flex-col gap-1">
+      <dt className="text-sm text-muted-foreground">{label}</dt>
+      <dd className="text-2xl font-semibold tracking-tight tabular-nums">{value}</dd>
+    </div>
   );
 }
 
@@ -128,9 +140,8 @@ export function TodayPanelSkeleton() {
     <div className={cn(panel, "md:grid-cols-2")} aria-hidden>
       <div className="flex flex-col gap-4 p-5 sm:p-6">
         <Skeleton className="h-5 w-32" />
-        <Skeleton className="h-10 w-40" />
+        <Skeleton className="h-14 w-full" />
         <Skeleton className="h-11 w-full sm:w-36" />
-        <Skeleton className="h-4 w-48" />
       </div>
       <div className="hidden flex-col gap-4 border-l p-5 sm:p-6 md:flex">
         <Skeleton className="h-5 w-20" />

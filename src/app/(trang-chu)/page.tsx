@@ -51,8 +51,7 @@ async function Today() {
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8 lg:gap-y-10">
         <div className="lg:col-start-1">
           {progress.learnedWordCount > 0 ? (
-            // The Streak panel beside it has the learned Words and Streak.
-            <TodayPanel progress={progress} resume={inProgress[0]} withStats={false} />
+            <TodayPanel progress={progress} resume={inProgress[0]} />
           ) : (
             <FirstWords />
           )}
