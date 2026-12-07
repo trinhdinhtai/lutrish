@@ -486,6 +486,10 @@ function Feedback({ correct, children }: { correct: boolean; children: ReactNode
   );
 }
 
+/** A key on a button, in the button's own colour: the Quiz options' A–D and the Rating keys in Ôn tập. */
+export const keycap =
+  "bg-background/80 font-semibold text-current shadow-[0_1px_0_0] shadow-current/20 ring-1 ring-current/25";
+
 const OPTION_KEYS = ["A", "B", "C", "D"];
 
 /** How long a right answer stays marked before the next question: the pop, then a beat to see it. */
@@ -601,7 +605,7 @@ function QuizStep({
                 {/* The option's letter, as the Rating keys in Ôn tập; the key picks it too. */}
                 <Kbd
                   aria-hidden
-                  className="size-6 shrink-0 bg-background/80 font-semibold text-current shadow-[0_1px_0_0] shadow-current/15 ring-1 ring-current/20"
+                  className={cn(keycap, "size-6 shrink-0")}
                 >
                   {OPTION_KEYS[i]}
                 </Kbd>
