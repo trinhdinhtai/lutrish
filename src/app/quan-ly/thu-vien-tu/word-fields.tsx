@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
-import { PARTS_OF_SPEECH, type LibraryWordInput } from "@/core";
+import { DEFINITION_MAX_LENGTH, PARTS_OF_SPEECH, type LibraryWordInput } from "@/core";
 import { WORD_FIELD_LABELS } from "./word-form";
 
 const PART_OF_SPEECH_ITEMS = PARTS_OF_SPEECH.map((value) => ({
@@ -69,8 +69,8 @@ export function TermFields({
 }
 
 /**
- * The meaning, IPA and example of a Library Word, submitted with their
- * form under their LibraryWordInput names.
+ * The meaning, IPA, example and Definition of a Library Word, submitted
+ * with their form under their LibraryWordInput names.
  */
 export function ContentFields({
   word,
@@ -91,6 +91,13 @@ export function ContentFields({
       </div>
       <TextField field="example" {...props} />
       <TextField field="exampleTranslation" {...props} />
+      <TextField field="definition" {...props} optional maxLength={DEFINITION_MAX_LENGTH} />
+      <TextField
+        field="definitionTranslation"
+        {...props}
+        optional
+        maxLength={DEFINITION_MAX_LENGTH}
+      />
     </div>
   );
 }
@@ -101,22 +108,30 @@ function TextField({
   disabled,
   onChange,
   placeholder,
+  optional = false,
+  maxLength = 300,
 }: {
   field: Field;
   word?: Partial<LibraryWordInput>;
   disabled?: boolean;
   onChange?: () => void;
   placeholder?: string;
+  /** Whether the field may be left empty. */
+  optional?: boolean;
+  maxLength?: number;
 }) {
   const id = `word-${field}`;
   return (
     <div className="flex flex-col gap-2">
-      <Label htmlFor={id}>{WORD_FIELD_LABELS[field]}</Label>
+      <Label htmlFor={id}>
+        {WORD_FIELD_LABELS[field]}
+        {optional && " (không bắt buộc)"}
+      </Label>
       <Input
         id={id}
         name={field}
-        required
-        maxLength={300}
+        required={!optional}
+        maxLength={maxLength}
         defaultValue={word?.[field]}
         disabled={disabled}
         placeholder={placeholder}
