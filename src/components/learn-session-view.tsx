@@ -292,7 +292,7 @@ export function LearnSessionView({
           <TriangleAlert aria-hidden />
           <AlertTitle>Bạn đang có nhiều thẻ đến hạn</AlertTitle>
           <AlertDescription>
-            Hãy ôn bớt trước khi nạp thêm để khỏi quá tải. <Link href="/hoc/on-tap">Ôn tập ngay</Link>
+            Hãy ôn bớt trước khi nạp thêm để khỏi quá tải. <Link href="/tu-vung/on-tap">Ôn tập ngay</Link>
           </AlertDescription>
         </Alert>
       )}

@@ -9,7 +9,9 @@ import {
   SidebarGroup,
   SidebarHeader,
   SidebarInset,
+  SidebarMenuBadge,
 } from "@/components/ui/sidebar";
+import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { SidebarNav, TabBar } from "./learner-nav";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
@@ -40,7 +42,13 @@ export function LearnerFrame({
         </SidebarHeader>
         <SidebarContent>
           <SidebarGroup className="px-3">
-            <SidebarNav />
+            <SidebarNav
+              dueBadge={
+                <Suspense>
+                  <DueBadge />
+                </Suspense>
+              }
+            />
           </SidebarGroup>
         </SidebarContent>
         <SidebarFooter className="border-t p-3">
@@ -74,6 +82,19 @@ export function LearnerFrame({
       </SidebarInset>
       <TabBar />
     </LearnerSidebarProvider>
+  );
+}
+
+/** How many Cards are due for Ôn tập today, or nothing when none are. */
+async function DueBadge() {
+  const { learner } = await requireLearner();
+  const { dueCount } = await core.dailyReview(learner.id);
+  if (dueCount === 0) return null;
+  return (
+    <SidebarMenuBadge className="rounded-full bg-primary px-1.5 text-primary-foreground peer-hover/menu-button:text-primary-foreground peer-data-active/menu-button:text-primary-foreground">
+      {dueCount}
+      <span className="sr-only"> thẻ đến hạn ôn tập</span>
+    </SidebarMenuBadge>
   );
 }
 

@@ -15,6 +15,7 @@ import type { Progress as LearnerProgress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
+import { TodayPanel } from "@/components/today-panel";
 
 export const metadata: Metadata = { title: "Trang chủ · Lutrish" };
 
@@ -31,7 +32,10 @@ export default function TodayPage() {
 
 async function Today() {
   const { user, learner } = await requireLearner();
-  const progress = await core.progress(learner.id);
+  const [progress, inProgress] = await Promise.all([
+    core.progress(learner.id),
+    core.decksInProgress(learner.id),
+  ]);
 
   return (
     <div className="flex w-full max-w-5xl flex-col gap-6">
@@ -42,12 +46,15 @@ async function Today() {
 
       {/*
         DOM order is the phone order (today, then the Streak, then the rest);
-        from lg the Streak moves to a column on the right. Ôn tập and its
-        forecast are left out until they are finished.
+        from lg the Streak moves to a column on the right.
       */}
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8 lg:gap-y-10">
         <div className="lg:col-start-1">
-          <FirstWords />
+          {progress.learnedWordCount > 0 ? (
+            <TodayPanel progress={progress} resume={inProgress[0]} />
+          ) : (
+            <FirstWords />
+          )}
         </div>
 
         <aside
@@ -69,7 +76,7 @@ async function Today() {
   );
 }
 
-/** The way to new Words. */
+/** For a Learner with no Card yet: the way to their first new Words. */
 function FirstWords() {
   return (
     <section
@@ -81,7 +88,8 @@ function FirstWords() {
           Bắt đầu học từ mới
         </h2>
         <p className="max-w-prose text-sm text-muted-foreground">
-          Chọn một bộ từ của Lutrish rồi chọn những từ bạn muốn học.
+          Chọn một bộ từ của Lutrish rồi chọn những từ bạn muốn học. Từ đã học sẽ
+          được nhắc ôn lại đúng lúc sắp quên.
         </p>
       </div>
       <Link href="/tu-vung" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>

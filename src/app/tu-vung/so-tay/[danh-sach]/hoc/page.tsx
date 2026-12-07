@@ -11,7 +11,7 @@ import { lessonMode } from "@/lib/lesson";
 import { FreshOnVisit } from "@/components/fresh-on-visit";
 import { LearnSessionView } from "@/components/learn-session-view";
 
-type Props = PageProps<"/tu-vung/cua-toi/[danh-sach]/hoc">;
+type Props = PageProps<"/tu-vung/so-tay/[danh-sach]/hoc">;
 
 export const metadata: Metadata = { title: "Học từ mới · Danh sách từ · Lutrish" };
 

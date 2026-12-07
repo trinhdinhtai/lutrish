@@ -7,17 +7,15 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { wordListPath } from "@/app/tu-vung-labels";
 import { CreateWordListButton } from "@/app/tu-vung/word-list-controls";
-import { VocabularyTabs } from "@/app/tu-vung/vocabulary-tabs";
 import { TopicsSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Từ vựng của tôi · Lutrish" };
+export const metadata: Metadata = { title: "Sổ tay từ vựng · Lutrish" };
 
 export default function MyListsPage() {
   return (
     <div className="flex w-full max-w-3xl flex-col gap-6">
-      <VocabularyTabs current="mine" />
       <header className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">Từ vựng của tôi</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Sổ tay từ vựng</h1>
         <p className="text-muted-foreground">
           Lưu từ từ các bộ từ vào “Đã lưu” hoặc vào danh sách của riêng bạn.
           Bỏ từ khỏi danh sách không làm mất tiến độ học.

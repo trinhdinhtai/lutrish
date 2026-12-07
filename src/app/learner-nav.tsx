@@ -2,12 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Suspense } from "react";
+import { Suspense, type ReactNode } from "react";
 import {
   ChartColumn,
   House,
   Languages,
-  Layers,
   Library,
   type LucideIcon,
 } from "lucide-react";
@@ -33,14 +32,6 @@ type NavItem = {
 
 const ITEMS: NavItem[] = [
   { href: "/", label: "Trang chủ", short: "Trang chủ", icon: House, matches: (p) => p === "/" },
-  {
-    href: "/hoc/on-tap",
-    label: "Ôn tập",
-    short: "Ôn tập",
-    icon: Layers,
-    matches: (p) => p.startsWith("/hoc/on-tap"),
-    soon: true,
-  },
   {
     href: "/tu-vung",
     label: "Từ vựng",
@@ -71,20 +62,29 @@ const ITEMS: NavItem[] = [
  * known at request time. Until then the menus show no current place.
  */
 
-/** The Learner's places, as the menu of the desktop sidebar. */
-export function SidebarNav() {
+/**
+ * The Learner's places, as the menu of the desktop sidebar. `dueBadge` sits
+ * on Từ vựng: how many Cards Ôn tập has due today.
+ */
+export function SidebarNav({ dueBadge }: { dueBadge?: ReactNode }) {
   return (
-    <Suspense fallback={<SidebarMenuItems pathname={null} />}>
-      <CurrentSidebarMenuItems />
+    <Suspense fallback={<SidebarMenuItems pathname={null} dueBadge={dueBadge} />}>
+      <CurrentSidebarMenuItems dueBadge={dueBadge} />
     </Suspense>
   );
 }
 
-function CurrentSidebarMenuItems() {
-  return <SidebarMenuItems pathname={usePathname()} />;
+function CurrentSidebarMenuItems({ dueBadge }: { dueBadge?: ReactNode }) {
+  return <SidebarMenuItems pathname={usePathname()} dueBadge={dueBadge} />;
 }
 
-function SidebarMenuItems({ pathname }: { pathname: string | null }) {
+function SidebarMenuItems({
+  pathname,
+  dueBadge,
+}: {
+  pathname: string | null;
+  dueBadge?: ReactNode;
+}) {
   return (
     <SidebarMenu>
       {ITEMS.map((item) => {
@@ -114,6 +114,7 @@ function SidebarMenuItems({ pathname }: { pathname: string | null }) {
               <item.icon aria-hidden />
               <span>{item.label}</span>
             </SidebarMenuButton>
+            {item.href === "/tu-vung" && dueBadge}
           </SidebarMenuItem>
         );
       })}
@@ -140,7 +141,7 @@ function TabBarItems({ pathname }: { pathname: string | null }) {
       aria-label="Điều hướng"
       className="fixed inset-x-0 bottom-0 z-20 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
     >
-      <ul className="mx-auto grid max-w-lg grid-cols-5">
+      <ul className="mx-auto grid max-w-lg grid-cols-4">
         {ITEMS.map((item) => {
           if (item.soon) {
             return (

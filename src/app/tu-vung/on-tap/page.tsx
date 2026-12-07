@@ -29,7 +29,7 @@ async function Review() {
     <>
       <header className="flex items-center justify-between">
         <Link
-          href="/hoc"
+          href="/"
           aria-label="Thoát ôn tập"
           className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2" })}
         >
@@ -55,8 +55,8 @@ function Done() {
       <p className="max-w-xs text-muted-foreground">
         Bạn đã ôn hết thẻ đến hạn hôm nay. Hẹn gặp lại ngày mai.
       </p>
-      <Link href="/hoc" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
-        Về trang học
+      <Link href="/" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
+        Về trang chủ
       </Link>
     </section>
   );
