@@ -9,7 +9,7 @@ import { deckAt } from "@/app/tu-vung/deck-at";
 import { PageSkeleton } from "@/components/loading";
 import { lessonMode } from "@/lib/lesson";
 import { FreshOnVisit } from "@/components/fresh-on-visit";
-import { LearnSessionView } from "./learn-session-view";
+import { LearnSessionView } from "@/components/learn-session-view";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]/hoc">;
 
@@ -54,6 +54,7 @@ async function Learn({
       <LearnSessionView
         key={mode}
         mode={mode}
+        source="deck"
         deckName={deck.topic.name}
         backHref={bandPath(deck.course.slug, deck.level)}
         words={session.words}

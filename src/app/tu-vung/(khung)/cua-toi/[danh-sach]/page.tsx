@@ -1,11 +1,19 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
-import { CircleCheck } from "lucide-react";
+import { CircleCheck, GraduationCap, Repeat } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { buttonVariants } from "@/components/ui/button";
 import type { Accent, WordListWord } from "@/core";
 import { requireLearner } from "@/server/session";
-import { partOfSpeechLabel, SAVED_LIST_SLUG, wordListPath } from "@/app/tu-vung-labels";
+import {
+  partOfSpeechLabel,
+  SAVED_LIST_SLUG,
+  wordListLearnPath,
+  wordListPath,
+  wordListPracticePath,
+} from "@/app/tu-vung-labels";
+import { LearnModeDialog } from "@/components/learn-mode-dialog";
 import { wordListOf } from "@/app/tu-vung/word-list-of";
 import { RemoveWordButton, WordListMenu } from "@/app/tu-vung/word-list-controls";
 import { AddPersonalWordButton, PersonalWordMenu } from "@/app/tu-vung/personal-word-controls";
@@ -54,6 +62,34 @@ async function WordListWords({ params }: { params: Props["params"] }) {
           {!list.saved && <WordListMenu list={list} />}
         </div>
       </header>
+
+      {list.words.length > 0 && (
+        <div className="flex flex-wrap gap-2">
+          {learned < list.words.length && (
+            <LearnModeDialog
+              topicName={list.name}
+              href={wordListLearnPath(list)}
+              description="Chọn kiểu học từ mới cho danh sách này."
+              className={buttonVariants({ size: "lg" })}
+            >
+              <GraduationCap aria-hidden />
+              Học từ mới
+            </LearnModeDialog>
+          )}
+          {learned > 0 && (
+            <LearnModeDialog
+              topicName={list.name}
+              href={wordListPracticePath(list)}
+              practice
+              description="Luyện các từ đã học trong danh sách để nhớ chắc hơn; lịch ôn tập không đổi."
+              className={buttonVariants({ size: "lg", variant: "outline" })}
+            >
+              <Repeat aria-hidden />
+              Luyện lại
+            </LearnModeDialog>
+          )}
+        </div>
+      )}
 
       {list.words.length === 0 ? (
         <p className="text-muted-foreground">
