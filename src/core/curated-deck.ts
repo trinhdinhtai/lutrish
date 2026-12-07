@@ -1,7 +1,7 @@
 import { and, asc, count, eq, inArray, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
-import { freeSlug } from "./content-text";
+import { freeSlug, tidyLine } from "./content-text";
 import { isUniqueViolation } from "./db-errors";
 import { LEVEL_SCALES, type LevelScale } from "./course";
 import {
@@ -276,7 +276,14 @@ export function curatedDecks(deps: CoreDeps) {
             } else {
               [word] = await tx
                 .insert(schema.word)
-                .values({ ...content, term, createdAt: now, updatedAt: now })
+                .values({
+                  ...content,
+                  term,
+                  definition: tidyLine(content.definition ?? ""),
+                  definitionTranslation: tidyLine(content.definitionTranslation ?? ""),
+                  createdAt: now,
+                  updatedAt: now,
+                })
                 .returning({ id: schema.word.id });
               summary.words.created++;
             }

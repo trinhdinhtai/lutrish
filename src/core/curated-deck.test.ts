@@ -151,6 +151,28 @@ describe("Curated Deck import", () => {
     ]);
   });
 
+  it("keeps a Word's Definition, tidied, in English and Vietnamese, or none when left out", async () => {
+    const { core } = await createTestCore({ now });
+    const agenda = word("agenda", {
+      definition: " a list of things  to discuss ",
+      definitionTranslation: "danh sách việc cần bàn",
+    });
+
+    await core.importContent({
+      courses: [toeic],
+      decks: [edited(meetings, { words: [agenda, word("minutes", { definition: "" })] })],
+    });
+
+    expect((await core.getCuratedDeck("hop-hanh"))?.words).toMatchObject([
+      {
+        term: "agenda",
+        definition: "a list of things to discuss",
+        definitionTranslation: "danh sách việc cần bàn",
+      },
+      { term: "minutes", definition: "", definitionTranslation: "" },
+    ]);
+  });
+
   it("puts a Word listed by two Decks in the Word Library once", async () => {
     const { importDecks, core } = await createTestCore({ now });
 
@@ -506,6 +528,33 @@ describe("Curated Deck import", () => {
         'decks/b.json: slug: "hop-hanh" is already used by decks/hop-hanh.json',
         "decks/b.json: topic: decks/hop-hanh.json has a Deck of this Course, level and Topic already",
       ]);
+    });
+
+    it("rejects a Definition that is not text or is longer than 200 characters", async () => {
+      const { core } = await createTestCore({ now });
+
+      expect(
+        await problemsOf(
+          core.importContent({
+            courses: [toeic],
+            decks: [
+              edited(meetings, {
+                words: [
+                  { ...word("agenda"), definition: 3 },
+                  word("minutes", {
+                    definition: `${"a".repeat(200)}  `,
+                    definitionTranslation: "b".repeat(201),
+                  }),
+                ],
+              }),
+            ],
+          }),
+        ),
+      ).toEqual([
+        "decks/hop-hanh.json: words[0].definition: must be a string",
+        "decks/hop-hanh.json: words[1].definitionTranslation: must be at most 200 characters",
+      ]);
+      expect(await core.listCuratedDecks()).toEqual([]);
     });
   });
 });

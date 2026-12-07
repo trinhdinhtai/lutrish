@@ -77,7 +77,11 @@ export type Core = ReturnType<typeof createCore>;
 
 export { CuratedDeckValidationError } from "./curated-deck-file";
 export type { ContentFile, LibraryWordInput } from "./curated-deck-file";
-export { PARTS_OF_SPEECH } from "./curated-deck-file";
+export {
+  DEFINITION_FIELDS,
+  DEFINITION_MAX_LENGTH,
+  PARTS_OF_SPEECH,
+} from "./curated-deck-file";
 export { NotOperatorError } from "./operator";
 export { BlankTopicNameError, DuplicateTopicError } from "./topic";
 export type { Operator } from "./operator";
@@ -196,7 +200,6 @@ export type {
   WordListWord,
 } from "./word-list";
 export {
-  DEFINITION_MAX_LENGTH,
   PersonalWordInputError,
   PersonalWordNotFoundError,
   WordExistsError,

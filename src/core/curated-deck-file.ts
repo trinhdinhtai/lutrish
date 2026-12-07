@@ -1,3 +1,4 @@
+import { tidyLine } from "./content-text";
 import { LEVEL_SCALES, type LevelScale } from "./course";
 import { VOCABULARY_TOPICS, vocabularyTopic } from "./vocabulary-topic";
 
@@ -28,7 +29,17 @@ export type LibraryWordInput = {
   ipaUs: string;
   example: string;
   exampleTranslation: string;
+  /** The Definition in English; none when left out or empty. */
+  definition?: string;
+  /** The Definition in Vietnamese; none when left out or empty. */
+  definitionTranslation?: string;
 };
+
+/** The most characters a Definition may have, in each language. */
+export const DEFINITION_MAX_LENGTH = 200;
+
+/** The fields of a Word's Definition, in English and in Vietnamese. */
+export const DEFINITION_FIELDS = ["definition", "definitionTranslation"] as const;
 
 export const PARTS_OF_SPEECH = [
   "n",
@@ -64,7 +75,7 @@ const WORD_TEXT_FIELDS = [
   "example",
   "exampleTranslation",
 ] as const;
-const WORD_FIELDS = ["partOfSpeech", ...WORD_TEXT_FIELDS];
+const WORD_FIELDS = ["partOfSpeech", ...WORD_TEXT_FIELDS, ...DEFINITION_FIELDS];
 
 /** A term with single spaces between its words and none around them. */
 export function normalizeTerm(term: string) {
@@ -209,6 +220,15 @@ export function parseContentFiles(
       for (const field of WORD_TEXT_FIELDS) {
         if (!isText(word[field])) {
           problem(`${at}.${field}`, "must be a non-empty string");
+        }
+      }
+      for (const field of DEFINITION_FIELDS) {
+        const definition = word[field];
+        if (definition === undefined) continue;
+        if (typeof definition !== "string") {
+          problem(`${at}.${field}`, "must be a string");
+        } else if (tidyLine(definition).length > DEFINITION_MAX_LENGTH) {
+          problem(`${at}.${field}`, `must be at most ${DEFINITION_MAX_LENGTH} characters`);
         }
       }
       for (const field of Object.keys(word)) {

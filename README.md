@@ -69,7 +69,9 @@ Mỗi Curated Deck là một file JSON `content/decks/<course>/<cấp CEFR>/<ch�
       "ipaUk": "/əˈdʒendə/",
       "ipaUs": "/əˈdʒendə/",
       "example": "Let's go through the agenda before we start.",
-      "exampleTranslation": "Chúng ta cùng xem qua chương trình họp trước khi bắt đầu nhé."
+      "exampleTranslation": "Chúng ta cùng xem qua chương trình họp trước khi bắt đầu nhé.",
+      "definition": "a list of the things to be discussed at a meeting",
+      "definitionTranslation": "danh sách những việc sẽ bàn trong cuộc họp"
     }
   ]
 }
@@ -78,6 +80,7 @@ Mỗi Curated Deck là một file JSON `content/decks/<course>/<cấp CEFR>/<ch�
 - `slug` của Course và Deck chỉ gồm chữ thường, số và dấu gạch ngang.
 - `partOfSpeech` là một trong: `n`, `v`, `adj`, `adv`, `prep`, `conj`, `pron`, `det`, `num` (số từ), `interj` (thán từ), `phrase`, `phrasal verb`. Mỗi nghĩa là một Word riêng ("book" n và v là hai Word).
 - `ipaUk` và `ipaUs` là phiên âm IPA giọng Anh và giọng Mỹ; từ đọc giống nhau thì ghi giống nhau ở cả hai.
+- `definition` và `definitionTranslation` là Definition tiếng Anh và tiếng Việt, không bắt buộc, mỗi trường tối đa 200 ký tự.
 - Word nằm trong Word Library dùng chung (ADR 0003): Word có cùng từ (không phân biệt hoa thường, bỏ khoảng trắng thừa) và loại từ là một Word. Import dùng lại Library Word đã có, giữ nguyên nội dung của nó; trong một Deck không được lặp Word.
 - Import chỉ tạo Course và Deck mới (ADR 0002); Deck mới ở trạng thái đã đăng. Course hay Deck có `slug` đã tồn tại thì bị bỏ qua và được liệt kê trong kết quả; muốn sửa thì sửa trong ứng dụng.
 - File sai định dạng thì không import gì cả, script liệt kê từng lỗi kèm tên file và vị trí.
