@@ -11,7 +11,9 @@
       "ipaUk": "/ˈbenɪfɪt/",
       "ipaUs": "/ˈbenɪfɪt/",
       "example": "One benefit of exercise is better sleep.",
-      "exampleVi": "Một lợi ích của việc tập thể dục là ngủ ngon hơn."
+      "exampleVi": "Một lợi ích của việc tập thể dục là ngủ ngon hơn.",
+      "definition": "an advantage or helpful effect that something gives you",
+      "definitionVi": "một lợi thế hoặc tác động hữu ích mà điều gì đó mang lại cho bạn"
     },
     {
       "term": "borrow",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈbɒrəʊ/",
       "ipaUs": "/ˈbɔːroʊ/",
       "example": "Can I borrow your pen?",
-      "exampleVi": "Tôi có thể mượn bút của bạn không?"
+      "exampleVi": "Tôi có thể mượn bút của bạn không?",
+      "definition": "to take and use something that belongs to someone else, agreeing to return it later",
+      "definitionVi": "nhận và dùng thứ thuộc về người khác và đồng ý trả lại sau đó"
     },
     {
       "term": "lend",
@@ -29,7 +33,9 @@
       "ipaUk": "/lend/",
       "ipaUs": "/lend/",
       "example": "Can you lend me your pen, please?",
-      "exampleVi": "Bạn có thể cho tôi mượn bút của bạn được không?"
+      "exampleVi": "Bạn có thể cho tôi mượn bút của bạn được không?",
+      "definition": "to give something to someone for a short time, expecting to get it back",
+      "definitionVi": "đưa thứ gì đó cho ai dùng trong một thời gian ngắn và sẽ lấy lại"
     },
     {
       "term": "owner",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈəʊnə(r)/",
       "ipaUs": "/ˈoʊnər/",
       "example": "The owner of the shop is very friendly.",
-      "exampleVi": "Chủ cửa hàng rất thân thiện."
+      "exampleVi": "Chủ cửa hàng rất thân thiện.",
+      "definition": "a person who has something that belongs to them",
+      "definitionVi": "người có thứ gì đó thuộc quyền sở hữu của họ"
     },
     {
       "term": "penny",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈpeni/",
       "ipaUs": "/ˈpeni/",
       "example": "I found a penny on the street.",
-      "exampleVi": "Tôi tìm thấy một đồng xu trên phố."
+      "exampleVi": "Tôi tìm thấy một đồng xu trên phố.",
+      "definition": "a small coin used in the UK, worth one hundredth of a pound",
+      "definitionVi": "một đồng xu nhỏ dùng ở Vương quốc Anh, trị giá bằng một phần trăm của một bảng"
     },
     {
       "term": "possession",
@@ -56,7 +66,9 @@
       "ipaUk": "/pəˈzeʃn/",
       "ipaUs": "/pəˈzeʃn/",
       "example": "The fire destroyed all their possessions.",
-      "exampleVi": "Trận hoả hoạn đã thiêu rụi toàn bộ tài sản của họ."
+      "exampleVi": "Trận hoả hoạn đã thiêu rụi toàn bộ tài sản của họ.",
+      "definition": "something that belongs to someone",
+      "definitionVi": "thứ thuộc về quyền sở hữu của một ai đó"
     },
     {
       "term": "small business",
@@ -65,7 +77,9 @@
       "ipaUk": "/smɔːl ˈbɪznəs/",
       "ipaUs": "/smɔːl ˈbɪznəs/",
       "example": "Cheap rent on the high street helped small businesses survive.",
-      "exampleVi": "Tiền thuê mặt bằng phố chính rẻ đã giúp các doanh nghiệp nhỏ tồn tại."
+      "exampleVi": "Tiền thuê mặt bằng phố chính rẻ đã giúp các doanh nghiệp nhỏ tồn tại.",
+      "definition": "a company that has only a few workers and does not earn a lot of money",
+      "definitionVi": "một công ty chỉ có ít nhân viên và không kiếm được nhiều tiền"
     }
   ]
 }

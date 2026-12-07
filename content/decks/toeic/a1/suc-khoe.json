@@ -11,7 +11,9 @@
       "ipaUk": "/ɑːm/",
       "ipaUs": "/ɑːrm/",
       "example": "She broke her arm while playing football.",
-      "exampleVi": "Cô ấy bị gãy cánh tay khi chơi bóng đá."
+      "exampleVi": "Cô ấy bị gãy cánh tay khi chơi bóng đá.",
+      "definition": "either of the two long parts of the body between the shoulder and the hand",
+      "definitionVi": "một trong hai bộ phận dài của cơ thể nối từ vai đến bàn tay"
     },
     {
       "term": "body",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈbɒdi/",
       "ipaUs": "/ˈbɑːdi/",
       "example": "Exercise is good for your body.",
-      "exampleVi": "Tập thể dục tốt cho cơ thể của bạn."
+      "exampleVi": "Tập thể dục tốt cho cơ thể của bạn.",
+      "definition": "the whole physical structure of a person or animal",
+      "definitionVi": "toàn bộ cấu trúc thể chất của một người hoặc động vật"
     },
     {
       "term": "die",
@@ -29,7 +33,9 @@
       "ipaUk": "/daɪ/",
       "ipaUs": "/daɪ/",
       "example": "My grandfather died last year.",
-      "exampleVi": "Ông tôi đã chết năm ngoái."
+      "exampleVi": "Ông tôi đã chết năm ngoái.",
+      "definition": "to stop living and become dead",
+      "definitionVi": "ngừng sống và qua đời"
     },
     {
       "term": "doctor",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈdɒktə(r)/",
       "ipaUs": "/ˈdɑːktər/",
       "example": "The doctor gave me some medicine.",
-      "exampleVi": "Bác sĩ đưa cho tôi một ít thuốc."
+      "exampleVi": "Bác sĩ đưa cho tôi một ít thuốc.",
+      "definition": "a person whose job is to treat people who are sick or hurt",
+      "definitionVi": "người có công việc điều trị cho những người bị ốm hoặc bị thương"
     },
     {
       "term": "ear",
@@ -47,7 +55,9 @@
       "ipaUk": "/ɪə(r)/",
       "ipaUs": "/ɪr/",
       "example": "She whispered something in my ear.",
-      "exampleVi": "Cô ấy thì thầm điều gì đó vào tai tôi."
+      "exampleVi": "Cô ấy thì thầm điều gì đó vào tai tôi.",
+      "definition": "either of the two organs on each side of the head used for hearing",
+      "definitionVi": "một trong hai cơ quan ở hai bên đầu dùng để nghe"
     },
     {
       "term": "exercise",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈeksəsaɪz/",
       "ipaUs": "/ˈeksərsaɪz/",
       "example": "I do exercise every morning.",
-      "exampleVi": "Tôi tập thể dục mỗi sáng."
+      "exampleVi": "Tôi tập thể dục mỗi sáng.",
+      "definition": "physical activity that you do to stay healthy and become stronger",
+      "definitionVi": "hoạt động thể chất bạn làm để giữ sức khỏe và trở nên mạnh mẽ hơn"
     },
     {
       "term": "eye",
@@ -65,7 +77,9 @@
       "ipaUk": "/aɪ/",
       "ipaUs": "/aɪ/",
       "example": "She has beautiful blue eyes.",
-      "exampleVi": "Cô ấy có đôi mắt xanh tuyệt đẹp."
+      "exampleVi": "Cô ấy có đôi mắt xanh tuyệt đẹp.",
+      "definition": "either of the two organs on the face used for seeing",
+      "definitionVi": "một trong hai cơ quan trên khuôn mặt dùng để nhìn"
     },
     {
       "term": "face",
@@ -74,7 +88,9 @@
       "ipaUk": "/feɪs/",
       "ipaUs": "/feɪs/",
       "example": "She has a smile on her face.",
-      "exampleVi": "Cô ấy có một nụ cười trên khuôn mặt."
+      "exampleVi": "Cô ấy có một nụ cười trên khuôn mặt.",
+      "definition": "the front part of the head that has the eyes, nose, and mouth",
+      "definitionVi": "phần phía trước của đầu có mắt, mũi và miệng"
     },
     {
       "term": "fat",
@@ -83,7 +99,9 @@
       "ipaUk": "/fæt/",
       "ipaUs": "/fæt/",
       "example": "The cat is fat.",
-      "exampleVi": "Con mèo béo."
+      "exampleVi": "Con mèo béo.",
+      "definition": "having a lot of flesh or extra weight on the body",
+      "definitionVi": "có nhiều thịt hoặc thừa cân trên cơ thể"
     },
     {
       "term": "fine",
@@ -92,7 +110,9 @@
       "ipaUk": "/faɪn/",
       "ipaUs": "/faɪn/",
       "example": "I'm fine, thank you.",
-      "exampleVi": "Tôi khoẻ, cảm ơn bạn."
+      "exampleVi": "Tôi khoẻ, cảm ơn bạn.",
+      "definition": "feeling healthy, comfortable, and well",
+      "definitionVi": "cảm thấy khỏe mạnh, dễ chịu và ổn"
     },
     {
       "term": "foot",
@@ -101,7 +121,9 @@
       "ipaUk": "/fʊt/",
       "ipaUs": "/fʊt/",
       "example": "My foot hurts.",
-      "exampleVi": "Bàn chân tôi đau."
+      "exampleVi": "Bàn chân tôi đau.",
+      "definition": "the lower part of the leg that a person or animal stands and walks on",
+      "definitionVi": "phần dưới cùng của chân mà người hoặc động vật dùng để đứng và đi"
     },
     {
       "term": "gym",
@@ -110,7 +132,9 @@
       "ipaUk": "/dʒɪm/",
       "ipaUs": "/dʒɪm/",
       "example": "I go to the gym every morning before work.",
-      "exampleVi": "Tôi đến phòng tập thể dục mỗi sáng trước khi đi làm."
+      "exampleVi": "Tôi đến phòng tập thể dục mỗi sáng trước khi đi làm.",
+      "definition": "a room or building with equipment for doing physical exercise",
+      "definitionVi": "căn phòng hoặc tòa nhà có dụng cụ để tập thể dục"
     },
     {
       "term": "hair",
@@ -119,7 +143,9 @@
       "ipaUk": "/heə(r)/",
       "ipaUs": "/her/",
       "example": "She has long brown hair.",
-      "exampleVi": "Cô ấy có mái tóc dài màu nâu."
+      "exampleVi": "Cô ấy có mái tóc dài màu nâu.",
+      "definition": "the thin threads that grow on the head and body of people and animals",
+      "definitionVi": "những sợi mảnh mọc trên đầu và cơ thể người hoặc động vật"
     },
     {
       "term": "hand",
@@ -128,7 +154,9 @@
       "ipaUk": "/hænd/",
       "ipaUs": "/hænd/",
       "example": "She raised her hand to ask a question.",
-      "exampleVi": "Cô ấy giơ tay để hỏi một câu hỏi."
+      "exampleVi": "Cô ấy giơ tay để hỏi một câu hỏi.",
+      "definition": "the part of the body at the end of the arm with fingers and a thumb",
+      "definitionVi": "bộ phận của cơ thể ở cuối cánh tay có các ngón tay và ngón cái"
     },
     {
       "term": "head",
@@ -137,7 +165,9 @@
       "ipaUk": "/hed/",
       "ipaUs": "/hed/",
       "example": "She has a hat on her head.",
-      "exampleVi": "Cô ấy có một chiếc mũ trên đầu."
+      "exampleVi": "Cô ấy có một chiếc mũ trên đầu.",
+      "definition": "the top part of the body that contains the brain, eyes, ears, and mouth",
+      "definitionVi": "phần trên cùng của cơ thể chứa não, mắt, tai và miệng"
     },
     {
       "term": "health",
@@ -146,7 +176,9 @@
       "ipaUk": "/helθ/",
       "ipaUs": "/helθ/",
       "example": "She is in good health.",
-      "exampleVi": "Cô ấy có sức khoẻ tốt."
+      "exampleVi": "Cô ấy có sức khoẻ tốt.",
+      "definition": "the condition of a person's body or mind",
+      "definitionVi": "tình trạng thể chất hoặc tinh thần của một người"
     },
     {
       "term": "healthy",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈhelθi/",
       "ipaUs": "/ˈhelθi/",
       "example": "My grandfather is 80 but still very healthy.",
-      "exampleVi": "Ông tôi đã 80 tuổi nhưng vẫn rất khoẻ mạnh."
+      "exampleVi": "Ông tôi đã 80 tuổi nhưng vẫn rất khoẻ mạnh.",
+      "definition": "in good physical condition and not sick",
+      "definitionVi": "ở trạng thái thể chất tốt và không bị ốm"
     },
     {
       "term": "hospital",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈhɒspɪtl/",
       "ipaUs": "/ˈhɑːspɪtl/",
       "example": "She works at the hospital.",
-      "exampleVi": "Cô ấy làm việc ở bệnh viện."
+      "exampleVi": "Cô ấy làm việc ở bệnh viện.",
+      "definition": "a place where sick or injured people are given medical treatment and care",
+      "definitionVi": "nơi người bệnh hoặc người bị thương được điều trị y tế và chăm sóc"
     },
     {
       "term": "leg",
@@ -173,7 +209,9 @@
       "ipaUk": "/leɡ/",
       "ipaUs": "/leɡ/",
       "example": "She broke her leg while skiing.",
-      "exampleVi": "Cô ấy bị gãy chân khi trượt tuyết."
+      "exampleVi": "Cô ấy bị gãy chân khi trượt tuyết.",
+      "definition": "one of the long parts of the body that you use to stand and walk",
+      "definitionVi": "một trong các bộ phận dài của cơ thể bạn dùng để đứng và đi lại"
     },
     {
       "term": "mouth",
@@ -182,7 +220,9 @@
       "ipaUk": "/maʊθ/",
       "ipaUs": "/maʊθ/",
       "example": "Open your mouth and say 'Ah'.",
-      "exampleVi": "Há miệng ra và nói 'A'."
+      "exampleVi": "Há miệng ra và nói 'A'.",
+      "definition": "the opening in the face used for eating, drinking, and speaking",
+      "definitionVi": "khoang mở trên khuôn mặt dùng để ăn, uống và nói chuyện"
     },
     {
       "term": "nose",
@@ -191,7 +231,9 @@
       "ipaUk": "/nəʊz/",
       "ipaUs": "/noʊz/",
       "example": "She has a small nose.",
-      "exampleVi": "Cô ấy có cái mũi nhỏ."
+      "exampleVi": "Cô ấy có cái mũi nhỏ.",
+      "definition": "the part on the face above the mouth used for smelling and breathing",
+      "definitionVi": "bộ phận trên khuôn mặt nằm phía trên miệng dùng để ngửi và thở"
     },
     {
       "term": "nurse",
@@ -200,7 +242,9 @@
       "ipaUk": "/nɜːs/",
       "ipaUs": "/nɜːrs/",
       "example": "The nurse takes care of the patients.",
-      "exampleVi": "Y tá chăm sóc bệnh nhân."
+      "exampleVi": "Y tá chăm sóc bệnh nhân.",
+      "definition": "a person whose job is to take care of sick or injured people, usually in a hospital",
+      "definitionVi": "người có công việc chăm sóc người ốm hoặc bị thương, thường ở bệnh viện"
     },
     {
       "term": "see",
@@ -209,7 +253,9 @@
       "ipaUk": "/siː/",
       "ipaUs": "/siː/",
       "example": "I can see the mountains from my window.",
-      "exampleVi": "Tôi có thể nhìn thấy những ngọn núi từ cửa sổ của mình."
+      "exampleVi": "Tôi có thể nhìn thấy những ngọn núi từ cửa sổ của mình.",
+      "definition": "to notice or become aware of something by using your eyes",
+      "definitionVi": "nhận thấy hoặc nhận biết điều gì đó bằng mắt"
     },
     {
       "term": "sick",
@@ -218,7 +264,9 @@
       "ipaUk": "/sɪk/",
       "ipaUs": "/sɪk/",
       "example": "She is sick and cannot come to school.",
-      "exampleVi": "Cô ấy bị ốm và không thể đến trường."
+      "exampleVi": "Cô ấy bị ốm và không thể đến trường.",
+      "definition": "ill or not feeling well",
+      "definitionVi": "bị ốm hoặc cảm thấy không khỏe"
     },
     {
       "term": "strong",
@@ -227,7 +275,9 @@
       "ipaUk": "/strɒŋ/",
       "ipaUs": "/strɔːŋ/",
       "example": "He is very strong and can lift heavy boxes.",
-      "exampleVi": "Anh ấy rất khoẻ và có thể nâng những chiếc hộp nặng."
+      "exampleVi": "Anh ấy rất khoẻ và có thể nâng những chiếc hộp nặng.",
+      "definition": "having great physical power or energy",
+      "definitionVi": "có thể lực hoặc sức mạnh thể chất lớn"
     },
     {
       "term": "tired",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈtaɪəd/",
       "ipaUs": "/ˈtaɪərd/",
       "example": "I am tired after work.",
-      "exampleVi": "Tôi mệt mỏi sau giờ làm."
+      "exampleVi": "Tôi mệt mỏi sau giờ làm.",
+      "definition": "feeling that you need to rest or sleep",
+      "definitionVi": "cảm thấy cần được nghỉ ngơi hoặc đi ngủ"
     },
     {
       "term": "tooth",
@@ -245,7 +297,9 @@
       "ipaUk": "/tuːθ/",
       "ipaUs": "/tuːθ/",
       "example": "I broke a tooth when I fell.",
-      "exampleVi": "Tôi bị gãy một chiếc răng khi ngã."
+      "exampleVi": "Tôi bị gãy một chiếc răng khi ngã.",
+      "definition": "one of the hard white objects in the mouth used for biting and chewing",
+      "definitionVi": "một trong những vật cứng màu trắng trong miệng dùng để cắn và nhai"
     }
   ]
 }

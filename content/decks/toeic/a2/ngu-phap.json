@@ -11,7 +11,9 @@
       "ipaUk": "/əˈɡenst/",
       "ipaUs": "/əˈɡenst/",
       "example": "Most people are against the new law.",
-      "exampleVi": "Hầu hết mọi người phản đối luật mới."
+      "exampleVi": "Hầu hết mọi người phản đối luật mới.",
+      "definition": "opposed to or not in agreement with someone or something",
+      "definitionVi": "phản đối hoặc không đồng thuận với ai đó hay điều gì đó"
     },
     {
       "term": "ah",
@@ -20,7 +22,9 @@
       "ipaUk": "/ɑː/",
       "ipaUs": "/ɑː/",
       "example": "Ah, there you are! I've been looking for you.",
-      "exampleVi": "À, cậu đây rồi! Tớ tìm cậu mãi."
+      "exampleVi": "À, cậu đây rồi! Tớ tìm cậu mãi.",
+      "definition": "used to express understanding, surprise, pleasure, or pain",
+      "definitionVi": "được dùng để biểu đạt sự hiểu ra, ngạc nhiên, hài lòng hoặc đau đớn"
     },
     {
       "term": "along",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈlɒŋ/",
       "ipaUs": "/əˈlɔːŋ/",
       "example": "We walked along the river.",
-      "exampleVi": "Chúng tôi đi bộ dọc theo con sông."
+      "exampleVi": "Chúng tôi đi bộ dọc theo con sông.",
+      "definition": "from one end toward the other of something long",
+      "definitionVi": "từ đầu này đến đầu kia của một vật có chiều dài"
     },
     {
       "term": "although",
@@ -38,7 +44,9 @@
       "ipaUk": "/ɔːlˈðəʊ/",
       "ipaUs": "/ɔːlˈðoʊ/",
       "example": "Although it rained, we went out.",
-      "exampleVi": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài."
+      "exampleVi": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài.",
+      "definition": "used to introduce a statement that makes the main one surprising",
+      "definitionVi": "dùng để mở đầu một mệnh đề khiến cho ý chính trở nên đáng ngạc nhiên"
     },
     {
       "term": "among",
@@ -47,7 +55,9 @@
       "ipaUk": "/əˈmʌŋ/",
       "ipaUs": "/əˈmʌŋ/",
       "example": "She found her keys among the books on the table.",
-      "exampleVi": "Cô ấy tìm thấy chìa khoá của mình ở giữa những cuốn sách trên bàn."
+      "exampleVi": "Cô ấy tìm thấy chìa khoá của mình ở giữa những cuốn sách trên bàn.",
+      "definition": "in the middle of or surrounded by a group of things or people",
+      "definitionVi": "ở giữa hoặc được bao quanh bởi một nhóm người hay đồ vật"
     },
     {
       "term": "anybody",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈenibɒdi/",
       "ipaUs": "/ˈenibɑːdi/",
       "example": "Is anybody home?",
-      "exampleVi": "Có ai ở nhà không?"
+      "exampleVi": "Có ai ở nhà không?",
+      "definition": "any person or people at all",
+      "definitionVi": "bất kỳ người nào hoặc bất kỳ ai"
     },
     {
       "term": "billion",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈbɪljən/",
       "ipaUs": "/ˈbɪljən/",
       "example": "The company earned over a billion dollars last year.",
-      "exampleVi": "Công ty đã kiếm được hơn một tỷ đô la năm ngoái."
+      "exampleVi": "Công ty đã kiếm được hơn một tỷ đô la năm ngoái.",
+      "definition": "the number 1,000,000,000",
+      "definitionVi": "con số 1.000.000.000"
     },
     {
       "term": "either",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈaɪðə(r)/",
       "ipaUs": "/ˈiːðər/",
       "example": "You can choose either option.",
-      "exampleVi": "Bạn có thể chọn một trong hai lựa chọn."
+      "exampleVi": "Bạn có thể chọn một trong hai lựa chọn.",
+      "definition": "one or the other of two people or things",
+      "definitionVi": "một trong hai người hoặc một trong hai vật"
     },
     {
       "term": "except",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɪkˈsept/",
       "ipaUs": "/ɪkˈsept/",
       "example": "Everyone came to the party except John.",
-      "exampleVi": "Mọi người đều đến bữa tiệc ngoại trừ John."
+      "exampleVi": "Mọi người đều đến bữa tiệc ngoại trừ John.",
+      "definition": "not including someone or something",
+      "definitionVi": "không tính đến ai đó hoặc điều gì đó"
     },
     {
       "term": "hers",
@@ -92,7 +110,9 @@
       "ipaUk": "/hɜːz/",
       "ipaUs": "/hɜːrz/",
       "example": "This book is hers.",
-      "exampleVi": "Cuốn sách này là của cô ấy."
+      "exampleVi": "Cuốn sách này là của cô ấy.",
+      "definition": "the thing or things belonging to a female person previously mentioned",
+      "definitionVi": "thứ hoặc những thứ thuộc về một người nữ đã được nhắc đến trước đó"
     },
     {
       "term": "herself",
@@ -101,7 +121,9 @@
       "ipaUk": "/hɜːˈself/",
       "ipaUs": "/hɜːrˈself/",
       "example": "She looked at herself in the mirror.",
-      "exampleVi": "Cô ấy nhìn mình trong gương."
+      "exampleVi": "Cô ấy nhìn mình trong gương.",
+      "definition": "used when the female person doing the action is also affected by it",
+      "definitionVi": "dùng khi người nữ thực hiện hành động cũng là người chịu tác động của hành động đó"
     },
     {
       "term": "himself",
@@ -110,7 +132,9 @@
       "ipaUk": "/hɪmˈself/",
       "ipaUs": "/hɪmˈself/",
       "example": "He made the cake himself.",
-      "exampleVi": "Anh ấy tự làm chiếc bánh."
+      "exampleVi": "Anh ấy tự làm chiếc bánh.",
+      "definition": "used when the male person doing the action is also affected by it",
+      "definitionVi": "dùng khi người nam thực hiện hành động cũng là người chịu tác động của hành động đó"
     },
     {
       "term": "including",
@@ -119,7 +143,9 @@
       "ipaUk": "/ɪnˈkluːdɪŋ/",
       "ipaUs": "/ɪnˈkluːdɪŋ/",
       "example": "I like many fruits, including apples and bananas.",
-      "exampleVi": "Tôi thích nhiều loại trái cây, bao gồm táo và chuối."
+      "exampleVi": "Tôi thích nhiều loại trái cây, bao gồm táo và chuối.",
+      "definition": "having someone or something as part of a group or total",
+      "definitionVi": "có ai đó hoặc thứ gì đó như một phần của nhóm hay tổng thể"
     },
     {
       "term": "inside",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈɪnsaɪd/",
       "ipaUs": "/ˈɪnsaɪd/",
       "example": "The keys are inside the drawer.",
-      "exampleVi": "Chìa khoá ở bên trong ngăn kéo."
+      "exampleVi": "Chìa khoá ở bên trong ngăn kéo.",
+      "definition": "in or into the inner part of a space or container",
+      "definitionVi": "ở trong hoặc vào trong phần bên trong của một không gian hay vật chứa"
     },
     {
       "term": "itself",
@@ -137,7 +165,9 @@
       "ipaUk": "/ɪtˈself/",
       "ipaUs": "/ɪtˈself/",
       "example": "The machine can turn itself off automatically.",
-      "exampleVi": "Cái máy có thể tự tắt."
+      "exampleVi": "Cái máy có thể tự tắt.",
+      "definition": "used to refer back to the thing, animal, or situation just mentioned",
+      "definitionVi": "dùng để chỉ lại đồ vật, con vật hoặc tình huống vừa được nhắc đến"
     },
     {
       "term": "least",
@@ -146,7 +176,9 @@
       "ipaUk": "/liːst/",
       "ipaUs": "/liːst/",
       "example": "He has the least money of all of us.",
-      "exampleVi": "Anh ấy có ít tiền nhất trong tất cả chúng tôi."
+      "exampleVi": "Anh ấy có ít tiền nhất trong tất cả chúng tôi.",
+      "definition": "smallest in amount, extent, or degree",
+      "definitionVi": "ít nhất về số lượng, mức độ hoặc quy mô"
     },
     {
       "term": "less",
@@ -155,7 +187,9 @@
       "ipaUk": "/les/",
       "ipaUs": "/les/",
       "example": "I drink less coffee than before.",
-      "exampleVi": "Tôi uống ít cà phê hơn trước."
+      "exampleVi": "Tôi uống ít cà phê hơn trước.",
+      "definition": "a smaller amount of something, especially compared to another",
+      "definitionVi": "một lượng nhỏ hơn của cái gì, đặc biệt khi so sánh với cái khác"
     },
     {
       "term": "mine",
@@ -164,7 +198,9 @@
       "ipaUk": "/maɪn/",
       "ipaUs": "/maɪn/",
       "example": "This book is mine, not yours.",
-      "exampleVi": "Cuốn sách này là của tôi, không phải của bạn."
+      "exampleVi": "Cuốn sách này là của tôi, không phải của bạn.",
+      "definition": "the thing or things that belong to the speaker",
+      "definitionVi": "vật hoặc những vật thuộc về người nói"
     },
     {
       "term": "myself",
@@ -173,7 +209,9 @@
       "ipaUk": "/maɪˈself/",
       "ipaUs": "/maɪˈself/",
       "example": "I made this cake myself.",
-      "exampleVi": "Tôi tự làm chiếc bánh này."
+      "exampleVi": "Tôi tự làm chiếc bánh này.",
+      "definition": "used by a speaker to emphasize that they did something alone",
+      "definitionVi": "được người nói dùng để nhấn mạnh rằng chính họ đã tự làm điều gì đó"
     },
     {
       "term": "neither",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈnaɪðə(r)/",
       "ipaUs": "/ˈniːðər/",
       "example": "Neither answer is correct.",
-      "exampleVi": "Cả hai câu trả lời đều không đúng."
+      "exampleVi": "Cả hai câu trả lời đều không đúng.",
+      "definition": "not one and not the other of two people or things",
+      "definitionVi": "không phải người này cũng không phải người kia trong hai người hoặc vật"
     },
     {
       "term": "none",
@@ -191,7 +231,9 @@
       "ipaUk": "/nʌn/",
       "ipaUs": "/nʌn/",
       "example": "None of the students passed the test.",
-      "exampleVi": "Không ai trong số học sinh vượt qua bài kiểm tra."
+      "exampleVi": "Không ai trong số học sinh vượt qua bài kiểm tra.",
+      "definition": "not any of a group of people or things",
+      "definitionVi": "không ai hoặc không có thứ nào trong một nhóm người hoặc vật"
     },
     {
       "term": "onto",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈɒntə/",
       "ipaUs": "/ˈɑːntə/",
       "example": "She climbed onto the roof.",
-      "exampleVi": "Cô ấy trèo lên mái nhà."
+      "exampleVi": "Cô ấy trèo lên mái nhà.",
+      "definition": "moving to a position on a surface or area",
+      "definitionVi": "di chuyển đến một vị trí trên một bề mặt hoặc khu vực"
     },
     {
       "term": "ourselves",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˌaʊəˈselvz/",
       "ipaUs": "/ˌaʊərˈselvz/",
       "example": "We made this cake ourselves.",
-      "exampleVi": "Chúng tôi tự làm chiếc bánh này."
+      "exampleVi": "Chúng tôi tự làm chiếc bánh này.",
+      "definition": "used to refer to the speakers as the people affected by their own action",
+      "definitionVi": "dùng để chỉ chính những người nói là đối tượng chịu tác động từ hành động của họ"
     },
     {
       "term": "per",
@@ -218,7 +264,9 @@
       "ipaUk": "/pɜː(r)/",
       "ipaUs": "/pɜːr/",
       "example": "The speed limit is 50 miles per hour.",
-      "exampleVi": "Giới hạn tốc độ là 50 dặm mỗi giờ."
+      "exampleVi": "Giới hạn tốc độ là 50 dặm mỗi giờ.",
+      "definition": "for each or every unit of time, distance, or amount",
+      "definitionVi": "cho mỗi hoặc từng đơn vị thời gian, khoảng cách hoặc số lượng"
     },
     {
       "term": "several",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈsevrəl/",
       "ipaUs": "/ˈsevrəl/",
       "example": "I have several books on this topic.",
-      "exampleVi": "Tôi có một vài cuốn sách về chủ đề này."
+      "exampleVi": "Tôi có một vài cuốn sách về chủ đề này.",
+      "definition": "more than two or three, but not very many",
+      "definitionVi": "nhiều hơn hai hoặc ba, nhưng không quá nhiều"
     },
     {
       "term": "since",
@@ -236,7 +286,9 @@
       "ipaUk": "/sɪns/",
       "ipaUs": "/sɪns/",
       "example": "I have lived here since 2010.",
-      "exampleVi": "Tôi đã sống ở đây từ năm 2010."
+      "exampleVi": "Tôi đã sống ở đây từ năm 2010.",
+      "definition": "from a particular time in the past until now or a later time",
+      "definitionVi": "từ một thời điểm cụ thể trong quá khứ cho đến bây giờ hoặc sau đó"
     },
     {
       "term": "such",
@@ -245,7 +297,9 @@
       "ipaUk": "/sʌtʃ/",
       "ipaUs": "/sʌtʃ/",
       "example": "It was such a beautiful day that we went to the beach.",
-      "exampleVi": "Đó là một ngày đẹp đến mức chúng tôi đã đi biển."
+      "exampleVi": "Đó là một ngày đẹp đến mức chúng tôi đã đi biển.",
+      "definition": "used to emphasize a great degree or quality of something",
+      "definitionVi": "dùng để nhấn mạnh mức độ lớn hoặc tính chất đặc biệt của cái gì đó"
     },
     {
       "term": "themselves",
@@ -254,7 +308,9 @@
       "ipaUk": "/ðəmˈselvz/",
       "ipaUs": "/ðəmˈselvz/",
       "example": "They made the cake themselves.",
-      "exampleVi": "Họ tự làm chiếc bánh."
+      "exampleVi": "Họ tự làm chiếc bánh.",
+      "definition": "used to refer to the group of people or things previously mentioned as doing something on their own",
+      "definitionVi": "dùng để chỉ chính nhóm người hoặc vật vừa được nhắc đến khi tự làm việc gì đó"
     },
     {
       "term": "towards",
@@ -263,7 +319,9 @@
       "ipaUk": "/təˈwɔːdz/",
       "ipaUs": "/tɔːrdz/",
       "example": "She walked towards the door.",
-      "exampleVi": "Cô ấy đi về phía cửa."
+      "exampleVi": "Cô ấy đi về phía cửa.",
+      "definition": "in the direction of someone or something",
+      "definitionVi": "theo hướng đi về phía ai đó hoặc cái gì đó"
     },
     {
       "term": "while",
@@ -272,7 +330,9 @@
       "ipaUk": "/waɪl/",
       "ipaUs": "/waɪl/",
       "example": "I read a book while waiting.",
-      "exampleVi": "Tôi đọc sách trong khi chờ đợi."
+      "exampleVi": "Tôi đọc sách trong khi chờ đợi.",
+      "definition": "during the time that another action is happening",
+      "definitionVi": "trong suốt khoảng thời gian một hành động khác đang diễn ra"
     },
     {
       "term": "whose",
@@ -281,7 +341,9 @@
       "ipaUk": "/huːz/",
       "ipaUs": "/huːz/",
       "example": "Whose book is this?",
-      "exampleVi": "Cuốn sách này của ai?"
+      "exampleVi": "Cuốn sách này của ai?",
+      "definition": "used in questions to ask which person owns something",
+      "definitionVi": "dùng trong câu hỏi để hỏi xem ai là người sở hữu cái gì đó"
     },
     {
       "term": "wow",
@@ -290,7 +352,9 @@
       "ipaUk": "/waʊ/",
       "ipaUs": "/waʊ/",
       "example": "Wow! That's amazing!",
-      "exampleVi": "Ôi! Thật tuyệt vời!"
+      "exampleVi": "Ôi! Thật tuyệt vời!",
+      "definition": "used to express great surprise, excitement, or admiration",
+      "definitionVi": "dùng để thể hiện sự ngạc nhiên lớn, hào hứng hoặc ngưỡng mộ"
     },
     {
       "term": "yours",
@@ -299,7 +363,9 @@
       "ipaUk": "/jɔːz/",
       "ipaUs": "/jʊrz/",
       "example": "Is this pen yours?",
-      "exampleVi": "Cây bút này có phải của bạn không?"
+      "exampleVi": "Cây bút này có phải của bạn không?",
+      "definition": "the thing or things belonging to the person or people being spoken to",
+      "definitionVi": "vật hoặc những vật thuộc về người hoặc những người đang được nói chuyện cùng"
     },
     {
       "term": "zero",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈzɪərəʊ/",
       "ipaUs": "/ˈzɪroʊ/",
       "example": "The temperature is zero degrees.",
-      "exampleVi": "Nhiệt độ là không độ."
+      "exampleVi": "Nhiệt độ là không độ.",
+      "definition": "the number 0, representing none or no quantity",
+      "definitionVi": "con số 0, đại diện cho việc không có gì hoặc không có số lượng nào"
     }
   ]
 }

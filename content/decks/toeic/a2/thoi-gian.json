@@ -11,7 +11,9 @@
       "ipaUk": "/pə ˈsent/",
       "ipaUs": "/pər ˈsent/",
       "example": "Only 20 per cent of students passed the exam.",
-      "exampleVi": "Chỉ 20 phần trăm học sinh đỗ kỳ thi."
+      "exampleVi": "Chỉ 20 phần trăm học sinh đỗ kỳ thi.",
+      "definition": "one part in every hundred",
+      "definitionVi": "một phần trong mỗi một trăm"
     },
     {
       "term": "couple",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈkʌpl/",
       "ipaUs": "/ˈkʌpl/",
       "example": "I'll be back in a couple of minutes.",
-      "exampleVi": "Vài phút nữa tôi sẽ quay lại."
+      "exampleVi": "Vài phút nữa tôi sẽ quay lại.",
+      "definition": "a small number of people or things, usually two or three",
+      "definitionVi": "một số lượng nhỏ người hoặc vật, thường là hai hoặc ba"
     },
     {
       "term": "enormous",
@@ -29,7 +33,9 @@
       "ipaUk": "/ɪˈnɔːməs/",
       "ipaUs": "/ɪˈnɔːrməs/",
       "example": "They live in an enormous house.",
-      "exampleVi": "Họ sống trong một ngôi nhà khổng lồ."
+      "exampleVi": "Họ sống trong một ngôi nhà khổng lồ.",
+      "definition": "extremely large in size, amount, or degree",
+      "definitionVi": "cực kỳ to lớn về kích thước, số lượng hoặc mức độ"
     },
     {
       "term": "already",
@@ -38,7 +44,9 @@
       "ipaUk": "/ɔːlˈredi/",
       "ipaUs": "/ɔːlˈredi/",
       "example": "I have already eaten.",
-      "exampleVi": "Tôi đã ăn rồi."
+      "exampleVi": "Tôi đã ăn rồi.",
+      "definition": "before now or before a specific time in the past",
+      "definitionVi": "trước bây giờ hoặc trước một thời điểm cụ thể trong quá khứ"
     },
     {
       "term": "amount",
@@ -47,7 +55,9 @@
       "ipaUk": "/əˈmaʊnt/",
       "ipaUs": "/əˈmaʊnt/",
       "example": "The amount of water in the lake is decreasing.",
-      "exampleVi": "Lượng nước trong hồ đang giảm dần."
+      "exampleVi": "Lượng nước trong hồ đang giảm dần.",
+      "definition": "a quantity of something, especially something that cannot be counted",
+      "definitionVi": "một lượng của cái gì đó, đặc biệt là thứ không đếm được"
     },
     {
       "term": "any more",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˌeni ˈmɔː(r)/",
       "ipaUs": "/ˌeni ˈmɔːr/",
       "example": "She doesn't live here any more.",
-      "exampleVi": "Cô ấy không còn sống ở đây nữa."
+      "exampleVi": "Cô ấy không còn sống ở đây nữa.",
+      "definition": "used in negative sentences to show that an action or situation has stopped",
+      "definitionVi": "được dùng trong câu phủ định để chỉ rằng một hành động hoặc tình huống đã dừng lại"
     },
     {
       "term": "anywhere",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈeniweə(r)/",
       "ipaUs": "/ˈeniwer/",
       "example": "You can sit anywhere you like.",
-      "exampleVi": "Bạn có thể ngồi bất cứ đâu bạn thích."
+      "exampleVi": "Bạn có thể ngồi bất cứ đâu bạn thích.",
+      "definition": "in, at, or to any place",
+      "definitionVi": "ở, tại hoặc đến bất kỳ nơi nào"
     },
     {
       "term": "average",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈævərɪdʒ/",
       "ipaUs": "/ˈævərɪdʒ/",
       "example": "The average of 2, 3, and 4 is 3.",
-      "exampleVi": "Trung bình của 2, 3 và 4 là 3."
+      "exampleVi": "Trung bình của 2, 3 và 4 là 3.",
+      "definition": "the result of adding several amounts together and dividing the total by how many there are",
+      "definitionVi": "kết quả của việc cộng nhiều đại lượng lại rồi chia tổng đó cho số lượng của chúng"
     },
     {
       "term": "bit",
@@ -83,7 +99,9 @@
       "ipaUk": "/bɪt/",
       "ipaUs": "/bɪt/",
       "example": "I need a bit of help with this.",
-      "exampleVi": "Tôi cần một chút giúp đỡ với việc này."
+      "exampleVi": "Tôi cần một chút giúp đỡ với việc này.",
+      "definition": "a small piece, portion, or quantity of something",
+      "definitionVi": "một mẩu, phần hoặc số lượng nhỏ của một thứ gì đó"
     },
     {
       "term": "bottom",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈbɒtəm/",
       "ipaUs": "/ˈbɑːtəm/",
       "example": "The keys are at the bottom of my bag.",
-      "exampleVi": "Chìa khoá ở dưới đáy túi của tôi."
+      "exampleVi": "Chìa khoá ở dưới đáy túi của tôi.",
+      "definition": "the lowest part or surface of something",
+      "definitionVi": "phần hoặc bề mặt thấp nhất của một vật"
     },
     {
       "term": "circle",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈsɜːkl/",
       "ipaUs": "/ˈsɜːrkl/",
       "example": "Draw a circle on the paper.",
-      "exampleVi": "Vẽ một hình tròn trên tờ giấy."
+      "exampleVi": "Vẽ một hình tròn trên tờ giấy.",
+      "definition": "a completely round shape like the letter O",
+      "definitionVi": "hình dạng hoàn toàn tròn giống như chữ cái O"
     },
     {
       "term": "corner",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈkɔːnə(r)/",
       "ipaUs": "/ˈkɔːrnər/",
       "example": "The cat is sitting in the corner of the room.",
-      "exampleVi": "Con mèo đang ngồi ở góc phòng."
+      "exampleVi": "Con mèo đang ngồi ở góc phòng.",
+      "definition": "the place where two lines, surfaces, or walls meet and form an angle",
+      "definitionVi": "nơi hai đường thẳng, bề mặt hoặc bức tường gặp nhau và tạo thành một góc"
     },
     {
       "term": "count",
@@ -119,7 +143,9 @@
       "ipaUk": "/kaʊnt/",
       "ipaUs": "/kaʊnt/",
       "example": "The child can count from one to ten.",
-      "exampleVi": "Đứa trẻ có thể đếm từ một đến mười."
+      "exampleVi": "Đứa trẻ có thể đếm từ một đến mười.",
+      "definition": "to say numbers one after another in order, or to find the total number of things",
+      "definitionVi": "nói các chữ số nối tiếp nhau theo thứ tự, hoặc tìm tổng số lượng đồ vật"
     },
     {
       "term": "daily",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈdeɪli/",
       "ipaUs": "/ˈdeɪli/",
       "example": "I read the daily newspaper.",
-      "exampleVi": "Tôi đọc tờ báo hàng ngày."
+      "exampleVi": "Tôi đọc tờ báo hàng ngày.",
+      "definition": "happening, done, or published every day",
+      "definitionVi": "diễn ra, được thực hiện hoặc được xuất bản mỗi ngày"
     },
     {
       "term": "deep",
@@ -137,7 +165,9 @@
       "ipaUk": "/diːp/",
       "ipaUs": "/diːp/",
       "example": "The water is very deep here.",
-      "exampleVi": "Nước ở đây rất sâu."
+      "exampleVi": "Nước ở đây rất sâu.",
+      "definition": "having a large distance from the top surface to the bottom",
+      "definitionVi": "có khoảng cách lớn từ bề mặt trên cùng xuống tận đáy"
     },
     {
       "term": "degree",
@@ -146,7 +176,9 @@
       "ipaUk": "/dɪˈɡriː/",
       "ipaUs": "/dɪˈɡriː/",
       "example": "The temperature is 30 degrees Celsius today.",
-      "exampleVi": "Nhiệt độ hôm nay là 30 độ C."
+      "exampleVi": "Nhiệt độ hôm nay là 30 độ C.",
+      "definition": "a unit for measuring heat and coldness",
+      "definitionVi": "đơn vị dùng để đo mức độ nóng và lạnh"
     },
     {
       "term": "distance",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈdɪstəns/",
       "ipaUs": "/ˈdɪstəns/",
       "example": "The distance between the two cities is 100 kilometres.",
-      "exampleVi": "Khoảng cách giữa hai thành phố là 100 km."
+      "exampleVi": "Khoảng cách giữa hai thành phố là 100 km.",
+      "definition": "the amount of space between two places, people, or things",
+      "definitionVi": "khoảng không gian nằm giữa hai địa điểm, hai người hoặc hai vật"
     },
     {
       "term": "double",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈdʌbl/",
       "ipaUs": "/ˈdʌbl/",
       "example": "I would like a double espresso.",
-      "exampleVi": "Tôi muốn một ly espresso đúp."
+      "exampleVi": "Tôi muốn một ly espresso đúp.",
+      "definition": "twice as big, much, or many as usual",
+      "definitionVi": "lớn hơn, nhiều hơn hoặc gấp hai lần so với bình thường"
     },
     {
       "term": "everywhere",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈevriweə(r)/",
       "ipaUs": "/ˈevriwer/",
       "example": "I looked everywhere for my keys but couldn't find them.",
-      "exampleVi": "Tôi đã tìm chìa khoá khắp mọi nơi nhưng không thấy."
+      "exampleVi": "Tôi đã tìm chìa khoá khắp mọi nơi nhưng không thấy.",
+      "definition": "in or to all places",
+      "definitionVi": "ở hoặc tới tất cả mọi nơi"
     },
     {
       "term": "finally",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈfaɪnəli/",
       "ipaUs": "/ˈfaɪnəli/",
       "example": "Finally, the bus arrived after an hour.",
-      "exampleVi": "Cuối cùng, xe buýt đã đến sau một giờ."
+      "exampleVi": "Cuối cùng, xe buýt đã đến sau một giờ.",
+      "definition": "after a long time, especially when there have been delays or difficulties",
+      "definitionVi": "sau một thời gian dài, đặc biệt là khi đã có sự chậm trễ hoặc khó khăn"
     },
     {
       "term": "firstly",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈfɜːstli/",
       "ipaUs": "/ˈfɜːrstli/",
       "example": "Firstly, I want to thank everyone for coming.",
-      "exampleVi": "Trước hết, tôi muốn cảm ơn mọi người đã đến."
+      "exampleVi": "Trước hết, tôi muốn cảm ơn mọi người đã đến.",
+      "definition": "used to introduce the main or first point in a list or argument",
+      "definitionVi": "được dùng để giới thiệu điểm chính hoặc điểm đầu tiên trong danh sách hay lập luận"
     },
     {
       "term": "following",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈfɒləʊɪŋ/",
       "ipaUs": "/ˈfɑːloʊɪŋ/",
       "example": "The following day, we went to the beach.",
-      "exampleVi": "Ngày hôm sau, chúng tôi đã đi biển."
+      "exampleVi": "Ngày hôm sau, chúng tôi đã đi biển.",
+      "definition": "coming next in order or after something else",
+      "definitionVi": "đến tiếp theo theo thứ tự hoặc đến sau một điều gì đó khác"
     },
     {
       "term": "forward",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈfɔːwəd/",
       "ipaUs": "/ˈfɔːrwərd/",
       "example": "He took a step forward to greet her.",
-      "exampleVi": "Anh ấy bước lên phía trước để chào cô ấy."
+      "exampleVi": "Anh ấy bước lên phía trước để chào cô ấy.",
+      "definition": "towards the direction that is in front of you",
+      "definitionVi": "về hướng ở phía trước mặt bạn"
     },
     {
       "term": "gold",
@@ -218,7 +264,9 @@
       "ipaUk": "/ɡəʊld/",
       "ipaUs": "/ɡoʊld/",
       "example": "She wears a gold necklace.",
-      "exampleVi": "Cô ấy đeo một chiếc vòng cổ bằng vàng."
+      "exampleVi": "Cô ấy đeo một chiếc vòng cổ bằng vàng.",
+      "definition": "a valuable, soft, yellow metal used for making jewellery and coins",
+      "definitionVi": "kim loại mềm, màu vàng, có giá trị, dùng để làm đồ trang sức và tiền xu"
     },
     {
       "term": "ground",
@@ -227,7 +275,9 @@
       "ipaUk": "/ɡraʊnd/",
       "ipaUs": "/ɡraʊnd/",
       "example": "The children sat on the ground and played.",
-      "exampleVi": "Bọn trẻ ngồi trên mặt đất và chơi."
+      "exampleVi": "Bọn trẻ ngồi trên mặt đất và chơi.",
+      "definition": "the solid surface of the earth that you walk on",
+      "definitionVi": "bề mặt rắn chắc của trái đất mà bạn bước đi trên đó"
     },
     {
       "term": "heavy",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈhevi/",
       "ipaUs": "/ˈhevi/",
       "example": "This box is very heavy.",
-      "exampleVi": "Cái hộp này rất nặng."
+      "exampleVi": "Cái hộp này rất nặng.",
+      "definition": "weighing a lot and difficult to lift or move",
+      "definitionVi": "nặng nhiều và khó để nâng lên hoặc di chuyển"
     },
     {
       "term": "height",
@@ -245,7 +297,9 @@
       "ipaUk": "/haɪt/",
       "ipaUs": "/haɪt/",
       "example": "What is the height of this building?",
-      "exampleVi": "Chiều cao của toà nhà này là bao nhiêu?"
+      "exampleVi": "Chiều cao của toà nhà này là bao nhiêu?",
+      "definition": "the measurement of how tall a person or thing is from the bottom to the top",
+      "definitionVi": "số đo độ cao của một người hoặc vật từ dưới lên trên"
     },
     {
       "term": "hole",
@@ -254,7 +308,9 @@
       "ipaUk": "/həʊl/",
       "ipaUs": "/hoʊl/",
       "example": "There is a hole in my sock.",
-      "exampleVi": "Có một cái lỗ trên tất của tôi."
+      "exampleVi": "Có một cái lỗ trên tất của tôi.",
+      "definition": "an empty space in an object or surface",
+      "definitionVi": "một khoảng trống bên trong một vật thể hoặc trên một bề mặt"
     },
     {
       "term": "huge",
@@ -263,7 +319,9 @@
       "ipaUk": "/hjuːdʒ/",
       "ipaUs": "/hjuːdʒ/",
       "example": "They have a huge garden.",
-      "exampleVi": "Họ có một khu vườn khổng lồ."
+      "exampleVi": "Họ có một khu vườn khổng lồ.",
+      "definition": "describes something that is extremely large",
+      "definitionVi": "miêu tả thứ gì đó cực kỳ to lớn"
     },
     {
       "term": "immediately",
@@ -272,7 +330,9 @@
       "ipaUk": "/ɪˈmiːdiətli/",
       "ipaUs": "/ɪˈmiːdiətli/",
       "example": "She left immediately after the meeting.",
-      "exampleVi": "Cô ấy rời đi ngay lập tức sau cuộc họp."
+      "exampleVi": "Cô ấy rời đi ngay lập tức sau cuộc họp.",
+      "definition": "at once and without any delay",
+      "definitionVi": "ngay lập tức và không có bất kỳ sự chậm trễ nào"
     },
     {
       "term": "level",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈlevl/",
       "ipaUs": "/ˈlevl/",
       "example": "Noise levels in the city are very high.",
-      "exampleVi": "Mức độ tiếng ồn trong thành phố rất cao."
+      "exampleVi": "Mức độ tiếng ồn trong thành phố rất cao.",
+      "definition": "the amount or degree of something compared to other things",
+      "definitionVi": "lượng hoặc mức độ của thứ gì đó khi so sánh với những thứ khác"
     },
     {
       "term": "low",
@@ -290,7 +352,9 @@
       "ipaUk": "/ləʊ/",
       "ipaUs": "/loʊ/",
       "example": "The table is too low for me.",
-      "exampleVi": "Cái bàn quá thấp đối với tôi."
+      "exampleVi": "Cái bàn quá thấp đối với tôi.",
+      "definition": "describes something that is not high or is near the ground",
+      "definitionVi": "miêu tả thứ gì đó không cao hoặc ở gần mặt đất"
     },
     {
       "term": "middle",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈmɪdl/",
       "ipaUs": "/ˈmɪdl/",
       "example": "The ball is in the middle of the field.",
-      "exampleVi": "Quả bóng ở giữa sân."
+      "exampleVi": "Quả bóng ở giữa sân.",
+      "definition": "the point or part that is equally far from all sides or edges",
+      "definitionVi": "điểm hoặc phần cách đều tất cả các cạnh hoặc mép"
     },
     {
       "term": "movement",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈmuːvmənt/",
       "ipaUs": "/ˈmuːvmənt/",
       "example": "The movement of the dancers was graceful.",
-      "exampleVi": "Sự chuyển động của các vũ công rất duyên dáng."
+      "exampleVi": "Sự chuyển động của các vũ công rất duyên dáng.",
+      "definition": "an act of changing physical position or going from one place to another",
+      "definitionVi": "hành động thay đổi vị trí thể chất hoặc đi từ nơi này sang nơi khác"
     },
     {
       "term": "narrow",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈnærəʊ/",
       "ipaUs": "/ˈnæroʊ/",
       "example": "The street is too narrow for two cars.",
-      "exampleVi": "Con phố quá hẹp cho hai chiếc xe."
+      "exampleVi": "Con phố quá hẹp cho hai chiếc xe.",
+      "definition": "describes something measuring a small distance from one side to the other",
+      "definitionVi": "miêu tả thứ gì đó có khoảng cách nhỏ từ bên này sang bên kia"
     },
     {
       "term": "nearly",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈnɪəli/",
       "ipaUs": "/ˈnɪrli/",
       "example": "I nearly missed the bus.",
-      "exampleVi": "Tôi suýt lỡ xe buýt."
+      "exampleVi": "Tôi suýt lỡ xe buýt.",
+      "definition": "almost, but not completely",
+      "definitionVi": "gần như, nhưng chưa hoàn toàn"
     },
     {
       "term": "nowhere",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈnəʊweə(r)/",
       "ipaUs": "/ˈnoʊwer/",
       "example": "My keys are nowhere to be found.",
-      "exampleVi": "Chìa khoá của tôi không thấy ở đâu cả."
+      "exampleVi": "Chìa khoá của tôi không thấy ở đâu cả.",
+      "definition": "not in, at, or to any place",
+      "definitionVi": "không ở trong, tại hoặc tới bất kỳ nơi nào"
     },
     {
       "term": "position",
@@ -344,7 +418,9 @@
       "ipaUk": "/pəˈzɪʃn/",
       "ipaUs": "/pəˈzɪʃn/",
       "example": "Can you show me the position of the hotel on the map?",
-      "exampleVi": "Bạn có thể chỉ cho tôi vị trí của khách sạn trên bản đồ không?"
+      "exampleVi": "Bạn có thể chỉ cho tôi vị trí của khách sạn trên bản đồ không?",
+      "definition": "the place where someone or something is located",
+      "definitionVi": "nơi mà một người hoặc vật nào đó đang ở"
     },
     {
       "term": "quantity",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈkwɒntəti/",
       "ipaUs": "/ˈkwɑːntəti/",
       "example": "We need a large quantity of water.",
-      "exampleVi": "Chúng tôi cần một số lượng lớn nước."
+      "exampleVi": "Chúng tôi cần một số lượng lớn nước.",
+      "definition": "an amount or number of something",
+      "definitionVi": "một lượng hoặc số lượng của cái gì đó"
     },
     {
       "term": "rate",
@@ -362,7 +440,9 @@
       "ipaUk": "/reɪt/",
       "ipaUs": "/reɪt/",
       "example": "The birth rate is falling.",
-      "exampleVi": "Tỉ lệ sinh đang giảm."
+      "exampleVi": "Tỉ lệ sinh đang giảm.",
+      "definition": "the speed or frequency with which something happens over a period of time",
+      "definitionVi": "tốc độ hoặc tần suất mà một sự việc xảy ra trong một khoảng thời gian"
     },
     {
       "term": "recent",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈriːsnt/",
       "ipaUs": "/ˈriːsnt/",
       "example": "Have you seen her recent photos?",
-      "exampleVi": "Bạn đã xem những bức ảnh gần đây của cô ấy chưa?"
+      "exampleVi": "Bạn đã xem những bức ảnh gần đây của cô ấy chưa?",
+      "definition": "describes things that happened or were made not long ago",
+      "definitionVi": "miêu tả những điều đã xảy ra hoặc được tạo ra cách đây không lâu"
     },
     {
       "term": "recently",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈriːsntli/",
       "ipaUs": "/ˈriːsntli/",
       "example": "I recently started learning Spanish.",
-      "exampleVi": "Gần đây tôi bắt đầu học tiếng Tây Ban Nha."
+      "exampleVi": "Gần đây tôi bắt đầu học tiếng Tây Ban Nha.",
+      "definition": "not long ago",
+      "definitionVi": "cách đây không lâu"
     },
     {
       "term": "rest",
@@ -389,7 +473,9 @@
       "ipaUk": "/rest/",
       "ipaUs": "/rest/",
       "example": "He ate the rest of the cake.",
-      "exampleVi": "Anh ấy đã ăn phần còn lại của cái bánh."
+      "exampleVi": "Anh ấy đã ăn phần còn lại của cái bánh.",
+      "definition": "the remaining part or parts of something",
+      "definitionVi": "phần hoặc những phần còn lại của một thứ gì đó"
     },
     {
       "term": "round",
@@ -398,7 +484,9 @@
       "ipaUk": "/raʊnd/",
       "ipaUs": "/raʊnd/",
       "example": "The table is round.",
-      "exampleVi": "Cái bàn tròn."
+      "exampleVi": "Cái bàn tròn.",
+      "definition": "describes something shaped like a circle or ball",
+      "definitionVi": "miêu tả thứ gì đó có hình tròn hoặc hình quả bóng"
     },
     {
       "term": "shape",
@@ -407,7 +495,9 @@
       "ipaUk": "/ʃeɪp/",
       "ipaUs": "/ʃeɪp/",
       "example": "The pool was in the shape of a heart.",
-      "exampleVi": "Hồ bơi có hình trái tim."
+      "exampleVi": "Hồ bơi có hình trái tim.",
+      "definition": "the outer form or appearance of something",
+      "definitionVi": "hình thức bên ngoài hoặc diện mạo của thứ gì đó"
     },
     {
       "term": "side",
@@ -416,7 +506,9 @@
       "ipaUk": "/saɪd/",
       "ipaUs": "/saɪd/",
       "example": "A square has four sides.",
-      "exampleVi": "Một hình vuông có bốn cạnh."
+      "exampleVi": "Một hình vuông có bốn cạnh.",
+      "definition": "one of the straight lines that form the boundary of a flat figure",
+      "definitionVi": "một trong các đường thẳng tạo nên ranh giới của một hình phẳng"
     },
     {
       "term": "silver",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈsɪlvə(r)/",
       "ipaUs": "/ˈsɪlvər/",
       "example": "The ring is made of silver.",
-      "exampleVi": "Chiếc nhẫn được làm bằng bạc."
+      "exampleVi": "Chiếc nhẫn được làm bằng bạc.",
+      "definition": "a shiny, greyish-white metal of high value",
+      "definitionVi": "một kim loại sáng màu trắng xám có giá trị cao"
     },
     {
       "term": "size",
@@ -434,7 +528,9 @@
       "ipaUk": "/saɪz/",
       "ipaUs": "/saɪz/",
       "example": "What size do you need?",
-      "exampleVi": "Bạn cần kích cỡ nào?"
+      "exampleVi": "Bạn cần kích cỡ nào?",
+      "definition": "how large or small something is",
+      "definitionVi": "mức độ to hoặc nhỏ của một thứ gì đó"
     },
     {
       "term": "somewhere",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈsʌmweə(r)/",
       "ipaUs": "/ˈsʌmwer/",
       "example": "I left my keys somewhere in the house.",
-      "exampleVi": "Tôi để chìa khoá ở đâu đó trong nhà."
+      "exampleVi": "Tôi để chìa khoá ở đâu đó trong nhà.",
+      "definition": "in, at, or to a place that is not known or named",
+      "definitionVi": "ở trong, tại hoặc tới một nơi không rõ hoặc chưa được gọi tên"
     },
     {
       "term": "speed",
@@ -452,7 +550,9 @@
       "ipaUk": "/spiːd/",
       "ipaUs": "/spiːd/",
       "example": "The car was moving at high speed.",
-      "exampleVi": "Chiếc xe đang di chuyển với tốc độ cao."
+      "exampleVi": "Chiếc xe đang di chuyển với tốc độ cao.",
+      "definition": "how fast something moves or travels",
+      "definitionVi": "mức độ nhanh mà một thứ gì đó di chuyển"
     },
     {
       "term": "square",
@@ -461,7 +561,9 @@
       "ipaUk": "/skweə(r)/",
       "ipaUs": "/skwer/",
       "example": "Draw a square on the paper.",
-      "exampleVi": "Hãy vẽ một hình vuông trên giấy."
+      "exampleVi": "Hãy vẽ một hình vuông trên giấy.",
+      "definition": "a flat shape with four equal sides and four right angles",
+      "definitionVi": "một hình phẳng có bốn cạnh bằng nhau và bốn góc vuông"
     },
     {
       "term": "stage",
@@ -470,7 +572,9 @@
       "ipaUk": "/steɪdʒ/",
       "ipaUs": "/steɪdʒ/",
       "example": "The project is in its final stage.",
-      "exampleVi": "Dự án đang ở giai đoạn cuối cùng."
+      "exampleVi": "Dự án đang ở giai đoạn cuối cùng.",
+      "definition": "a particular period or step in a process of development",
+      "definitionVi": "một khoảng thời gian hoặc bước cụ thể trong một quá trình phát triển"
     },
     {
       "term": "straight",
@@ -479,7 +583,9 @@
       "ipaUk": "/streɪt/",
       "ipaUs": "/streɪt/",
       "example": "Draw a straight line.",
-      "exampleVi": "Hãy vẽ một đường thẳng."
+      "exampleVi": "Hãy vẽ một đường thẳng.",
+      "definition": "describes something that does not curve or bend",
+      "definitionVi": "miêu tả thứ gì đó không cong hoặc không gấp khúc"
     },
     {
       "term": "suddenly",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈsʌdənli/",
       "ipaUs": "/ˈsʌdənli/",
       "example": "Suddenly, the lights went out.",
-      "exampleVi": "Đột ngột, đèn tắt hết."
+      "exampleVi": "Đột ngột, đèn tắt hết.",
+      "definition": "quickly and unexpectedly",
+      "definitionVi": "một cách nhanh chóng và bất ngờ"
     },
     {
       "term": "thick",
@@ -497,7 +605,9 @@
       "ipaUk": "/θɪk/",
       "ipaUs": "/θɪk/",
       "example": "The book is very thick.",
-      "exampleVi": "Cuốn sách rất dày."
+      "exampleVi": "Cuốn sách rất dày.",
+      "definition": "describes something having a large distance between opposite surfaces",
+      "definitionVi": "miêu tả thứ gì đó có khoảng cách lớn giữa hai bề mặt đối diện"
     },
     {
       "term": "top",
@@ -506,7 +616,9 @@
       "ipaUk": "/tɒp/",
       "ipaUs": "/tɑːp/",
       "example": "We climbed to the top of the hill.",
-      "exampleVi": "Chúng tôi leo lên đỉnh đồi."
+      "exampleVi": "Chúng tôi leo lên đỉnh đồi.",
+      "definition": "the highest part or point of something",
+      "definitionVi": "phần hoặc điểm cao nhất của một thứ gì đó"
     },
     {
       "term": "used to",
@@ -515,7 +627,9 @@
       "ipaUk": "/ˈjuːst tə/",
       "ipaUs": "/ˈjuːst tə/",
       "example": "She used to live in London.",
-      "exampleVi": "Cô ấy đã từng sống ở London."
+      "exampleVi": "Cô ấy đã từng sống ở London.",
+      "definition": "did something regularly in the past but no longer does it",
+      "definitionVi": "đã từng làm việc gì đó đều đặn trong quá khứ nhưng giờ không còn nữa"
     },
     {
       "term": "weight",
@@ -524,7 +638,9 @@
       "ipaUk": "/weɪt/",
       "ipaUs": "/weɪt/",
       "example": "The weight of the box is 5 kilograms.",
-      "exampleVi": "Trọng lượng của cái hộp là 5 kilogram."
+      "exampleVi": "Trọng lượng của cái hộp là 5 kilogram.",
+      "definition": "how heavy someone or something is",
+      "definitionVi": "độ nặng của một người hoặc một vật"
     },
     {
       "term": "yet",
@@ -533,7 +649,9 @@
       "ipaUk": "/jet/",
       "ipaUs": "/jet/",
       "example": "I haven't finished my homework yet.",
-      "exampleVi": "Tôi vẫn chưa làm xong bài tập về nhà."
+      "exampleVi": "Tôi vẫn chưa làm xong bài tập về nhà.",
+      "definition": "up to the present time, used in negative sentences or questions",
+      "definitionVi": "tính đến thời điểm hiện tại, dùng trong câu phủ định hoặc câu hỏi"
     }
   ]
 }

@@ -11,7 +11,9 @@
       "ipaUk": "/ˈkɒntekst/",
       "ipaUs": "/ˈkɑːntekst/",
       "example": "You need to understand the context of the story.",
-      "exampleVi": "Bạn cần hiểu bối cảnh của câu chuyện."
+      "exampleVi": "Bạn cần hiểu bối cảnh của câu chuyện.",
+      "definition": "the situation or facts that surround an event and help you understand it",
+      "definitionVi": "tình huống hoặc sự thật xung quanh một sự kiện và giúp bạn hiểu nó"
     },
     {
       "term": "factor",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈfæktə(r)/",
       "ipaUs": "/ˈfæktər/",
       "example": "Price is an important factor when buying a car.",
-      "exampleVi": "Giá cả là một yếu tố quan trọng khi mua xe."
+      "exampleVi": "Giá cả là một yếu tố quan trọng khi mua xe.",
+      "definition": "one of several things that cause or influence a result",
+      "definitionVi": "một trong vài điều gây ra hoặc ảnh hưởng đến một kết quả"
     },
     {
       "term": "process",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈprəʊses/",
       "ipaUs": "/ˈprɑːses/",
       "example": "Learning a language is a slow process.",
-      "exampleVi": "Học một ngôn ngữ là một quá trình chậm."
+      "exampleVi": "Học một ngôn ngữ là một quá trình chậm.",
+      "definition": "a series of actions or steps taken to achieve a particular result",
+      "definitionVi": "một chuỗi các hành động hoặc bước được thực hiện để đạt được một kết quả cụ thể"
     },
     {
       "term": "structure",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈstrʌktʃə(r)/",
       "ipaUs": "/ˈstrʌktʃər/",
       "example": "The structure of the bridge is very strong.",
-      "exampleVi": "Cấu trúc của cây cầu rất vững chắc."
+      "exampleVi": "Cấu trúc của cây cầu rất vững chắc.",
+      "definition": "the way that the parts of something are arranged or put together",
+      "definitionVi": "cách mà các bộ phận của thứ gì đó được sắp xếp hoặc gắn kết với nhau"
     },
     {
       "term": "feature",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈfiːtʃə(r)/",
       "ipaUs": "/ˈfiːtʃər/",
       "example": "The phone has a new feature.",
-      "exampleVi": "Chiếc điện thoại có một đặc điểm mới."
+      "exampleVi": "Chiếc điện thoại có một đặc điểm mới.",
+      "definition": "a noticeable or important part or quality of something",
+      "definitionVi": "một phần hoặc phẩm chất đáng chú ý hoặc quan trọng của cái gì đó"
     },
     {
       "term": "focus",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈfəʊkəs/",
       "ipaUs": "/ˈfoʊkəs/",
       "example": "The focus of the meeting was the new budget.",
-      "exampleVi": "Trọng tâm của cuộc họp là ngân sách mới."
+      "exampleVi": "Trọng tâm của cuộc họp là ngân sách mới.",
+      "definition": "the main thing or person that gets most of people's attention or effort",
+      "definitionVi": "thứ hoặc người chính thu hút hầu hết sự chú ý hoặc nỗ lực của mọi người"
     },
     {
       "term": "item",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈaɪtəm/",
       "ipaUs": "/ˈaɪtəm/",
       "example": "The first item on the list is milk.",
-      "exampleVi": "Món đầu tiên trong danh sách là sữa."
+      "exampleVi": "Món đầu tiên trong danh sách là sữa.",
+      "definition": "a single thing in a list, set, or collection",
+      "definitionVi": "một món đơn lẻ trong một danh sách, bộ hoặc bộ sưu tập"
     },
     {
       "term": "ability",
@@ -74,7 +88,9 @@
       "ipaUk": "/əˈbɪləti/",
       "ipaUs": "/əˈbɪləti/",
       "example": "She has the ability to learn quickly.",
-      "exampleVi": "Cô ấy có khả năng học nhanh."
+      "exampleVi": "Cô ấy có khả năng học nhanh.",
+      "definition": "the physical or mental power or skill to do something",
+      "definitionVi": "năng lực hoặc kỹ năng về thể chất hay tinh thần để làm điều gì đó"
     },
     {
       "term": "alternative",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɔːlˈtɜːnətɪv/",
       "ipaUs": "/ɔːlˈtɜːrnətɪv/",
       "example": "We have no alternative but to wait.",
-      "exampleVi": "Chúng tôi không có lựa chọn nào khác ngoài việc chờ đợi."
+      "exampleVi": "Chúng tôi không có lựa chọn nào khác ngoài việc chờ đợi.",
+      "definition": "a thing you can choose instead of another thing",
+      "definitionVi": "thứ mà bạn có thể chọn để thay thế cho một thứ khác"
     },
     {
       "term": "link",
@@ -92,7 +110,9 @@
       "ipaUk": "/lɪŋk/",
       "ipaUs": "/lɪŋk/",
       "example": "There is a strong link between diet and health.",
-      "exampleVi": "Có một mối liên kết mạnh mẽ giữa chế độ ăn uống và sức khoẻ."
+      "exampleVi": "Có một mối liên kết mạnh mẽ giữa chế độ ăn uống và sức khoẻ.",
+      "definition": "a connection or relationship between two people, things, or ideas",
+      "definitionVi": "mối liên hệ hoặc mối quan hệ giữa hai người, vật, hoặc ý tưởng"
     },
     {
       "term": "able",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈeɪbl/",
       "ipaUs": "/ˈeɪbl/",
       "example": "He is able to speak three languages.",
-      "exampleVi": "Anh ấy có thể nói ba ngôn ngữ."
+      "exampleVi": "Anh ấy có thể nói ba ngôn ngữ.",
+      "definition": "having the power, skill, or time to do something",
+      "definitionVi": "có năng lực, kỹ năng hoặc thời gian để làm điều gì đó"
     },
     {
       "term": "error",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈerə(r)/",
       "ipaUs": "/ˈerər/",
       "example": "I made an error in my calculation.",
-      "exampleVi": "Tôi đã mắc một lỗi trong phép tính của mình."
+      "exampleVi": "Tôi đã mắc một lỗi trong phép tính của mình.",
+      "definition": "a mistake in something that you say, write, or do",
+      "definitionVi": "một lỗi sai trong những gì bạn nói, viết hoặc làm"
     },
     {
       "term": "option",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈɒpʃn/",
       "ipaUs": "/ˈɑːpʃn/",
       "example": "You have the option to pay by card.",
-      "exampleVi": "Bạn có lựa chọn thanh toán bằng thẻ."
+      "exampleVi": "Bạn có lựa chọn thanh toán bằng thẻ.",
+      "definition": "something that you can choose to have or do",
+      "definitionVi": "thứ mà bạn có thể chọn để có hoặc làm"
     },
     {
       "term": "according to",
@@ -128,7 +154,9 @@
       "ipaUk": "/əˈkɔːdɪŋ tə/",
       "ipaUs": "/əˈkɔːrdɪŋ tə/",
       "example": "According to the weather report, it will rain tomorrow.",
-      "exampleVi": "Theo như bản tin thời tiết, ngày mai trời sẽ mưa."
+      "exampleVi": "Theo như bản tin thời tiết, ngày mai trời sẽ mưa.",
+      "definition": "as said or reported by someone or something",
+      "definitionVi": "như được nói hoặc được báo cáo bởi ai đó hoặc cái gì đó"
     },
     {
       "term": "advantage",
@@ -137,7 +165,9 @@
       "ipaUk": "/ədˈvɑːntɪdʒ/",
       "ipaUs": "/ədˈvæntɪdʒ/",
       "example": "Being tall is an advantage in basketball.",
-      "exampleVi": "Cao là một lợi thế trong bóng rổ."
+      "exampleVi": "Cao là một lợi thế trong bóng rổ.",
+      "definition": "a good feature or condition that helps you to be more successful than others",
+      "definitionVi": "một đặc điểm hoặc điều kiện tốt giúp bạn thành công hơn người khác"
     },
     {
       "term": "anyway",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈeniweɪ/",
       "ipaUs": "/ˈeniweɪ/",
       "example": "It was raining, but we went anyway.",
-      "exampleVi": "Trời đang mưa, nhưng dù sao chúng tôi vẫn đi."
+      "exampleVi": "Trời đang mưa, nhưng dù sao chúng tôi vẫn đi.",
+      "definition": "despite other facts or events; in any case",
+      "definitionVi": "bất chấp các sự việc hoặc sự kiện khác; trong bất kỳ trường hợp nào"
     },
     {
       "term": "arrangement",
@@ -155,7 +187,9 @@
       "ipaUk": "/əˈreɪndʒmənt/",
       "ipaUs": "/əˈreɪndʒmənt/",
       "example": "We made arrangements for the wedding.",
-      "exampleVi": "Chúng tôi đã chuẩn bị mọi thứ cho đám cưới."
+      "exampleVi": "Chúng tôi đã chuẩn bị mọi thứ cho đám cưới.",
+      "definition": "a plan or preparation made for something to happen",
+      "definitionVi": "một kế hoạch hoặc sự chuẩn bị được thực hiện để điều gì đó diễn ra"
     },
     {
       "term": "attention",
@@ -164,7 +198,9 @@
       "ipaUk": "/əˈtenʃn/",
       "ipaUs": "/əˈtenʃn/",
       "example": "Please pay attention to the teacher.",
-      "exampleVi": "Hãy chú ý đến giáo viên."
+      "exampleVi": "Hãy chú ý đến giáo viên.",
+      "definition": "the act of carefully watching, listening to, or thinking about something",
+      "definitionVi": "hành động chăm chú theo dõi, lắng nghe hoặc suy nghĩ về điều gì đó"
     },
     {
       "term": "belong",
@@ -173,7 +209,9 @@
       "ipaUk": "/bɪˈlɒŋ/",
       "ipaUs": "/bɪˈlɔːŋ/",
       "example": "This book belongs on the shelf.",
-      "exampleVi": "Chỗ của cuốn sách này là ở trên kệ."
+      "exampleVi": "Chỗ của cuốn sách này là ở trên kệ.",
+      "definition": "to be in the right or suitable place",
+      "definitionVi": "ở đúng hoặc thích hợp tại một vị trí"
     },
     {
       "term": "case",
@@ -182,7 +220,9 @@
       "ipaUk": "/keɪs/",
       "ipaUs": "/keɪs/",
       "example": "In this case, we should wait and see.",
-      "exampleVi": "Trong trường hợp này, chúng ta nên chờ xem."
+      "exampleVi": "Trong trường hợp này, chúng ta nên chờ xem.",
+      "definition": "a particular situation or example of something happening",
+      "definitionVi": "một tình huống cụ thể hoặc ví dụ về một điều gì đó đang xảy ra"
     },
     {
       "term": "cause",
@@ -191,7 +231,9 @@
       "ipaUk": "/kɔːz/",
       "ipaUs": "/kɔːz/",
       "example": "The cause of the fire is unknown.",
-      "exampleVi": "Nguyên nhân của vụ cháy chưa được biết."
+      "exampleVi": "Nguyên nhân của vụ cháy chưa được biết.",
+      "definition": "a person, thing, or event that makes something happen",
+      "definitionVi": "một người, vật, hoặc sự kiện làm cho điều gì đó xảy ra"
     },
     {
       "term": "chance",
@@ -200,7 +242,9 @@
       "ipaUk": "/tʃɑːns/",
       "ipaUs": "/tʃæns/",
       "example": "I had the chance to travel abroad.",
-      "exampleVi": "Tôi đã có cơ hội đi du lịch nước ngoài."
+      "exampleVi": "Tôi đã có cơ hội đi du lịch nước ngoài.",
+      "definition": "a suitable time or situation when you have the possibility to do something",
+      "definitionVi": "thời điểm hoặc tình huống thích hợp khi bạn có khả năng làm điều gì đó"
     },
     {
       "term": "choice",
@@ -209,7 +253,9 @@
       "ipaUk": "/tʃɔɪs/",
       "ipaUs": "/tʃɔɪs/",
       "example": "You have a choice between tea and coffee.",
-      "exampleVi": "Bạn có một sự lựa chọn giữa trà và cà phê."
+      "exampleVi": "Bạn có một sự lựa chọn giữa trà và cà phê.",
+      "definition": "an act of picking between two or more possibilities",
+      "definitionVi": "hành động lựa chọn giữa hai hoặc nhiều khả năng"
     },
     {
       "term": "condition",
@@ -218,7 +264,9 @@
       "ipaUk": "/kənˈdɪʃn/",
       "ipaUs": "/kənˈdɪʃn/",
       "example": "The car is in excellent condition.",
-      "exampleVi": "Chiếc xe đang trong tình trạng tuyệt vời."
+      "exampleVi": "Chiếc xe đang trong tình trạng tuyệt vời.",
+      "definition": "the physical state that something or someone is in",
+      "definitionVi": "trạng thái thể chất mà một vật hoặc một người đang có"
     },
     {
       "term": "connected",
@@ -227,7 +275,9 @@
       "ipaUk": "/kəˈnektɪd/",
       "ipaUs": "/kəˈnektɪd/",
       "example": "The two problems are closely connected.",
-      "exampleVi": "Hai vấn đề này có liên quan chặt chẽ với nhau."
+      "exampleVi": "Hai vấn đề này có liên quan chặt chẽ với nhau.",
+      "definition": "having a relationship or link with someone or something else",
+      "definitionVi": "có mối quan hệ hoặc mối liên hệ với ai đó hoặc điều gì khác"
     },
     {
       "term": "control",
@@ -236,7 +286,9 @@
       "ipaUk": "/kənˈtrəʊl/",
       "ipaUs": "/kənˈtroʊl/",
       "example": "The government has control of the army.",
-      "exampleVi": "Chính phủ nắm quyền kiểm soát quân đội."
+      "exampleVi": "Chính phủ nắm quyền kiểm soát quân đội.",
+      "definition": "the power to direct or manage people, organizations, or things",
+      "definitionVi": "quyền hạn chỉ đạo hoặc quản lý con người, tổ chức, hoặc sự vật"
     },
     {
       "term": "danger",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈdeɪndʒə(r)/",
       "ipaUs": "/ˈdeɪndʒər/",
       "example": "There is danger in crossing the street.",
-      "exampleVi": "Có nguy hiểm khi băng qua đường."
+      "exampleVi": "Có nguy hiểm khi băng qua đường.",
+      "definition": "the possibility that someone may be hurt or killed, or something damaged",
+      "definitionVi": "khả năng ai đó có thể bị thương hoặc tử vong, hoặc thứ gì bị hư hại"
     },
     {
       "term": "decision",
@@ -254,7 +308,9 @@
       "ipaUk": "/dɪˈsɪʒn/",
       "ipaUs": "/dɪˈsɪʒn/",
       "example": "Making a decision can be difficult.",
-      "exampleVi": "Việc đưa ra quyết định có thể khó khăn."
+      "exampleVi": "Việc đưa ra quyết định có thể khó khăn.",
+      "definition": "a choice that you make after thinking about several possibilities",
+      "definitionVi": "một sự lựa chọn bạn đưa ra sau khi suy nghĩ về nhiều khả năng"
     },
     {
       "term": "depend",
@@ -263,7 +319,9 @@
       "ipaUk": "/dɪˈpend/",
       "ipaUs": "/dɪˈpend/",
       "example": "Success depends on hard work.",
-      "exampleVi": "Thành công phụ thuộc vào sự chăm chỉ."
+      "exampleVi": "Thành công phụ thuộc vào sự chăm chỉ.",
+      "definition": "to be decided or influenced by something else",
+      "definitionVi": "được định đoạt hoặc bị ảnh hưởng bởi một điều gì khác"
     },
     {
       "term": "dream",
@@ -272,7 +330,9 @@
       "ipaUk": "/driːm/",
       "ipaUs": "/driːm/",
       "example": "I had a strange dream last night.",
-      "exampleVi": "Tôi đã có một giấc mơ kỳ lạ đêm qua."
+      "exampleVi": "Tôi đã có một giấc mơ kỳ lạ đêm qua.",
+      "definition": "a series of pictures, thoughts, or feelings that happen in your mind while sleeping",
+      "definitionVi": "chuỗi hình ảnh, suy nghĩ, hoặc cảm giác xuất hiện trong tâm trí bạn khi ngủ"
     },
     {
       "term": "effect",
@@ -281,7 +341,9 @@
       "ipaUk": "/ɪˈfekt/",
       "ipaUs": "/ɪˈfekt/",
       "example": "The medicine had a positive effect on his health.",
-      "exampleVi": "Thuốc có tác động tích cực đến sức khoẻ của anh ấy."
+      "exampleVi": "Thuốc có tác động tích cực đến sức khoẻ của anh ấy.",
+      "definition": "a change that happens because of an action or other cause",
+      "definitionVi": "một sự thay đổi xảy ra do một hành động hoặc nguyên nhân khác"
     },
     {
       "term": "equipment",
@@ -290,7 +352,9 @@
       "ipaUk": "/ɪˈkwɪpmənt/",
       "ipaUs": "/ɪˈkwɪpmənt/",
       "example": "The gym has a lot of new equipment.",
-      "exampleVi": "Phòng tập có rất nhiều thiết bị mới."
+      "exampleVi": "Phòng tập có rất nhiều thiết bị mới.",
+      "definition": "the set of tools or things needed for a particular purpose or activity",
+      "definitionVi": "bộ công cụ hoặc vật dụng cần thiết cho một mục đích hoặc hoạt động cụ thể"
     },
     {
       "term": "exist",
@@ -299,7 +363,9 @@
       "ipaUk": "/ɪɡˈzɪst/",
       "ipaUs": "/ɪɡˈzɪst/",
       "example": "Do ghosts exist?",
-      "exampleVi": "Ma có tồn tại không?"
+      "exampleVi": "Ma có tồn tại không?",
+      "definition": "to be real or alive",
+      "definitionVi": "có thật hoặc còn sống"
     },
     {
       "term": "gap",
@@ -308,7 +374,9 @@
       "ipaUk": "/ɡæp/",
       "ipaUs": "/ɡæp/",
       "example": "There is a gap between the two buildings.",
-      "exampleVi": "Có một khoảng trống giữa hai toà nhà."
+      "exampleVi": "Có một khoảng trống giữa hai toà nhà.",
+      "definition": "an empty space between two things or objects",
+      "definitionVi": "một khoảng trống giữa hai sự vật hoặc đồ vật"
     },
     {
       "term": "habit",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈhæbɪt/",
       "ipaUs": "/ˈhæbɪt/",
       "example": "She has a habit of reading before bed.",
-      "exampleVi": "Cô ấy có thói quen đọc sách trước khi ngủ."
+      "exampleVi": "Cô ấy có thói quen đọc sách trước khi ngủ.",
+      "definition": "something that you do regularly and often without thinking",
+      "definitionVi": "điều mà bạn làm thường xuyên và thường không cần suy nghĩ"
     },
     {
       "term": "instead",
@@ -326,7 +396,9 @@
       "ipaUk": "/ɪnˈsted/",
       "ipaUs": "/ɪnˈsted/",
       "example": "I don't want coffee; I'll have tea instead.",
-      "exampleVi": "Tôi không muốn cà phê; thay vào đó tôi sẽ uống trà."
+      "exampleVi": "Tôi không muốn cà phê; thay vào đó tôi sẽ uống trà.",
+      "definition": "as an alternative to someone or something else",
+      "definitionVi": "như một sự thay thế cho ai đó hoặc điều gì khác"
     },
     {
       "term": "likely",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈlaɪkli/",
       "ipaUs": "/ˈlaɪkli/",
       "example": "It is likely to rain later.",
-      "exampleVi": "Có khả năng trời sẽ mưa sau đó."
+      "exampleVi": "Có khả năng trời sẽ mưa sau đó.",
+      "definition": "describes something that will probably happen or is probably true",
+      "definitionVi": "miêu tả điều có thể sẽ xảy ra hoặc có khả năng là đúng"
     },
     {
       "term": "luck",
@@ -344,7 +418,9 @@
       "ipaUk": "/lʌk/",
       "ipaUs": "/lʌk/",
       "example": "It was pure luck that I found my keys.",
-      "exampleVi": "Tìm lại được chùm chìa khoá hoàn toàn là nhờ may mắn."
+      "exampleVi": "Tìm lại được chùm chìa khoá hoàn toàn là nhờ may mắn.",
+      "definition": "good things that happen to you by chance, not because of your own skill",
+      "definitionVi": "những điều tốt lành xảy đến với bạn do tình cờ, không phải do kỹ năng của bạn"
     },
     {
       "term": "mark",
@@ -353,7 +429,9 @@
       "ipaUk": "/mɑːk/",
       "ipaUs": "/mɑːrk/",
       "example": "She put a mark next to the correct answer.",
-      "exampleVi": "Cô ấy đánh dấu bên cạnh câu trả lời đúng."
+      "exampleVi": "Cô ấy đánh dấu bên cạnh câu trả lời đúng.",
+      "definition": "a line, symbol, or small shape drawn or written on a surface",
+      "definitionVi": "đường kẻ, biểu tượng hoặc hình vẽ nhỏ trên một bề mặt"
     },
     {
       "term": "material",
@@ -362,7 +440,9 @@
       "ipaUk": "/məˈtɪəriəl/",
       "ipaUs": "/məˈtɪriəl/",
       "example": "The bag is made of strong material.",
-      "exampleVi": "Chiếc túi được làm bằng chất liệu bền."
+      "exampleVi": "Chiếc túi được làm bằng chất liệu bền.",
+      "definition": "a physical substance used to make things or clothes",
+      "definitionVi": "chất liệu vật lý dùng để tạo ra đồ vật hoặc quần áo"
     },
     {
       "term": "matter",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈmætə(r)/",
       "ipaUs": "/ˈmætər/",
       "example": "What's the matter with you?",
-      "exampleVi": "Có chuyện gì với bạn vậy?"
+      "exampleVi": "Có chuyện gì với bạn vậy?",
+      "definition": "a situation, subject, or problem that people are thinking about or dealing with",
+      "definitionVi": "tình huống, chủ đề hoặc vấn đề mà mọi người đang suy nghĩ hay giải quyết"
     },
     {
       "term": "memory",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈmeməri/",
       "ipaUs": "/ˈmeməri/",
       "example": "She has a good memory for names.",
-      "exampleVi": "Cô ấy có trí nhớ tốt về tên người."
+      "exampleVi": "Cô ấy có trí nhớ tốt về tên người.",
+      "definition": "the ability to remember things, events, or facts",
+      "definitionVi": "khả năng nhớ lại sự việc, sự kiện hoặc thông tin"
     },
     {
       "term": "might",
@@ -389,7 +473,9 @@
       "ipaUk": "/maɪt/",
       "ipaUs": "/maɪt/",
       "example": "It might rain later.",
-      "exampleVi": "Trời có thể mưa sau đó."
+      "exampleVi": "Trời có thể mưa sau đó.",
+      "definition": "used to say that something is possible or may happen",
+      "definitionVi": "dùng để nói rằng điều gì đó có khả năng xảy ra"
     },
     {
       "term": "mind",
@@ -398,7 +484,9 @@
       "ipaUk": "/maɪnd/",
       "ipaUs": "/maɪnd/",
       "example": "She has a sharp mind.",
-      "exampleVi": "Cô ấy có một tâm trí sắc bén."
+      "exampleVi": "Cô ấy có một tâm trí sắc bén.",
+      "definition": "the part of a person that thinks, reasons, feels, and remembers",
+      "definitionVi": "phần trong con người có khả năng suy nghĩ, lập luận, cảm nhận và ghi nhớ"
     },
     {
       "term": "noise",
@@ -407,7 +495,9 @@
       "ipaUk": "/nɔɪz/",
       "ipaUs": "/nɔɪz/",
       "example": "The noise from the street kept me awake.",
-      "exampleVi": "Tiếng ồn từ đường phố khiến tôi thức giấc."
+      "exampleVi": "Tiếng ồn từ đường phố khiến tôi thức giấc.",
+      "definition": "a sound, especially one that is loud, unpleasant, or unexpected",
+      "definitionVi": "âm thanh, đặc biệt là âm thanh lớn, khó chịu hoặc bất ngờ"
     },
     {
       "term": "opportunity",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˌɒpəˈtjuːnəti/",
       "ipaUs": "/ˌɑːpərˈtuːnəti/",
       "example": "This job is a great opportunity for me.",
-      "exampleVi": "Công việc này là một cơ hội lớn cho tôi."
+      "exampleVi": "Công việc này là một cơ hội lớn cho tôi.",
+      "definition": "a chance to do something good or useful",
+      "definitionVi": "cơ hội để làm một điều gì đó tốt đẹp hoặc hữu ích"
     },
     {
       "term": "particular",
@@ -425,7 +517,9 @@
       "ipaUk": "/pəˈtɪkjələ(r)/",
       "ipaUs": "/pərˈtɪkjələr/",
       "example": "Is there a particular reason for your decision?",
-      "exampleVi": "Có lý do cụ thể nào cho quyết định của bạn không?"
+      "exampleVi": "Có lý do cụ thể nào cho quyết định của bạn không?",
+      "definition": "special or specific, rather than general",
+      "definitionVi": "cụ thể hoặc riêng biệt, thay vì chung chung"
     },
     {
       "term": "pattern",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈpætn/",
       "ipaUs": "/ˈpætərn/",
       "example": "The weather pattern is changing due to climate change.",
-      "exampleVi": "Mô hình thời tiết đang thay đổi do biến đổi khí hậu."
+      "exampleVi": "Mô hình thời tiết đang thay đổi do biến đổi khí hậu.",
+      "definition": "the regular way in which something happens, develops, or is done",
+      "definitionVi": "cách thức đều đặn mà một việc gì đó diễn ra, phát triển hoặc được thực hiện"
     },
     {
       "term": "perhaps",
@@ -443,7 +539,9 @@
       "ipaUk": "/pəˈhæps/",
       "ipaUs": "/pərˈhæps/",
       "example": "Perhaps we will go to the beach tomorrow.",
-      "exampleVi": "Có lẽ ngày mai chúng tôi sẽ đi biển."
+      "exampleVi": "Có lẽ ngày mai chúng tôi sẽ đi biển.",
+      "definition": "possibly, but not certainly",
+      "definitionVi": "có thể, nhưng không chắc chắn"
     },
     {
       "term": "possibility",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˌpɒsəˈbɪləti/",
       "ipaUs": "/ˌpɑːsəˈbɪləti/",
       "example": "There is a possibility of rain this afternoon.",
-      "exampleVi": "Có khả năng trời sẽ mưa vào chiều nay."
+      "exampleVi": "Có khả năng trời sẽ mưa vào chiều nay.",
+      "definition": "the chance that something may happen or be true",
+      "definitionVi": "khả năng một điều gì đó có thể xảy ra hoặc là đúng"
     },
     {
       "term": "profile",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈprəʊfaɪl/",
       "ipaUs": "/ˈproʊfaɪl/",
       "example": "The newspaper published a profile of the new mayor.",
-      "exampleVi": "Tờ báo đã đăng một bài mô tả về thị trưởng mới."
+      "exampleVi": "Tờ báo đã đăng một bài mô tả về thị trưởng mới.",
+      "definition": "a short description that gives important information about a person or thing",
+      "definitionVi": "bản mô tả ngắn cung cấp thông tin quan trọng về một người hoặc vật"
     },
     {
       "term": "progress",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈprəʊɡres/",
       "ipaUs": "/ˈprɑːɡres/",
       "example": "She is making good progress in her English class.",
-      "exampleVi": "Cô ấy đang tiến bộ tốt trong lớp tiếng Anh."
+      "exampleVi": "Cô ấy đang tiến bộ tốt trong lớp tiếng Anh.",
+      "definition": "movement forward towards becoming better or completing something",
+      "definitionVi": "sự tiến triển theo hướng trở nên tốt hơn hoặc hoàn thành điều gì đó"
     },
     {
       "term": "purpose",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈpɜːpəs/",
       "ipaUs": "/ˈpɜːrpəs/",
       "example": "The purpose of this meeting is to discuss the new project.",
-      "exampleVi": "Mục đích của cuộc họp này là thảo luận về dự án mới."
+      "exampleVi": "Mục đích của cuộc họp này là thảo luận về dự án mới.",
+      "definition": "the reason for doing something, or what something is intended to achieve",
+      "definitionVi": "lý do để làm điều gì đó, hoặc điều mà một việc hướng tới đạt được"
     },
     {
       "term": "record",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈrekɔːd/",
       "ipaUs": "/ˈrekərd/",
       "example": "I keep a record of all my expenses.",
-      "exampleVi": "Tôi giữ một bản ghi tất cả các khoản chi tiêu của mình."
+      "exampleVi": "Tôi giữ một bản ghi tất cả các khoản chi tiêu của mình.",
+      "definition": "written or stored information about things that have happened",
+      "definitionVi": "thông tin được viết hoặc lưu trữ về những việc đã xảy ra"
     },
     {
       "term": "secondly",
@@ -497,7 +605,9 @@
       "ipaUk": "/ˈsekəndli/",
       "ipaUs": "/ˈsekəndli/",
       "example": "Firstly, we need to plan; secondly, we need to act.",
-      "exampleVi": "Thứ nhất, chúng ta cần lập kế hoạch; thứ hai là, chúng ta cần hành động."
+      "exampleVi": "Thứ nhất, chúng ta cần lập kế hoạch; thứ hai là, chúng ta cần hành động.",
+      "definition": "used to introduce a second point or reason in a list",
+      "definitionVi": "dùng để giới thiệu điểm hoặc lý do thứ hai trong một danh sách"
     },
     {
       "term": "seem",
@@ -506,7 +616,9 @@
       "ipaUk": "/siːm/",
       "ipaUs": "/siːm/",
       "example": "She seems happy today.",
-      "exampleVi": "Hôm nay cô ấy dường như vui vẻ."
+      "exampleVi": "Hôm nay cô ấy dường như vui vẻ.",
+      "definition": "to give the impression of being something or having a certain quality",
+      "definitionVi": "tạo cảm giác như là một cái gì đó hoặc có một tính chất nhất định"
     },
     {
       "term": "shall",
@@ -515,7 +627,9 @@
       "ipaUk": "/ʃæl/",
       "ipaUs": "/ʃæl/",
       "example": "I shall call you tomorrow.",
-      "exampleVi": "Tôi sẽ gọi cho bạn vào ngày mai."
+      "exampleVi": "Tôi sẽ gọi cho bạn vào ngày mai.",
+      "definition": "used with 'I' or 'we' to say what will happen in the future",
+      "definitionVi": "dùng với 'I' hoặc 'we' để nói về điều sẽ xảy ra trong tương lai"
     },
     {
       "term": "sign",
@@ -524,7 +638,9 @@
       "ipaUk": "/saɪn/",
       "ipaUs": "/saɪn/",
       "example": "Dark clouds are a sign of rain.",
-      "exampleVi": "Mây đen là dấu hiệu của mưa."
+      "exampleVi": "Mây đen là dấu hiệu của mưa.",
+      "definition": "an event, fact, or action that shows that something exists or is happening",
+      "definitionVi": "sự việc, sự thật hoặc hành động cho thấy điều gì đó tồn tại hoặc đang xảy ra"
     },
     {
       "term": "solution",
@@ -533,7 +649,9 @@
       "ipaUk": "/səˈluːʃn/",
       "ipaUs": "/səˈluːʃn/",
       "example": "We need to find a solution to this problem.",
-      "exampleVi": "Chúng ta cần tìm giải pháp cho vấn đề này."
+      "exampleVi": "Chúng ta cần tìm giải pháp cho vấn đề này.",
+      "definition": "a way of solving a problem or dealing with a difficult situation",
+      "definitionVi": "cách giải quyết một vấn đề hoặc xử lý một tình huống khó khăn"
     },
     {
       "term": "sort",
@@ -542,7 +660,9 @@
       "ipaUk": "/sɔːt/",
       "ipaUs": "/sɔːrt/",
       "example": "What sort of music do you like?",
-      "exampleVi": "Bạn thích loại nhạc nào?"
+      "exampleVi": "Bạn thích loại nhạc nào?",
+      "definition": "a group of things or people that share similar qualities",
+      "definitionVi": "nhóm những vật hoặc người có các đặc điểm tương tự nhau"
     },
     {
       "term": "suppose",
@@ -551,7 +671,9 @@
       "ipaUk": "/səˈpəʊz/",
       "ipaUs": "/səˈpoʊz/",
       "example": "I suppose you are right.",
-      "exampleVi": "Tôi cho rằng bạn đúng."
+      "exampleVi": "Tôi cho rằng bạn đúng.",
+      "definition": "to think that something is true or likely based on what you know",
+      "definitionVi": "nghĩ rằng điều gì đó là đúng hoặc có khả năng dựa trên những gì bạn biết"
     },
     {
       "term": "thinking",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈθɪŋkɪŋ/",
       "ipaUs": "/ˈθɪŋkɪŋ/",
       "example": "His thinking is very clear.",
-      "exampleVi": "Sự suy nghĩ của anh ấy rất rõ ràng."
+      "exampleVi": "Sự suy nghĩ của anh ấy rất rõ ràng.",
+      "definition": "the process of using your mind to consider ideas or make decisions",
+      "definitionVi": "quá trình sử dụng tâm trí để cân nhắc các ý tưởng hoặc đưa ra quyết định"
     },
     {
       "term": "thought",
@@ -569,7 +693,9 @@
       "ipaUk": "/θɔːt/",
       "ipaUs": "/θɔːt/",
       "example": "I had a strange thought last night.",
-      "exampleVi": "Tôi đã có một ý nghĩ kỳ lạ tối qua."
+      "exampleVi": "Tôi đã có một ý nghĩ kỳ lạ tối qua.",
+      "definition": "an idea, opinion, or image produced in the mind",
+      "definitionVi": "ý tưởng, ý kiến hoặc hình ảnh được tạo ra trong tâm trí"
     },
     {
       "term": "tip",
@@ -578,7 +704,9 @@
       "ipaUk": "/tɪp/",
       "ipaUs": "/tɪp/",
       "example": "He gave me a useful tip on how to save money.",
-      "exampleVi": "Anh ấy cho tôi một lời khuyên hữu ích về cách tiết kiệm tiền."
+      "exampleVi": "Anh ấy cho tôi một lời khuyên hữu ích về cách tiết kiệm tiền.",
+      "definition": "a small, useful piece of practical advice",
+      "definitionVi": "một lời khuyên nhỏ, hữu ích và thiết thực"
     },
     {
       "term": "trouble",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈtrʌbl/",
       "ipaUs": "/ˈtrʌbl/",
       "example": "I'm having trouble with my car.",
-      "exampleVi": "Tôi đang gặp rắc rối với chiếc xe của mình."
+      "exampleVi": "Tôi đang gặp rắc rối với chiếc xe của mình.",
+      "definition": "problems, difficulties, or worries that make a situation hard",
+      "definitionVi": "những vấn đề, khó khăn hoặc lo lắng khiến một tình huống trở nên khó khăn"
     },
     {
       "term": "understanding",
@@ -596,7 +726,9 @@
       "ipaUk": "/ˌʌndəˈstændɪŋ/",
       "ipaUs": "/ˌʌndərˈstændɪŋ/",
       "example": "She has a good understanding of the problem.",
-      "exampleVi": "Cô ấy có sự hiểu biết tốt về vấn đề."
+      "exampleVi": "Cô ấy có sự hiểu biết tốt về vấn đề.",
+      "definition": "the knowledge of how something works or what it means",
+      "definitionVi": "sự hiểu biết về cách một điều gì đó hoạt động hoặc ý nghĩa của nó"
     },
     {
       "term": "unit",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈjuːnɪt/",
       "ipaUs": "/ˈjuːnɪt/",
       "example": "A metre is a unit of length.",
-      "exampleVi": "Mét là một đơn vị đo chiều dài."
+      "exampleVi": "Mét là một đơn vị đo chiều dài.",
+      "definition": "a single fixed standard amount used for measuring something",
+      "definitionVi": "một lượng tiêu chuẩn cố định đơn lẻ dùng để đo lường cái gì đó"
     },
     {
       "term": "variety",
@@ -614,7 +748,9 @@
       "ipaUk": "/vəˈraɪəti/",
       "ipaUs": "/vəˈraɪəti/",
       "example": "We need more variety in our diet.",
-      "exampleVi": "Chúng ta cần thêm sự đa dạng trong chế độ ăn uống."
+      "exampleVi": "Chúng ta cần thêm sự đa dạng trong chế độ ăn uống.",
+      "definition": "a number of different kinds of things within the same group",
+      "definitionVi": "nhiều loại đồ vật khác nhau trong cùng một nhóm"
     }
   ]
 }

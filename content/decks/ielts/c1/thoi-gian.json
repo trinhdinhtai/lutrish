@@ -11,7 +11,9 @@
       "ipaUk": "/daɪˈmenʃn/",
       "ipaUs": "/daɪˈmenʃn/",
       "example": "We measured the dimensions of the room.",
-      "exampleVi": "Chúng tôi đo kích thước của căn phòng."
+      "exampleVi": "Chúng tôi đo kích thước của căn phòng.",
+      "definition": "a measurement of something in length, height, or width",
+      "definitionVi": "phép đo một vật về chiều dài, chiều cao hoặc chiều rộng"
     },
     {
       "term": "ratio",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈreɪʃiəʊ/",
       "ipaUs": "/ˈreɪʃioʊ/",
       "example": "The ratio of students to teachers is 20 to 1.",
-      "exampleVi": "Tỉ số học sinh trên giáo viên là 20 trên 1."
+      "exampleVi": "Tỉ số học sinh trên giáo viên là 20 trên 1.",
+      "definition": "a relationship between two amounts showing how much bigger one is than the other",
+      "definitionVi": "mối quan hệ giữa hai lượng cho thấy cái này lớn hơn cái kia bao nhiêu lần"
     },
     {
       "term": "bulk",
@@ -29,7 +33,9 @@
       "ipaUk": "/bʌlk/",
       "ipaUs": "/bʌlk/",
       "example": "The bulk of the work is done.",
-      "exampleVi": "Phần lớn công việc đã được hoàn thành."
+      "exampleVi": "Phần lớn công việc đã được hoàn thành.",
+      "definition": "the main or largest part of something",
+      "definitionVi": "phần chính hoặc lớn nhất của một thứ gì đó"
     },
     {
       "term": "coincide",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˌkəʊɪnˈsaɪd/",
       "ipaUs": "/ˌkoʊɪnˈsaɪd/",
       "example": "My birthday coincides with the school holidays this year.",
-      "exampleVi": "Năm nay sinh nhật tôi trùng với kỳ nghỉ học."
+      "exampleVi": "Năm nay sinh nhật tôi trùng với kỳ nghỉ học.",
+      "definition": "to happen at the very same time as another event",
+      "definitionVi": "xảy ra vào cùng một thời điểm với một sự kiện khác"
     },
     {
       "term": "minimal",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈmɪnɪml/",
       "ipaUs": "/ˈmɪnɪml/",
       "example": "The damage to the car was minimal.",
-      "exampleVi": "Thiệt hại cho chiếc xe là tối thiểu."
+      "exampleVi": "Thiệt hại cho chiếc xe là tối thiểu.",
+      "definition": "very small in size, amount, or degree",
+      "definitionVi": "rất nhỏ về kích thước, số lượng hoặc mức độ"
     },
     {
       "term": "sphere",
@@ -56,7 +66,9 @@
       "ipaUk": "/sfɪə(r)/",
       "ipaUs": "/sfɪr/",
       "example": "The Earth is not a perfect sphere.",
-      "exampleVi": "Trái Đất không phải là một hình cầu hoàn hảo."
+      "exampleVi": "Trái Đất không phải là một hình cầu hoàn hảo.",
+      "definition": "a solid shape that is completely round like a ball",
+      "definitionVi": "một hình khối tròn hoàn toàn như một quả bóng"
     },
     {
       "term": "adjacent",
@@ -65,7 +77,9 @@
       "ipaUk": "/əˈdʒeɪsnt/",
       "ipaUs": "/əˈdʒeɪsnt/",
       "example": "The hotel is adjacent to the train station.",
-      "exampleVi": "Khách sạn nằm liền kề ga tàu."
+      "exampleVi": "Khách sạn nằm liền kề ga tàu.",
+      "definition": "next to or very near something else",
+      "definitionVi": "ngay cạnh hoặc rất gần một thứ khác"
     },
     {
       "term": "forthcoming",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˌfɔːθˈkʌmɪŋ/",
       "ipaUs": "/ˌfɔːrθˈkʌmɪŋ/",
       "example": "The forthcoming election is next month.",
-      "exampleVi": "Cuộc bầu cử sắp tới là vào tháng sau."
+      "exampleVi": "Cuộc bầu cử sắp tới là vào tháng sau.",
+      "definition": "going to happen, arrive, or be published very soon",
+      "definitionVi": "sắp xảy ra, sắp đến hoặc sắp được xuất bản"
     },
     {
       "term": "abundance",
@@ -83,7 +99,9 @@
       "ipaUk": "/əˈbʌndəns/",
       "ipaUs": "/əˈbʌndəns/",
       "example": "There is an abundance of food at the party.",
-      "exampleVi": "Có rất nhiều thức ăn tại bữa tiệc."
+      "exampleVi": "Có rất nhiều thức ăn tại bữa tiệc.",
+      "definition": "a very large quantity of something that is more than enough",
+      "definitionVi": "một lượng rất lớn của một thứ gì đó, nhiều hơn mức cần thiết"
     },
     {
       "term": "acre",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈeɪkə(r)/",
       "ipaUs": "/ˈeɪkər/",
       "example": "The farm covers over 100 acres of land.",
-      "exampleVi": "Trang trại rộng hơn 100 mẫu Anh."
+      "exampleVi": "Trang trại rộng hơn 100 mẫu Anh.",
+      "definition": "a unit for measuring land area, equal to 4,047 square metres",
+      "definitionVi": "đơn vị đo diện tích đất, bằng 4.047 mét vuông"
     },
     {
       "term": "array",
@@ -101,7 +121,9 @@
       "ipaUk": "/əˈreɪ/",
       "ipaUs": "/əˈreɪ/",
       "example": "The shop offers an array of products.",
-      "exampleVi": "Cửa hàng cung cấp một loạt sản phẩm."
+      "exampleVi": "Cửa hàng cung cấp một loạt sản phẩm.",
+      "definition": "a large group or collection of things arranged together",
+      "definitionVi": "một nhóm lớn hoặc tập hợp các đồ vật được sắp xếp cùng nhau"
     },
     {
       "term": "boundary",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈbaʊndri/",
       "ipaUs": "/ˈbaʊndri/",
       "example": "The river forms the boundary between the two countries.",
-      "exampleVi": "Con sông tạo thành ranh giới giữa hai quốc gia."
+      "exampleVi": "Con sông tạo thành ranh giới giữa hai quốc gia.",
+      "definition": "a real or imagined line that marks the edge or limit of an area",
+      "definitionVi": "một đường có thật hoặc tưởng tượng đánh dấu ranh giới của một khu vực"
     },
     {
       "term": "calculation",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌkælkjuˈleɪʃn/",
       "ipaUs": "/ˌkælkjuˈleɪʃn/",
       "example": "His calculation of the distance was accurate.",
-      "exampleVi": "Sự tính toán khoảng cách của anh ấy rất chính xác."
+      "exampleVi": "Sự tính toán khoảng cách của anh ấy rất chính xác.",
+      "definition": "the act or process of using numbers to find an answer or amount",
+      "definitionVi": "hành động hoặc quá trình dùng các con số để tìm ra kết quả hoặc số lượng"
     },
     {
       "term": "chunk",
@@ -128,7 +154,9 @@
       "ipaUk": "/tʃʌŋk/",
       "ipaUs": "/tʃʌŋk/",
       "example": "He cut a chunk of cheese from the block.",
-      "exampleVi": "Anh ấy cắt một miếng phô mai to từ khối."
+      "exampleVi": "Anh ấy cắt một miếng phô mai to từ khối.",
+      "definition": "a thick, solid piece cut or broken off from a larger thing",
+      "definitionVi": "một miếng dày, chắc được cắt hoặc bẻ ra từ một vật lớn hơn"
     },
     {
       "term": "cluster",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈklʌstə(r)/",
       "ipaUs": "/ˈklʌstər/",
       "example": "A cluster of stars shone brightly in the night sky.",
-      "exampleVi": "Một cụm sao toả sáng rực rỡ trên bầu trời đêm."
+      "exampleVi": "Một cụm sao toả sáng rực rỡ trên bầu trời đêm.",
+      "definition": "a group of similar things or people that are close together",
+      "definitionVi": "một nhóm người hoặc vật tương tự nhau ở sát cạnh nhau"
     },
     {
       "term": "consecutive",
@@ -146,7 +176,9 @@
       "ipaUk": "/kənˈsekjətɪv/",
       "ipaUs": "/kənˈsekjətɪv/",
       "example": "She has won the championship for three consecutive years.",
-      "exampleVi": "Cô ấy đã vô địch trong ba năm liên tiếp."
+      "exampleVi": "Cô ấy đã vô địch trong ba năm liên tiếp.",
+      "definition": "following one after another without any break",
+      "definitionVi": "nối tiếp cái này sau cái kia mà không có quãng ngắt"
     },
     {
       "term": "continually",
@@ -155,7 +187,9 @@
       "ipaUk": "/kənˈtɪnjuəli/",
       "ipaUs": "/kənˈtɪnjuəli/",
       "example": "She continually checks her phone for messages.",
-      "exampleVi": "Cô ấy liên tục kiểm tra điện thoại để xem tin nhắn."
+      "exampleVi": "Cô ấy liên tục kiểm tra điện thoại để xem tin nhắn.",
+      "definition": "again and again without stopping, often in an annoying way",
+      "definitionVi": "lặp đi lặp lại không ngừng, thường gây phiền toái"
     },
     {
       "term": "countless",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈkaʊntləs/",
       "ipaUs": "/ˈkaʊntləs/",
       "example": "There are countless stars in the sky.",
-      "exampleVi": "Có vô số ngôi sao trên bầu trời."
+      "exampleVi": "Có vô số ngôi sao trên bầu trời.",
+      "definition": "very many, too numerous to be counted",
+      "definitionVi": "rất nhiều, quá nhiều không thể đếm xuể"
     },
     {
       "term": "dawn",
@@ -173,7 +209,9 @@
       "ipaUk": "/dɔːn/",
       "ipaUs": "/dɔːn/",
       "example": "We got up at dawn to watch the sunrise.",
-      "exampleVi": "Chúng tôi dậy lúc bình minh để ngắm mặt trời mọc."
+      "exampleVi": "Chúng tôi dậy lúc bình minh để ngắm mặt trời mọc.",
+      "definition": "the time in the early morning when the sun first begins to give light",
+      "definitionVi": "thời điểm vào sáng sớm khi mặt trời vừa bắt đầu tỏa sáng"
     },
     {
       "term": "density",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈdensəti/",
       "ipaUs": "/ˈdensəti/",
       "example": "The area has a high population density.",
-      "exampleVi": "Khu vực này có mật độ dân số cao."
+      "exampleVi": "Khu vực này có mật độ dân số cao.",
+      "definition": "the amount of people or things present in a particular space or area",
+      "definitionVi": "số lượng người hoặc vật hiện diện trong một không gian hoặc khu vực cụ thể"
     },
     {
       "term": "ensue",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɪnˈsjuː/",
       "ipaUs": "/ɪnˈsuː/",
       "example": "A heated debate ensued after the controversial statement.",
-      "exampleVi": "Một cuộc tranh luận sôi nổi đã xảy ra sau tuyên bố gây tranh cãi."
+      "exampleVi": "Một cuộc tranh luận sôi nổi đã xảy ra sau tuyên bố gây tranh cãi.",
+      "definition": "to happen after something else, usually as a result of it",
+      "definitionVi": "xảy ra sau một điều gì đó, thường là kết quả của điều đó"
     },
     {
       "term": "eternal",
@@ -200,7 +242,9 @@
       "ipaUk": "/ɪˈtɜːnl/",
       "ipaUs": "/ɪˈtɜːrnl/",
       "example": "They promised each other eternal love.",
-      "exampleVi": "Họ hứa với nhau tình yêu vĩnh cửu."
+      "exampleVi": "Họ hứa với nhau tình yêu vĩnh cửu.",
+      "definition": "lasting forever without an end",
+      "definitionVi": "kéo dài mãi mãi không có hồi kết"
     },
     {
       "term": "excess",
@@ -209,7 +253,9 @@
       "ipaUk": "/ɪkˈses/",
       "ipaUs": "/ɪkˈses/",
       "example": "The excess of sugar in the diet can cause health problems.",
-      "exampleVi": "Lượng đường dư thừa trong chế độ ăn có thể gây ra vấn đề sức khoẻ."
+      "exampleVi": "Lượng đường dư thừa trong chế độ ăn có thể gây ra vấn đề sức khoẻ.",
+      "definition": "an amount that is more than what is needed, allowed, or suitable",
+      "definitionVi": "một số lượng nhiều hơn mức cần thiết, được phép hoặc phù hợp"
     },
     {
       "term": "expire",
@@ -218,7 +264,9 @@
       "ipaUk": "/ɪkˈspaɪə(r)/",
       "ipaUs": "/ɪkˈspaɪər/",
       "example": "My passport will expire next month.",
-      "exampleVi": "Hộ chiếu của tôi sẽ hết hạn vào tháng tới."
+      "exampleVi": "Hộ chiếu của tôi sẽ hết hạn vào tháng tới.",
+      "definition": "to come to an end and become no longer valid or usable",
+      "definitionVi": "đi đến kết thúc và không còn giá trị hay sử dụng được nữa"
     },
     {
       "term": "forth",
@@ -227,7 +275,9 @@
       "ipaUk": "/fɔːθ/",
       "ipaUs": "/fɔːrθ/",
       "example": "He stepped forth to accept the award.",
-      "exampleVi": "Anh ấy bước ra để nhận giải thưởng."
+      "exampleVi": "Anh ấy bước ra để nhận giải thưởng.",
+      "definition": "away from a place, or out into view and forward",
+      "definitionVi": "rời khỏi một nơi, hoặc lộ diện ra phía trước"
     },
     {
       "term": "gallon",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈɡælən/",
       "ipaUs": "/ˈɡælən/",
       "example": "The car's fuel tank holds 15 gallons.",
-      "exampleVi": "Bình nhiên liệu của xe chứa được 15 galông."
+      "exampleVi": "Bình nhiên liệu của xe chứa được 15 galông.",
+      "definition": "a unit for measuring liquids, equal to about 4.5 litres in the UK or 3.8 litres in the US",
+      "definitionVi": "đơn vị đo chất lỏng, bằng khoảng 4,5 lít ở Anh hoặc 3,8 lít ở Mỹ"
     },
     {
       "term": "grid",
@@ -245,7 +297,9 @@
       "ipaUk": "/ɡrɪd/",
       "ipaUs": "/ɡrɪd/",
       "example": "The crossword puzzle has a 10x10 grid.",
-      "exampleVi": "Trò chơi ô chữ có một lưới ô vuông 10x10."
+      "exampleVi": "Trò chơi ô chữ có một lưới ô vuông 10x10.",
+      "definition": "a pattern of straight lines that cross each other to form squares",
+      "definitionVi": "mẫu hình các đường thẳng cắt nhau tạo thành các ô vuông"
     },
     {
       "term": "halfway",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˌhɑːfˈweɪ/",
       "ipaUs": "/ˌhæfˈweɪ/",
       "example": "We stopped halfway to rest.",
-      "exampleVi": "Chúng tôi dừng lại nửa đường để nghỉ ngơi."
+      "exampleVi": "Chúng tôi dừng lại nửa đường để nghỉ ngơi.",
+      "definition": "at the middle point between two places or limits",
+      "definitionVi": "ở điểm chính giữa hai địa điểm hoặc hai giới hạn"
     },
     {
       "term": "handful",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈhændfʊl/",
       "ipaUs": "/ˈhændfʊl/",
       "example": "She grabbed a handful of sweets.",
-      "exampleVi": "Cô ấy vốc một nắm kẹo."
+      "exampleVi": "Cô ấy vốc một nắm kẹo.",
+      "definition": "an amount of something that can be held in one hand",
+      "definitionVi": "một lượng thứ gì đó có thể cầm gọn trong một lòng bàn tay"
     },
     {
       "term": "immense",
@@ -272,7 +330,9 @@
       "ipaUk": "/ɪˈmens/",
       "ipaUs": "/ɪˈmens/",
       "example": "The immense building dominated the city skyline.",
-      "exampleVi": "Toà nhà to lớn thống trị đường chân trời thành phố."
+      "exampleVi": "Toà nhà to lớn thống trị đường chân trời thành phố.",
+      "definition": "extremely large in size, degree, or amount",
+      "definitionVi": "cực kỳ to lớn về kích thước, mức độ hoặc số lượng"
     },
     {
       "term": "imminent",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈɪmɪnənt/",
       "ipaUs": "/ˈɪmɪnənt/",
       "example": "The storm is imminent; we should take shelter.",
-      "exampleVi": "Cơn bão sắp xảy ra; chúng ta nên trú ẩn."
+      "exampleVi": "Cơn bão sắp xảy ra; chúng ta nên trú ẩn.",
+      "definition": "likely to happen very soon",
+      "definitionVi": "rất có khả năng sẽ xảy ra trong thời gian rất sớm"
     },
     {
       "term": "intensity",
@@ -290,7 +352,9 @@
       "ipaUk": "/ɪnˈtensəti/",
       "ipaUs": "/ɪnˈtensəti/",
       "example": "The intensity of the storm surprised everyone.",
-      "exampleVi": "Cường độ của cơn bão khiến mọi người ngạc nhiên."
+      "exampleVi": "Cường độ của cơn bão khiến mọi người ngạc nhiên.",
+      "definition": "the quality of being very strong, deep, or powerful",
+      "definitionVi": "chất lượng rất mạnh mẽ, sâu sắc hoặc dữ dội"
     },
     {
       "term": "interim",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈɪntərɪm/",
       "ipaUs": "/ˈɪntərɪm/",
       "example": "An interim government was formed after the election.",
-      "exampleVi": "Một chính phủ lâm thời được thành lập sau cuộc bầu cử."
+      "exampleVi": "Một chính phủ lâm thời được thành lập sau cuộc bầu cử.",
+      "definition": "intended to last for a short time until a permanent replacement is found",
+      "definitionVi": "nhằm kéo dài trong thời gian ngắn cho đến khi tìm được người hoặc vật thay thế lâu dài"
     },
     {
       "term": "large-scale",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˌlɑːdʒ ˈskeɪl/",
       "ipaUs": "/ˌlɑːrdʒ ˈskeɪl/",
       "example": "The company is planning a large-scale expansion.",
-      "exampleVi": "Công ty đang lên kế hoạch mở rộng quy mô lớn."
+      "exampleVi": "Công ty đang lên kế hoạch mở rộng quy mô lớn.",
+      "definition": "involving a large number of people or things, or covering a wide area",
+      "definitionVi": "liên quan đến số lượng lớn người hoặc vật, hoặc bao phủ một khu vực rộng lớn"
     },
     {
       "term": "lifelong",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈlaɪflɒŋ/",
       "ipaUs": "/ˈlaɪflɔːŋ/",
       "example": "She has been a lifelong friend.",
-      "exampleVi": "Cô ấy là bạn suốt đời."
+      "exampleVi": "Cô ấy là bạn suốt đời.",
+      "definition": "lasting or continuing throughout the whole of a person's life",
+      "definitionVi": "kéo dài hoặc tiếp diễn trong suốt cả cuộc đời của một người"
     },
     {
       "term": "linear",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈlɪniə(r)/",
       "ipaUs": "/ˈlɪniər/",
       "example": "The story follows a linear timeline.",
-      "exampleVi": "Câu chuyện đi theo một dòng thời gian tuyến tính."
+      "exampleVi": "Câu chuyện đi theo một dòng thời gian tuyến tính.",
+      "definition": "describes a process or development that moves straight forward from one stage to the next in order",
+      "definitionVi": "mô tả quá trình hoặc sự phát triển diễn ra thẳng tiến theo thứ tự từ giai đoạn này sang giai đoạn khác"
     },
     {
       "term": "long-standing",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˌlɒŋ ˈstændɪŋ/",
       "ipaUs": "/ˌlɔːŋ ˈstændɪŋ/",
       "example": "They have a long-standing friendship.",
-      "exampleVi": "Họ có một tình bạn lâu đời."
+      "exampleVi": "Họ có một tình bạn lâu đời.",
+      "definition": "having existed or continued for a long period of time",
+      "definitionVi": "đã tồn tại hoặc kéo dài trong một khoảng thời gian dài"
     },
     {
       "term": "long-time",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈlɒŋ taɪm/",
       "ipaUs": "/ˈlɔːŋ taɪm/",
       "example": "He is a long-time supporter of the club.",
-      "exampleVi": "Ông ấy là một người ủng hộ lâu năm của câu lạc bộ."
+      "exampleVi": "Ông ấy là một người ủng hộ lâu năm của câu lạc bộ.",
+      "definition": "having done or been something for a very long period",
+      "definitionVi": "đã làm hoặc là một điều gì đó trong khoảng thời gian rất dài"
     },
     {
       "term": "loop",
@@ -353,7 +429,9 @@
       "ipaUk": "/luːp/",
       "ipaUs": "/luːp/",
       "example": "She tied a loop in the rope to hang it on the hook.",
-      "exampleVi": "Cô ấy thắt một vòng dây để treo nó lên móc."
+      "exampleVi": "Cô ấy thắt một vòng dây để treo nó lên móc.",
+      "definition": "a shape made by a curve that crosses itself, or a piece of wire or rope bent into a circle",
+      "definitionVi": "hình dạng tạo bởi một đường cong tự cắt nhau, hoặc đoạn dây uốn cong thành vòng tròn"
     },
     {
       "term": "magnitude",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈmæɡnɪtjuːd/",
       "ipaUs": "/ˈmæɡnɪtuːd/",
       "example": "The magnitude of the earthquake was 7.2 on the Richter scale.",
-      "exampleVi": "Độ lớn của trận động đất là 7,2 độ Richter."
+      "exampleVi": "Độ lớn của trận động đất là 7,2 độ Richter.",
+      "definition": "the great size, scale, or degree of something",
+      "definitionVi": "kích thước lớn, quy mô hoặc mức độ lớn của một điều gì đó"
     },
     {
       "term": "meantime",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈmiːntaɪm/",
       "ipaUs": "/ˈmiːntaɪm/",
       "example": "I'll be back in an hour; in the meantime, you can start without me.",
-      "exampleVi": "Tôi sẽ quay lại sau một giờ; trong khi đó, bạn có thể bắt đầu mà không cần tôi."
+      "exampleVi": "Tôi sẽ quay lại sau một giờ; trong khi đó, bạn có thể bắt đầu mà không cần tôi.",
+      "definition": "the period of time between two events",
+      "definitionVi": "khoảng thời gian ở giữa hai sự kiện"
     },
     {
       "term": "midst",
@@ -380,7 +462,9 @@
       "ipaUk": "/mɪdst/",
       "ipaUs": "/mɪdst/",
       "example": "In the midst of the chaos, she remained calm.",
-      "exampleVi": "Giữa lúc hỗn loạn, cô ấy vẫn bình tĩnh."
+      "exampleVi": "Giữa lúc hỗn loạn, cô ấy vẫn bình tĩnh.",
+      "definition": "the middle part or central point of something",
+      "definitionVi": "phần ở giữa hoặc điểm trung tâm của một cái gì đó"
     },
     {
       "term": "noon",
@@ -389,7 +473,9 @@
       "ipaUk": "/nuːn/",
       "ipaUs": "/nuːn/",
       "example": "We had lunch at noon.",
-      "exampleVi": "Chúng tôi ăn trưa lúc 12 giờ."
+      "exampleVi": "Chúng tôi ăn trưa lúc 12 giờ.",
+      "definition": "twelve o'clock in the middle of the day",
+      "definitionVi": "mười hai giờ vào giữa ban ngày"
     },
     {
       "term": "occasional",
@@ -398,7 +484,9 @@
       "ipaUk": "/əˈkeɪʒənl/",
       "ipaUs": "/əˈkeɪʒənl/",
       "example": "We have occasional meetings to discuss progress.",
-      "exampleVi": "Thỉnh thoảng chúng tôi họp để bàn về tiến độ."
+      "exampleVi": "Thỉnh thoảng chúng tôi họp để bàn về tiến độ.",
+      "definition": "happening sometimes, but not regularly or often",
+      "definitionVi": "thỉnh thoảng mới xảy ra, không thường xuyên hay đều đặn"
     },
     {
       "term": "odds",
@@ -407,7 +495,9 @@
       "ipaUk": "/ɒdz/",
       "ipaUs": "/ɑːdz/",
       "example": "The odds of winning the lottery are very low.",
-      "exampleVi": "Tỷ lệ cược trúng xổ số là rất thấp."
+      "exampleVi": "Tỷ lệ cược trúng xổ số là rất thấp.",
+      "definition": "the likelihood or chance that a particular thing will happen",
+      "definitionVi": "khả năng hoặc cơ hội để một điều cụ thể nào đó xảy ra"
     },
     {
       "term": "passing",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˈpɑːsɪŋ/",
       "ipaUs": "/ˈpæsɪŋ/",
       "example": "The passing of time heals all wounds.",
-      "exampleVi": "Thời gian trôi qua chữa lành mọi vết thương."
+      "exampleVi": "Thời gian trôi qua chữa lành mọi vết thương.",
+      "definition": "the process of time going by or advancing",
+      "definitionVi": "quá trình thời gian trôi đi hoặc tiến về phía trước"
     },
     {
       "term": "peak",
@@ -425,7 +517,9 @@
       "ipaUk": "/piːk/",
       "ipaUs": "/piːk/",
       "example": "She is at the peak of her career.",
-      "exampleVi": "Cô ấy đang ở đỉnh cao sự nghiệp."
+      "exampleVi": "Cô ấy đang ở đỉnh cao sự nghiệp.",
+      "definition": "the highest, strongest, or best point of a period or condition",
+      "definitionVi": "điểm cao nhất, mạnh nhất hoặc tốt nhất của một giai đoạn hay tình trạng"
     },
     {
       "term": "postpone",
@@ -434,7 +528,9 @@
       "ipaUk": "/pəˈspəʊn/",
       "ipaUs": "/poʊˈspoʊn/",
       "example": "They decided to postpone the meeting until next week.",
-      "exampleVi": "Họ quyết định hoãn cuộc họp đến tuần sau."
+      "exampleVi": "Họ quyết định hoãn cuộc họp đến tuần sau.",
+      "definition": "to delay an event and arrange for it to take place at a later time",
+      "definitionVi": "trì hoãn một sự kiện và sắp xếp để nó diễn ra vào thời gian muộn hơn"
     },
     {
       "term": "presently",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈprezntli/",
       "ipaUs": "/ˈprezntli/",
       "example": "The director is presently in a meeting.",
-      "exampleVi": "Giám đốc hiện đang họp."
+      "exampleVi": "Giám đốc hiện đang họp.",
+      "definition": "at the present time; now",
+      "definitionVi": "vào thời điểm hiện tại; bây giờ"
     },
     {
       "term": "projection",
@@ -452,7 +550,9 @@
       "ipaUk": "/prəˈdʒekʃn/",
       "ipaUs": "/prəˈdʒekʃn/",
       "example": "The company's sales projections were optimistic.",
-      "exampleVi": "Các dự báo doanh số của công ty rất lạc quan."
+      "exampleVi": "Các dự báo doanh số của công ty rất lạc quan.",
+      "definition": "an estimate or calculation of what something will be like in the future",
+      "definitionVi": "sự ước tính hoặc tính toán về những gì sẽ diễn ra trong tương lai"
     },
     {
       "term": "rear",
@@ -461,7 +561,9 @@
       "ipaUk": "/rɪə(r)/",
       "ipaUs": "/rɪr/",
       "example": "The rear entrance is locked.",
-      "exampleVi": "Lối vào phía sau bị khoá."
+      "exampleVi": "Lối vào phía sau bị khoá.",
+      "definition": "at or near the back of something",
+      "definitionVi": "ở tại hoặc gần phía sau của một vật"
     },
     {
       "term": "remainder",
@@ -470,7 +572,9 @@
       "ipaUk": "/rɪˈmeɪndə(r)/",
       "ipaUs": "/rɪˈmeɪndər/",
       "example": "He spent the remainder of the day reading.",
-      "exampleVi": "Anh ấy dành phần còn lại của ngày để đọc sách."
+      "exampleVi": "Anh ấy dành phần còn lại của ngày để đọc sách.",
+      "definition": "the part of something that is left after the other parts have gone or been used",
+      "definitionVi": "phần còn lại của một thứ sau khi các phần khác đã qua đi hoặc được sử dụng"
     },
     {
       "term": "scattered",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈskætəd/",
       "ipaUs": "/ˈskætərd/",
       "example": "The toys were scattered all over the floor.",
-      "exampleVi": "Đồ chơi bị vương vãi khắp sàn nhà."
+      "exampleVi": "Đồ chơi bị vương vãi khắp sàn nhà.",
+      "definition": "spread out over a wide area or placed irregularly in different spots",
+      "definitionVi": "trải rộng trên một khu vực rộng lớn hoặc nằm rải rác không đều ở nhiều điểm"
     },
     {
       "term": "seldom",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈseldəm/",
       "ipaUs": "/ˈseldəm/",
       "example": "She seldom eats fast food.",
-      "exampleVi": "Cô ấy hiếm khi ăn đồ ăn nhanh."
+      "exampleVi": "Cô ấy hiếm khi ăn đồ ăn nhanh.",
+      "definition": "almost never; not often",
+      "definitionVi": "hầu như không bao giờ; hiếm khi"
     },
     {
       "term": "simultaneously",
@@ -497,7 +605,9 @@
       "ipaUk": "/ˌsɪmlˈteɪniəsli/",
       "ipaUs": "/ˌsaɪmlˈteɪniəsli/",
       "example": "The two events occurred simultaneously.",
-      "exampleVi": "Hai sự kiện xảy ra đồng thời."
+      "exampleVi": "Hai sự kiện xảy ra đồng thời.",
+      "definition": "at the same exact time",
+      "definitionVi": "vào cùng một thời điểm chính xác"
     },
     {
       "term": "span",
@@ -506,7 +616,9 @@
       "ipaUk": "/spæn/",
       "ipaUs": "/spæn/",
       "example": "The project was completed over a span of three years.",
-      "exampleVi": "Dự án được hoàn thành trong khoảng thời gian ba năm."
+      "exampleVi": "Dự án được hoàn thành trong khoảng thời gian ba năm.",
+      "definition": "the length of time that something lasts or continues",
+      "definitionVi": "khoảng thời gian mà một điều gì đó kéo dài hoặc tiếp diễn"
     },
     {
       "term": "succession",
@@ -515,7 +627,9 @@
       "ipaUk": "/səkˈseʃn/",
       "ipaUs": "/səkˈseʃn/",
       "example": "A succession of visitors arrived.",
-      "exampleVi": "Một loạt khách đến thăm liên tiếp."
+      "exampleVi": "Một loạt khách đến thăm liên tiếp.",
+      "definition": "a number of people or things of a similar kind following one after another",
+      "definitionVi": "một chuỗi người hoặc vật cùng loại xuất hiện kế tiếp nhau"
     },
     {
       "term": "successive",
@@ -524,7 +638,9 @@
       "ipaUk": "/səkˈsesɪv/",
       "ipaUs": "/səkˈsesɪv/",
       "example": "They won three successive games.",
-      "exampleVi": "Họ đã thắng ba trận liên tiếp."
+      "exampleVi": "Họ đã thắng ba trận liên tiếp.",
+      "definition": "following one another continuously without a break",
+      "definitionVi": "nối tiếp nhau liên tục mà không bị ngắt quãng"
     },
     {
       "term": "thereafter",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˌðeərˈɑːftə(r)/",
       "ipaUs": "/ˌðerˈæftər/",
       "example": "He left the company and thereafter started his own business.",
-      "exampleVi": "Anh ấy rời công ty và sau đó bắt đầu kinh doanh riêng."
+      "exampleVi": "Anh ấy rời công ty và sau đó bắt đầu kinh doanh riêng.",
+      "definition": "after that particular event or time",
+      "definitionVi": "sau sự kiện hoặc thời điểm cụ thể đó"
     },
     {
       "term": "timely",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˈtaɪmli/",
       "ipaUs": "/ˈtaɪmli/",
       "example": "Her timely intervention saved the project.",
-      "exampleVi": "Sự can thiệp kịp thời của cô ấy đã cứu dự án."
+      "exampleVi": "Sự can thiệp kịp thời của cô ấy đã cứu dự án.",
+      "definition": "happening at the most suitable or useful moment",
+      "definitionVi": "xảy ra vào thời điểm thích hợp hoặc hữu ích nhất"
     },
     {
       "term": "upcoming",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˈʌpkʌmɪŋ/",
       "ipaUs": "/ˈʌpkʌmɪŋ/",
       "example": "The upcoming conference will focus on climate change.",
-      "exampleVi": "Hội nghị sắp tới sẽ tập trung vào biến đổi khí hậu."
+      "exampleVi": "Hội nghị sắp tới sẽ tập trung vào biến đổi khí hậu.",
+      "definition": "happening or arriving soon",
+      "definitionVi": "sắp xảy ra hoặc sắp tới trong thời gian gần"
     },
     {
       "term": "widen",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈwaɪdn/",
       "ipaUs": "/ˈwaɪdn/",
       "example": "The road widens after the bridge.",
-      "exampleVi": "Con đường mở rộng ra sau cây cầu."
+      "exampleVi": "Con đường mở rộng ra sau cây cầu.",
+      "definition": "to become larger in distance from side to side, or to make something so",
+      "definitionVi": "trở nên lớn hơn về khoảng cách từ bên này sang bên kia, hoặc làm cho như vậy"
     },
     {
       "term": "width",
@@ -569,7 +693,9 @@
       "ipaUk": "/wɪdθ/",
       "ipaUs": "/wɪdθ/",
       "example": "The width of the room is five metres.",
-      "exampleVi": "Chiều rộng của căn phòng là năm mét."
+      "exampleVi": "Chiều rộng của căn phòng là năm mét.",
+      "definition": "the measurement of something from one side to the other",
+      "definitionVi": "số đo của một vật từ bên này sang bên kia"
     }
   ]
 }

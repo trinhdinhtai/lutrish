@@ -11,7 +11,9 @@
       "ipaUk": "/ˈkɒntrækt/",
       "ipaUs": "/ˈkɑːntrækt/",
       "example": "They signed a contract to build the house.",
-      "exampleVi": "Họ đã ký hợp đồng để xây ngôi nhà."
+      "exampleVi": "Họ đã ký hợp đồng để xây ngôi nhà.",
+      "definition": "an official legal agreement between people or organizations",
+      "definitionVi": "một văn bản thỏa thuận pháp lý chính thức giữa các cá nhân hoặc tổ chức"
     },
     {
       "term": "finance",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈfaɪnæns/",
       "ipaUs": "/ˈfaɪnæns/",
       "example": "She studied finance at university.",
-      "exampleVi": "Cô ấy học tài chính ở đại học."
+      "exampleVi": "Cô ấy học tài chính ở đại học.",
+      "definition": "the management of large amounts of money by businesses, governments, or individuals",
+      "definitionVi": "việc quản lý các khoản tiền lớn của doanh nghiệp, chính phủ hoặc cá nhân"
     },
     {
       "term": "income",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈɪnkʌm/",
       "ipaUs": "/ˈɪnkʌm/",
       "example": "Her monthly income is enough to support her family.",
-      "exampleVi": "Thu nhập hàng tháng của cô ấy đủ để hỗ trợ gia đình."
+      "exampleVi": "Thu nhập hàng tháng của cô ấy đủ để hỗ trợ gia đình.",
+      "definition": "money that a person earns or receives regularly from work or investments",
+      "definitionVi": "tiền một người kiếm được hoặc nhận đều đặn từ công việc hay đầu tư"
     },
     {
       "term": "labour",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈleɪbə(r)/",
       "ipaUs": "/ˈleɪbər/",
       "example": "The construction required a lot of labour.",
-      "exampleVi": "Việc xây dựng đòi hỏi nhiều lao động."
+      "exampleVi": "Việc xây dựng đòi hỏi nhiều lao động.",
+      "definition": "work, especially hard physical work done with hands",
+      "definitionVi": "công việc, đặc biệt là công việc chân tay nặng nhọc"
     },
     {
       "term": "sector",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈsektə(r)/",
       "ipaUs": "/ˈsektər/",
       "example": "The technology sector has grown rapidly in recent years.",
-      "exampleVi": "Khu vực công nghệ đã phát triển nhanh chóng trong những năm gần đây."
+      "exampleVi": "Khu vực công nghệ đã phát triển nhanh chóng trong những năm gần đây.",
+      "definition": "a separate part of the economy or business activities of a country",
+      "definitionVi": "một bộ phận riêng biệt trong nền kinh tế hoặc hoạt động kinh doanh của một quốc gia"
     },
     {
       "term": "purchase",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈpɜːtʃəs/",
       "ipaUs": "/ˈpɜːrtʃəs/",
       "example": "The purchase of the new house took several months to complete.",
-      "exampleVi": "Việc mua căn nhà mới mất vài tháng để hoàn tất."
+      "exampleVi": "Việc mua căn nhà mới mất vài tháng để hoàn tất.",
+      "definition": "the act of buying something",
+      "definitionVi": "hành động mua một thứ gì đó"
     },
     {
       "term": "corporate",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈkɔːpərət/",
       "ipaUs": "/ˈkɔːrpərət/",
       "example": "The corporate office is in New York.",
-      "exampleVi": "Văn phòng công ty ở New York."
+      "exampleVi": "Văn phòng công ty ở New York.",
+      "definition": "connected with a large business company",
+      "definitionVi": "liên quan đến một công ty kinh doanh lớn"
     },
     {
       "term": "fund",
@@ -74,7 +88,9 @@
       "ipaUk": "/fʌnd/",
       "ipaUs": "/fʌnd/",
       "example": "They set up a fund to help the victims.",
-      "exampleVi": "Họ lập một quỹ để giúp đỡ các nạn nhân."
+      "exampleVi": "Họ lập một quỹ để giúp đỡ các nạn nhân.",
+      "definition": "an amount of money collected and kept for a particular purpose",
+      "definitionVi": "khoản tiền được quyên góp và giữ lại nhằm một mục đích cụ thể"
     },
     {
       "term": "implement",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈɪmplɪment/",
       "ipaUs": "/ˈɪmplɪment/",
       "example": "The company plans to implement new safety measures.",
-      "exampleVi": "Công ty dự định thực hiện các biện pháp an toàn mới."
+      "exampleVi": "Công ty dự định thực hiện các biện pháp an toàn mới.",
+      "definition": "to start using a plan, system, or law officially",
+      "definitionVi": "bắt đầu đưa một kế hoạch, hệ thống hoặc luật lệ vào sử dụng chính thức"
     },
     {
       "term": "output",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈaʊtpʊt/",
       "ipaUs": "/ˈaʊtpʊt/",
       "example": "The factory increased its output by 20%.",
-      "exampleVi": "Nhà máy đã tăng sản lượng lên 20%."
+      "exampleVi": "Nhà máy đã tăng sản lượng lên 20%.",
+      "definition": "the amount of goods or work produced by a person, machine, or factory",
+      "definitionVi": "số lượng hàng hóa hoặc công việc do một người, máy móc hay nhà máy làm ra"
     },
     {
       "term": "undertake",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌʌndəˈteɪk/",
       "ipaUs": "/ˌʌndərˈteɪk/",
       "example": "She decided to undertake the project despite the challenges.",
-      "exampleVi": "Cô ấy quyết định đảm nhận dự án bất chấp những thách thức."
+      "exampleVi": "Cô ấy quyết định đảm nhận dự án bất chấp những thách thức.",
+      "definition": "to accept that you are responsible for a piece of work and begin doing it",
+      "definitionVi": "nhận trách nhiệm về một công việc và bắt tay vào làm"
     },
     {
       "term": "consult",
@@ -110,7 +132,9 @@
       "ipaUk": "/kənˈsʌlt/",
       "ipaUs": "/kənˈsʌlt/",
       "example": "You should consult a doctor if the symptoms persist.",
-      "exampleVi": "Bạn nên hỏi ý kiến bác sĩ nếu các triệu chứng vẫn tiếp diễn."
+      "exampleVi": "Bạn nên hỏi ý kiến bác sĩ nếu các triệu chứng vẫn tiếp diễn.",
+      "definition": "to ask someone for information or advice before making a decision",
+      "definitionVi": "hỏi ai đó thông tin hoặc lời khuyên trước khi đưa ra quyết định"
     },
     {
       "term": "revenue",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈrevənjuː/",
       "ipaUs": "/ˈrevənuː/",
       "example": "The company's revenue increased by 10% this year.",
-      "exampleVi": "Doanh thu của công ty tăng 10% trong năm nay."
+      "exampleVi": "Doanh thu của công ty tăng 10% trong năm nay.",
+      "definition": "the total money that a company receives from selling goods or services",
+      "definitionVi": "tổng số tiền mà một công ty nhận được từ việc bán hàng hóa hoặc dịch vụ"
     },
     {
       "term": "assign",
@@ -128,7 +154,9 @@
       "ipaUk": "/əˈsaɪn/",
       "ipaUs": "/əˈsaɪn/",
       "example": "The teacher will assign homework.",
-      "exampleVi": "Giáo viên sẽ giao bài tập về nhà."
+      "exampleVi": "Giáo viên sẽ giao bài tập về nhà.",
+      "definition": "to give someone a particular job, task, or responsibility",
+      "definitionVi": "giao cho ai một công việc, nhiệm vụ hoặc trách nhiệm cụ thể"
     },
     {
       "term": "capable",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈkeɪpəbl/",
       "ipaUs": "/ˈkeɪpəbl/",
       "example": "She is a capable manager who handles crises well.",
-      "exampleVi": "Cô ấy là một quản lý có năng lực, xử lý khủng hoảng tốt."
+      "exampleVi": "Cô ấy là một quản lý có năng lực, xử lý khủng hoảng tốt.",
+      "definition": "having the skills and ability to do something well",
+      "definitionVi": "có các kỹ năng và khả năng để làm tốt điều gì đó"
     },
     {
       "term": "fee",
@@ -146,7 +176,9 @@
       "ipaUk": "/fiː/",
       "ipaUs": "/fiː/",
       "example": "There is a small fee for entry.",
-      "exampleVi": "Có một khoản phí nhỏ để vào cửa."
+      "exampleVi": "Có một khoản phí nhỏ để vào cửa.",
+      "definition": "an amount of money paid for a particular piece of work or service",
+      "definitionVi": "khoản tiền phải trả cho một công việc hoặc dịch vụ cụ thể"
     },
     {
       "term": "submit",
@@ -155,7 +187,9 @@
       "ipaUk": "/səbˈmɪt/",
       "ipaUs": "/səbˈmɪt/",
       "example": "Please submit your application by Friday.",
-      "exampleVi": "Vui lòng nộp đơn trước thứ Sáu."
+      "exampleVi": "Vui lòng nộp đơn trước thứ Sáu.",
+      "definition": "to give an official document to someone in authority so they can look at it",
+      "definitionVi": "đưa một tài liệu chính thức cho người có thẩm quyền để họ xem xét"
     },
     {
       "term": "found",
@@ -164,7 +198,9 @@
       "ipaUk": "/faʊnd/",
       "ipaUs": "/faʊnd/",
       "example": "She founded a charity to help homeless people.",
-      "exampleVi": "Cô ấy đã thành lập một tổ chức từ thiện để giúp đỡ người vô gia cư."
+      "exampleVi": "Cô ấy đã thành lập một tổ chức từ thiện để giúp đỡ người vô gia cư.",
+      "definition": "to start a new organization, company, or institution",
+      "definitionVi": "bắt đầu lập nên một tổ chức, công ty hoặc cơ quan mới"
     },
     {
       "term": "administration",
@@ -173,7 +209,9 @@
       "ipaUk": "/ədˌmɪnɪˈstreɪʃn/",
       "ipaUs": "/ədˌmɪnɪˈstreɪʃn/",
       "example": "The administration of the company is very efficient.",
-      "exampleVi": "Sự quản lý của công ty rất hiệu quả."
+      "exampleVi": "Sự quản lý của công ty rất hiệu quả.",
+      "definition": "the activities involved in managing the work of a company or organization",
+      "definitionVi": "các hoạt động liên quan đến việc quản lý công việc của một công ty hoặc tổ chức"
     },
     {
       "term": "accountant",
@@ -182,7 +220,9 @@
       "ipaUk": "/əˈkaʊntənt/",
       "ipaUs": "/əˈkaʊntənt/",
       "example": "Our accountant prepares the tax returns every year.",
-      "exampleVi": "Kế toán viên của chúng tôi chuẩn bị tờ khai thuế hàng năm."
+      "exampleVi": "Kế toán viên của chúng tôi chuẩn bị tờ khai thuế hàng năm.",
+      "definition": "someone whose job is to keep or check financial records",
+      "definitionVi": "người có công việc là ghi chép hoặc kiểm tra hồ sơ tài chính"
     },
     {
       "term": "agency",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈeɪdʒənsi/",
       "ipaUs": "/ˈeɪdʒənsi/",
       "example": "She works for a travel agency.",
-      "exampleVi": "Cô ấy làm việc cho một đại lý du lịch."
+      "exampleVi": "Cô ấy làm việc cho một đại lý du lịch.",
+      "definition": "a business that provides a specific service on behalf of another person or company",
+      "definitionVi": "doanh nghiệp cung cấp một dịch vụ cụ thể thay mặt cho người hoặc công ty khác"
     },
     {
       "term": "agenda",
@@ -200,7 +242,9 @@
       "ipaUk": "/əˈdʒendə/",
       "ipaUs": "/əˈdʒendə/",
       "example": "The first item on the agenda is the budget.",
-      "exampleVi": "Mục đầu tiên trong chương trình nghị sự là ngân sách."
+      "exampleVi": "Mục đầu tiên trong chương trình nghị sự là ngân sách.",
+      "definition": "a list of subjects to be discussed at a meeting",
+      "definitionVi": "danh sách các chủ đề sẽ được thảo luận tại một cuộc họp"
     },
     {
       "term": "analyst",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈænəlɪst/",
       "ipaUs": "/ˈænəlɪst/",
       "example": "The financial analyst predicted a market downturn.",
-      "exampleVi": "Nhà phân tích tài chính dự đoán thị trường suy thoái."
+      "exampleVi": "Nhà phân tích tài chính dự đoán thị trường suy thoái.",
+      "definition": "a person whose job is to study information carefully to understand it or predict trends",
+      "definitionVi": "người có công việc là nghiên cứu kỹ thông tin để hiểu rõ hoặc dự đoán xu hướng"
     },
     {
       "term": "applicant",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈæplɪkənt/",
       "ipaUs": "/ˈæplɪkənt/",
       "example": "The applicant submitted her CV online.",
-      "exampleVi": "Người nộp đơn đã gửi CV trực tuyến."
+      "exampleVi": "Người nộp đơn đã gửi CV trực tuyến.",
+      "definition": "a person who formally asks for something, especially a job or a place at a school",
+      "definitionVi": "người chính thức xin một điều gì đó, đặc biệt là việc làm hoặc một suất học"
     },
     {
       "term": "budget",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈbʌdʒɪt/",
       "ipaUs": "/ˈbʌdʒɪt/",
       "example": "We need to plan the budget for next year.",
-      "exampleVi": "Chúng ta cần lên kế hoạch ngân sách cho năm tới."
+      "exampleVi": "Chúng ta cần lên kế hoạch ngân sách cho năm tới.",
+      "definition": "a plan that shows how much money a person or organization will earn and spend",
+      "definitionVi": "bản kế hoạch thể hiện số tiền một người hoặc tổ chức sẽ kiếm được và chi tiêu"
     },
     {
       "term": "cancel",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈkænsl/",
       "ipaUs": "/ˈkænsl/",
       "example": "They had to cancel the meeting.",
-      "exampleVi": "Họ phải huỷ cuộc họp."
+      "exampleVi": "Họ phải huỷ cuộc họp.",
+      "definition": "to decide that an organized event will not happen",
+      "definitionVi": "quyết định rằng một sự kiện đã sắp xếp sẽ không diễn ra"
     },
     {
       "term": "bargain",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈbɑːɡən/",
       "ipaUs": "/ˈbɑːrɡən/",
       "example": "I got this jacket at a bargain price.",
-      "exampleVi": "Tôi mua chiếc áo khoác này với giá hời."
+      "exampleVi": "Tôi mua chiếc áo khoác này với giá hời.",
+      "definition": "something bought for less than its usual or expected price",
+      "definitionVi": "thứ được mua với giá thấp hơn mức bình thường hoặc kỳ vọng"
     },
     {
       "term": "chairman",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈtʃeəmən/",
       "ipaUs": "/ˈtʃermən/",
       "example": "The chairman opened the meeting with a speech.",
-      "exampleVi": "Chủ toạ khai mạc cuộc họp bằng một bài phát biểu."
+      "exampleVi": "Chủ toạ khai mạc cuộc họp bằng một bài phát biểu.",
+      "definition": "a person in charge of a meeting, committee, or organization",
+      "definitionVi": "người phụ trách, đứng đầu một cuộc họp, ủy ban hoặc tổ chức"
     },
     {
       "term": "debt",
@@ -263,7 +319,9 @@
       "ipaUk": "/det/",
       "ipaUs": "/det/",
       "example": "He finally paid off all his debts.",
-      "exampleVi": "Anh ấy cuối cùng đã trả hết các món nợ của mình."
+      "exampleVi": "Anh ấy cuối cùng đã trả hết các món nợ của mình.",
+      "definition": "an amount of money that you owe to someone else",
+      "definitionVi": "khoản tiền mà bạn nợ người khác"
     },
     {
       "term": "delivery",
@@ -272,7 +330,9 @@
       "ipaUk": "/dɪˈlɪvəri/",
       "ipaUs": "/dɪˈlɪvəri/",
       "example": "The delivery of the package was delayed.",
-      "exampleVi": "Việc giao hàng bị trì hoãn."
+      "exampleVi": "Việc giao hàng bị trì hoãn.",
+      "definition": "the act of taking goods, letters, or packages to a place",
+      "definitionVi": "hành động mang hàng hóa, thư từ hoặc bưu kiện đến một địa điểm"
     },
     {
       "term": "demand",
@@ -281,7 +341,9 @@
       "ipaUk": "/dɪˈmɑːnd/",
       "ipaUs": "/dɪˈmænd/",
       "example": "The demand for electric cars is increasing.",
-      "exampleVi": "Nhu cầu về ô tô điện đang tăng lên."
+      "exampleVi": "Nhu cầu về ô tô điện đang tăng lên.",
+      "definition": "the desire or need of customers for a particular good or service",
+      "definitionVi": "mong muốn hoặc nhu cầu của khách hàng đối với một hàng hóa hay dịch vụ cụ thể"
     },
     {
       "term": "clerk",
@@ -290,7 +352,9 @@
       "ipaUk": "/klɑːk/",
       "ipaUs": "/klɜːrk/",
       "example": "The clerk helped me find the file.",
-      "exampleVi": "Nhân viên văn phòng đã giúp tôi tìm tập tin."
+      "exampleVi": "Nhân viên văn phòng đã giúp tôi tìm tập tin.",
+      "definition": "a person whose job is to keep records or deal with general office duties",
+      "definitionVi": "người làm công việc lưu trữ hồ sơ hoặc xử lý các nhiệm vụ văn phòng chung"
     },
     {
       "term": "commander",
@@ -299,7 +363,9 @@
       "ipaUk": "/kəˈmɑːndə(r)/",
       "ipaUs": "/kəˈmændər/",
       "example": "The commander led the troops into battle.",
-      "exampleVi": "Người chỉ huy dẫn quân vào trận chiến."
+      "exampleVi": "Người chỉ huy dẫn quân vào trận chiến.",
+      "definition": "an officer who is in charge of a group of soldiers or a military operation",
+      "definitionVi": "một sĩ quan chỉ huy một nhóm binh lính hoặc một chiến dịch quân sự"
     },
     {
       "term": "efficient",
@@ -308,7 +374,9 @@
       "ipaUk": "/ɪˈfɪʃnt/",
       "ipaUs": "/ɪˈfɪʃnt/",
       "example": "An efficient worker gets more done in less time.",
-      "exampleVi": "Một công nhân hiệu quả làm được nhiều việc hơn trong thời gian ít hơn."
+      "exampleVi": "Một công nhân hiệu quả làm được nhiều việc hơn trong thời gian ít hơn.",
+      "definition": "doing something well and thoroughly without wasting time, money, or energy",
+      "definitionVi": "làm tốt và kỹ lưỡng điều gì đó mà không lãng phí thời gian, tiền bạc hay năng lượng"
     },
     {
       "term": "enquiry",
@@ -317,7 +385,9 @@
       "ipaUk": "/ɪnˈkwaɪəri/",
       "ipaUs": "/ˈɪnkwəri/",
       "example": "We received an enquiry about our services.",
-      "exampleVi": "Chúng tôi đã nhận được một yêu cầu về dịch vụ của mình."
+      "exampleVi": "Chúng tôi đã nhận được một yêu cầu về dịch vụ của mình.",
+      "definition": "a question you ask in order to get information about something",
+      "definitionVi": "câu hỏi bạn đưa ra để tìm hiểu thông tin về điều gì đó"
     },
     {
       "term": "consultant",
@@ -326,7 +396,9 @@
       "ipaUk": "/kənˈsʌltənt/",
       "ipaUs": "/kənˈsʌltənt/",
       "example": "The company hired a consultant to improve efficiency.",
-      "exampleVi": "Công ty đã thuê một nhà tư vấn để cải thiện hiệu quả."
+      "exampleVi": "Công ty đã thuê một nhà tư vấn để cải thiện hiệu quả.",
+      "definition": "a person whose job is to give advice on a particular subject",
+      "definitionVi": "người làm công việc đưa ra lời khuyên về một chủ đề cụ thể"
     },
     {
       "term": "executive",
@@ -335,7 +407,9 @@
       "ipaUk": "/ɪɡˈzekjətɪv/",
       "ipaUs": "/ɪɡˈzekjətɪv/",
       "example": "She is a senior executive at a large corporation.",
-      "exampleVi": "Cô ấy là một nhà điều hành cấp cao tại một tập đoàn lớn."
+      "exampleVi": "Cô ấy là một nhà điều hành cấp cao tại một tập đoàn lớn.",
+      "definition": "a person who has an important management job in a business",
+      "definitionVi": "người nắm giữ vị trí quản lý quan trọng trong một doanh nghiệp"
     },
     {
       "term": "expense",
@@ -344,7 +418,9 @@
       "ipaUk": "/ɪkˈspens/",
       "ipaUs": "/ɪkˈspens/",
       "example": "The company is trying to reduce its operating expenses.",
-      "exampleVi": "Công ty đang cố gắng giảm chi phí hoạt động."
+      "exampleVi": "Công ty đang cố gắng giảm chi phí hoạt động.",
+      "definition": "the money that you spend on something or to run a business",
+      "definitionVi": "số tiền bạn chi tiêu cho việc gì hoặc để vận hành doanh nghiệp"
     },
     {
       "term": "corporation",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˌkɔːpəˈreɪʃn/",
       "ipaUs": "/ˌkɔːrpəˈreɪʃn/",
       "example": "She works for a large multinational corporation.",
-      "exampleVi": "Cô ấy làm việc cho một tập đoàn đa quốc gia lớn."
+      "exampleVi": "Cô ấy làm việc cho một tập đoàn đa quốc gia lớn.",
+      "definition": "a large business organisation or company",
+      "definitionVi": "một tổ chức kinh doanh hoặc công ty có quy mô lớn"
     },
     {
       "term": "feedback",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈfiːdbæk/",
       "ipaUs": "/ˈfiːdbæk/",
       "example": "I received positive feedback on my work.",
-      "exampleVi": "Tôi nhận được phản hồi tích cực về công việc của mình."
+      "exampleVi": "Tôi nhận được phản hồi tích cực về công việc của mình.",
+      "definition": "comments or opinions about how well someone did a job",
+      "definitionVi": "ý kiến hoặc nhận xét về mức độ hoàn thành công việc của ai đó"
     },
     {
       "term": "firm",
@@ -371,7 +451,9 @@
       "ipaUk": "/fɜːm/",
       "ipaUs": "/fɜːrm/",
       "example": "She works for a law firm.",
-      "exampleVi": "Cô ấy làm việc cho một công ty luật."
+      "exampleVi": "Cô ấy làm việc cho một công ty luật.",
+      "definition": "a business or company that offers professional services",
+      "definitionVi": "một doanh nghiệp hoặc công ty cung cấp các dịch vụ chuyên môn"
     },
     {
       "term": "funding",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈfʌndɪŋ/",
       "ipaUs": "/ˈfʌndɪŋ/",
       "example": "The project received funding from the government.",
-      "exampleVi": "Dự án đã nhận được tài trợ từ chính phủ."
+      "exampleVi": "Dự án đã nhận được tài trợ từ chính phủ.",
+      "definition": "money that is provided by an organisation for a particular purpose",
+      "definitionVi": "tiền do một tổ chức cung cấp cho một mục đích cụ thể"
     },
     {
       "term": "deadline",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈdedlaɪn/",
       "ipaUs": "/ˈdedlaɪn/",
       "example": "The deadline for the project is next Friday.",
-      "exampleVi": "Hạn chót cho dự án là thứ Sáu tới."
+      "exampleVi": "Hạn chót cho dự án là thứ Sáu tới.",
+      "definition": "the time or day by which something must be finished",
+      "definitionVi": "thời gian hoặc ngày mà một việc gì đó phải được hoàn thành"
     },
     {
       "term": "industrial",
@@ -398,7 +484,9 @@
       "ipaUk": "/ɪnˈdʌstriəl/",
       "ipaUs": "/ɪnˈdʌstriəl/",
       "example": "The city has a large industrial area with many factories.",
-      "exampleVi": "Thành phố có một khu công nghiệp lớn với nhiều nhà máy."
+      "exampleVi": "Thành phố có một khu công nghiệp lớn với nhiều nhà máy.",
+      "definition": "connected with making goods in factories",
+      "definitionVi": "liên quan đến việc sản xuất hàng hóa trong các nhà máy"
     },
     {
       "term": "insurance",
@@ -407,7 +495,9 @@
       "ipaUk": "/ɪnˈʃʊərəns/",
       "ipaUs": "/ɪnˈʃʊrəns/",
       "example": "You should have health insurance in case of emergencies.",
-      "exampleVi": "Bạn nên có bảo hiểm y tế phòng trường hợp khẩn cấp."
+      "exampleVi": "Bạn nên có bảo hiểm y tế phòng trường hợp khẩn cấp.",
+      "definition": "an arrangement where you pay a company money and they pay your costs if you are hurt or lose something",
+      "definitionVi": "thỏa thuận bạn trả tiền cho một công ty và họ sẽ đền bù nếu bạn bị thương hoặc mất đồ"
     },
     {
       "term": "investment",
@@ -416,7 +506,9 @@
       "ipaUk": "/ɪnˈvestmənt/",
       "ipaUs": "/ɪnˈvestmənt/",
       "example": "His investment in real estate paid off.",
-      "exampleVi": "Sự đầu tư vào bất động sản của anh ấy đã mang lại lợi nhuận."
+      "exampleVi": "Sự đầu tư vào bất động sản của anh ấy đã mang lại lợi nhuận.",
+      "definition": "the act of putting money into something to make a profit",
+      "definitionVi": "hành động bỏ tiền vào thứ gì đó để thu lợi nhuận"
     },
     {
       "term": "economist",
@@ -425,7 +517,9 @@
       "ipaUk": "/ɪˈkɒnəmɪst/",
       "ipaUs": "/ɪˈkɑːnəmɪst/",
       "example": "The economist predicted a rise in inflation.",
-      "exampleVi": "Nhà kinh tế học dự đoán lạm phát sẽ tăng."
+      "exampleVi": "Nhà kinh tế học dự đoán lạm phát sẽ tăng.",
+      "definition": "a person who studies or writes about how money, goods, and services are produced and used",
+      "definitionVi": "người nghiên cứu hoặc viết về cách thức sản xuất và sử dụng tiền bạc, hàng hóa và dịch vụ"
     },
     {
       "term": "junior",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈdʒuːniə(r)/",
       "ipaUs": "/ˈdʒuːniər/",
       "example": "She started as a junior assistant in the company.",
-      "exampleVi": "Cô ấy bắt đầu với vị trí trợ lý cấp thấp trong công ty."
+      "exampleVi": "Cô ấy bắt đầu với vị trí trợ lý cấp thấp trong công ty.",
+      "definition": "having a low position in an organisation or job",
+      "definitionVi": "có vị trí hoặc cấp bậc thấp trong một tổ chức hoặc công việc"
     },
     {
       "term": "launch",
@@ -443,7 +539,9 @@
       "ipaUk": "/lɔːntʃ/",
       "ipaUs": "/lɔːntʃ/",
       "example": "The company launched a new product last week.",
-      "exampleVi": "Công ty đã ra mắt sản phẩm mới vào tuần trước."
+      "exampleVi": "Công ty đã ra mắt sản phẩm mới vào tuần trước.",
+      "definition": "to make a new product available to the public for the first time",
+      "definitionVi": "đưa một sản phẩm mới ra phục vụ công chúng lần đầu tiên"
     },
     {
       "term": "leadership",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈliːdəʃɪp/",
       "ipaUs": "/ˈliːdərʃɪp/",
       "example": "Good leadership is essential for a successful team.",
-      "exampleVi": "Khả năng lãnh đạo tốt là cần thiết cho một đội thành công."
+      "exampleVi": "Khả năng lãnh đạo tốt là cần thiết cho một đội thành công.",
+      "definition": "the ability to guide or direct a group of people",
+      "definitionVi": "khả năng dẫn dắt hoặc chỉ đạo một nhóm người"
     },
     {
       "term": "loan",
@@ -461,7 +561,9 @@
       "ipaUk": "/ləʊn/",
       "ipaUs": "/loʊn/",
       "example": "He took out a loan to buy a car.",
-      "exampleVi": "Anh ấy vay một khoản để mua xe hơi."
+      "exampleVi": "Anh ấy vay một khoản để mua xe hơi.",
+      "definition": "an amount of money that you borrow from a bank and must pay back later",
+      "definitionVi": "khoản tiền bạn vay từ ngân hàng và phải trả lại sau này"
     },
     {
       "term": "entrepreneur",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˌɒntrəprəˈnɜː(r)/",
       "ipaUs": "/ˌɑːntrəprəˈnɜːr/",
       "example": "The young entrepreneur launched a successful tech startup.",
-      "exampleVi": "Doanh nhân trẻ đã ra mắt một công ty khởi nghiệp công nghệ thành công."
+      "exampleVi": "Doanh nhân trẻ đã ra mắt một công ty khởi nghiệp công nghệ thành công.",
+      "definition": "a person who starts their own business, especially when this involves financial risk",
+      "definitionVi": "người tự mở doanh nghiệp kinh doanh, đặc biệt khi việc này chấp nhận rủi ro tài chính"
     },
     {
       "term": "master",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈmɑːstə(r)/",
       "ipaUs": "/ˈmæstər/",
       "example": "The servants were afraid of their master.",
-      "exampleVi": "Những người hầu sợ ông chủ của họ."
+      "exampleVi": "Những người hầu sợ ông chủ của họ.",
+      "definition": "a man who has people working for him in his house or on his land",
+      "definitionVi": "người đàn ông có người làm việc cho mình trong nhà hoặc trên đất đai của ông ta"
     },
     {
       "term": "mission",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈmɪʃn/",
       "ipaUs": "/ˈmɪʃn/",
       "example": "Her mission was to improve the company's environmental policies.",
-      "exampleVi": "Nhiệm vụ của cô ấy là cải thiện các chính sách môi trường của công ty."
+      "exampleVi": "Nhiệm vụ của cô ấy là cải thiện các chính sách môi trường của công ty.",
+      "definition": "an important task or aim that an organisation or person tries to achieve",
+      "definitionVi": "nhiệm vụ hoặc mục tiêu quan trọng mà một người hay tổ chức nỗ lực đạt được"
     },
     {
       "term": "expertise",
@@ -497,7 +605,9 @@
       "ipaUk": "/ˌekspɜːˈtiːz/",
       "ipaUs": "/ˌekspɜːrˈtiːz/",
       "example": "His expertise in finance helped the company grow.",
-      "exampleVi": "Chuyên môn về tài chính của anh ấy đã giúp công ty phát triển."
+      "exampleVi": "Chuyên môn về tài chính của anh ấy đã giúp công ty phát triển.",
+      "definition": "expert knowledge or skill in a particular subject or job",
+      "definitionVi": "kiến thức hoặc kỹ năng chuyên sâu trong một lĩnh vực hay công việc cụ thể"
     },
     {
       "term": "firefighter",
@@ -506,7 +616,9 @@
       "ipaUk": "/ˈfaɪəfaɪtə(r)/",
       "ipaUs": "/ˈfaɪərfaɪtər/",
       "example": "The firefighter saved the cat from the tree.",
-      "exampleVi": "Lính cứu hoả đã cứu con mèo khỏi cái cây."
+      "exampleVi": "Lính cứu hoả đã cứu con mèo khỏi cái cây.",
+      "definition": "a person whose job is to put out fires and rescue people",
+      "definitionVi": "người làm công việc dập tắt các đám cháy và cứu hộ con người"
     },
     {
       "term": "operate",
@@ -515,7 +627,9 @@
       "ipaUk": "/ˈɒpəreɪt/",
       "ipaUs": "/ˈɑːpəreɪt/",
       "example": "He knows how to operate the machine.",
-      "exampleVi": "Anh ấy biết cách vận hành chiếc máy."
+      "exampleVi": "Anh ấy biết cách vận hành chiếc máy.",
+      "definition": "to use and control a machine or piece of equipment",
+      "definitionVi": "sử dụng và điều khiển một cỗ máy hoặc thiết bị"
     },
     {
       "term": "founder",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈfaʊndə(r)/",
       "ipaUs": "/ˈfaʊndər/",
       "example": "Steve Jobs was a co-founder of Apple Inc.",
-      "exampleVi": "Steve Jobs là đồng sáng lập của Apple Inc."
+      "exampleVi": "Steve Jobs là đồng sáng lập của Apple Inc.",
+      "definition": "a person who starts an organisation, institution, or company",
+      "definitionVi": "người thành lập một tổ chức, cơ sở hoặc công ty"
     },
     {
       "term": "pension",
@@ -533,7 +649,9 @@
       "ipaUk": "/ˈpenʃn/",
       "ipaUs": "/ˈpenʃn/",
       "example": "He receives a pension from his former employer.",
-      "exampleVi": "Ông ấy nhận lương hưu từ chủ cũ."
+      "exampleVi": "Ông ấy nhận lương hưu từ chủ cũ.",
+      "definition": "an amount of money paid regularly by a government or company to someone who has retired",
+      "definitionVi": "khoản tiền được chính phủ hoặc công ty chi trả định kỳ cho người đã nghỉ hưu"
     },
     {
       "term": "full-time",
@@ -542,7 +660,9 @@
       "ipaUk": "/ˌfʊl ˈtaɪm/",
       "ipaUs": "/ˌfʊl ˈtaɪm/",
       "example": "She has a full-time job at the hospital.",
-      "exampleVi": "Cô ấy có một công việc toàn thời gian ở bệnh viện."
+      "exampleVi": "Cô ấy có một công việc toàn thời gian ở bệnh viện.",
+      "definition": "working for all the normal hours of a working week",
+      "definitionVi": "làm việc trọn vẹn số giờ quy chuẩn của một tuần làm việc"
     },
     {
       "term": "globalisation",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˌɡləʊbəlaɪˈzeɪʃn/",
       "ipaUs": "/ˌɡloʊbələˈzeɪʃn/",
       "example": "Globalisation has both positive and negative effects.",
-      "exampleVi": "Toàn cầu hoá có cả tác động tích cực và tiêu cực."
+      "exampleVi": "Toàn cầu hoá có cả tác động tích cực và tiêu cực.",
+      "definition": "the process by which businesses or cultures become international and spread worldwide",
+      "definitionVi": "quá trình các doanh nghiệp hoặc nền văn hóa vươn tầm quốc tế và lan rộng khắp thế giới"
     },
     {
       "term": "proposal",
@@ -560,7 +682,9 @@
       "ipaUk": "/prəˈpəʊzl/",
       "ipaUs": "/prəˈpoʊzl/",
       "example": "The committee approved the proposal for a new park.",
-      "exampleVi": "Uỷ ban đã phê duyệt đề xuất xây công viên mới."
+      "exampleVi": "Uỷ ban đã phê duyệt đề xuất xây công viên mới.",
+      "definition": "a formal plan or suggestion that is offered for people to consider",
+      "definitionVi": "một kế hoạch hoặc gợi ý chính thức được đưa ra để mọi người xem xét"
     },
     {
       "term": "propose",
@@ -569,7 +693,9 @@
       "ipaUk": "/prəˈpəʊz/",
       "ipaUs": "/prəˈpoʊz/",
       "example": "I propose we start the meeting earlier.",
-      "exampleVi": "Tôi đề xuất chúng ta bắt đầu cuộc họp sớm hơn."
+      "exampleVi": "Tôi đề xuất chúng ta bắt đầu cuộc họp sớm hơn.",
+      "definition": "to suggest a plan or idea for people to think about and decide on",
+      "definitionVi": "gợi ý một kế hoạch hoặc ý tưởng để mọi người cân nhắc và quyết định"
     },
     {
       "term": "headquarters",
@@ -578,7 +704,9 @@
       "ipaUk": "/ˌhedˈkwɔːtəz/",
       "ipaUs": "/ˈhedkwɔːrtərz/",
       "example": "The company's headquarters are in New York.",
-      "exampleVi": "Trụ sở chính của công ty đặt tại New York."
+      "exampleVi": "Trụ sở chính của công ty đặt tại New York.",
+      "definition": "the main office of an organisation or company",
+      "definitionVi": "văn phòng làm việc chính của một tổ chức hoặc công ty"
     },
     {
       "term": "rank",
@@ -587,7 +715,9 @@
       "ipaUk": "/ræŋk/",
       "ipaUs": "/ræŋk/",
       "example": "He holds the rank of captain.",
-      "exampleVi": "Anh ấy giữ cấp bậc đại uý."
+      "exampleVi": "Anh ấy giữ cấp bậc đại uý.",
+      "definition": "a specific position or level in an organisation, especially in the army",
+      "definitionVi": "vị trí hoặc cấp bậc cụ thể trong một tổ chức, đặc biệt là quân đội"
     },
     {
       "term": "inflation",
@@ -596,7 +726,9 @@
       "ipaUk": "/ɪnˈfleɪʃn/",
       "ipaUs": "/ɪnˈfleɪʃn/",
       "example": "Inflation is currently running at 3%.",
-      "exampleVi": "Lạm phát hiện đang ở mức 3%."
+      "exampleVi": "Lạm phát hiện đang ở mức 3%.",
+      "definition": "a general rise in the prices of goods and services over time",
+      "definitionVi": "sự gia tăng giá cả nói chung của hàng hóa và dịch vụ theo thời gian"
     },
     {
       "term": "senior",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈsiːniə(r)/",
       "ipaUs": "/ˈsiːniər/",
       "example": "She is a senior manager at the company.",
-      "exampleVi": "Cô ấy là quản lý cấp cao ở công ty."
+      "exampleVi": "Cô ấy là quản lý cấp cao ở công ty.",
+      "definition": "having a high position or a lot of power in an organisation",
+      "definitionVi": "nắm giữ vị trí cấp cao hoặc có nhiều quyền hạn trong một tổ chức"
     },
     {
       "term": "investor",
@@ -614,7 +748,9 @@
       "ipaUk": "/ɪnˈvestə(r)/",
       "ipaUs": "/ɪnˈvestər/",
       "example": "The investor bought shares in the company.",
-      "exampleVi": "Nhà đầu tư đã mua cổ phần trong công ty."
+      "exampleVi": "Nhà đầu tư đã mua cổ phần trong công ty.",
+      "definition": "a person or organisation that puts money into a business to get a profit",
+      "definitionVi": "người hoặc tổ chức bỏ tiền vào một doanh nghiệp để thu lại lợi nhuận"
     },
     {
       "term": "sponsor",
@@ -623,7 +759,9 @@
       "ipaUk": "/ˈspɒnsə(r)/",
       "ipaUs": "/ˈspɑːnsər/",
       "example": "The event was made possible by a generous sponsor.",
-      "exampleVi": "Sự kiện được tổ chức nhờ một nhà tài trợ hào phóng."
+      "exampleVi": "Sự kiện được tổ chức nhờ một nhà tài trợ hào phóng.",
+      "definition": "a person or company that pays for an event in return for advertising",
+      "definitionVi": "người hoặc công ty chi trả tiền cho một sự kiện để đổi lấy việc quảng cáo"
     },
     {
       "term": "leaflet",
@@ -632,7 +770,9 @@
       "ipaUk": "/ˈliːflət/",
       "ipaUs": "/ˈliːflət/",
       "example": "They handed out leaflets in the street.",
-      "exampleVi": "Họ phát tờ rơi trên phố."
+      "exampleVi": "Họ phát tờ rơi trên phố.",
+      "definition": "a printed piece of paper that gives information or advertises something",
+      "definitionVi": "tờ giấy in cung cấp thông tin hoặc dùng để quảng cáo điều gì đó"
     },
     {
       "term": "stock",
@@ -641,7 +781,9 @@
       "ipaUk": "/stɒk/",
       "ipaUs": "/stɑːk/",
       "example": "We have a large stock of food.",
-      "exampleVi": "Chúng tôi có một kho dự trữ thực phẩm lớn."
+      "exampleVi": "Chúng tôi có một kho dự trữ thực phẩm lớn.",
+      "definition": "a supply of goods kept in a place and ready for use or sale",
+      "definitionVi": "lượng hàng hóa được cất giữ ở một nơi và sẵn sàng để dùng hoặc bán"
     },
     {
       "term": "logo",
@@ -650,7 +792,9 @@
       "ipaUk": "/ˈləʊɡəʊ/",
       "ipaUs": "/ˈloʊɡoʊ/",
       "example": "The company's logo is recognised worldwide.",
-      "exampleVi": "Biểu trưng của công ty được nhận diện trên toàn thế giới."
+      "exampleVi": "Biểu trưng của công ty được nhận diện trên toàn thế giới.",
+      "definition": "a printed design or symbol that a company uses as its special sign",
+      "definitionVi": "hình vẽ hoặc ký hiệu in ấn mà một công ty dùng làm dấu hiệu đặc trưng"
     },
     {
       "term": "manufacture",
@@ -659,7 +803,9 @@
       "ipaUk": "/ˌmænjuˈfæktʃə(r)/",
       "ipaUs": "/ˌmænjuˈfæktʃər/",
       "example": "The company manufactures cars.",
-      "exampleVi": "Công ty sản xuất ô tô."
+      "exampleVi": "Công ty sản xuất ô tô.",
+      "definition": "to produce goods in large numbers using machines",
+      "definitionVi": "sản xuất hàng hóa với số lượng lớn bằng máy móc"
     },
     {
       "term": "manufacturing",
@@ -668,7 +814,9 @@
       "ipaUk": "/ˌmænjuˈfæktʃərɪŋ/",
       "ipaUs": "/ˌmænjuˈfæktʃərɪŋ/",
       "example": "Manufacturing is a key part of the economy.",
-      "exampleVi": "Ngành sản xuất là một phần quan trọng của nền kinh tế."
+      "exampleVi": "Ngành sản xuất là một phần quan trọng của nền kinh tế.",
+      "definition": "the business or industry of producing goods in large quantities in factories",
+      "definitionVi": "ngành kinh doanh hoặc công nghiệp sản xuất hàng hóa số lượng lớn tại các nhà xưởng"
     },
     {
       "term": "mechanic",
@@ -677,7 +825,9 @@
       "ipaUk": "/məˈkænɪk/",
       "ipaUs": "/məˈkænɪk/",
       "example": "The mechanic fixed my car's engine.",
-      "exampleVi": "Người thợ máy đã sửa động cơ xe của tôi."
+      "exampleVi": "Người thợ máy đã sửa động cơ xe của tôi.",
+      "definition": "a person whose job is repairing and maintaining machines or vehicle engines",
+      "definitionVi": "người có công việc là sửa chữa và bảo dưỡng máy móc hoặc động cơ xe"
     },
     {
       "term": "miner",
@@ -686,7 +836,9 @@
       "ipaUk": "/ˈmaɪnə(r)/",
       "ipaUs": "/ˈmaɪnər/",
       "example": "The miner spent hours underground extracting coal.",
-      "exampleVi": "Người thợ mỏ đã dành nhiều giờ dưới lòng đất để khai thác than."
+      "exampleVi": "Người thợ mỏ đã dành nhiều giờ dưới lòng đất để khai thác than.",
+      "definition": "a person who works underground digging up coal, metal, or other minerals",
+      "definitionVi": "người làm việc dưới lòng đất để đào than đá, kim loại hoặc các khoáng sản khác"
     },
     {
       "term": "mortgage",
@@ -695,7 +847,9 @@
       "ipaUk": "/ˈmɔːɡɪdʒ/",
       "ipaUs": "/ˈmɔːrɡɪdʒ/",
       "example": "They took out a mortgage to buy their first house.",
-      "exampleVi": "Họ vay thế chấp để mua căn nhà đầu tiên."
+      "exampleVi": "Họ vay thế chấp để mua căn nhà đầu tiên.",
+      "definition": "a large amount of money borrowed from a bank to buy a house or building",
+      "definitionVi": "một khoản tiền lớn vay từ ngân hàng để mua nhà hoặc công trình"
     },
     {
       "term": "wage",
@@ -704,7 +858,9 @@
       "ipaUk": "/weɪdʒ/",
       "ipaUs": "/weɪdʒ/",
       "example": "The company increased the minimum wage for all employees.",
-      "exampleVi": "Công ty đã tăng lương tối thiểu cho tất cả nhân viên."
+      "exampleVi": "Công ty đã tăng lương tối thiểu cho tất cả nhân viên.",
+      "definition": "an amount of money paid regularly to an employee for their work, usually weekly or monthly",
+      "definitionVi": "số tiền được trả định kỳ cho người lao động vì công việc của họ, thường theo tuần hoặc tháng"
     },
     {
       "term": "negotiate",
@@ -713,7 +869,9 @@
       "ipaUk": "/nɪˈɡəʊʃieɪt/",
       "ipaUs": "/nɪˈɡoʊʃieɪt/",
       "example": "The union is negotiating a new contract with the management.",
-      "exampleVi": "Công đoàn đang đàm phán hợp đồng mới với ban quản lý."
+      "exampleVi": "Công đoàn đang đàm phán hợp đồng mới với ban quản lý.",
+      "definition": "to discuss something formally with others in order to reach an agreement",
+      "definitionVi": "thảo luận điều gì đó một cách chính thức với người khác nhằm đạt được thỏa thuận"
     },
     {
       "term": "negotiation",
@@ -722,7 +880,9 @@
       "ipaUk": "/nɪˌɡəʊʃiˈeɪʃn/",
       "ipaUs": "/nɪˌɡoʊʃiˈeɪʃn/",
       "example": "The negotiation between the two companies lasted for weeks.",
-      "exampleVi": "Cuộc đàm phán giữa hai công ty kéo dài hàng tuần."
+      "exampleVi": "Cuộc đàm phán giữa hai công ty kéo dài hàng tuần.",
+      "definition": "a formal discussion between people or groups who are trying to reach an agreement",
+      "definitionVi": "cuộc thảo luận chính thức giữa các cá nhân hoặc tổ chức đang cố gắng đạt thỏa thuận"
     },
     {
       "term": "occupation",
@@ -731,7 +891,9 @@
       "ipaUk": "/ˌɒkjuˈpeɪʃn/",
       "ipaUs": "/ˌɑːkjuˈpeɪʃn/",
       "example": "Please state your occupation on the form.",
-      "exampleVi": "Vui lòng ghi nghề nghiệp của bạn vào mẫu đơn."
+      "exampleVi": "Vui lòng ghi nghề nghiệp của bạn vào mẫu đơn.",
+      "definition": "a job or profession that someone does to earn money",
+      "definitionVi": "công việc hoặc nghề nghiệp mà một người làm để kiếm tiền"
     },
     {
       "term": "operator",
@@ -740,7 +902,9 @@
       "ipaUk": "/ˈɒpəreɪtə(r)/",
       "ipaUs": "/ˈɑːpəreɪtər/",
       "example": "The machine operator checked the controls.",
-      "exampleVi": "Người vận hành máy kiểm tra bảng điều khiển."
+      "exampleVi": "Người vận hành máy kiểm tra bảng điều khiển.",
+      "definition": "a person who controls or manages a piece of machinery or equipment",
+      "definitionVi": "người điều khiển hoặc quản lý một cỗ máy hoặc thiết bị"
     },
     {
       "term": "ownership",
@@ -749,7 +913,9 @@
       "ipaUk": "/ˈəʊnəʃɪp/",
       "ipaUs": "/ˈoʊnərʃɪp/",
       "example": "The ownership of the land was transferred to the new buyer.",
-      "exampleVi": "Quyền sở hữu mảnh đất đã được chuyển cho người mua mới."
+      "exampleVi": "Quyền sở hữu mảnh đất đã được chuyển cho người mua mới.",
+      "definition": "the legal state of having or holding something as one's own property",
+      "definitionVi": "tình trạng pháp lý của việc sở hữu hoặc nắm giữ thứ gì đó làm tài sản của mình"
     },
     {
       "term": "part-time",
@@ -758,7 +924,9 @@
       "ipaUk": "/ˌpɑːt ˈtaɪm/",
       "ipaUs": "/ˌpɑːrt ˈtaɪm/",
       "example": "She has a part-time job at the library.",
-      "exampleVi": "Cô ấy có một công việc bán thời gian ở thư viện."
+      "exampleVi": "Cô ấy có một công việc bán thời gian ở thư viện.",
+      "definition": "working or done for only some of the usual working hours in a day or week",
+      "definitionVi": "làm việc hoặc được thực hiện chỉ trong một phần thời gian làm việc bình thường mỗi ngày hoặc tuần"
     },
     {
       "term": "partnership",
@@ -767,7 +935,9 @@
       "ipaUk": "/ˈpɑːtnəʃɪp/",
       "ipaUs": "/ˈpɑːrtnərʃɪp/",
       "example": "They formed a partnership to start the company.",
-      "exampleVi": "Họ lập quan hệ đối tác để thành lập công ty."
+      "exampleVi": "Họ lập quan hệ đối tác để thành lập công ty.",
+      "definition": "a relationship in which two or more people or organizations work together in business",
+      "definitionVi": "mối quan hệ trong đó hai hay nhiều người hoặc tổ chức cùng hợp tác làm ăn"
     },
     {
       "term": "placement",
@@ -776,7 +946,9 @@
       "ipaUk": "/ˈpleɪsmənt/",
       "ipaUs": "/ˈpleɪsmənt/",
       "example": "The agency offers job placement services.",
-      "exampleVi": "Cơ quan cung cấp dịch vụ sắp xếp việc làm."
+      "exampleVi": "Cơ quan cung cấp dịch vụ sắp xếp việc làm.",
+      "definition": "the act of finding a suitable job or role for someone, often as part of a training course",
+      "definitionVi": "việc tìm kiếm một công việc hoặc vị trí phù hợp cho ai đó, thường là một phần của khóa đào tạo"
     },
     {
       "term": "promotion",
@@ -785,7 +957,9 @@
       "ipaUk": "/prəˈməʊʃn/",
       "ipaUs": "/prəˈmoʊʃn/",
       "example": "He got a promotion after only six months at the company.",
-      "exampleVi": "Anh ấy đã được thăng chức chỉ sau sáu tháng làm việc tại công ty."
+      "exampleVi": "Anh ấy đã được thăng chức chỉ sau sáu tháng làm việc tại công ty.",
+      "definition": "a move to a more important job or higher rank in an organization",
+      "definitionVi": "việc chuyển sang một công việc quan trọng hơn hoặc cấp bậc cao hơn trong tổ chức"
     },
     {
       "term": "rating",
@@ -794,7 +968,9 @@
       "ipaUk": "/ˈreɪtɪŋ/",
       "ipaUs": "/ˈreɪtɪŋ/",
       "example": "The hotel has a five-star rating.",
-      "exampleVi": "Khách sạn có xếp hạng năm sao."
+      "exampleVi": "Khách sạn có xếp hạng năm sao.",
+      "definition": "a measurement or score showing how good, popular, or safe someone or something is",
+      "definitionVi": "mức độ đo lường hoặc điểm số cho thấy ai đó hoặc thứ gì đó tốt, phổ biến hay an toàn đến mức nào"
     },
     {
       "term": "recession",
@@ -803,7 +979,9 @@
       "ipaUk": "/rɪˈseʃn/",
       "ipaUs": "/rɪˈseʃn/",
       "example": "The country faced a severe recession last year.",
-      "exampleVi": "Đất nước đã đối mặt với một cuộc suy thoái nghiêm trọng năm ngoái."
+      "exampleVi": "Đất nước đã đối mặt với một cuộc suy thoái nghiêm trọng năm ngoái.",
+      "definition": "a period when a country's economic activity declines significantly",
+      "definitionVi": "giai đoạn mà hoạt động kinh tế của một quốc gia sụt giảm đáng kể"
     },
     {
       "term": "recruit",
@@ -812,7 +990,9 @@
       "ipaUk": "/rɪˈkruːt/",
       "ipaUs": "/rɪˈkruːt/",
       "example": "The army is training new recruits.",
-      "exampleVi": "Quân đội đang huấn luyện tân binh."
+      "exampleVi": "Quân đội đang huấn luyện tân binh.",
+      "definition": "a person who has just joined an organization, company, or the armed forces",
+      "definitionVi": "người vừa mới tham gia vào một tổ chức, công ty hoặc lực lượng vũ trang"
     },
     {
       "term": "recruitment",
@@ -821,7 +1001,9 @@
       "ipaUk": "/rɪˈkruːtmənt/",
       "ipaUs": "/rɪˈkruːtmənt/",
       "example": "The recruitment process for the new positions will start next week.",
-      "exampleVi": "Quá trình tuyển dụng cho các vị trí mới sẽ bắt đầu vào tuần tới."
+      "exampleVi": "Quá trình tuyển dụng cho các vị trí mới sẽ bắt đầu vào tuần tới.",
+      "definition": "the process of finding and hiring new employees to join an organization",
+      "definitionVi": "quá trình tìm kiếm và thuê nhân viên mới tham gia vào một tổ chức"
     },
     {
       "term": "resign",
@@ -830,7 +1012,9 @@
       "ipaUk": "/rɪˈzaɪn/",
       "ipaUs": "/rɪˈzaɪn/",
       "example": "He decided to resign from his job due to stress.",
-      "exampleVi": "Anh ấy quyết định từ chức vì căng thẳng."
+      "exampleVi": "Anh ấy quyết định từ chức vì căng thẳng.",
+      "definition": "to state officially that you are leaving your job or position",
+      "definitionVi": "tuyên bố chính thức rằng bạn sẽ rời bỏ công việc hoặc chức vụ của mình"
     },
     {
       "term": "retail",
@@ -839,7 +1023,9 @@
       "ipaUk": "/ˈriːteɪl/",
       "ipaUs": "/ˈriːteɪl/",
       "example": "She works in retail, managing a clothing store.",
-      "exampleVi": "Cô ấy làm việc trong lĩnh vực bán lẻ, quản lý một cửa hàng quần áo."
+      "exampleVi": "Cô ấy làm việc trong lĩnh vực bán lẻ, quản lý một cửa hàng quần áo.",
+      "definition": "the business of selling goods directly to members of the public for personal use",
+      "definitionVi": "ngành kinh doanh bán hàng hóa trực tiếp cho người tiêu dùng để sử dụng cá nhân"
     },
     {
       "term": "retirement",
@@ -848,7 +1034,9 @@
       "ipaUk": "/rɪˈtaɪəmənt/",
       "ipaUs": "/rɪˈtaɪərmənt/",
       "example": "She is looking forward to her retirement next month.",
-      "exampleVi": "Cô ấy mong chờ sự nghỉ hưu vào tháng tới."
+      "exampleVi": "Cô ấy mong chờ sự nghỉ hưu vào tháng tới.",
+      "definition": "the time when a person permanently stops working, usually because of old age",
+      "definitionVi": "khoảng thời gian một người vĩnh viễn ngừng làm việc, thường là do tuổi già"
     },
     {
       "term": "rival",
@@ -857,7 +1045,9 @@
       "ipaUk": "/ˈraɪvl/",
       "ipaUs": "/ˈraɪvl/",
       "example": "The two companies are rivals in the market.",
-      "exampleVi": "Hai công ty là đối thủ trên thị trường."
+      "exampleVi": "Hai công ty là đối thủ trên thị trường.",
+      "definition": "a person, team, or business that competes with another for the same success",
+      "definitionVi": "người, đội hoặc doanh nghiệp cạnh tranh với bên khác để đạt được cùng mục tiêu thành công"
     },
     {
       "term": "signature",
@@ -866,7 +1056,9 @@
       "ipaUk": "/ˈsɪɡnətʃə(r)/",
       "ipaUs": "/ˈsɪɡnətʃər/",
       "example": "Please put your signature at the bottom of the contract.",
-      "exampleVi": "Vui lòng đặt chữ ký của bạn ở cuối hợp đồng."
+      "exampleVi": "Vui lòng đặt chữ ký của bạn ở cuối hợp đồng.",
+      "definition": "your name written by yourself in a special and consistent way to approve documents",
+      "definitionVi": "tên của bạn do chính bạn viết theo cách riêng và nhất quán để phê duyệt giấy tờ"
     },
     {
       "term": "skilled",
@@ -875,7 +1067,9 @@
       "ipaUk": "/skɪld/",
       "ipaUs": "/skɪld/",
       "example": "He is a skilled carpenter.",
-      "exampleVi": "Ông ấy là một thợ mộc lành nghề."
+      "exampleVi": "Ông ấy là một thợ mộc lành nghề.",
+      "definition": "having the training, knowledge, and experience needed to do a job well",
+      "definitionVi": "có sự đào tạo, kiến thức và kinh nghiệm cần thiết để hoàn thành tốt công việc"
     },
     {
       "term": "workforce",
@@ -884,7 +1078,9 @@
       "ipaUk": "/ˈwɜːkfɔːs/",
       "ipaUs": "/ˈwɜːrkfɔːrs/",
       "example": "The company's workforce has grown significantly this year.",
-      "exampleVi": "Lực lượng lao động của công ty đã tăng đáng kể trong năm nay."
+      "exampleVi": "Lực lượng lao động của công ty đã tăng đáng kể trong năm nay.",
+      "definition": "all the people who work in a specific company, industry, or country",
+      "definitionVi": "toàn bộ những người làm việc trong một công ty, ngành nghề hoặc quốc gia cụ thể"
     },
     {
       "term": "workplace",
@@ -893,7 +1089,9 @@
       "ipaUk": "/ˈwɜːkpleɪs/",
       "ipaUs": "/ˈwɜːrkpleɪs/",
       "example": "A safe workplace is important for all employees.",
-      "exampleVi": "Một nơi làm việc an toàn là quan trọng đối với tất cả nhân viên."
+      "exampleVi": "Một nơi làm việc an toàn là quan trọng đối với tất cả nhân viên.",
+      "definition": "a building or area where people do their jobs, such as an office or factory",
+      "definitionVi": "tòa nhà hoặc khu vực nơi mọi người làm việc, chẳng hạn như văn phòng hoặc nhà máy"
     },
     {
       "term": "workshop",
@@ -902,7 +1100,9 @@
       "ipaUk": "/ˈwɜːkʃɒp/",
       "ipaUs": "/ˈwɜːrkʃɑːp/",
       "example": "We attended a workshop on creative writing.",
-      "exampleVi": "Chúng tôi đã tham dự một hội thảo về viết sáng tạo."
+      "exampleVi": "Chúng tôi đã tham dự một hội thảo về viết sáng tạo.",
+      "definition": "a meeting where a group of people learn and discuss a topic through practical activities",
+      "definitionVi": "cuộc gặp gỡ nơi một nhóm người học tập và thảo luận về một chủ đề thông qua các hoạt động thực tế"
     },
     {
       "term": "accounting",
@@ -911,7 +1111,9 @@
       "ipaUk": "/əˈkaʊntɪŋ/",
       "ipaUs": "/əˈkaʊntɪŋ/",
       "example": "He studied accounting at university.",
-      "exampleVi": "Anh ấy học kế toán ở trường đại học."
+      "exampleVi": "Anh ấy học kế toán ở trường đại học.",
+      "definition": "the profession or skill of keeping and checking financial records",
+      "definitionVi": "nghề nghiệp hoặc kỹ năng ghi chép và kiểm tra hồ sơ tài chính"
     },
     {
       "term": "supplier",
@@ -920,7 +1122,9 @@
       "ipaUk": "/səˈplaɪə(r)/",
       "ipaUs": "/səˈplaɪər/",
       "example": "We have found a new supplier for our office furniture.",
-      "exampleVi": "Chúng tôi đã tìm được một nhà cung cấp mới cho đồ nội thất văn phòng."
+      "exampleVi": "Chúng tôi đã tìm được một nhà cung cấp mới cho đồ nội thất văn phòng.",
+      "definition": "a person or company that provides goods or services to businesses or customers",
+      "definitionVi": "người hoặc công ty cung cấp hàng hóa hay dịch vụ cho doanh nghiệp hoặc khách hàng"
     },
     {
       "term": "professional development",
@@ -929,7 +1133,9 @@
       "ipaUk": "/prəˈfeʃənl dɪˈveləpmənt/",
       "ipaUs": "/prəˈfeʃənl dɪˈveləpmənt/",
       "example": "She attended a workshop for professional development.",
-      "exampleVi": "Cô ấy đã tham dự một hội thảo để phát triển chuyên môn."
+      "exampleVi": "Cô ấy đã tham dự một hội thảo để phát triển chuyên môn.",
+      "definition": "the continuous process of learning new skills and knowledge for one's career",
+      "definitionVi": "quá trình học hỏi liên tục các kỹ năng và kiến thức mới phục vụ cho sự nghiệp"
     },
     {
       "term": "agricultural training",
@@ -938,7 +1144,9 @@
       "ipaUk": "/ˌæɡrɪˈkʌltʃərəl ˈtreɪnɪŋ/",
       "ipaUs": "/ˌæɡrɪˈkʌltʃərəl ˈtreɪnɪŋ/",
       "example": "After agricultural training, her rice yield rose by a third.",
-      "exampleVi": "Sau khoá đào tạo nông nghiệp, năng suất lúa của cô ấy tăng một phần ba."
+      "exampleVi": "Sau khoá đào tạo nông nghiệp, năng suất lúa của cô ấy tăng một phần ba.",
+      "definition": "education and practical instruction related to farming methods and crops",
+      "definitionVi": "sự giáo dục và hướng dẫn thực hành liên quan đến các phương pháp canh tác và cây trồng"
     },
     {
       "term": "bankrupt",
@@ -947,7 +1155,9 @@
       "ipaUk": "/ˈbæŋkrʌpt/",
       "ipaUs": "/ˈbæŋkrʌpt/",
       "example": "The company went bankrupt after only two years.",
-      "exampleVi": "Công ty bị phá sản chỉ sau hai năm."
+      "exampleVi": "Công ty bị phá sản chỉ sau hai năm.",
+      "definition": "unable to pay what you owe and having your financial affairs legally taken over",
+      "definitionVi": "không có khả năng chi trả các khoản nợ và phải để các vấn đề tài chính của mình cho pháp luật xử lý"
     },
     {
       "term": "career guidance",
@@ -956,7 +1166,9 @@
       "ipaUk": "/kəˈrɪə(r) ˈɡaɪdns/",
       "ipaUs": "/kəˈrɪr ˈɡaɪdns/",
       "example": "Career guidance sessions helped her choose nursing over accounting.",
-      "exampleVi": "Các buổi hướng nghiệp đã giúp cô ấy chọn ngành điều dưỡng thay vì kế toán."
+      "exampleVi": "Các buổi hướng nghiệp đã giúp cô ấy chọn ngành điều dưỡng thay vì kế toán.",
+      "definition": "help and advice given to people to choose a suitable profession or education path",
+      "definitionVi": "sự giúp đỡ và lời khuyên dành cho mọi người để chọn nghề nghiệp hoặc con đường học tập phù hợp"
     },
     {
       "term": "civil service training",
@@ -965,7 +1177,9 @@
       "ipaUk": "/ˈsɪvl ˈsɜːvɪs ˈtreɪnɪŋ/",
       "ipaUs": "/ˈsɪvl ˈsɜːrvɪs ˈtreɪnɪŋ/",
       "example": "Civil service training now includes a module on digital records.",
-      "exampleVi": "Đào tạo công chức hiện bao gồm một mô-đun về hồ sơ kỹ thuật số."
+      "exampleVi": "Đào tạo công chức hiện bao gồm một mô-đun về hồ sơ kỹ thuật số.",
+      "definition": "instruction provided for people who work in government departments",
+      "definitionVi": "sự đào tạo dành cho những người làm việc trong các cơ quan nhà nước"
     },
     {
       "term": "climb the ladder",
@@ -974,7 +1188,9 @@
       "ipaUk": "/klaɪm ðə ˈlædə(r)/",
       "ipaUs": "/klaɪm ðə ˈlædər/",
       "example": "Many graduates hope to climb the career ladder.",
-      "exampleVi": "Nhiều sinh viên tốt nghiệp hy vọng thăng tiến trong sự nghiệp."
+      "exampleVi": "Nhiều sinh viên tốt nghiệp hy vọng thăng tiến trong sự nghiệp.",
+      "definition": "to make progress and get promoted to higher positions in your professional life",
+      "definitionVi": "tiến bộ và được thăng lên các vị trí cao hơn trong con đường sự nghiệp"
     },
     {
       "term": "e-commerce",
@@ -983,7 +1199,9 @@
       "ipaUk": "/ˈiː kɒmɜːs/",
       "ipaUs": "/ˈiː kɑːmɜːrs/",
       "example": "The growth of e-commerce has changed the way people shop.",
-      "exampleVi": "Sự phát triển của thương mại điện tử đã thay đổi cách mọi người mua sắm."
+      "exampleVi": "Sự phát triển của thương mại điện tử đã thay đổi cách mọi người mua sắm.",
+      "definition": "the business of buying and selling goods or services over the internet",
+      "definitionVi": "hoạt động mua bán hàng hóa hoặc dịch vụ thông qua mạng internet"
     },
     {
       "term": "fair recruitment",
@@ -992,7 +1210,9 @@
       "ipaUk": "/feə(r) rɪˈkruːtmənt/",
       "ipaUs": "/fer rɪˈkruːtmənt/",
       "example": "Anonymous CVs are part of their fair recruitment policy.",
-      "exampleVi": "CV ẩn danh là một phần trong chính sách tuyển dụng công bằng của họ."
+      "exampleVi": "CV ẩn danh là một phần trong chính sách tuyển dụng công bằng của họ.",
+      "definition": "the practice of hiring staff based purely on ability without bias or discrimination",
+      "definitionVi": "hoạt động tuyển nhân viên hoàn toàn dựa trên năng lực mà không có thành kiến hay phân biệt đối xử"
     },
     {
       "term": "fair wages",
@@ -1001,7 +1221,9 @@
       "ipaUk": "/feə(r) ˈweɪdʒɪz/",
       "ipaUs": "/fer ˈweɪdʒəz/",
       "example": "The campaign demanded fair wages for garment workers.",
-      "exampleVi": "Chiến dịch đòi mức lương công bằng cho công nhân may mặc."
+      "exampleVi": "Chiến dịch đòi mức lương công bằng cho công nhân may mặc.",
+      "definition": "amounts of pay that are reasonable and reflect the value of the work done",
+      "definitionVi": "những khoản thù lao hợp lý và phản ánh đúng giá trị của công việc đã làm"
     },
     {
       "term": "flexible working",
@@ -1010,7 +1232,9 @@
       "ipaUk": "/ˈfleksəbl ˈwɜːkɪŋ/",
       "ipaUs": "/ˈfleksəbl ˈwɜːrkɪŋ/",
       "example": "Flexible working let her care for her father and keep her job.",
-      "exampleVi": "Mô hình làm việc linh hoạt cho phép cô ấy vừa chăm sóc cha vừa giữ được việc làm."
+      "exampleVi": "Mô hình làm việc linh hoạt cho phép cô ấy vừa chăm sóc cha vừa giữ được việc làm.",
+      "definition": "a system that allows employees to choose their own working hours and locations",
+      "definitionVi": "chế độ cho phép người lao động tự chọn giờ làm việc và địa điểm làm việc"
     },
     {
       "term": "interest rate",
@@ -1019,7 +1243,9 @@
       "ipaUk": "/ˈɪntrəst reɪt/",
       "ipaUs": "/ˈɪntrəst reɪt/",
       "example": "The Bank of England has raised interest rates again.",
-      "exampleVi": "Ngân hàng Trung ương Anh lại vừa tăng lãi suất."
+      "exampleVi": "Ngân hàng Trung ương Anh lại vừa tăng lãi suất.",
+      "definition": "the percentage that a bank charges when you borrow money or pays on savings",
+      "definitionVi": "tỷ lệ phần trăm mà ngân hàng tính khi bạn vay tiền hoặc trả cho tiền gửi tiết kiệm"
     },
     {
       "term": "job creation",
@@ -1028,7 +1254,9 @@
       "ipaUk": "/dʒɒb kriˈeɪʃn/",
       "ipaUs": "/dʒɑːb kriˈeɪʃn/",
       "example": "The factory promised job creation in a town hit by closures.",
-      "exampleVi": "Nhà máy hứa sẽ tạo việc làm ở một thị trấn bị ảnh hưởng bởi việc đóng cửa."
+      "exampleVi": "Nhà máy hứa sẽ tạo việc làm ở một thị trấn bị ảnh hưởng bởi việc đóng cửa.",
+      "definition": "the process of providing new opportunities for people to be employed",
+      "definitionVi": "quá trình mang lại những cơ hội mới để mọi người có việc làm"
     },
     {
       "term": "job security",
@@ -1037,7 +1265,9 @@
       "ipaUk": "/dʒɒb sɪˈkjʊərəti/",
       "ipaUs": "/dʒɑːb sɪˈkjʊrəti/",
       "example": "Short contracts left the staff with little job security.",
-      "exampleVi": "Các hợp đồng ngắn hạn khiến nhân viên có rất ít sự ổn định việc làm."
+      "exampleVi": "Các hợp đồng ngắn hạn khiến nhân viên có rất ít sự ổn định việc làm.",
+      "definition": "the state of knowing that your employment is safe and not likely to end",
+      "definitionVi": "tình trạng biết rằng công việc của bạn an toàn và ít có nguy cơ bị mất"
     },
     {
       "term": "labour rights",
@@ -1046,7 +1276,9 @@
       "ipaUk": "/ˈleɪbə(r) raɪts/",
       "ipaUs": "/ˈleɪbər raɪts/",
       "example": "The union fought for labour rights at the new plant.",
-      "exampleVi": "Công đoàn đã đấu tranh cho quyền của người lao động tại nhà máy mới."
+      "exampleVi": "Công đoàn đã đấu tranh cho quyền của người lao động tại nhà máy mới.",
+      "definition": "the legal entitlements and fair treatment that workers are allowed to have",
+      "definitionVi": "quyền lợi hợp pháp và sự đối xử công bằng mà người lao động được hưởng"
     },
     {
       "term": "labour standards",
@@ -1055,7 +1287,9 @@
       "ipaUk": "/ˈleɪbə(r) ˈstændədz/",
       "ipaUs": "/ˈleɪbər ˈstændərdz/",
       "example": "Buyers audit factories against agreed labour standards.",
-      "exampleVi": "Người mua kiểm tra các nhà máy theo tiêu chuẩn lao động đã thoả thuận."
+      "exampleVi": "Người mua kiểm tra các nhà máy theo tiêu chuẩn lao động đã thoả thuận.",
+      "definition": "the official rules and conditions that protect workers and their workplace",
+      "definitionVi": "các quy định và điều kiện chính thức nhằm bảo vệ người lao động và nơi làm việc"
     },
     {
       "term": "leadership training",
@@ -1064,7 +1298,9 @@
       "ipaUk": "/ˈliːdəʃɪp ˈtreɪnɪŋ/",
       "ipaUs": "/ˈliːdərʃɪp ˈtreɪnɪŋ/",
       "example": "Leadership training prepared her to run the whole ward.",
-      "exampleVi": "Đào tạo năng lực lãnh đạo đã giúp cô ấy sẵn sàng quản lý cả khoa bệnh viện."
+      "exampleVi": "Đào tạo năng lực lãnh đạo đã giúp cô ấy sẵn sàng quản lý cả khoa bệnh viện.",
+      "definition": "the process of learning skills needed to guide, manage, and inspire people",
+      "definitionVi": "quá trình học các kỹ năng cần thiết để dẫn dắt, quản lý và truyền cảm hứng cho người khác"
     },
     {
       "term": "learn the ropes",
@@ -1073,7 +1309,9 @@
       "ipaUk": "/lɜːn ðə rəʊps/",
       "ipaUs": "/lɜːrn ðə roʊps/",
       "example": "New students soon learn the ropes.",
-      "exampleVi": "Sinh viên mới chẳng mấy chốc đã học được cách làm mọi việc."
+      "exampleVi": "Sinh viên mới chẳng mấy chốc đã học được cách làm mọi việc.",
+      "definition": "to understand how to do a particular task or job properly",
+      "definitionVi": "học cách thực hiện đúng một công việc hoặc nhiệm vụ cụ thể"
     },
     {
       "term": "manufacturer",
@@ -1082,7 +1320,9 @@
       "ipaUk": "/ˌmænjuˈfæktʃərə(r)/",
       "ipaUs": "/ˌmænjuˈfæktʃərər/",
       "example": "He works for a car manufacturer in Birmingham.",
-      "exampleVi": "Anh ấy làm việc cho một hãng sản xuất ô tô ở Birmingham."
+      "exampleVi": "Anh ấy làm việc cho một hãng sản xuất ô tô ở Birmingham.",
+      "definition": "a company or person that makes goods in large quantities using machines",
+      "definitionVi": "công ty hoặc người làm ra hàng hóa với số lượng lớn bằng máy móc"
     },
     {
       "term": "parental leave",
@@ -1091,7 +1331,9 @@
       "ipaUk": "/pəˈrentl liːv/",
       "ipaUs": "/pəˈrentl liːv/",
       "example": "Shared parental leave let both parents bond with the baby.",
-      "exampleVi": "Chế độ nghỉ phép chia sẻ dành cho cha mẹ giúp cả hai bố mẹ gắn bó với em bé."
+      "exampleVi": "Chế độ nghỉ phép chia sẻ dành cho cha mẹ giúp cả hai bố mẹ gắn bó với em bé.",
+      "definition": "time away from work given to mothers or fathers to care for a new baby",
+      "definitionVi": "thời gian nghỉ việc dành cho cha hoặc mẹ để chăm sóc con mới sinh"
     },
     {
       "term": "performance feedback",
@@ -1100,7 +1342,9 @@
       "ipaUk": "/pəˈfɔːməns ˈfiːdbæk/",
       "ipaUs": "/pərˈfɔːrməns ˈfiːdbæk/",
       "example": "Monthly performance feedback replaced the yearly review.",
-      "exampleVi": "Phản hồi về hiệu suất hằng tháng đã thay thế cho buổi đánh giá hằng năm."
+      "exampleVi": "Phản hồi về hiệu suất hằng tháng đã thay thế cho buổi đánh giá hằng năm.",
+      "definition": "information given to an employee about how well they are doing their duties",
+      "definitionVi": "thông tin được cung cấp cho nhân viên về mức độ hoàn thành nhiệm vụ của họ"
     },
     {
       "term": "pull your weight",
@@ -1109,7 +1353,9 @@
       "ipaUk": "/pʊl jɔː(r) weɪt/",
       "ipaUs": "/pʊl jʊr weɪt/",
       "example": "Every team member must pull their weight.",
-      "exampleVi": "Mỗi thành viên trong nhóm phải làm tròn phần việc của mình."
+      "exampleVi": "Mỗi thành viên trong nhóm phải làm tròn phần việc của mình.",
+      "definition": "to do your fair share of the work in a group",
+      "definitionVi": "làm tròn phần việc công bằng của mình trong một nhóm"
     },
     {
       "term": "remote work",
@@ -1118,7 +1364,9 @@
       "ipaUk": "/rɪˈməʊt wɜːk/",
       "ipaUs": "/rɪˈmoʊt wɜːrk/",
       "example": "Remote work let the engineer move back to her village.",
-      "exampleVi": "Làm việc từ xa cho phép nữ kỹ sư chuyển về sống ở quê."
+      "exampleVi": "Làm việc từ xa cho phép nữ kỹ sư chuyển về sống ở quê.",
+      "definition": "the practice of doing your job from home or another place instead of an office",
+      "definitionVi": "việc thực hiện công việc từ nhà hoặc nơi khác thay vì tại văn phòng"
     },
     {
       "term": "seasonal employment",
@@ -1127,7 +1375,9 @@
       "ipaUk": "/ˈsiːzənl ɪmˈplɔɪmənt/",
       "ipaUs": "/ˈsiːzənl ɪmˈplɔɪmənt/",
       "example": "The resort relies on seasonal employment each summer.",
-      "exampleVi": "Khu nghỉ dưỡng dựa vào việc làm theo mùa mỗi dịp hè."
+      "exampleVi": "Khu nghỉ dưỡng dựa vào việc làm theo mùa mỗi dịp hè.",
+      "definition": "jobs that are available only during a specific time of the year",
+      "definitionVi": "những công việc chỉ có vào một khoảng thời gian nhất định trong năm"
     },
     {
       "term": "staff wellbeing",
@@ -1136,7 +1386,9 @@
       "ipaUk": "/stɑːf ˌwelˈbiːɪŋ/",
       "ipaUs": "/stæf ˌwelˈbiːɪŋ/",
       "example": "Quiet rooms and fair rotas support staff wellbeing.",
-      "exampleVi": "Phòng yên tĩnh và lịch trực công bằng giúp nâng cao sức khoẻ của nhân viên."
+      "exampleVi": "Phòng yên tĩnh và lịch trực công bằng giúp nâng cao sức khoẻ của nhân viên.",
+      "definition": "the physical and mental health, happiness, and comfort of employees",
+      "definitionVi": "sức khỏe thể chất, tinh thần, niềm vui và sự thoải mái của người lao động"
     },
     {
       "term": "team collaboration",
@@ -1145,7 +1397,9 @@
       "ipaUk": "/tiːm kəˌlæbəˈreɪʃn/",
       "ipaUs": "/tiːm kəˌlæbəˈreɪʃn/",
       "example": "Shared boards improved team collaboration across time zones.",
-      "exampleVi": "Các bảng chia sẻ đã cải thiện hợp tác trong nhóm giữa các múi giờ."
+      "exampleVi": "Các bảng chia sẻ đã cải thiện hợp tác trong nhóm giữa các múi giờ.",
+      "definition": "the act of members working together effectively to achieve a common goal",
+      "definitionVi": "hành động các thành viên phối hợp hiệu quả để đạt mục tiêu chung"
     },
     {
       "term": "vocational skills",
@@ -1154,7 +1408,9 @@
       "ipaUk": "/vəʊˈkeɪʃənl skɪlz/",
       "ipaUs": "/voʊˈkeɪʃənl skɪlz/",
       "example": "Colleges retooled to teach vocational skills employers want.",
-      "exampleVi": "Các trường cao đẳng đã đổi mới để dạy những kỹ năng nghề mà nhà tuyển dụng cần."
+      "exampleVi": "Các trường cao đẳng đã đổi mới để dạy những kỹ năng nghề mà nhà tuyển dụng cần.",
+      "definition": "practical abilities needed to perform a specific trade or technical job",
+      "definitionVi": "những khả năng thực hành cần thiết để làm một nghề cụ thể hoặc việc kỹ thuật"
     },
     {
       "term": "vocational training",
@@ -1163,7 +1419,9 @@
       "ipaUk": "/vəʊˈkeɪʃənl ˈtreɪnɪŋ/",
       "ipaUs": "/voʊˈkeɪʃənl ˈtreɪnɪŋ/",
       "example": "Vocational training gave school-leavers a path into work.",
-      "exampleVi": "Đào tạo nghề đã mở ra con đường tìm việc làm cho những học sinh mới ra trường."
+      "exampleVi": "Đào tạo nghề đã mở ra con đường tìm việc làm cho những học sinh mới ra trường.",
+      "definition": "education that prepares people with practical skills for a specific career",
+      "definitionVi": "quá trình giáo dục trang bị cho con người các kỹ năng thực tế cho một nghề cụ thể"
     },
     {
       "term": "work-life balance",
@@ -1172,7 +1430,9 @@
       "ipaUk": "/wɜːk laɪf ˈbæləns/",
       "ipaUs": "/wɜːrk laɪf ˈbæləns/",
       "example": "Leaving on time became her rule for work-life balance.",
-      "exampleVi": "Về nhà đúng giờ đã trở thành nguyên tắc của cô ấy để cân bằng giữa công việc và cuộc sống."
+      "exampleVi": "Về nhà đúng giờ đã trở thành nguyên tắc của cô ấy để cân bằng giữa công việc và cuộc sống.",
+      "definition": "the state of having a healthy division between your career and personal time",
+      "definitionVi": "sự phân chia hợp lý giữa sự nghiệp và thời gian dành cho cuộc sống cá nhân"
     },
     {
       "term": "workplace diversity",
@@ -1181,7 +1441,9 @@
       "ipaUk": "/ˈwɜːkpleɪs daɪˈvɜːsəti/",
       "ipaUs": "/ˈwɜːrkpleɪs daɪˈvɜːrsəti/",
       "example": "Mentoring schemes strengthened workplace diversity.",
-      "exampleVi": "Các chương trình cố vấn đã củng cố sự đa dạng tại nơi làm việc."
+      "exampleVi": "Các chương trình cố vấn đã củng cố sự đa dạng tại nơi làm việc.",
+      "definition": "the inclusion of people of different genders, races, and backgrounds at work",
+      "definitionVi": "sự hiện diện của nhiều người thuộc các giới tính, chủng tộc và xuất thân khác nhau tại nơi làm việc"
     },
     {
       "term": "workplace wellbeing",
@@ -1190,7 +1452,9 @@
       "ipaUk": "/ˈwɜːkpleɪs ˌwelˈbiːɪŋ/",
       "ipaUs": "/ˈwɜːrkpleɪs ˌwelˈbiːɪŋ/",
       "example": "Standing desks were a small nod to workplace wellbeing.",
-      "exampleVi": "Bàn đứng là một sự quan tâm nhỏ đến sức khoẻ tại nơi làm việc."
+      "exampleVi": "Bàn đứng là một sự quan tâm nhỏ đến sức khoẻ tại nơi làm việc.",
+      "definition": "the overall health, safety, and happiness of people in their work environment",
+      "definitionVi": "sức khỏe, sự an toàn và niềm hạnh phúc nói chung của mọi người trong môi trường làm việc"
     },
     {
       "term": "youth employment",
@@ -1199,7 +1463,9 @@
       "ipaUk": "/juːθ ɪmˈplɔɪmənt/",
       "ipaUs": "/juːθ ɪmˈplɔɪmənt/",
       "example": "Apprenticeship subsidies boosted youth employment.",
-      "exampleVi": "Trợ cấp học nghề đã thúc đẩy việc làm cho thanh niên."
+      "exampleVi": "Trợ cấp học nghề đã thúc đẩy việc làm cho thanh niên.",
+      "definition": "the state of young people having paid work or jobs",
+      "definitionVi": "tình trạng thanh niên có việc làm được trả lương"
     }
   ]
 }

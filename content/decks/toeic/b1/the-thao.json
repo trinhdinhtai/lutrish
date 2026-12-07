@@ -11,7 +11,9 @@
       "ipaUk": "/ˈtʃæmpiən/",
       "ipaUs": "/ˈtʃæmpiən/",
       "example": "She became the world champion in tennis.",
-      "exampleVi": "Cô ấy trở thành nhà vô địch thế giới môn quần vợt."
+      "exampleVi": "Cô ấy trở thành nhà vô địch thế giới môn quần vợt.",
+      "definition": "a person or team that wins a competition",
+      "definitionVi": "người hoặc đội chiến thắng trong một cuộc thi"
     },
     {
       "term": "entertain",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˌentəˈteɪn/",
       "ipaUs": "/ˌentərˈteɪn/",
       "example": "The clown entertained the children with funny tricks.",
-      "exampleVi": "Chú hề đã giải trí cho bọn trẻ bằng những trò vui nhộn."
+      "exampleVi": "Chú hề đã giải trí cho bọn trẻ bằng những trò vui nhộn.",
+      "definition": "to interest and amuse people so that they enjoy themselves",
+      "definitionVi": "tạo sự thích thú và vui vẻ cho mọi người để họ thấy vui"
     },
     {
       "term": "entertainment",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˌentəˈteɪnmənt/",
       "ipaUs": "/ˌentərˈteɪnmənt/",
       "example": "Music and films are popular forms of entertainment.",
-      "exampleVi": "Âm nhạc và phim ảnh là những hình thức giải trí phổ biến."
+      "exampleVi": "Âm nhạc và phim ảnh là những hình thức giải trí phổ biến.",
+      "definition": "shows, films, games, or other activities that amuse people and help them have fun",
+      "definitionVi": "các buổi biểu diễn, phim, trò chơi hoặc hoạt động khác làm mọi người vui vẻ"
     },
     {
       "term": "kick",
@@ -38,7 +44,9 @@
       "ipaUk": "/kɪk/",
       "ipaUs": "/kɪk/",
       "example": "He kicked the ball into the goal.",
-      "exampleVi": "Anh ấy đá quả bóng vào khung thành."
+      "exampleVi": "Anh ấy đá quả bóng vào khung thành.",
+      "definition": "to hit something or someone with your foot",
+      "definitionVi": "dùng bàn chân đánh hoặc tác động vào ai đó hay vật gì đó"
     },
     {
       "term": "leisure",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈleʒə(r)/",
       "ipaUs": "/ˈliːʒər/",
       "example": "I enjoy reading in my leisure time.",
-      "exampleVi": "Tôi thích đọc sách trong thời gian rảnh."
+      "exampleVi": "Tôi thích đọc sách trong thời gian rảnh.",
+      "definition": "the time when you are not working and can relax or do things you enjoy",
+      "definitionVi": "thời gian bạn không phải làm việc và có thể thư giãn hoặc làm điều mình thích"
     },
     {
       "term": "racing",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈreɪsɪŋ/",
       "ipaUs": "/ˈreɪsɪŋ/",
       "example": "Horse racing is a popular sport in many countries.",
-      "exampleVi": "Đua ngựa là một môn thể thao phổ biến ở nhiều quốc gia."
+      "exampleVi": "Đua ngựa là một môn thể thao phổ biến ở nhiều quốc gia.",
+      "definition": "a sport or activity in which people, animals, or vehicles compete to see who is the fastest",
+      "definitionVi": "môn thể thao hoặc hoạt động thi đấu tốc độ giữa người, động vật hoặc phương tiện"
     },
     {
       "term": "relaxing",
@@ -65,7 +77,9 @@
       "ipaUk": "/rɪˈlæksɪŋ/",
       "ipaUs": "/rɪˈlæksɪŋ/",
       "example": "I find listening to music very relaxing.",
-      "exampleVi": "Tôi thấy nghe nhạc rất thư giãn."
+      "exampleVi": "Tôi thấy nghe nhạc rất thư giãn.",
+      "definition": "making you feel calm, peaceful, and free from worry",
+      "definitionVi": "khiến bạn cảm thấy êm ả, bình yên và không còn lo lắng"
     },
     {
       "term": "rugby",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈrʌɡbi/",
       "ipaUs": "/ˈrʌɡbi/",
       "example": "He plays rugby every weekend.",
-      "exampleVi": "Anh ấy chơi bóng bầu dục mỗi cuối tuần."
+      "exampleVi": "Anh ấy chơi bóng bầu dục mỗi cuối tuần.",
+      "definition": "a game played by two teams with an egg-shaped ball that players carry, pass, and kick",
+      "definitionVi": "trò chơi gồm hai đội thi đấu bằng quả bóng bầu dục mà người chơi mang, chuyền và đá"
     },
     {
       "term": "stadium",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈsteɪdiəm/",
       "ipaUs": "/ˈsteɪdiəm/",
       "example": "Thousands of fans filled the stadium for the concert.",
-      "exampleVi": "Hàng ngàn người hâm mộ đã lấp đầy sân vận động cho buổi hoà nhạc."
+      "exampleVi": "Hàng ngàn người hâm mộ đã lấp đầy sân vận động cho buổi hoà nhạc.",
+      "definition": "a large open building with seats around an open area, used for sports and other events",
+      "definitionVi": "công trình lớn ngoài trời có khán đài quanh một sân rộng, dùng cho thể thao và sự kiện"
     }
   ]
 }

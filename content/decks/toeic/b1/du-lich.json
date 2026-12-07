@@ -11,7 +11,9 @@
       "ipaUk": "/əˌkɒməˈdeɪʃn/",
       "ipaUs": "/əˌkɑːməˈdeɪʃn/",
       "example": "We need to find accommodation for our trip.",
-      "exampleVi": "Chúng tôi cần tìm chỗ ở cho chuyến đi."
+      "exampleVi": "Chúng tôi cần tìm chỗ ở cho chuyến đi.",
+      "definition": "a place to live, stay, or sleep, such as a hotel or flat",
+      "definitionVi": "nơi để sống, ở lại hoặc ngủ, chẳng hạn như khách sạn hoặc căn hộ"
     },
     {
       "term": "arrival",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈraɪvl/",
       "ipaUs": "/əˈraɪvl/",
       "example": "We waited for the arrival of the train.",
-      "exampleVi": "Chúng tôi chờ sự đến của tàu."
+      "exampleVi": "Chúng tôi chờ sự đến của tàu.",
+      "definition": "the act of reaching a destination or coming to a place",
+      "definitionVi": "hành động đến được một điểm đến hoặc đến một nơi nào đó"
     },
     {
       "term": "attraction",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈtrækʃn/",
       "ipaUs": "/əˈtrækʃn/",
       "example": "The Eiffel Tower is a famous tourist attraction.",
-      "exampleVi": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng."
+      "exampleVi": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng.",
+      "definition": "an interesting place that many people visit for pleasure",
+      "definitionVi": "một địa điểm thú vị mà nhiều người đến thăm để giải trí"
     },
     {
       "term": "border",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈbɔːdə(r)/",
       "ipaUs": "/ˈbɔːrdər/",
       "example": "They crossed the border into France.",
-      "exampleVi": "Họ đã vượt biên giới vào Pháp."
+      "exampleVi": "Họ đã vượt biên giới vào Pháp.",
+      "definition": "the line that divides two countries or areas",
+      "definitionVi": "đường ranh giới phân chia hai quốc gia hoặc hai khu vực"
     },
     {
       "term": "captain",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkæptɪn/",
       "ipaUs": "/ˈkæptɪn/",
       "example": "The captain welcomed everyone on board.",
-      "exampleVi": "Thuyền trưởng chào đón mọi người lên tàu."
+      "exampleVi": "Thuyền trưởng chào đón mọi người lên tàu.",
+      "definition": "the person in charge of a ship or an aircraft",
+      "definitionVi": "người chỉ huy hoặc điều khiển một con tàu hoặc máy bay"
     },
     {
       "term": "departure",
@@ -56,7 +66,9 @@
       "ipaUk": "/dɪˈpɑːtʃə(r)/",
       "ipaUs": "/dɪˈpɑːrtʃər/",
       "example": "The departure of the flight was delayed by two hours.",
-      "exampleVi": "Sự khởi hành của chuyến bay bị hoãn hai giờ."
+      "exampleVi": "Sự khởi hành của chuyến bay bị hoãn hai giờ.",
+      "definition": "the act of leaving a place, especially at the start of a journey",
+      "definitionVi": "hành động rời khỏi một nơi, đặc biệt là khi bắt đầu một chuyến đi"
     },
     {
       "term": "destination",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˌdestɪˈneɪʃn/",
       "ipaUs": "/ˌdestɪˈneɪʃn/",
       "example": "Our destination is Paris.",
-      "exampleVi": "Điểm đến của chúng tôi là Paris."
+      "exampleVi": "Điểm đến của chúng tôi là Paris.",
+      "definition": "the place where someone or something is going",
+      "definitionVi": "nơi mà một ai đó hoặc một thứ gì đó đang đi tới"
     },
     {
       "term": "expedition",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˌekspəˈdɪʃn/",
       "ipaUs": "/ˌekspəˈdɪʃn/",
       "example": "The expedition set out to explore the unknown territory.",
-      "exampleVi": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết."
+      "exampleVi": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết.",
+      "definition": "an organised journey by a group of people for a special purpose, such as discovery",
+      "definitionVi": "chuyến đi có tổ chức của một nhóm người cho một mục đích đặc biệt, như khám phá"
     },
     {
       "term": "explore",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɪkˈsplɔː(r)/",
       "ipaUs": "/ɪkˈsplɔːr/",
       "example": "We explored the forest and found a hidden waterfall.",
-      "exampleVi": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn."
+      "exampleVi": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn.",
+      "definition": "to travel around an unfamiliar area to learn about it",
+      "definitionVi": "đi vòng quanh một khu vực xa lạ để tìm hiểu về nó"
     },
     {
       "term": "helicopter",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈhelɪkɒptə(r)/",
       "ipaUs": "/ˈhelɪkɑːptər/",
       "example": "A helicopter landed on the roof.",
-      "exampleVi": "Một chiếc trực thăng đã hạ cánh trên mái nhà."
+      "exampleVi": "Một chiếc trực thăng đã hạ cánh trên mái nhà.",
+      "definition": "an aircraft with large metal blades on top that spin fast to fly",
+      "definitionVi": "máy bay có các cánh quạt kim loại lớn phía trên quay nhanh để bay"
     },
     {
       "term": "hire",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈhaɪə(r)/",
       "ipaUs": "/ˈhaɪər/",
       "example": "We hired a car for the trip.",
-      "exampleVi": "Chúng tôi đã thuê một chiếc xe cho chuyến đi."
+      "exampleVi": "Chúng tôi đã thuê một chiếc xe cho chuyến đi.",
+      "definition": "to pay money to borrow and use something for a short time",
+      "definitionVi": "trả tiền để mượn và sử dụng thứ gì đó trong một khoảng thời gian ngắn"
     },
     {
       "term": "port",
@@ -110,7 +132,9 @@
       "ipaUk": "/pɔːt/",
       "ipaUs": "/pɔːrt/",
       "example": "The ship arrived at the port early in the morning.",
-      "exampleVi": "Con tàu cập cảng vào sáng sớm."
+      "exampleVi": "Con tàu cập cảng vào sáng sớm.",
+      "definition": "a town or place by the water where ships load, unload, and rest",
+      "definitionVi": "thị trấn hoặc địa điểm cạnh mặt nước nơi tàu bốc dỡ hàng và neo đậu"
     },
     {
       "term": "reservation",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌrezəˈveɪʃn/",
       "ipaUs": "/ˌrezərˈveɪʃn/",
       "example": "I made a reservation at the restaurant.",
-      "exampleVi": "Tôi đã đặt bàn trước ở nhà hàng."
+      "exampleVi": "Tôi đã đặt bàn trước ở nhà hàng.",
+      "definition": "an arrangement to keep a seat, room, or table for someone at a later time",
+      "definitionVi": "sự sắp xếp để giữ chỗ ngồi, phòng hoặc bàn cho ai đó vào thời gian sau"
     },
     {
       "term": "sailor",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈseɪlə(r)/",
       "ipaUs": "/ˈseɪlər/",
       "example": "My uncle is a sailor and he travels all over the world.",
-      "exampleVi": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới."
+      "exampleVi": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới.",
+      "definition": "a person who works on a ship or boat as part of the crew",
+      "definitionVi": "người làm việc trên tàu thuỷ hoặc thuyền như một thành viên của đoàn thuỷ thủ"
     },
     {
       "term": "tent",
@@ -137,7 +165,9 @@
       "ipaUk": "/tent/",
       "ipaUs": "/tent/",
       "example": "We slept in a tent during our camping trip.",
-      "exampleVi": "Chúng tôi ngủ trong lều trong chuyến cắm trại."
+      "exampleVi": "Chúng tôi ngủ trong lều trong chuyến cắm trại.",
+      "definition": "a shelter made of cloth held up by poles and ropes, used for camping",
+      "definitionVi": "nơi trú ẩn bằng vải được chống bằng cọc và dây thừng, dùng khi cắm trại"
     },
     {
       "term": "tyre",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈtaɪə(r)/",
       "ipaUs": "/ˈtaɪər/",
       "example": "The car needs new tyres.",
-      "exampleVi": "Chiếc xe cần lốp mới."
+      "exampleVi": "Chiếc xe cần lốp mới.",
+      "definition": "a thick rubber ring around a wheel filled with air",
+      "definitionVi": "vòng cao su dày quanh bánh xe chứa đầy không khí"
     }
   ]
 }

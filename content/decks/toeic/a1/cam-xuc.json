@@ -11,7 +11,9 @@
       "ipaUk": "/ˈpɒzətɪv/",
       "ipaUs": "/ˈpɑːzətɪv/",
       "example": "Living abroad was a very positive experience for me.",
-      "exampleVi": "Sống ở nước ngoài là một trải nghiệm rất tích cực đối với tôi."
+      "exampleVi": "Sống ở nước ngoài là một trải nghiệm rất tích cực đối với tôi.",
+      "definition": "having a good, helpful, or pleasing effect",
+      "definitionVi": "mang lại ảnh hưởng tốt, hữu ích hoặc dễ chịu"
     },
     {
       "term": "afraid",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈfreɪd/",
       "ipaUs": "/əˈfreɪd/",
       "example": "She is afraid of spiders.",
-      "exampleVi": "Cô ấy sợ nhện."
+      "exampleVi": "Cô ấy sợ nhện.",
+      "definition": "feeling fear or worry because of someone or something",
+      "definitionVi": "cảm thấy sợ hãi hoặc lo lắng vì ai đó hoặc điều gì đó"
     },
     {
       "term": "amazing",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈmeɪzɪŋ/",
       "ipaUs": "/əˈmeɪzɪŋ/",
       "example": "That's an amazing story!",
-      "exampleVi": "Đó là một câu chuyện đáng kinh ngạc!"
+      "exampleVi": "Đó là một câu chuyện đáng kinh ngạc!",
+      "definition": "very surprising, especially in a way that you like or admire",
+      "definitionVi": "rất bất ngờ, đặc biệt theo hướng làm bạn yêu thích hoặc thán phục"
     },
     {
       "term": "angry",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈæŋɡri/",
       "ipaUs": "/ˈæŋɡri/",
       "example": "She was angry because he was late.",
-      "exampleVi": "Cô ấy tức giận vì anh ấy đến muộn."
+      "exampleVi": "Cô ấy tức giận vì anh ấy đến muộn.",
+      "definition": "having strong feelings of displeasure and wanting to shout or hurt someone",
+      "definitionVi": "có cảm xúc khó chịu mạnh mẽ và muốn la hét hoặc làm tổn thương ai đó"
     },
     {
       "term": "believe",
@@ -47,7 +55,9 @@
       "ipaUk": "/bɪˈliːv/",
       "ipaUs": "/bɪˈliːv/",
       "example": "I believe you are right.",
-      "exampleVi": "Tôi tin bạn đúng."
+      "exampleVi": "Tôi tin bạn đúng.",
+      "definition": "to think that something is true, correct, or real",
+      "definitionVi": "nghĩ rằng điều gì đó là đúng, chính xác hoặc có thật"
     },
     {
       "term": "bored",
@@ -56,7 +66,9 @@
       "ipaUk": "/bɔːd/",
       "ipaUs": "/bɔːrd/",
       "example": "I am bored with this film.",
-      "exampleVi": "Tôi chán bộ phim này."
+      "exampleVi": "Tôi chán bộ phim này.",
+      "definition": "feeling tired and unhappy because something is not interesting or you have nothing to do",
+      "definitionVi": "cảm thấy mệt mỏi và không vui vì điều gì đó tẻ nhạt hoặc không có gì để làm"
     },
     {
       "term": "boring",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈbɔːrɪŋ/",
       "ipaUs": "/ˈbɔːrɪŋ/",
       "example": "The film was boring.",
-      "exampleVi": "Bộ phim thật tẻ nhạt."
+      "exampleVi": "Bộ phim thật tẻ nhạt.",
+      "definition": "describes something that is not interesting or exciting at all",
+      "definitionVi": "miêu tả thứ gì đó không hề thú vị hay hấp dẫn chút nào"
     },
     {
       "term": "enjoy",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɪnˈdʒɔɪ/",
       "ipaUs": "/ɪnˈdʒɔɪ/",
       "example": "I enjoy reading books in my free time.",
-      "exampleVi": "Tôi thích đọc sách vào thời gian rảnh."
+      "exampleVi": "Tôi thích đọc sách vào thời gian rảnh.",
+      "definition": "to get pleasure or satisfaction from doing something",
+      "definitionVi": "nhận được niềm vui hoặc sự hài lòng từ việc làm gì đó"
     },
     {
       "term": "excited",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɪkˈsaɪtɪd/",
       "ipaUs": "/ɪkˈsaɪtɪd/",
       "example": "The children are excited about the trip.",
-      "exampleVi": "Bọn trẻ rất hào hứng về chuyến đi."
+      "exampleVi": "Bọn trẻ rất hào hứng về chuyến đi.",
+      "definition": "feeling very happy and eager about something that is happening or will happen",
+      "definitionVi": "cảm thấy rất vui vẻ và háo hức về điều đang hoặc sắp diễn ra"
     },
     {
       "term": "exciting",
@@ -92,7 +110,9 @@
       "ipaUk": "/ɪkˈsaɪtɪŋ/",
       "ipaUs": "/ɪkˈsaɪtɪŋ/",
       "example": "That was an exciting film!",
-      "exampleVi": "Đó là một bộ phim thú vị!"
+      "exampleVi": "Đó là một bộ phim thú vị!",
+      "definition": "causing you to feel very happy, eager, and full of energy",
+      "definitionVi": "khiến bạn cảm thấy rất vui vẻ, háo hức và tràn đầy năng lượng"
     },
     {
       "term": "fantastic",
@@ -101,7 +121,9 @@
       "ipaUk": "/fænˈtæstɪk/",
       "ipaUs": "/fænˈtæstɪk/",
       "example": "We had a fantastic holiday.",
-      "exampleVi": "Chúng tôi đã có một kỳ nghỉ tuyệt vời."
+      "exampleVi": "Chúng tôi đã có một kỳ nghỉ tuyệt vời.",
+      "definition": "extremely good, pleasing, or attractive",
+      "definitionVi": "cực kỳ tốt, dễ chịu hoặc hấp dẫn"
     },
     {
       "term": "favourite",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈfeɪvərɪt/",
       "ipaUs": "/ˈfeɪvərɪt/",
       "example": "Pizza is my favourite food.",
-      "exampleVi": "Pizza là món ăn yêu thích nhất của tôi."
+      "exampleVi": "Pizza là món ăn yêu thích nhất của tôi.",
+      "definition": "best loved or liked more than all other people or things of the same kind",
+      "definitionVi": "được yêu thích nhất hoặc thích hơn mọi người hay vật cùng loại khác"
     },
     {
       "term": "feel",
@@ -119,7 +143,9 @@
       "ipaUk": "/fiːl/",
       "ipaUs": "/fiːl/",
       "example": "I feel happy today.",
-      "exampleVi": "Hôm nay tôi cảm thấy vui."
+      "exampleVi": "Hôm nay tôi cảm thấy vui.",
+      "definition": "to experience an emotion, a mood, or a physical state",
+      "definitionVi": "trải qua một cảm xúc, tâm trạng hoặc trạng thái thể chất"
     },
     {
       "term": "feeling",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈfiːlɪŋ/",
       "ipaUs": "/ˈfiːlɪŋ/",
       "example": "I had a feeling of excitement before the concert.",
-      "exampleVi": "Tôi có cảm giác háo hức trước buổi hoà nhạc."
+      "exampleVi": "Tôi có cảm giác háo hức trước buổi hoà nhạc.",
+      "definition": "an emotion that you have, such as love, anger, or sadness",
+      "definitionVi": "một cảm xúc mà bạn có, chẳng hạn như tình yêu, sự tức giận hoặc nỗi buồn"
     },
     {
       "term": "friendly",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈfrendli/",
       "ipaUs": "/ˈfrendli/",
       "example": "The staff at the hotel are very friendly.",
-      "exampleVi": "Nhân viên khách sạn rất thân thiện."
+      "exampleVi": "Nhân viên khách sạn rất thân thiện.",
+      "definition": "kind, pleasant, and easy to talk to",
+      "definitionVi": "tốt bụng, dễ chịu và dễ nói chuyện"
     },
     {
       "term": "funny",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈfʌni/",
       "ipaUs": "/ˈfʌni/",
       "example": "The clown was very funny.",
-      "exampleVi": "Chú hề rất buồn cười."
+      "exampleVi": "Chú hề rất buồn cười.",
+      "definition": "making you laugh or smile",
+      "definitionVi": "khiến bạn cười hoặc mỉm cười"
     },
     {
       "term": "happy",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈhæpi/",
       "ipaUs": "/ˈhæpi/",
       "example": "She is happy with her new job.",
-      "exampleVi": "Cô ấy vui vẻ với công việc mới."
+      "exampleVi": "Cô ấy vui vẻ với công việc mới.",
+      "definition": "feeling, showing, or causing pleasure and satisfaction",
+      "definitionVi": "cảm thấy, thể hiện hoặc mang lại niềm vui và sự hài lòng"
     },
     {
       "term": "hate",
@@ -164,7 +198,9 @@
       "ipaUk": "/heɪt/",
       "ipaUs": "/heɪt/",
       "example": "I hate getting up early.",
-      "exampleVi": "Tôi ghét dậy sớm."
+      "exampleVi": "Tôi ghét dậy sớm.",
+      "definition": "to dislike someone or something very much",
+      "definitionVi": "rất không thích ai đó hoặc điều gì đó"
     },
     {
       "term": "hope",
@@ -173,7 +209,9 @@
       "ipaUk": "/həʊp/",
       "ipaUs": "/hoʊp/",
       "example": "I hope you feel better soon.",
-      "exampleVi": "Tôi hy vọng bạn sớm cảm thấy khoẻ hơn."
+      "exampleVi": "Tôi hy vọng bạn sớm cảm thấy khoẻ hơn.",
+      "definition": "to want something to happen or be true and think that it might",
+      "definitionVi": "muốn điều gì đó xảy ra hoặc là thật và nghĩ rằng nó có thể xảy ra"
     },
     {
       "term": "imagine",
@@ -182,7 +220,9 @@
       "ipaUk": "/ɪˈmædʒɪn/",
       "ipaUs": "/ɪˈmædʒɪn/",
       "example": "Imagine a world without war.",
-      "exampleVi": "Hãy tưởng tượng một thế giới không có chiến tranh."
+      "exampleVi": "Hãy tưởng tượng một thế giới không có chiến tranh.",
+      "definition": "to form a picture or an idea of someone or something in your mind",
+      "definitionVi": "hình thành một hình ảnh hoặc ý tưởng về ai đó hay điều gì đó trong tâm trí"
     },
     {
       "term": "interest",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈɪntrəst/",
       "ipaUs": "/ˈɪntrəst/",
       "example": "She has a keen interest in art.",
-      "exampleVi": "Cô ấy có sự quan tâm sâu sắc đến nghệ thuật."
+      "exampleVi": "Cô ấy có sự quan tâm sâu sắc đến nghệ thuật.",
+      "definition": "the feeling of wanting to give your attention to something or learn more about it",
+      "definitionVi": "cảm giác muốn chú ý đến điều gì đó hoặc tìm hiểu thêm về nó"
     },
     {
       "term": "interested",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈɪntrəstɪd/",
       "ipaUs": "/ˈɪntrəstɪd/",
       "example": "She is interested in learning English.",
-      "exampleVi": "Cô ấy quan tâm đến việc học tiếng Anh."
+      "exampleVi": "Cô ấy quan tâm đến việc học tiếng Anh.",
+      "definition": "giving your attention to something because you want to know more about it",
+      "definitionVi": "dành sự chú ý cho điều gì đó vì bạn muốn biết thêm về nó"
     },
     {
       "term": "interesting",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈɪntrəstɪŋ/",
       "ipaUs": "/ˈɪntrəstɪŋ/",
       "example": "This book is very interesting.",
-      "exampleVi": "Cuốn sách này rất thú vị."
+      "exampleVi": "Cuốn sách này rất thú vị.",
+      "definition": "attracting your attention because it is special, exciting, or unusual",
+      "definitionVi": "thu hút sự chú ý của bạn vì nó đặc biệt, thú vị hoặc khác lạ"
     },
     {
       "term": "laugh",
@@ -218,7 +264,9 @@
       "ipaUk": "/lɑːf/",
       "ipaUs": "/læf/",
       "example": "The children laughed at the clown.",
-      "exampleVi": "Bọn trẻ cười chú hề."
+      "exampleVi": "Bọn trẻ cười chú hề.",
+      "definition": "to make sounds with your voice and move your face because you think something is funny",
+      "definitionVi": "phát ra âm thanh bằng giọng nói và cử động khuôn mặt vì thấy điều gì đó buồn cười"
     },
     {
       "term": "like",
@@ -227,7 +275,9 @@
       "ipaUk": "/laɪk/",
       "ipaUs": "/laɪk/",
       "example": "I like ice cream.",
-      "exampleVi": "Tôi thích kem."
+      "exampleVi": "Tôi thích kem.",
+      "definition": "to enjoy something or find a person or thing pleasant",
+      "definitionVi": "thích thú điều gì đó hoặc thấy một người hay một vật dễ chịu"
     },
     {
       "term": "love",
@@ -236,7 +286,9 @@
       "ipaUk": "/lʌv/",
       "ipaUs": "/lʌv/",
       "example": "Her love for her children is very strong.",
-      "exampleVi": "Tình yêu cô ấy dành cho các con rất lớn."
+      "exampleVi": "Tình yêu cô ấy dành cho các con rất lớn.",
+      "definition": "a very strong feeling of deep affection and care for someone",
+      "definitionVi": "cảm xúc rất mạnh mẽ về tình cảm sâu sắc và sự quan tâm dành cho ai đó"
     },
     {
       "term": "negative",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈneɡətɪv/",
       "ipaUs": "/ˈneɡətɪv/",
       "example": "Stress can have a negative effect on your health.",
-      "exampleVi": "Căng thẳng có thể gây ảnh hưởng tiêu cực đến sức khoẻ của bạn."
+      "exampleVi": "Căng thẳng có thể gây ảnh hưởng tiêu cực đến sức khoẻ của bạn.",
+      "definition": "causing harm, damage, or unwanted results rather than good ones",
+      "definitionVi": "gây ra tác hại, thiệt hại hoặc kết quả không mong muốn thay vì những điều tốt đẹp"
     },
     {
       "term": "nice",
@@ -254,7 +308,9 @@
       "ipaUk": "/naɪs/",
       "ipaUs": "/naɪs/",
       "example": "She is a nice person.",
-      "exampleVi": "Cô ấy là một người tốt."
+      "exampleVi": "Cô ấy là một người tốt.",
+      "definition": "pleasant, kind, or friendly towards other people",
+      "definitionVi": "dễ chịu, tốt bụng hoặc thân thiện với người khác"
     },
     {
       "term": "opinion",
@@ -263,7 +319,9 @@
       "ipaUk": "/əˈpɪnjən/",
       "ipaUs": "/əˈpɪnjən/",
       "example": "In my opinion, this is a good idea.",
-      "exampleVi": "Theo ý kiến của tôi, đây là một ý tưởng tốt."
+      "exampleVi": "Theo ý kiến của tôi, đây là một ý tưởng tốt.",
+      "definition": "what you think or believe about someone or something",
+      "definitionVi": "điều bạn nghĩ hoặc tin về ai đó hoặc một cái gì đó"
     },
     {
       "term": "prefer",
@@ -272,7 +330,9 @@
       "ipaUk": "/prɪˈfɜː(r)/",
       "ipaUs": "/prɪˈfɜːr/",
       "example": "I prefer tea to coffee.",
-      "exampleVi": "Tôi thích trà hơn cà phê."
+      "exampleVi": "Tôi thích trà hơn cà phê.",
+      "definition": "to like one person or thing more than another",
+      "definitionVi": "thích một người hoặc một vật hơn người hay vật khác"
     },
     {
       "term": "sad",
@@ -281,7 +341,9 @@
       "ipaUk": "/sæd/",
       "ipaUs": "/sæd/",
       "example": "She felt sad when her friend moved away.",
-      "exampleVi": "Cô ấy cảm thấy buồn khi bạn cô chuyển đi."
+      "exampleVi": "Cô ấy cảm thấy buồn khi bạn cô chuyển đi.",
+      "definition": "feeling unhappy or sorrowful",
+      "definitionVi": "cảm thấy không vui hoặc đau buồn"
     },
     {
       "term": "sorry",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈsɒri/",
       "ipaUs": "/ˈsɑːri/",
       "example": "I am sorry for being late.",
-      "exampleVi": "Tôi xin lỗi vì đến muộn."
+      "exampleVi": "Tôi xin lỗi vì đến muộn.",
+      "definition": "feeling regret or sadness because of something wrong that you did",
+      "definitionVi": "cảm thấy hối hận hoặc buồn bã vì điều gì đó sai trái mà bạn đã làm"
     },
     {
       "term": "terrible",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈterəbl/",
       "ipaUs": "/ˈterəbl/",
       "example": "The weather was terrible yesterday.",
-      "exampleVi": "Thời tiết hôm qua thật khủng khiếp."
+      "exampleVi": "Thời tiết hôm qua thật khủng khiếp.",
+      "definition": "very unpleasant, serious, or of bad quality",
+      "definitionVi": "rất khó chịu, tồi tệ hoặc có chất lượng kém"
     },
     {
       "term": "want",
@@ -308,7 +374,9 @@
       "ipaUk": "/wɒnt/",
       "ipaUs": "/wɑːnt/",
       "example": "I want a glass of water, please.",
-      "exampleVi": "Tôi muốn một cốc nước, làm ơn."
+      "exampleVi": "Tôi muốn một cốc nước, làm ơn.",
+      "definition": "to feel a need or wish for something to happen or to have something",
+      "definitionVi": "cảm thấy có nhu cầu hoặc mong muốn điều gì đó xảy ra hoặc có được thứ gì đó"
     },
     {
       "term": "wonderful",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈwʌndəfl/",
       "ipaUs": "/ˈwʌndərfl/",
       "example": "We had a wonderful time at the beach.",
-      "exampleVi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở bãi biển."
+      "exampleVi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở bãi biển.",
+      "definition": "extremely good, enjoyable, or impressive",
+      "definitionVi": "cực kỳ tốt, thú vị hoặc ấn tượng"
     }
   ]
 }

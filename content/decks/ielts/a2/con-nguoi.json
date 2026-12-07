@@ -11,7 +11,9 @@
       "ipaUk": "/ˌɪndɪˈvɪdʒuəl/",
       "ipaUs": "/ˌɪndɪˈvɪdʒuəl/",
       "example": "Each individual has their own opinion.",
-      "exampleVi": "Mỗi cá nhân có ý kiến riêng của họ."
+      "exampleVi": "Mỗi cá nhân có ý kiến riêng của họ.",
+      "definition": "a single person considered separately from a whole group",
+      "definitionVi": "một người riêng lẻ được xét tách biệt khỏi cả nhóm"
     },
     {
       "term": "appearance",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈpɪərəns/",
       "ipaUs": "/əˈpɪrəns/",
       "example": "His sudden appearance surprised everyone.",
-      "exampleVi": "Sự xuất hiện đột ngột của anh ấy khiến mọi người ngạc nhiên."
+      "exampleVi": "Sự xuất hiện đột ngột của anh ấy khiến mọi người ngạc nhiên.",
+      "definition": "the act of arriving or becoming visible somewhere",
+      "definitionVi": "hành động đến hoặc bắt đầu xuất hiện ở đâu đó"
     },
     {
       "term": "background",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈbækɡraʊnd/",
       "ipaUs": "/ˈbækɡraʊnd/",
       "example": "She comes from a poor background.",
-      "exampleVi": "Cô ấy xuất thân từ một gia đình nghèo."
+      "exampleVi": "Cô ấy xuất thân từ một gia đình nghèo.",
+      "definition": "a person's family, social class, and life experience",
+      "definitionVi": "gia cảnh, tầng lớp xã hội và trải nghiệm sống của một người"
     },
     {
       "term": "birth",
@@ -38,7 +44,9 @@
       "ipaUk": "/bɜːθ/",
       "ipaUs": "/bɜːrθ/",
       "example": "The birth of the baby made everyone happy.",
-      "exampleVi": "Sự ra đời của em bé khiến mọi người vui mừng."
+      "exampleVi": "Sự ra đời của em bé khiến mọi người vui mừng.",
+      "definition": "the time when a baby comes out of its mother's body",
+      "definitionVi": "thời điểm em bé chào đời từ bụng mẹ"
     },
     {
       "term": "curly",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkɜːli/",
       "ipaUs": "/ˈkɜːrli/",
       "example": "She has long curly hair.",
-      "exampleVi": "Cô ấy có mái tóc dài xoăn."
+      "exampleVi": "Cô ấy có mái tóc dài xoăn.",
+      "definition": "having a lot of bends, curves, or circles rather than being straight",
+      "definitionVi": "có nhiều nếp uốn, đường lượn sóng hoặc vòng tròn thay vì thẳng"
     },
     {
       "term": "female",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈfiːmeɪl/",
       "ipaUs": "/ˈfiːmeɪl/",
       "example": "She is a female doctor.",
-      "exampleVi": "Cô ấy là một bác sĩ nữ."
+      "exampleVi": "Cô ấy là một bác sĩ nữ.",
+      "definition": "belonging to the sex that can give birth to babies or produce eggs",
+      "definitionVi": "thuộc về giới tính có thể sinh con hoặc đẻ trứng"
     },
     {
       "term": "guest",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɡest/",
       "ipaUs": "/ɡest/",
       "example": "We have a guest staying with us this weekend.",
-      "exampleVi": "Chúng tôi có một vị khách ở lại vào cuối tuần này."
+      "exampleVi": "Chúng tôi có một vị khách ở lại vào cuối tuần này.",
+      "definition": "a person who is invited to visit someone's home or an event",
+      "definitionVi": "người được mời đến thăm nhà của ai đó hoặc tham dự sự kiện"
     },
     {
       "term": "guy",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɡaɪ/",
       "ipaUs": "/ɡaɪ/",
       "example": "That guy over there is my brother.",
-      "exampleVi": "Anh chàng đằng kia là anh trai tôi."
+      "exampleVi": "Anh chàng đằng kia là anh trai tôi.",
+      "definition": "an informal word for a man",
+      "definitionVi": "từ thân mật dùng để chỉ một người đàn ông"
     },
     {
       "term": "human",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈhjuːmən/",
       "ipaUs": "/ˈhjuːmən/",
       "example": "The human body is complex.",
-      "exampleVi": "Cơ thể con người rất phức tạp."
+      "exampleVi": "Cơ thể con người rất phức tạp.",
+      "definition": "relating to or connected with people rather than animals or machines",
+      "definitionVi": "liên quan đến con người thay vì động vật hoặc máy móc"
     },
     {
       "term": "kid",
@@ -92,7 +110,9 @@
       "ipaUk": "/kɪd/",
       "ipaUs": "/kɪd/",
       "example": "The kids are playing in the park.",
-      "exampleVi": "Những đứa trẻ đang chơi trong công viên."
+      "exampleVi": "Những đứa trẻ đang chơi trong công viên.",
+      "definition": "an informal word for a child",
+      "definitionVi": "từ thân mật dùng để chỉ một đứa trẻ"
     },
     {
       "term": "lady",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈleɪdi/",
       "ipaUs": "/ˈleɪdi/",
       "example": "The lady greeted us warmly.",
-      "exampleVi": "Người phụ nữ chào đón chúng tôi nồng nhiệt."
+      "exampleVi": "Người phụ nữ chào đón chúng tôi nồng nhiệt.",
+      "definition": "a polite way of referring to or speaking to a woman",
+      "definitionVi": "cách gọi hoặc xưng hô lịch sự đối với một người phụ nữ"
     },
     {
       "term": "lifestyle",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈlaɪfstaɪl/",
       "ipaUs": "/ˈlaɪfstaɪl/",
       "example": "She has a healthy lifestyle.",
-      "exampleVi": "Cô ấy có lối sống lành mạnh."
+      "exampleVi": "Cô ấy có lối sống lành mạnh.",
+      "definition": "the way in which a person or a group of people lives",
+      "definitionVi": "cách thức sinh sống của một người hoặc một nhóm người"
     },
     {
       "term": "male",
@@ -119,7 +143,9 @@
       "ipaUk": "/meɪl/",
       "ipaUs": "/meɪl/",
       "example": "He is a male student.",
-      "exampleVi": "Anh ấy là một học sinh nam."
+      "exampleVi": "Anh ấy là một học sinh nam.",
+      "definition": "belonging to the sex that does not give birth to babies",
+      "definitionVi": "thuộc về giới tính không sinh con"
     },
     {
       "term": "relationship",
@@ -128,7 +154,9 @@
       "ipaUk": "/rɪˈleɪʃnʃɪp/",
       "ipaUs": "/rɪˈleɪʃnʃɪp/",
       "example": "She has a good relationship with her parents.",
-      "exampleVi": "Cô ấy có một mối quan hệ tốt với bố mẹ."
+      "exampleVi": "Cô ấy có một mối quan hệ tốt với bố mẹ.",
+      "definition": "the way in which two or more people feel and behave towards each other",
+      "definitionVi": "cách mà hai hay nhiều người cảm nhận và đối xử với nhau"
     },
     {
       "term": "sir",
@@ -137,7 +165,9 @@
       "ipaUk": "/sɜː(r)/",
       "ipaUs": "/sɜːr/",
       "example": "Excuse me, sir, can I help you?",
-      "exampleVi": "Xin lỗi, thưa ngài, tôi có thể giúp gì cho ngài?"
+      "exampleVi": "Xin lỗi, thưa ngài, tôi có thể giúp gì cho ngài?",
+      "definition": "a polite word used to speak to a man whose name you do not know",
+      "definitionVi": "từ lịch sự dùng để xưng hô với người đàn ông mà bạn không biết tên"
     },
     {
       "term": "teenage",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈtiːneɪdʒ/",
       "ipaUs": "/ˈtiːneɪdʒ/",
       "example": "She has a teenage daughter.",
-      "exampleVi": "Cô ấy có một cô con gái tuổi thiếu niên."
+      "exampleVi": "Cô ấy có một cô con gái tuổi thiếu niên.",
+      "definition": "aged between 13 and 19 years old",
+      "definitionVi": "trong độ tuổi từ 13 đến 19"
     }
   ]
 }

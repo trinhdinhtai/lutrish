@@ -11,7 +11,9 @@
       "ipaUk": "/dəˈmestɪk/",
       "ipaUs": "/dəˈmestɪk/",
       "example": "She enjoys domestic activities like cooking and gardening.",
-      "exampleVi": "Cô ấy thích các hoạt động gia đình như nấu ăn và làm vườn."
+      "exampleVi": "Cô ấy thích các hoạt động gia đình như nấu ăn và làm vườn.",
+      "definition": "connected with the home, house, or family life",
+      "definitionVi": "liên quan đến ngôi nhà hoặc đời sống gia đình"
     },
     {
       "term": "accommodate",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈkɒmədeɪt/",
       "ipaUs": "/əˈkɑːmədeɪt/",
       "example": "The hotel can accommodate up to 200 guests.",
-      "exampleVi": "Khách sạn có thể cung cấp chỗ ở cho tối đa 200 khách."
+      "exampleVi": "Khách sạn có thể cung cấp chỗ ở cho tối đa 200 khách.",
+      "definition": "to provide someone with a place to live or stay",
+      "definitionVi": "cung cấp cho ai đó một nơi để sống hoặc ở lại"
     },
     {
       "term": "panel",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈpænl/",
       "ipaUs": "/ˈpænl/",
       "example": "The wall is made of wooden panels.",
-      "exampleVi": "Bức tường được làm bằng các tấm gỗ."
+      "exampleVi": "Bức tường được làm bằng các tấm gỗ.",
+      "definition": "a flat, usually rectangular piece of wood, metal, or glass forming part of a surface",
+      "definitionVi": "một tấm phẳng, thường hình chữ nhật bằng gỗ, kim loại hoặc kính tạo thành một phần của bề mặt"
     },
     {
       "term": "adopt",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈdɒpt/",
       "ipaUs": "/əˈdɑːpt/",
       "example": "They decided to adopt a child from the orphanage.",
-      "exampleVi": "Họ quyết định nhận nuôi một đứa trẻ từ trại trẻ mồ côi."
+      "exampleVi": "Họ quyết định nhận nuôi một đứa trẻ từ trại trẻ mồ côi.",
+      "definition": "to legally take another person's child into your family and raise them as your own",
+      "definitionVi": "nhận con của người khác vào gia đình mình một cách hợp pháp và nuôi nấng như con ruột"
     },
     {
       "term": "badge",
@@ -47,7 +55,9 @@
       "ipaUk": "/bædʒ/",
       "ipaUs": "/bædʒ/",
       "example": "He wore a badge with his name on it.",
-      "exampleVi": "Anh ấy đeo một huy hiệu có tên mình trên đó."
+      "exampleVi": "Anh ấy đeo một huy hiệu có tên mình trên đó.",
+      "definition": "a small piece of metal, plastic, or cloth with words or a picture on it, worn to show identity",
+      "definitionVi": "miếng kim loại, nhựa hoặc vải nhỏ có chữ hay hình ảnh, đeo trên người để nhận diện"
     },
     {
       "term": "basement",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈbeɪsmənt/",
       "ipaUs": "/ˈbeɪsmənt/",
       "example": "They store old furniture in the basement.",
-      "exampleVi": "Họ cất đồ đạc cũ ở tầng hầm."
+      "exampleVi": "Họ cất đồ đạc cũ ở tầng hầm.",
+      "definition": "a room or floor of a building that is completely or partly below the ground level",
+      "definitionVi": "một phòng hoặc tầng của tòa nhà nằm hoàn toàn hoặc một phần dưới mặt đất"
     },
     {
       "term": "basket",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈbɑːskɪt/",
       "ipaUs": "/ˈbæskɪt/",
       "example": "She put the apples in a basket.",
-      "exampleVi": "Cô ấy để những quả táo vào một cái rổ."
+      "exampleVi": "Cô ấy để những quả táo vào một cái rổ.",
+      "definition": "a container made of woven strips of wood, plastic, or metal, often with a handle",
+      "definitionVi": "vật chứa đan bằng các dải gỗ, nhựa hoặc kim loại, thường có quai xách"
     },
     {
       "term": "blanket",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈblæŋkɪt/",
       "ipaUs": "/ˈblæŋkɪt/",
       "example": "I need a blanket because it's cold.",
-      "exampleVi": "Tôi cần một cái chăn vì trời lạnh."
+      "exampleVi": "Tôi cần một cái chăn vì trời lạnh.",
+      "definition": "a thick warm cover made of wool or cloth, used on a bed to keep you warm",
+      "definitionVi": "tấm phủ dày và ấm bằng len hoặc vải, dùng trên giường để giữ ấm"
     },
     {
       "term": "candle",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈkændl/",
       "ipaUs": "/ˈkændl/",
       "example": "She lit a candle during the power outage.",
-      "exampleVi": "Cô ấy thắp một ngọn nến trong lúc mất điện."
+      "exampleVi": "Cô ấy thắp một ngọn nến trong lúc mất điện.",
+      "definition": "a stick of hard wax with a string in the middle that burns to give light",
+      "definitionVi": "thỏi sáp cứng có sợi bấc ở giữa, cháy để phát ra ánh sáng"
     },
     {
       "term": "casual",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈkæʒuəl/",
       "ipaUs": "/ˈkæʒuəl/",
       "example": "We had a casual dinner at home.",
-      "exampleVi": "Chúng tôi có bữa tối bình thường ở nhà."
+      "exampleVi": "Chúng tôi có bữa tối bình thường ở nhà.",
+      "definition": "relaxed and not formal or serious",
+      "definitionVi": "thoải mái và không trang trọng hay nghiêm túc"
     },
     {
       "term": "decoration",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌdekəˈreɪʃn/",
       "ipaUs": "/ˌdekəˈreɪʃn/",
       "example": "We put up Christmas decorations.",
-      "exampleVi": "Chúng tôi treo đồ trang trí Giáng sinh."
+      "exampleVi": "Chúng tôi treo đồ trang trí Giáng sinh.",
+      "definition": "a thing that makes an object or room look more attractive and pleasant",
+      "definitionVi": "đồ vật làm cho một đồ dùng hay căn phòng trông đẹp mắt và dễ chịu hơn"
     },
     {
       "term": "convenience",
@@ -110,7 +132,9 @@
       "ipaUk": "/kənˈviːniəns/",
       "ipaUs": "/kənˈviːniəns/",
       "example": "The convenience of online shopping is undeniable.",
-      "exampleVi": "Sự tiện lợi của mua sắm trực tuyến là không thể phủ nhận."
+      "exampleVi": "Sự tiện lợi của mua sắm trực tuyến là không thể phủ nhận.",
+      "definition": "the quality of being useful, easy, or suitable for doing something",
+      "definitionVi": "phẩm chất hữu ích, dễ dàng hoặc thuận tiện cho việc làm gì đó"
     },
     {
       "term": "corridor",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈkɒrɪdɔː(r)/",
       "ipaUs": "/ˈkɔːrɪdɔːr/",
       "example": "The students walked quietly down the corridor.",
-      "exampleVi": "Các học sinh đi bộ yên lặng dọc hành lang."
+      "exampleVi": "Các học sinh đi bộ yên lặng dọc hành lang.",
+      "definition": "a long narrow passage inside a building with doors that lead into rooms",
+      "definitionVi": "lối đi dài và hẹp bên trong tòa nhà với các cánh cửa dẫn vào các phòng"
     },
     {
       "term": "counter",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈkaʊntə(r)/",
       "ipaUs": "/ˈkaʊntər/",
       "example": "I asked at the counter for help.",
-      "exampleVi": "Tôi hỏi ở quầy để được giúp đỡ."
+      "exampleVi": "Tôi hỏi ở quầy để được giúp đỡ.",
+      "definition": "a long flat surface where customers are served or goods are displayed in a shop or bank",
+      "definitionVi": "mặt bàn phẳng dài nơi phục vụ khách hàng hoặc trưng bày hàng hóa trong cửa hàng, ngân hàng"
     },
     {
       "term": "folding",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈfəʊldɪŋ/",
       "ipaUs": "/ˈfoʊldɪŋ/",
       "example": "I bought a folding chair for the picnic.",
-      "exampleVi": "Tôi đã mua một chiếc ghế gấp cho buổi dã ngoại."
+      "exampleVi": "Tôi đã mua một chiếc ghế gấp cho buổi dã ngoại.",
+      "definition": "designed to bend or collapse so that it takes up less space",
+      "definitionVi": "được thiết kế để uốn cong hoặc xếp lại giúp chiếm ít không gian hơn"
     },
     {
       "term": "household",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈhaʊshəʊld/",
       "ipaUs": "/ˈhaʊshoʊld/",
       "example": "The household consists of four people.",
-      "exampleVi": "Hộ gia đình bao gồm bốn người."
+      "exampleVi": "Hộ gia đình bao gồm bốn người.",
+      "definition": "all the people who live together in the same house or home",
+      "definitionVi": "tất cả những người cùng sống chung trong một ngôi nhà"
     },
     {
       "term": "housing",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈhaʊzɪŋ/",
       "ipaUs": "/ˈhaʊzɪŋ/",
       "example": "The government is working to provide affordable housing.",
-      "exampleVi": "Chính phủ đang nỗ lực cung cấp nhà ở giá rẻ."
+      "exampleVi": "Chính phủ đang nỗ lực cung cấp nhà ở giá rẻ.",
+      "definition": "houses, flats, and other buildings for people to live in, especially considered as a whole",
+      "definitionVi": "nhà cửa, căn hộ và các công trình khác cho mọi người ở, xét trên quy mô chung"
     },
     {
       "term": "divorce",
@@ -164,7 +198,9 @@
       "ipaUk": "/dɪˈvɔːs/",
       "ipaUs": "/dɪˈvɔːrs/",
       "example": "Their divorce was finalised last year.",
-      "exampleVi": "Cuộc ly hôn của họ được hoàn tất vào năm ngoái."
+      "exampleVi": "Cuộc ly hôn của họ được hoàn tất vào năm ngoái.",
+      "definition": "the legal ending of a marriage by an official court",
+      "definitionVi": "sự chấm dứt hợp pháp của một cuộc hôn nhân do tòa án quyết định"
     },
     {
       "term": "envelope",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈenvələʊp/",
       "ipaUs": "/ˈenvəloʊp/",
       "example": "She put the letter in an envelope and sealed it.",
-      "exampleVi": "Cô ấy bỏ lá thư vào phong bì và dán kín lại."
+      "exampleVi": "Cô ấy bỏ lá thư vào phong bì và dán kín lại.",
+      "definition": "a flat paper container used for sending letters or cards",
+      "definitionVi": "bao giấy phẳng dùng để gửi thư từ hoặc thiệp"
     },
     {
       "term": "matching",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈmætʃɪŋ/",
       "ipaUs": "/ˈmætʃɪŋ/",
       "example": "She wore a matching hat and scarf.",
-      "exampleVi": "Cô ấy đội mũ và quàng khăn đồng bộ với nhau."
+      "exampleVi": "Cô ấy đội mũ và quàng khăn đồng bộ với nhau.",
+      "definition": "having the same colour, pattern, or style as something else",
+      "definitionVi": "có cùng màu sắc, hoa văn hoặc kiểu dáng với một thứ khác"
     },
     {
       "term": "fabric",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈfæbrɪk/",
       "ipaUs": "/ˈfæbrɪk/",
       "example": "She bought some fabric to make a dress.",
-      "exampleVi": "Cô ấy mua ít vải để may váy."
+      "exampleVi": "Cô ấy mua ít vải để may váy.",
+      "definition": "material made by weaving or knitting wool, cotton, or silk, used for clothes",
+      "definitionVi": "chất liệu tạo ra bằng cách dệt hoặc đan len, bông hoặc lụa, dùng để may quần áo"
     },
     {
       "term": "neat",
@@ -200,7 +242,9 @@
       "ipaUk": "/niːt/",
       "ipaUs": "/niːt/",
       "example": "Her room is always neat.",
-      "exampleVi": "Phòng của cô ấy luôn gọn gàng."
+      "exampleVi": "Phòng của cô ấy luôn gọn gàng.",
+      "definition": "arranged in a tidy, clean, and organized way",
+      "definitionVi": "được sắp xếp gọn gàng, sạch sẽ và ngăn nắp"
     },
     {
       "term": "passage",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈpæsɪdʒ/",
       "ipaUs": "/ˈpæsɪdʒ/",
       "example": "There is a secret passage behind the bookshelf.",
-      "exampleVi": "Có một lối đi bí mật phía sau giá sách."
+      "exampleVi": "Có một lối đi bí mật phía sau giá sách.",
+      "definition": "a long narrow way through which people can move from one place to another",
+      "definitionVi": "lối đi dài và hẹp để mọi người có thể di chuyển từ nơi này sang nơi khác"
     },
     {
       "term": "silk",
@@ -218,7 +264,9 @@
       "ipaUk": "/sɪlk/",
       "ipaUs": "/sɪlk/",
       "example": "She wore a beautiful dress made of silk.",
-      "exampleVi": "Cô ấy mặc một chiếc váy đẹp làm bằng lụa."
+      "exampleVi": "Cô ấy mặc một chiếc váy đẹp làm bằng lụa.",
+      "definition": "a fine, soft, and shiny cloth produced from thread made by a type of caterpillar",
+      "definitionVi": "loại vải mịn, mềm và bóng được làm từ sợi của một loài sâu bướm"
     },
     {
       "term": "kit",
@@ -227,7 +275,9 @@
       "ipaUk": "/kɪt/",
       "ipaUs": "/kɪt/",
       "example": "I need a first-aid kit for the trip.",
-      "exampleVi": "Tôi cần một bộ dụng cụ sơ cứu cho chuyến đi."
+      "exampleVi": "Tôi cần một bộ dụng cụ sơ cứu cho chuyến đi.",
+      "definition": "a set of tools, clothes, or equipment used for a particular purpose",
+      "definitionVi": "bộ dụng cụ, quần áo hoặc thiết bị được dùng cho một mục đích cụ thể"
     },
     {
       "term": "ladder",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈlædə(r)/",
       "ipaUs": "/ˈlædər/",
       "example": "He climbed the ladder to fix the roof.",
-      "exampleVi": "Anh ấy trèo thang để sửa mái nhà."
+      "exampleVi": "Anh ấy trèo thang để sửa mái nhà.",
+      "definition": "a piece of equipment with steps between two long sides, used for climbing up or down",
+      "definitionVi": "dụng cụ có các bậc giữa hai thanh dài, dùng để trèo lên hoặc xuống"
     },
     {
       "term": "lighting",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈlaɪtɪŋ/",
       "ipaUs": "/ˈlaɪtɪŋ/",
       "example": "The lighting in the room was too dim.",
-      "exampleVi": "Hệ thống đèn trong phòng quá mờ."
+      "exampleVi": "Hệ thống đèn trong phòng quá mờ.",
+      "definition": "the arrangement or type of lamps that produce light in a room or area",
+      "definitionVi": "hệ thống hoặc loại đèn tạo ra ánh sáng trong một căn phòng hay khu vực"
     },
     {
       "term": "sweep",
@@ -254,7 +308,9 @@
       "ipaUk": "/swiːp/",
       "ipaUs": "/swiːp/",
       "example": "She sweeps the floor every morning.",
-      "exampleVi": "Cô ấy quét sàn nhà mỗi sáng."
+      "exampleVi": "Cô ấy quét sàn nhà mỗi sáng.",
+      "definition": "to clean or clear a surface by brushing away dirt with a broom",
+      "definitionVi": "làm sạch một bề mặt bằng cách dùng chổi quét đi bụi bẩn"
     },
     {
       "term": "tank",
@@ -263,7 +319,9 @@
       "ipaUk": "/tæŋk/",
       "ipaUs": "/tæŋk/",
       "example": "The water tank is full.",
-      "exampleVi": "Bể nước đã đầy."
+      "exampleVi": "Bể nước đã đầy.",
+      "definition": "a large container used for storing liquid or gas",
+      "definitionVi": "thùng chứa lớn dùng để đựng chất lỏng hoặc chất khí"
     },
     {
       "term": "make-up",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈmeɪk ʌp/",
       "ipaUs": "/ˈmeɪk ʌp/",
       "example": "She put on some make-up before the party.",
-      "exampleVi": "Cô ấy trang điểm một chút trước bữa tiệc."
+      "exampleVi": "Cô ấy trang điểm một chút trước bữa tiệc.",
+      "definition": "substances such as lipstick or powder put on the face to change or improve one's appearance",
+      "definitionVi": "các chất như son môi hoặc phấn thoa lên mặt để thay đổi hoặc cải thiện vẻ ngoài"
     },
     {
       "term": "wrap",
@@ -281,7 +341,9 @@
       "ipaUk": "/ræp/",
       "ipaUs": "/ræp/",
       "example": "Please wrap the gift before the party.",
-      "exampleVi": "Làm ơn gói món quà trước bữa tiệc."
+      "exampleVi": "Làm ơn gói món quà trước bữa tiệc.",
+      "definition": "to cover something completely in paper, cloth, or other material",
+      "definitionVi": "bọc kín thứ gì đó bằng giấy, vải hoặc chất liệu khác"
     },
     {
       "term": "outfit",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈaʊtfɪt/",
       "ipaUs": "/ˈaʊtfɪt/",
       "example": "She wore a stylish outfit to the party.",
-      "exampleVi": "Cô ấy mặc một bộ trang phục sành điệu đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một bộ trang phục sành điệu đến bữa tiệc.",
+      "definition": "a set of clothes worn together for a particular occasion or activity",
+      "definitionVi": "bộ quần áo mặc cùng nhau cho một dịp hoặc hoạt động cụ thể"
     },
     {
       "term": "packet",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈpækɪt/",
       "ipaUs": "/ˈpækɪt/",
       "example": "She bought a packet of biscuits.",
-      "exampleVi": "Cô ấy mua một gói bánh quy nhỏ."
+      "exampleVi": "Cô ấy mua một gói bánh quy nhỏ.",
+      "definition": "a small paper or plastic container holding a quantity of something",
+      "definitionVi": "bao nhỏ bằng giấy hoặc nhựa chứa một lượng đồ vật bên trong"
     },
     {
       "term": "sibling",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈsɪblɪŋ/",
       "ipaUs": "/ˈsɪblɪŋ/",
       "example": "I have two siblings: a brother and a sister.",
-      "exampleVi": "Tôi có hai anh chị em ruột: một anh trai và một chị gái."
+      "exampleVi": "Tôi có hai anh chị em ruột: một anh trai và một chị gái.",
+      "definition": "a brother or sister",
+      "definitionVi": "anh, chị hoặc em ruột"
     },
     {
       "term": "stall",
@@ -317,7 +385,9 @@
       "ipaUk": "/stɔːl/",
       "ipaUs": "/stɔːl/",
       "example": "She bought fruit from a market stall.",
-      "exampleVi": "Cô ấy mua trái cây từ một quầy hàng ở chợ."
+      "exampleVi": "Cô ấy mua trái cây từ một quầy hàng ở chợ.",
+      "definition": "a large table or small open shop where goods are sold, especially in a market",
+      "definitionVi": "bàn lớn hoặc quầy nhỏ mở để bán hàng hóa, đặc biệt là ở chợ"
     },
     {
       "term": "tag",
@@ -326,7 +396,9 @@
       "ipaUk": "/tæɡ/",
       "ipaUs": "/tæɡ/",
       "example": "The price tag is still on the shirt.",
-      "exampleVi": "Nhãn giá vẫn còn trên áo."
+      "exampleVi": "Nhãn giá vẫn còn trên áo.",
+      "definition": "a small piece of paper or plastic fixed to an object to give information about it",
+      "definitionVi": "mảnh giấy hoặc nhựa nhỏ gắn vào đồ vật để cung cấp thông tin về nó"
     },
     {
       "term": "tissue",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈtɪʃuː/",
       "ipaUs": "/ˈtɪʃuː/",
       "example": "She wiped her tears with a tissue.",
-      "exampleVi": "Cô ấy lau nước mắt bằng khăn giấy."
+      "exampleVi": "Cô ấy lau nước mắt bằng khăn giấy.",
+      "definition": "a piece of soft, thin paper used for wiping the nose or face",
+      "definitionVi": "mảnh giấy mỏng và mềm dùng để lau mũi hoặc mặt"
     },
     {
       "term": "a roof overhead",
@@ -344,7 +418,9 @@
       "ipaUk": "/ə ruːf ˌəʊvəˈhed/",
       "ipaUs": "/ə ruːf ˌoʊvərˈhed/",
       "example": "Everyone deserves a secure roof overhead.",
-      "exampleVi": "Ai cũng xứng đáng có một mái nhà an toàn."
+      "exampleVi": "Ai cũng xứng đáng có một mái nhà an toàn.",
+      "definition": "a safe place to live and sleep",
+      "definitionVi": "một nơi an toàn để sinh sống và ngủ nghỉ"
     },
     {
       "term": "building insulation",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈbɪldɪŋ ˌɪnsjuˈleɪʃn/",
       "ipaUs": "/ˈbɪldɪŋ ˌɪnsəˈleɪʃn/",
       "example": "Better building insulation halved the family's heating bill.",
-      "exampleVi": "Cách nhiệt công trình tốt hơn đã giảm một nửa hoá đơn sưởi của gia đình."
+      "exampleVi": "Cách nhiệt công trình tốt hơn đã giảm một nửa hoá đơn sưởi của gia đình.",
+      "definition": "materials placed inside walls, roofs, or floors to keep heat in or out of a structure",
+      "definitionVi": "vật liệu đặt bên trong tường, mái hoặc sàn để giữ nhiệt hoặc ngăn nhiệt cho công trình"
     },
     {
       "term": "energy-efficient home",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈenədʒi ɪˈfɪʃnt həʊm/",
       "ipaUs": "/ˈenərdʒi ɪˈfɪʃnt hoʊm/",
       "example": "Grants helped tenants move into energy-efficient homes.",
-      "exampleVi": "Các khoản trợ cấp đã giúp người thuê chuyển vào những ngôi nhà tiết kiệm năng lượng."
+      "exampleVi": "Các khoản trợ cấp đã giúp người thuê chuyển vào những ngôi nhà tiết kiệm năng lượng.",
+      "definition": "a house or flat designed to use very little power for heating, cooling, and lights",
+      "definitionVi": "ngôi nhà hoặc căn hộ được thiết kế để sử dụng rất ít năng lượng cho sưởi, làm mát và chiếu sáng"
     },
     {
       "term": "housing maintenance",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈhaʊzɪŋ ˈmeɪntənəns/",
       "ipaUs": "/ˈhaʊzɪŋ ˈmeɪntənəns/",
       "example": "Neglected housing maintenance left tenants with damp walls.",
-      "exampleVi": "Việc bảo trì nhà ở bị bỏ bê khiến người thuê phải sống với những bức tường ẩm mốc."
+      "exampleVi": "Việc bảo trì nhà ở bị bỏ bê khiến người thuê phải sống với những bức tường ẩm mốc.",
+      "definition": "the work of keeping a residential building in good condition by repairing it",
+      "definitionVi": "công việc giữ cho nhà ở luôn trong tình trạng tốt bằng cách sửa chữa"
     },
     {
       "term": "tenant rights",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈtenənt raɪts/",
       "ipaUs": "/ˈtenənt raɪts/",
       "example": "A leaflet explained tenant rights after the rent rise.",
-      "exampleVi": "Một tờ rơi đã giải thích quyền của người thuê nhà sau khi tiền thuê tăng."
+      "exampleVi": "Một tờ rơi đã giải thích quyền của người thuê nhà sau khi tiền thuê tăng.",
+      "definition": "the legal protections and freedoms that belong to a person renting a property",
+      "definitionVi": "những quyền lợi và sự bảo vệ theo luật pháp dành cho người thuê nhà"
     }
   ]
 }

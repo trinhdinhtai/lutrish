@@ -11,7 +11,9 @@
       "ipaUk": "/ˈɪnstɪtjuːt/",
       "ipaUs": "/ˈɪnstɪtuːt/",
       "example": "She works at a research institute.",
-      "exampleVi": "Cô ấy làm việc tại một viện nghiên cứu."
+      "exampleVi": "Cô ấy làm việc tại một viện nghiên cứu.",
+      "definition": "an organization set up for scientific, educational, or professional work",
+      "definitionVi": "tổ chức được thành lập nhằm phục vụ công việc nghiên cứu khoa học, giáo dục hoặc chuyên môn"
     },
     {
       "term": "philosophy",
@@ -20,7 +22,9 @@
       "ipaUk": "/fəˈlɒsəfi/",
       "ipaUs": "/fəˈlɑːsəfi/",
       "example": "She studied philosophy at Oxford.",
-      "exampleVi": "Cô ấy học triết học ở Oxford."
+      "exampleVi": "Cô ấy học triết học ở Oxford.",
+      "definition": "the study of the basic nature of knowledge, reality, and human existence",
+      "definitionVi": "ngành nghiên cứu về bản chất nền tảng của tri thức, thực tại và sự tồn tại của con người"
     },
     {
       "term": "psychology",
@@ -29,7 +33,9 @@
       "ipaUk": "/saɪˈkɒlədʒi/",
       "ipaUs": "/saɪˈkɑːlədʒi/",
       "example": "She is studying psychology at university.",
-      "exampleVi": "Cô ấy đang học tâm lý học ở trường đại học."
+      "exampleVi": "Cô ấy đang học tâm lý học ở trường đại học.",
+      "definition": "the scientific study of the human mind and how it influences behaviour",
+      "definitionVi": "ngành khoa học nghiên cứu về tâm trí con người và cách nó tác động đến hành vi"
     },
     {
       "term": "cite",
@@ -38,7 +44,9 @@
       "ipaUk": "/saɪt/",
       "ipaUs": "/saɪt/",
       "example": "She cited a famous study to support her argument.",
-      "exampleVi": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình."
+      "exampleVi": "Cô ấy trích dẫn một nghiên cứu nổi tiếng để hỗ trợ lập luận của mình.",
+      "definition": "to mention words or ideas from a book or text as an example or proof",
+      "definitionVi": "dẫn lại từ ngữ hoặc ý tưởng từ một cuốn sách hay văn bản để làm ví dụ hoặc bằng chứng"
     },
     {
       "term": "thesis",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈθiːsɪs/",
       "ipaUs": "/ˈθiːsɪs/",
       "example": "She is writing her PhD thesis on climate change.",
-      "exampleVi": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu."
+      "exampleVi": "Cô ấy đang viết luận án tiến sĩ về biến đổi khí hậu.",
+      "definition": "a long piece of formal writing based on original research for a university degree",
+      "definitionVi": "bài viết học thuật dài dựa trên nghiên cứu độc lập để nhận bằng đại học hoặc sau đại học"
     },
     {
       "term": "certificate",
@@ -56,7 +66,9 @@
       "ipaUk": "/səˈtɪfɪkət/",
       "ipaUs": "/sərˈtɪfɪkət/",
       "example": "She received a certificate for completing the course.",
-      "exampleVi": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học."
+      "exampleVi": "Cô ấy đã nhận được chứng chỉ hoàn thành khoá học.",
+      "definition": "an official paper stating that you have completed a course or passed a test",
+      "definitionVi": "văn bản chính thức xác nhận bạn đã hoàn thành một khóa học hoặc vượt qua bài kiểm tra"
     },
     {
       "term": "discipline",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈdɪsəplɪn/",
       "ipaUs": "/ˈdɪsəplɪn/",
       "example": "The school is known for its strict discipline.",
-      "exampleVi": "Trường này nổi tiếng với kỷ luật nghiêm khắc."
+      "exampleVi": "Trường này nổi tiếng với kỷ luật nghiêm khắc.",
+      "definition": "the practice of training people to follow rules and behave correctly",
+      "definitionVi": "việc rèn luyện con người tuân theo các quy tắc và cư xử đúng mực"
     },
     {
       "term": "examination",
@@ -74,7 +88,9 @@
       "ipaUk": "/ɪɡˌzæmɪˈneɪʃn/",
       "ipaUs": "/ɪɡˌzæmɪˈneɪʃn/",
       "example": "She passed the examination with high marks.",
-      "exampleVi": "Cô ấy đã vượt qua kỳ thi với điểm cao."
+      "exampleVi": "Cô ấy đã vượt qua kỳ thi với điểm cao.",
+      "definition": "a formal test of a person's knowledge or ability in a subject",
+      "definitionVi": "bài kiểm tra chính thức về kiến thức hoặc năng lực của một người trong một môn học"
     },
     {
       "term": "curriculum",
@@ -83,7 +99,9 @@
       "ipaUk": "/kəˈrɪkjələm/",
       "ipaUs": "/kəˈrɪkjələm/",
       "example": "The school updated its curriculum to include digital skills.",
-      "exampleVi": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số."
+      "exampleVi": "Trường đã cập nhật chương trình giảng dạy để bao gồm kỹ năng số.",
+      "definition": "the group of subjects and topics taught by a school or university",
+      "definitionVi": "tập hợp các môn học và chủ đề được giảng dạy tại một trường học hoặc đại học"
     },
     {
       "term": "economics",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˌiːkəˈnɒmɪks/",
       "ipaUs": "/ˌiːkəˈnɑːmɪks/",
       "example": "She is studying economics at university.",
-      "exampleVi": "Cô ấy đang học kinh tế học tại trường đại học."
+      "exampleVi": "Cô ấy đang học kinh tế học tại trường đại học.",
+      "definition": "the study of how money, goods, and services are produced and used",
+      "definitionVi": "ngành học nghiên cứu cách tiền bạc, hàng hóa và dịch vụ được tạo ra và tiêu dùng"
     },
     {
       "term": "elementary",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˌelɪˈmentri/",
       "ipaUs": "/ˌelɪˈmentri/",
       "example": "She has an elementary understanding of physics.",
-      "exampleVi": "Cô ấy có hiểu biết cơ bản về vật lý."
+      "exampleVi": "Cô ấy có hiểu biết cơ bản về vật lý.",
+      "definition": "having or involving only the simplest and most basic facts or skills",
+      "definitionVi": "chỉ gồm hoặc liên quan đến những kiến thức, kỹ năng đơn giản và cơ bản nhất"
     },
     {
       "term": "pupil",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈpjuːpl/",
       "ipaUs": "/ˈpjuːpl/",
       "example": "The pupil raised her hand to answer the question.",
-      "exampleVi": "Cô học sinh giơ tay để trả lời câu hỏi."
+      "exampleVi": "Cô học sinh giơ tay để trả lời câu hỏi.",
+      "definition": "a child or young person who is being taught in a school",
+      "definitionVi": "đứa trẻ hoặc người trẻ tuổi đang được dạy dỗ tại trường học"
     },
     {
       "term": "inspector",
@@ -119,7 +143,9 @@
       "ipaUk": "/ɪnˈspektə(r)/",
       "ipaUs": "/ɪnˈspektər/",
       "example": "The inspector visited the school to check the facilities.",
-      "exampleVi": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất."
+      "exampleVi": "Thanh tra viên đã đến thăm trường để kiểm tra cơ sở vật chất.",
+      "definition": "an official whose job is to check that rules are obeyed and standards are met",
+      "definitionVi": "người có thẩm quyền với nhiệm vụ kiểm tra xem các quy tắc và tiêu chuẩn có được tuân thủ hay không"
     },
     {
       "term": "notebook",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈnəʊtbʊk/",
       "ipaUs": "/ˈnoʊtbʊk/",
       "example": "He always carries a notebook to write down ideas.",
-      "exampleVi": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng."
+      "exampleVi": "Anh ấy luôn mang theo một cuốn sổ để ghi lại ý tưởng.",
+      "definition": "a small book with empty pages used for writing notes in",
+      "definitionVi": "một cuốn sách nhỏ có các trang giấy trắng dùng để viết ghi chú"
     },
     {
       "term": "peer",
@@ -137,7 +165,9 @@
       "ipaUk": "/pɪə(r)/",
       "ipaUs": "/pɪr/",
       "example": "She enjoys spending time with her peers at school.",
-      "exampleVi": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường."
+      "exampleVi": "Cô ấy thích dành thời gian với bạn cùng trang lứa ở trường.",
+      "definition": "a person who is the same age or has the same social position as you",
+      "definitionVi": "người cùng tuổi hoặc có cùng vị trí xã hội với bạn"
     },
     {
       "term": "revision",
@@ -146,7 +176,9 @@
       "ipaUk": "/rɪˈvɪʒn/",
       "ipaUs": "/rɪˈvɪʒn/",
       "example": "He made some minor revisions to the report.",
-      "exampleVi": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo."
+      "exampleVi": "Anh ấy đã sửa đổi vài chỗ nhỏ trong bản báo cáo.",
+      "definition": "a change made to a piece of writing or a plan to correct or improve it",
+      "definitionVi": "sự thay đổi đối với một bài viết hoặc kế hoạch nhằm sửa chữa hay cải thiện"
     },
     {
       "term": "scholar",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈskɒlə(r)/",
       "ipaUs": "/ˈskɑːlər/",
       "example": "She is a leading scholar in ancient history.",
-      "exampleVi": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại."
+      "exampleVi": "Bà ấy là một học giả hàng đầu về lịch sử cổ đại.",
+      "definition": "a person who has studied a subject a lot and knows a great deal about it",
+      "definitionVi": "người đã nghiên cứu kỹ và có hiểu biết sâu rộng về một lĩnh vực"
     },
     {
       "term": "scholarship",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈskɒləʃɪp/",
       "ipaUs": "/ˈskɑːlərʃɪp/",
       "example": "She received a scholarship to study abroad.",
-      "exampleVi": "Cô ấy đã nhận được học bổng để du học."
+      "exampleVi": "Cô ấy đã nhận được học bổng để du học.",
+      "definition": "an amount of money given by an organisation to help pay for a student's study",
+      "definitionVi": "khoản tiền do một tổ chức cấp để giúp chi trả cho việc học của sinh viên"
     },
     {
       "term": "seminar",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈsemɪnɑː(r)/",
       "ipaUs": "/ˈsemɪnɑːr/",
       "example": "We attended a seminar on climate change.",
-      "exampleVi": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu."
+      "exampleVi": "Chúng tôi đã tham dự một hội thảo về biến đổi khí hậu.",
+      "definition": "a meeting of a group of people to study or discuss a particular subject",
+      "definitionVi": "cuộc họp của một nhóm người nhằm nghiên cứu hoặc thảo luận về một chủ đề"
     },
     {
       "term": "specialise",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈspeʃəlaɪz/",
       "ipaUs": "/ˈspeʃəlaɪz/",
       "example": "She specialises in environmental law.",
-      "exampleVi": "Cô ấy chuyên về luật môi trường."
+      "exampleVi": "Cô ấy chuyên về luật môi trường.",
+      "definition": "to spend most of your time studying or doing one particular subject or activity",
+      "definitionVi": "dành phần lớn thời gian để nghiên cứu hoặc làm một môn hay hoạt động cụ thể"
     },
     {
       "term": "textbook",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈtekstbʊk/",
       "ipaUs": "/ˈtekstbʊk/",
       "example": "I need to buy a new textbook for my maths class.",
-      "exampleVi": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán."
+      "exampleVi": "Tôi cần mua một cuốn sách giáo khoa mới cho lớp toán.",
+      "definition": "a book that gives information about a subject and is used by students",
+      "definitionVi": "sách cung cấp kiến thức về một môn học và được học sinh, sinh viên sử dụng"
     },
     {
       "term": "academic achievement",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˌækəˈdemɪk əˈtʃiːvmənt/",
       "ipaUs": "/ˌækəˈdemɪk əˈtʃiːvmənt/",
       "example": "His academic achievement was recognised with an award.",
-      "exampleVi": "Thành tích học tập của anh ấy đã được công nhận bằng một giải thưởng."
+      "exampleVi": "Thành tích học tập của anh ấy đã được công nhận bằng một giải thưởng.",
+      "definition": "success in doing well in your studies or getting good marks at school or college",
+      "definitionVi": "thành công trong việc học tập tốt hoặc đạt điểm cao tại trường học"
     },
     {
       "term": "learning outcome",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈlɜːnɪŋ ˈaʊtkʌm/",
       "ipaUs": "/ˈlɜːrnɪŋ ˈaʊtkʌm/",
       "example": "The learning outcomes were assessed through a test.",
-      "exampleVi": "Kết quả học tập được đánh giá qua bài kiểm tra."
+      "exampleVi": "Kết quả học tập được đánh giá qua bài kiểm tra.",
+      "definition": "something that a student knows or can do after finishing a course of study",
+      "definitionVi": "điều mà người học biết hoặc có thể làm được sau khi hoàn thành một khoá học"
     },
     {
       "term": "lifelong learning",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈlaɪflɒŋ ˈlɜːnɪŋ/",
       "ipaUs": "/ˈlaɪflɔːŋ ˈlɜːrnɪŋ/",
       "example": "Lifelong learning is essential in today's world.",
-      "exampleVi": "Học tập suốt đời là cần thiết trong thế giới ngày nay."
+      "exampleVi": "Học tập suốt đời là cần thiết trong thế giới ngày nay.",
+      "definition": "the practice of continuing to gain knowledge and skills throughout your life",
+      "definitionVi": "việc tiếp tục trau dồi kiến thức và kỹ năng trong suốt cuộc đời của bạn"
     },
     {
       "term": "accessible education",
@@ -227,7 +275,9 @@
       "ipaUk": "/əkˈsesəbl ˌedʒuˈkeɪʃn/",
       "ipaUs": "/əkˈsesəbl ˌedʒuˈkeɪʃn/",
       "example": "Night classes make accessible education possible for working parents.",
-      "exampleVi": "Các lớp học buổi tối giúp những phụ huynh đi làm có thể tiếp cận giáo dục."
+      "exampleVi": "Các lớp học buổi tối giúp những phụ huynh đi làm có thể tiếp cận giáo dục.",
+      "definition": "opportunities to study and gain knowledge that are easy for everyone to reach",
+      "definitionVi": "cơ hội học tập và tiếp thu kiến thức mà ai cũng có thể dễ dàng tiếp cận"
     },
     {
       "term": "boarding school",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈbɔːdɪŋ skuːl/",
       "ipaUs": "/ˈbɔːrdɪŋ skuːl/",
       "example": "He was sent to boarding school at the age of eleven.",
-      "exampleVi": "Cậu ấy được gửi vào trường nội trú năm mười một tuổi."
+      "exampleVi": "Cậu ấy được gửi vào trường nội trú năm mười một tuổi.",
+      "definition": "a school where pupils live and study during the term",
+      "definitionVi": "trường học nơi học sinh sinh sống và học tập trong suốt học kỳ"
     },
     {
       "term": "civic education",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈsɪvɪk ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈsɪvɪk ˌedʒuˈkeɪʃn/",
       "example": "Civic education classes teach students how local budgets work.",
-      "exampleVi": "Các lớp giáo dục công dân dạy học sinh cách ngân sách địa phương vận hành."
+      "exampleVi": "Các lớp giáo dục công dân dạy học sinh cách ngân sách địa phương vận hành.",
+      "definition": "the teaching of how government works and the rights and duties of citizens",
+      "definitionVi": "việc giảng dạy về cách chính phủ vận hành cùng quyền và nghĩa vụ của công dân"
     },
     {
       "term": "coursework",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈkɔːswɜːk/",
       "ipaUs": "/ˈkɔːrswɜːrk/",
       "example": "Coursework counts for 40 per cent of the final mark.",
-      "exampleVi": "Các bài làm trong khoá học chiếm 40 phần trăm điểm tổng kết."
+      "exampleVi": "Các bài làm trong khoá học chiếm 40 phần trăm điểm tổng kết.",
+      "definition": "work done by students as part of their studies that counts towards their final mark",
+      "definitionVi": "bài làm của người học trong khoá học được tính điểm vào kết quả cuối kỳ"
     },
     {
       "term": "cultural education",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈkʌltʃərəl ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈkʌltʃərəl ˌedʒuˈkeɪʃn/",
       "example": "Cultural education trips take pupils to the old quarter's craft houses.",
-      "exampleVi": "Các chuyến đi giáo dục văn hoá đưa học sinh đến những nhà làm nghề ở khu phố cổ."
+      "exampleVi": "Các chuyến đi giáo dục văn hoá đưa học sinh đến những nhà làm nghề ở khu phố cổ.",
+      "definition": "teaching that helps people understand arts, traditions, and ways of life",
+      "definitionVi": "việc giảng dạy giúp con người hiểu biết về nghệ thuật, truyền thống và lối sống"
     },
     {
       "term": "curriculum reform",
@@ -272,7 +330,9 @@
       "ipaUk": "/kəˈrɪkjələm rɪˈfɔːm/",
       "ipaUs": "/kəˈrɪkjələm rɪˈfɔːrm/",
       "example": "Curriculum reform added coding from the third year of primary school.",
-      "exampleVi": "Cải cách chương trình học đã đưa môn lập trình vào từ lớp ba."
+      "exampleVi": "Cải cách chương trình học đã đưa môn lập trình vào từ lớp ba.",
+      "definition": "the act of changing what subjects and skills are taught in schools",
+      "definitionVi": "việc thay đổi các môn học và kỹ năng được giảng dạy trong nhà trường"
     },
     {
       "term": "diploma",
@@ -281,7 +341,9 @@
       "ipaUk": "/dɪˈpləʊmə/",
       "ipaUs": "/dɪˈploʊmə/",
       "example": "She has a diploma in nursing.",
-      "exampleVi": "Cô ấy có bằng điều dưỡng."
+      "exampleVi": "Cô ấy có bằng điều dưỡng.",
+      "definition": "an official document showing that you have successfully completed a course of study",
+      "definitionVi": "chứng chỉ chính thức chứng minh bạn đã hoàn thành một khoá học"
     },
     {
       "term": "early childhood education",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈɜːli ˈtʃaɪldhʊd ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈɜːrli ˈtʃaɪldhʊd ˌedʒuˈkeɪʃn/",
       "example": "Early childhood education narrows the gap before school even starts.",
-      "exampleVi": "Giáo dục mầm non thu hẹp khoảng cách ngay cả trước khi trẻ bắt đầu đi học."
+      "exampleVi": "Giáo dục mầm non thu hẹp khoảng cách ngay cả trước khi trẻ bắt đầu đi học.",
+      "definition": "the teaching and care provided for very young children before primary school",
+      "definitionVi": "việc giáo dục và chăm sóc dành cho trẻ nhỏ trước khi vào trường tiểu học"
     },
     {
       "term": "educational content",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˌedʒuˈkeɪʃənl ˈkɒntent/",
       "ipaUs": "/ˌedʒuˈkeɪʃənl ˈkɑːntent/",
       "example": "The channel produces free educational content for exam revision.",
-      "exampleVi": "Kênh này sản xuất nội dung giáo dục miễn phí để ôn thi."
+      "exampleVi": "Kênh này sản xuất nội dung giáo dục miễn phí để ôn thi.",
+      "definition": "materials, lessons, or information made to help people learn",
+      "definitionVi": "tài liệu, bài học hoặc thông tin được tạo ra để giúp mọi người học tập"
     },
     {
       "term": "environmental education",
@@ -308,7 +374,9 @@
       "ipaUk": "/ɪnˌvaɪrənˈmentl ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ɪnˌvaɪrənˈmentl ˌedʒuˈkeɪʃn/",
       "example": "Field trips make environmental education stick.",
-      "exampleVi": "Các chuyến đi thực địa giúp giáo dục môi trường trở nên dễ nhớ."
+      "exampleVi": "Các chuyến đi thực địa giúp giáo dục môi trường trở nên dễ nhớ.",
+      "definition": "the study of the natural world and how people can protect it",
+      "definitionVi": "việc tìm hiểu về thế giới tự nhiên và cách con người có thể bảo vệ nó"
     },
     {
       "term": "equal access to education",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈiːkwəl ˈækses tə ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈiːkwəl ˈækses tə ˌedʒuˈkeɪʃn/",
       "example": "Free buses gave village girls equal access to education.",
-      "exampleVi": "Xe buýt miễn phí đã cho các em gái ở nông thôn cơ hội tiếp cận giáo dục bình đẳng."
+      "exampleVi": "Xe buýt miễn phí đã cho các em gái ở nông thôn cơ hội tiếp cận giáo dục bình đẳng.",
+      "definition": "the right and chance for everyone to receive teaching without unfair barriers",
+      "definitionVi": "quyền và cơ hội để mọi người đều được học tập mà không bị rào cản bất công"
     },
     {
       "term": "graduation",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˌɡrædʒuˈeɪʃn/",
       "ipaUs": "/ˌɡrædʒuˈeɪʃn/",
       "example": "What are you going to do after graduation?",
-      "exampleVi": "Bạn định làm gì sau khi tốt nghiệp?"
+      "exampleVi": "Bạn định làm gì sau khi tốt nghiệp?",
+      "definition": "the time or ceremony when you finish school or university and receive a degree",
+      "definitionVi": "thời điểm hoặc buổi lễ khi bạn hoàn thành việc học và nhận bằng tốt nghiệp"
     },
     {
       "term": "hit the books",
@@ -335,7 +407,9 @@
       "ipaUk": "/hɪt ðə bʊks/",
       "ipaUs": "/hɪt ðə bʊks/",
       "example": "I need to hit the books before my final exam.",
-      "exampleVi": "Tôi cần bắt đầu học nghiêm túc trước kỳ thi cuối kỳ."
+      "exampleVi": "Tôi cần bắt đầu học nghiêm túc trước kỳ thi cuối kỳ.",
+      "definition": "to begin studying hard, especially for an exam",
+      "definitionVi": "bắt đầu học tập chăm chỉ, đặc biệt là trước một kỳ thi"
     },
     {
       "term": "human rights education",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈhjuːmən raɪts ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈhjuːmən raɪts ˌedʒuˈkeɪʃn/",
       "example": "Human rights education is woven through the citizenship class.",
-      "exampleVi": "Giáo dục quyền con người được lồng ghép xuyên suốt tiết học công dân."
+      "exampleVi": "Giáo dục quyền con người được lồng ghép xuyên suốt tiết học công dân.",
+      "definition": "the teaching about basic freedoms and fairness that every person deserves",
+      "definitionVi": "việc giảng dạy về các quyền tự do cơ bản và sự công bằng mà mọi người đều xứng đáng có"
     },
     {
       "term": "inclusive education",
@@ -353,7 +429,9 @@
       "ipaUk": "/ɪnˈkluːsɪv ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ɪnˈkluːsɪv ˌedʒuˈkeɪʃn/",
       "example": "Inclusive education keeps disabled pupils in mainstream classes.",
-      "exampleVi": "Giáo dục hoà nhập giúp học sinh khuyết tật được học trong các lớp học thông thường."
+      "exampleVi": "Giáo dục hoà nhập giúp học sinh khuyết tật được học trong các lớp học thông thường.",
+      "definition": "a way of teaching that allows all pupils, including those with disabilities, to study together",
+      "definitionVi": "phương pháp giáo dục cho phép mọi học sinh, kể cả trẻ khuyết tật, cùng học với nhau"
     },
     {
       "term": "pass with flying colours",
@@ -362,7 +440,9 @@
       "ipaUk": "/pɑːs wɪð ˈflaɪɪŋ ˈkʌləz/",
       "ipaUs": "/pæs wɪð ˈflaɪɪŋ ˈkʌlərz/",
       "example": "She passed the entrance exam with flying colours.",
-      "exampleVi": "Cô ấy đã vượt qua kỳ thi tuyển sinh với kết quả xuất sắc."
+      "exampleVi": "Cô ấy đã vượt qua kỳ thi tuyển sinh với kết quả xuất sắc.",
+      "definition": "to succeed in an examination or test with very high marks",
+      "definitionVi": "vượt qua một kỳ thi hay bài kiểm tra với điểm số rất cao"
     },
     {
       "term": "prison education",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈprɪzn ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈprɪzn ˌedʒuˈkeɪʃn/",
       "example": "Prison education cut reoffending among the young inmates.",
-      "exampleVi": "Giáo dục trong trại giam đã giảm tỷ lệ tái phạm ở các tù nhân trẻ."
+      "exampleVi": "Giáo dục trong trại giam đã giảm tỷ lệ tái phạm ở các tù nhân trẻ.",
+      "definition": "classes and training given to people who are kept in jail",
+      "definitionVi": "các lớp học và hoạt động đào tạo dành cho những người đang bị giam giữ"
     },
     {
       "term": "remote learning",
@@ -380,7 +462,9 @@
       "ipaUk": "/rɪˈməʊt ˈlɜːnɪŋ/",
       "ipaUs": "/rɪˈmoʊt ˈlɜːrnɪŋ/",
       "example": "Remote learning kept classes going through the lockdown.",
-      "exampleVi": "Học từ xa giúp các lớp học tiếp tục diễn ra suốt thời gian phong toả."
+      "exampleVi": "Học từ xa giúp các lớp học tiếp tục diễn ra suốt thời gian phong toả.",
+      "definition": "a way of studying where lessons are taken online from home rather than in a classroom",
+      "definitionVi": "hình thức học tập trực tuyến tại nhà thay vì ngồi trong lớp học"
     },
     {
       "term": "state school",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈsteɪt skuːl/",
       "ipaUs": "/ˈsteɪt skuːl/",
       "example": "Most children in Britain go to state schools.",
-      "exampleVi": "Phần lớn trẻ em ở Anh học trường công lập."
+      "exampleVi": "Phần lớn trẻ em ở Anh học trường công lập.",
+      "definition": "a school that is funded by the government and free to attend",
+      "definitionVi": "trường học do chính phủ tài trợ và được theo học miễn phí"
     },
     {
       "term": "student debt",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˈstjuːdnt det/",
       "ipaUs": "/ˈstuːdnt det/",
       "example": "Graduates leave with student debt that delays buying a home.",
-      "exampleVi": "Sinh viên tốt nghiệp ra trường với khoản nợ học phí khiến việc mua nhà bị trì hoãn."
+      "exampleVi": "Sinh viên tốt nghiệp ra trường với khoản nợ học phí khiến việc mua nhà bị trì hoãn.",
+      "definition": "money that a person borrows to pay for university and must pay back later",
+      "definitionVi": "tiền một người vay để trang trải việc học đại học và phải hoàn trả sau này"
     },
     {
       "term": "student engagement",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈstjuːdnt ɪnˈɡeɪdʒmənt/",
       "ipaUs": "/ˈstuːdnt ɪnˈɡeɪdʒmənt/",
       "example": "Group projects lifted student engagement in science.",
-      "exampleVi": "Các dự án nhóm đã nâng cao mức độ tham gia của người học trong môn khoa học."
+      "exampleVi": "Các dự án nhóm đã nâng cao mức độ tham gia của người học trong môn khoa học.",
+      "definition": "how much interest, attention, and effort a learner shows in their classes",
+      "definitionVi": "mức độ quan tâm, chú ý và nỗ lực mà người học thể hiện trong lớp học"
     },
     {
       "term": "tuition fees",
@@ -416,7 +506,9 @@
       "ipaUk": "/tjuˈɪʃn fiːz/",
       "ipaUs": "/tuˈɪʃn fiːz/",
       "example": "Rising tuition fees priced some students out of university.",
-      "exampleVi": "Học phí tăng cao khiến một số sinh viên không thể theo học đại học."
+      "exampleVi": "Học phí tăng cao khiến một số sinh viên không thể theo học đại học.",
+      "definition": "the money you have to pay for being taught at a university or college",
+      "definitionVi": "khoản tiền bạn phải trả để được giảng dạy tại trường đại học hay cao đẳng"
     },
     {
       "term": "tutor",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈtjuːtə(r)/",
       "ipaUs": "/ˈtuːtər/",
       "example": "His parents paid for a private tutor to help him with maths.",
-      "exampleVi": "Bố mẹ cậu ấy thuê một gia sư riêng để kèm cậu học toán."
+      "exampleVi": "Bố mẹ cậu ấy thuê một gia sư riêng để kèm cậu học toán.",
+      "definition": "a teacher who gives private lessons to one student or a small group",
+      "definitionVi": "giáo viên dạy kèm riêng cho một học sinh hoặc một nhóm nhỏ"
     }
   ]
 }

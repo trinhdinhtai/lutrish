@@ -11,7 +11,9 @@
       "ipaUk": "/ˈtrænzɪt/",
       "ipaUs": "/ˈtrænzɪt/",
       "example": "The goods are in transit.",
-      "exampleVi": "Hàng hoá đang được vận chuyển."
+      "exampleVi": "Hàng hoá đang được vận chuyển.",
+      "definition": "the movement or transport of people or goods from one place to another",
+      "definitionVi": "sự di chuyển hoặc chuyên chở người hoặc hàng hoá từ nơi này sang nơi khác"
     },
     {
       "term": "anchor",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈæŋkə(r)/",
       "ipaUs": "/ˈæŋkər/",
       "example": "The ship dropped anchor in the bay.",
-      "exampleVi": "Con tàu thả neo trong vịnh."
+      "exampleVi": "Con tàu thả neo trong vịnh.",
+      "definition": "a heavy metal tool dropped to the sea bed to keep a vessel in place",
+      "definitionVi": "dụng cụ bằng kim loại nặng được thả xuống đáy biển để giữ cho tàu thuyền ở yên một chỗ"
     },
     {
       "term": "auto",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈɔːtəʊ/",
       "ipaUs": "/ˈɔːtoʊ/",
       "example": "He drives an auto to work.",
-      "exampleVi": "Anh ấy lái xe hơi đi làm."
+      "exampleVi": "Anh ấy lái xe hơi đi làm.",
+      "definition": "a road vehicle with an engine, four wheels, and seating for a small number of people",
+      "definitionVi": "xe đường bộ có động cơ, bốn bánh và chỗ ngồi cho một số lượng ít người"
     },
     {
       "term": "breakdown",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈbreɪkdaʊn/",
       "ipaUs": "/ˈbreɪkdaʊn/",
       "example": "The car had a breakdown on the motorway.",
-      "exampleVi": "Chiếc xe bị hỏng trên đường cao tốc."
+      "exampleVi": "Chiếc xe bị hỏng trên đường cao tốc.",
+      "definition": "an occasion when a machine, vehicle, or engine stops working",
+      "definitionVi": "sự cố khi một cỗ máy, phương tiện hoặc động cơ ngừng hoạt động"
     },
     {
       "term": "carriage",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkærɪdʒ/",
       "ipaUs": "/ˈkærɪdʒ/",
       "example": "The first-class carriage was very comfortable.",
-      "exampleVi": "Toa hạng nhất rất thoải mái."
+      "exampleVi": "Toa hạng nhất rất thoải mái.",
+      "definition": "one of the separate passenger sections of a railway train",
+      "definitionVi": "một trong các khoang hành khách riêng biệt của một đoàn tàu hoả"
     },
     {
       "term": "collision",
@@ -56,7 +66,9 @@
       "ipaUk": "/kəˈlɪʒn/",
       "ipaUs": "/kəˈlɪʒn/",
       "example": "The collision between the two cars caused a traffic jam.",
-      "exampleVi": "Vụ va chạm giữa hai chiếc xe hơi đã gây tắc đường."
+      "exampleVi": "Vụ va chạm giữa hai chiếc xe hơi đã gây tắc đường.",
+      "definition": "an accident in which two or more moving things crash into each other",
+      "definitionVi": "tai nạn trong đó hai hoặc nhiều vật đang chuyển động đâm mạnh vào nhau"
     },
     {
       "term": "embark",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɪmˈbɑːk/",
       "ipaUs": "/ɪmˈbɑːrk/",
       "example": "We will embark on the ship at noon.",
-      "exampleVi": "Chúng tôi sẽ lên tàu vào buổi trưa."
+      "exampleVi": "Chúng tôi sẽ lên tàu vào buổi trưa.",
+      "definition": "to get onto a ship, aircraft, or other public vehicle for a journey",
+      "definitionVi": "bước lên một chiếc tàu thuỷ, máy bay hoặc phương tiện công cộng khác để bắt đầu chuyến đi"
     },
     {
       "term": "fleet",
@@ -74,7 +88,9 @@
       "ipaUk": "/fliːt/",
       "ipaUs": "/fliːt/",
       "example": "The fleet of ships sailed into the harbour.",
-      "exampleVi": "Hạm đội tàu tiến vào bến cảng."
+      "exampleVi": "Hạm đội tàu tiến vào bến cảng.",
+      "definition": "a group of naval ships or other military vessels operating under one commander",
+      "definitionVi": "một nhóm tàu hải quân hoặc tàu quân sự hoạt động dưới quyền một chỉ huy"
     },
     {
       "term": "foreigner",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈfɒrənə(r)/",
       "ipaUs": "/ˈfɔːrənər/",
       "example": "As a foreigner, she had to learn the local customs.",
-      "exampleVi": "Là một người nước ngoài, cô ấy phải học các phong tục địa phương."
+      "exampleVi": "Là một người nước ngoài, cô ấy phải học các phong tục địa phương.",
+      "definition": "a person who comes from another country",
+      "definitionVi": "người đến từ một quốc gia khác"
     },
     {
       "term": "gear",
@@ -92,7 +110,9 @@
       "ipaUk": "/ɡɪə(r)/",
       "ipaUs": "/ɡɪr/",
       "example": "He shifted into first gear and drove away.",
-      "exampleVi": "Anh ấy chuyển sang số một và lái xe đi."
+      "exampleVi": "Anh ấy chuyển sang số một và lái xe đi.",
+      "definition": "the set of parts in a vehicle that controls the speed and power transmitted to the wheels",
+      "definitionVi": "bộ phận trong xe cộ dùng để kiểm soát tốc độ và lực truyền tới các bánh xe"
     },
     {
       "term": "junction",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈdʒʌŋkʃn/",
       "ipaUs": "/ˈdʒʌŋkʃn/",
       "example": "Turn left at the junction of the two roads.",
-      "exampleVi": "Rẽ trái tại giao lộ của hai con đường."
+      "exampleVi": "Rẽ trái tại giao lộ của hai con đường.",
+      "definition": "the place where two or more roads, railway lines, or routes meet",
+      "definitionVi": "nơi hai hay nhiều con đường, tuyến đường sắt hoặc lộ trình gặp nhau"
     },
     {
       "term": "landmark",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈlændmɑːk/",
       "ipaUs": "/ˈlændmɑːrk/",
       "example": "The tower is a famous landmark.",
-      "exampleVi": "Toà tháp là một cột mốc nổi tiếng."
+      "exampleVi": "Toà tháp là một cột mốc nổi tiếng.",
+      "definition": "a prominent and easily recognised building or feature of an area",
+      "definitionVi": "một công trình hoặc đặc điểm nổi bật và dễ nhận ra của một khu vực"
     },
     {
       "term": "lobby",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈlɒbi/",
       "ipaUs": "/ˈlɑːbi/",
       "example": "We waited in the hotel lobby.",
-      "exampleVi": "Chúng tôi đợi ở sảnh khách sạn."
+      "exampleVi": "Chúng tôi đợi ở sảnh khách sạn.",
+      "definition": "a large open room near the entrance inside a building such as a hotel",
+      "definitionVi": "căn phòng rộng ngay gần lối vào bên trong một tòa nhà như khách sạn"
     },
     {
       "term": "motorist",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈməʊtərɪst/",
       "ipaUs": "/ˈmoʊtərɪst/",
       "example": "The motorist stopped at the red light.",
-      "exampleVi": "Người lái xe dừng lại ở đèn đỏ."
+      "exampleVi": "Người lái xe dừng lại ở đèn đỏ.",
+      "definition": "a person who drives a car",
+      "definitionVi": "người điều khiển xe ô tô"
     },
     {
       "term": "outing",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈaʊtɪŋ/",
       "ipaUs": "/ˈaʊtɪŋ/",
       "example": "The school organised an outing to the zoo.",
-      "exampleVi": "Trường đã tổ chức một chuyến đi chơi đến sở thú."
+      "exampleVi": "Trường đã tổ chức một chuyến đi chơi đến sở thú.",
+      "definition": "a short journey made for pleasure or enjoyment, often by a group of people",
+      "definitionVi": "chuyến đi ngắn để giải trí, thường do một nhóm người cùng đi"
     },
     {
       "term": "shipping",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈʃɪpɪŋ/",
       "ipaUs": "/ˈʃɪpɪŋ/",
       "example": "The shipping industry is vital to the economy.",
-      "exampleVi": "Ngành tàu bè rất quan trọng với nền kinh tế."
+      "exampleVi": "Ngành tàu bè rất quan trọng với nền kinh tế.",
+      "definition": "ships considered together as a group",
+      "definitionVi": "các con tàu được xem xét chung như một nhóm"
     },
     {
       "term": "steer",
@@ -155,7 +187,9 @@
       "ipaUk": "/stɪə(r)/",
       "ipaUs": "/stɪr/",
       "example": "He steered the boat towards the shore.",
-      "exampleVi": "Anh ấy lái con thuyền về phía bờ."
+      "exampleVi": "Anh ấy lái con thuyền về phía bờ.",
+      "definition": "to control the direction in which a vehicle or boat moves",
+      "definitionVi": "điều khiển hướng di chuyển của xe cộ hoặc tàu thuyền"
     },
     {
       "term": "suite",
@@ -164,7 +198,9 @@
       "ipaUk": "/swiːt/",
       "ipaUs": "/swiːt/",
       "example": "We booked a suite at the hotel.",
-      "exampleVi": "Chúng tôi đã đặt một dãy phòng tại khách sạn."
+      "exampleVi": "Chúng tôi đã đặt một dãy phòng tại khách sạn.",
+      "definition": "a set of connected rooms in a hotel",
+      "definitionVi": "một dãy các phòng thông nhau trong khách sạn"
     },
     {
       "term": "toll",
@@ -173,7 +209,9 @@
       "ipaUk": "/təʊl/",
       "ipaUs": "/toʊl/",
       "example": "You have to pay a toll to cross the bridge.",
-      "exampleVi": "Bạn phải trả phí cầu đường để qua cầu."
+      "exampleVi": "Bạn phải trả phí cầu đường để qua cầu.",
+      "definition": "an amount of money you must pay to use a particular road or bridge",
+      "definitionVi": "số tiền bạn phải trả để đi trên một đoạn đường hoặc cây cầu nhất định"
     },
     {
       "term": "trailer",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈtreɪlə(r)/",
       "ipaUs": "/ˈtreɪlər/",
       "example": "The lorry was pulling a trailer full of goods.",
-      "exampleVi": "Chiếc xe tải đang kéo một rơ moóc đầy hàng hoá."
+      "exampleVi": "Chiếc xe tải đang kéo một rơ moóc đầy hàng hoá.",
+      "definition": "a vehicle without an engine that is pulled by another vehicle",
+      "definitionVi": "xe không gắn động cơ được kéo bởi một phương tiện khác"
     },
     {
       "term": "vessel",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈvesl/",
       "ipaUs": "/ˈvesl/",
       "example": "The fishing vessel returned to port after a long trip.",
-      "exampleVi": "Tàu đánh cá trở về cảng sau chuyến đi dài."
+      "exampleVi": "Tàu đánh cá trở về cảng sau chuyến đi dài.",
+      "definition": "a large boat or ship",
+      "definitionVi": "thuyền lớn hoặc tàu thủy"
     }
   ]
 }

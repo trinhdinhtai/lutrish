@@ -11,7 +11,9 @@
       "ipaUk": "/əˈbɔːʃn/",
       "ipaUs": "/əˈbɔːrʃn/",
       "example": "She had an abortion due to medical reasons.",
-      "exampleVi": "Cô ấy đã phá thai vì lý do y tế."
+      "exampleVi": "Cô ấy đã phá thai vì lý do y tế.",
+      "definition": "a medical operation to end a pregnancy before a baby can be born alive",
+      "definitionVi": "thủ thuật y tế để chấm dứt thai kỳ trước khi đứa trẻ có thể chào đời khỏe mạnh"
     },
     {
       "term": "incidence",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈɪnsɪdəns/",
       "ipaUs": "/ˈɪnsɪdəns/",
       "example": "The incidence of flu increases in winter.",
-      "exampleVi": "Tỷ lệ mắc cúm tăng vào mùa đông."
+      "exampleVi": "Tỷ lệ mắc cúm tăng vào mùa đông.",
+      "definition": "the rate or frequency at which a particular event or disease occurs",
+      "definitionVi": "tỷ lệ hoặc tần suất mà một sự kiện hoặc bệnh tật cụ thể xảy ra"
     },
     {
       "term": "acute",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈkjuːt/",
       "ipaUs": "/əˈkjuːt/",
       "example": "The patient was suffering from acute pain.",
-      "exampleVi": "Bệnh nhân đang chịu đựng cơn đau cấp tính."
+      "exampleVi": "Bệnh nhân đang chịu đựng cơn đau cấp tính.",
+      "definition": "describes very severe and sudden pain or an illness that develops quickly",
+      "definitionVi": "miêu tả cơn đau rất dữ dội và đột ngột hoặc một căn bệnh phát triển nhanh chóng"
     },
     {
       "term": "bleed",
@@ -38,7 +44,9 @@
       "ipaUk": "/bliːd/",
       "ipaUs": "/bliːd/",
       "example": "His finger began to bleed after the cut.",
-      "exampleVi": "Ngón tay anh ấy bắt đầu chảy máu sau vết cắt."
+      "exampleVi": "Ngón tay anh ấy bắt đầu chảy máu sau vết cắt.",
+      "definition": "to lose blood from a cut or wound on the body",
+      "definitionVi": "mất máu từ vết cắt hoặc vết thương trên cơ thể"
     },
     {
       "term": "chronic",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkrɒnɪk/",
       "ipaUs": "/ˈkrɑːnɪk/",
       "example": "She suffers from chronic back pain.",
-      "exampleVi": "Cô ấy bị đau lưng mãn tính."
+      "exampleVi": "Cô ấy bị đau lưng mãn tính.",
+      "definition": "describes an illness or medical condition that lasts for a long time and is difficult to cure",
+      "definitionVi": "miêu tả một căn bệnh hoặc tình trạng y tế kéo dài trong thời gian dài và khó chữa khỏi"
     },
     {
       "term": "circulate",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈsɜːkjəleɪt/",
       "ipaUs": "/ˈsɜːrkjəleɪt/",
       "example": "Blood circulates through the body.",
-      "exampleVi": "Máu lưu thông khắp cơ thể."
+      "exampleVi": "Máu lưu thông khắp cơ thể.",
+      "definition": "to move continuously around inside a closed system, such as liquid inside the body",
+      "definitionVi": "di chuyển liên tục xung quanh bên trong một hệ thống kín, chẳng hạn như chất lỏng bên trong cơ thể"
     },
     {
       "term": "circulation",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˌsɜːkjəˈleɪʃn/",
       "ipaUs": "/ˌsɜːrkjəˈleɪʃn/",
       "example": "The circulation of blood is essential for life.",
-      "exampleVi": "Sự lưu thông máu là cần thiết cho sự sống."
+      "exampleVi": "Sự lưu thông máu là cần thiết cho sự sống.",
+      "definition": "the continuous movement of blood through the body powered by the heart",
+      "definitionVi": "sự chuyển động liên tục của máu qua cơ thể dưới lực đẩy của tim"
     },
     {
       "term": "clinical",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈklɪnɪkl/",
       "ipaUs": "/ˈklɪnɪkl/",
       "example": "The doctor has extensive clinical experience.",
-      "exampleVi": "Bác sĩ có kinh nghiệm lâm sàng sâu rộng."
+      "exampleVi": "Bác sĩ có kinh nghiệm lâm sàng sâu rộng.",
+      "definition": "relating to the direct medical examination and treatment of patients",
+      "definitionVi": "liên quan đến việc thăm khám và điều trị y tế trực tiếp cho bệnh nhân"
     },
     {
       "term": "counselling",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈkaʊnsəlɪŋ/",
       "ipaUs": "/ˈkaʊnsəlɪŋ/",
       "example": "She sought counselling to deal with her anxiety.",
-      "exampleVi": "Cô ấy tìm kiếm tư vấn để đối phó với sự lo lắng của mình."
+      "exampleVi": "Cô ấy tìm kiếm tư vấn để đối phó với sự lo lắng của mình.",
+      "definition": "professional advice and support given to help someone with personal or psychological problems",
+      "definitionVi": "lời khuyên và sự hỗ trợ chuyên môn được đưa ra nhằm giúp ai đó giải quyết các vấn đề cá nhân hoặc tâm lý"
     },
     {
       "term": "counsellor",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈkaʊnsələ(r)/",
       "ipaUs": "/ˈkaʊnsələr/",
       "example": "The school counsellor helped students with career choices.",
-      "exampleVi": "Cố vấn trường học đã giúp học sinh với các lựa chọn nghề nghiệp."
+      "exampleVi": "Cố vấn trường học đã giúp học sinh với các lựa chọn nghề nghiệp.",
+      "definition": "a person trained to give advice and help to people with problems",
+      "definitionVi": "người được đào tạo để đưa ra lời khuyên và giúp đỡ những người có vấn đề"
     },
     {
       "term": "deficiency",
@@ -101,7 +121,9 @@
       "ipaUk": "/dɪˈfɪʃnsi/",
       "ipaUs": "/dɪˈfɪʃnsi/",
       "example": "The deficiency of vitamins can cause health problems.",
-      "exampleVi": "Sự thiếu hụt vitamin có thể gây ra vấn đề sức khoẻ."
+      "exampleVi": "Sự thiếu hụt vitamin có thể gây ra vấn đề sức khoẻ.",
+      "definition": "the state of not having enough of something that is necessary",
+      "definitionVi": "tình trạng thiếu hụt thứ gì đó cần thiết"
     },
     {
       "term": "deteriorate",
@@ -110,7 +132,9 @@
       "ipaUk": "/dɪˈtɪəriəreɪt/",
       "ipaUs": "/dɪˈtɪriəreɪt/",
       "example": "The patient's condition began to deteriorate rapidly.",
-      "exampleVi": "Tình trạng của bệnh nhân bắt đầu xấu đi nhanh chóng."
+      "exampleVi": "Tình trạng của bệnh nhân bắt đầu xấu đi nhanh chóng.",
+      "definition": "to become worse in quality, condition, or character",
+      "definitionVi": "trở nên tồi tệ hơn về chất lượng, tình trạng hoặc tính chất"
     },
     {
       "term": "diagnose",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈdaɪəɡnəʊz/",
       "ipaUs": "/ˌdaɪəɡˈnoʊs/",
       "example": "The doctor diagnosed her with a common cold.",
-      "exampleVi": "Bác sĩ đã chẩn đoán cô ấy bị cảm lạnh thông thường."
+      "exampleVi": "Bác sĩ đã chẩn đoán cô ấy bị cảm lạnh thông thường.",
+      "definition": "to find out what illness or problem someone or something has",
+      "definitionVi": "xác định xem ai đó hoặc vật gì mắc bệnh hoặc có vấn đề gì"
     },
     {
       "term": "diagnosis",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˌdaɪəɡˈnəʊsɪs/",
       "ipaUs": "/ˌdaɪəɡˈnoʊsɪs/",
       "example": "The diagnosis of the illness took several days.",
-      "exampleVi": "Việc chẩn đoán căn bệnh đã mất vài ngày."
+      "exampleVi": "Việc chẩn đoán căn bệnh đã mất vài ngày.",
+      "definition": "the act of discovering and naming the exact illness someone has",
+      "definitionVi": "việc tìm ra và gọi tên chính xác căn bệnh mà ai đó mắc phải"
     },
     {
       "term": "donor",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈdəʊnə(r)/",
       "ipaUs": "/ˈdoʊnər/",
       "example": "The donor gave a large sum to the charity.",
-      "exampleVi": "Người hiến tặng đã trao một khoản tiền lớn cho tổ chức từ thiện."
+      "exampleVi": "Người hiến tặng đã trao một khoản tiền lớn cho tổ chức từ thiện.",
+      "definition": "a person or group that gives money, blood, or body parts to help others",
+      "definitionVi": "người hoặc nhóm cho tiền, máu hoặc các bộ phận cơ thể để giúp đỡ người khác"
     },
     {
       "term": "dose",
@@ -146,7 +176,9 @@
       "ipaUk": "/dəʊs/",
       "ipaUs": "/doʊs/",
       "example": "Take one dose of medicine every morning.",
-      "exampleVi": "Uống một liều thuốc mỗi sáng."
+      "exampleVi": "Uống một liều thuốc mỗi sáng.",
+      "definition": "an amount of medicine that is taken at one time",
+      "definitionVi": "lượng thuốc được dùng trong một lần"
     },
     {
       "term": "drown",
@@ -155,7 +187,9 @@
       "ipaUk": "/draʊn/",
       "ipaUs": "/draʊn/",
       "example": "He almost drowned in the river.",
-      "exampleVi": "Anh ấy suýt chết đuối dưới sông."
+      "exampleVi": "Anh ấy suýt chết đuối dưới sông.",
+      "definition": "to die by being underwater and unable to breathe",
+      "definitionVi": "chết vì ở dưới nước và không thể thở được"
     },
     {
       "term": "epidemic",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˌepɪˈdemɪk/",
       "ipaUs": "/ˌepɪˈdemɪk/",
       "example": "The epidemic spread quickly through the city.",
-      "exampleVi": "Dịch bệnh đã lan nhanh khắp thành phố."
+      "exampleVi": "Dịch bệnh đã lan nhanh khắp thành phố.",
+      "definition": "a large number of cases of an illness that spread quickly among many people",
+      "definitionVi": "nhiều ca bệnh lây lan nhanh chóng trong cộng đồng"
     },
     {
       "term": "fatal",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈfeɪtl/",
       "ipaUs": "/ˈfeɪtl/",
       "example": "The accident was fatal.",
-      "exampleVi": "Tai nạn đó đã gây chết người."
+      "exampleVi": "Tai nạn đó đã gây chết người.",
+      "definition": "causing or ending in death",
+      "definitionVi": "gây ra hoặc dẫn đến cái chết"
     },
     {
       "term": "flesh",
@@ -182,7 +220,9 @@
       "ipaUk": "/fleʃ/",
       "ipaUs": "/fleʃ/",
       "example": "The wound cut deep into the flesh.",
-      "exampleVi": "Vết thương cắt sâu vào thịt."
+      "exampleVi": "Vết thương cắt sâu vào thịt.",
+      "definition": "the soft part of an animal or human body between the bones and the skin",
+      "definitionVi": "phần mềm của cơ thể động vật hoặc con người nằm giữa xương và da"
     },
     {
       "term": "gut",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɡʌt/",
       "ipaUs": "/ɡʌt/",
       "example": "The surgeon removed a section of the patient's gut.",
-      "exampleVi": "Bác sĩ phẫu thuật đã cắt bỏ một đoạn ruột của bệnh nhân."
+      "exampleVi": "Bác sĩ phẫu thuật đã cắt bỏ một đoạn ruột của bệnh nhân.",
+      "definition": "the long tube in the body through which food passes and is digested",
+      "definitionVi": "đoạn ống dài trong cơ thể nơi thức ăn đi qua và được tiêu hóa"
     },
     {
       "term": "infect",
@@ -200,7 +242,9 @@
       "ipaUk": "/ɪnˈfekt/",
       "ipaUs": "/ɪnˈfekt/",
       "example": "The virus can infect people through the air.",
-      "exampleVi": "Vi-rút có thể lây nhiễm cho người qua không khí."
+      "exampleVi": "Vi-rút có thể lây nhiễm cho người qua không khí.",
+      "definition": "to pass an illness or disease to another person or living thing",
+      "definitionVi": "truyền bệnh tật sang người hoặc sinh vật khác"
     },
     {
       "term": "inject",
@@ -209,7 +253,9 @@
       "ipaUk": "/ɪnˈdʒekt/",
       "ipaUs": "/ɪnˈdʒekt/",
       "example": "The nurse will inject the vaccine into your arm.",
-      "exampleVi": "Y tá sẽ tiêm vắc-xin vào cánh tay của bạn."
+      "exampleVi": "Y tá sẽ tiêm vắc-xin vào cánh tay của bạn.",
+      "definition": "to put a drug or other liquid into a body using a needle",
+      "definitionVi": "đưa thuốc hoặc chất lỏng khác vào cơ thể bằng kim tiêm"
     },
     {
       "term": "injection",
@@ -218,7 +264,9 @@
       "ipaUk": "/ɪnˈdʒekʃn/",
       "ipaUs": "/ɪnˈdʒekʃn/",
       "example": "The doctor gave him an injection for the pain.",
-      "exampleVi": "Bác sĩ đã tiêm cho anh ấy một mũi để giảm đau."
+      "exampleVi": "Bác sĩ đã tiêm cho anh ấy một mũi để giảm đau.",
+      "definition": "the act of putting a liquid into someone's body with a needle",
+      "definitionVi": "hành động đưa chất lỏng vào cơ thể ai đó bằng kim tiêm"
     },
     {
       "term": "intake",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈɪnteɪk/",
       "ipaUs": "/ˈɪnteɪk/",
       "example": "The doctor advised him to reduce his salt intake.",
-      "exampleVi": "Bác sĩ khuyên anh ấy giảm lượng muối nạp vào."
+      "exampleVi": "Bác sĩ khuyên anh ấy giảm lượng muối nạp vào.",
+      "definition": "the amount of food, drink, or other substance that you take into your body",
+      "definitionVi": "lượng thức ăn, nước uống hoặc chất khác mà bạn nạp vào cơ thể"
     },
     {
       "term": "kidney",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈkɪdni/",
       "ipaUs": "/ˈkɪdni/",
       "example": "He donated a kidney to his brother.",
-      "exampleVi": "Anh ấy đã hiến một quả thận cho anh trai mình."
+      "exampleVi": "Anh ấy đã hiến một quả thận cho anh trai mình.",
+      "definition": "one of the two organs in your body that clean the blood and make urine",
+      "definitionVi": "một trong hai cơ quan trong cơ thể có chức năng lọc máu và tạo ra nước tiểu"
     },
     {
       "term": "lap",
@@ -245,7 +297,9 @@
       "ipaUk": "/læp/",
       "ipaUs": "/læp/",
       "example": "The child sat on her mother's lap.",
-      "exampleVi": "Đứa trẻ ngồi trong lòng mẹ."
+      "exampleVi": "Đứa trẻ ngồi trong lòng mẹ.",
+      "definition": "the flat top area of your legs when you are sitting down",
+      "definitionVi": "phần mặt trên phẳng của đôi chân khi bạn đang ngồi"
     },
     {
       "term": "lethal",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈliːθl/",
       "ipaUs": "/ˈliːθl/",
       "example": "The snake's venom is lethal to small animals.",
-      "exampleVi": "Nọc độc của con rắn gây chết người đối với động vật nhỏ."
+      "exampleVi": "Nọc độc của con rắn gây chết người đối với động vật nhỏ.",
+      "definition": "able to cause death",
+      "definitionVi": "có khả năng gây tử vong"
     },
     {
       "term": "limb",
@@ -263,7 +319,9 @@
       "ipaUk": "/lɪm/",
       "ipaUs": "/lɪm/",
       "example": "The monkey uses its limbs to swing from tree to tree.",
-      "exampleVi": "Con khỉ sử dụng các chi của nó để đu từ cây này sang cây khác."
+      "exampleVi": "Con khỉ sử dụng các chi của nó để đu từ cây này sang cây khác.",
+      "definition": "an arm, a leg, or a wing of a person or animal",
+      "definitionVi": "cánh tay, cẳng chân hoặc cánh của người hay động vật"
     },
     {
       "term": "liver",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈlɪvə(r)/",
       "ipaUs": "/ˈlɪvər/",
       "example": "Alcohol can damage the liver.",
-      "exampleVi": "Rượu có thể gây hại cho gan."
+      "exampleVi": "Rượu có thể gây hại cho gan.",
+      "definition": "a large body organ that cleans the blood and produces chemicals to digest food",
+      "definitionVi": "cơ quan lớn trong cơ thể lọc máu và sản sinh chất giúp tiêu hóa thức ăn"
     },
     {
       "term": "meditation",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˌmedɪˈteɪʃn/",
       "ipaUs": "/ˌmedɪˈteɪʃn/",
       "example": "She practises meditation every morning to reduce stress.",
-      "exampleVi": "Cô ấy tập thiền định mỗi sáng để giảm căng thẳng."
+      "exampleVi": "Cô ấy tập thiền định mỗi sáng để giảm căng thẳng.",
+      "definition": "the practice of focusing the mind in silence to calm yourself and relax",
+      "definitionVi": "việc rèn luyện tập trung tâm trí trong yên lặng để bình tĩnh và thư giãn"
     },
     {
       "term": "optical",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈɒptɪkl/",
       "ipaUs": "/ˈɑːptɪkl/",
       "example": "The optical illusion tricked my eyes.",
-      "exampleVi": "Ảo ảnh quang học đánh lừa mắt tôi."
+      "exampleVi": "Ảo ảnh quang học đánh lừa mắt tôi.",
+      "definition": "connected with the eyes or the ability to see",
+      "definitionVi": "liên quan đến đôi mắt hoặc khả năng nhìn"
     },
     {
       "term": "outbreak",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈaʊtbreɪk/",
       "ipaUs": "/ˈaʊtbreɪk/",
       "example": "The outbreak of the virus caused widespread panic.",
-      "exampleVi": "Sự bùng phát của virus đã gây ra sự hoảng loạn lan rộng."
+      "exampleVi": "Sự bùng phát của virus đã gây ra sự hoảng loạn lan rộng.",
+      "definition": "a sudden start of something dangerous or unpleasant such as a disease or war",
+      "definitionVi": "sự bùng phát đột ngột của điều nguy hiểm hoặc khó chịu như bệnh tật hay chiến tranh"
     },
     {
       "term": "physician",
@@ -308,7 +374,9 @@
       "ipaUk": "/fɪˈzɪʃn/",
       "ipaUs": "/fɪˈzɪʃn/",
       "example": "The physician prescribed some medicine.",
-      "exampleVi": "Bác sĩ nội khoa kê một số thuốc."
+      "exampleVi": "Bác sĩ nội khoa kê một số thuốc.",
+      "definition": "a medical doctor who treats sick people, especially not using surgery",
+      "definitionVi": "bác sĩ y khoa điều trị bệnh nhân, đặc biệt là không dùng phẫu thuật"
     },
     {
       "term": "pregnancy",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈpreɡnənsi/",
       "ipaUs": "/ˈpreɡnənsi/",
       "example": "She had a healthy pregnancy.",
-      "exampleVi": "Cô ấy đã có một thai kỳ khoẻ mạnh."
+      "exampleVi": "Cô ấy đã có một thai kỳ khoẻ mạnh.",
+      "definition": "the state of having a developing baby inside the body before birth",
+      "definitionVi": "tình trạng có thai nhi đang phát triển trong cơ thể trước khi sinh"
     },
     {
       "term": "prescribe",
@@ -326,7 +396,9 @@
       "ipaUk": "/prɪˈskraɪb/",
       "ipaUs": "/prɪˈskraɪb/",
       "example": "The doctor prescribed antibiotics for the infection.",
-      "exampleVi": "Bác sĩ đã kê đơn thuốc kháng sinh cho nhiễm trùng."
+      "exampleVi": "Bác sĩ đã kê đơn thuốc kháng sinh cho nhiễm trùng.",
+      "definition": "to say what medical treatment or medicine a sick person should have",
+      "definitionVi": "chỉ định cách điều trị hoặc loại thuốc mà người bệnh nên dùng"
     },
     {
       "term": "prescription",
@@ -335,7 +407,9 @@
       "ipaUk": "/prɪˈskrɪpʃn/",
       "ipaUs": "/prɪˈskrɪpʃn/",
       "example": "You need a prescription to buy this medicine.",
-      "exampleVi": "Bạn cần đơn thuốc để mua thuốc này."
+      "exampleVi": "Bạn cần đơn thuốc để mua thuốc này.",
+      "definition": "a paper written by a doctor that allows you to get a particular medicine",
+      "definitionVi": "tờ giấy do bác sĩ viết cho phép bạn mua một loại thuốc cụ thể"
     },
     {
       "term": "prevention",
@@ -344,7 +418,9 @@
       "ipaUk": "/prɪˈvenʃn/",
       "ipaUs": "/prɪˈvenʃn/",
       "example": "Prevention is better than cure.",
-      "exampleVi": "Phòng bệnh hơn chữa bệnh."
+      "exampleVi": "Phòng bệnh hơn chữa bệnh.",
+      "definition": "the act of stopping something bad from happening",
+      "definitionVi": "hành động ngăn chặn một điều xấu xảy ra"
     },
     {
       "term": "psychiatric",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˌsaɪkiˈætrɪk/",
       "ipaUs": "/ˌsaɪkiˈætrɪk/",
       "example": "He was admitted to a psychiatric hospital.",
-      "exampleVi": "Anh ấy đã được đưa vào bệnh viện tâm thần."
+      "exampleVi": "Anh ấy đã được đưa vào bệnh viện tâm thần.",
+      "definition": "connected with the treatment of mental illnesses",
+      "definitionVi": "liên quan đến việc điều trị các bệnh về tâm thần"
     },
     {
       "term": "pulse",
@@ -362,7 +440,9 @@
       "ipaUk": "/pʌls/",
       "ipaUs": "/pʌls/",
       "example": "The nurse checked his pulse to see if his heart was beating normally.",
-      "exampleVi": "Y tá kiểm tra mạch của anh ấy để xem tim có đập bình thường không."
+      "exampleVi": "Y tá kiểm tra mạch của anh ấy để xem tim có đập bình thường không.",
+      "definition": "the regular beat of blood through your body as your heart pumps it",
+      "definitionVi": "nhịp đập đều đặn của máu trong cơ thể khi tim bơm máu"
     },
     {
       "term": "rehabilitation",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˌriːəˌbɪlɪˈteɪʃn/",
       "ipaUs": "/ˌriːəˌbɪlɪˈteɪʃn/",
       "example": "The prison offers rehabilitation programmes for offenders.",
-      "exampleVi": "Nhà tù có các chương trình phục hồi cho người phạm tội."
+      "exampleVi": "Nhà tù có các chương trình phục hồi cho người phạm tội.",
+      "definition": "the process of helping someone return to a normal, healthy life after illness or crime",
+      "definitionVi": "quá trình giúp ai đó trở lại cuộc sống bình thường, khỏe mạnh sau bệnh tật hoặc phạm tội"
     },
     {
       "term": "remedy",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈremədi/",
       "ipaUs": "/ˈremədi/",
       "example": "There is no simple remedy for unemployment.",
-      "exampleVi": "Không có cách khắc phục đơn giản nào cho nạn thất nghiệp."
+      "exampleVi": "Không có cách khắc phục đơn giản nào cho nạn thất nghiệp.",
+      "definition": "a way of dealing with or solving a difficult problem",
+      "definitionVi": "cách giải quyết hoặc xử lý một vấn đề khó khăn"
     },
     {
       "term": "sensation",
@@ -389,7 +473,9 @@
       "ipaUk": "/senˈseɪʃn/",
       "ipaUs": "/senˈseɪʃn/",
       "example": "I felt a tingling sensation in my fingers.",
-      "exampleVi": "Tôi cảm thấy một cảm giác ngứa ran ở các ngón tay."
+      "exampleVi": "Tôi cảm thấy một cảm giác ngứa ran ở các ngón tay.",
+      "definition": "a physical feeling that you experience through your senses",
+      "definitionVi": "cảm giác thể chất mà bạn trải qua thông qua các giác quan"
     },
     {
       "term": "spine",
@@ -398,7 +484,9 @@
       "ipaUk": "/spaɪn/",
       "ipaUs": "/spaɪn/",
       "example": "He injured his spine in a serious car accident.",
-      "exampleVi": "Anh ấy bị thương xương sống trong một vụ tai nạn xe hơi nghiêm trọng."
+      "exampleVi": "Anh ấy bị thương xương sống trong một vụ tai nạn xe hơi nghiêm trọng.",
+      "definition": "the line of bones down the middle of the back that protects the main nerves",
+      "definitionVi": "chuỗi xương chạy dọc giữa lưng giúp bảo vệ các dây thần kinh chính"
     },
     {
       "term": "stab",
@@ -407,7 +495,9 @@
       "ipaUk": "/stæb/",
       "ipaUs": "/stæb/",
       "example": "He stabbed the man with a knife.",
-      "exampleVi": "Anh ta đâm người đàn ông bằng dao."
+      "exampleVi": "Anh ta đâm người đàn ông bằng dao.",
+      "definition": "to push a sharp, pointed object like a knife into someone or something",
+      "definitionVi": "đâm một vật sắc nhọn như dao vào ai đó hoặc vật gì"
     },
     {
       "term": "strain",
@@ -416,7 +506,9 @@
       "ipaUk": "/streɪn/",
       "ipaUs": "/streɪn/",
       "example": "The strain of working long hours affected his health.",
-      "exampleVi": "Sự căng thẳng do làm việc nhiều giờ ảnh hưởng đến sức khoẻ của anh ấy."
+      "exampleVi": "Sự căng thẳng do làm việc nhiều giờ ảnh hưởng đến sức khoẻ của anh ấy.",
+      "definition": "mental or physical pressure caused by great effort, worry, or difficulty",
+      "definitionVi": "áp lực tinh thần hoặc thể chất do nỗ lực lớn, lo lắng hoặc khó khăn gây ra"
     },
     {
       "term": "surgical",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈsɜːdʒɪkl/",
       "ipaUs": "/ˈsɜːrdʒɪkl/",
       "example": "The surgical instruments were sterilised.",
-      "exampleVi": "Các dụng cụ phẫu thuật đã được khử trùng."
+      "exampleVi": "Các dụng cụ phẫu thuật đã được khử trùng.",
+      "definition": "connected with or used for medical operations involving cutting the body",
+      "definitionVi": "liên quan đến hoặc được dùng cho các cuộc mổ phẫu thuật cắt cơ thể"
     },
     {
       "term": "syndrome",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈsɪndrəʊm/",
       "ipaUs": "/ˈsɪndroʊm/",
       "example": "Down syndrome is a genetic disorder.",
-      "exampleVi": "Hội chứng Down là một rối loạn di truyền."
+      "exampleVi": "Hội chứng Down là một rối loạn di truyền.",
+      "definition": "a group of medical symptoms that together show a particular illness",
+      "definitionVi": "một nhóm các triệu chứng y tế kết hợp lại chỉ ra một bệnh cụ thể"
     },
     {
       "term": "tobacco",
@@ -443,7 +539,9 @@
       "ipaUk": "/təˈbækəʊ/",
       "ipaUs": "/təˈbækoʊ/",
       "example": "He smokes tobacco in his pipe.",
-      "exampleVi": "Ông ấy hút thuốc lá bằng tẩu."
+      "exampleVi": "Ông ấy hút thuốc lá bằng tẩu.",
+      "definition": "the dried leaves of a plant used for smoking in cigarettes or pipes",
+      "definitionVi": "lá cây khô được dùng để hút trong điếu thuốc hoặc tẩu thuốc"
     },
     {
       "term": "trauma",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈtrɔːmə/",
       "ipaUs": "/ˈtrɔːmə/",
       "example": "She suffered years of trauma after the war.",
-      "exampleVi": "Cô ấy chịu sang chấn tâm lý nhiều năm sau chiến tranh."
+      "exampleVi": "Cô ấy chịu sang chấn tâm lý nhiều năm sau chiến tranh.",
+      "definition": "severe emotional shock and distress caused by a very bad or frightening experience",
+      "definitionVi": "cú sốc và đau khổ tâm lý nặng nề do trải nghiệm rất tồi tệ hoặc đáng sợ gây ra"
     },
     {
       "term": "vein",
@@ -461,7 +561,9 @@
       "ipaUk": "/veɪn/",
       "ipaUs": "/veɪn/",
       "example": "The nurse found a vein in my arm to take blood.",
-      "exampleVi": "Y tá tìm thấy một tĩnh mạch trên cánh tay tôi để lấy máu."
+      "exampleVi": "Y tá tìm thấy một tĩnh mạch trên cánh tay tôi để lấy máu.",
+      "definition": "any of the tubes in the body through which blood flows towards the heart",
+      "definitionVi": "bất kỳ ống nào trong cơ thể dẫn máu chảy về tim"
     },
     {
       "term": "ward",
@@ -470,7 +572,9 @@
       "ipaUk": "/wɔːd/",
       "ipaUs": "/wɔːrd/",
       "example": "She is recovering in the maternity ward.",
-      "exampleVi": "Cô ấy đang hồi phục trong phòng bệnh phụ sản."
+      "exampleVi": "Cô ấy đang hồi phục trong phòng bệnh phụ sản.",
+      "definition": "a large room or section in a hospital with beds for people who need medical care",
+      "definitionVi": "phòng lớn hoặc một khu trong bệnh viện có giường cho người cần chăm sóc y tế"
     },
     {
       "term": "well-being",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈwel biːɪŋ/",
       "ipaUs": "/ˈwel biːɪŋ/",
       "example": "Regular exercise contributes to overall well-being.",
-      "exampleVi": "Tập thể dục thường xuyên góp phần vào sự khoẻ mạnh tổng thể."
+      "exampleVi": "Tập thể dục thường xuyên góp phần vào sự khoẻ mạnh tổng thể.",
+      "definition": "the state of being healthy, happy, and comfortable",
+      "definitionVi": "tình trạng khoẻ mạnh, hạnh phúc và thoải mái"
     },
     {
       "term": "workout",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈwɜːkaʊt/",
       "ipaUs": "/ˈwɜːrkaʊt/",
       "example": "She always feels energised after a good workout.",
-      "exampleVi": "Cô ấy luôn cảm thấy tràn đầy năng lượng sau một buổi tập thể dục tốt."
+      "exampleVi": "Cô ấy luôn cảm thấy tràn đầy năng lượng sau một buổi tập thể dục tốt.",
+      "definition": "a period of physical exercise or training to improve fitness",
+      "definitionVi": "khoảng thời gian tập thể dục hoặc rèn luyện thể chất để nâng cao thể lực"
     }
   ]
 }

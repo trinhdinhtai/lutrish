@@ -11,7 +11,9 @@
       "ipaUk": "/kɑːd/",
       "ipaUs": "/kɑːrd/",
       "example": "She paid for the meal with her credit card.",
-      "exampleVi": "Cô ấy trả tiền bữa ăn bằng thẻ tín dụng."
+      "exampleVi": "Cô ấy trả tiền bữa ăn bằng thẻ tín dụng.",
+      "definition": "a small piece of plastic from a bank used to pay for things or take out money",
+      "definitionVi": "một mảnh nhựa nhỏ từ ngân hàng dùng để thanh toán hoặc rút tiền"
     },
     {
       "term": "cent",
@@ -20,7 +22,9 @@
       "ipaUk": "/sent/",
       "ipaUs": "/sent/",
       "example": "This pen costs fifty cents.",
-      "exampleVi": "Cây bút này giá năm mươi xu."
+      "exampleVi": "Cây bút này giá năm mươi xu.",
+      "definition": "a small coin or unit of money equal to one hundredth of a dollar or euro",
+      "definitionVi": "đồng xu nhỏ hoặc đơn vị tiền tệ bằng một phần một trăm đô la hoặc euro"
     },
     {
       "term": "cheap",
@@ -29,7 +33,9 @@
       "ipaUk": "/tʃiːp/",
       "ipaUs": "/tʃiːp/",
       "example": "This shirt is very cheap.",
-      "exampleVi": "Cái áo này rất rẻ."
+      "exampleVi": "Cái áo này rất rẻ.",
+      "definition": "costing little money or lower in price than expected",
+      "definitionVi": "tốn ít tiền hoặc có giá thấp hơn mức mong đợi"
     },
     {
       "term": "dollar",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈdɒlə(r)/",
       "ipaUs": "/ˈdɑːlər/",
       "example": "This book costs ten dollars.",
-      "exampleVi": "Cuốn sách này giá mười đô la."
+      "exampleVi": "Cuốn sách này giá mười đô la.",
+      "definition": "the unit of money used in the US, Canada, and some other countries",
+      "definitionVi": "đơn vị tiền tệ được sử dụng ở Mỹ, Canada và một số quốc gia khác"
     },
     {
       "term": "euro",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈjʊərəʊ/",
       "ipaUs": "/ˈjʊroʊ/",
       "example": "I have one euro in my pocket.",
-      "exampleVi": "Tôi có một đồng euro trong túi."
+      "exampleVi": "Tôi có một đồng euro trong túi.",
+      "definition": "the unit of money used in many European countries",
+      "definitionVi": "đơn vị tiền tệ được sử dụng ở nhiều nước châu Âu"
     },
     {
       "term": "expensive",
@@ -56,7 +66,9 @@
       "ipaUk": "/ɪkˈspensɪv/",
       "ipaUs": "/ɪkˈspensɪv/",
       "example": "This restaurant is too expensive for us.",
-      "exampleVi": "Nhà hàng này quá đắt đối với chúng tôi."
+      "exampleVi": "Nhà hàng này quá đắt đối với chúng tôi.",
+      "definition": "costing a lot of money",
+      "definitionVi": "tốn rất nhiều tiền"
     },
     {
       "term": "market",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈmɑːkɪt/",
       "ipaUs": "/ˈmɑːrkɪt/",
       "example": "We buy fresh vegetables at the market.",
-      "exampleVi": "Chúng tôi mua rau tươi ở chợ."
+      "exampleVi": "Chúng tôi mua rau tươi ở chợ.",
+      "definition": "an open space or building where people buy and sell goods and food",
+      "definitionVi": "khu vực mở hoặc tòa nhà nơi mọi người mua bán hàng hóa và thực phẩm"
     },
     {
       "term": "pound",
@@ -74,7 +88,9 @@
       "ipaUk": "/paʊnd/",
       "ipaUs": "/paʊnd/",
       "example": "It costs ten pounds.",
-      "exampleVi": "Nó có giá mười bảng Anh."
+      "exampleVi": "Nó có giá mười bảng Anh.",
+      "definition": "the unit of money used in the UK and some other countries",
+      "definitionVi": "đơn vị tiền tệ được sử dụng ở Vương quốc Anh và một số quốc gia khác"
     },
     {
       "term": "rich",
@@ -83,7 +99,9 @@
       "ipaUk": "/rɪtʃ/",
       "ipaUs": "/rɪtʃ/",
       "example": "He is a rich man.",
-      "exampleVi": "Ông ấy là một người đàn ông giàu có."
+      "exampleVi": "Ông ấy là một người đàn ông giàu có.",
+      "definition": "having a lot of money, houses, or valuable things",
+      "definitionVi": "có nhiều tiền, nhà cửa hoặc đồ đạc có giá trị"
     },
     {
       "term": "spend",
@@ -92,7 +110,9 @@
       "ipaUk": "/spend/",
       "ipaUs": "/spend/",
       "example": "I spend a lot of money on books.",
-      "exampleVi": "Tôi tiêu nhiều tiền vào sách."
+      "exampleVi": "Tôi tiêu nhiều tiền vào sách.",
+      "definition": "to pay out money to buy goods or services",
+      "definitionVi": "trả tiền để mua hàng hóa hoặc dịch vụ"
     }
   ]
 }

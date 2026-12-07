@@ -11,7 +11,9 @@
       "ipaUk": "/ɡreɪd/",
       "ipaUs": "/ɡreɪd/",
       "example": "I got a good grade on my test.",
-      "exampleVi": "Tôi đã đạt điểm tốt trong bài kiểm tra."
+      "exampleVi": "Tôi đã đạt điểm tốt trong bài kiểm tra.",
+      "definition": "a mark or score given to show how good a student's work is",
+      "definitionVi": "điểm số được cho để thể hiện mức độ tốt trong bài làm của học sinh"
     },
     {
       "term": "revise",
@@ -20,7 +22,9 @@
       "ipaUk": "/rɪˈvaɪz/",
       "ipaUs": "/rɪˈvaɪz/",
       "example": "She needs to revise her essay before submitting it.",
-      "exampleVi": "Cô ấy cần sửa đổi bài luận trước khi nộp."
+      "exampleVi": "Cô ấy cần sửa đổi bài luận trước khi nộp.",
+      "definition": "to change or improve a piece of writing or an idea",
+      "definitionVi": "thay đổi hoặc cải thiện một bài viết hoặc một ý tưởng"
     },
     {
       "term": "academic",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˌækəˈdemɪk/",
       "ipaUs": "/ˌækəˈdemɪk/",
       "example": "She has a strong academic background.",
-      "exampleVi": "Cô ấy có nền tảng học thuật vững chắc."
+      "exampleVi": "Cô ấy có nền tảng học thuật vững chắc.",
+      "definition": "relating to schools, colleges, and studying rather than practical skills",
+      "definitionVi": "liên quan đến trường học, đại học và việc học tập hơn là kỹ năng thực hành"
     },
     {
       "term": "advanced",
@@ -38,7 +44,9 @@
       "ipaUk": "/ədˈvɑːnst/",
       "ipaUs": "/ədˈvænst/",
       "example": "She is taking an advanced English course this term.",
-      "exampleVi": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao."
+      "exampleVi": "Học kỳ này cô ấy đang theo một khoá tiếng Anh nâng cao.",
+      "definition": "at a high or difficult level of study or development",
+      "definitionVi": "ở mức độ học tập hoặc phát triển cao hay phức tạp"
     },
     {
       "term": "assignment",
@@ -47,7 +55,9 @@
       "ipaUk": "/əˈsaɪnmənt/",
       "ipaUs": "/əˈsaɪnmənt/",
       "example": "I have a maths assignment due tomorrow.",
-      "exampleVi": "Tôi có bài tập toán phải nộp vào ngày mai."
+      "exampleVi": "Tôi có bài tập toán phải nộp vào ngày mai.",
+      "definition": "a piece of work given to someone, especially a student, as part of their studies",
+      "definitionVi": "phần việc được giao cho ai đó, đặc biệt là học sinh, như một phần bài học"
     },
     {
       "term": "campus",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈkæmpəs/",
       "ipaUs": "/ˈkæmpəs/",
       "example": "The students walked across the campus.",
-      "exampleVi": "Các sinh viên đi bộ qua khuôn viên trường."
+      "exampleVi": "Các sinh viên đi bộ qua khuôn viên trường.",
+      "definition": "the land and buildings of a university, college, or school",
+      "definitionVi": "khu đất và các toà nhà của một trường đại học, cao đẳng hoặc trường học"
     },
     {
       "term": "educate",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈedʒukeɪt/",
       "ipaUs": "/ˈedʒukeɪt/",
       "example": "She was educated at a school in London.",
-      "exampleVi": "Cô ấy được học ở một trường tại London."
+      "exampleVi": "Cô ấy được học ở một trường tại London.",
+      "definition": "to teach someone at a school, college, or university over a period of time",
+      "definitionVi": "dạy dỗ ai đó tại trường học, cao đẳng hoặc đại học qua một khoảng thời gian"
     },
     {
       "term": "educated",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈedʒukeɪtɪd/",
       "ipaUs": "/ˈedʒukeɪtɪd/",
       "example": "She is an educated woman with a master's degree.",
-      "exampleVi": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ."
+      "exampleVi": "Cô ấy là một phụ nữ có học thức với bằng thạc sĩ.",
+      "definition": "having a high level of knowledge gained from schooling and study",
+      "definitionVi": "có trình độ hiểu biết cao thu nhận được từ trường lớp và việc học tập"
     },
     {
       "term": "educational",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˌedʒuˈkeɪʃənl/",
       "ipaUs": "/ˌedʒuˈkeɪʃənl/",
       "example": "We watched an educational video about animals.",
-      "exampleVi": "Chúng tôi đã xem một video giáo dục về động vật."
+      "exampleVi": "Chúng tôi đã xem một video giáo dục về động vật.",
+      "definition": "providing useful knowledge or connected with teaching and learning",
+      "definitionVi": "cung cấp kiến thức hữu ích hoặc liên quan đến việc dạy và học"
     },
     {
       "term": "graduate",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈɡrædʒueɪt/",
       "ipaUs": "/ˈɡrædʒueɪt/",
       "example": "She graduated from university last year.",
-      "exampleVi": "Cô ấy đã tốt nghiệp đại học năm ngoái."
+      "exampleVi": "Cô ấy đã tốt nghiệp đại học năm ngoái.",
+      "definition": "to successfully complete a degree or course of study at a school or college",
+      "definitionVi": "hoàn thành thành công một văn bằng hoặc khoá học tại trường học hoặc đại học"
     },
     {
       "term": "laboratory",
@@ -101,7 +121,9 @@
       "ipaUk": "/ləˈbɒrətri/",
       "ipaUs": "/ˈlæbrətɔːri/",
       "example": "The scientist works in a laboratory.",
-      "exampleVi": "Nhà khoa học làm việc trong một phòng thí nghiệm."
+      "exampleVi": "Nhà khoa học làm việc trong một phòng thí nghiệm.",
+      "definition": "a room or building used for scientific tests, experiments, or teaching",
+      "definitionVi": "căn phòng hoặc tòa nhà dùng để thử nghiệm, nghiên cứu khoa học hoặc giảng dạy"
     },
     {
       "term": "literature",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈlɪtrətʃə(r)/",
       "ipaUs": "/ˈlɪtrətʃər/",
       "example": "She studied English literature at university.",
-      "exampleVi": "Cô ấy học văn học Anh ở đại học."
+      "exampleVi": "Cô ấy học văn học Anh ở đại học.",
+      "definition": "books and other writings that are considered to have artistic or cultural value",
+      "definitionVi": "sách và các tác phẩm viết khác được xem là có giá trị nghệ thuật hoặc văn hóa"
     },
     {
       "term": "qualification",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌkwɒlɪfɪˈkeɪʃn/",
       "ipaUs": "/ˌkwɑːlɪfɪˈkeɪʃn/",
       "example": "He has the necessary qualifications for the job.",
-      "exampleVi": "Anh ấy có các bằng cấp cần thiết cho công việc."
+      "exampleVi": "Anh ấy có các bằng cấp cần thiết cho công việc.",
+      "definition": "an official record showing that you have finished a course or have a particular skill",
+      "definitionVi": "chứng nhận chính thức cho thấy bạn đã hoàn thành một khóa học hoặc có kỹ năng cụ thể"
     },
     {
       "term": "qualified",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈkwɒlɪfaɪd/",
       "ipaUs": "/ˈkwɑːlɪfaɪd/",
       "example": "He is a qualified teacher.",
-      "exampleVi": "Anh ấy là một giáo viên đủ tiêu chuẩn."
+      "exampleVi": "Anh ấy là một giáo viên đủ tiêu chuẩn.",
+      "definition": "having the knowledge, skill, or official papers needed to do a particular job",
+      "definitionVi": "có kiến thức, kỹ năng hoặc giấy tờ chính thức cần thiết để làm một công việc"
     },
     {
       "term": "qualify",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈkwɒlɪfaɪ/",
       "ipaUs": "/ˈkwɑːlɪfaɪ/",
       "example": "She qualified as a doctor last year.",
-      "exampleVi": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái."
+      "exampleVi": "Cô ấy đã đủ điều kiện trở thành bác sĩ năm ngoái.",
+      "definition": "to successfully finish a course of study or pass tests to get into a profession",
+      "definitionVi": "hoàn thành xuất sắc một khóa học hoặc vượt qua các bài kiểm tra để hành nghề"
     },
     {
       "term": "reference",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈrefrəns/",
       "ipaUs": "/ˈrefrəns/",
       "example": "You need to include a list of references at the end of your essay.",
-      "exampleVi": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận."
+      "exampleVi": "Bạn cần bao gồm danh sách tài liệu tham khảo ở cuối bài luận.",
+      "definition": "a mention of a book, article, or person where information was found",
+      "definitionVi": "sự nhắc đến một cuốn sách, bài báo hoặc người là nơi tìm thấy thông tin"
     },
     {
       "term": "secondary",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈsekəndri/",
       "ipaUs": "/ˈsekənderi/",
       "example": "She teaches at a secondary school.",
-      "exampleVi": "Cô ấy dạy ở một trường trung học."
+      "exampleVi": "Cô ấy dạy ở một trường trung học.",
+      "definition": "relating to the education of children usually between the ages of 11 and 18",
+      "definitionVi": "liên quan đến việc giáo dục học sinh thường ở độ tuổi từ 11 đến 18"
     }
   ]
 }

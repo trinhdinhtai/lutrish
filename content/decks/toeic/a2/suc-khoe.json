@@ -11,7 +11,9 @@
       "ipaUk": "/ˈfɪzɪkl/",
       "ipaUs": "/ˈfɪzɪkl/",
       "example": "He does physical exercise every morning.",
-      "exampleVi": "Anh ấy tập thể dục thể chất mỗi sáng."
+      "exampleVi": "Anh ấy tập thể dục thể chất mỗi sáng.",
+      "definition": "relating to the body rather than the mind",
+      "definitionVi": "liên quan đến cơ thể hơn là tâm trí"
     },
     {
       "term": "stress",
@@ -20,7 +22,9 @@
       "ipaUk": "/stres/",
       "ipaUs": "/stres/",
       "example": "Too much stress can make you ill.",
-      "exampleVi": "Quá nhiều căng thẳng có thể khiến bạn bị bệnh."
+      "exampleVi": "Quá nhiều căng thẳng có thể khiến bạn bị bệnh.",
+      "definition": "continuous feelings of worry and tension caused by difficult life situations",
+      "definitionVi": "cảm giác lo lắng và căng thẳng liên tục do các tình huống khó khăn trong cuộc sống"
     },
     {
       "term": "medical",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈmedɪkl/",
       "ipaUs": "/ˈmedɪkl/",
       "example": "She needs medical attention immediately.",
-      "exampleVi": "Cô ấy cần được chăm sóc y tế ngay lập tức."
+      "exampleVi": "Cô ấy cần được chăm sóc y tế ngay lập tức.",
+      "definition": "connected with the treatment of illness and injury",
+      "definitionVi": "liên quan đến việc chữa trị bệnh tật và vết thương"
     },
     {
       "term": "alive",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈlaɪv/",
       "ipaUs": "/əˈlaɪv/",
       "example": "The plant is still alive.",
-      "exampleVi": "Cây vẫn còn sống."
+      "exampleVi": "Cây vẫn còn sống.",
+      "definition": "living and not dead",
+      "definitionVi": "đang sống và không bị chết"
     },
     {
       "term": "ankle",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈæŋkl/",
       "ipaUs": "/ˈæŋkl/",
       "example": "He twisted his ankle while playing football.",
-      "exampleVi": "Anh ấy bị trẹo mắt cá chân khi chơi bóng đá."
+      "exampleVi": "Anh ấy bị trẹo mắt cá chân khi chơi bóng đá.",
+      "definition": "the joint that connects your foot to your leg",
+      "definitionVi": "khớp nối bàn chân với cẳng chân của bạn"
     },
     {
       "term": "blood",
@@ -56,7 +66,9 @@
       "ipaUk": "/blʌd/",
       "ipaUs": "/blʌd/",
       "example": "The nurse took a sample of my blood.",
-      "exampleVi": "Y tá đã lấy một mẫu máu của tôi."
+      "exampleVi": "Y tá đã lấy một mẫu máu của tôi.",
+      "definition": "the red liquid that flows through the bodies of humans and animals",
+      "definitionVi": "chất lỏng màu đỏ chảy qua cơ thể người và động vật"
     },
     {
       "term": "bone",
@@ -65,7 +77,9 @@
       "ipaUk": "/bəʊn/",
       "ipaUs": "/boʊn/",
       "example": "He broke a bone in his leg.",
-      "exampleVi": "Anh ấy bị gãy một cái xương ở chân."
+      "exampleVi": "Anh ấy bị gãy một cái xương ở chân.",
+      "definition": "any of the hard white parts that make up the skeleton inside the body",
+      "definitionVi": "bất kỳ bộ phận cứng màu trắng nào tạo nên bộ xương bên trong cơ thể"
     },
     {
       "term": "brain",
@@ -74,7 +88,9 @@
       "ipaUk": "/breɪn/",
       "ipaUs": "/breɪn/",
       "example": "The human brain is very complex.",
-      "exampleVi": "Não người rất phức tạp."
+      "exampleVi": "Não người rất phức tạp.",
+      "definition": "the organ inside the head that controls thought, memory, feelings, and body movement",
+      "definitionVi": "cơ quan bên trong đầu kiểm soát suy nghĩ, trí nhớ, cảm xúc và chuyển động cơ thể"
     },
     {
       "term": "care",
@@ -83,7 +99,9 @@
       "ipaUk": "/keə(r)/",
       "ipaUs": "/ker/",
       "example": "She takes care of her younger brother.",
-      "exampleVi": "Cô ấy chăm sóc em trai mình."
+      "exampleVi": "Cô ấy chăm sóc em trai mình.",
+      "definition": "the process of looking after someone or something and keeping them safe and healthy",
+      "definitionVi": "quá trình trông nom ai đó hoặc thứ gì đó và giữ cho họ an toàn, khỏe mạnh"
     },
     {
       "term": "cigarette",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˌsɪɡəˈret/",
       "ipaUs": "/ˈsɪɡəret/",
       "example": "He lit a cigarette outside the building.",
-      "exampleVi": "Anh ấy châm một điếu thuốc lá bên ngoài toà nhà."
+      "exampleVi": "Anh ấy châm một điếu thuốc lá bên ngoài toà nhà.",
+      "definition": "a small paper tube filled with dried tobacco that people smoke",
+      "definitionVi": "ống giấy nhỏ chứa lá thuốc lá khô mà người ta hút"
     },
     {
       "term": "dead",
@@ -101,7 +121,9 @@
       "ipaUk": "/ded/",
       "ipaUs": "/ded/",
       "example": "The plant is dead because it had no water.",
-      "exampleVi": "Cái cây đã chết vì không có nước."
+      "exampleVi": "Cái cây đã chết vì không có nước.",
+      "definition": "no longer alive",
+      "definitionVi": "không còn sống nữa"
     },
     {
       "term": "death",
@@ -110,7 +132,9 @@
       "ipaUk": "/deθ/",
       "ipaUs": "/deθ/",
       "example": "The death of his pet made him very sad.",
-      "exampleVi": "Cái chết của thú cưng khiến cậu ấy rất buồn."
+      "exampleVi": "Cái chết của thú cưng khiến cậu ấy rất buồn.",
+      "definition": "the end of life for a person, animal, or plant",
+      "definitionVi": "sự chấm dứt cuộc sống của một người, động vật hoặc thực vật"
     },
     {
       "term": "dentist",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈdentɪst/",
       "ipaUs": "/ˈdentɪst/",
       "example": "I have an appointment with the dentist tomorrow.",
-      "exampleVi": "Ngày mai tôi có hẹn với nha sĩ."
+      "exampleVi": "Ngày mai tôi có hẹn với nha sĩ.",
+      "definition": "a medical professional who cares for and repairs people's teeth",
+      "definitionVi": "chuyên gia y tế chăm sóc và chữa trị răng cho mọi người"
     },
     {
       "term": "disease",
@@ -128,7 +154,9 @@
       "ipaUk": "/dɪˈziːz/",
       "ipaUs": "/dɪˈziːz/",
       "example": "She has a serious disease.",
-      "exampleVi": "Cô ấy mắc một căn bệnh nghiêm trọng."
+      "exampleVi": "Cô ấy mắc một căn bệnh nghiêm trọng.",
+      "definition": "an illness that affects people, animals, or plants, often caused by an infection",
+      "definitionVi": "căn bệnh ảnh hưởng đến người, động vật hoặc thực vật, thường do nhiễm trùng"
     },
     {
       "term": "drug",
@@ -137,7 +165,9 @@
       "ipaUk": "/drʌɡ/",
       "ipaUs": "/drʌɡ/",
       "example": "He was arrested for selling drugs.",
-      "exampleVi": "Anh ta bị bắt vì bán ma tuý."
+      "exampleVi": "Anh ta bị bắt vì bán ma tuý.",
+      "definition": "an illegal chemical substance that people take to feel excited or relaxed",
+      "definitionVi": "chất hóa học bất hợp pháp mà người ta sử dụng để cảm thấy hưng phấn hoặc thư giãn"
     },
     {
       "term": "finger",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈfɪŋɡə(r)/",
       "ipaUs": "/ˈfɪŋɡər/",
       "example": "She has a ring on her finger.",
-      "exampleVi": "Cô ấy có một chiếc nhẫn trên ngón tay."
+      "exampleVi": "Cô ấy có một chiếc nhẫn trên ngón tay.",
+      "definition": "one of the five long thin parts at the end of each hand",
+      "definitionVi": "một trong năm phần dài và thon ở đầu mỗi bàn tay"
     },
     {
       "term": "flu",
@@ -155,7 +187,9 @@
       "ipaUk": "/fluː/",
       "ipaUs": "/fluː/",
       "example": "I caught the flu last winter.",
-      "exampleVi": "Tôi đã bị cúm mùa đông năm ngoái."
+      "exampleVi": "Tôi đã bị cúm mùa đông năm ngoái.",
+      "definition": "an illness like a very bad cold that causes fever and body aches",
+      "definitionVi": "bệnh giống như cảm lạnh nặng gây sốt và đau nhức khắp người"
     },
     {
       "term": "headache",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈhedeɪk/",
       "ipaUs": "/ˈhedeɪk/",
       "example": "I have a bad headache.",
-      "exampleVi": "Tôi bị đau đầu dữ dội."
+      "exampleVi": "Tôi bị đau đầu dữ dội.",
+      "definition": "a continuous pain inside your head",
+      "definitionVi": "cơn đau liên tục bên trong đầu của bạn"
     },
     {
       "term": "heart",
@@ -173,7 +209,9 @@
       "ipaUk": "/hɑːt/",
       "ipaUs": "/hɑːrt/",
       "example": "My heart beats fast when I run.",
-      "exampleVi": "Tim tôi đập nhanh khi tôi chạy."
+      "exampleVi": "Tim tôi đập nhanh khi tôi chạy.",
+      "definition": "the organ inside your chest that pumps blood through your body",
+      "definitionVi": "cơ quan bên trong lồng ngực bơm máu đi khắp cơ thể bạn"
     },
     {
       "term": "hurt",
@@ -182,7 +220,9 @@
       "ipaUk": "/hɜːt/",
       "ipaUs": "/hɜːrt/",
       "example": "I hurt my leg playing football.",
-      "exampleVi": "Tôi bị đau chân khi chơi bóng đá."
+      "exampleVi": "Tôi bị đau chân khi chơi bóng đá.",
+      "definition": "to cause physical pain or damage to yourself or someone else",
+      "definitionVi": "gây ra đau đớn về thể xác hoặc tổn thương cho bản thân hay người khác"
     },
     {
       "term": "ill",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɪl/",
       "ipaUs": "/ɪl/",
       "example": "She is ill and cannot come to work.",
-      "exampleVi": "Cô ấy bị ốm và không thể đi làm."
+      "exampleVi": "Cô ấy bị ốm và không thể đi làm.",
+      "definition": "suffering from an illness or not in good health",
+      "definitionVi": "bị đau ốm hoặc có sức khỏe không tốt"
     },
     {
       "term": "illness",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈɪlnəs/",
       "ipaUs": "/ˈɪlnəs/",
       "example": "She missed school due to a sudden illness.",
-      "exampleVi": "Cô ấy nghỉ học vì bị ốm đột ngột."
+      "exampleVi": "Cô ấy nghỉ học vì bị ốm đột ngột.",
+      "definition": "a disease or unhealthy condition of the body or mind",
+      "definitionVi": "căn bệnh hoặc tình trạng không khỏe mạnh của cơ thể hay tâm trí"
     },
     {
       "term": "injury",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈɪndʒəri/",
       "ipaUs": "/ˈɪndʒəri/",
       "example": "She had a serious injury on her leg.",
-      "exampleVi": "Cô ấy có một vết thương nghiêm trọng ở chân."
+      "exampleVi": "Cô ấy có một vết thương nghiêm trọng ở chân.",
+      "definition": "physical damage done to a person or animal's body",
+      "definitionVi": "tổn thương về thể chất đối với cơ thể của người hoặc động vật"
     },
     {
       "term": "knee",
@@ -218,7 +264,9 @@
       "ipaUk": "/niː/",
       "ipaUs": "/niː/",
       "example": "He fell and hurt his knee.",
-      "exampleVi": "Anh ấy bị ngã và đau đầu gối."
+      "exampleVi": "Anh ấy bị ngã và đau đầu gối.",
+      "definition": "the joint in the middle of your leg where it bends",
+      "definitionVi": "khớp ở giữa chân nơi chân gập lại"
     },
     {
       "term": "medicine",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈmedsn/",
       "ipaUs": "/ˈmedɪsn/",
       "example": "Take this medicine three times a day.",
-      "exampleVi": "Uống thuốc này ba lần một ngày."
+      "exampleVi": "Uống thuốc này ba lần một ngày.",
+      "definition": "a substance used for treating an illness or injury",
+      "definitionVi": "chất dùng để chữa bệnh hoặc vết thương"
     },
     {
       "term": "neck",
@@ -236,7 +286,9 @@
       "ipaUk": "/nek/",
       "ipaUs": "/nek/",
       "example": "She wears a scarf around her neck.",
-      "exampleVi": "Cô ấy quàng khăn quanh cổ."
+      "exampleVi": "Cô ấy quàng khăn quanh cổ.",
+      "definition": "the part of the body that joins the head to the shoulders",
+      "definitionVi": "phần cơ thể nối đầu với đôi vai"
     },
     {
       "term": "pain",
@@ -245,7 +297,9 @@
       "ipaUk": "/peɪn/",
       "ipaUs": "/peɪn/",
       "example": "He felt a sharp pain in his leg.",
-      "exampleVi": "Anh ấy cảm thấy một cơn đau nhói ở chân."
+      "exampleVi": "Anh ấy cảm thấy một cơn đau nhói ở chân.",
+      "definition": "an unpleasant physical feeling caused by an illness or injury",
+      "definitionVi": "cảm giác khó chịu trên cơ thể do bệnh tật hoặc chấn thương gây ra"
     },
     {
       "term": "patient",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈpeɪʃnt/",
       "ipaUs": "/ˈpeɪʃnt/",
       "example": "The patient is waiting for the doctor.",
-      "exampleVi": "Bệnh nhân đang đợi bác sĩ."
+      "exampleVi": "Bệnh nhân đang đợi bác sĩ.",
+      "definition": "a person who is receiving medical care from a doctor or hospital",
+      "definitionVi": "người đang được bác sĩ hoặc bệnh viện chăm sóc y tế"
     },
     {
       "term": "shoulder",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈʃəʊldə(r)/",
       "ipaUs": "/ˈʃoʊldər/",
       "example": "He carried the bag on his shoulder.",
-      "exampleVi": "Anh ấy vác cái túi trên vai."
+      "exampleVi": "Anh ấy vác cái túi trên vai.",
+      "definition": "one of the two parts of your body between your neck and the top of each arm",
+      "definitionVi": "một trong hai phần cơ thể nằm giữa cổ và đỉnh mỗi cánh tay"
     },
     {
       "term": "skin",
@@ -272,7 +330,9 @@
       "ipaUk": "/skɪn/",
       "ipaUs": "/skɪn/",
       "example": "She has very fair skin that burns easily in the sun.",
-      "exampleVi": "Cô ấy có làn da rất trắng, dễ bị cháy nắng."
+      "exampleVi": "Cô ấy có làn da rất trắng, dễ bị cháy nắng.",
+      "definition": "the natural layer that covers the outside of a person's or animal's body",
+      "definitionVi": "lớp tự nhiên bao phủ bên ngoài cơ thể con người hoặc động vật"
     },
     {
       "term": "smell",
@@ -281,7 +341,9 @@
       "ipaUk": "/smel/",
       "ipaUs": "/smel/",
       "example": "The smell of fresh bread is wonderful.",
-      "exampleVi": "Mùi bánh mì mới nướng thật tuyệt."
+      "exampleVi": "Mùi bánh mì mới nướng thật tuyệt.",
+      "definition": "the quality of something that you can notice through your nose",
+      "definitionVi": "tính chất của thứ gì đó mà bạn có thể nhận biết qua mũi"
     },
     {
       "term": "smoking",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈsməʊkɪŋ/",
       "ipaUs": "/ˈsmoʊkɪŋ/",
       "example": "Smoking is not allowed in this building.",
-      "exampleVi": "Hút thuốc không được phép trong toà nhà này."
+      "exampleVi": "Hút thuốc không được phép trong toà nhà này.",
+      "definition": "the activity of breathing in the smoke from cigarettes",
+      "definitionVi": "hoạt động hít khói thuốc từ điếu thuốc lá"
     },
     {
       "term": "stomach",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈstʌmək/",
       "ipaUs": "/ˈstʌmək/",
       "example": "My stomach hurts after eating too much.",
-      "exampleVi": "Dạ dày tôi đau sau khi ăn quá nhiều."
+      "exampleVi": "Dạ dày tôi đau sau khi ăn quá nhiều.",
+      "definition": "the organ inside the body where food goes and begins to be digested",
+      "definitionVi": "cơ quan bên trong cơ thể nơi chứa thức ăn và bắt đầu tiêu hóa"
     },
     {
       "term": "virus",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈvaɪrəs/",
       "ipaUs": "/ˈvaɪrəs/",
       "example": "A virus can make you sick.",
-      "exampleVi": "Vi-rút có thể khiến bạn bị bệnh."
+      "exampleVi": "Vi-rút có thể khiến bạn bị bệnh.",
+      "definition": "a very small living thing that causes infectious disease in people, animals, or plants",
+      "definitionVi": "sinh vật cực nhỏ gây ra bệnh truyền nhiễm ở người, động vật hoặc thực vật"
     },
     {
       "term": "weak",
@@ -317,7 +385,9 @@
       "ipaUk": "/wiːk/",
       "ipaUs": "/wiːk/",
       "example": "He is too weak to lift the box.",
-      "exampleVi": "Anh ấy quá yếu để nhấc cái hộp lên."
+      "exampleVi": "Anh ấy quá yếu để nhấc cái hộp lên.",
+      "definition": "having little physical power or strength and easily tired",
+      "definitionVi": "có ít sức mạnh thể chất và dễ bị mệt"
     }
   ]
 }

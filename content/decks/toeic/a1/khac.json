@@ -11,7 +11,9 @@
       "ipaUk": "/friː/",
       "ipaUs": "/friː/",
       "example": "The bird is free to fly anywhere.",
-      "exampleVi": "Con chim được tự do bay đến bất cứ đâu."
+      "exampleVi": "Con chim được tự do bay đến bất cứ đâu.",
+      "definition": "not locked up, controlled, or held in a cage",
+      "definitionVi": "không bị giam cầm, kiểm soát hoặc giữ trong lồng"
     },
     {
       "term": "police",
@@ -20,7 +22,9 @@
       "ipaUk": "/pəˈliːs/",
       "ipaUs": "/pəˈliːs/",
       "example": "The police arrived quickly.",
-      "exampleVi": "Cảnh sát đến nhanh chóng."
+      "exampleVi": "Cảnh sát đến nhanh chóng.",
+      "definition": "an official group of people whose job is to keep people safe and catch criminals",
+      "definitionVi": "tổ chức chính thức gồm những người có nhiệm vụ giữ an toàn cho người dân và bắt tội phạm"
     },
     {
       "term": "policeman",
@@ -29,7 +33,9 @@
       "ipaUk": "/pəˈliːsmən/",
       "ipaUs": "/pəˈliːsmən/",
       "example": "The policeman helped the lost child.",
-      "exampleVi": "Người cảnh sát đã giúp đứa trẻ bị lạc."
+      "exampleVi": "Người cảnh sát đã giúp đứa trẻ bị lạc.",
+      "definition": "a male member of an official group that protects people and catches criminals",
+      "definitionVi": "một thành viên nam của lực lượng chính thức chuyên bảo vệ người dân và bắt tội phạm"
     },
     {
       "term": "poor",
@@ -38,7 +44,9 @@
       "ipaUk": "/pɔː(r)/",
       "ipaUs": "/pʊr/",
       "example": "He is poor and cannot afford a car.",
-      "exampleVi": "Anh ấy nghèo và không đủ tiền mua xe hơi."
+      "exampleVi": "Anh ấy nghèo và không đủ tiền mua xe hơi.",
+      "definition": "having very little money and few belongings",
+      "definitionVi": "có rất ít tiền và ít của cải"
     },
     {
       "term": "rule",
@@ -47,7 +55,9 @@
       "ipaUk": "/ruːl/",
       "ipaUs": "/ruːl/",
       "example": "You must follow the rules.",
-      "exampleVi": "Bạn phải tuân theo các quy tắc."
+      "exampleVi": "Bạn phải tuân theo các quy tắc.",
+      "definition": "an official instruction that says what you must or must not do",
+      "definitionVi": "hướng dẫn chính thức nêu rõ bạn phải hoặc không được làm gì"
     }
   ]
 }

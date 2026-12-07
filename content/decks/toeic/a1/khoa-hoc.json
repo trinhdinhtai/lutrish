@@ -11,7 +11,9 @@
       "ipaUk": "/blɒɡ/",
       "ipaUs": "/blɑːɡ/",
       "example": "I write a blog about my travels.",
-      "exampleVi": "Tôi viết một blog về những chuyến đi của mình."
+      "exampleVi": "Tôi viết một blog về những chuyến đi của mình.",
+      "definition": "a website where someone regularly writes about their opinions, activities, or experiences",
+      "definitionVi": "trang web nơi ai đó thường xuyên viết về ý kiến, hoạt động hoặc trải nghiệm của mình"
     },
     {
       "term": "camera",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈkæmrə/",
       "ipaUs": "/ˈkæmrə/",
       "example": "I took a photo with my new camera.",
-      "exampleVi": "Tôi đã chụp một bức ảnh bằng máy ảnh mới."
+      "exampleVi": "Tôi đã chụp một bức ảnh bằng máy ảnh mới.",
+      "definition": "a piece of equipment used for taking photographs or moving images",
+      "definitionVi": "một thiết bị được dùng để chụp ảnh hoặc quay phim"
     },
     {
       "term": "computer",
@@ -29,7 +33,9 @@
       "ipaUk": "/kəmˈpjuːtə(r)/",
       "ipaUs": "/kəmˈpjuːtər/",
       "example": "I use my computer for work every day.",
-      "exampleVi": "Tôi sử dụng máy tính của mình để làm việc mỗi ngày."
+      "exampleVi": "Tôi sử dụng máy tính của mình để làm việc mỗi ngày.",
+      "definition": "an electronic machine that stores, retrieves, and processes information",
+      "definitionVi": "một cỗ máy điện tử lưu trữ, truy xuất và xử lý thông tin"
     },
     {
       "term": "email",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈiːmeɪl/",
       "ipaUs": "/ˈiːmeɪl/",
       "example": "I sent you an email yesterday.",
-      "exampleVi": "Tôi đã gửi cho bạn một thư điện tử hôm qua."
+      "exampleVi": "Tôi đã gửi cho bạn một thư điện tử hôm qua.",
+      "definition": "a digital message sent from one computer or device to another",
+      "definitionVi": "một tin nhắn kỹ thuật số được gửi từ máy tính hoặc thiết bị này sang thiết bị khác"
     },
     {
       "term": "internet",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈɪntənet/",
       "ipaUs": "/ˈɪntərnet/",
       "example": "I use the internet every day.",
-      "exampleVi": "Tôi sử dụng internet mỗi ngày."
+      "exampleVi": "Tôi sử dụng internet mỗi ngày.",
+      "definition": "the global system of connected computers that allows people to share information",
+      "definitionVi": "hệ thống máy tính kết nối toàn cầu cho phép mọi người chia sẻ thông tin"
     },
     {
       "term": "machine",
@@ -56,7 +66,9 @@
       "ipaUk": "/məˈʃiːn/",
       "ipaUs": "/məˈʃiːn/",
       "example": "This machine washes clothes quickly.",
-      "exampleVi": "Cái máy này giặt quần áo nhanh chóng."
+      "exampleVi": "Cái máy này giặt quần áo nhanh chóng.",
+      "definition": "a piece of equipment with moving parts that uses power to perform work",
+      "definitionVi": "một thiết bị có các bộ phận chuyển động sử dụng năng lượng để thực hiện công việc"
     },
     {
       "term": "online",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˌɒnˈlaɪn/",
       "ipaUs": "/ˌɑːnˈlaɪn/",
       "example": "More and more people use online banking.",
-      "exampleVi": "Ngày càng nhiều người dùng dịch vụ ngân hàng trực tuyến."
+      "exampleVi": "Ngày càng nhiều người dùng dịch vụ ngân hàng trực tuyến.",
+      "definition": "connected to or available through the internet",
+      "definitionVi": "được kết nối hoặc có sẵn thông qua mạng internet"
     },
     {
       "term": "phone",
@@ -74,7 +88,9 @@
       "ipaUk": "/fəʊn/",
       "ipaUs": "/foʊn/",
       "example": "I use my phone to call my friends.",
-      "exampleVi": "Tôi dùng điện thoại để gọi cho bạn bè."
+      "exampleVi": "Tôi dùng điện thoại để gọi cho bạn bè.",
+      "definition": "an electronic device used for speaking to someone in another location",
+      "definitionVi": "một thiết bị điện tử dùng để nói chuyện với ai đó ở nơi khác"
     },
     {
       "term": "scientist",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈsaɪəntɪst/",
       "ipaUs": "/ˈsaɪəntɪst/",
       "example": "The scientist works in a laboratory.",
-      "exampleVi": "Nhà khoa học làm việc trong phòng thí nghiệm."
+      "exampleVi": "Nhà khoa học làm việc trong phòng thí nghiệm.",
+      "definition": "a person who studies or works in science",
+      "definitionVi": "người nghiên cứu hoặc làm việc trong lĩnh vực khoa học"
     },
     {
       "term": "telephone",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈtelɪfəʊn/",
       "ipaUs": "/ˈtelɪfoʊn/",
       "example": "I answer the telephone every morning.",
-      "exampleVi": "Tôi trả lời điện thoại mỗi sáng."
+      "exampleVi": "Tôi trả lời điện thoại mỗi sáng.",
+      "definition": "a device that allows two people to talk to each other across distances",
+      "definitionVi": "thiết bị cho phép hai người nói chuyện với nhau từ khoảng cách xa"
     },
     {
       "term": "video",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈvɪdiəʊ/",
       "ipaUs": "/ˈvɪdioʊ/",
       "example": "I watched a funny video on my phone.",
-      "exampleVi": "Tôi đã xem một video hài hước trên điện thoại."
+      "exampleVi": "Tôi đã xem một video hài hước trên điện thoại.",
+      "definition": "a recording of moving pictures and sound",
+      "definitionVi": "bản ghi lại hình ảnh chuyển động và âm thanh"
     },
     {
       "term": "website",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈwebsaɪt/",
       "ipaUs": "/ˈwebsaɪt/",
       "example": "I visit that website every day.",
-      "exampleVi": "Tôi truy cập trang web đó mỗi ngày."
+      "exampleVi": "Tôi truy cập trang web đó mỗi ngày.",
+      "definition": "a set of connected pages on the internet with information about a subject",
+      "definitionVi": "tập hợp các trang liên kết trên internet chứa thông tin về một chủ đề"
     }
   ]
 }

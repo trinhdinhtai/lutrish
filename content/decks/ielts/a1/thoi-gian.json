@@ -11,7 +11,9 @@
       "ipaUk": "/ˈpɪəriəd/",
       "ipaUs": "/ˈpɪriəd/",
       "example": "He lived in Paris for a short period.",
-      "exampleVi": "Anh ấy sống ở Paris trong một khoảng thời gian ngắn."
+      "exampleVi": "Anh ấy sống ở Paris trong một khoảng thời gian ngắn.",
+      "definition": "a length of time between two points or events",
+      "definitionVi": "một khoảng thời gian giữa hai thời điểm hoặc sự kiện"
     },
     {
       "term": "final",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈfaɪnl/",
       "ipaUs": "/ˈfaɪnl/",
       "example": "I have a final exam tomorrow.",
-      "exampleVi": "Tôi có một kỳ thi cuối kỳ vào ngày mai."
+      "exampleVi": "Tôi có một kỳ thi cuối kỳ vào ngày mai.",
+      "definition": "being the last in a series or at the end of something",
+      "definitionVi": "ở vị trí cuối cùng trong một chuỗi hoặc ở phần cuối của cái gì đó"
     },
     {
       "term": "afternoon",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˌɑːftəˈnuːn/",
       "ipaUs": "/ˌæftərˈnuːn/",
       "example": "I have a meeting this afternoon.",
-      "exampleVi": "Tôi có một cuộc họp vào chiều nay."
+      "exampleVi": "Tôi có một cuộc họp vào chiều nay.",
+      "definition": "the part of the day between midday and the evening",
+      "definitionVi": "khoảng thời gian trong ngày giữa buổi trưa và buổi tối"
     },
     {
       "term": "again",
@@ -38,7 +44,9 @@
       "ipaUk": "/əˈɡen/",
       "ipaUs": "/əˈɡen/",
       "example": "Can you say that again, please?",
-      "exampleVi": "Bạn có thể nói lại điều đó được không?"
+      "exampleVi": "Bạn có thể nói lại điều đó được không?",
+      "definition": "one more time or repeating a previous action",
+      "definitionVi": "thêm một lần nữa hoặc lặp lại một hành động trước đó"
     },
     {
       "term": "ago",
@@ -47,7 +55,9 @@
       "ipaUk": "/əˈɡəʊ/",
       "ipaUs": "/əˈɡoʊ/",
       "example": "I saw her two days ago.",
-      "exampleVi": "Tôi đã gặp cô ấy hai ngày trước."
+      "exampleVi": "Tôi đã gặp cô ấy hai ngày trước.",
+      "definition": "used to show how far back in the past something happened",
+      "definitionVi": "dùng để chỉ một việc đã xảy ra cách đây bao lâu trong quá khứ"
     },
     {
       "term": "always",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈɔːlweɪz/",
       "ipaUs": "/ˈɔːlweɪz/",
       "example": "She always eats breakfast.",
-      "exampleVi": "Cô ấy luôn luôn ăn sáng."
+      "exampleVi": "Cô ấy luôn luôn ăn sáng.",
+      "definition": "at all times or on every occasion",
+      "definitionVi": "vào mọi lúc hoặc trong mọi dịp"
     },
     {
       "term": "april",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈeɪprəl/",
       "ipaUs": "/ˈeɪprəl/",
       "example": "My birthday is in April.",
-      "exampleVi": "Sinh nhật của tôi vào tháng tư."
+      "exampleVi": "Sinh nhật của tôi vào tháng tư.",
+      "definition": "the fourth month of the year, coming after March and before May",
+      "definitionVi": "tháng thứ tư trong năm, sau tháng Ba và trước tháng Năm"
     },
     {
       "term": "august",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈɔːɡəst/",
       "ipaUs": "/ˈɔːɡəst/",
       "example": "We usually go on holiday in August.",
-      "exampleVi": "Chúng tôi thường đi nghỉ vào tháng tám."
+      "exampleVi": "Chúng tôi thường đi nghỉ vào tháng tám.",
+      "definition": "the eighth month of the year, coming after July and before September",
+      "definitionVi": "tháng thứ tám trong năm, sau tháng Bảy và trước tháng Chín"
     },
     {
       "term": "away",
@@ -83,7 +99,9 @@
       "ipaUk": "/əˈweɪ/",
       "ipaUs": "/əˈweɪ/",
       "example": "He walked away without saying goodbye.",
-      "exampleVi": "Anh ấy bỏ đi mà không nói lời tạm biệt."
+      "exampleVi": "Anh ấy bỏ đi mà không nói lời tạm biệt.",
+      "definition": "moving or being at a distance from a person or place",
+      "definitionVi": "di chuyển hoặc ở một khoảng cách xa khỏi một người hoặc một nơi"
     },
     {
       "term": "back",
@@ -92,7 +110,9 @@
       "ipaUk": "/bæk/",
       "ipaUs": "/bæk/",
       "example": "He went back to his hometown.",
-      "exampleVi": "Anh ấy trở về quê hương của mình."
+      "exampleVi": "Anh ấy trở về quê hương của mình.",
+      "definition": "returning to an earlier place, state, or position",
+      "definitionVi": "trở lại một nơi chốn, trạng thái hoặc vị trí trước đó"
     },
     {
       "term": "beginning",
@@ -101,7 +121,9 @@
       "ipaUk": "/bɪˈɡɪnɪŋ/",
       "ipaUs": "/bɪˈɡɪnɪŋ/",
       "example": "The beginning of the story was very exciting.",
-      "exampleVi": "Phần đầu của câu chuyện rất thú vị."
+      "exampleVi": "Phần đầu của câu chuyện rất thú vị.",
+      "definition": "the first part of something or the time when it starts",
+      "definitionVi": "phần đầu tiên của một thứ gì đó hoặc thời điểm khi nó bắt đầu"
     },
     {
       "term": "big",
@@ -110,7 +132,9 @@
       "ipaUk": "/bɪɡ/",
       "ipaUs": "/bɪɡ/",
       "example": "They live in a big house with a garden.",
-      "exampleVi": "Họ sống trong một ngôi nhà to lớn có vườn."
+      "exampleVi": "Họ sống trong một ngôi nhà to lớn có vườn.",
+      "definition": "large in size, degree, or amount",
+      "definitionVi": "có kích thước, mức độ hoặc số lượng lớn"
     },
     {
       "term": "century",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈsentʃəri/",
       "ipaUs": "/ˈsentʃəri/",
       "example": "We live in the twenty-first century.",
-      "exampleVi": "Chúng ta đang sống ở thế kỷ hai mươi mốt."
+      "exampleVi": "Chúng ta đang sống ở thế kỷ hai mươi mốt.",
+      "definition": "a period of one hundred years",
+      "definitionVi": "khoảng thời gian kéo dài một trăm năm"
     },
     {
       "term": "date",
@@ -128,7 +154,9 @@
       "ipaUk": "/deɪt/",
       "ipaUs": "/deɪt/",
       "example": "What is the date today?",
-      "exampleVi": "Hôm nay là ngày mấy?"
+      "exampleVi": "Hôm nay là ngày mấy?",
+      "definition": "a particular day of the month or year shown by a number",
+      "definitionVi": "một ngày cụ thể trong tháng hoặc năm được thể hiện bằng con số"
     },
     {
       "term": "day",
@@ -137,7 +165,9 @@
       "ipaUk": "/deɪ/",
       "ipaUs": "/deɪ/",
       "example": "There are seven days in a week.",
-      "exampleVi": "Có bảy ngày trong một tuần."
+      "exampleVi": "Có bảy ngày trong một tuần.",
+      "definition": "a period of twenty-four hours, from one midnight to the next",
+      "definitionVi": "khoảng thời gian hai mươi tư giờ, từ nửa đêm này sang nửa đêm tiếp theo"
     },
     {
       "term": "december",
@@ -146,7 +176,9 @@
       "ipaUk": "/dɪˈsembə(r)/",
       "ipaUs": "/dɪˈsembər/",
       "example": "My birthday is in December.",
-      "exampleVi": "Sinh nhật của tôi vào tháng Mười Hai."
+      "exampleVi": "Sinh nhật của tôi vào tháng Mười Hai.",
+      "definition": "the twelfth and last month of the year, coming after November",
+      "definitionVi": "tháng thứ mười hai và là tháng cuối cùng trong năm, sau tháng Mười Một"
     },
     {
       "term": "down",
@@ -155,7 +187,9 @@
       "ipaUk": "/daʊn/",
       "ipaUs": "/daʊn/",
       "example": "Please sit down.",
-      "exampleVi": "Làm ơn ngồi xuống."
+      "exampleVi": "Làm ơn ngồi xuống.",
+      "definition": "towards or in a lower place or position",
+      "definitionVi": "hướng về hoặc ở một vị trí hay nơi thấp hơn"
     },
     {
       "term": "early",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈɜːli/",
       "ipaUs": "/ˈɜːrli/",
       "example": "We caught the early train.",
-      "exampleVi": "Chúng tôi bắt chuyến tàu sớm."
+      "exampleVi": "Chúng tôi bắt chuyến tàu sớm.",
+      "definition": "happening, arriving, or done before the usual or expected time",
+      "definitionVi": "xảy ra, đến hoặc được thực hiện trước thời gian thông thường hay dự kiến"
     },
     {
       "term": "end",
@@ -173,7 +209,9 @@
       "ipaUk": "/end/",
       "ipaUs": "/end/",
       "example": "I'm going on holiday at the end of the month.",
-      "exampleVi": "Tôi sẽ đi nghỉ vào cuối tháng."
+      "exampleVi": "Tôi sẽ đi nghỉ vào cuối tháng.",
+      "definition": "the final part of a period, event, or object",
+      "definitionVi": "phần cuối cùng của một khoảng thời gian, sự kiện hoặc đồ vật"
     },
     {
       "term": "evening",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈiːvnɪŋ/",
       "ipaUs": "/ˈiːvnɪŋ/",
       "example": "I like to read a book in the evening.",
-      "exampleVi": "Tôi thích đọc sách vào buổi tối."
+      "exampleVi": "Tôi thích đọc sách vào buổi tối.",
+      "definition": "the part of the day between the end of the afternoon and the time you go to bed",
+      "definitionVi": "khoảng thời gian trong ngày từ cuối buổi chiều cho đến khi đi ngủ"
     },
     {
       "term": "ever",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈevə(r)/",
       "ipaUs": "/ˈevər/",
       "example": "Have you ever been to Paris?",
-      "exampleVi": "Bạn đã từng đến Paris chưa?"
+      "exampleVi": "Bạn đã từng đến Paris chưa?",
+      "definition": "at any time in the past, present, or future",
+      "definitionVi": "vào bất kỳ thời điểm nào trong quá khứ, hiện tại hoặc tương lai"
     },
     {
       "term": "far",
@@ -200,7 +242,9 @@
       "ipaUk": "/fɑː(r)/",
       "ipaUs": "/fɑːr/",
       "example": "The school is far from my house.",
-      "exampleVi": "Trường học cách xa nhà tôi."
+      "exampleVi": "Trường học cách xa nhà tôi.",
+      "definition": "at or to a great distance in space or time",
+      "definitionVi": "ở hoặc tới một khoảng cách rất lớn về không gian hoặc thời gian"
     },
     {
       "term": "february",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈfebruəri/",
       "ipaUs": "/ˈfebrueri/",
       "example": "My birthday is in February.",
-      "exampleVi": "Sinh nhật của tôi vào tháng hai."
+      "exampleVi": "Sinh nhật của tôi vào tháng hai.",
+      "definition": "the second month of the year, coming after January and before March",
+      "definitionVi": "tháng thứ hai trong năm, sau tháng Một và trước tháng Ba"
     },
     {
       "term": "form",
@@ -218,7 +264,9 @@
       "ipaUk": "/fɔːm/",
       "ipaUs": "/fɔːrm/",
       "example": "The form of the building is very modern.",
-      "exampleVi": "Hình dạng của toà nhà rất hiện đại."
+      "exampleVi": "Hình dạng của toà nhà rất hiện đại.",
+      "definition": "the visible shape or appearance of someone or something",
+      "definitionVi": "hình dạng hoặc vẻ bề ngoài có thể nhìn thấy của ai đó hoặc thứ gì đó"
     },
     {
       "term": "friday",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈfraɪdeɪ/",
       "ipaUs": "/ˈfraɪdeɪ/",
       "example": "We have a meeting on Friday morning.",
-      "exampleVi": "Chúng tôi có một cuộc họp vào sáng thứ Sáu."
+      "exampleVi": "Chúng tôi có một cuộc họp vào sáng thứ Sáu.",
+      "definition": "the day of the week between Thursday and Saturday",
+      "definitionVi": "ngày trong tuần nằm giữa thứ Năm và thứ Bảy"
     },
     {
       "term": "front",
@@ -236,7 +286,9 @@
       "ipaUk": "/frʌnt/",
       "ipaUs": "/frʌnt/",
       "example": "The front of the house is painted white.",
-      "exampleVi": "Mặt trước của ngôi nhà được sơn màu trắng."
+      "exampleVi": "Mặt trước của ngôi nhà được sơn màu trắng.",
+      "definition": "the part of something that faces forward or is seen first",
+      "definitionVi": "phần của một vật hướng ra phía trước hoặc được nhìn thấy đầu tiên"
     },
     {
       "term": "future",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈfjuːtʃə(r)/",
       "ipaUs": "/ˈfjuːtʃər/",
       "example": "In the future, I want to be a doctor.",
-      "exampleVi": "Trong tương lai, tôi muốn trở thành bác sĩ."
+      "exampleVi": "Trong tương lai, tôi muốn trở thành bác sĩ.",
+      "definition": "the time that will come after the present",
+      "definitionVi": "khoảng thời gian sẽ đến sau hiện tại"
     },
     {
       "term": "half",
@@ -254,7 +308,9 @@
       "ipaUk": "/hɑːf/",
       "ipaUs": "/hæf/",
       "example": "I ate half of the cake.",
-      "exampleVi": "Tôi đã ăn một nửa cái bánh."
+      "exampleVi": "Tôi đã ăn một nửa cái bánh.",
+      "definition": "either of two equal parts that together make a whole thing",
+      "definitionVi": "một trong hai phần bằng nhau cùng tạo nên một chỉnh thể"
     },
     {
       "term": "here",
@@ -263,7 +319,9 @@
       "ipaUk": "/hɪə(r)/",
       "ipaUs": "/hɪr/",
       "example": "Please come here.",
-      "exampleVi": "Làm ơn đến đây."
+      "exampleVi": "Làm ơn đến đây.",
+      "definition": "in, at, or to this place or position",
+      "definitionVi": "trong, tại hoặc đến vị trí hay địa điểm này"
     },
     {
       "term": "high",
@@ -272,7 +330,9 @@
       "ipaUk": "/haɪ/",
       "ipaUs": "/haɪ/",
       "example": "The mountain is very high.",
-      "exampleVi": "Ngọn núi rất cao."
+      "exampleVi": "Ngọn núi rất cao.",
+      "definition": "measuring a long distance from the bottom to the top",
+      "definitionVi": "có khoảng cách lớn tính từ chân lên đến đỉnh"
     },
     {
       "term": "hour",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈaʊə(r)/",
       "ipaUs": "/ˈaʊər/",
       "example": "I will be back in an hour.",
-      "exampleVi": "Tôi sẽ trở lại trong một giờ."
+      "exampleVi": "Tôi sẽ trở lại trong một giờ.",
+      "definition": "a period of time equal to sixty minutes",
+      "definitionVi": "một khoảng thời gian bằng sáu mươi phút"
     },
     {
       "term": "january",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈdʒænjuəri/",
       "ipaUs": "/ˈdʒænjueri/",
       "example": "My birthday is in January.",
-      "exampleVi": "Sinh nhật của tôi vào tháng Một."
+      "exampleVi": "Sinh nhật của tôi vào tháng Một.",
+      "definition": "the first month of the year, coming before February",
+      "definitionVi": "tháng đầu tiên trong năm, đứng trước tháng Hai"
     },
     {
       "term": "july",
@@ -299,7 +363,9 @@
       "ipaUk": "/dʒuˈlaɪ/",
       "ipaUs": "/dʒuˈlaɪ/",
       "example": "My birthday is in July.",
-      "exampleVi": "Sinh nhật của tôi vào tháng Bảy."
+      "exampleVi": "Sinh nhật của tôi vào tháng Bảy.",
+      "definition": "the seventh month of the year, coming after June and before August",
+      "definitionVi": "tháng thứ bảy trong năm, sau tháng Sáu và trước tháng Tám"
     },
     {
       "term": "june",
@@ -308,7 +374,9 @@
       "ipaUk": "/dʒuːn/",
       "ipaUs": "/dʒuːn/",
       "example": "School ends in June.",
-      "exampleVi": "Trường học kết thúc vào tháng Sáu."
+      "exampleVi": "Trường học kết thúc vào tháng Sáu.",
+      "definition": "the sixth month of the year, between May and July",
+      "definitionVi": "tháng thứ sáu trong năm, ở giữa tháng Năm và tháng Bảy"
     },
     {
       "term": "kilometre",
@@ -317,7 +385,9 @@
       "ipaUk": "/kɪˈlɒmɪtə(r)/",
       "ipaUs": "/kɪˈlɑːmɪtər/",
       "example": "The school is one kilometre away.",
-      "exampleVi": "Trường học cách đó một ki-lô-mét."
+      "exampleVi": "Trường học cách đó một ki-lô-mét.",
+      "definition": "a unit for measuring distance, equal to 1,000 metres",
+      "definitionVi": "đơn vị đo khoảng cách, bằng 1.000 mét"
     },
     {
       "term": "large",
@@ -326,7 +396,9 @@
       "ipaUk": "/lɑːdʒ/",
       "ipaUs": "/lɑːrdʒ/",
       "example": "They have a large house with a garden.",
-      "exampleVi": "Họ có một ngôi nhà lớn với một khu vườn."
+      "exampleVi": "Họ có một ngôi nhà lớn với một khu vườn.",
+      "definition": "big in size or amount",
+      "definitionVi": "có kích thước hoặc số lượng lớn"
     },
     {
       "term": "late",
@@ -335,7 +407,9 @@
       "ipaUk": "/leɪt/",
       "ipaUs": "/leɪt/",
       "example": "I am sorry I am late for the meeting.",
-      "exampleVi": "Tôi xin lỗi vì tôi đến muộn cuộc họp."
+      "exampleVi": "Tôi xin lỗi vì tôi đến muộn cuộc họp.",
+      "definition": "arriving or happening after the planned or expected time",
+      "definitionVi": "đến hoặc xảy ra sau thời gian đã định hoặc mong đợi"
     },
     {
       "term": "later",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈleɪtə(r)/",
       "ipaUs": "/ˈleɪtər/",
       "example": "I will call you later.",
-      "exampleVi": "Tôi sẽ gọi cho bạn sau."
+      "exampleVi": "Tôi sẽ gọi cho bạn sau.",
+      "definition": "at a time in the future or after something else",
+      "definitionVi": "vào một thời điểm trong tương lai hoặc sau một việc gì đó"
     },
     {
       "term": "left",
@@ -353,7 +429,9 @@
       "ipaUk": "/left/",
       "ipaUs": "/left/",
       "example": "She writes with her left hand.",
-      "exampleVi": "Cô ấy viết bằng tay trái."
+      "exampleVi": "Cô ấy viết bằng tay trái.",
+      "definition": "on or relating to the side of your body that is toward the west when you face north",
+      "definitionVi": "ở hoặc thuộc về phía cơ thể hướng về phía tây khi bạn quay mặt về hướng bắc"
     },
     {
       "term": "line",
@@ -362,7 +440,9 @@
       "ipaUk": "/laɪn/",
       "ipaUs": "/laɪn/",
       "example": "Draw a straight line on the paper.",
-      "exampleVi": "Hãy vẽ một đường thẳng trên giấy."
+      "exampleVi": "Hãy vẽ một đường thẳng trên giấy.",
+      "definition": "a long, thin mark made on a surface",
+      "definitionVi": "vệt dài và mảnh được vẽ trên một bề mặt"
     },
     {
       "term": "little",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈlɪtl/",
       "ipaUs": "/ˈlɪtl/",
       "example": "She has a little dog.",
-      "exampleVi": "Cô ấy có một con chó nhỏ."
+      "exampleVi": "Cô ấy có một con chó nhỏ.",
+      "definition": "small in size or amount",
+      "definitionVi": "nhỏ về kích thước hoặc số lượng"
     },
     {
       "term": "long",
@@ -380,7 +462,9 @@
       "ipaUk": "/lɒŋ/",
       "ipaUs": "/lɔːŋ/",
       "example": "The river is very long.",
-      "exampleVi": "Con sông rất dài."
+      "exampleVi": "Con sông rất dài.",
+      "definition": "measuring a great distance from one end to the other",
+      "definitionVi": "có khoảng cách lớn từ đầu này đến đầu kia"
     },
     {
       "term": "march",
@@ -389,7 +473,9 @@
       "ipaUk": "/mɑːtʃ/",
       "ipaUs": "/mɑːrtʃ/",
       "example": "Spring begins in March.",
-      "exampleVi": "Mùa xuân bắt đầu vào tháng Ba."
+      "exampleVi": "Mùa xuân bắt đầu vào tháng Ba.",
+      "definition": "the third month of the year, between February and April",
+      "definitionVi": "tháng thứ ba trong năm, ở giữa tháng Hai và tháng Tư"
     },
     {
       "term": "metre",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˈmiːtə(r)/",
       "ipaUs": "/ˈmiːtər/",
       "example": "The table is one metre long.",
-      "exampleVi": "Cái bàn dài một mét."
+      "exampleVi": "Cái bàn dài một mét.",
+      "definition": "a unit for measuring length, equal to 100 centimetres",
+      "definitionVi": "đơn vị đo chiều dài, bằng 100 xăng-ti-mét"
     },
     {
       "term": "midnight",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈmɪdnaɪt/",
       "ipaUs": "/ˈmɪdnaɪt/",
       "example": "We stayed up until midnight.",
-      "exampleVi": "Chúng tôi thức đến nửa đêm."
+      "exampleVi": "Chúng tôi thức đến nửa đêm.",
+      "definition": "twelve o'clock at night",
+      "definitionVi": "mười hai giờ đêm"
     },
     {
       "term": "mile",
@@ -416,7 +506,9 @@
       "ipaUk": "/maɪl/",
       "ipaUs": "/maɪl/",
       "example": "The school is two miles away.",
-      "exampleVi": "Trường cách đây hai dặm."
+      "exampleVi": "Trường cách đây hai dặm.",
+      "definition": "a unit for measuring distance, equal to 1,609 metres",
+      "definitionVi": "đơn vị đo khoảng cách, bằng 1.609 mét"
     },
     {
       "term": "minute",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈmɪnɪt/",
       "ipaUs": "/ˈmɪnɪt/",
       "example": "I'll be ready in a minute.",
-      "exampleVi": "Tôi sẽ sẵn sàng trong một phút nữa."
+      "exampleVi": "Tôi sẽ sẵn sàng trong một phút nữa.",
+      "definition": "a unit of time equal to 60 seconds",
+      "definitionVi": "đơn vị thời gian bằng 60 giây"
     },
     {
       "term": "moment",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈməʊmənt/",
       "ipaUs": "/ˈmoʊmənt/",
       "example": "Wait a moment, please.",
-      "exampleVi": "Làm ơn đợi một chút."
+      "exampleVi": "Làm ơn đợi một chút.",
+      "definition": "a very short period of time",
+      "definitionVi": "một khoảng thời gian rất ngắn"
     },
     {
       "term": "monday",
@@ -443,7 +539,9 @@
       "ipaUk": "/ˈmʌndeɪ/",
       "ipaUs": "/ˈmʌndeɪ/",
       "example": "I have a meeting on Monday morning.",
-      "exampleVi": "Tôi có một cuộc họp vào sáng thứ Hai."
+      "exampleVi": "Tôi có một cuộc họp vào sáng thứ Hai.",
+      "definition": "the day of the week after Sunday and before Tuesday",
+      "definitionVi": "ngày trong tuần sau Chủ Nhật và trước thứ Ba"
     },
     {
       "term": "month",
@@ -452,7 +550,9 @@
       "ipaUk": "/mʌnθ/",
       "ipaUs": "/mʌnθ/",
       "example": "January is the first month of the year.",
-      "exampleVi": "Tháng Một là tháng đầu tiên của năm."
+      "exampleVi": "Tháng Một là tháng đầu tiên của năm.",
+      "definition": "one of the twelve periods of time that make up a year",
+      "definitionVi": "một trong mười hai khoảng thời gian tạo nên một năm"
     },
     {
       "term": "morning",
@@ -461,7 +561,9 @@
       "ipaUk": "/ˈmɔːnɪŋ/",
       "ipaUs": "/ˈmɔːrnɪŋ/",
       "example": "I like to go jogging in the morning.",
-      "exampleVi": "Tôi thích chạy bộ vào buổi sáng."
+      "exampleVi": "Tôi thích chạy bộ vào buổi sáng.",
+      "definition": "the early part of the day, from when the sun rises until noon",
+      "definitionVi": "phần đầu của ngày, từ lúc mặt trời mọc đến buổi trưa"
     },
     {
       "term": "never",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈnevə(r)/",
       "ipaUs": "/ˈnevər/",
       "example": "I have never been to Japan.",
-      "exampleVi": "Tôi chưa bao giờ đến Nhật Bản."
+      "exampleVi": "Tôi chưa bao giờ đến Nhật Bản.",
+      "definition": "not at any time or not ever",
+      "definitionVi": "không vào bất cứ lúc nào hoặc không bao giờ"
     },
     {
       "term": "next",
@@ -479,7 +583,9 @@
       "ipaUk": "/nekst/",
       "ipaUs": "/nekst/",
       "example": "The next bus will arrive in five minutes.",
-      "exampleVi": "Xe buýt tiếp theo sẽ đến trong năm phút."
+      "exampleVi": "Xe buýt tiếp theo sẽ đến trong năm phút.",
+      "definition": "coming immediately after this one in time, order, or space",
+      "definitionVi": "đến ngay sau cái này về thời gian, thứ tự hoặc không gian"
     },
     {
       "term": "next to",
@@ -488,7 +594,9 @@
       "ipaUk": "/ˈnekst tə/",
       "ipaUs": "/ˈnekst tə/",
       "example": "The library is next to the park.",
-      "exampleVi": "Thư viện ở bên cạnh công viên."
+      "exampleVi": "Thư viện ở bên cạnh công viên.",
+      "definition": "beside or very close to someone or something",
+      "definitionVi": "ở bên cạnh hoặc rất gần ai đó hay vật gì"
     },
     {
       "term": "night",
@@ -497,7 +605,9 @@
       "ipaUk": "/naɪt/",
       "ipaUs": "/naɪt/",
       "example": "I sleep at night.",
-      "exampleVi": "Tôi ngủ vào ban đêm."
+      "exampleVi": "Tôi ngủ vào ban đêm.",
+      "definition": "the time of darkness between sunset and sunrise",
+      "definitionVi": "khoảng thời gian tối trời giữa lúc mặt trời lặn và mặt trời mọc"
     },
     {
       "term": "november",
@@ -506,7 +616,9 @@
       "ipaUk": "/nəʊˈvembə(r)/",
       "ipaUs": "/noʊˈvembər/",
       "example": "My birthday is in November.",
-      "exampleVi": "Sinh nhật của tôi vào tháng Mười Một."
+      "exampleVi": "Sinh nhật của tôi vào tháng Mười Một.",
+      "definition": "the eleventh month of the year, between October and December",
+      "definitionVi": "tháng thứ mười một trong năm, ở giữa tháng Mười và tháng Mười Hai"
     },
     {
       "term": "now",
@@ -515,7 +627,9 @@
       "ipaUk": "/naʊ/",
       "ipaUs": "/naʊ/",
       "example": "I am busy now.",
-      "exampleVi": "Tôi đang bận bây giờ."
+      "exampleVi": "Tôi đang bận bây giờ.",
+      "definition": "at the present time or immediately",
+      "definitionVi": "vào thời điểm hiện tại hoặc ngay lập tức"
     },
     {
       "term": "number",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈnʌmbə(r)/",
       "ipaUs": "/ˈnʌmbər/",
       "example": "Think of a number between one and ten.",
-      "exampleVi": "Hãy nghĩ ra một số từ một đến mười."
+      "exampleVi": "Hãy nghĩ ra một số từ một đến mười.",
+      "definition": "a sign or word used to show a quantity or count",
+      "definitionVi": "ký hiệu hoặc từ dùng để chỉ số lượng hoặc việc đếm"
     },
     {
       "term": "o'clock",
@@ -533,7 +649,9 @@
       "ipaUk": "/əˈklɒk/",
       "ipaUs": "/əˈklɑːk/",
       "example": "I wake up at seven o'clock.",
-      "exampleVi": "Tôi thức dậy lúc bảy giờ."
+      "exampleVi": "Tôi thức dậy lúc bảy giờ.",
+      "definition": "used after a number from one to twelve to say the exact hour",
+      "definitionVi": "được dùng sau số từ một đến mười hai để nói giờ đúng"
     },
     {
       "term": "october",
@@ -542,7 +660,9 @@
       "ipaUk": "/ɒkˈtəʊbə(r)/",
       "ipaUs": "/ɑːkˈtoʊbər/",
       "example": "My birthday is in October.",
-      "exampleVi": "Sinh nhật của tôi vào tháng Mười."
+      "exampleVi": "Sinh nhật của tôi vào tháng Mười.",
+      "definition": "the tenth month of the year, between September and November",
+      "definitionVi": "tháng thứ mười trong năm, ở giữa tháng Chín và tháng Mười Một"
     },
     {
       "term": "often",
@@ -551,7 +671,9 @@
       "ipaUk": "/ˈɒfn/",
       "ipaUs": "/ˈɔːfn/",
       "example": "I often go to the park.",
-      "exampleVi": "Tôi thường xuyên đi công viên."
+      "exampleVi": "Tôi thường xuyên đi công viên.",
+      "definition": "many times or happening repeatedly",
+      "definitionVi": "nhiều lần hoặc diễn ra lặp đi lặp lại"
     },
     {
       "term": "once",
@@ -560,7 +682,9 @@
       "ipaUk": "/wʌns/",
       "ipaUs": "/wʌns/",
       "example": "I have been to Paris once.",
-      "exampleVi": "Tôi đã đến Paris một lần."
+      "exampleVi": "Tôi đã đến Paris một lần.",
+      "definition": "one time only",
+      "definitionVi": "chỉ duy nhất một lần"
     },
     {
       "term": "order",
@@ -569,7 +693,9 @@
       "ipaUk": "/ˈɔːdə(r)/",
       "ipaUs": "/ˈɔːrdər/",
       "example": "Please put the books in order.",
-      "exampleVi": "Vui lòng sắp xếp sách theo thứ tự."
+      "exampleVi": "Vui lòng sắp xếp sách theo thứ tự.",
+      "definition": "the way in which things are arranged or follow one another",
+      "definitionVi": "cách mà các sự vật được sắp xếp hoặc tiếp nối nhau"
     },
     {
       "term": "out",
@@ -578,7 +704,9 @@
       "ipaUk": "/aʊt/",
       "ipaUs": "/aʊt/",
       "example": "She went out to buy some milk.",
-      "exampleVi": "Cô ấy ra ngoài để mua sữa."
+      "exampleVi": "Cô ấy ra ngoài để mua sữa.",
+      "definition": "away from the inside of a building, room, or other space",
+      "definitionVi": "rời khỏi phía bên trong của một tòa nhà, căn phòng hoặc không gian khác"
     },
     {
       "term": "outside",
@@ -587,7 +715,9 @@
       "ipaUk": "/ˈaʊtsaɪd/",
       "ipaUs": "/ˈaʊtsaɪd/",
       "example": "The children are playing outside.",
-      "exampleVi": "Bọn trẻ đang chơi bên ngoài."
+      "exampleVi": "Bọn trẻ đang chơi bên ngoài.",
+      "definition": "in the open air and not in a building",
+      "definitionVi": "ở ngoài trời và không ở trong tòa nhà"
     },
     {
       "term": "past",
@@ -596,7 +726,9 @@
       "ipaUk": "/pɑːst/",
       "ipaUs": "/pæst/",
       "example": "The past year has been difficult for everyone.",
-      "exampleVi": "Năm vừa qua thật khó khăn với mọi người."
+      "exampleVi": "Năm vừa qua thật khó khăn với mọi người.",
+      "definition": "having happened or existed before the present time",
+      "definitionVi": "đã xảy ra hoặc từng tồn tại trước thời điểm hiện tại"
     },
     {
       "term": "present",
@@ -605,7 +737,9 @@
       "ipaUk": "/ˈpreznt/",
       "ipaUs": "/ˈpreznt/",
       "example": "I live in the present moment.",
-      "exampleVi": "Tôi sống trong khoảnh khắc hiện tại."
+      "exampleVi": "Tôi sống trong khoảnh khắc hiện tại.",
+      "definition": "happening or existing now",
+      "definitionVi": "đang xảy ra hoặc đang tồn tại bây giờ"
     },
     {
       "term": "quarter",
@@ -614,7 +748,9 @@
       "ipaUk": "/ˈkwɔːtə(r)/",
       "ipaUs": "/ˈkwɔːrtər/",
       "example": "I ate a quarter of the pizza.",
-      "exampleVi": "Tôi đã ăn một phần tư chiếc bánh pizza."
+      "exampleVi": "Tôi đã ăn một phần tư chiếc bánh pizza.",
+      "definition": "one of four equal parts of something",
+      "definitionVi": "một trong bốn phần bằng nhau của một thứ gì đó"
     },
     {
       "term": "right",
@@ -623,7 +759,9 @@
       "ipaUk": "/raɪt/",
       "ipaUs": "/raɪt/",
       "example": "Raise your right hand.",
-      "exampleVi": "Hãy giơ tay phải lên."
+      "exampleVi": "Hãy giơ tay phải lên.",
+      "definition": "on or relating to the side of your body that is toward the east when you face north",
+      "definitionVi": "ở hoặc thuộc về phía cơ thể hướng về phía đông khi bạn quay mặt về hướng bắc"
     },
     {
       "term": "saturday",
@@ -632,7 +770,9 @@
       "ipaUk": "/ˈsætədeɪ/",
       "ipaUs": "/ˈsætərdeɪ/",
       "example": "We usually go shopping on Saturday.",
-      "exampleVi": "Chúng tôi thường đi mua sắm vào thứ Bảy."
+      "exampleVi": "Chúng tôi thường đi mua sắm vào thứ Bảy.",
+      "definition": "the day of the week after Friday and before Sunday",
+      "definitionVi": "ngày trong tuần sau thứ Sáu và trước Chủ Nhật"
     },
     {
       "term": "september",
@@ -641,7 +781,9 @@
       "ipaUk": "/sepˈtembə(r)/",
       "ipaUs": "/sepˈtembər/",
       "example": "My birthday is in September.",
-      "exampleVi": "Sinh nhật của tôi vào tháng Chín."
+      "exampleVi": "Sinh nhật của tôi vào tháng Chín.",
+      "definition": "the ninth month of the year, between August and October",
+      "definitionVi": "tháng thứ chín trong năm, ở giữa tháng Tám và tháng Mười"
     },
     {
       "term": "short",
@@ -650,7 +792,9 @@
       "ipaUk": "/ʃɔːt/",
       "ipaUs": "/ʃɔːrt/",
       "example": "She has short hair.",
-      "exampleVi": "Cô ấy có mái tóc ngắn."
+      "exampleVi": "Cô ấy có mái tóc ngắn.",
+      "definition": "measuring a small distance from end to end",
+      "definitionVi": "có khoảng cách nhỏ từ đầu này đến đầu kia"
     },
     {
       "term": "small",
@@ -659,7 +803,9 @@
       "ipaUk": "/smɔːl/",
       "ipaUs": "/smɔːl/",
       "example": "The cat is small.",
-      "exampleVi": "Con mèo nhỏ."
+      "exampleVi": "Con mèo nhỏ.",
+      "definition": "little in size, amount, or importance",
+      "definitionVi": "bé nhỏ về kích thước, số lượng hoặc tầm quan trọng"
     },
     {
       "term": "sometimes",
@@ -668,7 +814,9 @@
       "ipaUk": "/ˈsʌmtaɪmz/",
       "ipaUs": "/ˈsʌmtaɪmz/",
       "example": "Sometimes I go to the park after school.",
-      "exampleVi": "Thỉnh thoảng tôi đến công viên sau giờ học."
+      "exampleVi": "Thỉnh thoảng tôi đến công viên sau giờ học.",
+      "definition": "at some times, but not all the time",
+      "definitionVi": "vào một vài thời điểm, nhưng không phải lúc nào cũng vậy"
     },
     {
       "term": "soon",
@@ -677,7 +825,9 @@
       "ipaUk": "/suːn/",
       "ipaUs": "/suːn/",
       "example": "I will call you soon.",
-      "exampleVi": "Tôi sẽ gọi cho bạn sớm."
+      "exampleVi": "Tôi sẽ gọi cho bạn sớm.",
+      "definition": "in a short time from now",
+      "definitionVi": "trong một khoảng thời gian ngắn nữa tính từ bây giờ"
     },
     {
       "term": "space",
@@ -686,7 +836,9 @@
       "ipaUk": "/speɪs/",
       "ipaUs": "/speɪs/",
       "example": "There is not enough space for a table.",
-      "exampleVi": "Không có đủ không gian cho một cái bàn."
+      "exampleVi": "Không có đủ không gian cho một cái bàn.",
+      "definition": "an empty area that is available to be used",
+      "definitionVi": "khu vực trống có thể sử dụng được"
     },
     {
       "term": "still",
@@ -695,7 +847,9 @@
       "ipaUk": "/stɪl/",
       "ipaUs": "/stɪl/",
       "example": "I still live with my parents.",
-      "exampleVi": "Tôi vẫn sống với bố mẹ."
+      "exampleVi": "Tôi vẫn sống với bố mẹ.",
+      "definition": "continuing to happen or exist until now",
+      "definitionVi": "tiếp tục diễn ra hoặc tồn tại cho đến hiện tại"
     },
     {
       "term": "sunday",
@@ -704,7 +858,9 @@
       "ipaUk": "/ˈsʌndeɪ/",
       "ipaUs": "/ˈsʌndeɪ/",
       "example": "We go to church on Sunday.",
-      "exampleVi": "Chúng tôi đi nhà thờ vào chủ nhật."
+      "exampleVi": "Chúng tôi đi nhà thờ vào chủ nhật.",
+      "definition": "the day of the week between Saturday and Monday",
+      "definitionVi": "ngày trong tuần giữa thứ Bảy và thứ Hai"
     },
     {
       "term": "tall",
@@ -713,7 +869,9 @@
       "ipaUk": "/tɔːl/",
       "ipaUs": "/tɔːl/",
       "example": "My brother is very tall.",
-      "exampleVi": "Anh trai tôi rất cao."
+      "exampleVi": "Anh trai tôi rất cao.",
+      "definition": "having greater height than average",
+      "definitionVi": "có chiều cao lớn hơn mức bình thường"
     },
     {
       "term": "then",
@@ -722,7 +880,9 @@
       "ipaUk": "/ðen/",
       "ipaUs": "/ðen/",
       "example": "I was at school then.",
-      "exampleVi": "Lúc đó tôi đang ở trường."
+      "exampleVi": "Lúc đó tôi đang ở trường.",
+      "definition": "at that particular point in the past",
+      "definitionVi": "tại thời điểm cụ thể đó trong quá khứ"
     },
     {
       "term": "there",
@@ -731,7 +891,9 @@
       "ipaUk": "/ðeə(r)/",
       "ipaUs": "/ðer/",
       "example": "The book is over there.",
-      "exampleVi": "Cuốn sách ở đằng kia."
+      "exampleVi": "Cuốn sách ở đằng kia.",
+      "definition": "in, at, or to that place",
+      "definitionVi": "ở tại hoặc đi tới nơi chốn đó"
     },
     {
       "term": "thursday",
@@ -740,7 +902,9 @@
       "ipaUk": "/ˈθɜːzdeɪ/",
       "ipaUs": "/ˈθɜːrzdeɪ/",
       "example": "We have a meeting on Thursday.",
-      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Năm."
+      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Năm.",
+      "definition": "the day of the week between Wednesday and Friday",
+      "definitionVi": "ngày trong tuần giữa thứ Tư và thứ Sáu"
     },
     {
       "term": "time",
@@ -749,7 +913,9 @@
       "ipaUk": "/taɪm/",
       "ipaUs": "/taɪm/",
       "example": "Time passes quickly when you're having fun.",
-      "exampleVi": "Thời gian trôi nhanh khi bạn đang vui."
+      "exampleVi": "Thời gian trôi nhanh khi bạn đang vui.",
+      "definition": "the continuous progress of existence measured in minutes, days, and years",
+      "definitionVi": "tiến trình liên tục của sự tồn tại được đo bằng phút, ngày và năm"
     },
     {
       "term": "today",
@@ -758,7 +924,9 @@
       "ipaUk": "/təˈdeɪ/",
       "ipaUs": "/təˈdeɪ/",
       "example": "I am going to school today.",
-      "exampleVi": "Hôm nay tôi đi học."
+      "exampleVi": "Hôm nay tôi đi học.",
+      "definition": "on this present day",
+      "definitionVi": "vào ngày hiện tại này"
     },
     {
       "term": "tomorrow",
@@ -767,7 +935,9 @@
       "ipaUk": "/təˈmɒrəʊ/",
       "ipaUs": "/təˈmɑːroʊ/",
       "example": "I will see you tomorrow.",
-      "exampleVi": "Tôi sẽ gặp bạn vào ngày mai."
+      "exampleVi": "Tôi sẽ gặp bạn vào ngày mai.",
+      "definition": "on the day after today",
+      "definitionVi": "vào ngày ngay sau hôm nay"
     },
     {
       "term": "tonight",
@@ -776,7 +946,9 @@
       "ipaUk": "/təˈnaɪt/",
       "ipaUs": "/təˈnaɪt/",
       "example": "We are going to a party tonight.",
-      "exampleVi": "Tối nay chúng tôi sẽ đi dự tiệc."
+      "exampleVi": "Tối nay chúng tôi sẽ đi dự tiệc.",
+      "definition": "on the evening or night of today",
+      "definitionVi": "vào buổi tối hoặc đêm của ngày hôm nay"
     },
     {
       "term": "tuesday",
@@ -785,7 +957,9 @@
       "ipaUk": "/ˈtjuːzdeɪ/",
       "ipaUs": "/ˈtuːzdeɪ/",
       "example": "We have a meeting on Tuesday.",
-      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Ba."
+      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Ba.",
+      "definition": "the day of the week between Monday and Wednesday",
+      "definitionVi": "ngày trong tuần giữa thứ Hai và thứ Tư"
     },
     {
       "term": "twice",
@@ -794,7 +968,9 @@
       "ipaUk": "/twaɪs/",
       "ipaUs": "/twaɪs/",
       "example": "I brush my teeth twice a day.",
-      "exampleVi": "Tôi đánh răng hai lần một ngày."
+      "exampleVi": "Tôi đánh răng hai lần một ngày.",
+      "definition": "two times",
+      "definitionVi": "hai lần"
     },
     {
       "term": "up",
@@ -803,7 +979,9 @@
       "ipaUk": "/ʌp/",
       "ipaUs": "/ʌp/",
       "example": "The balloon floated up into the sky.",
-      "exampleVi": "Quả bóng bay lên trên bầu trời."
+      "exampleVi": "Quả bóng bay lên trên bầu trời.",
+      "definition": "towards a higher position or place",
+      "definitionVi": "về hướng một vị trí hoặc nơi chốn cao hơn"
     },
     {
       "term": "wednesday",
@@ -812,7 +990,9 @@
       "ipaUk": "/ˈwenzdeɪ/",
       "ipaUs": "/ˈwenzdeɪ/",
       "example": "We have a meeting on Wednesday.",
-      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Tư."
+      "exampleVi": "Chúng tôi có một cuộc họp vào thứ Tư.",
+      "definition": "the day of the week between Tuesday and Thursday",
+      "definitionVi": "ngày trong tuần giữa thứ Ba và thứ Năm"
     },
     {
       "term": "week",
@@ -821,7 +1001,9 @@
       "ipaUk": "/wiːk/",
       "ipaUs": "/wiːk/",
       "example": "I go to the gym three times a week.",
-      "exampleVi": "Tôi đi tập gym ba lần một tuần."
+      "exampleVi": "Tôi đi tập gym ba lần một tuần.",
+      "definition": "a period of seven days, usually from Monday to Sunday",
+      "definitionVi": "khoảng thời gian bảy ngày, thường từ thứ Hai đến Chủ nhật"
     },
     {
       "term": "weekend",
@@ -830,7 +1012,9 @@
       "ipaUk": "/ˌwiːkˈend/",
       "ipaUs": "/ˈwiːkend/",
       "example": "We are going to the beach this weekend.",
-      "exampleVi": "Chúng tôi sẽ đi biển vào cuối tuần này."
+      "exampleVi": "Chúng tôi sẽ đi biển vào cuối tuần này.",
+      "definition": "Saturday and Sunday, when many people do not work",
+      "definitionVi": "thứ Bảy và Chủ nhật, thời điểm nhiều người không phải làm việc"
     },
     {
       "term": "west",
@@ -839,7 +1023,9 @@
       "ipaUk": "/west/",
       "ipaUs": "/west/",
       "example": "The sun sets in the west.",
-      "exampleVi": "Mặt trời lặn ở hướng tây."
+      "exampleVi": "Mặt trời lặn ở hướng tây.",
+      "definition": "the direction where the sun sets in the evening",
+      "definitionVi": "hướng mặt trời lặn vào buổi chiều tối"
     },
     {
       "term": "when",
@@ -848,7 +1034,9 @@
       "ipaUk": "/wen/",
       "ipaUs": "/wen/",
       "example": "When is your birthday?",
-      "exampleVi": "Sinh nhật của bạn khi nào?"
+      "exampleVi": "Sinh nhật của bạn khi nào?",
+      "definition": "at what time or on what day",
+      "definitionVi": "vào thời điểm nào hoặc vào ngày nào"
     },
     {
       "term": "where",
@@ -857,7 +1045,9 @@
       "ipaUk": "/weə(r)/",
       "ipaUs": "/wer/",
       "example": "Where do you live?",
-      "exampleVi": "Bạn sống ở đâu?"
+      "exampleVi": "Bạn sống ở đâu?",
+      "definition": "in, at, or to what place",
+      "definitionVi": "ở tại hoặc đi tới nơi chốn nào"
     },
     {
       "term": "year",
@@ -866,7 +1056,9 @@
       "ipaUk": "/jɪə(r)/",
       "ipaUs": "/jɪr/",
       "example": "We moved to Manchester last year.",
-      "exampleVi": "Năm ngoái chúng tôi chuyển đến Manchester."
+      "exampleVi": "Năm ngoái chúng tôi chuyển đến Manchester.",
+      "definition": "a period of 365 days, or 366 days in a leap year",
+      "definitionVi": "khoảng thời gian 365 ngày, hoặc 366 ngày vào năm nhuận"
     },
     {
       "term": "yesterday",
@@ -875,7 +1067,9 @@
       "ipaUk": "/ˈjestədeɪ/",
       "ipaUs": "/ˈjestərdeɪ/",
       "example": "I went to the park yesterday.",
-      "exampleVi": "Hôm qua tôi đã đi công viên."
+      "exampleVi": "Hôm qua tôi đã đi công viên.",
+      "definition": "on the day before today",
+      "definitionVi": "vào ngày ngay trước hôm nay"
     }
   ]
 }

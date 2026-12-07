@@ -11,7 +11,9 @@
       "ipaUk": "/ˈæpl/",
       "ipaUs": "/ˈæpl/",
       "example": "I eat an apple every morning.",
-      "exampleVi": "Tôi ăn một quả táo mỗi sáng."
+      "exampleVi": "Tôi ăn một quả táo mỗi sáng.",
+      "definition": "a round fruit with red, yellow, or green skin and firm white flesh inside",
+      "definitionVi": "một loại quả tròn có vỏ màu đỏ, vàng hoặc xanh và thịt trắng giòn bên trong"
     },
     {
       "term": "banana",
@@ -20,7 +22,9 @@
       "ipaUk": "/bəˈnɑːnə/",
       "ipaUs": "/bəˈnænə/",
       "example": "I eat a banana every morning.",
-      "exampleVi": "Tôi ăn một quả chuối mỗi sáng."
+      "exampleVi": "Tôi ăn một quả chuối mỗi sáng.",
+      "definition": "a long curved fruit with a thick yellow skin and soft sweet flesh",
+      "definitionVi": "một loại quả cong dài có vỏ dày màu vàng và ruột mềm ngọt"
     },
     {
       "term": "beer",
@@ -29,7 +33,9 @@
       "ipaUk": "/bɪə(r)/",
       "ipaUs": "/bɪr/",
       "example": "I like to drink beer with my friends.",
-      "exampleVi": "Tôi thích uống bia với bạn bè."
+      "exampleVi": "Tôi thích uống bia với bạn bè.",
+      "definition": "an alcoholic drink made from grain, usually with bubbles and a slightly bitter taste",
+      "definitionVi": "đồ uống có cồn làm từ ngũ cốc, thường có bọt và vị hơi đắng"
     },
     {
       "term": "bread",
@@ -38,7 +44,9 @@
       "ipaUk": "/bred/",
       "ipaUs": "/bred/",
       "example": "I eat bread for breakfast.",
-      "exampleVi": "Tôi ăn bánh mì vào bữa sáng."
+      "exampleVi": "Tôi ăn bánh mì vào bữa sáng.",
+      "definition": "a basic food made by mixing flour and water and then baking it",
+      "definitionVi": "một loại thực phẩm cơ bản làm từ bột mì trộn với nước rồi nướng chín"
     },
     {
       "term": "breakfast",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈbrekfəst/",
       "ipaUs": "/ˈbrekfəst/",
       "example": "I eat breakfast at seven o'clock.",
-      "exampleVi": "Tôi ăn sáng lúc bảy giờ."
+      "exampleVi": "Tôi ăn sáng lúc bảy giờ.",
+      "definition": "the first meal of the day, usually eaten in the morning",
+      "definitionVi": "bữa ăn đầu tiên trong ngày, thường được ăn vào buổi sáng"
     },
     {
       "term": "butter",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈbʌtə(r)/",
       "ipaUs": "/ˈbʌtər/",
       "example": "I put butter on my bread.",
-      "exampleVi": "Tôi phết bơ lên bánh mì."
+      "exampleVi": "Tôi phết bơ lên bánh mì.",
+      "definition": "a soft yellow food made from milk, used for spreading or in cooking",
+      "definitionVi": "thực phẩm mềm màu vàng làm từ sữa, dùng để phết hoặc nấu ăn"
     },
     {
       "term": "cafe",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈkæfeɪ/",
       "ipaUs": "/kæˈfeɪ/",
       "example": "We had lunch at a small cafe.",
-      "exampleVi": "Chúng tôi đã ăn trưa ở một quán cà phê nhỏ."
+      "exampleVi": "Chúng tôi đã ăn trưa ở một quán cà phê nhỏ.",
+      "definition": "a small restaurant where you can buy drinks and light meals",
+      "definitionVi": "một nhà hàng nhỏ nơi bạn có thể mua đồ uống và các bữa ăn nhẹ"
     },
     {
       "term": "cake",
@@ -74,7 +88,9 @@
       "ipaUk": "/keɪk/",
       "ipaUs": "/keɪk/",
       "example": "She baked a chocolate cake for the party.",
-      "exampleVi": "Cô ấy đã nướng một chiếc bánh sô-cô-la cho bữa tiệc."
+      "exampleVi": "Cô ấy đã nướng một chiếc bánh sô-cô-la cho bữa tiệc.",
+      "definition": "a sweet baked food made from flour, sugar, and eggs",
+      "definitionVi": "món ngọt được nướng làm từ bột mì, đường và trứng"
     },
     {
       "term": "carrot",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈkærət/",
       "ipaUs": "/ˈkærət/",
       "example": "I eat a carrot every day.",
-      "exampleVi": "Tôi ăn một củ cà rốt mỗi ngày."
+      "exampleVi": "Tôi ăn một củ cà rốt mỗi ngày.",
+      "definition": "a long, thin, orange vegetable that grows underground",
+      "definitionVi": "một loại củ màu cam dài và thon mọc dưới lòng đất"
     },
     {
       "term": "cheese",
@@ -92,7 +110,9 @@
       "ipaUk": "/tʃiːz/",
       "ipaUs": "/tʃiːz/",
       "example": "I like cheese on my sandwich.",
-      "exampleVi": "Tôi thích phô mai trên bánh mì sandwich của mình."
+      "exampleVi": "Tôi thích phô mai trên bánh mì sandwich của mình.",
+      "definition": "a yellow or white solid food made from milk",
+      "definitionVi": "thực phẩm dạng rắn màu vàng hoặc trắng làm từ sữa"
     },
     {
       "term": "chicken",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈtʃɪkɪn/",
       "ipaUs": "/ˈtʃɪkɪn/",
       "example": "We had roast chicken and vegetables for dinner.",
-      "exampleVi": "Bữa tối chúng tôi ăn gà quay với rau."
+      "exampleVi": "Bữa tối chúng tôi ăn gà quay với rau.",
+      "definition": "the meat from a common farm bird that is kept for its meat and eggs",
+      "definitionVi": "thịt của một loài chim nuôi phổ biến được giữ để lấy thịt và trứng"
     },
     {
       "term": "chocolate",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈtʃɒklət/",
       "ipaUs": "/ˈtʃɔːklət/",
       "example": "I love chocolate ice cream.",
-      "exampleVi": "Tôi thích kem sô cô la."
+      "exampleVi": "Tôi thích kem sô cô la.",
+      "definition": "a sweet brown food made from roasted cacao seeds",
+      "definitionVi": "một loại đồ ngọt màu nâu làm từ hạt ca cao rang"
     },
     {
       "term": "coffee",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈkɒfi/",
       "ipaUs": "/ˈkɔːfi/",
       "example": "I drink coffee every morning.",
-      "exampleVi": "Tôi uống cà phê mỗi sáng."
+      "exampleVi": "Tôi uống cà phê mỗi sáng.",
+      "definition": "a hot dark drink made by brewing ground roasted beans in water",
+      "definitionVi": "thức uống nóng màu sẫm pha bằng hạt đã rang xay với nước"
     },
     {
       "term": "cook",
@@ -128,7 +154,9 @@
       "ipaUk": "/kʊk/",
       "ipaUs": "/kʊk/",
       "example": "My mother cooks dinner every evening.",
-      "exampleVi": "Mẹ tôi nấu bữa tối mỗi buổi tối."
+      "exampleVi": "Mẹ tôi nấu bữa tối mỗi buổi tối.",
+      "definition": "to prepare food by heating it so that it is ready to eat",
+      "definitionVi": "chuẩn bị thức ăn bằng cách đun nóng để có thể ăn được"
     },
     {
       "term": "cooking",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈkʊkɪŋ/",
       "ipaUs": "/ˈkʊkɪŋ/",
       "example": "I like cooking with my mother.",
-      "exampleVi": "Tôi thích nấu ăn cùng mẹ."
+      "exampleVi": "Tôi thích nấu ăn cùng mẹ.",
+      "definition": "the activity of preparing food by heating it",
+      "definitionVi": "hoạt động chuẩn bị thức ăn bằng cách đun nấu"
     },
     {
       "term": "cream",
@@ -146,7 +176,9 @@
       "ipaUk": "/kriːm/",
       "ipaUs": "/kriːm/",
       "example": "I like strawberries with cream.",
-      "exampleVi": "Tôi thích dâu tây với kem."
+      "exampleVi": "Tôi thích dâu tây với kem.",
+      "definition": "the thick, rich liquid containing fat taken from the top of milk",
+      "definitionVi": "chất lỏng đặc béo được lấy từ phần trên của sữa"
     },
     {
       "term": "delicious",
@@ -155,7 +187,9 @@
       "ipaUk": "/dɪˈlɪʃəs/",
       "ipaUs": "/dɪˈlɪʃəs/",
       "example": "This cake is delicious.",
-      "exampleVi": "Cái bánh này ngon quá."
+      "exampleVi": "Cái bánh này ngon quá.",
+      "definition": "having a very pleasant taste or smell",
+      "definitionVi": "có hương vị hoặc mùi thơm rất dễ chịu, thơm ngon"
     },
     {
       "term": "diet",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈdaɪət/",
       "ipaUs": "/ˈdaɪət/",
       "example": "She has a healthy diet with lots of vegetables.",
-      "exampleVi": "Cô ấy có chế độ ăn lành mạnh với nhiều rau."
+      "exampleVi": "Cô ấy có chế độ ăn lành mạnh với nhiều rau.",
+      "definition": "the kinds of food and drink that a person usually consumes",
+      "definitionVi": "các loại thức ăn và đồ uống mà một người thường tiêu thụ"
     },
     {
       "term": "dinner",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈdɪnə(r)/",
       "ipaUs": "/ˈdɪnər/",
       "example": "We have dinner at seven o'clock.",
-      "exampleVi": "Chúng tôi ăn bữa tối lúc bảy giờ."
+      "exampleVi": "Chúng tôi ăn bữa tối lúc bảy giờ.",
+      "definition": "the main meal of the day, usually eaten in the evening",
+      "definitionVi": "bữa ăn chính trong ngày, thường được ăn vào buổi tối"
     },
     {
       "term": "dish",
@@ -182,7 +220,9 @@
       "ipaUk": "/dɪʃ/",
       "ipaUs": "/dɪʃ/",
       "example": "Please put the dish on the table.",
-      "exampleVi": "Làm ơn đặt cái đĩa lên bàn."
+      "exampleVi": "Làm ơn đặt cái đĩa lên bàn.",
+      "definition": "a flat, shallow container used for holding or serving food",
+      "definitionVi": "vật dụng phẳng, nông dùng để đựng hoặc dọn thức ăn"
     },
     {
       "term": "drink",
@@ -191,7 +231,9 @@
       "ipaUk": "/drɪŋk/",
       "ipaUs": "/drɪŋk/",
       "example": "I drink a glass of water every morning.",
-      "exampleVi": "Tôi uống một cốc nước mỗi sáng."
+      "exampleVi": "Tôi uống một cốc nước mỗi sáng.",
+      "definition": "to take liquid into the mouth and swallow it",
+      "definitionVi": "đưa chất lỏng vào miệng và nuốt xuống"
     },
     {
       "term": "eat",
@@ -200,7 +242,9 @@
       "ipaUk": "/iːt/",
       "ipaUs": "/iːt/",
       "example": "I eat breakfast at 7 o'clock every morning.",
-      "exampleVi": "Tôi ăn sáng lúc 7 giờ mỗi sáng."
+      "exampleVi": "Tôi ăn sáng lúc 7 giờ mỗi sáng.",
+      "definition": "to put food into the mouth, chew it, and swallow it",
+      "definitionVi": "đưa thức ăn vào miệng, nhai và nuốt"
     },
     {
       "term": "egg",
@@ -209,7 +253,9 @@
       "ipaUk": "/eɡ/",
       "ipaUs": "/eɡ/",
       "example": "I had an egg for breakfast.",
-      "exampleVi": "Tôi đã ăn một quả trứng cho bữa sáng."
+      "exampleVi": "Tôi đã ăn một quả trứng cho bữa sáng.",
+      "definition": "an oval object with a hard shell produced by a female bird, used as food",
+      "definitionVi": "vật thể hình bầu dục có vỏ cứng do chim mái đẻ ra, dùng làm thức ăn"
     },
     {
       "term": "farm",
@@ -218,7 +264,9 @@
       "ipaUk": "/fɑːm/",
       "ipaUs": "/fɑːrm/",
       "example": "They live on a farm.",
-      "exampleVi": "Họ sống trong một nông trại."
+      "exampleVi": "Họ sống trong một nông trại.",
+      "definition": "an area of land used for growing crops and keeping animals",
+      "definitionVi": "khu đất dùng để trồng trọt mùa màng và chăn nuôi động vật"
     },
     {
       "term": "farmer",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈfɑːmə(r)/",
       "ipaUs": "/ˈfɑːrmər/",
       "example": "The farmer grows vegetables.",
-      "exampleVi": "Người nông dân trồng rau."
+      "exampleVi": "Người nông dân trồng rau.",
+      "definition": "a person who owns or manages land used for growing crops or animals",
+      "definitionVi": "người sở hữu hoặc quản lý đất đai dùng để trồng trọt hoặc chăn nuôi"
     },
     {
       "term": "fish",
@@ -236,7 +286,9 @@
       "ipaUk": "/fɪʃ/",
       "ipaUs": "/fɪʃ/",
       "example": "I have a fish in my aquarium.",
-      "exampleVi": "Tôi có một con cá trong bể cá của mình."
+      "exampleVi": "Tôi có một con cá trong bể cá của mình.",
+      "definition": "an animal that lives in water, breathes with gills, and has fins",
+      "definitionVi": "loài động vật sống dưới nước, thở bằng mang và có vây"
     },
     {
       "term": "food",
@@ -245,7 +297,9 @@
       "ipaUk": "/fuːd/",
       "ipaUs": "/fuːd/",
       "example": "I like Italian food.",
-      "exampleVi": "Tôi thích thức ăn Ý."
+      "exampleVi": "Tôi thích thức ăn Ý.",
+      "definition": "the things that people or animals eat to stay alive and grow",
+      "definitionVi": "những thứ con người hoặc động vật ăn để sống và phát triển"
     },
     {
       "term": "fruit",
@@ -254,7 +308,9 @@
       "ipaUk": "/fruːt/",
       "ipaUs": "/fruːt/",
       "example": "I eat fruit every day.",
-      "exampleVi": "Tôi ăn trái cây mỗi ngày."
+      "exampleVi": "Tôi ăn trái cây mỗi ngày.",
+      "definition": "the sweet, fleshy part of a plant that contains seeds and can be eaten",
+      "definitionVi": "phần thịt ngọt của cây có chứa hạt và có thể ăn được"
     },
     {
       "term": "hungry",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈhʌŋɡri/",
       "ipaUs": "/ˈhʌŋɡri/",
       "example": "I am hungry. Can I have a sandwich?",
-      "exampleVi": "Tôi đói. Tôi có thể ăn một cái bánh mì sandwich không?"
+      "exampleVi": "Tôi đói. Tôi có thể ăn một cái bánh mì sandwich không?",
+      "definition": "feeling a need or desire to eat",
+      "definitionVi": "cảm thấy cần hoặc muốn ăn thức ăn"
     },
     {
       "term": "ice cream",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈaɪs kriːm/",
       "ipaUs": "/ˈaɪs kriːm/",
       "example": "I love eating ice cream on a hot day.",
-      "exampleVi": "Tôi thích ăn kem vào ngày nóng."
+      "exampleVi": "Tôi thích ăn kem vào ngày nóng.",
+      "definition": "a sweet frozen food made from milk fat, sugar, and flavoring",
+      "definitionVi": "món ngọt đông lạnh làm từ chất béo sữa, đường và hương liệu"
     },
     {
       "term": "juice",
@@ -281,7 +341,9 @@
       "ipaUk": "/dʒuːs/",
       "ipaUs": "/dʒuːs/",
       "example": "I drink orange juice every morning.",
-      "exampleVi": "Tôi uống nước cam mỗi sáng."
+      "exampleVi": "Tôi uống nước cam mỗi sáng.",
+      "definition": "the liquid that comes from fruits or vegetables",
+      "definitionVi": "chất lỏng lấy ra từ trái cây hoặc rau củ"
     },
     {
       "term": "lunch",
@@ -290,7 +352,9 @@
       "ipaUk": "/lʌntʃ/",
       "ipaUs": "/lʌntʃ/",
       "example": "I eat lunch at 12 o'clock.",
-      "exampleVi": "Tôi ăn trưa lúc 12 giờ."
+      "exampleVi": "Tôi ăn trưa lúc 12 giờ.",
+      "definition": "a meal eaten in the middle of the day",
+      "definitionVi": "bữa ăn vào giữa ngày"
     },
     {
       "term": "meal",
@@ -299,7 +363,9 @@
       "ipaUk": "/miːl/",
       "ipaUs": "/miːl/",
       "example": "We had a delicious meal at the restaurant.",
-      "exampleVi": "Chúng tôi đã có một bữa ăn ngon ở nhà hàng."
+      "exampleVi": "Chúng tôi đã có một bữa ăn ngon ở nhà hàng.",
+      "definition": "an occasion when food is eaten, or the food eaten then",
+      "definitionVi": "dịp dùng thức ăn, hoặc lượng đồ ăn được dùng vào thời điểm đó"
     },
     {
       "term": "meat",
@@ -308,7 +374,9 @@
       "ipaUk": "/miːt/",
       "ipaUs": "/miːt/",
       "example": "She doesn't eat meat; she's a vegetarian.",
-      "exampleVi": "Cô ấy không ăn thịt; cô ấy là người ăn chay."
+      "exampleVi": "Cô ấy không ăn thịt; cô ấy là người ăn chay.",
+      "definition": "the flesh of an animal used as food",
+      "definitionVi": "thịt của động vật dùng làm thức ăn"
     },
     {
       "term": "menu",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈmenjuː/",
       "ipaUs": "/ˈmenjuː/",
       "example": "Can I see the menu, please?",
-      "exampleVi": "Làm ơn cho tôi xem thực đơn được không?"
+      "exampleVi": "Làm ơn cho tôi xem thực đơn được không?",
+      "definition": "a printed list of the foods and drinks available in a restaurant",
+      "definitionVi": "danh sách in các món ăn và đồ uống có trong nhà hàng"
     },
     {
       "term": "milk",
@@ -326,7 +396,9 @@
       "ipaUk": "/mɪlk/",
       "ipaUs": "/mɪlk/",
       "example": "I drink milk every morning.",
-      "exampleVi": "Tôi uống sữa mỗi sáng."
+      "exampleVi": "Tôi uống sữa mỗi sáng.",
+      "definition": "the white liquid produced by female cows, goats, or sheep for drinking",
+      "definitionVi": "chất lỏng màu trắng do bò, dê hoặc cừu cái tiết ra dùng để uống"
     },
     {
       "term": "onion",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈʌnjən/",
       "ipaUs": "/ˈʌnjən/",
       "example": "I need an onion for the soup.",
-      "exampleVi": "Tôi cần một củ hành cho món súp."
+      "exampleVi": "Tôi cần một củ hành cho món súp.",
+      "definition": "a round vegetable with many layers and a strong sharp smell and taste",
+      "definitionVi": "loại củ hình tròn có nhiều lớp với mùi và vị cay nồng"
     },
     {
       "term": "orange",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈɒrɪndʒ/",
       "ipaUs": "/ˈɔːrɪndʒ/",
       "example": "I eat an orange every morning.",
-      "exampleVi": "Tôi ăn một quả cam mỗi sáng."
+      "exampleVi": "Tôi ăn một quả cam mỗi sáng.",
+      "definition": "a round citrus fruit with a thick reddish-yellow skin and sweet juicy flesh",
+      "definitionVi": "loại quả có múi tròn có vỏ dày màu vàng cam và tép ngọt mọng nước"
     },
     {
       "term": "pepper",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈpepə(r)/",
       "ipaUs": "/ˈpepər/",
       "example": "I added some pepper to the soup.",
-      "exampleVi": "Tôi đã thêm một ít hạt tiêu vào súp."
+      "exampleVi": "Tôi đã thêm một ít hạt tiêu vào súp.",
+      "definition": "a hot, spicy powder made from dried berries, used to flavor food",
+      "definitionVi": "loại bột cay nồng làm từ quả mọng khô, dùng làm gia vị món ăn"
     },
     {
       "term": "potato",
@@ -362,7 +440,9 @@
       "ipaUk": "/pəˈteɪtəʊ/",
       "ipaUs": "/pəˈteɪtoʊ/",
       "example": "I like to eat potatoes with my dinner.",
-      "exampleVi": "Tôi thích ăn khoai tây với bữa tối."
+      "exampleVi": "Tôi thích ăn khoai tây với bữa tối.",
+      "definition": "a round root vegetable with brown skin and white or yellow flesh",
+      "definitionVi": "loại củ tròn có vỏ màu nâu và phần ruột màu trắng hoặc vàng"
     },
     {
       "term": "restaurant",
@@ -371,7 +451,9 @@
       "ipaUk": "/ˈrestrɒnt/",
       "ipaUs": "/ˈrestrɑːnt/",
       "example": "We had dinner at an Italian restaurant.",
-      "exampleVi": "Chúng tôi đã ăn tối tại một nhà hàng Ý."
+      "exampleVi": "Chúng tôi đã ăn tối tại một nhà hàng Ý.",
+      "definition": "a place where you can buy and eat a meal",
+      "definitionVi": "nơi bạn có thể mua và ăn một bữa ăn"
     },
     {
       "term": "rice",
@@ -380,7 +462,9 @@
       "ipaUk": "/raɪs/",
       "ipaUs": "/raɪs/",
       "example": "I eat rice every day.",
-      "exampleVi": "Tôi ăn cơm mỗi ngày."
+      "exampleVi": "Tôi ăn cơm mỗi ngày.",
+      "definition": "small white or brown grains from a plant that are cooked and eaten as food",
+      "definitionVi": "những hạt nhỏ màu trắng hoặc nâu từ một loại cây được nấu chín và dùng làm thức ăn"
     },
     {
       "term": "salad",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈsæləd/",
       "ipaUs": "/ˈsæləd/",
       "example": "I had a fresh salad with tomatoes and lettuce for lunch.",
-      "exampleVi": "Tôi đã ăn một đĩa rau trộn tươi với cà chua và xà lách cho bữa trưa."
+      "exampleVi": "Tôi đã ăn một đĩa rau trộn tươi với cà chua và xà lách cho bữa trưa.",
+      "definition": "a cold mixture of raw vegetables, usually served with a sauce or oil",
+      "definitionVi": "món trộn lạnh gồm các loại rau sống, thường ăn kèm với nước sốt hoặc dầu"
     },
     {
       "term": "salt",
@@ -398,7 +484,9 @@
       "ipaUk": "/sɔːlt/",
       "ipaUs": "/sɔːlt/",
       "example": "Please pass the salt. The soup needs a little more.",
-      "exampleVi": "Làm ơn đưa muối. Món súp cần thêm một chút."
+      "exampleVi": "Làm ơn đưa muối. Món súp cần thêm một chút.",
+      "definition": "a common white substance added to food to give it flavor or keep it fresh",
+      "definitionVi": "chất màu trắng phổ biến cho vào thức ăn để tăng hương vị hoặc giữ cho tươi"
     },
     {
       "term": "sandwich",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈsænwɪtʃ/",
       "ipaUs": "/ˈsænwɪtʃ/",
       "example": "I had a cheese sandwich for lunch.",
-      "exampleVi": "Tôi đã ăn một chiếc bánh mì kẹp phô mai cho bữa trưa."
+      "exampleVi": "Tôi đã ăn một chiếc bánh mì kẹp phô mai cho bữa trưa.",
+      "definition": "two slices of bread with meat, cheese, or vegetables between them",
+      "definitionVi": "hai lát bánh mì kẹp thịt, phô mai hoặc rau củ ở giữa"
     },
     {
       "term": "soup",
@@ -416,7 +506,9 @@
       "ipaUk": "/suːp/",
       "ipaUs": "/suːp/",
       "example": "I had a bowl of chicken soup for lunch.",
-      "exampleVi": "Tôi ăn một bát súp gà cho bữa trưa."
+      "exampleVi": "Tôi ăn một bát súp gà cho bữa trưa.",
+      "definition": "a liquid food made by cooking meat, fish, or vegetables in water",
+      "definitionVi": "món ăn dạng lỏng được nấu bằng cách hầm thịt, cá hoặc rau củ trong nước"
     },
     {
       "term": "sugar",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈʃʊɡə(r)/",
       "ipaUs": "/ˈʃʊɡər/",
       "example": "I like sugar in my coffee.",
-      "exampleVi": "Tôi thích cho đường vào cà phê."
+      "exampleVi": "Tôi thích cho đường vào cà phê.",
+      "definition": "a sweet substance, usually white or brown, used to make food and drinks sweet",
+      "definitionVi": "chất có vị ngọt, thường có màu trắng hoặc nâu, dùng làm ngọt thức ăn và đồ uống"
     },
     {
       "term": "supermarket",
@@ -434,7 +528,9 @@
       "ipaUk": "/ˈsuːpəmɑːkɪt/",
       "ipaUs": "/ˈsuːpərmɑːrkɪt/",
       "example": "I buy vegetables at the supermarket.",
-      "exampleVi": "Tôi mua rau ở siêu thị."
+      "exampleVi": "Tôi mua rau ở siêu thị.",
+      "definition": "a large shop that sells food, drinks, and things for the home",
+      "definitionVi": "cửa hàng lớn bán thực phẩm, đồ uống và đồ dùng trong nhà"
     },
     {
       "term": "tea",
@@ -443,7 +539,9 @@
       "ipaUk": "/tiː/",
       "ipaUs": "/tiː/",
       "example": "I drink tea every morning.",
-      "exampleVi": "Tôi uống trà mỗi sáng."
+      "exampleVi": "Tôi uống trà mỗi sáng.",
+      "definition": "a hot drink made by pouring boiling water onto dried leaves",
+      "definitionVi": "đồ uống nóng được pha bằng cách rót nước sôi vào lá khô"
     },
     {
       "term": "thirsty",
@@ -452,7 +550,9 @@
       "ipaUk": "/ˈθɜːsti/",
       "ipaUs": "/ˈθɜːrsti/",
       "example": "I am thirsty. Can I have some water?",
-      "exampleVi": "Tôi khát. Tôi có thể uống chút nước không?"
+      "exampleVi": "Tôi khát. Tôi có thể uống chút nước không?",
+      "definition": "needing or wanting to drink something",
+      "definitionVi": "cần hoặc muốn uống một thứ gì đó"
     },
     {
       "term": "tomato",
@@ -461,7 +561,9 @@
       "ipaUk": "/təˈmɑːtəʊ/",
       "ipaUs": "/təˈmeɪtoʊ/",
       "example": "I like tomato soup.",
-      "exampleVi": "Tôi thích súp cà chua."
+      "exampleVi": "Tôi thích súp cà chua.",
+      "definition": "a soft, round, red fruit with a lot of seeds, eaten raw in salads or cooked",
+      "definitionVi": "loại quả tròn, mềm, màu đỏ và nhiều hạt, ăn sống trong món rau trộn hoặc nấu chín"
     },
     {
       "term": "vegetable",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈvedʒtəbl/",
       "ipaUs": "/ˈvedʒtəbl/",
       "example": "I eat vegetables every day.",
-      "exampleVi": "Tôi ăn rau mỗi ngày."
+      "exampleVi": "Tôi ăn rau mỗi ngày.",
+      "definition": "a plant or part of a plant that is eaten as food",
+      "definitionVi": "một loài cây hoặc bộ phận của cây dùng làm thức ăn"
     },
     {
       "term": "waiter",
@@ -479,7 +583,9 @@
       "ipaUk": "/ˈweɪtə(r)/",
       "ipaUs": "/ˈweɪtər/",
       "example": "The waiter brought us the menu and took our order.",
-      "exampleVi": "Người bồi bàn mang thực đơn và ghi món cho chúng tôi."
+      "exampleVi": "Người bồi bàn mang thực đơn và ghi món cho chúng tôi.",
+      "definition": "a person whose job is to bring food and drinks to customers in a restaurant",
+      "definitionVi": "người có công việc bưng bê đồ ăn và thức uống cho khách tại quán ăn"
     },
     {
       "term": "wine",
@@ -488,7 +594,9 @@
       "ipaUk": "/waɪn/",
       "ipaUs": "/waɪn/",
       "example": "They enjoyed a glass of red wine with dinner.",
-      "exampleVi": "Họ thưởng thức một ly rượu vang đỏ trong bữa tối."
+      "exampleVi": "Họ thưởng thức một ly rượu vang đỏ trong bữa tối.",
+      "definition": "an alcoholic drink made from the juice of grapes",
+      "definitionVi": "đồ uống có cồn được làm từ nước ép nho"
     }
   ]
 }

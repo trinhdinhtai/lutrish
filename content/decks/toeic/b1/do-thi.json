@@ -11,7 +11,9 @@
       "ipaUk": "/ˈsentrəl/",
       "ipaUs": "/ˈsentrəl/",
       "example": "The hotel is in a central location near the station.",
-      "exampleVi": "Khách sạn nằm ở vị trí trung tâm gần nhà ga."
+      "exampleVi": "Khách sạn nằm ở vị trí trung tâm gần nhà ga.",
+      "definition": "in, at, or near the middle of an area or place",
+      "definitionVi": "ở trong, tại hoặc gần phần giữa của một khu vực hoặc địa điểm"
     },
     {
       "term": "eastern",
@@ -20,7 +22,9 @@
       "ipaUk": "/ˈiːstən/",
       "ipaUs": "/ˈiːstərn/",
       "example": "They travelled to the eastern part of the country.",
-      "exampleVi": "Họ đã đi du lịch đến phần phía đông của đất nước."
+      "exampleVi": "Họ đã đi du lịch đến phần phía đông của đất nước.",
+      "definition": "in, towards, or coming from the direction where the sun rises",
+      "definitionVi": "ở, hướng về hoặc đến từ hướng mặt trời mọc"
     },
     {
       "term": "entrance",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈentrəns/",
       "ipaUs": "/ˈentrəns/",
       "example": "The entrance to the museum is on the left.",
-      "exampleVi": "Lối vào bảo tàng nằm ở bên trái."
+      "exampleVi": "Lối vào bảo tàng nằm ở bên trái.",
+      "definition": "a door, gate, or path used for entering a building or place",
+      "definitionVi": "cửa, cổng hoặc lối đi được dùng để đi vào một tòa nhà hay địa điểm"
     },
     {
       "term": "located",
@@ -38,7 +44,9 @@
       "ipaUk": "/ləʊˈkeɪtɪd/",
       "ipaUs": "/ˈloʊkeɪtɪd/",
       "example": "The hotel is located near the beach.",
-      "exampleVi": "Khách sạn nằm gần bãi biển."
+      "exampleVi": "Khách sạn nằm gần bãi biển.",
+      "definition": "existing or positioned in a particular place",
+      "definitionVi": "tồn tại hoặc nằm ở một vị trí cụ thể"
     },
     {
       "term": "location",
@@ -47,7 +55,9 @@
       "ipaUk": "/ləʊˈkeɪʃn/",
       "ipaUs": "/loʊˈkeɪʃn/",
       "example": "The location of the meeting has changed.",
-      "exampleVi": "Địa điểm cuộc họp đã thay đổi."
+      "exampleVi": "Địa điểm cuộc họp đã thay đổi.",
+      "definition": "a particular place or position where something is found",
+      "definitionVi": "một nơi chốn hoặc vị trí cụ thể nơi thứ gì đó được tìm thấy"
     },
     {
       "term": "northern",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈnɔːðən/",
       "ipaUs": "/ˈnɔːrðərn/",
       "example": "We visited the northern part of the country.",
-      "exampleVi": "Chúng tôi đã thăm phần phía bắc của đất nước."
+      "exampleVi": "Chúng tôi đã thăm phần phía bắc của đất nước.",
+      "definition": "in, towards, or coming from the direction pointing up on a map",
+      "definitionVi": "ở, hướng về hoặc đến từ hướng chỉ lên trên của một bản đồ"
     },
     {
       "term": "path",
@@ -65,7 +77,9 @@
       "ipaUk": "/pɑːθ/",
       "ipaUs": "/pæθ/",
       "example": "We walked along a narrow path.",
-      "exampleVi": "Chúng tôi đi dọc theo một con đường hẹp."
+      "exampleVi": "Chúng tôi đi dọc theo một con đường hẹp.",
+      "definition": "a narrow track made for walking on",
+      "definitionVi": "lối đi nhỏ hẹp được tạo ra để đi bộ"
     },
     {
       "term": "remote",
@@ -74,7 +88,9 @@
       "ipaUk": "/rɪˈməʊt/",
       "ipaUs": "/rɪˈmoʊt/",
       "example": "They live in a remote village.",
-      "exampleVi": "Họ sống ở một ngôi làng xa xôi."
+      "exampleVi": "Họ sống ở một ngôi làng xa xôi.",
+      "definition": "far away from towns, cities, or where people live",
+      "definitionVi": "cách xa thị trấn, thành phố hoặc nơi con người sinh sống"
     },
     {
       "term": "southern",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈsʌðən/",
       "ipaUs": "/ˈsʌðərn/",
       "example": "We visited a southern city in Italy.",
-      "exampleVi": "Chúng tôi đã thăm một thành phố phía nam ở Ý."
+      "exampleVi": "Chúng tôi đã thăm một thành phố phía nam ở Ý.",
+      "definition": "in, towards, or coming from the direction pointing down on a map",
+      "definitionVi": "ở, hướng về hoặc đến từ hướng chỉ xuống dưới của một bản đồ"
     },
     {
       "term": "western",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈwestən/",
       "ipaUs": "/ˈwestərn/",
       "example": "It will be sunny in western Scotland tomorrow.",
-      "exampleVi": "Ngày mai miền tây Scotland sẽ có nắng."
+      "exampleVi": "Ngày mai miền tây Scotland sẽ có nắng.",
+      "definition": "in, towards, or coming from the direction where the sun sets",
+      "definitionVi": "ở, hướng về hoặc đến từ hướng mặt trời lặn"
     }
   ]
 }

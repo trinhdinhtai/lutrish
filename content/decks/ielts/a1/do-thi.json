@@ -11,7 +11,9 @@
       "ipaUk": "/ˈeəriə/",
       "ipaUs": "/ˈeriə/",
       "example": "The park is a popular area for families.",
-      "exampleVi": "Công viên là một khu vực phổ biến cho các gia đình."
+      "exampleVi": "Công viên là một khu vực phổ biến cho các gia đình.",
+      "definition": "a particular part of a place, town, or country",
+      "definitionVi": "một phần cụ thể của một địa điểm, thị trấn hoặc đất nước"
     },
     {
       "term": "address",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈdres/",
       "ipaUs": "/əˈdres/",
       "example": "What is your email address?",
-      "exampleVi": "Địa chỉ email của bạn là gì?"
+      "exampleVi": "Địa chỉ email của bạn là gì?",
+      "definition": "a series of letters and numbers used to send an electronic message to someone",
+      "definitionVi": "chuỗi chữ và số dùng để gửi tin nhắn điện tử cho ai đó"
     },
     {
       "term": "build",
@@ -29,7 +33,9 @@
       "ipaUk": "/bɪld/",
       "ipaUs": "/bɪld/",
       "example": "They build a new house every year.",
-      "exampleVi": "Họ xây một ngôi nhà mới mỗi năm."
+      "exampleVi": "Họ xây một ngôi nhà mới mỗi năm.",
+      "definition": "to make something by putting parts or materials together",
+      "definitionVi": "tạo ra thứ gì đó bằng cách ghép các bộ phận hoặc vật liệu lại"
     },
     {
       "term": "building",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈbɪldɪŋ/",
       "ipaUs": "/ˈbɪldɪŋ/",
       "example": "The building is very tall.",
-      "exampleVi": "Toà nhà rất cao."
+      "exampleVi": "Toà nhà rất cao.",
+      "definition": "a structure with walls and a roof, such as a house or school",
+      "definitionVi": "công trình có tường và mái che, chẳng hạn như nhà ở hoặc trường học"
     },
     {
       "term": "capital",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkæpɪtl/",
       "ipaUs": "/ˈkæpɪtl/",
       "example": "Hanoi is the capital of Vietnam.",
-      "exampleVi": "Hà Nội là thủ đô của Việt Nam."
+      "exampleVi": "Hà Nội là thủ đô của Việt Nam.",
+      "definition": "the city where a country's government is located",
+      "definitionVi": "thành phố nơi đặt cơ quan chính phủ của một quốc gia"
     },
     {
       "term": "centre",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈsentə(r)/",
       "ipaUs": "/ˈsentər/",
       "example": "The town centre is very busy on Saturdays.",
-      "exampleVi": "Trung tâm thị trấn rất nhộn nhịp vào các ngày thứ Bảy."
+      "exampleVi": "Trung tâm thị trấn rất nhộn nhịp vào các ngày thứ Bảy.",
+      "definition": "the middle part of a town or city where most shops and businesses are",
+      "definitionVi": "phần trung tâm của thị xã hoặc thành phố nơi có nhiều hàng quán và doanh nghiệp nhất"
     },
     {
       "term": "city",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˈsɪti/",
       "ipaUs": "/ˈsɪti/",
       "example": "I live in a big city.",
-      "exampleVi": "Tôi sống ở một thành phố lớn."
+      "exampleVi": "Tôi sống ở một thành phố lớn.",
+      "definition": "a large and important town where many people live and work",
+      "definitionVi": "một đô thị lớn và quan trọng nơi có nhiều người sinh sống và làm việc"
     },
     {
       "term": "country",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈkʌntri/",
       "ipaUs": "/ˈkʌntri/",
       "example": "I love my country.",
-      "exampleVi": "Tôi yêu đất nước của tôi."
+      "exampleVi": "Tôi yêu đất nước của tôi.",
+      "definition": "an area of land that has its own government and people",
+      "definitionVi": "một vùng đất có chính phủ và người dân riêng"
     },
     {
       "term": "east",
@@ -83,7 +99,9 @@
       "ipaUk": "/iːst/",
       "ipaUs": "/iːst/",
       "example": "The sun rises in the east.",
-      "exampleVi": "Mặt trời mọc ở hướng đông."
+      "exampleVi": "Mặt trời mọc ở hướng đông.",
+      "definition": "the direction where the sun rises in the morning",
+      "definitionVi": "hướng nơi mặt trời mọc vào buổi sáng"
     },
     {
       "term": "local",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈləʊkl/",
       "ipaUs": "/ˈloʊkl/",
       "example": "I buy vegetables at the local market.",
-      "exampleVi": "Tôi mua rau ở chợ địa phương."
+      "exampleVi": "Tôi mua rau ở chợ địa phương.",
+      "definition": "connected with the particular place or area where you live",
+      "definitionVi": "liên quan đến nơi hoặc khu vực cụ thể mà bạn sinh sống"
     },
     {
       "term": "north",
@@ -101,7 +121,9 @@
       "ipaUk": "/nɔːθ/",
       "ipaUs": "/nɔːrθ/",
       "example": "The wind is blowing from the north.",
-      "exampleVi": "Gió đang thổi từ phía bắc."
+      "exampleVi": "Gió đang thổi từ phía bắc.",
+      "definition": "the direction that is on your left when you look toward where the sun rises",
+      "definitionVi": "hướng ở bên tay trái của bạn khi nhìn về phía mặt trời mọc"
     },
     {
       "term": "park",
@@ -110,7 +132,9 @@
       "ipaUk": "/pɑːk/",
       "ipaUs": "/pɑːrk/",
       "example": "We play in the park.",
-      "exampleVi": "Chúng tôi chơi trong công viên."
+      "exampleVi": "Chúng tôi chơi trong công viên.",
+      "definition": "a large open public area with grass and trees where people can relax or play",
+      "definitionVi": "một khu đất công cộng rộng mở có cỏ và cây xanh để mọi người thư giãn hoặc vui chơi"
     },
     {
       "term": "south",
@@ -119,7 +143,9 @@
       "ipaUk": "/saʊθ/",
       "ipaUs": "/saʊθ/",
       "example": "The wind is blowing from the south.",
-      "exampleVi": "Gió đang thổi từ hướng nam."
+      "exampleVi": "Gió đang thổi từ hướng nam.",
+      "definition": "the direction that is opposite north",
+      "definitionVi": "hướng đối diện với hướng bắc"
     },
     {
       "term": "town",
@@ -128,7 +154,9 @@
       "ipaUk": "/taʊn/",
       "ipaUs": "/taʊn/",
       "example": "I live in a small town near the mountains.",
-      "exampleVi": "Tôi sống ở một thị trấn nhỏ gần núi."
+      "exampleVi": "Tôi sống ở một thị trấn nhỏ gần núi.",
+      "definition": "a place with houses, shops, and buildings that is larger than a village but smaller than a city",
+      "definitionVi": "nơi có nhà ở, cửa hàng và các tòa nhà, lớn hơn làng nhưng nhỏ hơn thành phố"
     },
     {
       "term": "village",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈvɪlɪdʒ/",
       "ipaUs": "/ˈvɪlɪdʒ/",
       "example": "My grandparents live in a small village.",
-      "exampleVi": "Ông bà tôi sống trong một ngôi làng nhỏ."
+      "exampleVi": "Ông bà tôi sống trong một ngôi làng nhỏ.",
+      "definition": "a very small town in the countryside",
+      "definitionVi": "một khu dân cư rất nhỏ ở vùng nông thôn"
     },
     {
       "term": "world",
@@ -146,7 +176,9 @@
       "ipaUk": "/wɜːld/",
       "ipaUs": "/wɜːrld/",
       "example": "The world is full of interesting places.",
-      "exampleVi": "Thế giới đầy những nơi thú vị."
+      "exampleVi": "Thế giới đầy những nơi thú vị.",
+      "definition": "the earth with all its countries, peoples, and things",
+      "definitionVi": "trái đất cùng với tất cả quốc gia, con người và vạn vật"
     }
   ]
 }

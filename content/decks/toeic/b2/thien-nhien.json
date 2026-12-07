@@ -11,7 +11,9 @@
       "ipaUk": "/ˈæɡrɪkʌltʃə(r)/",
       "ipaUs": "/ˈæɡrɪkʌltʃər/",
       "example": "Agriculture is vital for food production.",
-      "exampleVi": "Nông nghiệp rất quan trọng cho sản xuất lương thực."
+      "exampleVi": "Nông nghiệp rất quan trọng cho sản xuất lương thực.",
+      "definition": "the practice or science of farming and growing crops",
+      "definitionVi": "hoạt động hoặc ngành khoa học về làm nông và trồng trọt hoa màu"
     },
     {
       "term": "bush",
@@ -20,7 +22,9 @@
       "ipaUk": "/bʊʃ/",
       "ipaUs": "/bʊʃ/",
       "example": "A bird hid in the bush.",
-      "exampleVi": "Một con chim trốn trong bụi cây."
+      "exampleVi": "Một con chim trốn trong bụi cây.",
+      "definition": "a plant with many woody stems that is smaller than a tree",
+      "definitionVi": "cây có nhiều thân gỗ và nhỏ hơn một cái cây lớn"
     },
     {
       "term": "bug",
@@ -29,7 +33,9 @@
       "ipaUk": "/bʌɡ/",
       "ipaUs": "/bʌɡ/",
       "example": "A bug landed on the window sill.",
-      "exampleVi": "Một con bọ đậu trên bệ cửa sổ."
+      "exampleVi": "Một con bọ đậu trên bệ cửa sổ.",
+      "definition": "a small insect",
+      "definitionVi": "một loài côn trùng nhỏ"
     },
     {
       "term": "creature",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈkriːtʃə(r)/",
       "ipaUs": "/ˈkriːtʃər/",
       "example": "The forest is full of strange creatures.",
-      "exampleVi": "Khu rừng đầy những sinh vật kỳ lạ."
+      "exampleVi": "Khu rừng đầy những sinh vật kỳ lạ.",
+      "definition": "any living animal, especially an unusual or strange one",
+      "definitionVi": "bất kỳ loài động vật sống nào, đặc biệt là loài lạ lùng hoặc kỳ quái"
     },
     {
       "term": "carbon",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkɑːbən/",
       "ipaUs": "/ˈkɑːrbən/",
       "example": "Diamond is a form of carbon.",
-      "exampleVi": "Kim cương là một dạng của cacbon."
+      "exampleVi": "Kim cương là một dạng của cacbon.",
+      "definition": "a chemical element found in all living things, coal, and diamonds",
+      "definitionVi": "nguyên tố hóa học có trong mọi sinh vật sống, than đá và kim cương"
     },
     {
       "term": "crop",
@@ -56,7 +66,9 @@
       "ipaUk": "/krɒp/",
       "ipaUs": "/krɑːp/",
       "example": "Rice is an important crop in many Asian countries.",
-      "exampleVi": "Lúa là một cây trồng quan trọng ở nhiều nước châu Á."
+      "exampleVi": "Lúa là một cây trồng quan trọng ở nhiều nước châu Á.",
+      "definition": "a plant grown in large amounts by farmers for food",
+      "definitionVi": "cây trồng được người nông dân trồng với số lượng lớn để làm thực phẩm"
     },
     {
       "term": "cave",
@@ -65,7 +77,9 @@
       "ipaUk": "/keɪv/",
       "ipaUs": "/keɪv/",
       "example": "They explored a dark cave.",
-      "exampleVi": "Họ khám phá một hang động tối tăm."
+      "exampleVi": "Họ khám phá một hang động tối tăm.",
+      "definition": "a large natural hole in a hill, cliff, or underground",
+      "definitionVi": "khoảng trống tự nhiên lớn trong lòng đồi, vách đá hoặc dưới mặt đất"
     },
     {
       "term": "cliff",
@@ -74,7 +88,9 @@
       "ipaUk": "/klɪf/",
       "ipaUs": "/klɪf/",
       "example": "They stood at the edge of the cliff.",
-      "exampleVi": "Họ đứng ở mép vách đá."
+      "exampleVi": "Họ đứng ở mép vách đá.",
+      "definition": "a high area of rock with a very steep side, often by the sea",
+      "definitionVi": "khu vực đá cao có sườn rất dốc, thường nằm cạnh biển"
     },
     {
       "term": "conservation",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˌkɒnsəˈveɪʃn/",
       "ipaUs": "/ˌkɑːnsərˈveɪʃn/",
       "example": "The group works for wildlife conservation.",
-      "exampleVi": "Nhóm này hoạt động vì việc bảo tồn động vật hoang dã."
+      "exampleVi": "Nhóm này hoạt động vì việc bảo tồn động vật hoang dã.",
+      "definition": "the protection of natural things such as animals, plants, and forests",
+      "definitionVi": "việc bảo vệ các yếu tố tự nhiên như động vật, thực vật và rừng cây"
     },
     {
       "term": "feather",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈfeðə(r)/",
       "ipaUs": "/ˈfeðər/",
       "example": "The bird has a blue feather.",
-      "exampleVi": "Con chim có một chiếc lông vũ màu xanh."
+      "exampleVi": "Con chim có một chiếc lông vũ màu xanh.",
+      "definition": "one of the soft light things that cover a bird's skin",
+      "definitionVi": "một trong những sợi mềm nhẹ che phủ làn da của loài chim"
     },
     {
       "term": "flame",
@@ -101,7 +121,9 @@
       "ipaUk": "/fleɪm/",
       "ipaUs": "/fleɪm/",
       "example": "The flame of the candle flickered.",
-      "exampleVi": "Ngọn lửa nến lung linh."
+      "exampleVi": "Ngọn lửa nến lung linh.",
+      "definition": "a hot, bright stream of burning gas that comes from a fire",
+      "definitionVi": "luồng khí cháy nóng sáng bốc lên từ một đám lửa"
     },
     {
       "term": "flash",
@@ -110,7 +132,9 @@
       "ipaUk": "/flæʃ/",
       "ipaUs": "/flæʃ/",
       "example": "There was a bright flash of lightning.",
-      "exampleVi": "Có một ánh chớp sáng của tia sét."
+      "exampleVi": "Có một ánh chớp sáng của tia sét.",
+      "definition": "a sudden bright light that shines for a very short time",
+      "definitionVi": "ánh sáng chói lọi bất ngờ bừng lên trong một khoảng thời gian rất ngắn"
     },
     {
       "term": "darkness",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈdɑːknəs/",
       "ipaUs": "/ˈdɑːrknəs/",
       "example": "The darkness of the cave was frightening.",
-      "exampleVi": "Bóng tối của hang động thật đáng sợ."
+      "exampleVi": "Bóng tối của hang động thật đáng sợ.",
+      "definition": "the state of having no light, so you cannot see well",
+      "definitionVi": "tình trạng không có ánh sáng, khiến bạn không thể nhìn rõ"
     },
     {
       "term": "hunting",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈhʌntɪŋ/",
       "ipaUs": "/ˈhʌntɪŋ/",
       "example": "Hunting is a popular activity in some rural areas.",
-      "exampleVi": "Săn bắn là một hoạt động phổ biến ở một số vùng nông thôn."
+      "exampleVi": "Săn bắn là một hoạt động phổ biến ở một số vùng nông thôn.",
+      "definition": "the activity of chasing and killing wild animals for food or sport",
+      "definitionVi": "hoạt động rượt đuổi và giết động vật hoang dã để làm thức ăn hoặc giải trí"
     },
     {
       "term": "drought",
@@ -137,7 +165,9 @@
       "ipaUk": "/draʊt/",
       "ipaUs": "/draʊt/",
       "example": "The drought caused crops to fail.",
-      "exampleVi": "Hạn hán khiến mùa màng thất bát."
+      "exampleVi": "Hạn hán khiến mùa màng thất bát.",
+      "definition": "a long period of time when there is little or no rain",
+      "definitionVi": "một khoảng thời gian dài khi có rất ít hoặc không có mưa"
     },
     {
       "term": "landscape",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈlændskeɪp/",
       "ipaUs": "/ˈlændskeɪp/",
       "example": "The landscape was breathtaking.",
-      "exampleVi": "Phong cảnh thật ngoạn mục."
+      "exampleVi": "Phong cảnh thật ngoạn mục.",
+      "definition": "everything you can see when you look across a large area of land",
+      "definitionVi": "mọi thứ bạn có thể nhìn thấy khi phóng tầm mắt qua một vùng đất rộng lớn"
     },
     {
       "term": "emission",
@@ -155,7 +187,9 @@
       "ipaUk": "/ɪˈmɪʃn/",
       "ipaUs": "/ɪˈmɪʃn/",
       "example": "The factory reduces its carbon emissions.",
-      "exampleVi": "Nhà máy giảm lượng khí thải carbon."
+      "exampleVi": "Nhà máy giảm lượng khí thải carbon.",
+      "definition": "a gas or other substance that is sent out into the air",
+      "definitionVi": "chất khí hoặc chất khác bị thải ra ngoài không khí"
     },
     {
       "term": "erupt",
@@ -164,7 +198,9 @@
       "ipaUk": "/ɪˈrʌpt/",
       "ipaUs": "/ɪˈrʌpt/",
       "example": "The volcano erupted and destroyed the village.",
-      "exampleVi": "Núi lửa phun trào và phá huỷ ngôi làng."
+      "exampleVi": "Núi lửa phun trào và phá huỷ ngôi làng.",
+      "definition": "to explode and throw out fire, smoke, and hot rock suddenly",
+      "definitionVi": "nổ ra và phun ra lửa, khói cùng đá nóng một cách đột ngột"
     },
     {
       "term": "melt",
@@ -173,7 +209,9 @@
       "ipaUk": "/melt/",
       "ipaUs": "/melt/",
       "example": "The ice cream started to melt in the sun.",
-      "exampleVi": "Kem bắt đầu tan chảy dưới nắng."
+      "exampleVi": "Kem bắt đầu tan chảy dưới nắng.",
+      "definition": "to become liquid as a result of heating",
+      "definitionVi": "chuyển thành dạng lỏng do tác động của nhiệt"
     },
     {
       "term": "mineral",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈmɪnərəl/",
       "ipaUs": "/ˈmɪnərəl/",
       "example": "Calcium is an essential mineral for bone health.",
-      "exampleVi": "Canxi là một khoáng chất thiết yếu cho sức khoẻ xương."
+      "exampleVi": "Canxi là một khoáng chất thiết yếu cho sức khoẻ xương.",
+      "definition": "a natural substance that forms in the earth, like salt or gold",
+      "definitionVi": "chất tự nhiên hình thành trong lòng đất, chẳng hạn như muối hoặc vàng"
     },
     {
       "term": "forecast",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈfɔːkɑːst/",
       "ipaUs": "/ˈfɔːrkæst/",
       "example": "The weather forecast says it will rain tomorrow.",
-      "exampleVi": "Dự báo thời tiết nói ngày mai trời sẽ mưa."
+      "exampleVi": "Dự báo thời tiết nói ngày mai trời sẽ mưa.",
+      "definition": "a statement about what will probably happen in the future",
+      "definitionVi": "lời thông báo về những gì có thể sẽ xảy ra trong tương lai"
     },
     {
       "term": "fossil",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈfɒsl/",
       "ipaUs": "/ˈfɑːsl/",
       "example": "The museum has a large collection of dinosaur fossils.",
-      "exampleVi": "Bảo tàng có một bộ sưu tập lớn hoá thạch khủng long."
+      "exampleVi": "Bảo tàng có một bộ sưu tập lớn hoá thạch khủng long.",
+      "definition": "the shape of a prehistoric bone or plant preserved inside rock",
+      "definitionVi": "dấu vết xương hoặc thực vật thời tiền sử được lưu giữ bên trong đá"
     },
     {
       "term": "preserve",
@@ -209,7 +253,9 @@
       "ipaUk": "/prɪˈzɜːv/",
       "ipaUs": "/prɪˈzɜːrv/",
       "example": "We must preserve our natural resources.",
-      "exampleVi": "Chúng ta phải bảo tồn tài nguyên thiên nhiên."
+      "exampleVi": "Chúng ta phải bảo tồn tài nguyên thiên nhiên.",
+      "definition": "to keep something safe from harm, damage, or decay",
+      "definitionVi": "giữ cho điều gì an toàn khỏi bị tổn hại, phá hủy hoặc phân rã"
     },
     {
       "term": "greenhouse",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈɡriːnhaʊs/",
       "ipaUs": "/ˈɡriːnhaʊs/",
       "example": "Tomatoes grow well in a greenhouse.",
-      "exampleVi": "Cà chua phát triển tốt trong nhà kính."
+      "exampleVi": "Cà chua phát triển tốt trong nhà kính.",
+      "definition": "a glass building used for growing plants that need warmth",
+      "definitionVi": "tòa nhà bằng kính dùng để trồng những loại cây cần độ ấm"
     },
     {
       "term": "habitat",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈhæbɪtæt/",
       "ipaUs": "/ˈhæbɪtæt/",
       "example": "The rainforest is the natural habitat of many species.",
-      "exampleVi": "Rừng mưa nhiệt đới là môi trường sống tự nhiên của nhiều loài."
+      "exampleVi": "Rừng mưa nhiệt đới là môi trường sống tự nhiên của nhiều loài.",
+      "definition": "the natural home of an animal or a plant",
+      "definitionVi": "ngôi nhà tự nhiên của một loài động vật hoặc thực vật"
     },
     {
       "term": "root",
@@ -236,7 +286,9 @@
       "ipaUk": "/ruːt/",
       "ipaUs": "/ruːt/",
       "example": "The roots of the tree spread deep into the soil.",
-      "exampleVi": "Rễ cây lan sâu vào lòng đất."
+      "exampleVi": "Rễ cây lan sâu vào lòng đất.",
+      "definition": "the part of a plant that grows under the ground for food and water",
+      "definitionVi": "bộ phận của cây mọc dưới lòng đất để lấy chất dinh dưỡng và nước"
     },
     {
       "term": "shade",
@@ -245,7 +297,9 @@
       "ipaUk": "/ʃeɪd/",
       "ipaUs": "/ʃeɪd/",
       "example": "We sat in the shade of a large tree.",
-      "exampleVi": "Chúng tôi ngồi dưới bóng râm của một cái cây lớn."
+      "exampleVi": "Chúng tôi ngồi dưới bóng râm của một cái cây lớn.",
+      "definition": "an area that is cooler and darker because light is blocked",
+      "definitionVi": "khu vực mát hơn và tối hơn vì ánh sáng bị che khuất"
     },
     {
       "term": "shadow",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈʃædəʊ/",
       "ipaUs": "/ˈʃædoʊ/",
       "example": "The child was afraid of his own shadow.",
-      "exampleVi": "Đứa trẻ sợ cái bóng của chính mình."
+      "exampleVi": "Đứa trẻ sợ cái bóng của chính mình.",
+      "definition": "a dark shape made on a surface when something blocks light",
+      "definitionVi": "hình bóng tối hiện trên bề mặt khi một vật cản ánh sáng"
     },
     {
       "term": "slope",
@@ -263,7 +319,9 @@
       "ipaUk": "/sləʊp/",
       "ipaUs": "/sloʊp/",
       "example": "The house is built on a steep slope.",
-      "exampleVi": "Ngôi nhà được xây trên một con dốc đứng."
+      "exampleVi": "Ngôi nhà được xây trên một con dốc đứng.",
+      "definition": "a surface where one end or side is higher than the other",
+      "definitionVi": "bề mặt có một đầu hoặc một bên cao hơn bên còn lại"
     },
     {
       "term": "solar",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈsəʊlə(r)/",
       "ipaUs": "/ˈsoʊlər/",
       "example": "Solar panels convert sunlight into electricity.",
-      "exampleVi": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng."
+      "exampleVi": "Các tấm pin mặt trời chuyển đổi ánh sáng mặt trời thành điện năng.",
+      "definition": "connected with or coming from the sun",
+      "definitionVi": "liên quan đến hoặc bắt nguồn từ mặt trời"
     },
     {
       "term": "species",
@@ -281,7 +341,9 @@
       "ipaUk": "/ˈspiːʃiːz/",
       "ipaUs": "/ˈspiːʃiːz/",
       "example": "Many species are at risk of extinction.",
-      "exampleVi": "Nhiều loài đang có nguy cơ tuyệt chủng."
+      "exampleVi": "Nhiều loài đang có nguy cơ tuyệt chủng.",
+      "definition": "a group of similar animals or plants that can produce young together",
+      "definitionVi": "nhóm động vật hoặc thực vật giống nhau có thể sinh sản cùng nhau"
     },
     {
       "term": "stream",
@@ -290,7 +352,9 @@
       "ipaUk": "/striːm/",
       "ipaUs": "/striːm/",
       "example": "We crossed a shallow stream.",
-      "exampleVi": "Chúng tôi băng qua một dòng suối cạn."
+      "exampleVi": "Chúng tôi băng qua một dòng suối cạn.",
+      "definition": "a small, narrow river",
+      "definitionVi": "một dòng sông nhỏ và hẹp"
     },
     {
       "term": "litter",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈlɪtə(r)/",
       "ipaUs": "/ˈlɪtər/",
       "example": "Please do not drop litter in the park.",
-      "exampleVi": "Xin đừng vứt rác trong công viên."
+      "exampleVi": "Xin đừng vứt rác trong công viên.",
+      "definition": "small pieces of waste like paper or plastic left in public places",
+      "definitionVi": "mảnh rác nhỏ như giấy hoặc nhựa vứt bừa bãi nơi công cộng"
     },
     {
       "term": "tropical",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈtrɒpɪkl/",
       "ipaUs": "/ˈtrɑːpɪkl/",
       "example": "They went on holiday to a tropical island.",
-      "exampleVi": "Họ đi nghỉ ở một hòn đảo nhiệt đới."
+      "exampleVi": "Họ đi nghỉ ở một hòn đảo nhiệt đới.",
+      "definition": "coming from or typical of the hottest parts of the world",
+      "definitionVi": "đến từ hoặc mang tính điển hình của những vùng nóng nhất thế giới"
     },
     {
       "term": "wildlife",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈwaɪldlaɪf/",
       "ipaUs": "/ˈwaɪldlaɪf/",
       "example": "The national park is home to a rich variety of wildlife.",
-      "exampleVi": "Vườn quốc gia là nơi sinh sống của nhiều loài động vật hoang dã phong phú."
+      "exampleVi": "Vườn quốc gia là nơi sinh sống của nhiều loài động vật hoang dã phong phú.",
+      "definition": "animals and other living things that live in nature and not with people",
+      "definitionVi": "động vật và sinh vật sống ngoài tự nhiên chứ không sống cùng con người"
     },
     {
       "term": "oxygen",
@@ -326,7 +396,9 @@
       "ipaUk": "/ˈɒksɪdʒən/",
       "ipaUs": "/ˈɑːksɪdʒən/",
       "example": "Plants produce oxygen during photosynthesis.",
-      "exampleVi": "Thực vật tạo ra ôxy trong quá trình quang hợp."
+      "exampleVi": "Thực vật tạo ra ôxy trong quá trình quang hợp.",
+      "definition": "a gas without color or smell that humans and animals need to breathe",
+      "definitionVi": "chất khí không màu, không mùi mà con người và động vật cần để thở"
     },
     {
       "term": "radiation",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˌreɪdiˈeɪʃn/",
       "ipaUs": "/ˌreɪdiˈeɪʃn/",
       "example": "The sun emits ultraviolet radiation.",
-      "exampleVi": "Mặt trời phát ra bức xạ cực tím."
+      "exampleVi": "Mặt trời phát ra bức xạ cực tím.",
+      "definition": "energy that travels through space or matter in the form of waves or tiny particles",
+      "definitionVi": "năng lượng truyền qua không gian hoặc vật chất dưới dạng sóng hoặc hạt nhỏ"
     },
     {
       "term": "rat",
@@ -344,7 +418,9 @@
       "ipaUk": "/ræt/",
       "ipaUs": "/ræt/",
       "example": "A rat ran across the kitchen floor.",
-      "exampleVi": "Một con chuột chạy qua sàn bếp."
+      "exampleVi": "Một con chuột chạy qua sàn bếp.",
+      "definition": "a small animal like a mouse but larger, with a long tail",
+      "definitionVi": "một loài động vật nhỏ giống chuột nhắt nhưng to hơn, có đuôi dài"
     },
     {
       "term": "rose",
@@ -353,7 +429,9 @@
       "ipaUk": "/rəʊz/",
       "ipaUs": "/roʊz/",
       "example": "He gave her a red rose.",
-      "exampleVi": "Anh ấy tặng cô ấy một bông hồng đỏ."
+      "exampleVi": "Anh ấy tặng cô ấy một bông hồng đỏ.",
+      "definition": "a flower with a sweet smell that grows on a bush with sharp thorns",
+      "definitionVi": "một loài hoa có mùi thơm ngọt ngào mọc trên bụi cây có gai nhọn"
     },
     {
       "term": "shore",
@@ -362,7 +440,9 @@
       "ipaUk": "/ʃɔː(r)/",
       "ipaUs": "/ʃɔːr/",
       "example": "We walked along the shore of the lake.",
-      "exampleVi": "Chúng tôi đi dạo dọc theo bờ hồ."
+      "exampleVi": "Chúng tôi đi dạo dọc theo bờ hồ.",
+      "definition": "the land along the edge of a sea, lake, or wide river",
+      "definitionVi": "vùng đất dọc theo mép biển, hồ hoặc con sông lớn"
     },
     {
       "term": "steam",
@@ -371,7 +451,9 @@
       "ipaUk": "/stiːm/",
       "ipaUs": "/stiːm/",
       "example": "Steam rose from the hot cup of tea.",
-      "exampleVi": "Hơi nước bốc lên từ tách trà nóng."
+      "exampleVi": "Hơi nước bốc lên từ tách trà nóng.",
+      "definition": "the hot gas that water turns into when it boils",
+      "definitionVi": "chất khí nóng mà nước biến thành khi sôi"
     },
     {
       "term": "sustainable",
@@ -380,7 +462,9 @@
       "ipaUk": "/səˈsteɪnəbl/",
       "ipaUs": "/səˈsteɪnəbl/",
       "example": "We need to find a sustainable solution to this problem.",
-      "exampleVi": "Chúng ta cần tìm một giải pháp bền vững cho vấn đề này."
+      "exampleVi": "Chúng ta cần tìm một giải pháp bền vững cho vấn đề này.",
+      "definition": "causing little or no damage to the environment and able to continue for a long time",
+      "definitionVi": "gây ít hoặc không gây hại cho môi trường và có thể tiếp tục lâu dài"
     },
     {
       "term": "tsunami",
@@ -389,7 +473,9 @@
       "ipaUk": "/tsuːˈnɑːmi/",
       "ipaUs": "/tsuːˈnɑːmi/",
       "example": "The tsunami destroyed many coastal villages.",
-      "exampleVi": "Sóng thần đã phá huỷ nhiều ngôi làng ven biển."
+      "exampleVi": "Sóng thần đã phá huỷ nhiều ngôi làng ven biển.",
+      "definition": "an extremely large ocean wave usually caused by an earthquake underwater",
+      "definitionVi": "một đợt sóng biển cực lớn thường do động đất dưới đáy biển gây ra"
     },
     {
       "term": "warming",
@@ -398,7 +484,9 @@
       "ipaUk": "/ˈwɔːmɪŋ/",
       "ipaUs": "/ˈwɔːrmɪŋ/",
       "example": "Global warming is a serious environmental issue.",
-      "exampleVi": "Sự ấm lên toàn cầu là một vấn đề môi trường nghiêm trọng."
+      "exampleVi": "Sự ấm lên toàn cầu là một vấn đề môi trường nghiêm trọng.",
+      "definition": "an increase in temperature over an area or across the planet",
+      "definitionVi": "sự gia tăng nhiệt độ trên một khu vực hoặc trên toàn hành tinh"
     },
     {
       "term": "worm",
@@ -407,7 +495,9 @@
       "ipaUk": "/wɜːm/",
       "ipaUs": "/wɜːrm/",
       "example": "The bird pulled a worm out of the ground.",
-      "exampleVi": "Con chim kéo một con giun ra khỏi mặt đất."
+      "exampleVi": "Con chim kéo một con giun ra khỏi mặt đất.",
+      "definition": "a small creature with a long, thin, soft body and no legs",
+      "definitionVi": "một sinh vật nhỏ có cơ thể dài, mảnh, mềm và không có chân"
     }
   ]
 }

@@ -11,7 +11,9 @@
       "ipaUk": "/teɪp/",
       "ipaUs": "/teɪp/",
       "example": "I need some tape to fix the poster.",
-      "exampleVi": "Tôi cần một ít băng dính để dán tấm áp phích."
+      "exampleVi": "Tôi cần một ít băng dính để dán tấm áp phích.",
+      "definition": "a long narrow strip of plastic or paper that is sticky on one side",
+      "definitionVi": "dải nhựa hoặc giấy dài và hẹp có dính một mặt"
     },
     {
       "term": "appointment",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈpɔɪntmənt/",
       "ipaUs": "/əˈpɔɪntmənt/",
       "example": "I have a doctor's appointment at 3 p.m.",
-      "exampleVi": "Tôi có một cuộc hẹn với bác sĩ lúc 3 giờ chiều."
+      "exampleVi": "Tôi có một cuộc hẹn với bác sĩ lúc 3 giờ chiều.",
+      "definition": "an arrangement to see someone at a particular time and place",
+      "definitionVi": "sự sắp xếp để gặp ai đó vào thời gian và địa điểm cụ thể"
     },
     {
       "term": "bell",
@@ -29,7 +33,9 @@
       "ipaUk": "/bel/",
       "ipaUs": "/bel/",
       "example": "The church bell rings every hour.",
-      "exampleVi": "Chuông nhà thờ reo mỗi giờ."
+      "exampleVi": "Chuông nhà thờ reo mỗi giờ.",
+      "definition": "a hollow metal object that makes a ringing sound when it is hit",
+      "definitionVi": "vật kim loại rỗng phát ra tiếng kêu leng keng khi bị gõ vào"
     },
     {
       "term": "cap",
@@ -38,7 +44,9 @@
       "ipaUk": "/kæp/",
       "ipaUs": "/kæp/",
       "example": "He wore a baseball cap to the game.",
-      "exampleVi": "Anh ấy đội mũ lưỡi trai đến trận đấu."
+      "exampleVi": "Anh ấy đội mũ lưỡi trai đến trận đấu.",
+      "definition": "a soft hat with a curved part sticking out at the front",
+      "definitionVi": "chiếc mũ mềm có phần vành cong nhô ra phía trước"
     },
     {
       "term": "ceiling",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈsiːlɪŋ/",
       "ipaUs": "/ˈsiːlɪŋ/",
       "example": "The ceiling is painted white.",
-      "exampleVi": "Trần nhà được sơn màu trắng."
+      "exampleVi": "Trần nhà được sơn màu trắng.",
+      "definition": "the inside surface of a room that is above your head",
+      "definitionVi": "bề mặt bên trong của một căn phòng ở ngay phía trên đầu bạn"
     },
     {
       "term": "cloth",
@@ -56,7 +66,9 @@
       "ipaUk": "/klɒθ/",
       "ipaUs": "/klɔːθ/",
       "example": "She bought some cloth to make a dress.",
-      "exampleVi": "Cô ấy đã mua một ít vải để may váy."
+      "exampleVi": "Cô ấy đã mua một ít vải để may váy.",
+      "definition": "material made by weaving threads, used for making clothes",
+      "definitionVi": "chất liệu làm từ sợi dệt, dùng để may quần áo"
     },
     {
       "term": "container",
@@ -65,7 +77,9 @@
       "ipaUk": "/kənˈteɪnə(r)/",
       "ipaUs": "/kənˈteɪnər/",
       "example": "She put the leftovers in a plastic container.",
-      "exampleVi": "Cô ấy để thức ăn thừa vào một hộp nhựa."
+      "exampleVi": "Cô ấy để thức ăn thừa vào một hộp nhựa.",
+      "definition": "an object such as a box or bottle used to hold or store things",
+      "definitionVi": "đồ vật như hộp hoặc chai dùng để chứa hoặc đựng đồ"
     },
     {
       "term": "convenient",
@@ -74,7 +88,9 @@
       "ipaUk": "/kənˈviːniənt/",
       "ipaUs": "/kənˈviːniənt/",
       "example": "Is it convenient for you to meet at 3 PM?",
-      "exampleVi": "Có tiện cho bạn gặp lúc 3 giờ chiều không?"
+      "exampleVi": "Có tiện cho bạn gặp lúc 3 giờ chiều không?",
+      "definition": "useful, easy, or suitable for a particular purpose or person",
+      "definitionVi": "hữu ích, dễ dàng hoặc phù hợp với một mục đích hay người cụ thể"
     },
     {
       "term": "cottage",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈkɒtɪdʒ/",
       "ipaUs": "/ˈkɑːtɪdʒ/",
       "example": "They spent the weekend in a cosy cottage by the lake.",
-      "exampleVi": "Họ đã dành cuối tuần trong một ngôi nhà nhỏ ấm cúng bên hồ."
+      "exampleVi": "Họ đã dành cuối tuần trong một ngôi nhà nhỏ ấm cúng bên hồ.",
+      "definition": "a small house, especially one in the countryside",
+      "definitionVi": "ngôi nhà nhỏ, đặc biệt là ở vùng nông thôn"
     },
     {
       "term": "cotton",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈkɒtn/",
       "ipaUs": "/ˈkɑːtn/",
       "example": "This shirt is made of cotton.",
-      "exampleVi": "Chiếc áo này được làm từ bông."
+      "exampleVi": "Chiếc áo này được làm từ bông.",
+      "definition": "a soft, white material made from plant hairs, used to make cloth",
+      "definitionVi": "chất liệu mềm màu trắng làm từ sợi cây, dùng để dệt vải"
     },
     {
       "term": "curtain",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈkɜːtn/",
       "ipaUs": "/ˈkɜːrtn/",
       "example": "She opened the curtains to let in the sunlight.",
-      "exampleVi": "Cô ấy kéo rèm cửa để ánh nắng chiếu vào."
+      "exampleVi": "Cô ấy kéo rèm cửa để ánh nắng chiếu vào.",
+      "definition": "a piece of hanging cloth used to cover a window",
+      "definitionVi": "tấm vải treo dùng để che cửa sổ"
     },
     {
       "term": "decorate",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈdekəreɪt/",
       "ipaUs": "/ˈdekəreɪt/",
       "example": "We decorate the house with lights for the holiday.",
-      "exampleVi": "Chúng tôi trang trí nhà bằng đèn cho ngày lễ."
+      "exampleVi": "Chúng tôi trang trí nhà bằng đèn cho ngày lễ.",
+      "definition": "to make something look more attractive by putting things on it",
+      "definitionVi": "làm cho cái gì đó trông đẹp hơn bằng cách gắn các vật lên nó"
     },
     {
       "term": "diamond",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈdaɪmənd/",
       "ipaUs": "/ˈdaɪmənd/",
       "example": "She wore a beautiful diamond ring on her finger.",
-      "exampleVi": "Cô ấy đeo một chiếc nhẫn kim cương đẹp trên ngón tay."
+      "exampleVi": "Cô ấy đeo một chiếc nhẫn kim cương đẹp trên ngón tay.",
+      "definition": "a very hard, clear, precious stone that is used in valuable jewellery",
+      "definitionVi": "loại đá quý rất cứng và trong suốt, được dùng làm trang sức có giá trị"
     },
     {
       "term": "dressed",
@@ -128,7 +154,9 @@
       "ipaUk": "/drest/",
       "ipaUs": "/drest/",
       "example": "Hurry up, you need to get dressed for school.",
-      "exampleVi": "Nhanh lên, con cần mặc quần áo để đi học."
+      "exampleVi": "Nhanh lên, con cần mặc quần áo để đi học.",
+      "definition": "wearing clothes rather than naked or in nightwear",
+      "definitionVi": "đang mặc quần áo thay vì khỏa thân hoặc mặc đồ ngủ"
     },
     {
       "term": "dust",
@@ -137,7 +165,9 @@
       "ipaUk": "/dʌst/",
       "ipaUs": "/dʌst/",
       "example": "She wiped the dust off the shelf with a cloth.",
-      "exampleVi": "Cô ấy lau bụi trên kệ bằng một miếng vải."
+      "exampleVi": "Cô ấy lau bụi trên kệ bằng một miếng vải.",
+      "definition": "dry dirt in the form of powder that lies on surfaces or blows in the air",
+      "definitionVi": "chất bẩn khô dạng bột bám trên bề mặt hoặc bay trong không khí"
     },
     {
       "term": "fashionable",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈfæʃnəbl/",
       "ipaUs": "/ˈfæʃnəbl/",
       "example": "That coat is very fashionable.",
-      "exampleVi": "Cái áo khoác đó rất hợp thời trang."
+      "exampleVi": "Cái áo khoác đó rất hợp thời trang.",
+      "definition": "popular at a particular time, especially relating to clothes or styles",
+      "definitionVi": "được ưa chuộng tại một thời điểm nhất định, nhất là về quần áo hoặc phong cách"
     },
     {
       "term": "fence",
@@ -155,7 +187,9 @@
       "ipaUk": "/fens/",
       "ipaUs": "/fens/",
       "example": "They built a wooden fence around the garden.",
-      "exampleVi": "Họ đã dựng một hàng rào gỗ quanh khu vườn."
+      "exampleVi": "Họ đã dựng một hàng rào gỗ quanh khu vườn.",
+      "definition": "a structure made of wood or metal wire that surrounds an area of land",
+      "definitionVi": "công trình làm bằng gỗ hoặc dây kim loại bao quanh một khu đất"
     },
     {
       "term": "fold",
@@ -164,7 +198,9 @@
       "ipaUk": "/fəʊld/",
       "ipaUs": "/foʊld/",
       "example": "She folded the letter and put it in an envelope.",
-      "exampleVi": "Cô ấy gấp lá thư và cho vào phong bì."
+      "exampleVi": "Cô ấy gấp lá thư và cho vào phong bì.",
+      "definition": "to bend one part of something over another part",
+      "definitionVi": "gập một phần của vật gì đó đè lên phần khác"
     },
     {
       "term": "frame",
@@ -173,7 +209,9 @@
       "ipaUk": "/freɪm/",
       "ipaUs": "/freɪm/",
       "example": "The picture frame is made of wood.",
-      "exampleVi": "Khung ảnh được làm bằng gỗ."
+      "exampleVi": "Khung ảnh được làm bằng gỗ.",
+      "definition": "a border made of wood or metal that goes around the edge of a picture",
+      "definitionVi": "viền làm bằng gỗ hoặc kim loại bao quanh mép của một bức tranh"
     },
     {
       "term": "garage",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈɡærɑːʒ/",
       "ipaUs": "/ɡəˈrɑːʒ/",
       "example": "He parked his car in the garage.",
-      "exampleVi": "Anh ấy đỗ xe trong nhà để xe."
+      "exampleVi": "Anh ấy đỗ xe trong nhà để xe.",
+      "definition": "a building or part of a house where motor vehicles are kept",
+      "definitionVi": "tòa nhà hoặc một phần của ngôi nhà dùng để cất giữ xe cơ giới"
     },
     {
       "term": "glove",
@@ -191,7 +231,9 @@
       "ipaUk": "/ɡlʌv/",
       "ipaUs": "/ɡlʌv/",
       "example": "She put on her gloves before going outside.",
-      "exampleVi": "Cô ấy đeo găng tay trước khi ra ngoài."
+      "exampleVi": "Cô ấy đeo găng tay trước khi ra ngoài.",
+      "definition": "a piece of clothing worn on the hand to keep it warm or protected",
+      "definitionVi": "đồ mặc trên bàn tay để giữ ấm hoặc bảo vệ nó"
     },
     {
       "term": "heating",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈhiːtɪŋ/",
       "ipaUs": "/ˈhiːtɪŋ/",
       "example": "The heating is on in the winter.",
-      "exampleVi": "Hệ thống sưởi được bật vào mùa đông."
+      "exampleVi": "Hệ thống sưởi được bật vào mùa đông.",
+      "definition": "a system used to make a room or building warm",
+      "definitionVi": "hệ thống dùng để làm ấm một căn phòng hoặc tòa nhà"
     },
     {
       "term": "indoor",
@@ -209,7 +253,9 @@
       "ipaUk": "/ˈɪndɔː(r)/",
       "ipaUs": "/ˈɪndɔːr/",
       "example": "We have an indoor swimming pool.",
-      "exampleVi": "Chúng tôi có một hồ bơi trong nhà."
+      "exampleVi": "Chúng tôi có một hồ bơi trong nhà.",
+      "definition": "located, done, or used inside a building",
+      "definitionVi": "nằm, được thực hiện hoặc được sử dụng bên trong một tòa nhà"
     },
     {
       "term": "indoors",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˌɪnˈdɔːz/",
       "ipaUs": "/ˌɪnˈdɔːrz/",
       "example": "Let's go indoors; it's starting to rain.",
-      "exampleVi": "Chúng ta vào trong nhà đi; trời bắt đầu mưa rồi."
+      "exampleVi": "Chúng ta vào trong nhà đi; trời bắt đầu mưa rồi.",
+      "definition": "into or inside a building",
+      "definitionVi": "vào trong hoặc ở bên trong một tòa nhà"
     },
     {
       "term": "leather",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈleðə(r)/",
       "ipaUs": "/ˈleðər/",
       "example": "She bought a leather jacket.",
-      "exampleVi": "Cô ấy đã mua một chiếc áo khoác da."
+      "exampleVi": "Cô ấy đã mua một chiếc áo khoác da.",
+      "definition": "animal skin that has been treated and used for making shoes or clothes",
+      "definitionVi": "da động vật đã qua xử lý và được dùng để làm giày dép hoặc quần áo"
     },
     {
       "term": "mall",
@@ -236,7 +286,9 @@
       "ipaUk": "/mɔːl/",
       "ipaUs": "/mɔːl/",
       "example": "We went to the mall to buy new clothes.",
-      "exampleVi": "Chúng tôi đến trung tâm mua sắm để mua quần áo mới."
+      "exampleVi": "Chúng tôi đến trung tâm mua sắm để mua quần áo mới.",
+      "definition": "a large covered building containing many stores and restaurants",
+      "definitionVi": "một tòa nhà lớn có mái che chứa nhiều cửa hàng và nhà hàng"
     },
     {
       "term": "marriage",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈmærɪdʒ/",
       "ipaUs": "/ˈmærɪdʒ/",
       "example": "Their marriage lasted for fifty years.",
-      "exampleVi": "Cuộc hôn nhân của họ kéo dài năm mươi năm."
+      "exampleVi": "Cuộc hôn nhân của họ kéo dài năm mươi năm.",
+      "definition": "the legal relationship between two people who are married",
+      "definitionVi": "mối quan hệ hợp pháp giữa hai người đã kết hôn"
     },
     {
       "term": "mess",
@@ -254,7 +308,9 @@
       "ipaUk": "/mes/",
       "ipaUs": "/mes/",
       "example": "The room was a mess after the party.",
-      "exampleVi": "Căn phòng là một mớ hỗn độn sau bữa tiệc."
+      "exampleVi": "Căn phòng là một mớ hỗn độn sau bữa tiệc.",
+      "definition": "a dirty, untidy, or disorganized state or place",
+      "definitionVi": "tình trạng hoặc nơi chốn bẩn thỉu, bừa bộn hoặc thiếu ngăn nắp"
     },
     {
       "term": "needle",
@@ -263,7 +319,9 @@
       "ipaUk": "/ˈniːdl/",
       "ipaUs": "/ˈniːdl/",
       "example": "She used a needle to sew the button.",
-      "exampleVi": "Cô ấy dùng kim để khâu cúc."
+      "exampleVi": "Cô ấy dùng kim để khâu cúc.",
+      "definition": "a thin, pointed piece of metal with a hole for thread, used in sewing",
+      "definitionVi": "vật kim loại mỏng, nhọn có một lỗ để luồn chỉ, dùng để may vá"
     },
     {
       "term": "neighbourhood",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈneɪbəhʊd/",
       "ipaUs": "/ˈneɪbərhʊd/",
       "example": "There is a nice park in our neighbourhood.",
-      "exampleVi": "Có một công viên đẹp trong khu phố của chúng tôi."
+      "exampleVi": "Có một công viên đẹp trong khu phố của chúng tôi.",
+      "definition": "an area of a town or city where people live",
+      "definitionVi": "một khu vực của thị trấn hoặc thành phố nơi mọi người sinh sống"
     },
     {
       "term": "pin",
@@ -281,7 +341,9 @@
       "ipaUk": "/pɪn/",
       "ipaUs": "/pɪn/",
       "example": "She used a pin to attach the note to the board.",
-      "exampleVi": "Cô ấy dùng ghim để gắn tờ giấy lên bảng."
+      "exampleVi": "Cô ấy dùng ghim để gắn tờ giấy lên bảng.",
+      "definition": "a small thin piece of metal with a sharp point, used to fasten things",
+      "definitionVi": "một mẩu kim loại nhỏ, mỏng có đầu nhọn, dùng để ghim các vật lại"
     },
     {
       "term": "pipe",
@@ -290,7 +352,9 @@
       "ipaUk": "/paɪp/",
       "ipaUs": "/paɪp/",
       "example": "Water flows through the pipe.",
-      "exampleVi": "Nước chảy qua đường ống."
+      "exampleVi": "Nước chảy qua đường ống.",
+      "definition": "a tube through which liquids or gases can flow",
+      "definitionVi": "một đường ống mà qua đó chất lỏng hoặc chất khí có thể chảy qua"
     },
     {
       "term": "relative",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈrelətɪv/",
       "ipaUs": "/ˈrelətɪv/",
       "example": "My relatives live in the countryside.",
-      "exampleVi": "Họ hàng của tôi sống ở nông thôn."
+      "exampleVi": "Họ hàng của tôi sống ở nông thôn.",
+      "definition": "a person who is part of the same family as you",
+      "definitionVi": "một người thuộc cùng một gia đình với bạn"
     },
     {
       "term": "rent",
@@ -308,7 +374,9 @@
       "ipaUk": "/rent/",
       "ipaUs": "/rent/",
       "example": "I pay rent every month.",
-      "exampleVi": "Tôi trả tiền thuê nhà hàng tháng."
+      "exampleVi": "Tôi trả tiền thuê nhà hàng tháng.",
+      "definition": "an amount of money that you regularly pay to use a house or room",
+      "definitionVi": "số tiền bạn trả định kỳ để sử dụng một ngôi nhà hoặc căn phòng"
     },
     {
       "term": "shelf",
@@ -317,7 +385,9 @@
       "ipaUk": "/ʃelf/",
       "ipaUs": "/ʃelf/",
       "example": "Put the books back on the shelf.",
-      "exampleVi": "Đặt những cuốn sách trở lại kệ."
+      "exampleVi": "Đặt những cuốn sách trở lại kệ.",
+      "definition": "a flat board fixed to a wall or in a cupboard, used for keeping things",
+      "definitionVi": "một tấm ván phẳng gắn vào tường hoặc trong tủ, dùng để đựng đồ"
     },
     {
       "term": "smart",
@@ -326,7 +396,9 @@
       "ipaUk": "/smɑːt/",
       "ipaUs": "/smɑːrt/",
       "example": "He looked very smart in his new suit.",
-      "exampleVi": "Anh ấy trông rất lịch sự trong bộ com lê mới."
+      "exampleVi": "Anh ấy trông rất lịch sự trong bộ com lê mới.",
+      "definition": "clean, neat, and well dressed in appearance",
+      "definitionVi": "sạch sẽ, gọn gàng và ăn mặc đẹp về vẻ bề ngoài"
     },
     {
       "term": "underwear",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈʌndəweə(r)/",
       "ipaUs": "/ˈʌndərwer/",
       "example": "He bought new underwear for his trip.",
-      "exampleVi": "Anh ấy đã mua đồ lót mới cho chuyến đi của mình."
+      "exampleVi": "Anh ấy đã mua đồ lót mới cho chuyến đi của mình.",
+      "definition": "clothes that you wear next to your skin under other clothes",
+      "definitionVi": "quần áo bạn mặc sát vào da bên dưới các lớp quần áo khác"
     },
     {
       "term": "wool",
@@ -344,7 +418,9 @@
       "ipaUk": "/wʊl/",
       "ipaUs": "/wʊl/",
       "example": "This sweater is made of wool.",
-      "exampleVi": "Chiếc áo len này được làm từ len."
+      "exampleVi": "Chiếc áo len này được làm từ len.",
+      "definition": "the soft thick hair of sheep used for making yarn or cloth",
+      "definitionVi": "lớp lông mềm, dày của cừu được dùng để làm sợi dệt hoặc vải"
     },
     {
       "term": "yard",
@@ -353,7 +429,9 @@
       "ipaUk": "/jɑːd/",
       "ipaUs": "/jɑːrd/",
       "example": "The children are playing in the yard.",
-      "exampleVi": "Bọn trẻ đang chơi trong sân."
+      "exampleVi": "Bọn trẻ đang chơi trong sân.",
+      "definition": "an area of land next to a building, often with grass or a hard floor",
+      "definitionVi": "khu đất cạnh một tòa nhà, thường có bãi cỏ hoặc nền cứng"
     },
     {
       "term": "housing quality",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈhaʊzɪŋ ˈkwɒləti/",
       "ipaUs": "/ˈhaʊzɪŋ ˈkwɑːləti/",
       "example": "Inspectors rate housing quality before tenants move in.",
-      "exampleVi": "Các thanh tra đánh giá chất lượng nhà ở trước khi người thuê chuyển vào."
+      "exampleVi": "Các thanh tra đánh giá chất lượng nhà ở trước khi người thuê chuyển vào.",
+      "definition": "the standard of safety, comfort, and condition of homes",
+      "definitionVi": "tiêu chuẩn về độ an toàn, sự tiện nghi và tình trạng của nhà ở"
     },
     {
       "term": "make yourself at home",
@@ -371,7 +451,9 @@
       "ipaUk": "/meɪk jɔːˈself ət həʊm/",
       "ipaUs": "/meɪk jɔːrˈself ət hoʊm/",
       "example": "The host invited us to make ourselves at home.",
-      "exampleVi": "Chủ nhà mời chúng tôi cứ tự nhiên như ở nhà."
+      "exampleVi": "Chủ nhà mời chúng tôi cứ tự nhiên như ở nhà.",
+      "definition": "used to invite guests to feel relaxed and comfortable in your house",
+      "definitionVi": "dùng để mời khách cảm thấy thoải mái và tự nhiên trong nhà bạn"
     },
     {
       "term": "shared household duties",
@@ -380,7 +462,9 @@
       "ipaUk": "/ʃeəd ˈhaʊshəʊld ˈdjuːtiz/",
       "ipaUs": "/ʃerd ˈhaʊshoʊld ˈduːtiz/",
       "example": "Rotas made shared household duties fairer for the couple.",
-      "exampleVi": "Lịch phân công giúp việc phân chia việc nhà công bằng hơn cho cặp vợ chồng."
+      "exampleVi": "Lịch phân công giúp việc phân chia việc nhà công bằng hơn cho cặp vợ chồng.",
+      "definition": "daily cleaning and cooking tasks that are divided between people",
+      "definitionVi": "các công việc dọn dẹp và nấu nướng hằng ngày được phân chia giữa mọi người"
     }
   ]
 }

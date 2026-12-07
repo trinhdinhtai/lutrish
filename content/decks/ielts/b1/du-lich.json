@@ -11,7 +11,9 @@
       "ipaUk": "/əˌkɒməˈdeɪʃn/",
       "ipaUs": "/əˌkɑːməˈdeɪʃn/",
       "example": "We need to find accommodation for our trip.",
-      "exampleVi": "Chúng tôi cần tìm chỗ ở cho chuyến đi."
+      "exampleVi": "Chúng tôi cần tìm chỗ ở cho chuyến đi.",
+      "definition": "a place to live, stay, or sleep, such as a hotel or flat",
+      "definitionVi": "nơi để sống, ở lại hoặc ngủ, chẳng hạn như khách sạn hoặc căn hộ"
     },
     {
       "term": "arrival",
@@ -20,7 +22,9 @@
       "ipaUk": "/əˈraɪvl/",
       "ipaUs": "/əˈraɪvl/",
       "example": "We waited for the arrival of the train.",
-      "exampleVi": "Chúng tôi chờ sự đến của tàu."
+      "exampleVi": "Chúng tôi chờ sự đến của tàu.",
+      "definition": "the act of reaching a destination or coming to a place",
+      "definitionVi": "hành động đến được một điểm đến hoặc đến một nơi nào đó"
     },
     {
       "term": "attraction",
@@ -29,7 +33,9 @@
       "ipaUk": "/əˈtrækʃn/",
       "ipaUs": "/əˈtrækʃn/",
       "example": "The Eiffel Tower is a famous tourist attraction.",
-      "exampleVi": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng."
+      "exampleVi": "Tháp Eiffel là một điểm thu hút khách du lịch nổi tiếng.",
+      "definition": "an interesting place that many people visit for pleasure",
+      "definitionVi": "một địa điểm thú vị mà nhiều người đến thăm để giải trí"
     },
     {
       "term": "border",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈbɔːdə(r)/",
       "ipaUs": "/ˈbɔːrdər/",
       "example": "They crossed the border into France.",
-      "exampleVi": "Họ đã vượt biên giới vào Pháp."
+      "exampleVi": "Họ đã vượt biên giới vào Pháp.",
+      "definition": "the line that divides two countries or areas",
+      "definitionVi": "đường ranh giới phân chia hai quốc gia hoặc hai khu vực"
     },
     {
       "term": "captain",
@@ -47,7 +55,9 @@
       "ipaUk": "/ˈkæptɪn/",
       "ipaUs": "/ˈkæptɪn/",
       "example": "The captain welcomed everyone on board.",
-      "exampleVi": "Thuyền trưởng chào đón mọi người lên tàu."
+      "exampleVi": "Thuyền trưởng chào đón mọi người lên tàu.",
+      "definition": "the person in charge of a ship or an aircraft",
+      "definitionVi": "người chỉ huy hoặc điều khiển một con tàu hoặc máy bay"
     },
     {
       "term": "departure",
@@ -56,7 +66,9 @@
       "ipaUk": "/dɪˈpɑːtʃə(r)/",
       "ipaUs": "/dɪˈpɑːrtʃər/",
       "example": "The departure of the flight was delayed by two hours.",
-      "exampleVi": "Sự khởi hành của chuyến bay bị hoãn hai giờ."
+      "exampleVi": "Sự khởi hành của chuyến bay bị hoãn hai giờ.",
+      "definition": "the act of leaving a place, especially at the start of a journey",
+      "definitionVi": "hành động rời khỏi một nơi, đặc biệt là khi bắt đầu một chuyến đi"
     },
     {
       "term": "destination",
@@ -65,7 +77,9 @@
       "ipaUk": "/ˌdestɪˈneɪʃn/",
       "ipaUs": "/ˌdestɪˈneɪʃn/",
       "example": "Our destination is Paris.",
-      "exampleVi": "Điểm đến của chúng tôi là Paris."
+      "exampleVi": "Điểm đến của chúng tôi là Paris.",
+      "definition": "the place where someone or something is going",
+      "definitionVi": "nơi mà một ai đó hoặc một thứ gì đó đang đi tới"
     },
     {
       "term": "expedition",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˌekspəˈdɪʃn/",
       "ipaUs": "/ˌekspəˈdɪʃn/",
       "example": "The expedition set out to explore the unknown territory.",
-      "exampleVi": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết."
+      "exampleVi": "Đoàn viễn chinh lên đường khám phá vùng lãnh thổ chưa biết.",
+      "definition": "an organised journey by a group of people for a special purpose, such as discovery",
+      "definitionVi": "chuyến đi có tổ chức của một nhóm người cho một mục đích đặc biệt, như khám phá"
     },
     {
       "term": "explore",
@@ -83,7 +99,9 @@
       "ipaUk": "/ɪkˈsplɔː(r)/",
       "ipaUs": "/ɪkˈsplɔːr/",
       "example": "We explored the forest and found a hidden waterfall.",
-      "exampleVi": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn."
+      "exampleVi": "Chúng tôi đã khám phá khu rừng và tìm thấy một thác nước ẩn.",
+      "definition": "to travel around an unfamiliar area to learn about it",
+      "definitionVi": "đi vòng quanh một khu vực xa lạ để tìm hiểu về nó"
     },
     {
       "term": "helicopter",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈhelɪkɒptə(r)/",
       "ipaUs": "/ˈhelɪkɑːptər/",
       "example": "A helicopter landed on the roof.",
-      "exampleVi": "Một chiếc trực thăng đã hạ cánh trên mái nhà."
+      "exampleVi": "Một chiếc trực thăng đã hạ cánh trên mái nhà.",
+      "definition": "an aircraft with large metal blades on top that spin fast to fly",
+      "definitionVi": "máy bay có các cánh quạt kim loại lớn phía trên quay nhanh để bay"
     },
     {
       "term": "hire",
@@ -101,7 +121,9 @@
       "ipaUk": "/ˈhaɪə(r)/",
       "ipaUs": "/ˈhaɪər/",
       "example": "We hired a car for the trip.",
-      "exampleVi": "Chúng tôi đã thuê một chiếc xe cho chuyến đi."
+      "exampleVi": "Chúng tôi đã thuê một chiếc xe cho chuyến đi.",
+      "definition": "to pay money to borrow and use something for a short time",
+      "definitionVi": "trả tiền để mượn và sử dụng thứ gì đó trong một khoảng thời gian ngắn"
     },
     {
       "term": "port",
@@ -110,7 +132,9 @@
       "ipaUk": "/pɔːt/",
       "ipaUs": "/pɔːrt/",
       "example": "The ship arrived at the port early in the morning.",
-      "exampleVi": "Con tàu cập cảng vào sáng sớm."
+      "exampleVi": "Con tàu cập cảng vào sáng sớm.",
+      "definition": "a town or place by the water where ships load, unload, and rest",
+      "definitionVi": "thị trấn hoặc địa điểm cạnh mặt nước nơi tàu bốc dỡ hàng và neo đậu"
     },
     {
       "term": "reservation",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˌrezəˈveɪʃn/",
       "ipaUs": "/ˌrezərˈveɪʃn/",
       "example": "I made a reservation at the restaurant.",
-      "exampleVi": "Tôi đã đặt bàn trước ở nhà hàng."
+      "exampleVi": "Tôi đã đặt bàn trước ở nhà hàng.",
+      "definition": "an arrangement to keep a seat, room, or table for someone at a later time",
+      "definitionVi": "sự sắp xếp để giữ chỗ ngồi, phòng hoặc bàn cho ai đó vào thời gian sau"
     },
     {
       "term": "sailor",
@@ -128,7 +154,9 @@
       "ipaUk": "/ˈseɪlə(r)/",
       "ipaUs": "/ˈseɪlər/",
       "example": "My uncle is a sailor and he travels all over the world.",
-      "exampleVi": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới."
+      "exampleVi": "Chú tôi là một thuỷ thủ và ông đi khắp thế giới.",
+      "definition": "a person who works on a ship or boat as part of the crew",
+      "definitionVi": "người làm việc trên tàu thuỷ hoặc thuyền như một thành viên của đoàn thuỷ thủ"
     },
     {
       "term": "tent",
@@ -137,7 +165,9 @@
       "ipaUk": "/tent/",
       "ipaUs": "/tent/",
       "example": "We slept in a tent during our camping trip.",
-      "exampleVi": "Chúng tôi ngủ trong lều trong chuyến cắm trại."
+      "exampleVi": "Chúng tôi ngủ trong lều trong chuyến cắm trại.",
+      "definition": "a shelter made of cloth held up by poles and ropes, used for camping",
+      "definitionVi": "nơi trú ẩn bằng vải được chống bằng cọc và dây thừng, dùng khi cắm trại"
     },
     {
       "term": "tyre",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈtaɪə(r)/",
       "ipaUs": "/ˈtaɪər/",
       "example": "The car needs new tyres.",
-      "exampleVi": "Chiếc xe cần lốp mới."
+      "exampleVi": "Chiếc xe cần lốp mới.",
+      "definition": "a thick rubber ring around a wheel filled with air",
+      "definitionVi": "vòng cao su dày quanh bánh xe chứa đầy không khí"
     },
     {
       "term": "journey planning",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈdʒɜːni ˈplænɪŋ/",
       "ipaUs": "/ˈdʒɜːrni ˈplænɪŋ/",
       "example": "The app's journey planning avoids flooded underpasses.",
-      "exampleVi": "Tính năng lập kế hoạch hành trình của ứng dụng giúp tránh những hầm chui bị ngập."
+      "exampleVi": "Tính năng lập kế hoạch hành trình của ứng dụng giúp tránh những hầm chui bị ngập.",
+      "definition": "the process of deciding the best route and times for travel",
+      "definitionVi": "quá trình quyết định lộ trình và thời gian tốt nhất cho chuyến đi"
     },
     {
       "term": "local guides",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈləʊkl ɡaɪdz/",
       "ipaUs": "/ˈloʊkl ɡaɪdz/",
       "example": "Trained local guides share stories the guidebooks miss.",
-      "exampleVi": "Các hướng dẫn viên địa phương được đào tạo kể những câu chuyện mà sách hướng dẫn bỏ sót."
+      "exampleVi": "Các hướng dẫn viên địa phương được đào tạo kể những câu chuyện mà sách hướng dẫn bỏ sót.",
+      "definition": "people living in an area who show tourists around and explain its history",
+      "definitionVi": "những người sống tại địa phương dẫn du khách đi tham quan và giải thích lịch sử"
     },
     {
       "term": "public transport for visitors",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈpʌblɪk ˈtrænspɔːt fə(r) ˈvɪzɪtəz/",
       "ipaUs": "/ˈpʌblɪk ˈtrænspɔːrt fər ˈvɪzɪtərz/",
       "example": "A tourist pass makes public transport for visitors simple.",
-      "exampleVi": "Thẻ du lịch giúp giao thông công cộng dành cho du khách trở nên đơn giản."
+      "exampleVi": "Thẻ du lịch giúp giao thông công cộng dành cho du khách trở nên đơn giản.",
+      "definition": "buses, trains, and other travel services organised for tourists to use",
+      "definitionVi": "xe buýt, tàu hoả và các dịch vụ đi lại khác được tổ chức cho du khách sử dụng"
     },
     {
       "term": "reliable public transport",
@@ -182,7 +220,9 @@
       "ipaUk": "/rɪˈlaɪəbl ˈpʌblɪk ˈtrænspɔːt/",
       "ipaUs": "/rɪˈlaɪəbl ˈpʌblɪk ˈtrænspɔːrt/",
       "example": "Reliable public transport is the lifeline of the night shift.",
-      "exampleVi": "Giao thông công cộng đáng tin cậy là huyết mạch của ca làm việc ban đêm."
+      "exampleVi": "Giao thông công cộng đáng tin cậy là huyết mạch của ca làm việc ban đêm.",
+      "definition": "buses and trains that run on schedule and can be trusted by passengers",
+      "definitionVi": "xe buýt và tàu hoả chạy đúng giờ và đáng tin cậy đối với hành khách"
     },
     {
       "term": "road safety",
@@ -191,7 +231,9 @@
       "ipaUk": "/rəʊd ˈseɪfti/",
       "ipaUs": "/roʊd ˈseɪfti/",
       "example": "Speed humps improved road safety outside the primary school.",
-      "exampleVi": "Các gờ giảm tốc đã cải thiện an toàn đường bộ bên ngoài trường tiểu học."
+      "exampleVi": "Các gờ giảm tốc đã cải thiện an toàn đường bộ bên ngoài trường tiểu học.",
+      "definition": "the practice of designing conditions and rules to keep road users from harm",
+      "definitionVi": "việc thiết kế các điều kiện và quy tắc để giữ cho người tham gia giao thông an toàn"
     },
     {
       "term": "safe crossing",
@@ -200,7 +242,9 @@
       "ipaUk": "/seɪf ˈkrɒsɪŋ/",
       "ipaUs": "/seɪf ˈkrɔːsɪŋ/",
       "example": "Children need safe crossings on the way to school.",
-      "exampleVi": "Trẻ em cần những điểm qua đường an toàn trên đường đến trường."
+      "exampleVi": "Trẻ em cần những điểm qua đường an toàn trên đường đến trường.",
+      "definition": "a marked or protected place where people can walk across a street with less danger",
+      "definitionVi": "nơi có vạch kẻ hoặc được bảo vệ để mọi người đi bộ sang đường ít nguy hiểm hơn"
     },
     {
       "term": "small tourism businesses",
@@ -209,7 +253,9 @@
       "ipaUk": "/smɔːl ˈtʊərɪzəm ˈbɪznəsɪz/",
       "ipaUs": "/smɔːl ˈtʊrɪzəm ˈbɪznəsəz/",
       "example": "Microloans kept small tourism businesses afloat off-season.",
-      "exampleVi": "Các khoản vay nhỏ giúp doanh nghiệp du lịch nhỏ trụ vững ngoài mùa cao điểm."
+      "exampleVi": "Các khoản vay nhỏ giúp doanh nghiệp du lịch nhỏ trụ vững ngoài mùa cao điểm.",
+      "definition": "companies with few workers that provide travel services or holiday activities",
+      "definitionVi": "các công ty có ít nhân viên cung cấp dịch vụ du lịch hoặc hoạt động nghỉ dưỡng"
     },
     {
       "term": "tourism training",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈtʊərɪzəm ˈtreɪnɪŋ/",
       "ipaUs": "/ˈtʊrɪzəm ˈtreɪnɪŋ/",
       "example": "Tourism training taught the guides first aid and English.",
-      "exampleVi": "Đào tạo ngành du lịch dạy cho hướng dẫn viên sơ cứu và tiếng Anh."
+      "exampleVi": "Đào tạo ngành du lịch dạy cho hướng dẫn viên sơ cứu và tiếng Anh.",
+      "definition": "instruction that teaches people the skills needed to work with holidaymakers",
+      "definitionVi": "việc giảng dạy cung cấp các kỹ năng cần thiết để làm việc với khách du lịch"
     },
     {
       "term": "traffic management",
@@ -227,7 +275,9 @@
       "ipaUk": "/ˈtræfɪk ˈmænɪdʒmənt/",
       "ipaUs": "/ˈtræfɪk ˈmænɪdʒmənt/",
       "example": "Smart lights improved traffic management at the junction.",
-      "exampleVi": "Đèn thông minh đã cải thiện quản lý giao thông tại ngã tư."
+      "exampleVi": "Đèn thông minh đã cải thiện quản lý giao thông tại ngã tư.",
+      "definition": "the organisation and control of vehicles moving on roads",
+      "definitionVi": "việc tổ chức và kiểm soát các phương tiện di chuyển trên đường phố"
     },
     {
       "term": "travel light",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˈtrævl laɪt/",
       "ipaUs": "/ˈtrævl laɪt/",
       "example": "Experienced travellers often prefer to travel light.",
-      "exampleVi": "Những người đi du lịch có kinh nghiệm thường thích mang ít hành lý."
+      "exampleVi": "Những người đi du lịch có kinh nghiệm thường thích mang ít hành lý.",
+      "definition": "to go on a trip with very few bags or belongings",
+      "definitionVi": "đi du lịch với rất ít túi xách hoặc đồ đạc"
     },
     {
       "term": "visitor education",
@@ -245,7 +297,9 @@
       "ipaUk": "/ˈvɪzɪtə(r) ˌedʒuˈkeɪʃn/",
       "ipaUs": "/ˈvɪzɪtər ˌedʒuˈkeɪʃn/",
       "example": "Signs at the trailhead provide visitor education on wildlife.",
-      "exampleVi": "Biển báo ở đầu đường mòn cung cấp giáo dục ý thức cho du khách về động vật hoang dã."
+      "exampleVi": "Biển báo ở đầu đường mòn cung cấp giáo dục ý thức cho du khách về động vật hoang dã.",
+      "definition": "information given to guests to teach them how to respect a place and its nature",
+      "definitionVi": "thông tin cung cấp cho du khách để dạy họ cách tôn trọng điểm đến và thiên nhiên"
     },
     {
       "term": "visitor management",
@@ -254,7 +308,9 @@
       "ipaUk": "/ˈvɪzɪtə(r) ˈmænɪdʒmənt/",
       "ipaUs": "/ˈvɪzɪtər ˈmænɪdʒmənt/",
       "example": "Timed entry is the park's new visitor management tool.",
-      "exampleVi": "Đặt giờ vào cửa là công cụ quản lý du khách mới của công viên."
+      "exampleVi": "Đặt giờ vào cửa là công cụ quản lý du khách mới của công viên.",
+      "definition": "the practice of controlling the number and actions of tourists at an attraction",
+      "definitionVi": "việc kiểm soát số lượng và hành vi của khách tham quan tại một điểm đến"
     }
   ]
 }

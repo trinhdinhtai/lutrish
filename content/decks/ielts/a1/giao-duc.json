@@ -11,7 +11,9 @@
       "ipaUk": "/ˈprɒdʒekt/",
       "ipaUs": "/ˈprɑːdʒekt/",
       "example": "We are working on a school project about animals.",
-      "exampleVi": "Chúng tôi đang làm một dự án trường học về động vật."
+      "exampleVi": "Chúng tôi đang làm một dự án trường học về động vật.",
+      "definition": "a piece of work that involves careful study and planning over a period of time",
+      "definitionVi": "một công việc đòi hỏi sự nghiên cứu và lên kế hoạch cẩn thận trong một khoảng thời gian"
     },
     {
       "term": "class",
@@ -20,7 +22,9 @@
       "ipaUk": "/klɑːs/",
       "ipaUs": "/klæs/",
       "example": "There are thirty students in our class.",
-      "exampleVi": "Lớp chúng tôi có ba mươi học sinh."
+      "exampleVi": "Lớp chúng tôi có ba mươi học sinh.",
+      "definition": "a group of students who are taught together",
+      "definitionVi": "một nhóm học sinh được dạy học cùng nhau"
     },
     {
       "term": "classroom",
@@ -29,7 +33,9 @@
       "ipaUk": "/ˈklɑːsruːm/",
       "ipaUs": "/ˈklæsruːm/",
       "example": "The students are in the classroom.",
-      "exampleVi": "Các học sinh đang ở trong phòng học."
+      "exampleVi": "Các học sinh đang ở trong phòng học.",
+      "definition": "a room in a school where students have lessons",
+      "definitionVi": "căn phòng trong trường học nơi học sinh tham gia các tiết học"
     },
     {
       "term": "college",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈkɒlɪdʒ/",
       "ipaUs": "/ˈkɑːlɪdʒ/",
       "example": "My sister is at college studying art.",
-      "exampleVi": "Chị tôi đang học mỹ thuật ở trường cao đẳng."
+      "exampleVi": "Chị tôi đang học mỹ thuật ở trường cao đẳng.",
+      "definition": "a place of higher education where students study after high school",
+      "definitionVi": "nơi giáo dục bậc cao nơi sinh viên theo học sau khi tốt nghiệp trung học phổ thông"
     },
     {
       "term": "course",
@@ -47,7 +55,9 @@
       "ipaUk": "/kɔːs/",
       "ipaUs": "/kɔːrs/",
       "example": "I'm taking a French course.",
-      "exampleVi": "Tôi đang tham gia một khoá học tiếng Pháp."
+      "exampleVi": "Tôi đang tham gia một khoá học tiếng Pháp.",
+      "definition": "a series of lessons or lectures on a particular subject",
+      "definitionVi": "một chuỗi các bài học hoặc bài giảng về một chủ đề cụ thể"
     },
     {
       "term": "dictionary",
@@ -56,7 +66,9 @@
       "ipaUk": "/ˈdɪkʃənri/",
       "ipaUs": "/ˈdɪkʃəneri/",
       "example": "I use a dictionary to look up new words.",
-      "exampleVi": "Tôi dùng từ điển để tra từ mới."
+      "exampleVi": "Tôi dùng từ điển để tra từ mới.",
+      "definition": "a book or electronic resource that lists words and explains their meanings",
+      "definitionVi": "sách hoặc tài liệu điện tử liệt kê các từ và giải thích ý nghĩa của chúng"
     },
     {
       "term": "exam",
@@ -65,7 +77,9 @@
       "ipaUk": "/ɪɡˈzæm/",
       "ipaUs": "/ɪɡˈzæm/",
       "example": "I have an exam tomorrow.",
-      "exampleVi": "Tôi có một kỳ thi vào ngày mai."
+      "exampleVi": "Tôi có một kỳ thi vào ngày mai.",
+      "definition": "an important spoken or written test of knowledge or ability",
+      "definitionVi": "kỳ kiểm tra nói hoặc viết quan trọng nhằm đánh giá kiến thức hoặc năng lực"
     },
     {
       "term": "geography",
@@ -74,7 +88,9 @@
       "ipaUk": "/dʒiˈɒɡrəfi/",
       "ipaUs": "/dʒiˈɑːɡrəfi/",
       "example": "We learn about mountains and rivers in geography.",
-      "exampleVi": "Chúng tôi học về núi và sông trong môn địa lý."
+      "exampleVi": "Chúng tôi học về núi và sông trong môn địa lý.",
+      "definition": "the study of the earth's surface, physical features, and weather",
+      "definitionVi": "môn học nghiên cứu về bề mặt trái đất, các đặc điểm tự nhiên và thời tiết"
     },
     {
       "term": "history",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈhɪstri/",
       "ipaUs": "/ˈhɪstri/",
       "example": "I like learning about history.",
-      "exampleVi": "Tôi thích học về lịch sử."
+      "exampleVi": "Tôi thích học về lịch sử.",
+      "definition": "the study of past events, particularly in human affairs",
+      "definitionVi": "môn học nghiên cứu về các sự kiện trong quá khứ, đặc biệt là những việc của con người"
     },
     {
       "term": "homework",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈhəʊmwɜːk/",
       "ipaUs": "/ˈhoʊmwɜːrk/",
       "example": "I do my homework every evening.",
-      "exampleVi": "Tôi làm bài tập về nhà mỗi tối."
+      "exampleVi": "Tôi làm bài tập về nhà mỗi tối.",
+      "definition": "work that a teacher gives to students to do at home",
+      "definitionVi": "bài tập mà giáo viên giao cho học sinh làm ở nhà"
     },
     {
       "term": "learn",
@@ -101,7 +121,9 @@
       "ipaUk": "/lɜːn/",
       "ipaUs": "/lɜːrn/",
       "example": "I learn English every day.",
-      "exampleVi": "Tôi học tiếng Anh mỗi ngày."
+      "exampleVi": "Tôi học tiếng Anh mỗi ngày.",
+      "definition": "to get knowledge or a skill by studying, practising, or being taught",
+      "definitionVi": "tiếp thu kiến thức hoặc kỹ năng thông qua học tập, rèn luyện hoặc được chỉ dạy"
     },
     {
       "term": "lesson",
@@ -110,7 +132,9 @@
       "ipaUk": "/ˈlesn/",
       "ipaUs": "/ˈlesn/",
       "example": "We have an English lesson every Monday.",
-      "exampleVi": "Chúng tôi có một bài học tiếng Anh mỗi thứ Hai."
+      "exampleVi": "Chúng tôi có một bài học tiếng Anh mỗi thứ Hai.",
+      "definition": "a period of time in which people are taught about a subject",
+      "definitionVi": "khoảng thời gian mà mọi người được giảng dạy về một môn học"
     },
     {
       "term": "library",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈlaɪbrəri/",
       "ipaUs": "/ˈlaɪbreri/",
       "example": "I go to the library every Saturday.",
-      "exampleVi": "Tôi đến thư viện mỗi thứ Bảy."
+      "exampleVi": "Tôi đến thư viện mỗi thứ Bảy.",
+      "definition": "a building or room containing collections of books and other media for people to read or borrow",
+      "definitionVi": "tòa nhà hoặc căn phòng chứa sách báo cùng tài liệu khác để mọi người đọc hoặc mượn"
     },
     {
       "term": "pen",
@@ -128,7 +154,9 @@
       "ipaUk": "/pen/",
       "ipaUs": "/pen/",
       "example": "I need a pen to sign this document.",
-      "exampleVi": "Tôi cần một cây bút mực để ký tài liệu này."
+      "exampleVi": "Tôi cần một cây bút mực để ký tài liệu này.",
+      "definition": "a long, thin tool used for writing or drawing with ink",
+      "definitionVi": "dụng cụ dài, mảnh dùng để viết hoặc vẽ bằng mực"
     },
     {
       "term": "pencil",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈpensl/",
       "ipaUs": "/ˈpensl/",
       "example": "I need a pencil to write this note.",
-      "exampleVi": "Tôi cần một cây bút chì để viết ghi chú này."
+      "exampleVi": "Tôi cần một cây bút chì để viết ghi chú này.",
+      "definition": "a long, thin wooden tool with a black or coloured centre used for writing or drawing",
+      "definitionVi": "dụng cụ dài, mảnh bằng gỗ có ruột màu đen hoặc màu dùng để viết hoặc vẽ"
     },
     {
       "term": "practice",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈpræktɪs/",
       "ipaUs": "/ˈpræktɪs/",
       "example": "Practice makes perfect.",
-      "exampleVi": "Luyện tập tạo nên sự hoàn hảo."
+      "exampleVi": "Luyện tập tạo nên sự hoàn hảo.",
+      "definition": "the act of doing an activity repeatedly to improve a skill",
+      "definitionVi": "hành động làm đi làm lại một việc để nâng cao kỹ năng"
     },
     {
       "term": "practise",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈpræktɪs/",
       "ipaUs": "/ˈpræktɪs/",
       "example": "She practises the piano every day.",
-      "exampleVi": "Cô ấy luyện tập piano mỗi ngày."
+      "exampleVi": "Cô ấy luyện tập piano mỗi ngày.",
+      "definition": "to do an activity regularly to become better at it",
+      "definitionVi": "thực hiện một hoạt động thường xuyên để trở nên thành thạo hơn"
     },
     {
       "term": "school",
@@ -164,7 +198,9 @@
       "ipaUk": "/skuːl/",
       "ipaUs": "/skuːl/",
       "example": "The children go to school every morning.",
-      "exampleVi": "Bọn trẻ đến trường mỗi sáng."
+      "exampleVi": "Bọn trẻ đến trường mỗi sáng.",
+      "definition": "a place where children go to be educated",
+      "definitionVi": "nơi trẻ em đến để được học tập và giáo dục"
     },
     {
       "term": "science",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈsaɪəns/",
       "ipaUs": "/ˈsaɪəns/",
       "example": "Biology is a science that studies living things.",
-      "exampleVi": "Sinh học là một môn khoa học nghiên cứu các sinh vật sống."
+      "exampleVi": "Sinh học là một môn khoa học nghiên cứu các sinh vật sống.",
+      "definition": "the study of the structure and behaviour of the physical and natural world through observation and experiment",
+      "definitionVi": "ngành nghiên cứu cấu trúc và hành vi của thế giới tự nhiên thông qua quan sát và thí nghiệm"
     },
     {
       "term": "spelling",
@@ -182,7 +220,9 @@
       "ipaUk": "/ˈspelɪŋ/",
       "ipaUs": "/ˈspelɪŋ/",
       "example": "My spelling is not very good.",
-      "exampleVi": "Chính tả của tôi không được tốt lắm."
+      "exampleVi": "Chính tả của tôi không được tốt lắm.",
+      "definition": "the act or ability of forming words with the correct letters",
+      "definitionVi": "hành động hoặc khả năng ghép các chữ cái đúng để tạo thành từ"
     },
     {
       "term": "student",
@@ -191,7 +231,9 @@
       "ipaUk": "/ˈstjuːdnt/",
       "ipaUs": "/ˈstuːdnt/",
       "example": "She is a student at the university.",
-      "exampleVi": "Cô ấy là sinh viên tại trường đại học."
+      "exampleVi": "Cô ấy là sinh viên tại trường đại học.",
+      "definition": "a person who is learning at a school, college, or university",
+      "definitionVi": "người đang theo học tại trường phổ thông, cao đẳng hoặc đại học"
     },
     {
       "term": "study",
@@ -200,7 +242,9 @@
       "ipaUk": "/ˈstʌdi/",
       "ipaUs": "/ˈstʌdi/",
       "example": "I study English every day.",
-      "exampleVi": "Tôi học tiếng Anh mỗi ngày."
+      "exampleVi": "Tôi học tiếng Anh mỗi ngày.",
+      "definition": "to spend time learning about a subject by reading, going to school, or doing research",
+      "definitionVi": "dành thời gian tìm hiểu một môn học bằng cách đọc sách, đến trường hoặc nghiên cứu"
     },
     {
       "term": "teach",
@@ -209,7 +253,9 @@
       "ipaUk": "/tiːtʃ/",
       "ipaUs": "/tiːtʃ/",
       "example": "She teaches maths at the school.",
-      "exampleVi": "Cô ấy dạy toán ở trường."
+      "exampleVi": "Cô ấy dạy toán ở trường.",
+      "definition": "to give knowledge or skills to someone by instruction",
+      "definitionVi": "truyền đạt kiến thức hoặc kỹ năng cho ai đó thông qua hướng dẫn"
     },
     {
       "term": "teacher",
@@ -218,7 +264,9 @@
       "ipaUk": "/ˈtiːtʃə(r)/",
       "ipaUs": "/ˈtiːtʃər/",
       "example": "My teacher is very kind.",
-      "exampleVi": "Giáo viên của tôi rất tốt bụng."
+      "exampleVi": "Giáo viên của tôi rất tốt bụng.",
+      "definition": "a person whose job is to help others learn in a school or college",
+      "definitionVi": "người có công việc giúp người khác tiếp thu kiến thức tại trường học"
     },
     {
       "term": "test",
@@ -227,7 +275,9 @@
       "ipaUk": "/test/",
       "ipaUs": "/test/",
       "example": "I have a test tomorrow.",
-      "exampleVi": "Ngày mai tôi có một bài kiểm tra."
+      "exampleVi": "Ngày mai tôi có một bài kiểm tra.",
+      "definition": "a set of questions or exercises that measures someone's knowledge or ability",
+      "definitionVi": "tập hợp các câu hỏi hoặc bài tập nhằm đánh giá kiến thức hoặc năng lực của ai đó"
     },
     {
       "term": "university",
@@ -236,7 +286,9 @@
       "ipaUk": "/ˌjuːnɪˈvɜːsəti/",
       "ipaUs": "/ˌjuːnɪˈvɜːrsəti/",
       "example": "She is studying medicine at the university.",
-      "exampleVi": "Cô ấy đang học y khoa tại trường đại học."
+      "exampleVi": "Cô ấy đang học y khoa tại trường đại học.",
+      "definition": "an institution of higher education where people study for degrees and do academic research",
+      "definitionVi": "cơ sở giáo dục bậc cao nơi mọi người học để lấy bằng cấp và làm nghiên cứu học thuật"
     }
   ]
 }

@@ -11,7 +11,9 @@
       "ipaUk": "/ˈsɪmələ(r)/",
       "ipaUs": "/ˈsɪmələr/",
       "example": "My sister and I have similar tastes in music.",
-      "exampleVi": "Chị tôi và tôi có sở thích âm nhạc tương tự."
+      "exampleVi": "Chị tôi và tôi có sở thích âm nhạc tương tự.",
+      "definition": "like someone or something but not exactly the same",
+      "definitionVi": "giống ai đó hoặc vật gì đó nhưng không hoàn toàn y hệt"
     },
     {
       "term": "bad",
@@ -20,7 +22,9 @@
       "ipaUk": "/bæd/",
       "ipaUs": "/bæd/",
       "example": "This is a bad film.",
-      "exampleVi": "Đây là một bộ phim tồi."
+      "exampleVi": "Đây là một bộ phim tồi.",
+      "definition": "of low quality or not enjoyable",
+      "definitionVi": "có chất lượng kém hoặc không thú vị"
     },
     {
       "term": "best",
@@ -29,7 +33,9 @@
       "ipaUk": "/best/",
       "ipaUs": "/best/",
       "example": "This is the best cake I have ever eaten.",
-      "exampleVi": "Đây là chiếc bánh ngon nhất tôi từng ăn."
+      "exampleVi": "Đây là chiếc bánh ngon nhất tôi từng ăn.",
+      "definition": "of the highest quality or most suitable",
+      "definitionVi": "có chất lượng cao nhất hoặc phù hợp nhất"
     },
     {
       "term": "better",
@@ -38,7 +44,9 @@
       "ipaUk": "/ˈbetə(r)/",
       "ipaUs": "/ˈbetər/",
       "example": "I feel much better today than yesterday.",
-      "exampleVi": "Hôm nay tôi cảm thấy tốt hơn nhiều so với hôm qua."
+      "exampleVi": "Hôm nay tôi cảm thấy tốt hơn nhiều so với hôm qua.",
+      "definition": "of higher quality or healthier than before",
+      "definitionVi": "có chất lượng cao hơn hoặc khỏe mạnh hơn trước"
     },
     {
       "term": "black",
@@ -47,7 +55,9 @@
       "ipaUk": "/blæk/",
       "ipaUs": "/blæk/",
       "example": "The cat is black.",
-      "exampleVi": "Con mèo màu đen."
+      "exampleVi": "Con mèo màu đen.",
+      "definition": "having the darkest colour, like coal or the night sky",
+      "definitionVi": "có màu tối nhất, giống như than đá hoặc bầu trời đêm"
     },
     {
       "term": "blue",
@@ -56,7 +66,9 @@
       "ipaUk": "/bluː/",
       "ipaUs": "/bluː/",
       "example": "The sky is blue today.",
-      "exampleVi": "Bầu trời hôm nay màu xanh."
+      "exampleVi": "Bầu trời hôm nay màu xanh.",
+      "definition": "having the colour of the clear sky or ocean",
+      "definitionVi": "có màu sắc của bầu trời quang đãng hoặc đại dương"
     },
     {
       "term": "brown",
@@ -65,7 +77,9 @@
       "ipaUk": "/braʊn/",
       "ipaUs": "/braʊn/",
       "example": "She has brown hair.",
-      "exampleVi": "Cô ấy có mái tóc màu nâu."
+      "exampleVi": "Cô ấy có mái tóc màu nâu.",
+      "definition": "having the colour of earth or wood",
+      "definitionVi": "có màu sắc của đất hoặc gỗ"
     },
     {
       "term": "busy",
@@ -74,7 +88,9 @@
       "ipaUk": "/ˈbɪzi/",
       "ipaUs": "/ˈbɪzi/",
       "example": "She is busy with her homework.",
-      "exampleVi": "Cô ấy đang bận làm bài tập về nhà."
+      "exampleVi": "Cô ấy đang bận làm bài tập về nhà.",
+      "definition": "having a lot of work or things to do",
+      "definitionVi": "có nhiều việc hoặc thứ cần phải làm"
     },
     {
       "term": "colour",
@@ -83,7 +99,9 @@
       "ipaUk": "/ˈkʌlə(r)/",
       "ipaUs": "/ˈkʌlər/",
       "example": "What is your favourite colour?",
-      "exampleVi": "Màu sắc yêu thích của bạn là gì?"
+      "exampleVi": "Màu sắc yêu thích của bạn là gì?",
+      "definition": "the appearance of something produced by light, such as red or green",
+      "definitionVi": "vẻ ngoài của sự vật tạo ra bởi ánh sáng, như màu đỏ hay màu xanh lục"
     },
     {
       "term": "common",
@@ -92,7 +110,9 @@
       "ipaUk": "/ˈkɒmən/",
       "ipaUs": "/ˈkɑːmən/",
       "example": "We have a common interest in music.",
-      "exampleVi": "Chúng tôi có chung sở thích về âm nhạc."
+      "exampleVi": "Chúng tôi có chung sở thích về âm nhạc.",
+      "definition": "shared by two or more people or things",
+      "definitionVi": "được chia sẻ bởi hai hay nhiều người hoặc vật"
     },
     {
       "term": "complete",
@@ -101,7 +121,9 @@
       "ipaUk": "/kəmˈpliːt/",
       "ipaUs": "/kəmˈpliːt/",
       "example": "We need a complete list of all the items.",
-      "exampleVi": "Chúng tôi cần một danh sách đầy đủ tất cả các món."
+      "exampleVi": "Chúng tôi cần một danh sách đầy đủ tất cả các món.",
+      "definition": "including all parts or details with nothing missing",
+      "definitionVi": "bao gồm tất cả các phần hoặc chi tiết mà không thiếu sót thứ gì"
     },
     {
       "term": "correct",
@@ -110,7 +132,9 @@
       "ipaUk": "/kəˈrekt/",
       "ipaUs": "/kəˈrekt/",
       "example": "Your answer is correct.",
-      "exampleVi": "Câu trả lời của bạn là đúng."
+      "exampleVi": "Câu trả lời của bạn là đúng.",
+      "definition": "accurate and without any mistakes",
+      "definitionVi": "chính xác và không có lỗi sai nào"
     },
     {
       "term": "dangerous",
@@ -119,7 +143,9 @@
       "ipaUk": "/ˈdeɪndʒərəs/",
       "ipaUs": "/ˈdeɪndʒərəs/",
       "example": "That dog is dangerous.",
-      "exampleVi": "Con chó đó nguy hiểm."
+      "exampleVi": "Con chó đó nguy hiểm.",
+      "definition": "likely to cause harm, injury, or damage",
+      "definitionVi": "có khả năng gây hại, thương tích hoặc tổn hại"
     },
     {
       "term": "dark",
@@ -128,7 +154,9 @@
       "ipaUk": "/dɑːk/",
       "ipaUs": "/dɑːrk/",
       "example": "The room is dark at night.",
-      "exampleVi": "Căn phòng tối vào ban đêm."
+      "exampleVi": "Căn phòng tối vào ban đêm.",
+      "definition": "with little or no light",
+      "definitionVi": "có ít hoặc không có ánh sáng"
     },
     {
       "term": "different",
@@ -137,7 +165,9 @@
       "ipaUk": "/ˈdɪfrənt/",
       "ipaUs": "/ˈdɪfrənt/",
       "example": "My bag is different from yours.",
-      "exampleVi": "Túi của tôi khác với túi của bạn."
+      "exampleVi": "Túi của tôi khác với túi của bạn.",
+      "definition": "not the same as another person or thing",
+      "definitionVi": "không giống với một người hoặc sự vật khác"
     },
     {
       "term": "difficult",
@@ -146,7 +176,9 @@
       "ipaUk": "/ˈdɪfɪkəlt/",
       "ipaUs": "/ˈdɪfɪkəlt/",
       "example": "This maths problem is very difficult.",
-      "exampleVi": "Bài toán này rất khó."
+      "exampleVi": "Bài toán này rất khó.",
+      "definition": "needing a lot of effort or skill to do or understand",
+      "definitionVi": "cần nhiều nỗ lực hoặc kỹ năng để làm hay hiểu"
     },
     {
       "term": "easy",
@@ -155,7 +187,9 @@
       "ipaUk": "/ˈiːzi/",
       "ipaUs": "/ˈiːzi/",
       "example": "This maths problem is easy for me.",
-      "exampleVi": "Bài toán này dễ đối với tôi."
+      "exampleVi": "Bài toán này dễ đối với tôi.",
+      "definition": "not difficult to do, understand, or learn",
+      "definitionVi": "không khó để làm, hiểu, hoặc học"
     },
     {
       "term": "even",
@@ -164,7 +198,9 @@
       "ipaUk": "/ˈiːvn/",
       "ipaUs": "/ˈiːvn/",
       "example": "Even a child can understand it.",
-      "exampleVi": "Thậm chí một đứa trẻ cũng có thể hiểu."
+      "exampleVi": "Thậm chí một đứa trẻ cũng có thể hiểu.",
+      "definition": "used to emphasize something surprising or unusual",
+      "definitionVi": "dùng để nhấn mạnh một điều gì đó đáng ngạc nhiên hoặc khác thường"
     },
     {
       "term": "extra",
@@ -173,7 +209,9 @@
       "ipaUk": "/ˈekstrə/",
       "ipaUs": "/ˈekstrə/",
       "example": "I need an extra chair for the guest.",
-      "exampleVi": "Tôi cần thêm một cái ghế cho khách."
+      "exampleVi": "Tôi cần thêm một cái ghế cho khách.",
+      "definition": "more than what is usual, expected, or needed",
+      "definitionVi": "nhiều hơn mức bình thường, mong đợi, hoặc cần thiết"
     },
     {
       "term": "false",
@@ -182,7 +220,9 @@
       "ipaUk": "/fɔːls/",
       "ipaUs": "/fɔːls/",
       "example": "The answer is false.",
-      "exampleVi": "Câu trả lời là sai."
+      "exampleVi": "Câu trả lời là sai.",
+      "definition": "not true, correct, or accurate",
+      "definitionVi": "không đúng, không chính xác"
     },
     {
       "term": "fast",
@@ -191,7 +231,9 @@
       "ipaUk": "/fɑːst/",
       "ipaUs": "/fæst/",
       "example": "He is a fast runner.",
-      "exampleVi": "Anh ấy là một người chạy nhanh."
+      "exampleVi": "Anh ấy là một người chạy nhanh.",
+      "definition": "moving, happening, or doing something at high speed",
+      "definitionVi": "di chuyển, diễn ra, hoặc làm điều gì đó ở tốc độ cao"
     },
     {
       "term": "full",
@@ -200,7 +242,9 @@
       "ipaUk": "/fʊl/",
       "ipaUs": "/fʊl/",
       "example": "The glass is full of water.",
-      "exampleVi": "Cốc đầy nước."
+      "exampleVi": "Cốc đầy nước.",
+      "definition": "holding or containing as much or as many as possible",
+      "definitionVi": "chứa đựng nhiều nhất có thể"
     },
     {
       "term": "great",
@@ -209,7 +253,9 @@
       "ipaUk": "/ɡreɪt/",
       "ipaUs": "/ɡreɪt/",
       "example": "We had a great time at the party.",
-      "exampleVi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở bữa tiệc."
+      "exampleVi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở bữa tiệc.",
+      "definition": "extremely good, enjoyable, or pleasant",
+      "definitionVi": "cực kỳ tốt, thú vị, hoặc dễ chịu"
     },
     {
       "term": "green",
@@ -218,7 +264,9 @@
       "ipaUk": "/ɡriːn/",
       "ipaUs": "/ɡriːn/",
       "example": "The grass is green.",
-      "exampleVi": "Cỏ có màu xanh lá."
+      "exampleVi": "Cỏ có màu xanh lá.",
+      "definition": "having the colour of leaves or growing grass",
+      "definitionVi": "có màu sắc của lá cây hoặc cỏ đang phát triển"
     },
     {
       "term": "grey",
@@ -227,7 +275,9 @@
       "ipaUk": "/ɡreɪ/",
       "ipaUs": "/ɡreɪ/",
       "example": "The sky is grey today.",
-      "exampleVi": "Bầu trời hôm nay màu xám."
+      "exampleVi": "Bầu trời hôm nay màu xám.",
+      "definition": "having the colour between black and white, like dark clouds",
+      "definitionVi": "có màu nằm giữa đen và trắng, như những đám mây đen"
     },
     {
       "term": "hard",
@@ -236,7 +286,9 @@
       "ipaUk": "/hɑːd/",
       "ipaUs": "/hɑːrd/",
       "example": "The bed is too hard for me.",
-      "exampleVi": "Cái giường quá cứng đối với tôi."
+      "exampleVi": "Cái giường quá cứng đối với tôi.",
+      "definition": "solid, firm, and not easy to bend or break",
+      "definitionVi": "rắn chắc, vững và không dễ bị uốn cong hoặc vỡ"
     },
     {
       "term": "important",
@@ -245,7 +297,9 @@
       "ipaUk": "/ɪmˈpɔːtnt/",
       "ipaUs": "/ɪmˈpɔːrtnt/",
       "example": "This is an important day for us.",
-      "exampleVi": "Đây là một ngày quan trọng đối với chúng tôi."
+      "exampleVi": "Đây là một ngày quan trọng đối với chúng tôi.",
+      "definition": "having great value, meaning, or effect",
+      "definitionVi": "có giá trị, ý nghĩa hoặc tầm ảnh hưởng lớn"
     },
     {
       "term": "just",
@@ -254,7 +308,9 @@
       "ipaUk": "/dʒʌst/",
       "ipaUs": "/dʒʌst/",
       "example": "It's just a game.",
-      "exampleVi": "Đó chỉ là một trò chơi."
+      "exampleVi": "Đó chỉ là một trò chơi.",
+      "definition": "only or simply, and nothing more",
+      "definitionVi": "chỉ hoặc đơn giản là, và không gì hơn"
     },
     {
       "term": "main",
@@ -263,7 +319,9 @@
       "ipaUk": "/meɪn/",
       "ipaUs": "/meɪn/",
       "example": "The main reason I called is to invite you.",
-      "exampleVi": "Lý do chính tôi gọi là để mời bạn."
+      "exampleVi": "Lý do chính tôi gọi là để mời bạn.",
+      "definition": "most important or largest among other things",
+      "definitionVi": "quan trọng nhất hoặc lớn nhất so với những thứ khác"
     },
     {
       "term": "modern",
@@ -272,7 +330,9 @@
       "ipaUk": "/ˈmɒdn/",
       "ipaUs": "/ˈmɑːdərn/",
       "example": "They live in a modern flat with the latest technology.",
-      "exampleVi": "Họ sống trong một căn hộ hiện đại với công nghệ mới nhất."
+      "exampleVi": "Họ sống trong một căn hộ hiện đại với công nghệ mới nhất.",
+      "definition": "relating to the present time and using recent styles or ideas",
+      "definitionVi": "liên quan đến thời hiện tại và dùng các phong cách hoặc ý tưởng gần đây"
     },
     {
       "term": "new",
@@ -281,7 +341,9 @@
       "ipaUk": "/njuː/",
       "ipaUs": "/nuː/",
       "example": "She bought a new dress for the party.",
-      "exampleVi": "Cô ấy đã mua một chiếc váy mới cho bữa tiệc."
+      "exampleVi": "Cô ấy đã mua một chiếc váy mới cho bữa tiệc.",
+      "definition": "recently made, bought, or built and not used before",
+      "definitionVi": "vừa mới được làm, mua hoặc xây dựng và chưa từng được dùng trước đây"
     },
     {
       "term": "only",
@@ -290,7 +352,9 @@
       "ipaUk": "/ˈəʊnli/",
       "ipaUs": "/ˈoʊnli/",
       "example": "Only Tom knows the answer.",
-      "exampleVi": "Chỉ có Tom biết câu trả lời."
+      "exampleVi": "Chỉ có Tom biết câu trả lời.",
+      "definition": "and no one or nothing else",
+      "definitionVi": "và không ai hay thứ gì khác"
     },
     {
       "term": "open",
@@ -299,7 +363,9 @@
       "ipaUk": "/ˈəʊpən/",
       "ipaUs": "/ˈoʊpən/",
       "example": "The window is open.",
-      "exampleVi": "Cửa sổ đang mở."
+      "exampleVi": "Cửa sổ đang mở.",
+      "definition": "not closed or covered, allowing people or things to go in or out",
+      "definitionVi": "không đóng hoặc che đậy, cho phép người hoặc vật đi vào hay ra"
     },
     {
       "term": "perfect",
@@ -308,7 +374,9 @@
       "ipaUk": "/ˈpɜːfɪkt/",
       "ipaUs": "/ˈpɜːrfɪkt/",
       "example": "She got a perfect score on the test.",
-      "exampleVi": "Cô ấy đạt điểm hoàn hảo trong bài kiểm tra."
+      "exampleVi": "Cô ấy đạt điểm hoàn hảo trong bài kiểm tra.",
+      "definition": "complete and without any faults or mistakes",
+      "definitionVi": "hoàn thiện và không có bất kỳ lỗi lầm hay sai sót nào"
     },
     {
       "term": "personal",
@@ -317,7 +385,9 @@
       "ipaUk": "/ˈpɜːsənl/",
       "ipaUs": "/ˈpɜːrsənl/",
       "example": "This is my personal opinion.",
-      "exampleVi": "Đây là ý kiến cá nhân của tôi."
+      "exampleVi": "Đây là ý kiến cá nhân của tôi.",
+      "definition": "belonging to or connected with one particular person only",
+      "definitionVi": "thuộc về hoặc liên quan đến riêng một người cụ thể"
     },
     {
       "term": "pink",
@@ -326,7 +396,9 @@
       "ipaUk": "/pɪŋk/",
       "ipaUs": "/pɪŋk/",
       "example": "She wore a pink dress to the party.",
-      "exampleVi": "Cô ấy mặc một chiếc váy màu hồng đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy màu hồng đến bữa tiệc.",
+      "definition": "having a pale red colour, like that of a rose",
+      "definitionVi": "có màu đỏ nhạt, giống như màu hoa hồng"
     },
     {
       "term": "popular",
@@ -335,7 +407,9 @@
       "ipaUk": "/ˈpɒpjələ(r)/",
       "ipaUs": "/ˈpɑːpjələr/",
       "example": "This song is very popular among teenagers.",
-      "exampleVi": "Bài hát này rất phổ biến trong giới trẻ."
+      "exampleVi": "Bài hát này rất phổ biến trong giới trẻ.",
+      "definition": "liked, enjoyed, or supported by many people",
+      "definitionVi": "được nhiều người yêu thích, ưa chuộng hoặc ủng hộ"
     },
     {
       "term": "possible",
@@ -344,7 +418,9 @@
       "ipaUk": "/ˈpɒsəbl/",
       "ipaUs": "/ˈpɑːsəbl/",
       "example": "It is possible to learn English quickly.",
-      "exampleVi": "Có thể học tiếng Anh nhanh chóng."
+      "exampleVi": "Có thể học tiếng Anh nhanh chóng.",
+      "definition": "able to be done or achieved",
+      "definitionVi": "có thể thực hiện hoặc đạt được"
     },
     {
       "term": "probably",
@@ -353,7 +429,9 @@
       "ipaUk": "/ˈprɒbəbli/",
       "ipaUs": "/ˈprɑːbəbli/",
       "example": "I will probably go to the park tomorrow.",
-      "exampleVi": "Có lẽ tôi sẽ đi công viên vào ngày mai."
+      "exampleVi": "Có lẽ tôi sẽ đi công viên vào ngày mai.",
+      "definition": "used to say that something is very likely to happen or be true",
+      "definitionVi": "dùng để nói rằng điều gì đó rất có khả năng xảy ra hoặc đúng sự thật"
     },
     {
       "term": "purple",
@@ -362,7 +440,9 @@
       "ipaUk": "/ˈpɜːpl/",
       "ipaUs": "/ˈpɜːrpl/",
       "example": "She wore a purple dress to the party.",
-      "exampleVi": "Cô ấy mặc một chiếc váy màu tím đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy màu tím đến bữa tiệc.",
+      "definition": "having a dark colour made by mixing red and blue",
+      "definitionVi": "có màu đậm được tạo ra từ việc pha trộn màu đỏ và màu xanh dương"
     },
     {
       "term": "quick",
@@ -371,7 +451,9 @@
       "ipaUk": "/kwɪk/",
       "ipaUs": "/kwɪk/",
       "example": "She took a quick look around the room.",
-      "exampleVi": "Cô ấy nhìn nhanh một lượt quanh căn phòng."
+      "exampleVi": "Cô ấy nhìn nhanh một lượt quanh căn phòng.",
+      "definition": "done or happening in a short time",
+      "definitionVi": "được làm hoặc diễn ra trong một khoảng thời gian ngắn"
     },
     {
       "term": "quickly",
@@ -380,7 +462,9 @@
       "ipaUk": "/ˈkwɪkli/",
       "ipaUs": "/ˈkwɪkli/",
       "example": "He quickly finished his homework.",
-      "exampleVi": "Anh ấy nhanh chóng hoàn thành bài tập về nhà."
+      "exampleVi": "Anh ấy nhanh chóng hoàn thành bài tập về nhà.",
+      "definition": "at high speed or without delay",
+      "definitionVi": "ở tốc độ cao hoặc không chậm trễ"
     },
     {
       "term": "quiet",
@@ -389,7 +473,9 @@
       "ipaUk": "/ˈkwaɪət/",
       "ipaUs": "/ˈkwaɪət/",
       "example": "The library is a quiet place.",
-      "exampleVi": "Thư viện là một nơi yên tĩnh."
+      "exampleVi": "Thư viện là một nơi yên tĩnh.",
+      "definition": "making very little noise or no noise at all",
+      "definitionVi": "tạo ra rất ít tiếng ồn hoặc hoàn toàn không có tiếng ồn"
     },
     {
       "term": "quite",
@@ -398,7 +484,9 @@
       "ipaUk": "/kwaɪt/",
       "ipaUs": "/kwaɪt/",
       "example": "I am quite tired after the long walk.",
-      "exampleVi": "Tôi khá mệt sau chuyến đi bộ dài."
+      "exampleVi": "Tôi khá mệt sau chuyến đi bộ dài.",
+      "definition": "to a fairly large degree, but not completely",
+      "definitionVi": "ở một mức độ tương đối nhiều, nhưng chưa hoàn toàn"
     },
     {
       "term": "ready",
@@ -407,7 +495,9 @@
       "ipaUk": "/ˈredi/",
       "ipaUs": "/ˈredi/",
       "example": "Dinner is ready.",
-      "exampleVi": "Bữa tối đã sẵn sàng."
+      "exampleVi": "Bữa tối đã sẵn sàng.",
+      "definition": "fully prepared for what you are going to do or for what will happen",
+      "definitionVi": "chuẩn bị đầy đủ cho điều bạn sắp làm hoặc điều sắp xảy ra"
     },
     {
       "term": "real",
@@ -416,7 +506,9 @@
       "ipaUk": "/ˈriːəl/",
       "ipaUs": "/ˈriːəl/",
       "example": "Is that a real diamond?",
-      "exampleVi": "Đó có phải là kim cương thật không?"
+      "exampleVi": "Đó có phải là kim cương thật không?",
+      "definition": "actually existing, true, and not artificial or false",
+      "definitionVi": "thực sự tồn tại, đúng thật và không phải nhân tạo hay giả mạo"
     },
     {
       "term": "really",
@@ -425,7 +517,9 @@
       "ipaUk": "/ˈriːəli/",
       "ipaUs": "/ˈriːəli/",
       "example": "I'm really sorry about what happened.",
-      "exampleVi": "Tôi thật sự xin lỗi về chuyện đã xảy ra."
+      "exampleVi": "Tôi thật sự xin lỗi về chuyện đã xảy ra.",
+      "definition": "very or extremely; used to emphasize a statement",
+      "definitionVi": "rất hoặc cực kỳ; dùng để nhấn mạnh một lời nói"
     },
     {
       "term": "red",
@@ -434,7 +528,9 @@
       "ipaUk": "/red/",
       "ipaUs": "/red/",
       "example": "She wore a beautiful red dress to the party.",
-      "exampleVi": "Cô ấy mặc một chiếc váy đỏ rất đẹp đến bữa tiệc."
+      "exampleVi": "Cô ấy mặc một chiếc váy đỏ rất đẹp đến bữa tiệc.",
+      "definition": "having the colour of blood or ripe strawberries",
+      "definitionVi": "có màu của máu hoặc dâu tây chín"
     },
     {
       "term": "same",
@@ -443,7 +539,9 @@
       "ipaUk": "/seɪm/",
       "ipaUs": "/seɪm/",
       "example": "We have the same birthday, so we celebrate together.",
-      "exampleVi": "Chúng tôi có cùng ngày sinh nhật, vì vậy chúng tôi tổ chức cùng nhau."
+      "exampleVi": "Chúng tôi có cùng ngày sinh nhật, vì vậy chúng tôi tổ chức cùng nhau.",
+      "definition": "exactly like another person, thing, or situation",
+      "definitionVi": "hoàn toàn giống như một người, vật, hoặc tình huống khác"
     },
     {
       "term": "slow",
@@ -452,7 +550,9 @@
       "ipaUk": "/sləʊ/",
       "ipaUs": "/sloʊ/",
       "example": "The turtle is a slow animal.",
-      "exampleVi": "Con rùa là một loài vật chậm chạp."
+      "exampleVi": "Con rùa là một loài vật chậm chạp.",
+      "definition": "moving or doing things without much speed",
+      "definitionVi": "di chuyển hoặc làm mọi việc với tốc độ chậm"
     },
     {
       "term": "so",
@@ -461,7 +561,9 @@
       "ipaUk": "/səʊ/",
       "ipaUs": "/soʊ/",
       "example": "I am so happy today.",
-      "exampleVi": "Hôm nay tôi vui quá."
+      "exampleVi": "Hôm nay tôi vui quá.",
+      "definition": "to a very great degree; very",
+      "definitionVi": "ở một mức độ rất lớn; rất"
     },
     {
       "term": "special",
@@ -470,7 +572,9 @@
       "ipaUk": "/ˈspeʃl/",
       "ipaUs": "/ˈspeʃl/",
       "example": "This is a special day for me.",
-      "exampleVi": "Đây là một ngày đặc biệt đối với tôi."
+      "exampleVi": "Đây là một ngày đặc biệt đối với tôi.",
+      "definition": "different from what is normal or usual, and often better or more important",
+      "definitionVi": "khác với bình thường hoặc thông lệ, và thường tốt hơn hoặc quan trọng hơn"
     },
     {
       "term": "sure",
@@ -479,7 +583,9 @@
       "ipaUk": "/ʃʊə(r)/",
       "ipaUs": "/ʃʊr/",
       "example": "Are you sure you locked the door?",
-      "exampleVi": "Bạn có chắc là đã khoá cửa không?"
+      "exampleVi": "Bạn có chắc là đã khoá cửa không?",
+      "definition": "completely confident that something is true or will happen",
+      "definitionVi": "hoàn toàn tự tin rằng điều gì đó là đúng hoặc sẽ xảy ra"
     },
     {
       "term": "too",
@@ -488,7 +594,9 @@
       "ipaUk": "/tuː/",
       "ipaUs": "/tuː/",
       "example": "This coffee is too hot to drink.",
-      "exampleVi": "Cà phê này quá nóng để uống."
+      "exampleVi": "Cà phê này quá nóng để uống.",
+      "definition": "more than is wanted, needed, or suitable",
+      "definitionVi": "nhiều hơn mức mong muốn, cần thiết hoặc phù hợp"
     },
     {
       "term": "true",
@@ -497,7 +605,9 @@
       "ipaUk": "/truː/",
       "ipaUs": "/truː/",
       "example": "Is it true that you are moving?",
-      "exampleVi": "Có thật là bạn đang chuyển nhà không?"
+      "exampleVi": "Có thật là bạn đang chuyển nhà không?",
+      "definition": "based on facts and not made up or incorrect",
+      "definitionVi": "dựa trên sự thật và không bịa đặt hoặc sai lệch"
     },
     {
       "term": "useful",
@@ -506,7 +616,9 @@
       "ipaUk": "/ˈjuːsfl/",
       "ipaUs": "/ˈjuːsfl/",
       "example": "This book is very useful.",
-      "exampleVi": "Cuốn sách này rất hữu ích."
+      "exampleVi": "Cuốn sách này rất hữu ích.",
+      "definition": "helping you to do or achieve what you want",
+      "definitionVi": "giúp bạn làm hoặc đạt được những gì bạn muốn"
     },
     {
       "term": "usually",
@@ -515,7 +627,9 @@
       "ipaUk": "/ˈjuːʒuəli/",
       "ipaUs": "/ˈjuːʒuəli/",
       "example": "I usually have breakfast at 7 a.m.",
-      "exampleVi": "Tôi thường ăn sáng lúc 7 giờ sáng."
+      "exampleVi": "Tôi thường ăn sáng lúc 7 giờ sáng.",
+      "definition": "in the way that most often happens",
+      "definitionVi": "theo cách thường xuyên xảy ra nhất"
     },
     {
       "term": "very",
@@ -524,7 +638,9 @@
       "ipaUk": "/ˈveri/",
       "ipaUs": "/ˈveri/",
       "example": "She is very happy.",
-      "exampleVi": "Cô ấy rất hạnh phúc."
+      "exampleVi": "Cô ấy rất hạnh phúc.",
+      "definition": "to a high degree or extremely",
+      "definitionVi": "ở mức độ cao hoặc cực kỳ"
     },
     {
       "term": "well",
@@ -533,7 +649,9 @@
       "ipaUk": "/wel/",
       "ipaUs": "/wel/",
       "example": "She sings well.",
-      "exampleVi": "Cô ấy hát hay."
+      "exampleVi": "Cô ấy hát hay.",
+      "definition": "in a good, satisfactory, or successful way",
+      "definitionVi": "theo một cách tốt, vừa ý hoặc thành công"
     },
     {
       "term": "white",
@@ -542,7 +660,9 @@
       "ipaUk": "/waɪt/",
       "ipaUs": "/waɪt/",
       "example": "The snow is white.",
-      "exampleVi": "Tuyết màu trắng."
+      "exampleVi": "Tuyết màu trắng.",
+      "definition": "having the colour of fresh snow or milk",
+      "definitionVi": "có màu của tuyết mới hoặc sữa"
     },
     {
       "term": "wrong",
@@ -551,7 +671,9 @@
       "ipaUk": "/rɒŋ/",
       "ipaUs": "/rɔːŋ/",
       "example": "Your answer is wrong.",
-      "exampleVi": "Câu trả lời của bạn sai rồi."
+      "exampleVi": "Câu trả lời của bạn sai rồi.",
+      "definition": "not correct or not true",
+      "definitionVi": "không đúng hoặc không chính xác"
     },
     {
       "term": "yellow",
@@ -560,7 +682,9 @@
       "ipaUk": "/ˈjeləʊ/",
       "ipaUs": "/ˈjeloʊ/",
       "example": "The sun is yellow.",
-      "exampleVi": "Mặt trời màu vàng."
+      "exampleVi": "Mặt trời màu vàng.",
+      "definition": "having the colour of lemons or the sun",
+      "definitionVi": "có màu của quả chanh vàng hoặc mặt trời"
     }
   ]
 }
