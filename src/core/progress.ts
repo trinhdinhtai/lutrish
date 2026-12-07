@@ -106,6 +106,15 @@ async function reviewStatsOf(q: Db, learner: Learner, now: Date) {
   return { reviewCount: row.reviewCount, accuracy };
 }
 
+/** How many Words have become the Learner's Cards: their Word đã học. */
+export async function learnedWordCountOf(q: Db, learnerId: string) {
+  const [{ learnedWordCount }] = await q
+    .select({ learnedWordCount: count() })
+    .from(schema.card)
+    .where(eq(schema.card.learnerId, learnerId));
+  return learnedWordCount;
+}
+
 export function progresses({ db, clock }: CoreDeps) {
   return {
     /**
@@ -118,17 +127,14 @@ export function progresses({ db, clock }: CoreDeps) {
       const now = clock.now();
       const learner = await getLearner(db, learnerId);
 
-      const [streak, dueToday, forecast, reviewStats, cardStates, [{ learnedWordCount }]] =
+      const [streak, dueToday, forecast, reviewStats, cardStates, learnedWordCount] =
         await Promise.all([
           streakOf(db, learner, now),
           dueCountToday(db, learner, now),
           forecastOf(db, learner, now),
           reviewStatsOf(db, learner, now),
           cardStatesOf(db, learner),
-          db
-            .select({ learnedWordCount: count() })
-            .from(schema.card)
-            .where(eq(schema.card.learnerId, learnerId)),
+          learnedWordCountOf(db, learnerId),
         ]);
       return { ...streak, dueToday, learnedWordCount, forecast, cardStates, ...reviewStats };
     },
