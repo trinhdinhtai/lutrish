@@ -14,6 +14,8 @@ export function formatInterval(ms: number): string {
   const hours = Math.round(ms / hour);
   if (hours < 24) return `${hours} giờ`;
   const days = Math.round(ms / day);
+  // Whole weeks read as weeks: "1 tuần", not "7 ngày".
+  if (days < 30 && days % 7 === 0) return `${days / 7} tuần`;
   if (days < 30) return `${days} ngày`;
   if (ms < year) return `${decimal.format(ms / month)} tháng`;
   return `${decimal.format(ms / year)} năm`;
