@@ -350,6 +350,18 @@ const ACCENTS: { accent: Accent; label: string }[] = [
   { accent: "us", label: "Anh-Mỹ" },
 ];
 
+/** What the front of a Card needs of its Word, in a lesson or in Daily Review. */
+type FaceWord = Pick<
+  LibraryWord,
+  "term" | "partOfSpeech" | "ipaUk" | "ipaUs" | "audioUk" | "audioUs"
+>;
+
+/** What the back of a Card needs of its Word. */
+type BackWord = Pick<
+  LibraryWord,
+  "term" | "meaning" | "definition" | "definitionTranslation" | "example" | "exampleTranslation"
+>;
+
 /**
  * The Word as the front of its Card shows it. Without its part of speech
  * under a meaning that already shows it.
@@ -359,7 +371,7 @@ export function WordFace({
   autoPlay = false,
   partOfSpeech = true,
 }: {
-  word: LibraryWord;
+  word: FaceWord;
   autoPlay?: boolean;
   partOfSpeech?: boolean;
 }) {
@@ -398,7 +410,7 @@ export function WordFace({
 }
 
 /** The meaning, Definition and example of the Word, as the back of its Card shows them. */
-export function WordBack({ word }: { word: LibraryWord }) {
+export function WordBack({ word }: { word: BackWord }) {
   return (
     <div className="flex w-full flex-col gap-4 text-left">
       <p className="text-2xl font-semibold text-pretty sm:text-3xl">{word.meaning}</p>

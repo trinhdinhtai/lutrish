@@ -4,12 +4,8 @@ import { useEffect, useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import type { Accent, Rating, ReviewItem } from "@/core";
-import { Ipa } from "@/app/ipa";
-import { WordAudioButton } from "@/components/word-audio-button";
-import { WordDefinition } from "@/components/word-definition";
-import { ExampleBox } from "@/components/word-example";
+import { AccentContext, WordBack, WordFace } from "@/components/lesson";
 import { formatInterval } from "@/core/interval";
-import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { cn } from "@/lib/utils";
 import { rateAction } from "./actions";
 
@@ -18,7 +14,7 @@ import { rateAction } from "./actions";
  * side facing away is hidden, so only one is ever seen.
  */
 const face =
-  "relative flex flex-col items-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 backface-hidden";
+  "relative flex flex-col overflow-hidden rounded-2xl bg-card text-center ring-1 ring-foreground/10 backface-hidden";
 
 /** Content over a face's FlipButton, so its own buttons stay on top. */
 const onTop = "relative z-10";
@@ -46,6 +42,15 @@ const ratings: { rating: Rating; label: string }[] = [
 ];
 
 export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent }) {
+  return (
+    <AccentContext value={accent}>
+      <Card item={item} />
+    </AccentContext>
+  );
+}
+
+/** The Card under review, in the Learner's accent from AccentContext. */
+function Card({ item }: { item: ReviewItem }) {
   const [flipped, setFlipped] = useState(false);
   /** Whether the Card turns with a flip; off for the reset after a rating. */
   const [animate, setAnimate] = useState(false);
@@ -87,12 +92,10 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
     return () => window.removeEventListener("keydown", onKeyDown);
   });
 
-  const term = (
-    <div className={cn(onTop, "flex items-center gap-1")}>
-      <h1 lang="en" className="font-term text-4xl font-bold break-words">
-        {word.term}
-      </h1>
-      <WordAudioButton word={word} accent={accent} />
+  // The Word as a Learn Session shows it: part of speech, term, both accents.
+  const wordFace = (
+    <div className={onTop}>
+      <WordFace word={word} />
     </div>
   );
 
@@ -114,29 +117,27 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
             animate && "transition-transform duration-500 ease-out motion-reduce:transition-none",
           )}
         >
-          <section aria-hidden={flipped} inert={flipped} className={cn(face, "justify-center")}>
-            {term}
+          <section
+            aria-hidden={flipped}
+            inert={flipped}
+            className={cn(face, "items-center justify-center px-5 py-8 sm:px-8")}
+          >
             <FlipButton label="Lật thẻ" />
+            {wordFace}
           </section>
+          {/* Two halves, like a Learn Session's card: the Word, then what it means. */}
           <section
             aria-hidden={!flipped}
             aria-live="polite"
             inert={!flipped}
-            className={cn(face, "rotate-y-180 justify-center")}
+            className={cn(face, "rotate-y-180")}
           >
             <FlipButton label="Lật lại mặt trước" />
-            {term}
-            <div className={cn(onTop, "flex w-full flex-col items-center gap-4")}>
-              <p className="text-muted-foreground">
-                <Ipa word={word} accent={accent} />
-                <span aria-hidden> · </span>
-                <span className="italic">{partOfSpeechLabel(word.partOfSpeech)}</span>
-              </p>
-              <p className="w-full text-left text-2xl font-medium text-pretty">{word.meaning}</p>
-              <div className="flex w-full flex-col gap-3">
-                <WordDefinition word={word} />
-                <ExampleBox word={word} />
-              </div>
+            <div className="flex flex-1 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
+              {wordFace}
+            </div>
+            <div className={cn(onTop, "flex flex-1 flex-col justify-center border-t px-5 py-5 sm:px-8 sm:py-6")}>
+              <WordBack word={word} />
             </div>
           </section>
         </div>
