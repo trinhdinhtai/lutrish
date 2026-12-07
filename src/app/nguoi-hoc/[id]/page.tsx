@@ -1,0 +1,92 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { Suspense, type ReactNode } from "react";
+import { BookOpen, CalendarDays, Flame } from "lucide-react";
+import { LearnerAvatar } from "@/components/learner-avatar";
+import { PageSkeleton } from "@/components/loading";
+import { Badge } from "@/components/ui/badge";
+import { core } from "@/server/core";
+import { requireLearner } from "@/server/session";
+
+export const metadata: Metadata = { title: "Hồ sơ · Lutrish" };
+
+type Props = PageProps<"/nguoi-hoc/[id]">;
+
+/**
+ * A Learner's Profile, which every signed-in Learner may see: their
+ * picture, name, when they joined, Streak and Word đã học.
+ */
+export default function ProfilePage({ params }: Props) {
+  return (
+    <div className="flex w-full max-w-3xl flex-col">
+      <Suspense fallback={<PageSkeleton />}>
+        <ProfileView params={params} />
+      </Suspense>
+    </div>
+  );
+}
+
+async function ProfileView({ params }: { params: Props["params"] }) {
+  const [{ id }, { learner }] = await Promise.all([params, requireLearner()]);
+  const profile = await core.profile(learner.id, id);
+  if (!profile) notFound();
+
+  const joined = new Intl.DateTimeFormat("vi-VN", {
+    timeZone: learner.timezone,
+    day: "numeric",
+    month: "numeric",
+    year: "numeric",
+  }).format(profile.joinedAt);
+
+  return (
+    <div className="flex flex-col gap-8">
+      <div className="flex items-center gap-4">
+        <LearnerAvatar
+          name={profile.name}
+          image={profile.image}
+          className="size-18"
+          fallbackClassName="text-2xl"
+        />
+        <div className="flex min-w-0 flex-col gap-1">
+          <div className="flex flex-wrap items-center gap-2">
+            <h1 className="truncate text-2xl font-semibold tracking-tight">{profile.name}</h1>
+            {profile.isSelf && <Badge>Bạn</Badge>}
+          </div>
+          <p className="flex items-center gap-1.5 text-sm text-muted-foreground">
+            <CalendarDays aria-hidden className="size-4" />
+            Tham gia ngày {joined}
+          </p>
+        </div>
+      </div>
+      <dl className="grid grid-cols-2 gap-3">
+        <Stat icon={<Flame aria-hidden className="size-4 text-primary" />} label="Chuỗi ngày học">
+          {profile.streak}
+          <span className="ml-1.5 text-sm font-normal text-muted-foreground">ngày</span>
+        </Stat>
+        <Stat icon={<BookOpen aria-hidden className="size-4 text-primary" />} label="Từ đã học">
+          {profile.learnedWordCount}
+        </Stat>
+      </dl>
+    </div>
+  );
+}
+
+function Stat({
+  icon,
+  label,
+  children,
+}: {
+  icon: ReactNode;
+  label: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="flex flex-col gap-1 rounded-xl bg-card p-4 ring-1 ring-foreground/10">
+      <dt className="flex items-center gap-1.5 text-sm text-muted-foreground">
+        {icon}
+        {label}
+      </dt>
+      <dd className="text-3xl font-semibold tabular-nums">{children}</dd>
+    </div>
+  );
+}
