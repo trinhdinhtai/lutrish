@@ -6,7 +6,7 @@ import type { Accent, Rating, ReviewItem } from "@/core";
 import { Ipa } from "@/app/ipa";
 import { WordAudioButton } from "@/components/word-audio-button";
 import { WordDefinition } from "@/components/word-definition";
-import { WordExample } from "@/components/word-example";
+import { ExampleBox } from "@/components/word-example";
 import { formatInterval } from "@/core/interval";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 import { rateAction } from "./actions";
@@ -60,7 +60,7 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
           <WordAudioButton word={word} accent={accent} />
         </div>
         {flipped && (
-          <div className="flex flex-col items-center gap-4">
+          <div className="flex w-full flex-col items-center gap-4">
             <p className="text-muted-foreground">
               <Ipa word={word} accent={accent} />
               <span aria-hidden> · </span>
@@ -69,12 +69,9 @@ export function ReviewCard({ item, accent }: { item: ReviewItem; accent: Accent 
               </span>
             </p>
             <p className="text-2xl font-medium">{word.meaning}</p>
-            <WordDefinition word={word} />
-            <div className="flex flex-col gap-1 border-t pt-4">
-              <p lang="en">
-                <WordExample word={word} />
-              </p>
-              <p className="text-muted-foreground">{word.exampleTranslation}</p>
+            <div className="flex w-full flex-col gap-3">
+              <WordDefinition word={word} />
+              <ExampleBox word={word} />
             </div>
           </div>
         )}
