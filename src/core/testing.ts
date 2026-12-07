@@ -49,10 +49,13 @@ export async function createTestCore({
   await migrate(db, { migrationsFolder: "drizzle" });
   const clock = createTestClock(now);
 
-  /** Stands in for Better Auth creating a user on first sign-in. */
-  async function signUp(email: string) {
+  /**
+   * Stands in for Better Auth creating a user on first sign-in. Without a
+   * name it is blank, as signing in by email link leaves it.
+   */
+  async function signUp(email: string, name = "") {
     const id = randomUUID();
-    await db.insert(schema.user).values({ id, email, name: email });
+    await db.insert(schema.user).values({ id, email, name });
     return id;
   }
 
