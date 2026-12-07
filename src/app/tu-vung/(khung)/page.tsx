@@ -8,7 +8,7 @@ import { requireLearner } from "@/server/session";
 import { CourseBands, bandsOf } from "./course-bands";
 import { BandsSkeleton } from "@/components/loading";
 import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
-import { ReviewBanner } from "../review-banner";
+import { TodayPanel } from "@/components/today-panel";
 
 export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
 
@@ -16,7 +16,7 @@ export default function VocabularyPage() {
   return (
     <div className="@container flex w-full flex-col gap-8">
       <Suspense>
-        <ReviewBanner />
+        <Today />
       </Suspense>
       <header className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div className="flex flex-col gap-2">
@@ -39,6 +39,18 @@ export default function VocabularyPage() {
       </Suspense>
     </div>
   );
+}
+
+/** Today's study, once the Learner has learned Words. */
+async function Today() {
+  const { learner } = await requireLearner();
+  const [progress, inProgress] = await Promise.all([
+    core.progress(learner.id),
+    core.decksInProgress(learner.id),
+  ]);
+  if (progress.learnedWordCount === 0) return null;
+  // decksInProgress puts the latest first.
+  return <TodayPanel progress={progress} resume={inProgress[0]} />;
 }
 
 /** Every Course with published Decks, each with its levels. */

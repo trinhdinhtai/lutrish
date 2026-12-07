@@ -3,7 +3,6 @@ import Link from "next/link";
 import { Suspense } from "react";
 import {
   ChevronRight,
-  CircleCheck,
   Flame,
   Library,
   Shuffle,
@@ -12,10 +11,11 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { buttonVariants } from "@/components/ui/button";
-import type { DailyReview, Progress as LearnerProgress } from "@/core";
+import type { Progress as LearnerProgress } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
+import { TodayPanel } from "@/components/today-panel";
 
 export const metadata: Metadata = { title: "Trang chủ · Lutrish" };
 
@@ -32,9 +32,9 @@ export default function TodayPage() {
 
 async function Today() {
   const { user, learner } = await requireLearner();
-  const [review, progress] = await Promise.all([
-    core.dailyReview(learner.id),
+  const [progress, inProgress] = await Promise.all([
     core.progress(learner.id),
+    core.decksInProgress(learner.id),
   ]);
 
   return (
@@ -51,10 +51,8 @@ async function Today() {
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-8 lg:gap-y-10">
         <div className="lg:col-start-1">
           {progress.learnedWordCount > 0 ? (
-            <ReviewToday
-              review={review}
-              dueTomorrow={progress.forecast[0]?.dueCount ?? 0}
-            />
+            // The Streak panel beside it has the learned Words and Streak.
+            <TodayPanel progress={progress} resume={inProgress[0]} withStats={false} />
           ) : (
             <FirstWords />
           )}
@@ -75,61 +73,6 @@ async function Today() {
           <TranslationPractice />
         </div>
       </div>
-    </div>
-  );
-}
-
-/** The one place to start today's study: Daily Review, or why there is none. */
-function ReviewToday({
-  review,
-  dueTomorrow,
-}: {
-  review: DailyReview;
-  dueTomorrow: number;
-}) {
-  return (
-    <section
-      aria-labelledby="on-tap-hom-nay"
-      className={`${panel} flex flex-col gap-6 p-5 sm:p-7`}
-    >
-      <h2 id="on-tap-hom-nay" className="font-medium">
-        Ôn tập hôm nay
-      </h2>
-      <dl className="flex gap-10 sm:gap-14">
-        <Figure label="Thẻ đến hạn" value={review.dueCount} />
-      </dl>
-      {review.next ? (
-        <Link
-          href="/tu-vung/on-tap"
-          className={buttonVariants({
-            size: "lg",
-            className: "h-11 w-full sm:w-auto sm:self-start sm:px-8",
-          })}
-        >
-          Bắt đầu ôn tập
-        </Link>
-      ) : (
-        <p className="flex items-start gap-2 text-sm">
-          <CircleCheck aria-hidden className="mt-0.5 size-4 shrink-0 text-primary" />
-          <span>
-            Bạn đã ôn hết thẻ hôm nay.{" "}
-            <span className="text-muted-foreground">
-              {dueTomorrow > 0
-                ? `Ngày mai có ${dueTomorrow} thẻ đến hạn.`
-                : "Hẹn gặp lại ngày mai!"}
-            </span>
-          </span>
-        </p>
-      )}
-    </section>
-  );
-}
-
-function Figure({ label, value }: { label: string; value: number }) {
-  return (
-    <div className="flex flex-col gap-1">
-      <dt className="text-sm text-muted-foreground">{label}</dt>
-      <dd className="text-4xl font-semibold tracking-tight tabular-nums">{value}</dd>
     </div>
   );
 }
