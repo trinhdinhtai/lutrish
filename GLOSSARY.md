@@ -102,6 +102,14 @@ Phiên ôn các Card đến hạn trong ngày. Daily Review không đưa Word m�
 
 Đánh giá cho một lượt ôn Card: **Quên rồi / Mơ hồ / Đã nhớ / Quá dễ**. Rating quyết định lần ôn tiếp theo của Card. Ở Ôn sâu, app gợi ý Rating theo câu trả lời: sai hoặc hiện đáp án là Quên rồi, dùng gợi ý là Mơ hồ.
 
+## Review Count (Lần ôn tập)
+
+Số Rating Learner đã chấm trong **Daily Review**, từ trước tới nay. Rating đầu tiên của một Card, khi học trong **Learn Session** hoặc đánh dấu Biết rồi, không tính.
+
+## Accuracy (Độ chính xác)
+
+Tỉ lệ Rating trong **Daily Review** 30 ngày gần nhất không phải Quên rồi. Chưa có Rating nào trong 30 ngày đó thì chưa có Accuracy.
+
 ## Mastery Tier (Bậc ghi nhớ)
 
 Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dưới 3 ngày, bậc 2 từ 3 đến 7 ngày, bậc 3 từ 7 đến 21 ngày, bậc 4 từ 21 đến 60 ngày, bậc 5 từ 60 ngày trở lên. Card ở bậc 5 gọi là **đã thuộc**.

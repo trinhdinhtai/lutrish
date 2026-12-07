@@ -229,6 +229,46 @@ describe("Progress", () => {
     });
   });
 
+  it("counts the Ratings of Ôn tập, not those of lessons or Biết rồi", async () => {
+    const { core, learner, learn, rate } = await setup({ due: 5 });
+    await learn(2, "missed");
+    await learn(1, "known");
+
+    await rate(3);
+
+    expect(await core.progress(learner.id)).toMatchObject({ reviewCount: 3 });
+  });
+
+  it("gives accuracy from the first Rating in Ôn tập, none before", async () => {
+    const { core, learner, learn, rate } = await setup();
+    await learn(1, "missed");
+    expect(await core.progress(learner.id)).toMatchObject({ accuracy: null });
+
+    await rate(1, "again");
+    expect(await core.progress(learner.id)).toMatchObject({ accuracy: 0 });
+  });
+
+  it("takes accuracy as the share of Ratings that were not Quên rồi", async () => {
+    const { core, learner, rate } = await setup();
+
+    await rate(2, "again");
+    await rate(6, "good");
+    await rate(1, "hard");
+    await rate(1, "easy");
+
+    expect(await core.progress(learner.id)).toMatchObject({ reviewCount: 10, accuracy: 0.8 });
+  });
+
+  it("takes accuracy over the last 30 days, still counting older Ratings", async () => {
+    const { core, clock, learner, rate } = await setup();
+    await rate(10, "again");
+
+    clock.set(daysLater(morning, 31));
+    await rate(10, "good");
+
+    expect(await core.progress(learner.id)).toMatchObject({ reviewCount: 20, accuracy: 1 });
+  });
+
   it("forecasts the Cards due on each of the next 7 days", async () => {
     const { core, clock, learner, learn } = await setup({ due: 0 });
     // On a new Word, Đã nhớ waits about 4.8 days and Quá dễ about 54.
