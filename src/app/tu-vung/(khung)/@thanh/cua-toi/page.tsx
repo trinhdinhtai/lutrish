@@ -1,6 +1,6 @@
 import { MY_LISTS, VOCABULARY, VocabularyBar, VocabularyBreadcrumb } from "../vocabulary-breadcrumb";
 
-/** Từ vựng › Từ vựng của tôi. */
+/** Từ vựng › Sổ tay từ vựng. */
 export default function MyListsBar() {
   return (
     <VocabularyBar>

@@ -85,7 +85,7 @@ export function practicePath(deck: Parameters<typeof deckPath>[0]) {
   return `${deckPath(deck)}/luyen-lai`;
 }
 
-/** The Learner's own Word Lists (Từ vựng của tôi): /tu-vung/cua-toi. */
+/** The Learner's own Word Lists (Sổ tay từ vựng): /tu-vung/cua-toi. */
 export const MY_LISTS_PATH = "/tu-vung/cua-toi";
 
 /** The path segment of "Đã lưu", which every Learner has. */

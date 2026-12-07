@@ -12,7 +12,7 @@ import {
 
 type Props = PageProps<"/tu-vung/cua-toi/[danh-sach]">;
 
-/** Từ vựng › Từ vựng của tôi › the list. */
+/** Từ vựng › Sổ tay từ vựng › the list. */
 export default function WordListBar({ params }: Props) {
   return (
     <VocabularyBar>

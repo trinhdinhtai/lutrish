@@ -34,7 +34,7 @@ _Tránh_: Personal Deck (đã thay bằng **Word List**).
 
 ## Word List (Danh sách từ)
 
-Danh sách riêng của một **Learner**, chứa tham chiếu tới Word: Library Word hoặc Personal Word của chính Learner đó. Một Word có thể nằm ở nhiều Word List. Mỗi Learner luôn có danh sách mặc định **"Đã lưu"** và tạo thêm được tối đa 20 danh sách. Trên giao diện gọi chung là **"Từ vựng của tôi"**.
+Danh sách riêng của một **Learner**, chứa tham chiếu tới Word: Library Word hoặc Personal Word của chính Learner đó. Một Word có thể nằm ở nhiều Word List. Mỗi Learner luôn có danh sách mặc định **"Đã lưu"** và tạo thêm được tối đa 20 danh sách. Trên giao diện gọi chung là **"Sổ tay từ vựng"**.
 
 ## Word (Từ)
 

@@ -4,7 +4,7 @@ import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
 
 const TABS = [
   { key: "courses", label: "Khoá học", href: "/tu-vung" },
-  { key: "mine", label: "Từ vựng của tôi", href: MY_LISTS_PATH },
+  { key: "mine", label: "Sổ tay từ vựng", href: MY_LISTS_PATH },
 ] as const;
 
 /** Moves between the Courses and the Learner's own Word Lists under Từ vựng. */
