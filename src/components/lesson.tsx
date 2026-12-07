@@ -601,7 +601,8 @@ function QuizStep({
                 <span
                   aria-hidden
                   className={cn(
-                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-muted-foreground",
+                    // Mist on the white option; white once hovering turns the option mist.
+                    "grid size-7 shrink-0 place-items-center rounded-lg bg-muted text-xs font-semibold text-muted-foreground group-hover/button:bg-card",
                     showRight && "bg-primary text-primary-foreground",
                     showWrong && "bg-destructive text-white",
                   )}
