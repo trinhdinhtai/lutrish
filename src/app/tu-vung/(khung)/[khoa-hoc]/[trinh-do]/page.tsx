@@ -142,7 +142,7 @@ function TopicCard({
       <span className="flex items-start gap-3">
         <span
           aria-hidden
-          // Teal marks selection, not decoration (DESIGN.md): icons rest neutral,
+          // The amber accent marks selection, not decoration (DESIGN.md): icons rest neutral,
           // so the topic under way, filled, is the one found at a glance.
           className={cn(
             "grid size-10 shrink-0 place-items-center rounded-xl transition-colors duration-200 group-hover:bg-primary group-hover:text-primary-foreground",

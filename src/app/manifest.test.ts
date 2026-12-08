@@ -11,7 +11,7 @@ describe("the web app manifest", () => {
     expect(m.lang).toBe("vi");
     expect(m.start_url).toBe("/");
     expect(m.display).toBe("standalone");
-    expect(m.theme_color).toBe("#0d7480");
+    expect(m.theme_color).toBe("#906309");
   });
 
   it("offers the icon sizes Android needs, including a maskable one", () => {
@@ -33,8 +33,8 @@ describe("the status bar colour", () => {
   const css = readFileSync(join("src", "app", "globals.css"), "utf8");
   const darkGround = css.match(/^\.dark\s*\{[^}]*--background:\s*([^;]+);/m)?.[1];
 
-  it("stays the brand teal in the light theme, as in the manifest", () => {
-    expect(THEME_COLORS.light).toBe("#0d7480");
+  it("stays the brand amber in the light theme, as in the manifest", () => {
+    expect(THEME_COLORS.light).toBe("#906309");
     expect(manifest().theme_color).toBe(THEME_COLORS.light);
   });
 
@@ -45,7 +45,7 @@ describe("the status bar colour", () => {
 
   it("is declared for both colour schemes", () => {
     expect(themeColor).toEqual([
-      { media: "(prefers-color-scheme: light)", color: "#0d7480" },
+      { media: "(prefers-color-scheme: light)", color: "#906309" },
       { media: "(prefers-color-scheme: dark)", color: darkGround },
     ]);
   });

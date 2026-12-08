@@ -2,9 +2,9 @@
 name: Lutrish
 description: Học từ vựng tiếng Anh bằng lặp lại ngắt quãng, cho người Việt
 colors:
-  teal: "#0d7480"
-  teal-deep: "#0a5c66"
-  teal-tint: "#e4f1f2"
+  amber: "#906309"
+  amber-deep: "#6b4807"
+  amber-tint: "#f7eedb"
   frost: "#f7f9fa"
   paper: "#ffffff"
   slate-ink: "#1f3038"
@@ -19,10 +19,10 @@ colors:
   night-mist: "#223239"
   night-hairline: "#2a3a41"
   night-stroke: "#34464e"
-  night-teal: "#3fb6c2"
-  night-teal-ink: "#0b1a1f"
-  night-teal-wash: "#123b41"
-  night-teal-deep: "#8bdbe3"
+  night-amber: "#f2b12e"
+  night-amber-ink: "#2b1a03"
+  night-amber-wash: "#3a2a0b"
+  night-amber-deep: "#f7d48a"
   night-destructive: "#f87171"
 typography:
   display:
@@ -71,7 +71,7 @@ spacing:
   page-x-md: "40px"
 components:
   button-primary:
-    backgroundColor: "{colors.teal}"
+    backgroundColor: "{colors.amber}"
     textColor: "{colors.paper}"
     rounded: "{rounded.lg}"
     padding: "0 10px"
@@ -105,15 +105,15 @@ components:
     padding: "4px 10px"
     height: "32px"
   badge:
-    backgroundColor: "{colors.teal}"
+    backgroundColor: "{colors.amber}"
     textColor: "{colors.paper}"
     rounded: "{rounded.pill}"
     padding: "2px 8px"
     height: "20px"
     typography: "{typography.label}"
   nav-item-active:
-    backgroundColor: "{colors.teal-tint}"
-    textColor: "{colors.teal-deep}"
+    backgroundColor: "{colors.amber-tint}"
+    textColor: "{colors.amber-deep}"
 ---
 
 # Design System: Lutrish
@@ -122,13 +122,13 @@ components:
 
 **Creative North Star: "The Quiet Desk"**
 
-Lutrish is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one teal does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
+Lutrish is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
 
 The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.
 
 **Key Characteristics:**
 - Cool frost ground, white paper surfaces, slate ink.
-- One teal accent for action, selection and focus.
+- One amber accent for action, selection and focus.
 - Flat: hairline rings and tonal steps instead of shadows.
 - Compact controls (32px), gently rounded (10px).
 - Be Vietnam Pro at 400/500/600 for the interface; the English Word being learned alone in Bricolage Grotesque.
@@ -136,12 +136,12 @@ The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than 
 
 ## Colors
 
-A cool, low-chroma slate palette with a single teal voice.
+A cool, low-chroma slate palette with a single amber voice.
 
 ### Primary
-- **Desk Teal** (teal): primary buttons, links, focus ring, the sidebar's primary action and the logo tile. The one color that means "do this".
-- **Deep Teal** (teal-deep): text on the teal tint, for the active sidebar item.
-- **Teal Wash** (teal-tint): background of the current page in the sidebar.
+- **Desk Amber** (amber): primary buttons, links, focus ring, the sidebar's primary action. The one color that means "do this".
+- **Deep Amber** (amber-deep): text on the amber tint, for the active sidebar item.
+- **Amber Wash** (amber-tint): background of the current page in the sidebar.
 
 ### Neutral
 - **Frost** (frost): page background.
@@ -162,14 +162,14 @@ The same Quiet Desk with the lamp low. The `.dark` tokens in `globals.css` map r
 - **Night Muted** (night-muted): secondary text, descriptions, placeholders.
 - **Night Mist** (night-mist): secondary, muted and accent fills; hover backgrounds.
 - **Night Hairline** (night-hairline) and **Night Stroke** (night-stroke): borders and dividers; input strokes one step brighter.
-- **Night Teal** (night-teal): Desk Teal brought up so it reads on the dark ground, with **Night Teal Ink** (night-teal-ink) as text on it. Still the only color for action, selection and focus.
-- **Night Teal Wash** (night-teal-wash) and **Night Teal Deep** (night-teal-deep): the current page in the sidebar.
+- **Night Amber** (night-amber): Desk Amber brought up so it reads on the dark ground, with **Night Amber Ink** (night-amber-ink) as text on it. Still the only color for action, selection and focus.
+- **Night Amber Wash** (night-amber-wash) and **Night Amber Deep** (night-amber-deep): the current page in the sidebar.
 - **Night Destructive** (night-destructive): a lighter red that reads on the dark ground.
 
 The logo tile, the otter and the confetti of a finished lesson keep their light-theme colors.
 
 ### Named Rules
-**The One Teal Rule.** Teal marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.
+**The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.
 
 **The Paired Token Rule.** Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.
 
@@ -206,7 +206,7 @@ The Learner area (`/` when signed in, `/hoc`, `/tu-vung`) is an inset frame on w
 Flat. No component uses a shadow. Cards separate from the frost ground by being white with a 1px ring at 10% ink; the page on wide screens is a frost panel set 8px into the white sidebar frame, with a 14px radius and the same ring; card footers step down to a 50% mist tint.
 
 ### Named Rules
-**The No-Shadow Rule.** Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the teal, never a drop shadow.
+**The No-Shadow Rule.** Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the amber, never a drop shadow.
 
 ## Shapes
 
@@ -214,19 +214,19 @@ Gently rounded throughout, from one base radius of 10px (`--radius: 0.625rem`): 
 
 ## Components
 
-Compact and restrained: controls are small, quiet and consistent; the teal carries the weight.
+Compact and restrained: controls are small, quiet and consistent; the amber carries the weight.
 
 ### Buttons
 - **Shape:** gently rounded (10px), 32px tall by default; 24/28/36px for xs/sm/lg.
-- **Primary:** teal fill, white text, 500 weight, 10px horizontal padding. Hover fades to 80% teal.
-- **Hover / Focus:** focus shows a teal border plus a 3px teal ring at 50%; pressing nudges the button down 1px.
+- **Primary:** amber fill, white text, 500 weight, 10px horizontal padding. Hover fades to 80% amber.
+- **Hover / Focus:** focus shows an amber border plus a 3px amber ring at 50%; pressing nudges the button down 1px.
 - **Outline:** frost fill, hairline border, mist on hover.
 - **Secondary / Ghost:** mist fill, or transparent turning mist on hover. Ghost is used for nav and header actions.
 - **Destructive:** destructive text on a 10% destructive tint.
 - **Disabled:** 50% opacity, no pointer events.
 
 ### Chips (Badges)
-- **Style:** pill, 20px tall, 12px label type. Default is teal with white text; secondary is mist; outline is a hairline border.
+- **Style:** pill, 20px tall, 12px label type. Default is amber with white text; secondary is mist; outline is a hairline border.
 
 ### Cards / Containers
 - **Corner Style:** 14px.
@@ -237,12 +237,12 @@ Compact and restrained: controls are small, quiet and consistent; the teal carri
 
 ### Inputs / Fields
 - **Style:** 32px tall, 10px radius, hairline stroke, transparent fill.
-- **Focus:** teal border plus 3px teal ring at 50%.
+- **Focus:** amber border plus 3px amber ring at 50%.
 - **Error / Disabled:** destructive border and ring at 20%; disabled is a 50% hairline fill at 50% opacity.
 - Selects, textareas and toggles follow the same stroke and focus language. Never native form controls.
 
 ### Navigation
-- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, nav in the middle, the account menu at the foot behind a hairline. The current page is a teal-wash item with deep-teal text. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
+- **Sidebar (md+):** inset: the sidebar sits flat on the white frame and the page is a frost panel set into it (14px radius, 10% ink ring). Brand at top, nav in the middle, the account menu at the foot behind a hairline. The current page is an amber-wash item with deep-amber text. A button at the top left of the panel (also Ctrl B) closes it entirely, with no icon rail, and opens it again; a cookie remembers the choice.
 - **Tab bar (phones):** fixed to the bottom, clear of the safe-area inset.
 
 ### Brand Mark
@@ -251,7 +251,7 @@ The otter logo on a rounded teal tile, 32px, beside the word "Lutrish" in 600 we
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep one teal action as the visual focus of each screen.
+- **Do** keep one amber action as the visual focus of each screen.
 - **Do** separate surfaces with white-on-frost and a 1px ring or hairline.
 - **Do** use the shadcn components in `src/components/ui`, added through the shadcn CLI.
 - **Do** write every visible word, aria-label and URL path in Vietnamese.
@@ -260,7 +260,7 @@ The otter logo on a rounded teal tile, 32px, beside the word "Lutrish" in 600 we
 
 ### Don't:
 - **Don't** add drop shadows.
-- **Don't** use teal for decoration, headings or large background fills.
+- **Don't** use amber for decoration, headings or large background fills.
 - **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned.
 - **Don't** use native `<select>` or other unstyled form controls.
 - **Don't** design against the chart tokens; they are unbranded defaults.
