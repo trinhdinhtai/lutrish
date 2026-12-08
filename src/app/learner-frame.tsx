@@ -49,6 +49,11 @@ export function LearnerFrame({
                   <DueBadge />
                 </Suspense>
               }
+              requestBadge={
+                <Suspense>
+                  <RequestBadge />
+                </Suspense>
+              }
             />
           </SidebarGroup>
         </SidebarContent>
@@ -99,13 +104,31 @@ async function DueBadge() {
   );
 }
 
-/** Who is signed in, as the menu of their account. */
+/** How many Friend Requests wait for an answer, or nothing when none do. */
+async function RequestBadge() {
+  const { learner } = await requireLearner();
+  const count = await core.incomingFriendRequestCount(learner.id);
+  if (count === 0) return null;
+  return (
+    <SidebarMenuBadge className="rounded-full bg-primary px-1.5 text-primary-foreground peer-hover/menu-button:text-primary-foreground peer-data-active/menu-button:text-primary-foreground">
+      {count}
+      <span className="sr-only"> lời mời kết bạn đang chờ</span>
+    </SidebarMenuBadge>
+  );
+}
+
+/**
+ * Who is signed in, as the menu of their account. On phones, which have no
+ * sidebar, it also leads to Bạn bè, with how many Friend Requests wait.
+ */
 async function Account({ compact = false }: { compact?: boolean }) {
   const { user, learner } = await requireLearner();
+  const requestCount = compact ? await core.incomingFriendRequestCount(learner.id) : 0;
   return (
     <UserMenu
       user={{ name: user.name, email: user.email, image: user.image }}
       profileHref={profilePath(learner.id)}
+      friends={compact ? { requestCount } : undefined}
       compact={compact}
     />
   );

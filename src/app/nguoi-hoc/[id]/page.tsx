@@ -4,6 +4,7 @@ import { Suspense, type ReactNode } from "react";
 import { BookOpen, CalendarDays, Flame } from "lucide-react";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
+import { RelationshipButton } from "@/components/relationship-button";
 import { Badge } from "@/components/ui/badge";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
@@ -58,6 +59,13 @@ async function ProfileView({ params }: { params: Props["params"] }) {
           </p>
         </div>
       </div>
+      {profile.relationship && (
+        <RelationshipButton
+          learnerId={profile.learnerId}
+          name={profile.name}
+          status={profile.relationship}
+        />
+      )}
       <dl className="grid grid-cols-2 gap-3">
         <Stat icon={<Flame aria-hidden className="size-4 text-primary" />} label="Chuỗi ngày học">
           {profile.streak}
