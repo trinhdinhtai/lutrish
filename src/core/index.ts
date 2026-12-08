@@ -4,6 +4,7 @@ import * as schema from "@/db/schema";
 import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
+import { friendships } from "./friendship";
 import { learnSessions } from "./learn-session";
 import { operators } from "./operator";
 import { profiles } from "./profile";
@@ -43,6 +44,7 @@ export function createCore(deps: CoreDeps) {
     ...courses({ db, clock }),
     ...curatedDecks({ db, clock }),
     ...dailyReviews({ db, clock }),
+    ...friendships({ db, clock }),
     ...learnSessions({ db, clock }),
     ...profiles({ db, clock }),
     ...progresses({ db, clock }),
@@ -230,3 +232,15 @@ export type {
   DefinitionWriter,
 } from "./word-definition";
 export { sameWordKey } from "./curated-deck-file";
+export {
+  FRIENDS_PER_PAGE,
+  FriendRequestNotFoundError,
+  LearnerNotFoundError,
+  SelfFriendRequestError,
+} from "./friendship";
+export type {
+  Friend,
+  FriendPage,
+  IncomingFriendRequest,
+  RelationshipStatus,
+} from "./friendship";

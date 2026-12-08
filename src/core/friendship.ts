@@ -1,0 +1,272 @@
+import { and, count, desc, eq, inArray, or, sql } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { CoreDeps, Db } from ".";
+import { isUniqueViolation } from "./db-errors";
+import { learnerDisplayName } from "./learner-name";
+import { UUID } from "./word-list";
+
+/**
+ * How the Learner looking sees another Learner: `none` (chưa là bạn),
+ * `sent` (đã gửi lời mời), `received` (đang chờ mình chấp nhận) or
+ * `friends` (đã là bạn).
+ */
+export type RelationshipStatus = "none" | "sent" | "received" | "friends";
+
+/** How many friends a page of the friend list holds. */
+export const FRIENDS_PER_PAGE = 20;
+
+/** Another Learner as a list shows them: never their email. */
+type LearnerSummary = {
+  learnerId: string;
+  /** As learnerDisplayName gives it. */
+  name: string;
+  image: string | null;
+};
+
+export type Friend = LearnerSummary & {
+  /** When the Friendship began. */
+  since: Date;
+};
+
+export type FriendPage = {
+  friends: Friend[];
+  /** How many friends the Learner has in all. */
+  total: number;
+  page: number;
+  pageCount: number;
+};
+
+export type IncomingFriendRequest = LearnerSummary & { sentAt: Date };
+
+export class SelfFriendRequestError extends Error {
+  constructor() {
+    super("A Learner cannot send a Friend Request to themselves");
+    this.name = "SelfFriendRequestError";
+  }
+}
+
+export class LearnerNotFoundError extends Error {
+  constructor() {
+    super("There is no such Learner");
+    this.name = "LearnerNotFoundError";
+  }
+}
+
+export class FriendRequestNotFoundError extends Error {
+  constructor() {
+    super("There is no such Friend Request waiting for this Learner");
+    this.name = "FriendRequestNotFoundError";
+  }
+}
+
+export function friendships({ db, clock }: CoreDeps) {
+  /**
+   * Accepts the Friend Request `senderId` sent `learnerId`: the two
+   * become friends.
+   */
+  async function acceptFriendRequest(learnerId: string, senderId: string): Promise<void> {
+    if (!UUID.test(senderId)) throw new FriendRequestNotFoundError();
+    await db.transaction(async (tx) => {
+      const deleted = await tx
+        .delete(schema.friendRequest)
+        .where(
+          and(
+            eq(schema.friendRequest.senderId, senderId),
+            eq(schema.friendRequest.recipientId, learnerId),
+          ),
+        )
+        .returning({ senderId: schema.friendRequest.senderId });
+      if (deleted.length === 0) throw new FriendRequestNotFoundError();
+      await tx
+        .insert(schema.friendship)
+        .values({ ...pair(learnerId, senderId), createdAt: clock.now() })
+        .onConflictDoNothing();
+    });
+  }
+
+  return {
+    acceptFriendRequest,
+
+    /**
+     * Sends a Friend Request from `learnerId` to `otherId`, and gives the
+     * Relationship Status it leaves. Sending again, or to a friend, changes
+     * nothing; when `otherId` has already invited `learnerId`, it accepts
+     * that Friend Request instead.
+     */
+    async sendFriendRequest(learnerId: string, otherId: string): Promise<RelationshipStatus> {
+      if (!UUID.test(otherId)) throw new LearnerNotFoundError();
+      if (learnerId.toLowerCase() === otherId.toLowerCase()) {
+        throw new SelfFriendRequestError();
+      }
+      const [other] = await db
+        .select({ id: schema.learner.id })
+        .from(schema.learner)
+        .where(eq(schema.learner.id, otherId));
+      if (!other) throw new LearnerNotFoundError();
+
+      const status = await statusOf(db, learnerId, other.id);
+      if (status === "received") {
+        await acceptFriendRequest(learnerId, other.id);
+        return "friends";
+      }
+      if (status !== "none") return status;
+      try {
+        await db
+          .insert(schema.friendRequest)
+          .values({ senderId: learnerId, recipientId: other.id, createdAt: clock.now() });
+      } catch (error) {
+        if (!isUniqueViolation(error)) throw error;
+        // The other invited this Learner at the same moment: inviting back
+        // counts as accepting, as it does when the two do not cross.
+        if ((await statusOf(db, learnerId, other.id)) === "received") {
+          await acceptFriendRequest(learnerId, other.id);
+          return "friends";
+        }
+      }
+      return statusOf(db, learnerId, other.id);
+    },
+
+    /** The Relationship Status between `viewerId` and `otherId`, as `viewerId` sees it. */
+    async relationshipStatus(viewerId: string, otherId: string): Promise<RelationshipStatus> {
+      return statusOf(db, viewerId, otherId);
+    },
+
+    /**
+     * The Relationship Status of each of `otherIds`, as `viewerId` sees
+     * them, keyed by the ids given; for lists, in two queries in all.
+     */
+    relationshipStatuses(viewerId: string, otherIds: string[]) {
+      return statusesOf(db, viewerId, otherIds);
+    },
+
+    /**
+     * A page of `learnerId`'s friends, newest Friendship first. A page
+     * past either end gives the nearest page there is.
+     */
+    async friends(learnerId: string, { page = 1 }: { page?: number } = {}): Promise<FriendPage> {
+      const mine = or(
+        eq(schema.friendship.learnerAId, learnerId),
+        eq(schema.friendship.learnerBId, learnerId),
+      );
+      const [{ total }] = await db
+        .select({ total: count() })
+        .from(schema.friendship)
+        .where(mine);
+      const pageCount = Math.max(1, Math.ceil(total / FRIENDS_PER_PAGE));
+      const current = Math.min(Math.max(1, Math.trunc(page) || 1), pageCount);
+
+      const friendId = sql`case when ${schema.friendship.learnerAId} = ${learnerId}
+        then ${schema.friendship.learnerBId} else ${schema.friendship.learnerAId} end`;
+      const rows = await db
+        .select({
+          learnerId: schema.learner.id,
+          name: schema.user.name,
+          image: schema.user.image,
+          since: schema.friendship.createdAt,
+        })
+        .from(schema.friendship)
+        .innerJoin(schema.learner, eq(schema.learner.id, friendId))
+        .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
+        .where(mine)
+        .orderBy(desc(schema.friendship.createdAt), schema.learner.id)
+        .limit(FRIENDS_PER_PAGE)
+        .offset((current - 1) * FRIENDS_PER_PAGE);
+
+      return {
+        friends: rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) })),
+        total,
+        page: current,
+        pageCount,
+      };
+    },
+
+    /** The Friend Requests waiting for `learnerId` to answer, newest first. */
+    async incomingFriendRequests(learnerId: string): Promise<IncomingFriendRequest[]> {
+      const rows = await db
+        .select({
+          learnerId: schema.learner.id,
+          name: schema.user.name,
+          image: schema.user.image,
+          sentAt: schema.friendRequest.createdAt,
+        })
+        .from(schema.friendRequest)
+        .innerJoin(schema.learner, eq(schema.learner.id, schema.friendRequest.senderId))
+        .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
+        .where(eq(schema.friendRequest.recipientId, learnerId))
+        .orderBy(desc(schema.friendRequest.createdAt), schema.learner.id);
+      return rows.map((row) => ({ ...row, name: learnerDisplayName(row.name) }));
+    },
+
+    /** How many Friend Requests wait for `learnerId` to answer. */
+    async incomingFriendRequestCount(learnerId: string): Promise<number> {
+      const [row] = await db
+        .select({ n: count() })
+        .from(schema.friendRequest)
+        .where(eq(schema.friendRequest.recipientId, learnerId));
+      return row.n;
+    },
+  };
+}
+
+/** The two Learners as a Friendship row stores them, the smaller id first. */
+function pair(one: string, other: string) {
+  [one, other] = [one.toLowerCase(), other.toLowerCase()];
+  const [learnerAId, learnerBId] = one < other ? [one, other] : [other, one];
+  return { learnerAId, learnerBId };
+}
+
+async function statusOf(db: Db, viewerId: string, otherId: string): Promise<RelationshipStatus> {
+  return (await statusesOf(db, viewerId, [otherId])).get(otherId)!;
+}
+
+/** The Relationship Status of each of `otherIds`, as `viewerId` sees it. */
+async function statusesOf(
+  db: Db,
+  viewerId: string,
+  otherIds: string[],
+): Promise<Map<string, RelationshipStatus>> {
+  const ids = otherIds.filter((id) => UUID.test(id));
+  const statuses = new Map<string, RelationshipStatus>(otherIds.map((id) => [id, "none"]));
+  if (ids.length === 0) return statuses;
+  // Ids as given, by the lower-case form Postgres hands back.
+  const given = new Map(otherIds.map((id) => [id.toLowerCase(), id]));
+  const set = (id: string, status: RelationshipStatus) => {
+    const key = given.get(id.toLowerCase());
+    if (key !== undefined) statuses.set(key, status);
+  };
+
+  const requests = await db
+    .select({
+      senderId: schema.friendRequest.senderId,
+      recipientId: schema.friendRequest.recipientId,
+    })
+    .from(schema.friendRequest)
+    .where(
+      or(
+        and(
+          eq(schema.friendRequest.senderId, viewerId),
+          inArray(schema.friendRequest.recipientId, ids),
+        ),
+        and(
+          eq(schema.friendRequest.recipientId, viewerId),
+          inArray(schema.friendRequest.senderId, ids),
+        ),
+      ),
+    );
+  for (const r of requests) {
+    if (r.senderId === viewerId) set(r.recipientId, "sent");
+    else set(r.senderId, "received");
+  }
+
+  const friendships = await db
+    .select({ a: schema.friendship.learnerAId, b: schema.friendship.learnerBId })
+    .from(schema.friendship)
+    .where(
+      or(
+        and(eq(schema.friendship.learnerAId, viewerId), inArray(schema.friendship.learnerBId, ids)),
+        and(eq(schema.friendship.learnerBId, viewerId), inArray(schema.friendship.learnerAId, ids)),
+      ),
+    );
+  for (const f of friendships) set(f.a === viewerId ? f.b : f.a, "friends");
+  return statuses;
+}

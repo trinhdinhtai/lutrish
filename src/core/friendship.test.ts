@@ -1,0 +1,267 @@
+import { randomUUID } from "node:crypto";
+import { describe, expect, it } from "vitest";
+import {
+  FriendRequestNotFoundError,
+  LearnerNotFoundError,
+  SelfFriendRequestError,
+} from "./friendship";
+import { createTestCore } from "./testing";
+
+async function setUp() {
+  const test = await createTestCore({ now: new Date("2026-12-01T08:00:00Z") });
+  const learner = async (email: string, name = "") =>
+    (await test.core.ensureLearner(await test.signUp(email, name))).id;
+  return { ...test, learner };
+}
+
+describe("Friend Request", () => {
+  it("shows as sent to the sender and as received to the recipient", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("none");
+    await core.sendFriendRequest(lan, minh);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+    expect(await core.relationshipStatus(minh, lan)).toBe("received");
+  });
+
+  it("makes both Learners friends once accepted", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await core.acceptFriendRequest(minh, lan);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("friends");
+    expect(await core.relationshipStatus(minh, lan)).toBe("friends");
+  });
+
+  it("cannot be sent to oneself", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+
+    await expect(core.sendFriendRequest(lan, lan)).rejects.toThrow(
+      SelfFriendRequestError,
+    );
+  });
+
+  it("cannot be sent to a Learner who does not exist", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+
+    await expect(core.sendFriendRequest(lan, randomUUID())).rejects.toThrow(
+      LearnerNotFoundError,
+    );
+    await expect(core.sendFriendRequest(lan, "khong-phai-id")).rejects.toThrow(
+      LearnerNotFoundError,
+    );
+  });
+
+  it("is sent only once, however often the sender asks", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+
+    await core.sendFriendRequest(lan, minh);
+    await core.sendFriendRequest(lan, minh);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+    expect(await core.incomingFriendRequestCount(minh)).toBe(1);
+  });
+
+  it("changes nothing when sent to a friend", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.acceptFriendRequest(minh, lan);
+
+    await core.sendFriendRequest(minh, lan);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("friends");
+    expect(await core.incomingFriendRequestCount(lan)).toBe(0);
+  });
+
+  it("counts as accepting when the recipient invites the sender back", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await core.sendFriendRequest(minh, lan);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("friends");
+    expect(await core.incomingFriendRequestCount(minh)).toBe(0);
+  });
+
+  it("cannot be accepted when there is none", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    // Only the recipient can accept.
+    await expect(core.acceptFriendRequest(lan, minh)).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+  });
+});
+
+describe("Friend Requests waiting", () => {
+  it("lists the requests sent to a Learner, newest first, with who sent them", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "  Minh  ");
+    const blank = await learner("an@example.com");
+    const other = await learner("hoa@example.com", "Hoa");
+    await core.sendFriendRequest(minh, lan);
+    clock.set(new Date("2026-12-02T08:00:00Z"));
+    await core.sendFriendRequest(blank, lan);
+    await core.sendFriendRequest(lan, other);
+
+    expect(await core.incomingFriendRequests(lan)).toEqual([
+      {
+        learnerId: blank,
+        name: "Người học Lutrish",
+        image: null,
+        sentAt: new Date("2026-12-02T08:00:00Z"),
+      },
+      {
+        learnerId: minh,
+        name: "Minh",
+        image: null,
+        sentAt: new Date("2026-12-01T08:00:00Z"),
+      },
+    ]);
+    expect(await core.incomingFriendRequestCount(lan)).toBe(2);
+    expect(await core.incomingFriendRequests(other)).toHaveLength(1);
+  });
+
+  it("drops a request once it is accepted", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(minh, lan);
+
+    await core.acceptFriendRequest(lan, minh);
+
+    expect(await core.incomingFriendRequests(lan)).toEqual([]);
+    expect(await core.incomingFriendRequestCount(lan)).toBe(0);
+  });
+});
+
+describe("Friend list", () => {
+  it("is empty for a Learner with no friends", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+
+    expect(await core.friends(lan)).toEqual({
+      friends: [],
+      total: 0,
+      page: 1,
+      pageCount: 1,
+    });
+  });
+
+  it("lists a Learner's friends, newest Friendship first, on either side", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    const hoa = await learner("hoa@example.com", "Hoa");
+    await core.sendFriendRequest(lan, minh);
+    await core.sendFriendRequest(hoa, lan);
+    await core.acceptFriendRequest(lan, hoa);
+    clock.set(new Date("2026-12-03T08:00:00Z"));
+    await core.acceptFriendRequest(minh, lan);
+
+    expect(await core.friends(lan)).toEqual({
+      friends: [
+        {
+          learnerId: minh,
+          name: "Minh",
+          image: null,
+          since: new Date("2026-12-03T08:00:00Z"),
+        },
+        {
+          learnerId: hoa,
+          name: "Hoa",
+          image: null,
+          since: new Date("2026-12-01T08:00:00Z"),
+        },
+      ],
+      total: 2,
+      page: 1,
+      pageCount: 1,
+    });
+    expect((await core.friends(minh)).friends.map((f) => f.learnerId)).toEqual([lan]);
+  });
+
+  it("comes 20 friends a page", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const ids: string[] = [];
+    for (let i = 0; i < 23; i++) {
+      const friend = await learner(`f${i}@example.com`, `Bạn ${i}`);
+      ids.push(friend);
+      clock.set(new Date(Date.UTC(2026, 11, 1, 8, i)));
+      await core.sendFriendRequest(friend, lan);
+      await core.acceptFriendRequest(lan, friend);
+    }
+    const newestFirst = ids.toReversed();
+
+    const first = await core.friends(lan);
+    expect(first.friends.map((f) => f.learnerId)).toEqual(newestFirst.slice(0, 20));
+    expect(first).toMatchObject({ total: 23, page: 1, pageCount: 2 });
+
+    const second = await core.friends(lan, { page: 2 });
+    expect(second.friends.map((f) => f.learnerId)).toEqual(newestFirst.slice(20));
+    expect(second).toMatchObject({ total: 23, page: 2, pageCount: 2 });
+  });
+
+  it("gives the last page for a page past the end", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(minh, lan);
+    await core.acceptFriendRequest(lan, minh);
+
+    expect(await core.friends(lan, { page: 9 })).toMatchObject({ page: 1, total: 1 });
+    expect(await core.friends(lan, { page: 0 })).toMatchObject({ page: 1, total: 1 });
+  });
+});
+
+describe("Relationship Status of many Learners", () => {
+  it("gives each Learner's status as one Learner sees it", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const friend = await learner("ban@example.com", "Bạn");
+    const invited = await learner("moi@example.com", "Mời");
+    const inviting = await learner("cho@example.com", "Chờ");
+    const stranger = await learner("la@example.com", "Lạ");
+    await core.sendFriendRequest(lan, friend);
+    await core.acceptFriendRequest(friend, lan);
+    await core.sendFriendRequest(lan, invited);
+    await core.sendFriendRequest(inviting, lan);
+    // Requests between others say nothing about Lan.
+    await core.sendFriendRequest(stranger, invited);
+
+    const statuses = await core.relationshipStatuses(lan, [
+      friend,
+      invited,
+      inviting,
+      stranger,
+    ]);
+
+    expect(Object.fromEntries(statuses)).toEqual({
+      [friend]: "friends",
+      [invited]: "sent",
+      [inviting]: "received",
+      [stranger]: "none",
+    });
+    expect((await core.relationshipStatuses(lan, [])).size).toBe(0);
+  });
+});
