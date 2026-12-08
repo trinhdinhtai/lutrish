@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import {
   acceptFriendRequestAction,
   sendFriendRequestAction,
-} from "@/app/ban-be/actions";
+} from "@/app/(khung)/ban-be/actions";
 
 /**
  * What the Learner looking can do about another Learner, by their

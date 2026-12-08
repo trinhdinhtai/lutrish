@@ -18,7 +18,7 @@ import { profilePath } from "./nguoi-hoc/profile-path";
 import { LearnerSidebarProvider, SidebarToggle } from "./learner-sidebar";
 
 /**
- * The frame of the Learner's pages, under /hoc and /tu-vung: a sidebar on
+ * The frame of the Learner's pages, from src/app/(khung)/layout.tsx: a sidebar on
  * wide screens and a tab bar on phones. Study sessions (Ôn tập, a Passage
  * being translated) stay outside it, full screen.
  */

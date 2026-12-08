@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
       { source: "/hoc", destination: "/", permanent: true },
       { source: "/admin", destination: "/quan-ly", permanent: true },
       // Từ vựng moved out of /hoc. Old Deck pages, named by the Deck's slug,
-      // are sent on by src/app/hoc/(khung)/tu-vung/[khoa-hoc]/[bo-tu].
+      // are sent on by src/app/(khung)/hoc/tu-vung/[khoa-hoc]/[bo-tu].
       { source: "/hoc/tu-vung", destination: "/tu-vung", permanent: true },
       // A Course filtered to one level is now that level's page.
       {
