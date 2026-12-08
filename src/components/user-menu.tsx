@@ -3,8 +3,9 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { ChevronsUpDown, LogOut, Settings, UserRound } from "lucide-react";
+import { ChevronsUpDown, LogOut, Settings, UserRound, Users } from "lucide-react";
 import { LearnerAvatar } from "@/components/learner-avatar";
+import { Badge } from "@/components/ui/badge";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -35,16 +36,20 @@ function UserAvatar({ user, className }: { user: MenuUser; className?: string })
 /**
  * The signed-in account and what belongs to it, Hồ sơ của tôi, Cài đặt and
  * Đăng xuất, in one menu: in the sidebar a row with the avatar, name and
- * email; on phones the avatar alone, at the top right.
+ * email; on phones the avatar alone, at the top right. With `friends` it
+ * also leads to Bạn bè, for phones, which have no sidebar.
  */
 export function UserMenu({
   user,
   profileHref,
+  friends,
   compact = false,
 }: {
   user: MenuUser;
   /** Where the Learner's own Profile is. */
   profileHref: string;
+  /** How many Friend Requests wait for an answer, shown beside Bạn bè. */
+  friends?: { requestCount: number };
   compact?: boolean;
 }) {
   const router = useRouter();
@@ -101,6 +106,18 @@ export function UserMenu({
           <UserRound aria-hidden />
           Hồ sơ của tôi
         </DropdownMenuItem>
+        {friends && (
+          <DropdownMenuItem render={<Link href="/ban-be" />} className="gap-2 px-2 py-1.5">
+            <Users aria-hidden />
+            Bạn bè
+            {friends.requestCount > 0 && (
+              <Badge className="ml-auto px-1.5 tabular-nums">
+                {friends.requestCount}
+                <span className="sr-only"> lời mời kết bạn đang chờ</span>
+              </Badge>
+            )}
+          </DropdownMenuItem>
+        )}
         <DropdownMenuItem render={<Link href="/hoc/cai-dat" />} className="gap-2 px-2 py-1.5">
           <Settings aria-hidden />
           Cài đặt
