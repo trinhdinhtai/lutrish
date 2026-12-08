@@ -62,7 +62,7 @@ describe("the colour palette", () => {
     });
   }
 
-  it("brings the teal up on the dark ground", () => {
+  it("brings the amber up on the dark ground", () => {
     expect(themes.dark.primary).not.toBe(themes.light.primary);
     expect(contrast(themes.dark.primary, themes.dark.background)).toBeGreaterThanOrEqual(4.5);
   });

@@ -2,10 +2,10 @@ import type { MetadataRoute, Viewport } from "next";
 
 /**
  * The phone's status bar when Lutrish runs as an app: in the light theme the
- * teal of the logo's ground and of --primary; in the dark theme the dark
- * ground (.dark --background in globals.css), so no teal band sits over it.
+ * brand amber of --primary; in the dark theme the dark ground (.dark
+ * --background in globals.css), so no bright band sits over it.
  */
-export const THEME_COLORS = { light: "#0d7480", dark: "#0f1a1f" } as const;
+export const THEME_COLORS = { light: "#906309", dark: "#0f1a1f" } as const;
 
 /**
  * The status bar colour for the device's own scheme. When a Learner picks a

@@ -49,14 +49,15 @@
 }
 
 :root {
-  /* Palette cool-white-slate (taste skill deal): frost ground, slate ink, teal accent. */
+  /* Frost ground, slate ink, and the mascot's amber, deepened so white text
+     reads on it, as the one accent. */
   --background: #f7f9fa;
   --foreground: #1f3038;
   --card: #ffffff;
   --card-foreground: #1f3038;
   --popover: #ffffff;
   --popover-foreground: #1f3038;
-  --primary: #0d7480;
+  --primary: #906309;
   --primary-foreground: #ffffff;
   --secondary: #ecf0f2;
   --secondary-foreground: #1f3038;
@@ -67,36 +68,36 @@
   --destructive: #c81e1e;
   --border: #dde3e6;
   --input: #dde3e6;
-  --ring: #0d7480;
+  --ring: #906309;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
   --chart-4: oklch(0.371 0 0);
   --chart-5: oklch(0.269 0 0);
   --radius: 0.625rem;
-  /* The sidebar is a white rail on the frost ground; the current page is a teal tint. */
+  /* The sidebar is a white rail on the frost ground; the current page is an amber tint. */
   --sidebar: #ffffff;
   --sidebar-foreground: #1f3038;
-  --sidebar-primary: #0d7480;
+  --sidebar-primary: #906309;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #e4f1f2;
-  --sidebar-accent-foreground: #0a5c66;
+  --sidebar-accent: #f7eedb;
+  --sidebar-accent-foreground: #6b4807;
   --sidebar-border: #dde3e6;
-  --sidebar-ring: #0d7480;
+  --sidebar-ring: #906309;
 }
 
 .dark {
   /* The Quiet Desk: a desk at night. Deep slate ground in the family of the
-     light theme's slate ink; paper surfaces one step lighter; a brighter teal
-     still the only colour for action, selection and focus. No shadows. */
+     light theme's slate ink; paper surfaces one step lighter; the mascot's own
+     bright amber still the only colour for action, selection and focus. No shadows. */
   --background: #0f1a1f;
   --foreground: #e3eaed;
   --card: #17242a;
   --card-foreground: #e3eaed;
   --popover: #17242a;
   --popover-foreground: #e3eaed;
-  --primary: #3fb6c2;
-  --primary-foreground: #0b1a1f;
+  --primary: #f2b12e;
+  --primary-foreground: #2b1a03;
   --secondary: #223239;
   --secondary-foreground: #e3eaed;
   --muted: #223239;
@@ -106,21 +107,21 @@
   --destructive: #f87171;
   --border: #2a3a41;
   --input: #34464e;
-  --ring: #3fb6c2;
+  --ring: #f2b12e;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
   --chart-4: oklch(0.371 0 0);
   --chart-5: oklch(0.269 0 0);
-  /* The rail is the paper surface; the current page is a deep teal wash. */
+  /* The rail is the paper surface; the current page is a deep amber wash. */
   --sidebar: #17242a;
   --sidebar-foreground: #e3eaed;
-  --sidebar-primary: #3fb6c2;
-  --sidebar-primary-foreground: #0b1a1f;
-  --sidebar-accent: #123b41;
-  --sidebar-accent-foreground: #8bdbe3;
+  --sidebar-primary: #f2b12e;
+  --sidebar-primary-foreground: #2b1a03;
+  --sidebar-accent: #3a2a0b;
+  --sidebar-accent-foreground: #f7d48a;
   --sidebar-border: #2a3a41;
-  --sidebar-ring: #3fb6c2;
+  --sidebar-ring: #f2b12e;
 }
 
 @layer base {

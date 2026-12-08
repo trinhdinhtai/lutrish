@@ -2,7 +2,7 @@ import { LanguageLines } from "@/components/language-lines";
 import { markTerm } from "@/lib/example-term";
 
 /**
- * A Word's example sentence with the Word in bold, underlined in teal
+ * A Word's example sentence with the Word in bold, underlined in amber
  * wherever it appears, so it reads as a mark, not a link.
  */
 export function WordExample({ word }: { word: { example: string; term: string } }) {
