@@ -139,7 +139,7 @@ The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than 
 A cool, low-chroma slate palette with a single amber voice.
 
 ### Primary
-- **Desk Amber** (amber): primary buttons, links, focus ring, the sidebar's primary action. The one color that means "do this".
+- **Desk Amber** (amber): primary buttons, links, focus ring, the sidebar's primary action and the logo's name and speech bubble. The one color that means "do this".
 - **Deep Amber** (amber-deep): text on the amber tint, for the active sidebar item.
 - **Amber Wash** (amber-tint): background of the current page in the sidebar.
 
@@ -210,7 +210,7 @@ Flat. No component uses a shadow. Cards separate from the frost ground by being 
 
 ## Shapes
 
-Gently rounded throughout, from one base radius of 10px (`--radius: 0.625rem`): buttons and inputs 10px, small buttons 8px, cards 14px, badges fully pilled. The logo is a rounded teal tile. Borders are always 1px.
+Gently rounded throughout, from one base radius of 10px (`--radius: 0.625rem`): buttons and inputs 10px, small buttons 8px, cards 14px, badges fully pilled. The logo is the mascot beside the wordmark, with no tile. Borders are always 1px.
 
 ## Components
 
@@ -246,7 +246,7 @@ Compact and restrained: controls are small, quiet and consistent; the amber carr
 - **Tab bar (phones):** fixed to the bottom, clear of the safe-area inset.
 
 ### Brand Mark
-The otter logo on a rounded teal tile, 32px, beside the word "Lutrish" in 600 weight with tight tracking. The full otter mascot exists in `public/mascot.svg` but is not used in the UI yet.
+The Flumii wordmark, 46px tall: the mascot, a sloth hatching from an egg and lifting the top of its shell, with a speech bubble saying "Aa", beside the name in heavy, fully rounded strokes. The name and the bubble are in the accent, so there is one file per theme: `public/logo-flumii.svg` in Desk Amber for light grounds and `public/logo-flumii-dark.svg` in Night Amber for dark ones. The full mascot, with a little bun beside the egg, is in `public/mascot.svg` and is not used in the UI yet.
 
 ## Do's and Don'ts
 
