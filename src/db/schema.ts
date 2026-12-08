@@ -2,6 +2,7 @@ import {
   type AnyPgColumn,
   bigint,
   boolean,
+  check,
   date,
   doublePrecision,
   index,
@@ -501,4 +502,52 @@ export const translationAttempt = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
   },
   (t) => [index("translation_attempt_run_id_idx").on(t.runId)],
+);
+
+/**
+ * A Friend Request waiting for an answer, from `senderId` to `recipientId`.
+ * A pair of Learners has at most one, whichever way it goes.
+ */
+export const friendRequest = pgTable(
+  "friend_request",
+  {
+    senderId: uuid("sender_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    recipientId: uuid("recipient_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.senderId, t.recipientId] }),
+    uniqueIndex("friend_request_pair_unique").on(
+      sql`least(${t.senderId}, ${t.recipientId})`,
+      sql`greatest(${t.senderId}, ${t.recipientId})`,
+    ),
+    index("friend_request_recipient_id_idx").on(t.recipientId, t.createdAt),
+    check("friend_request_not_self", sql`${t.senderId} <> ${t.recipientId}`),
+  ],
+);
+
+/**
+ * A Friendship: one row for each pair of friends, the smaller id first so
+ * the pair cannot be stored twice.
+ */
+export const friendship = pgTable(
+  "friendship",
+  {
+    learnerAId: uuid("learner_a_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    learnerBId: uuid("learner_b_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.learnerAId, t.learnerBId] }),
+    index("friendship_learner_b_id_idx").on(t.learnerBId),
+    check("friendship_ordered_pair", sql`${t.learnerAId} < ${t.learnerBId}`),
+  ],
 );

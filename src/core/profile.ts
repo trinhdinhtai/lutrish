@@ -1,6 +1,7 @@
 import { eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps } from ".";
+import { friendships, type RelationshipStatus } from "./friendship";
 import { learnedWordCountOf } from "./progress";
 import { streakOf } from "./studied-day";
 import { learnerDisplayName } from "./learner-name";
@@ -20,9 +21,12 @@ export type Profile = {
   learnedWordCount: number;
   /** Whether the Learner looking is the one shown. */
   isSelf: boolean;
+  /** How the Learner looking relates to the one shown; null on their own Profile. */
+  relationship: RelationshipStatus | null;
 };
 
 export function profiles({ db, clock }: CoreDeps) {
+  const { relationshipStatus } = friendships({ db, clock });
   return {
     /**
      * The Profile of the Learner `learnerId`, as the Learner `viewerId`
@@ -42,9 +46,11 @@ export function profiles({ db, clock }: CoreDeps) {
         .where(eq(schema.learner.id, learnerId));
       if (!row) return null;
 
-      const [{ streak }, learnedWordCount] = await Promise.all([
+      const isSelf = viewerId === row.learner.id;
+      const [{ streak }, learnedWordCount, relationship] = await Promise.all([
         streakOf(db, row.learner, clock.now()),
         learnedWordCountOf(db, learnerId),
+        isSelf ? null : relationshipStatus(viewerId, row.learner.id),
       ]);
       return {
         learnerId,
@@ -53,7 +59,8 @@ export function profiles({ db, clock }: CoreDeps) {
         joinedAt: row.learner.createdAt,
         streak,
         learnedWordCount,
-        isSelf: viewerId === learnerId,
+        isSelf,
+        relationship,
       };
     },
   };

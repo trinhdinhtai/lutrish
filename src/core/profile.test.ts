@@ -19,7 +19,23 @@ describe("Profile", () => {
       streak: 0,
       learnedWordCount: 0,
       isSelf: false,
+      relationship: "none",
     });
+  });
+
+  it("shows how the Learner looking relates to the one shown", async () => {
+    const { core, signUp } = await createTestCore({
+      now: new Date("2026-11-27T08:00:00Z"),
+    });
+    const lan = await core.ensureLearner(await signUp("lan@example.com", "Lan"));
+    const minh = await core.ensureLearner(await signUp("minh@example.com", "Minh"));
+
+    await core.sendFriendRequest(lan.id, minh.id);
+    expect(await core.profile(lan.id, minh.id)).toMatchObject({ relationship: "sent" });
+    expect(await core.profile(minh.id, lan.id)).toMatchObject({ relationship: "received" });
+
+    await core.acceptFriendRequest(minh.id, lan.id);
+    expect(await core.profile(lan.id, minh.id)).toMatchObject({ relationship: "friends" });
   });
 
   it("knows when the Learner looking is the one shown", async () => {
@@ -28,7 +44,10 @@ describe("Profile", () => {
     });
     const lan = await core.ensureLearner(await signUp("lan@example.com", "Nguyễn Lan"));
 
-    expect(await core.profile(lan.id, lan.id)).toMatchObject({ isSelf: true });
+    expect(await core.profile(lan.id, lan.id)).toMatchObject({
+      isSelf: true,
+      relationship: null,
+    });
   });
 
   it("is null for a Learner who does not exist", async () => {

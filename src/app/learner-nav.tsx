@@ -9,6 +9,7 @@ import {
   Languages,
   Library,
   type LucideIcon,
+  Users,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
@@ -28,6 +29,8 @@ type NavItem = {
   matches: (pathname: string) => boolean;
   /** Not finished yet: shown dimmed, not a link. */
   soon?: boolean;
+  /** Only in the sidebar; phones reach it from the account menu. */
+  sidebarOnly?: boolean;
 };
 
 const ITEMS: NavItem[] = [
@@ -55,6 +58,14 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/hoc/tien-do"),
     soon: true,
   },
+  {
+    href: "/ban-be",
+    label: "Bạn bè",
+    short: "Bạn bè",
+    icon: Users,
+    matches: (p) => p.startsWith("/ban-be"),
+    sidebarOnly: true,
+  },
 ];
 
 /*
@@ -62,29 +73,31 @@ const ITEMS: NavItem[] = [
  * known at request time. Until then the menus show no current place.
  */
 
-/**
- * The Learner's places, as the menu of the desktop sidebar. `dueBadge` sits
- * on Từ vựng: how many Cards Ôn tập has due today.
- */
-export function SidebarNav({ dueBadge }: { dueBadge?: ReactNode }) {
+type Badges = {
+  /** On Từ vựng: how many Cards Ôn tập has due today. */
+  dueBadge?: ReactNode;
+  /** On Bạn bè: how many Friend Requests wait for an answer. */
+  requestBadge?: ReactNode;
+};
+
+/** The Learner's places, as the menu of the desktop sidebar, with their badges. */
+export function SidebarNav(badges: Badges) {
   return (
-    <Suspense fallback={<SidebarMenuItems pathname={null} dueBadge={dueBadge} />}>
-      <CurrentSidebarMenuItems dueBadge={dueBadge} />
+    <Suspense fallback={<SidebarMenuItems pathname={null} {...badges} />}>
+      <CurrentSidebarMenuItems {...badges} />
     </Suspense>
   );
 }
 
-function CurrentSidebarMenuItems({ dueBadge }: { dueBadge?: ReactNode }) {
-  return <SidebarMenuItems pathname={usePathname()} dueBadge={dueBadge} />;
+function CurrentSidebarMenuItems(badges: Badges) {
+  return <SidebarMenuItems pathname={usePathname()} {...badges} />;
 }
 
 function SidebarMenuItems({
   pathname,
   dueBadge,
-}: {
-  pathname: string | null;
-  dueBadge?: ReactNode;
-}) {
+  requestBadge,
+}: Badges & { pathname: string | null }) {
   return (
     <SidebarMenu>
       {ITEMS.map((item) => {
@@ -115,6 +128,7 @@ function SidebarMenuItems({
               <span>{item.label}</span>
             </SidebarMenuButton>
             {item.href === "/tu-vung" && dueBadge}
+            {item.href === "/ban-be" && requestBadge}
           </SidebarMenuItem>
         );
       })}
@@ -142,7 +156,7 @@ function TabBarItems({ pathname }: { pathname: string | null }) {
       className="fixed inset-x-0 bottom-0 z-20 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-sm md:hidden"
     >
       <ul className="mx-auto grid max-w-lg grid-cols-4">
-        {ITEMS.map((item) => {
+        {ITEMS.filter((item) => !item.sidebarOnly).map((item) => {
           if (item.soon) {
             return (
               <li key={item.href}>
