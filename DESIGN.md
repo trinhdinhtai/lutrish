@@ -11,7 +11,19 @@ colors:
   slate-muted: "#55666e"
   mist: "#ecf0f2"
   hairline: "#dde3e6"
-  destructive: "oklch(0.577 0.245 27.325)"
+  destructive: "#c81e1e"
+  night-slate: "#0f1a1f"
+  night-paper: "#17242a"
+  night-ink: "#e3eaed"
+  night-muted: "#9cadb4"
+  night-mist: "#223239"
+  night-hairline: "#2a3a41"
+  night-stroke: "#34464e"
+  night-teal: "#3fb6c2"
+  night-teal-ink: "#0b1a1f"
+  night-teal-wash: "#123b41"
+  night-teal-deep: "#8bdbe3"
+  night-destructive: "#f87171"
 typography:
   display:
     fontFamily: "Be Vietnam Pro, sans-serif"
@@ -120,7 +132,7 @@ The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than 
 - Flat: hairline rings and tonal steps instead of shadows.
 - Compact controls (32px), gently rounded (10px).
 - Be Vietnam Pro at 400/500/600 for the interface; the English Word being learned alone in Bricolage Grotesque.
-- Light theme only for now; dark theme is undecided (see Colors).
+- A light theme and a dark one (the desk at night), chosen per device: Sáng, Tối or Theo thiết bị.
 
 ## Colors
 
@@ -142,10 +154,26 @@ A cool, low-chroma slate palette with a single teal voice.
 ### Semantic
 - **Destructive** (destructive): errors and dangerous actions, usually as a 10% tint behind destructive-colored text rather than a solid fill.
 
+### Dark theme: the desk at night
+The same Quiet Desk with the lamp low. The `.dark` tokens in `globals.css` map role for role onto the light ones:
+- **Night Slate** (night-slate): page background, a deep slate from the family of Slate Ink. Also the status bar color when Lutrish runs as an app.
+- **Night Paper** (night-paper): cards, popovers, the sidebar rail; one step lighter than the ground.
+- **Night Ink** (night-ink): all body and heading text, a very pale slate.
+- **Night Muted** (night-muted): secondary text, descriptions, placeholders.
+- **Night Mist** (night-mist): secondary, muted and accent fills; hover backgrounds.
+- **Night Hairline** (night-hairline) and **Night Stroke** (night-stroke): borders and dividers; input strokes one step brighter.
+- **Night Teal** (night-teal): Desk Teal brought up so it reads on the dark ground, with **Night Teal Ink** (night-teal-ink) as text on it. Still the only color for action, selection and focus.
+- **Night Teal Wash** (night-teal-wash) and **Night Teal Deep** (night-teal-deep): the current page in the sidebar.
+- **Night Destructive** (night-destructive): a lighter red that reads on the dark ground.
+
+The logo tile, the otter and the confetti of a finished lesson keep their light-theme colors.
+
 ### Named Rules
 **The One Teal Rule.** Teal marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.
 
-**The Light-Only Rule (for now).** The `.dark` tokens in `globals.css` are untouched shadcn grey defaults with no brand color. Dark mode is an open decision that needs its own palette; do not ship or design against the current dark tokens.
+**The Paired Token Rule.** Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.
+
+**The Night Depth Rule.** In the dark theme, depth is still tone plus hairline: surfaces lift by being one step lighter, never by a shadow or a glow.
 
 Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them as unset.
 
@@ -228,11 +256,13 @@ The otter logo on a rounded teal tile, 32px, beside the word "Lutrish" in 600 we
 - **Do** use the shadcn components in `src/components/ui`, added through the shadcn CLI.
 - **Do** write every visible word, aria-label and URL path in Vietnamese.
 - **Do** keep loading skeletons still under `prefers-reduced-motion`.
+- **Do** check a new screen in both themes.
 
 ### Don't:
 - **Don't** add drop shadows.
 - **Don't** use teal for decoration, headings or large background fills.
 - **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned.
 - **Don't** use native `<select>` or other unstyled form controls.
-- **Don't** design against the current `.dark` or chart tokens; they are unbranded defaults.
+- **Don't** design against the chart tokens; they are unbranded defaults.
+- **Don't** hard-code white, black or named Tailwind colors; they break in the dark theme.
 - **Don't** join facts with a middle dot "·" in on-screen text. Separate them by layout instead: a line of their own, a label under a figure, a vertical `Separator`, or a breadcrumb above a heading. Browser tab titles are the one exception.

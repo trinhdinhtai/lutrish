@@ -13,7 +13,19 @@
       "slate-muted": { "role": "neutral", "displayName": "Slate Muted" },
       "mist": { "role": "neutral", "displayName": "Mist" },
       "hairline": { "role": "neutral", "displayName": "Hairline" },
-      "destructive": { "role": "error", "displayName": "Destructive", "canonical": "oklch(0.577 0.245 27.325)" }
+      "destructive": { "role": "error", "displayName": "Destructive", "canonical": "#c81e1e" },
+      "night-slate": { "role": "neutral", "theme": "dark", "displayName": "Night Slate", "canonical": "#0f1a1f" },
+      "night-paper": { "role": "neutral", "theme": "dark", "displayName": "Night Paper", "canonical": "#17242a" },
+      "night-ink": { "role": "neutral", "theme": "dark", "displayName": "Night Ink", "canonical": "#e3eaed" },
+      "night-muted": { "role": "neutral", "theme": "dark", "displayName": "Night Muted", "canonical": "#9cadb4" },
+      "night-mist": { "role": "neutral", "theme": "dark", "displayName": "Night Mist", "canonical": "#223239" },
+      "night-hairline": { "role": "neutral", "theme": "dark", "displayName": "Night Hairline", "canonical": "#2a3a41" },
+      "night-stroke": { "role": "neutral", "theme": "dark", "displayName": "Night Stroke", "canonical": "#34464e" },
+      "night-teal": { "role": "primary", "theme": "dark", "displayName": "Night Teal", "canonical": "#3fb6c2" },
+      "night-teal-ink": { "role": "primary", "theme": "dark", "displayName": "Night Teal Ink", "canonical": "#0b1a1f" },
+      "night-teal-wash": { "role": "primary", "theme": "dark", "displayName": "Night Teal Wash", "canonical": "#123b41" },
+      "night-teal-deep": { "role": "primary", "theme": "dark", "displayName": "Night Teal Deep", "canonical": "#8bdbe3" },
+      "night-destructive": { "role": "error", "theme": "dark", "displayName": "Night Destructive", "canonical": "#f87171" }
     },
     "typographyMeta": {
       "display": { "displayName": "Display", "purpose": "Landing hero only." },
@@ -98,11 +110,12 @@
       "Flat: hairline rings and tonal steps instead of shadows.",
       "Compact controls (32px), gently rounded (10px).",
       "Be Vietnam Pro at 400/500/600 only.",
-      "Light theme only for now; dark theme is undecided (see Colors)."
+      "A light theme and a dark one (the desk at night), chosen per device: Sáng, Tối or Theo thiết bị."
     ],
     "rules": [
       { "name": "The One Teal Rule", "body": "Teal marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.", "section": "colors" },
-      { "name": "The Light-Only Rule (for now)", "body": "The `.dark` tokens in `globals.css` are untouched shadcn grey defaults with no brand color. Dark mode is an open decision that needs its own palette; do not ship or design against the current dark tokens.", "section": "colors" },
+      { "name": "The Paired Token Rule", "body": "Every color token exists in both `:root` and `.dark`, and every one but the unset chart tokens is written in hex; and every text-on-ground pair reaches WCAG AA (4.5:1) in both themes. `src/app/palette.test.ts` checks both. Use tokens, never named Tailwind colors or white/black, so a component is right in both themes.", "section": "colors" },
+      { "name": "The Night Depth Rule", "body": "In the dark theme, depth is still tone plus hairline: surfaces lift by being one step lighter, never by a shadow or a glow.", "section": "elevation" },
       { "name": "The Three Weights Rule", "body": "Only 400, 500 and 600 are loaded. Never use 700 or above; emphasis comes from 600 at most.", "section": "typography" },
       { "name": "The No-Shadow Rule", "body": "Depth is tone plus hairline. If something needs to stand out, make it white on frost or give it the teal, never a drop shadow.", "section": "elevation" }
     ],
@@ -111,14 +124,16 @@
       "Do separate surfaces with white-on-frost and a 1px ring or hairline.",
       "Do use the shadcn components in `src/components/ui`, added through the shadcn CLI.",
       "Do write every visible word, aria-label and URL path in Vietnamese.",
-      "Do keep loading skeletons still under `prefers-reduced-motion`."
+      "Do keep loading skeletons still under `prefers-reduced-motion`.",
+      "Do check a new screen in both themes."
     ],
     "donts": [
       "Don't add drop shadows.",
       "Don't use teal for decoration, headings or large background fills.",
       "Don't use font weights above 600 or a second typeface.",
       "Don't use native `<select>` or other unstyled form controls.",
-      "Don't design against the current `.dark` or chart tokens; they are unbranded defaults."
+      "Don't design against the chart tokens; they are unbranded defaults.",
+      "Don't hard-code white, black or named Tailwind colors; they break in the dark theme."
     ]
   }
 }
