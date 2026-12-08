@@ -4,6 +4,7 @@ import { PageSkeleton } from "@/components/loading";
 import { requireLearner } from "@/server/session";
 import { AccentSetting } from "./accent-setting";
 import { SoundSetting } from "./sound-setting";
+import { ThemeSetting } from "./theme-setting";
 
 export const metadata: Metadata = { title: "Cài đặt · Lutrish" };
 
@@ -47,6 +48,17 @@ async function Settings() {
           </p>
         </div>
         <SoundSetting />
+      </section>
+      <section aria-labelledby="giao-dien" className={section}>
+        <div className="flex flex-col gap-1">
+          <h2 id="giao-dien" className="font-medium">
+            Giao diện
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            Sáng, tối hoặc theo chế độ của thiết bị. Chỉ áp dụng trên trình duyệt này.
+          </p>
+        </div>
+        <ThemeSetting />
       </section>
     </div>
   );
