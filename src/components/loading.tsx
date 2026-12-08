@@ -1,14 +1,15 @@
 import type { ReactNode } from "react";
 import { Skeleton } from "@/components/ui/skeleton";
+import { cn } from "@/lib/utils";
 
 /**
  * Placeholders shown while a page's content loads, shaped like what comes.
  * Screen readers hear "Đang tải…" once; globals.css keeps the shapes still
  * for people who ask for reduced motion.
  */
-function Loading({ children }: { children: ReactNode }) {
+function Loading({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <div role="status" className="flex w-full flex-col gap-6">
+    <div role="status" className={cn("flex w-full flex-col gap-6", className)}>
       <span className="sr-only">Đang tải…</span>
       <div aria-hidden className="contents">
         {children}
@@ -137,6 +138,54 @@ export function WordsSkeleton() {
             <Skeleton className="h-4 w-2/3" />
           </div>
         ))}
+      </div>
+    </Loading>
+  );
+}
+
+/**
+ * A Learn Session as it opens: the way out beside the Deck's name, the
+ * LESSON_SIZE slots for Words picked, the card of the Word over its covered
+ * meaning, and Để sau, Biết rồi and Học.
+ */
+export function LearnSessionSkeleton() {
+  return (
+    <Loading className="flex-1 gap-4">
+      <div className="flex flex-col gap-3">
+        <div className="flex items-center gap-2">
+          <Skeleton className="-ml-2 size-9 shrink-0 rounded-lg" />
+          <div className="flex flex-col gap-1.5">
+            <Skeleton className="h-5 w-44" />
+            <Skeleton className="h-4 w-24" />
+          </div>
+        </div>
+        <div className="flex flex-col gap-2">
+          <div className="grid grid-cols-5 gap-1.5">
+            {Array.from({ length: 5 }, (_, i) => (
+              <div key={i} className="h-8 rounded-lg border border-dashed border-foreground/15" />
+            ))}
+          </div>
+          <div className="flex justify-between">
+            <Skeleton className="h-4 w-32" />
+            <Skeleton className="h-4 w-16" />
+          </div>
+        </div>
+      </div>
+      <div className="flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
+        <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 py-5">
+          <Skeleton className="h-7 w-20 rounded-full" />
+          <Skeleton className="h-11 w-48" />
+          <Skeleton className="h-6 w-40" />
+          <Skeleton className="h-6 w-40" />
+        </div>
+        <div className="flex flex-1 items-center justify-center border-t px-5 py-5">
+          <Skeleton className="h-10 w-44 rounded-full" />
+        </div>
+      </div>
+      <div className="grid grid-cols-[1fr_1fr_1.4fr] gap-2 pb-4">
+        <Skeleton className="h-14 rounded-lg" />
+        <Skeleton className="h-14 rounded-lg" />
+        <Skeleton className="h-14 rounded-lg" />
       </div>
     </Loading>
   );
