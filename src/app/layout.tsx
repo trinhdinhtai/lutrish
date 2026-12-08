@@ -2,7 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
-import { THEME_COLOR } from "./manifest";
+import { ThemeProvider } from "@/components/theme";
+import { themeColor } from "./manifest";
 
 // Designed for Vietnamese: diacritics sit cleanly at every weight.
 const beVietnamPro = Be_Vietnam_Pro({
@@ -28,19 +29,24 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: THEME_COLOR,
+  themeColor,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
+    // The theme script sets `.dark` and color-scheme on <html> before React
+    // hydrates; suppressHydrationWarning lets those attributes stand.
     <html
       lang="vi"
       className={`${beVietnamPro.variable} ${bricolage.variable} h-full antialiased`}
+      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
-        {children}
-        <OfflineNotice />
-        <RegisterServiceWorker />
+        <ThemeProvider>
+          {children}
+          <OfflineNotice />
+          <RegisterServiceWorker />
+        </ThemeProvider>
       </body>
     </html>
   );

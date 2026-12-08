@@ -5,7 +5,7 @@
 const OFFLINE_PAGE = "/mat-ket-noi.html";
 // Bump the version whenever mat-ket-noi.html changes, or installed apps keep
 // showing the old page.
-const CACHE = "lutrish-mat-ket-noi-v1";
+const CACHE = "lutrish-mat-ket-noi-v2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.add(OFFLINE_PAGE)));

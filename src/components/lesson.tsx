@@ -613,8 +613,10 @@ function QuizStep({
                   // 1px hairline, mist on hover, and the Button's own 1px press.
                   "h-full min-h-14 w-full justify-start gap-3 rounded-xl px-3 py-3 text-left text-base whitespace-normal disabled:opacity-100",
                   !showRight && !showWrong && "bg-card dark:bg-card",
-                  showRight && "border-primary bg-primary/10 text-primary motion-safe:animate-answer-pop",
-                  showWrong && "border-destructive bg-destructive/10 text-destructive motion-safe:animate-answer-shake",
+                  // The dark: and hover: twins outrank the outline Button's own dark border
+                  // and hover fill: the pointer still rests on the pick as it is marked.
+                  showRight && "border-primary bg-primary/10 text-primary hover:bg-primary/10 hover:text-primary dark:border-primary dark:bg-primary/15 dark:hover:bg-primary/15 motion-safe:animate-answer-pop",
+                  showWrong && "border-destructive bg-destructive/10 text-destructive hover:bg-destructive/10 hover:text-destructive dark:border-destructive dark:bg-destructive/15 dark:hover:bg-destructive/15 motion-safe:animate-answer-shake",
                   // After a miss the rest step back, leaving the right and the wrong pick side by side.
                   // Not after a right pick: the next question follows at once, and dimming
                   // the rest only to light them again with it reads as a flicker.
@@ -866,7 +868,7 @@ function FlipStep({ word, pending, onAnswer }: StepProps) {
         <div className="grid grid-cols-2 gap-2" role="group" aria-label="Tự chấm">
           <Button
             variant="outline"
-            className="h-14 border-destructive/40 bg-card text-base dark:bg-card text-destructive hover:bg-destructive/10 hover:text-destructive"
+            className="h-14 border-destructive/40 bg-card text-base dark:border-destructive/40 dark:bg-card text-destructive hover:bg-destructive/10 hover:text-destructive dark:hover:bg-destructive/15"
             aria-keyshortcuts="1"
             disabled={pending}
             onClick={() => onAnswer(false)}
@@ -919,7 +921,7 @@ export function LessonResults({
           <Badge
             variant="outline"
             lang="en"
-            className={cn("h-7 px-3 text-sm", r.missed && "border-destructive/40 text-destructive")}
+            className={cn("h-7 px-3 text-sm", r.missed && "border-destructive/40 text-destructive dark:border-destructive/40")}
           >
             {r.missed ? <CircleX aria-label="Cần ôn thêm" /> : <CircleCheck aria-label="Đã nhớ" />}
             {pool.find((w) => w.id === r.wordId)?.term}
