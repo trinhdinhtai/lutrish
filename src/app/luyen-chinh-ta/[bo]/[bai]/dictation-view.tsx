@@ -367,7 +367,7 @@ function ListenButton({
   );
 }
 
-/** A mark for each line: filled once typed right, and thicker for the one shown. */
+/** A mark for each line: filled once typed right, and darker for the one shown. */
 function LinesDone({ count, position, done }: { count: number; position: number; done: ReadonlySet<number> }) {
   return (
     <div
@@ -377,14 +377,13 @@ function LinesDone({ count, position, done }: { count: number; position: number;
       aria-valuemax={count}
       aria-valuenow={done.size}
       aria-valuetext={`${done.size}/${count} câu`}
-      className="flex h-2 items-center gap-1"
+      className="flex gap-1"
     >
       {Array.from({ length: count }, (_, i) => (
         <span
           key={i}
           className={cn(
-            "flex-1 rounded-full transition-[height,background-color] duration-200",
-            i === position ? "h-2" : "h-1",
+            "h-1.5 flex-1 rounded-full transition-colors duration-200",
             done.has(i) ? "bg-primary" : i === position ? "bg-foreground/40" : "bg-foreground/10",
           )}
         />
