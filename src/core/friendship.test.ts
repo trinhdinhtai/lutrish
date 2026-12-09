@@ -187,6 +187,18 @@ describe("Declining a Friend Request", () => {
 
     expect(await core.sendFriendRequest(minh, lan)).toBe("sent");
   });
+
+  it("still lets the declined sender accept by inviting back", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+    await core.sendFriendRequest(minh, lan);
+
+    expect(await core.sendFriendRequest(lan, minh)).toBe("friends");
+    expect(await core.relationshipStatus(minh, lan)).toBe("friends");
+  });
 });
 
 describe("Withdrawing a Friend Request", () => {
