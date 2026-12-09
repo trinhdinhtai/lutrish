@@ -1,0 +1,147 @@
+import { and, asc, count, eq } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { CoreDeps } from ".";
+import type { AcceptedSpelling } from "./dictation-lesson";
+import type { Level } from "./passage";
+
+/** A Dictation Collection as a Learner picks one. */
+export type DictationCollectionToStudy = {
+  slug: string;
+  name: string;
+  /** Its published Dictation Lessons. */
+  lessonCount: number;
+};
+
+export type DictationLessonToStudy = {
+  id: string;
+  title: string;
+  level: Level;
+  lineCount: number;
+};
+
+/** A Dictation Line to hear and type. */
+export type DictationLineToStudy = {
+  position: number;
+  english: string;
+  vietnamese: string;
+  acceptedSpellings: AcceptedSpelling[];
+  /** The URL of the line said in the Learner's accent. */
+  audio: string;
+};
+
+export type OpenedDictationLesson = {
+  id: string;
+  title: string;
+  level: Level;
+  collection: { slug: string; name: string };
+  lines: DictationLineToStudy[];
+};
+
+/** Dictation as a Learner meets it: only published Dictation Lessons exist here. */
+export function dictations({ db }: Pick<CoreDeps, "db">) {
+  return {
+    /** Every Dictation Collection in the Operators' order, empty ones too. */
+    async dictationCollections(): Promise<DictationCollectionToStudy[]> {
+      return db
+        .select({
+          slug: schema.dictationCollection.slug,
+          name: schema.dictationCollection.name,
+          lessonCount: count(schema.dictationLesson.id),
+        })
+        .from(schema.dictationCollection)
+        .leftJoin(
+          schema.dictationLesson,
+          and(
+            eq(schema.dictationLesson.collectionId, schema.dictationCollection.id),
+            eq(schema.dictationLesson.state, "published"),
+          ),
+        )
+        .groupBy(schema.dictationCollection.id)
+        .orderBy(asc(schema.dictationCollection.position), asc(schema.dictationCollection.createdAt));
+    },
+
+    /**
+     * The Dictation Collection `slug` with its lessons, easiest level first,
+     * then oldest first, or null when there is none.
+     */
+    async dictationCollection(
+      slug: string,
+    ): Promise<{ slug: string; name: string; lessons: DictationLessonToStudy[] } | null> {
+      const [collection] = await db
+        .select({
+          id: schema.dictationCollection.id,
+          slug: schema.dictationCollection.slug,
+          name: schema.dictationCollection.name,
+        })
+        .from(schema.dictationCollection)
+        .where(eq(schema.dictationCollection.slug, slug));
+      if (!collection) return null;
+
+      const lessons = await db
+        .select({
+          id: schema.dictationLesson.id,
+          title: schema.dictationLesson.title,
+          level: schema.dictationLesson.level,
+          lineCount: count(schema.dictationLine.id),
+        })
+        .from(schema.dictationLesson)
+        .innerJoin(schema.dictationLine, eq(schema.dictationLine.lessonId, schema.dictationLesson.id))
+        .where(
+          and(
+            eq(schema.dictationLesson.collectionId, collection.id),
+            eq(schema.dictationLesson.state, "published"),
+          ),
+        )
+        .groupBy(schema.dictationLesson.id)
+        .orderBy(asc(schema.dictationLesson.level), asc(schema.dictationLesson.createdAt));
+      return { slug: collection.slug, name: collection.name, lessons };
+    },
+
+    /**
+     * The Dictation Lesson `lessonId` with its lines in order, said in the
+     * Learner's accent, or null unless it is published.
+     */
+    async openDictationLesson(learnerId: string, lessonId: string): Promise<OpenedDictationLesson | null> {
+      const [lesson] = await db
+        .select({
+          id: schema.dictationLesson.id,
+          title: schema.dictationLesson.title,
+          level: schema.dictationLesson.level,
+          collection: {
+            slug: schema.dictationCollection.slug,
+            name: schema.dictationCollection.name,
+          },
+          accent: schema.learner.accent,
+        })
+        .from(schema.dictationLesson)
+        .innerJoin(
+          schema.dictationCollection,
+          eq(schema.dictationCollection.id, schema.dictationLesson.collectionId),
+        )
+        .innerJoin(schema.learner, eq(schema.learner.id, learnerId))
+        .where(and(eq(schema.dictationLesson.id, lessonId), eq(schema.dictationLesson.state, "published")));
+      if (!lesson) return null;
+
+      const { accent, ...opened } = lesson;
+      const lines = await db
+        .select({
+          position: schema.dictationLine.position,
+          english: schema.dictationLine.english,
+          vietnamese: schema.dictationLine.vietnamese,
+          acceptedSpellings: schema.dictationLine.acceptedSpellings,
+          audio: accent === "uk" ? schema.dictationLine.audioUk : schema.dictationLine.audioUs,
+        })
+        .from(schema.dictationLine)
+        .where(eq(schema.dictationLine.lessonId, lessonId))
+        .orderBy(asc(schema.dictationLine.position));
+      return {
+        ...opened,
+        lines: lines.map((line) => {
+          // Publishing requires it, and published lines do not change.
+          if (line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
+          return { ...line, audio: line.audio };
+        }),
+      };
+    },
+  };
+}
