@@ -225,6 +225,13 @@
       "when": 1796721770907,
       "tag": "0031_friendship",
       "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1796791443338,
+      "tag": "0032_friend_request_decline",
+      "breakpoints": true
     }
   ]
 }

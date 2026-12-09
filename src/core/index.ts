@@ -234,6 +234,7 @@ export type {
 export { sameWordKey } from "./curated-deck-file";
 export {
   FRIENDS_PER_PAGE,
+  FriendRequestCooldownError,
   FriendRequestNotFoundError,
   LearnerNotFoundError,
   SelfFriendRequestError,

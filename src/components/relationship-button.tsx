@@ -1,18 +1,23 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { Check, Clock, UserCheck, UserPlus } from "lucide-react";
+import { Check, UserCheck, UserPlus, UserX, X } from "lucide-react";
 import type { RelationshipStatus } from "@/core/friendship";
 import { Button } from "@/components/ui/button";
 import {
   acceptFriendRequestAction,
+  declineFriendRequestAction,
   sendFriendRequestAction,
+  withdrawFriendRequestAction,
+  type FriendActionResult,
 } from "@/app/(khung)/ban-be/actions";
+
+type Action = (learnerId: string) => Promise<FriendActionResult>;
 
 /**
  * What the Learner looking can do about another Learner, by their
- * Relationship Status: Kết bạn, Chấp nhận, or a button that only says
- * where things stand (Đã gửi lời mời, Bạn bè).
+ * Relationship Status: Kết bạn, Chấp nhận or Từ chối, Huỷ lời mời, or a
+ * button that only says where things stand (Bạn bè).
  */
 export function RelationshipButton({
   learnerId,
@@ -27,53 +32,79 @@ export function RelationshipButton({
   size?: "default" | "sm";
 }) {
   const [pending, startTransition] = useTransition();
+  const [running, setRunning] = useState<Action | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  function run(action: (id: string) => Promise<{ error: string | null }>) {
+  function run(action: Action) {
     setError(null);
+    setRunning(() => action);
     startTransition(async () => {
       const result = await action(learnerId);
       setError(result.error);
     });
   }
 
+  /** The label of the button for `action`: `busy` while it runs. */
+  const label = (action: Action, idle: string, busy: string) =>
+    pending && running === action ? busy : idle;
+
   return (
     <div className="flex flex-col items-start gap-1.5">
-      {status === "none" && (
-        <Button
-          size={size}
-          disabled={pending}
-          onClick={() => run(sendFriendRequestAction)}
-          aria-label={`Kết bạn với ${name}`}
-        >
-          <UserPlus aria-hidden />
-          {pending ? "Đang gửi…" : "Kết bạn"}
-        </Button>
-      )}
-      {status === "received" && (
-        <Button
-          size={size}
-          disabled={pending}
-          onClick={() => run(acceptFriendRequestAction)}
-          aria-label={`Chấp nhận lời mời của ${name}`}
-        >
-          <Check aria-hidden />
-          {pending ? "Đang chấp nhận…" : "Chấp nhận"}
-        </Button>
-      )}
-      {/* Withdrawing and unfriending come with their own tickets. */}
-      {status === "sent" && (
-        <Button size={size} variant="outline" aria-disabled className="pointer-events-none">
-          <Clock aria-hidden />
-          Đã gửi lời mời
-        </Button>
-      )}
-      {status === "friends" && (
-        <Button size={size} variant="secondary" aria-disabled className="pointer-events-none">
-          <UserCheck aria-hidden />
-          Bạn bè
-        </Button>
-      )}
+      <div className="flex flex-wrap gap-2">
+        {status === "none" && (
+          <Button
+            size={size}
+            disabled={pending}
+            onClick={() => run(sendFriendRequestAction)}
+            aria-label={`Kết bạn với ${name}`}
+          >
+            <UserPlus aria-hidden />
+            {label(sendFriendRequestAction, "Kết bạn", "Đang gửi…")}
+          </Button>
+        )}
+        {status === "received" && (
+          <>
+            <Button
+              size={size}
+              disabled={pending}
+              onClick={() => run(acceptFriendRequestAction)}
+              aria-label={`Chấp nhận lời mời của ${name}`}
+            >
+              <Check aria-hidden />
+              {label(acceptFriendRequestAction, "Chấp nhận", "Đang chấp nhận…")}
+            </Button>
+            <Button
+              size={size}
+              variant="outline"
+              disabled={pending}
+              onClick={() => run(declineFriendRequestAction)}
+              aria-label={`Từ chối lời mời của ${name}`}
+            >
+              <X aria-hidden />
+              {label(declineFriendRequestAction, "Từ chối", "Đang từ chối…")}
+            </Button>
+          </>
+        )}
+        {status === "sent" && (
+          <Button
+            size={size}
+            variant="outline"
+            disabled={pending}
+            onClick={() => run(withdrawFriendRequestAction)}
+            aria-label={`Huỷ lời mời đã gửi tới ${name}`}
+          >
+            <UserX aria-hidden />
+            {label(withdrawFriendRequestAction, "Huỷ lời mời", "Đang huỷ…")}
+          </Button>
+        )}
+        {/* Unfriending comes with its own ticket. */}
+        {status === "friends" && (
+          <Button size={size} variant="secondary" aria-disabled className="pointer-events-none">
+            <UserCheck aria-hidden />
+            Bạn bè
+          </Button>
+        )}
+      </div>
       {error && (
         <p role="alert" className="text-sm text-destructive">
           {error}

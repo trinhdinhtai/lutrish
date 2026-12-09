@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import {
+  FriendRequestCooldownError,
   FriendRequestNotFoundError,
   LearnerNotFoundError,
   SelfFriendRequestError,
@@ -105,6 +106,126 @@ describe("Friend Request", () => {
 
     // Only the recipient can accept.
     await expect(core.acceptFriendRequest(lan, minh)).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+  });
+});
+
+describe("Declining a Friend Request", () => {
+  it("leaves both Learners as not yet friends", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await core.declineFriendRequest(minh, lan);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("none");
+    expect(await core.relationshipStatus(minh, lan)).toBe("none");
+    expect(await core.incomingFriendRequests(minh)).toEqual([]);
+  });
+
+  it("can only be done by the recipient, to a request that is waiting", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await expect(core.declineFriendRequest(lan, minh)).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    await expect(core.declineFriendRequest(minh, "khong-phai-id")).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+  });
+
+  it("keeps the sender from inviting again for 7 days", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+
+    clock.set(new Date("2026-12-08T07:59:59Z"));
+    const early = core.sendFriendRequest(lan, minh);
+    await expect(early).rejects.toThrow(FriendRequestCooldownError);
+    await expect(early).rejects.toMatchObject({
+      retryAt: new Date("2026-12-08T08:00:00Z"),
+    });
+    expect(await core.relationshipStatus(lan, minh)).toBe("none");
+
+    clock.set(new Date("2026-12-08T08:00:00Z"));
+    expect(await core.sendFriendRequest(lan, minh)).toBe("sent");
+  });
+
+  it("counts the 7 days from the latest decline", async () => {
+    const { core, clock, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+    clock.set(new Date("2026-12-10T08:00:00Z"));
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+
+    clock.set(new Date("2026-12-17T07:59:59Z"));
+    await expect(core.sendFriendRequest(lan, minh)).rejects.toThrow(
+      FriendRequestCooldownError,
+    );
+    clock.set(new Date("2026-12-17T08:00:00Z"));
+    expect(await core.sendFriendRequest(lan, minh)).toBe("sent");
+  });
+
+  it("does not keep the recipient from inviting the sender", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+
+    expect(await core.sendFriendRequest(minh, lan)).toBe("sent");
+  });
+
+  it("still lets the declined sender accept by inviting back", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+    await core.sendFriendRequest(minh, lan);
+
+    expect(await core.sendFriendRequest(lan, minh)).toBe("friends");
+    expect(await core.relationshipStatus(minh, lan)).toBe("friends");
+  });
+});
+
+describe("Withdrawing a Friend Request", () => {
+  it("leaves both Learners as not yet friends, and the sender free to invite again", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await core.withdrawFriendRequest(lan, minh);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("none");
+    expect(await core.relationshipStatus(minh, lan)).toBe("none");
+    expect(await core.incomingFriendRequestCount(minh)).toBe(0);
+    expect(await core.sendFriendRequest(lan, minh)).toBe("sent");
+  });
+
+  it("can only be done by the sender, to a request that is waiting", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await expect(core.withdrawFriendRequest(minh, lan)).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    await expect(core.withdrawFriendRequest(lan, "khong-phai-id")).rejects.toThrow(
       FriendRequestNotFoundError,
     );
     expect(await core.relationshipStatus(lan, minh)).toBe("sent");
