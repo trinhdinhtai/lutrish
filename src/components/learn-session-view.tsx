@@ -73,6 +73,7 @@ export function LearnSessionView({
   accent,
   lists,
   holding,
+  aside,
 }: {
   mode: LessonMode;
   /** Whether the Words are a Curated Deck's or a Word List's. */
@@ -93,6 +94,8 @@ export function LearnSessionView({
   lists: { id: string; name: string }[];
   /** For each Word, the ids of the lists that hold it now. */
   holding: Record<string, string[]>;
+  /** Shown at the end of the header row, such as the level's other Decks. */
+  aside?: ReactNode;
 }) {
   /** The Words still to sort this visit; the first is shown. */
   const [queue, setQueue] = useState(words);
@@ -193,6 +196,7 @@ export function LearnSessionView({
           lessonUnderWay={lesson !== null}
           modeName={MODES[mode].learnName}
           deckName={deckName}
+          aside={aside}
         >
           {progress}
         </SessionHeader>
@@ -297,13 +301,18 @@ export function LearnSessionView({
         </Alert>
       )}
 
-      {/* Two halves, like the two sides of a card: the Word, then what it means. */}
+      {/*
+       * Two halves, like the two sides of a card: the Word, then what it
+       * means. Equal from a zero basis rather than sized by their content,
+       * so the Word sits where the skeleton drew it whatever the meaning's
+       * length; a half grows only when its content cannot fit.
+       */}
       <section
         aria-live="polite"
         aria-label="Từ cần phân loại"
         className={cn(card, "flex-1 gap-0 overflow-hidden p-0 sm:p-0")}
       >
-        <div className="relative flex w-full flex-1 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
+        <div className="relative flex w-full flex-1 basis-0 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
           <div className="absolute top-2 right-2">
             <SaveWordMenu word={word} lists={lists} holding={holding[word.id] ?? []} />
           </div>
@@ -314,7 +323,7 @@ export function LearnSessionView({
          * Learner's own recall; Học waits for it too, as no lesson round
          * shows the Card before asking.
          */}
-        <div className="relative flex w-full flex-1 flex-col items-center justify-center border-t px-5 py-5 sm:px-8 sm:py-6">
+        <div className="relative flex w-full flex-1 basis-0 flex-col items-center justify-center border-t px-5 py-5 sm:px-8 sm:py-6">
           {/* Keyed by Word, so the next Word starts covered rather than fading into it. */}
           <div
             key={word.id}

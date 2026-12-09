@@ -148,16 +148,23 @@ export function WordsSkeleton() {
  * LESSON_SIZE slots for Words picked, the card of the Word over its covered
  * meaning, and Để sau, Biết rồi and Học.
  */
-export function LearnSessionSkeleton() {
+export function LearnSessionSkeleton({ deckSheet = false }: { deckSheet?: boolean }) {
   return (
     <Loading className="flex-1 gap-4">
       <div className="flex flex-col gap-3">
         <div className="flex items-center gap-2">
           <Skeleton className="-ml-2 size-9 shrink-0 rounded-lg" />
-          <div className="flex flex-col gap-1.5">
-            <Skeleton className="h-5 w-44" />
-            <Skeleton className="h-4 w-24" />
+          {/* Line for line as SessionHeader's name and mode (24px and 20px), so the row keeps its height. */}
+          <div className="flex flex-col">
+            <span className="flex h-6 items-center">
+              <Skeleton className="h-4.5 w-44" />
+            </span>
+            <span className="flex h-5 items-center">
+              <Skeleton className="h-3.5 w-24" />
+            </span>
           </div>
+          {/* The Deck list's button, on a screen too narrow for the sidebar. */}
+          {deckSheet && <Skeleton className="ml-auto size-9 shrink-0 rounded-lg xl:hidden" />}
         </div>
         <div className="flex flex-col gap-2">
           <div className="grid grid-cols-5 gap-1.5">
@@ -165,28 +172,96 @@ export function LearnSessionSkeleton() {
               <div key={i} className="h-8 rounded-lg border border-dashed border-foreground/15" />
             ))}
           </div>
-          <div className="flex justify-between">
-            <Skeleton className="h-4 w-32" />
-            <Skeleton className="h-4 w-16" />
+          {/* A line of small text, 20px like the real count. */}
+          <div className="flex h-5 items-center justify-between">
+            <Skeleton className="h-3.5 w-32" />
+            <Skeleton className="h-3.5 w-16" />
           </div>
         </div>
       </div>
+      {/* Part for part as the session's card, so nothing in it moves once the Word arrives. */}
       <div className="flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
-        <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 py-5">
-          <Skeleton className="h-7 w-20 rounded-full" />
-          <Skeleton className="h-11 w-48" />
-          <Skeleton className="h-6 w-40" />
-          <Skeleton className="h-6 w-40" />
+        <div className="relative flex flex-1 basis-0 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
+          {/* The button to save the Word to a list. */}
+          <Skeleton className="absolute top-2 right-2 size-8 rounded-lg" />
+          <div className="flex flex-col items-center gap-3">
+            {/* Part of speech, the Word (text-4xl, sm:text-5xl), then its two pronunciations. */}
+            <Skeleton className="h-7 w-18 rounded-full" />
+            <span className="flex h-10 items-center sm:h-12">
+              <Skeleton className="h-8 w-40 sm:h-10 sm:w-44" />
+            </span>
+            <div className="grid grid-cols-[auto_auto_auto] items-center gap-x-3 gap-y-1">
+              {Array.from({ length: 2 }, (_, i) => (
+                <div key={i} className="contents">
+                  <Skeleton className="h-6 w-17 rounded-full" />
+                  <Skeleton className="h-5 w-24" />
+                  <Skeleton className="size-9 rounded-lg" />
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
-        <div className="flex flex-1 items-center justify-center border-t px-5 py-5">
-          <Skeleton className="h-10 w-44 rounded-full" />
+        <div className="flex flex-1 basis-0 items-center justify-center border-t px-5 py-5 sm:px-8 sm:py-6">
+          {/* The cover over the meaning, "Chạm để xem nghĩa", at its size. */}
+          <Skeleton className="h-10 w-52.5 rounded-full" />
         </div>
       </div>
-      <div className="grid grid-cols-[1fr_1fr_1.4fr] gap-2 pb-4">
-        <Skeleton className="h-14 rounded-lg" />
-        <Skeleton className="h-14 rounded-lg" />
-        <Skeleton className="h-14 rounded-lg" />
+      {/* The same box as the session's sticky bar of choices, so the buttons do not move. */}
+      <div className="-mx-4 -mb-6 px-4 pt-2 pb-4 sm:-mx-6 sm:px-6">
+        <div className="grid grid-cols-[1fr_1fr_1.4fr] gap-2">
+          <Skeleton className="h-14 rounded-lg" />
+          <Skeleton className="h-14 rounded-lg" />
+          <Skeleton className="h-14 rounded-lg" />
+        </div>
       </div>
     </Loading>
+  );
+}
+
+/** Widths for the skeleton's Deck names, varied like real Topics. */
+const DECK_NAME_WIDTHS = ["w-32", "w-28", "w-24", "w-16", "w-30", "w-26", "w-14", "w-18", "w-28", "w-24", "w-30", "w-26"];
+
+/**
+ * The Deck sidebar of a Learn Session, as it will stand once loaded: the same
+ * box, ruler and edge button, slid away if <html> says the Learner put it
+ * away (data-bo-tu-thanh, set from the cookie before the first paint).
+ */
+export function DeckSidebarSkeleton() {
+  return (
+    <div className="fixed top-3 left-4 z-40 h-[calc(100svh-(--spacing(6)))] w-(--sidebar-width) rounded-xl border bg-background [--sidebar-width:--spacing(80)] max-xl:hidden in-data-[bo-tu-thanh=dong]:-translate-x-[calc(var(--sidebar-width)-1px)]">
+      <div className="flex flex-col gap-3 border-b px-4 pt-4 pb-3 in-data-[bo-tu-thanh=dong]:opacity-0">
+        {/* The level's name, then Topics done and Words learned over a bar. */}
+        <span className="flex h-5 items-center">
+          <Skeleton className="h-3.5 w-36" />
+        </span>
+        <div className="flex flex-col gap-2">
+          <span className="flex h-4 items-center justify-between">
+            <Skeleton className="h-3 w-28" />
+            <Skeleton className="h-3 w-14" />
+          </span>
+          <Skeleton className="h-1 rounded-full" />
+        </div>
+      </div>
+      <div className="flex flex-col gap-2 py-5.25 pr-3 pl-3 in-data-[bo-tu-thanh=dong]:opacity-0">
+        {DECK_NAME_WIDTHS.map((width, i) => (
+          <div key={i} className="contents">
+            <div className="flex h-px items-center gap-3">
+              <span className="block h-px w-6 shrink-0 bg-foreground/20" />
+              <Skeleton className={cn("h-3.5", width)} />
+              {/* The Deck's count and ring. */}
+              <Skeleton className="ml-auto h-3 w-8 shrink-0" />
+              <Skeleton className="-ml-1.5 size-3.5 shrink-0 rounded-full" />
+            </div>
+            {i < DECK_NAME_WIDTHS.length - 1 && (
+              <>
+                <span className="block h-px w-6 bg-foreground/20" />
+                <span className="block h-px w-6 bg-foreground/20" />
+              </>
+            )}
+          </div>
+        ))}
+      </div>
+      <div className="absolute top-1/2 left-full size-7 -translate-1/2 rounded-lg bg-background inset-ring-1 inset-ring-border" />
+    </div>
   );
 }

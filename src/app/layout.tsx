@@ -4,6 +4,7 @@ import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
 import { ThemeProvider } from "@/components/theme";
 import { themeColor } from "./manifest";
+import { DeckSidebarScript } from "@/app/tu-vung/deck-sidebar-script";
 
 // Designed for Vietnamese: diacritics sit cleanly at every weight.
 const beVietnamPro = Be_Vietnam_Pro({
@@ -42,6 +43,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
+        {/* Like the theme's: marks <html> before the first paint, for the Learn Session skeleton. */}
+        <DeckSidebarScript />
         <ThemeProvider>
           {children}
           <OfflineNotice />
