@@ -71,7 +71,7 @@ describe("Notification of an accepted Friend Request", () => {
       {
         id: expect.any(String),
         type: "friend_request_accepted",
-        learner: { learnerId: minh, name: "Người học Lutrish", image: null },
+        learner: { learnerId: minh, name: "Người học Flumii", image: null },
         createdAt: acceptedAt,
         read: false,
       },

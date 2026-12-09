@@ -1,5 +1,6 @@
 import { getSessionCookie } from "better-auth/cookies";
 import { NextResponse, type NextRequest } from "next/server";
+import { RETURN_PARAM, returnPath, signInPath } from "@/lib/return-path";
 import { auth } from "@/server/auth";
 
 /** The pages for visitors, which someone signed in skips for Trang chủ. */
@@ -27,13 +28,16 @@ export async function proxy(request: NextRequest) {
   }
 
   if (VISITOR_PAGES.has(pathname)) {
+    // Someone already signed in goes where signing in would have taken them.
+    const next = returnPath(request.nextUrl.searchParams.get(RETURN_PARAM));
     return (await signedIn())
-      ? NextResponse.redirect(new URL("/", request.url))
+      ? NextResponse.redirect(new URL(next, request.url))
       : NextResponse.next();
   }
 
   if (!hasCookie) {
-    return NextResponse.redirect(new URL("/dang-nhap", request.url));
+    const signIn = signInPath(pathname + request.nextUrl.search);
+    return NextResponse.redirect(new URL(signIn, request.url));
   }
   return NextResponse.next();
 }

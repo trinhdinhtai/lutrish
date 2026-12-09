@@ -20,7 +20,7 @@ export async function loadBell(learnerId: string): Promise<Bell> {
   return {
     notifications: notifications.map((n) => ({
       id: n.id,
-      name: n.learner?.name ?? "Lutrish",
+      name: n.learner?.name ?? "Flumii",
       image: n.learner?.image ?? null,
       ...KINDS[n.type],
       ago: timeAgo(n.createdAt, now),
