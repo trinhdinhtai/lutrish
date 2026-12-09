@@ -51,6 +51,17 @@ describe("Operator", () => {
     await expect(core.asOperator(userId)).resolves.toBeDefined();
   });
 
+  it("tells an Operator's account from the others", async () => {
+    const { core, signUp, setOperator } = await createTestCore({ now });
+    const operatorId = await signUp("op@example.com");
+    const learnerId = await signUp("lan@example.com");
+    await setOperator("op@example.com", true);
+
+    expect(await core.isOperator(operatorId)).toBe(true);
+    expect(await core.isOperator(learnerId)).toBe(false);
+    expect(await core.isOperator("no-such-user")).toBe(false);
+  });
+
   it("refuses an account that does not exist", async () => {
     const { core } = await createTestCore({ now });
 
