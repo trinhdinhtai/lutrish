@@ -25,12 +25,15 @@ export function RelationshipButton({
   name,
   status,
   size = "default",
+  canUnfriend = true,
 }: {
   learnerId: string;
   /** The other Learner's name, for screen readers. */
   name: string;
   status: RelationshipStatus;
   size?: "default" | "sm";
+  /** Whether a friend comes with Huỷ kết bạn; a list kept short leaves it out. */
+  canUnfriend?: boolean;
 }) {
   const [pending, startTransition] = useTransition();
   const [running, setRunning] = useState<Action | null>(null);
@@ -104,7 +107,7 @@ export function RelationshipButton({
               <UserCheck aria-hidden />
               Bạn bè
             </Button>
-            <UnfriendButton learnerId={learnerId} name={name} size={size} />
+            {canUnfriend && <UnfriendButton learnerId={learnerId} name={name} size={size} />}
           </>
         )}
       </div>
