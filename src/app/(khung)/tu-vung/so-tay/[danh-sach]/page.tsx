@@ -23,7 +23,7 @@ import { WordsSkeleton } from "@/components/loading";
 
 type Props = PageProps<"/tu-vung/so-tay/[danh-sach]">;
 
-export const metadata: Metadata = { title: "Danh sách từ · Lutrish" };
+export const metadata: Metadata = { title: "Danh sách từ · Flumii" };
 
 /** One of the Learner's Word Lists and its Words, newest saved first. */
 export default function WordListPage({ params }: Props) {

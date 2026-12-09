@@ -8,7 +8,7 @@ import { CreateDeckForm } from "./create-deck-form";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Thêm bộ từ · Lutrish",
+  title: "Thêm bộ từ · Flumii",
   robots: { index: false },
 };
 

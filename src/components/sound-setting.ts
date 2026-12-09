@@ -5,7 +5,7 @@ import { useSyncExternalStore } from "react";
 // the choice stays in this browser.
 
 // Named for the first sound it covered; kept so earlier choices still hold.
-const STORAGE_KEY = "lutrish:feedback-sound";
+const STORAGE_KEY = "flumii:feedback-sound";
 const listeners = new Set<() => void>();
 
 /** Whether sounds are on, as the Learner last set them. */

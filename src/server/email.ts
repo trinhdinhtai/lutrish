@@ -2,7 +2,7 @@ import "server-only";
 
 type Email = { to: string; subject: string; html: string; text: string };
 
-const DEFAULT_FROM = "Lutrish <no-reply@lutrish.test>";
+const DEFAULT_FROM = "Flumii <no-reply@flumii.test>";
 
 /**
  * Sends through Brevo when BREVO_API_KEY is set, else through a local

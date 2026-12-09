@@ -19,7 +19,7 @@ import { UnfriendButton } from "@/components/unfriend-button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 
-export const metadata: Metadata = { title: "Bạn bè · Lutrish" };
+export const metadata: Metadata = { title: "Bạn bè · Flumii" };
 
 type Props = PageProps<"/ban-be">;
 

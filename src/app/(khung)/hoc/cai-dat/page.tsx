@@ -6,7 +6,7 @@ import { AccentSetting } from "./accent-setting";
 import { SoundSetting } from "./sound-setting";
 import { ThemeSetting } from "./theme-setting";
 
-export const metadata: Metadata = { title: "Cài đặt · Lutrish" };
+export const metadata: Metadata = { title: "Cài đặt · Flumii" };
 
 const section =
   "flex flex-col gap-4 rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:flex-row sm:items-center sm:justify-between";

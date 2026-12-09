@@ -4,10 +4,10 @@ import { describe, expect, it } from "vitest";
 import manifest, { THEME_COLORS, themeColor } from "./manifest";
 
 describe("the web app manifest", () => {
-  it("installs Lutrish as a standalone app in the brand colour", () => {
+  it("installs Flumii as a standalone app in the brand colour", () => {
     const m = manifest();
-    expect(m.name).toBe("Lutrish");
-    expect(m.short_name).toBe("Lutrish");
+    expect(m.name).toBe("Flumii");
+    expect(m.short_name).toBe("Flumii");
     expect(m.lang).toBe("vi");
     expect(m.start_url).toBe("/");
     expect(m.display).toBe("standalone");

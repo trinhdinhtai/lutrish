@@ -1,7 +1,7 @@
 import type { MetadataRoute, Viewport } from "next";
 
 /**
- * The phone's status bar when Lutrish runs as an app: in the light theme the
+ * The phone's status bar when Flumii runs as an app: in the light theme the
  * brand amber of --primary; in the dark theme the dark ground (.dark
  * --background in globals.css), so no bright band sits over it.
  */
@@ -17,14 +17,14 @@ export const themeColor: Viewport["themeColor"] = [
 ];
 
 /**
- * Lets a Learner add Lutrish to the home screen and open it as an app. There
+ * Lets a Learner add Flumii to the home screen and open it as an app. There
  * is no offline mode: public/sw.js only shows a page saying the app needs a
  * connection.
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Lutrish",
-    short_name: "Lutrish",
+    name: "Flumii",
+    short_name: "Flumii",
     description: "Học từ vựng tiếng Anh bằng lặp lại ngắt quãng",
     lang: "vi",
     start_url: "/",

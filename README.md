@@ -1,4 +1,4 @@
-# Lutrish
+# Flumii
 
 Ứng dụng học từ vựng tiếng Anh công việc bằng lặp lại ngắt quãng, dành cho người Việt đi làm. Thuật ngữ nghiệp vụ: xem `GLOSSARY.md`. Quyết định kiến trúc: `docs/adr/`.
 

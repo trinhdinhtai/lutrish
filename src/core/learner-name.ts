@@ -1,7 +1,7 @@
 // No database here, so client components may import it.
 
 /** What a Learner without a name is called to others. */
-export const NAMELESS_LEARNER = "Người học Lutrish";
+export const NAMELESS_LEARNER = "Người học Flumii";
 
 /**
  * What other Learners see a Learner called: their name, trimmed, or

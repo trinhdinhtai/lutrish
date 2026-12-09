@@ -9,7 +9,7 @@ import { wordListPath } from "@/app/tu-vung-labels";
 import { CreateWordListButton } from "@/app/tu-vung/word-list-controls";
 import { TopicsSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Sổ tay từ vựng · Lutrish" };
+export const metadata: Metadata = { title: "Sổ tay từ vựng · Flumii" };
 
 export default function MyListsPage() {
   return (

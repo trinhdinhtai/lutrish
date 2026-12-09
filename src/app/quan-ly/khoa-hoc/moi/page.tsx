@@ -6,7 +6,7 @@ import { CreateCourseForm } from "./create-course-form";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Thêm khoá học · Lutrish",
+  title: "Thêm khoá học · Flumii",
   robots: { index: false },
 };
 

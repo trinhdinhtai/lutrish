@@ -36,9 +36,9 @@ export const auth = betterAuth({
         const footer = `Liên kết hết hạn sau ${MAGIC_LINK_MINUTES} phút. Nếu bạn không yêu cầu, hãy bỏ qua email này.`;
         await sendEmail({
           to: email,
-          subject: "Đăng nhập Lutrish",
-          text: `Bấm vào liên kết sau để đăng nhập Lutrish:\n${url}\n\n${footer}`,
-          html: `<p>Bấm vào nút dưới đây để đăng nhập Lutrish.</p><p><a href="${escapeHtml(url)}">Đăng nhập</a></p><p>${footer}</p>`,
+          subject: "Đăng nhập Flumii",
+          text: `Bấm vào liên kết sau để đăng nhập Flumii:\n${url}\n\n${footer}`,
+          html: `<p>Bấm vào nút dưới đây để đăng nhập Flumii.</p><p><a href="${escapeHtml(url)}">Đăng nhập</a></p><p>${footer}</p>`,
         });
       },
     }),

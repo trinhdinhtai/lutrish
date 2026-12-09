@@ -85,7 +85,7 @@ export const verification = pgTable("verification", {
     .notNull(),
 });
 
-// Lutrish domain tables.
+// Flumii domain tables.
 
 export const learner = pgTable("learner", {
   id: uuid("id").primaryKey().defaultRandom(),

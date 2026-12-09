@@ -17,7 +17,7 @@ import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
 import { TodayPanel } from "@/components/today-panel";
 
-export const metadata: Metadata = { title: "Trang chủ · Lutrish" };
+export const metadata: Metadata = { title: "Trang chủ · Flumii" };
 
 /** A panel of the dashboard: white on the frost ground. */
 const panel = "rounded-2xl bg-card ring-1 ring-foreground/10";
@@ -88,12 +88,12 @@ function FirstWords() {
           Bắt đầu học từ mới
         </h2>
         <p className="max-w-prose text-sm text-muted-foreground">
-          Chọn một bộ từ của Lutrish rồi chọn những từ bạn muốn học. Từ đã học sẽ
+          Chọn một bộ từ của Flumii rồi chọn những từ bạn muốn học. Từ đã học sẽ
           được nhắc ôn lại đúng lúc sắp quên.
         </p>
       </div>
       <Link href="/tu-vung" className={buttonVariants({ size: "lg", className: "h-11 px-6" })}>
-        Xem bộ từ của Lutrish
+        Xem bộ từ của Flumii
       </Link>
     </section>
   );

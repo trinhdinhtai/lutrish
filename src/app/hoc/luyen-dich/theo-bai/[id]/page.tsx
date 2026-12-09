@@ -19,7 +19,7 @@ import { RedoButton } from "./redo-button";
 import { TranslationForm } from "./translation-form";
 import { PageSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Luyện dịch · Lutrish" };
+export const metadata: Metadata = { title: "Luyện dịch · Flumii" };
 
 export default function PassagePracticePage(
   props: PageProps<"/hoc/luyen-dich/theo-bai/[id]">,

@@ -5,7 +5,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { PageSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Tiến độ · Lutrish" };
+export const metadata: Metadata = { title: "Tiến độ · Flumii" };
 
 export default function ProgressPage() {
   return (

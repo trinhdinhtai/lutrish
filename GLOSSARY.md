@@ -1,6 +1,6 @@
 # Glossary
 
-Ngôn ngữ chung của Lutrish — ứng dụng học từ vựng tiếng Anh cho người Việt.
+Ngôn ngữ chung của Flumii — ứng dụng học từ vựng tiếng Anh cho người Việt.
 
 Các thuật ngữ dưới đây dùng trong code, tài liệu và khi trao đổi. Trên giao diện, kể cả trang của Operator, luôn dùng tên tiếng Việt thân thiện (ví dụ "chủ đề" thay cho Topic, "bài đọc" thay cho Passage), không hiện tên tiếng Anh.
 
@@ -26,7 +26,7 @@ Quan hệ giữa Learner đang xem và một Learner khác, nhìn từ phía ng�
 
 ## Profile (Hồ sơ)
 
-Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Streak** và số **Word đã học**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner không có tên thì hiện là "Người học Lutrish" và không tìm được theo tên.
+Trang công khai của một **Learner** với mọi Learner khác, kể cả khi chưa là bạn: ảnh đại diện, tên, ngày tham gia, **Streak** và số **Word đã học**. Profile không bao giờ hiện email hay Word List, Card cụ thể. Learner không có tên thì hiện là "Người học Flumii" và không tìm được theo tên.
 
 ## Notification (Thông báo)
 

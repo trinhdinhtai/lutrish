@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/card";
 import { SignInForm } from "./sign-in-form";
 
-export const metadata: Metadata = { title: "Đăng nhập · Lutrish" };
+export const metadata: Metadata = { title: "Đăng nhập · Flumii" };
 
 export default function SignInPage() {
   return (
@@ -35,7 +35,7 @@ export default function SignInPage() {
         <Link href="/chinh-sach-quyen-rieng-tu" className="underline underline-offset-4">
           chính sách quyền riêng tư
         </Link>{" "}
-        của Lutrish.
+        của Flumii.
       </p>
     </main>
   );

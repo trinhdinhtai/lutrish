@@ -9,7 +9,7 @@ import { directionFromSlug, directionSlug, sourceLang } from "@/app/hoc/luyen-di
 import { PracticeFilters } from "./practice-filters";
 import { PageSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Luyện dịch theo bài · Lutrish" };
+export const metadata: Metadata = { title: "Luyện dịch theo bài · Flumii" };
 
 type SearchParams = PageProps<"/hoc/luyen-dich/theo-bai">["searchParams"];
 

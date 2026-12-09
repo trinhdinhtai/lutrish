@@ -6,7 +6,7 @@ import { CreatePassageForm } from "./create-passage-form";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Thêm bài đọc · Lutrish",
+  title: "Thêm bài đọc · Flumii",
   robots: { index: false },
 };
 

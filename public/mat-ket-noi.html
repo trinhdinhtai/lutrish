@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0d7480" />
-    <title>Mất kết nối · Lutrish</title>
+    <title>Mất kết nối · Flumii</title>
     <script>
       // The theme picked in Cài đặt (Sáng, Tối, Theo thiết bị), as the app keeps it.
       try {
-        var t = localStorage.getItem("lutrish:theme");
+        var t = localStorage.getItem("flumii:theme");
         if (t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
           document.documentElement.classList.add("dark");
           document.querySelector('meta[name="theme-color"]').content = "#0f1a1f";
@@ -92,7 +92,7 @@
         <path d="M27 48.5Q32 48 37 48.5Q36 53 32 53Q28 53 27 48.5Z" fill="#7a2230"/>
       </svg>
       <h1>Bạn đang không có mạng</h1>
-      <p>Lutrish cần kết nối Internet để học. Hãy bật Wi‑Fi hoặc dữ liệu di động rồi thử lại.</p>
+      <p>Flumii cần kết nối Internet để học. Hãy bật Wi‑Fi hoặc dữ liệu di động rồi thử lại.</p>
       <button type="button" onclick="location.reload()">Thử lại</button>
     </main>
     <script>

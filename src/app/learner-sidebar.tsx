@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 /** The cookie the shadcn sidebar keeps its state in. */
 const COOKIE = "sidebar_state";
-const CHANGE = "lutrish:sidebar";
+const CHANGE = "flumii:sidebar";
 
 function subscribe(onChange: () => void) {
   window.addEventListener(CHANGE, onChange);

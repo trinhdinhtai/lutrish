@@ -31,7 +31,7 @@ async function deckOf(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const found = await deckOf(params);
-  return { title: `${found?.deck.topic.name ?? "Bộ từ"} · Lutrish` };
+  return { title: `${found?.deck.topic.name ?? "Bộ từ"} · Flumii` };
 }
 
 /**

@@ -14,7 +14,7 @@ import { EditCourseForm } from "./edit-course-form";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Khoá học · Lutrish",
+  title: "Khoá học · Flumii",
   robots: { index: false },
 };
 

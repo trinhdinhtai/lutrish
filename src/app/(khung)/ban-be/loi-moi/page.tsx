@@ -16,7 +16,7 @@ import {
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 
-export const metadata: Metadata = { title: "Lời mời kết bạn · Lutrish" };
+export const metadata: Metadata = { title: "Lời mời kết bạn · Flumii" };
 
 /** The Lời mời tab: the Friend Requests waiting for the Learner, newest first. */
 export default function FriendRequestsPage() {

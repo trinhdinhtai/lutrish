@@ -12,7 +12,7 @@ type Props = PageProps<"/tu-vung/[khoa-hoc]">;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const course = await core.getCourse((await params)["khoa-hoc"]);
-  return { title: `${course?.title ?? "Khoá học"} · Lutrish` };
+  return { title: `${course?.title ?? "Khoá học"} · Flumii` };
 }
 
 export default function CoursePage({ params }: Props) {

@@ -5,7 +5,7 @@
 
 ## Bối cảnh
 
-Lutrish xếp lịch ôn Card theo lặp lại ngắt quãng. Hai lựa chọn chính: SM-2 (thuật toán cổ điển của Anki, đơn giản) và FSRS (mô hình độ nhớ hiện đại, có thư viện TypeScript `ts-fsrs`).
+Flumii xếp lịch ôn Card theo lặp lại ngắt quãng. Hai lựa chọn chính: SM-2 (thuật toán cổ điển của Anki, đơn giản) và FSRS (mô hình độ nhớ hiện đại, có thư viện TypeScript `ts-fsrs`).
 
 ## Quyết định
 

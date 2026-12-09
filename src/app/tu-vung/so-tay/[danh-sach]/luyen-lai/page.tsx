@@ -12,7 +12,7 @@ import { PracticeView } from "@/components/practice-view";
 
 type Props = PageProps<"/tu-vung/so-tay/[danh-sach]/luyen-lai">;
 
-export const metadata: Metadata = { title: "Luyện lại · Danh sách từ · Lutrish" };
+export const metadata: Metadata = { title: "Luyện lại · Danh sách từ · Flumii" };
 
 /**
  * Luyện lại on one of the Learner's Word Lists, full screen like a Deck's:
