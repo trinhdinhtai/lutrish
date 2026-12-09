@@ -3,18 +3,41 @@
 import { useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import { Label } from "@/components/ui/label";
 import { authClient } from "@/lib/auth-client";
+import {
+  forgetSignInRequest,
+  rememberSignInRequest,
+  SIGN_IN_EMAIL_MINUTES,
+} from "@/lib/sign-in-request";
+import { codeErrorMessage } from "./sign-in-errors";
+
+const CODE_LENGTH = 6;
+
+type Props = {
+  /** Where to go once signed in. */
+  next: string;
+  /** Why the Learner was sent back here, if they were. */
+  initialError?: string;
+};
 
 type Status =
   | { kind: "idle" }
   | { kind: "pending" }
-  | { kind: "sent"; email: string }
   | { kind: "error"; message: string };
 
-/** Signs in with Google or by email, then goes on to `next`. */
-export function SignInForm({ next }: { next: string }) {
-  const [status, setStatus] = useState<Status>({ kind: "idle" });
+/**
+ * Signs in with Google or by email. By email, Flumii sends a link; the
+ * Learner either opens it in this browser, or types here the code the link
+ * shows in another.
+ */
+export function SignInForm({ next, initialError }: Props) {
+  const [status, setStatus] = useState<Status>(
+    initialError ? { kind: "error", message: initialError } : { kind: "idle" },
+  );
+  const [sentTo, setSentTo] = useState<string | null>(null);
+  const [code, setCode] = useState("");
   const pending = status.kind === "pending";
 
   async function signInWithGoogle() {
@@ -31,35 +54,90 @@ export function SignInForm({ next }: { next: string }) {
     }
   }
 
-  async function sendMagicLink(event: FormEvent<HTMLFormElement>) {
+  async function sendEmail(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const email = String(
       new FormData(event.currentTarget).get("email") ?? "",
     ).trim();
     setStatus({ kind: "pending" });
-    const { error } = await authClient.signIn.magicLink({
+    const { error } = await authClient.emailOtp.sendVerificationOtp({
       email,
-      callbackURL: next,
+      type: "sign-in",
     });
-    setStatus(
-      error
-        ? {
-            kind: "error",
-            message:
-              "Không gửi được email đăng nhập. Hãy kiểm tra địa chỉ và thử lại.",
-          }
-        : { kind: "sent", email },
-    );
+    if (error) {
+      setStatus({
+        kind: "error",
+        message:
+          error.status === 429
+            ? "Bạn gửi quá nhiều lần. Hãy đợi một phút rồi thử lại."
+            : "Không gửi được email đăng nhập. Hãy kiểm tra địa chỉ và thử lại.",
+      });
+      return;
+    }
+    rememberSignInRequest({ email, next });
+    setSentTo(email);
+    setStatus({ kind: "idle" });
   }
 
-  if (status.kind === "sent") {
+  async function signInWithCode(email: string, otp: string) {
+    setStatus({ kind: "pending" });
+    const { error } = await authClient.signIn.emailOtp({ email, otp });
+    if (error) {
+      setCode("");
+      setStatus({ kind: "error", message: codeErrorMessage(error) });
+      return;
+    }
+    forgetSignInRequest();
+    window.location.assign(next);
+  }
+
+  const errorMessage = status.kind === "error" && (
+    <p className="text-sm text-destructive" role="alert">
+      {status.message}
+    </p>
+  );
+
+  if (sentTo) {
     return (
-      <div className="flex flex-col gap-3 text-sm" role="status">
-        <p>
-          Đã gửi liên kết đăng nhập tới <strong>{status.email}</strong>. Mở
-          email và bấm vào liên kết để tiếp tục.
+      <div className="flex flex-col gap-4 text-sm">
+        <p role="status">
+          Đã gửi liên kết đăng nhập tới <strong>{sentTo}</strong>. Mở email và
+          bấm vào liên kết. Nếu bạn mở email trên thiết bị khác, nhập mã 6 số
+          mà liên kết cho bạn vào đây.
         </p>
-        <Button variant="outline" onClick={() => setStatus({ kind: "idle" })}>
+        <div className="flex flex-col gap-1.5">
+          <Label htmlFor="code">Mã đăng nhập</Label>
+          <InputOTP
+            id="code"
+            maxLength={CODE_LENGTH}
+            value={code}
+            onChange={setCode}
+            inputMode="numeric"
+            pattern="^[0-9]*$"
+            autoComplete="one-time-code"
+            disabled={pending}
+            aria-invalid={status.kind === "error"}
+            onComplete={(otp: string) => signInWithCode(sentTo, otp)}
+          >
+            <InputOTPGroup>
+              {Array.from({ length: CODE_LENGTH }, (_, index) => (
+                <InputOTPSlot key={index} index={index} className="size-10 text-base" />
+              ))}
+            </InputOTPGroup>
+          </InputOTP>
+          <p className="text-xs text-muted-foreground">
+            Liên kết và mã hết hạn sau {SIGN_IN_EMAIL_MINUTES} phút.
+          </p>
+        </div>
+        {errorMessage}
+        <Button
+          variant="outline"
+          onClick={() => {
+            setSentTo(null);
+            setCode("");
+            setStatus({ kind: "idle" });
+          }}
+        >
           Dùng email khác
         </Button>
       </div>
@@ -83,7 +161,7 @@ export function SignInForm({ next }: { next: string }) {
         <span className="h-px flex-1 bg-border" />
       </div>
 
-      <form className="flex flex-col gap-3" onSubmit={sendMagicLink}>
+      <form className="flex flex-col gap-3" onSubmit={sendEmail}>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="email">Email</Label>
           <Input
@@ -100,11 +178,7 @@ export function SignInForm({ next }: { next: string }) {
         </Button>
       </form>
 
-      {status.kind === "error" && (
-        <p className="text-sm text-destructive" role="alert">
-          {status.message}
-        </p>
-      )}
+      {errorMessage}
     </div>
   );
 }

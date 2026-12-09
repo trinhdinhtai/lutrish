@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { RETURN_PARAM, returnPath } from "@/lib/return-path";
+import { SIGN_IN_ERRORS } from "./sign-in-errors";
 import { SignInForm } from "./sign-in-form";
 
 export const metadata: Metadata = { title: "Đăng nhập · Flumii" };
@@ -27,8 +28,8 @@ export default function SignInPage({ searchParams }: Props) {
         <CardHeader>
           <CardTitle>Đăng nhập</CardTitle>
           <CardDescription>
-            Dùng tài khoản Google hoặc nhận liên kết đăng nhập qua email. Không
-            cần mật khẩu.
+            Dùng tài khoản Google hoặc nhận liên kết đăng nhập qua email.
+            Không cần mật khẩu.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -48,8 +49,17 @@ export default function SignInPage({ searchParams }: Props) {
   );
 }
 
-/** The form, set to return to the page the visitor came from. */
+/**
+ * The form, set to return to the page the visitor came from, and saying why
+ * they were sent back here if they were.
+ */
 async function SignInFormFor({ searchParams }: { searchParams: Props["searchParams"] }) {
   const params = await searchParams;
-  return <SignInForm next={returnPath(params[RETURN_PARAM])} />;
+  const error = Array.isArray(params.loi) ? params.loi[0] : params.loi;
+  return (
+    <SignInForm
+      next={returnPath(params[RETURN_PARAM])}
+      initialError={error ? SIGN_IN_ERRORS[error] : undefined}
+    />
+  );
 }
