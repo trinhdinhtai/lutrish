@@ -295,7 +295,7 @@ describe("Friend Requests waiting", () => {
     expect(await core.incomingFriendRequests(lan)).toEqual([
       {
         learnerId: blank,
-        name: "Người học Lutrish",
+        name: "Người học Flumii",
         image: null,
         sentAt: new Date("2026-12-02T08:00:00Z"),
       },

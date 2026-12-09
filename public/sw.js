@@ -1,11 +1,11 @@
-// Lutrish has no offline mode: study data is never cached. The worker keeps
+// Flumii has no offline mode: study data is never cached. The worker keeps
 // one static page, shown when the app is opened (or a page is loaded) with
 // no connection, in place of the browser's own error page.
 
 const OFFLINE_PAGE = "/mat-ket-noi.html";
 // Bump the version whenever mat-ket-noi.html changes, or installed apps keep
 // showing the old page.
-const CACHE = "lutrish-mat-ket-noi-v2";
+const CACHE = "flumii-mat-ket-noi-v3";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.add(OFFLINE_PAGE)));

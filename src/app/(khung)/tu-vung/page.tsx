@@ -10,7 +10,7 @@ import { BandsSkeleton } from "@/components/loading";
 import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
 import { TodayPanel, TodayPanelSkeleton } from "@/components/today-panel";
 
-export const metadata: Metadata = { title: "Từ vựng · Lutrish" };
+export const metadata: Metadata = { title: "Từ vựng · Flumii" };
 
 export default function VocabularyPage() {
   return (

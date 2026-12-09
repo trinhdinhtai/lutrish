@@ -60,7 +60,7 @@ describe("Profile", () => {
     expect(await core.profile(lan.id, "khong-phai-id")).toBeNull();
   });
 
-  it("calls a Learner with a blank name Người học Lutrish, and never shows an email", async () => {
+  it("calls a Learner with a blank name Người học Flumii, and never shows an email", async () => {
     const { core, signUp } = await createTestCore({
       now: new Date("2026-11-27T08:00:00Z"),
     });
@@ -68,7 +68,7 @@ describe("Profile", () => {
     const lan = await core.ensureLearner(await signUp("lan@example.com", "  Nguyễn Lan  "));
 
     const profile = await core.profile(lan.id, blank.id);
-    expect(profile).toMatchObject({ name: "Người học Lutrish" });
+    expect(profile).toMatchObject({ name: "Người học Flumii" });
     expect(JSON.stringify(profile)).not.toContain("an@example.com");
     expect(await core.profile(blank.id, lan.id)).toMatchObject({ name: "Nguyễn Lan" });
   });

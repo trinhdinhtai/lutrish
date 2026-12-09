@@ -12,7 +12,7 @@ import { PageSkeleton } from "@/components/loading";
 export const maxDuration = 300;
 
 export const metadata: Metadata = {
-  title: "Sinh bài đọc bằng AI · Lutrish",
+  title: "Sinh bài đọc bằng AI · Flumii",
   robots: { index: false },
 };
 

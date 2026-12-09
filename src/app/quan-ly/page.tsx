@@ -10,7 +10,7 @@ import { OperatorShell } from "./operator-shell";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Quản lý nội dung · Lutrish",
+  title: "Quản lý nội dung · Flumii",
   robots: { index: false },
 };
 

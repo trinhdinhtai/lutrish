@@ -13,7 +13,7 @@ import { LearnSessionView } from "@/components/learn-session-view";
 
 type Props = PageProps<"/tu-vung/so-tay/[danh-sach]/hoc">;
 
-export const metadata: Metadata = { title: "Học từ mới · Danh sách từ · Lutrish" };
+export const metadata: Metadata = { title: "Học từ mới · Danh sách từ · Flumii" };
 
 /**
  * A Learn Session on one of the Learner's Word Lists, full screen like a

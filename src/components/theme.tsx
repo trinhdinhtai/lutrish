@@ -13,7 +13,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   return (
     <NextThemesProvider
       attribute="class"
-      storageKey="lutrish:theme"
+      storageKey="flumii:theme"
       defaultTheme="system"
       enableSystem
       disableTransitionOnChange

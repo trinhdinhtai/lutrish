@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Brand } from "@/components/brand";
 
-export const metadata: Metadata = { title: "Chính sách quyền riêng tư · Lutrish" };
+export const metadata: Metadata = { title: "Chính sách quyền riêng tư · Flumii" };
 
 /** Where a Learner writes to ask about or delete their data. */
 const CONTACT_EMAIL = "lienhe@ngochancorner.com";
@@ -11,7 +11,7 @@ const sections = [
   {
     title: "Thông tin chúng tôi thu thập",
     items: [
-      "Khi bạn đăng nhập bằng Google: tên, địa chỉ email và ảnh đại diện trong tài khoản Google của bạn. Lutrish không đọc danh bạ, email hay bất kỳ dữ liệu nào khác trong tài khoản Google.",
+      "Khi bạn đăng nhập bằng Google: tên, địa chỉ email và ảnh đại diện trong tài khoản Google của bạn. Flumii không đọc danh bạ, email hay bất kỳ dữ liệu nào khác trong tài khoản Google.",
       "Khi bạn đăng nhập bằng email: địa chỉ email bạn nhập.",
       "Quá trình học: các thẻ bạn đã học, kết quả mỗi lần ôn, từ bạn tự thêm, danh sách từ, bản dịch bạn gõ khi luyện dịch và các cài đặt như giọng phát âm và múi giờ.",
     ],
@@ -22,7 +22,7 @@ const sections = [
       "Tạo và giữ tài khoản của bạn, cho bạn đăng nhập.",
       "Gửi liên kết đăng nhập tới email của bạn khi bạn yêu cầu.",
       "Xếp lịch ôn tập và hiện tiến độ học của bạn.",
-      "Lutrish không bán, không cho thuê dữ liệu của bạn, không dùng để quảng cáo và không gửi email quảng cáo.",
+      "Flumii không bán, không cho thuê dữ liệu của bạn, không dùng để quảng cáo và không gửi email quảng cáo.",
     ],
   },
   {
@@ -30,13 +30,13 @@ const sections = [
     items: [
       "Dữ liệu được lưu trong cơ sở dữ liệu Neon và ứng dụng chạy trên Vercel.",
       "Email đăng nhập được gửi qua Brevo, chỉ kèm địa chỉ email của bạn.",
-      "Các bên này chỉ xử lý dữ liệu để Lutrish hoạt động, không dùng cho mục đích riêng của họ.",
+      "Các bên này chỉ xử lý dữ liệu để Flumii hoạt động, không dùng cho mục đích riêng của họ.",
     ],
   },
   {
     title: "Cookie",
     items: [
-      "Lutrish chỉ dùng một cookie phiên đăng nhập để biết bạn đã đăng nhập. Không có cookie quảng cáo hay theo dõi.",
+      "Flumii chỉ dùng một cookie phiên đăng nhập để biết bạn đã đăng nhập. Không có cookie quảng cáo hay theo dõi.",
       "Một vài cài đặt trên thiết bị, như bật hay tắt âm thanh, được lưu ngay trong trình duyệt của bạn.",
     ],
   },
@@ -44,7 +44,7 @@ const sections = [
     title: "Quyền của bạn",
     items: [
       `Bạn có thể yêu cầu xem, sửa hoặc xoá toàn bộ dữ liệu của mình bằng cách gửi email tới ${CONTACT_EMAIL} từ địa chỉ email của tài khoản. Khi tài khoản bị xoá, toàn bộ tiến độ học đi kèm cũng bị xoá.`,
-      "Bạn có thể gỡ quyền truy cập của Lutrish vào tài khoản Google bất cứ lúc nào tại myaccount.google.com/permissions.",
+      "Bạn có thể gỡ quyền truy cập của Flumii vào tài khoản Google bất cứ lúc nào tại myaccount.google.com/permissions.",
     ],
   },
   {
@@ -73,7 +73,7 @@ export default function PrivacyPolicyPage() {
         </div>
 
         <p className="text-pretty">
-          Lutrish là ứng dụng học từ vựng tiếng Anh. Trang này cho biết Lutrish
+          Flumii là ứng dụng học từ vựng tiếng Anh. Trang này cho biết Flumii
           thu thập thông tin gì của bạn, dùng để làm gì và bạn có những quyền
           gì với thông tin đó.
         </p>

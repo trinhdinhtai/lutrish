@@ -24,10 +24,10 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Lutrish",
+  title: "Flumii",
   description: "Học từ vựng tiếng Anh công việc bằng lặp lại ngắt quãng",
-  // Added to the home screen on iOS, Lutrish opens full screen like an app.
-  appleWebApp: { capable: true, title: "Lutrish", statusBarStyle: "default" },
+  // Added to the home screen on iOS, Flumii opens full screen like an app.
+  appleWebApp: { capable: true, title: "Flumii", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {

@@ -18,7 +18,7 @@ import { PassageFilters } from "./passage-filters";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Bài đọc · Lutrish",
+  title: "Bài đọc · Flumii",
   robots: { index: false },
 };
 

@@ -14,7 +14,7 @@ import { SentencePairsEditor } from "./sentence-pairs-editor";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Duyệt bài đọc · Lutrish",
+  title: "Duyệt bài đọc · Flumii",
   robots: { index: false },
 };
 

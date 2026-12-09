@@ -9,7 +9,7 @@ const features = [
   },
   {
     title: "Ôn đúng lúc sắp quên",
-    body: "Lịch ôn lặp lại ngắt quãng tự xếp cho từng thẻ. Bạn chỉ cần mở Lutrish mỗi ngày và làm phần ôn tập hôm nay.",
+    body: "Lịch ôn lặp lại ngắt quãng tự xếp cho từng thẻ. Bạn chỉ cần mở Flumii mỗi ngày và làm phần ôn tập hôm nay.",
   },
   {
     title: "Lưu từ gặp ở chỗ làm",
@@ -32,7 +32,7 @@ export default function Home() {
           Học từ vựng tiếng Anh cho công việc, mỗi ngày vài phút.
         </h1>
         <p className="max-w-xl text-lg text-pretty text-muted-foreground">
-          Lutrish giúp người đi làm ở trình độ A2–B1 nhớ lâu từ vựng tiếng Anh
+          Flumii giúp người đi làm ở trình độ A2–B1 nhớ lâu từ vựng tiếng Anh
           công việc, nhờ lịch ôn tự điều chỉnh theo trí nhớ của bạn.
         </p>
         <Link href="/dang-nhap" className={buttonVariants({ size: "lg" })}>

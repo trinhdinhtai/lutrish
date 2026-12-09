@@ -14,7 +14,7 @@ import {
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Từ trong thư viện · Lutrish",
+  title: "Từ trong thư viện · Flumii",
   robots: { index: false },
 };
 

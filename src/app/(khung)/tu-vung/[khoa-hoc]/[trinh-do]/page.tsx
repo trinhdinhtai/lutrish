@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     course && level
       ? `${course.title} ${levelLabel(course.levelScale, level)}`
       : "Khoá học";
-  return { title: `${title} · Lutrish` };
+  return { title: `${title} · Flumii` };
 }
 
 export default function BandPage({ params }: Props) {

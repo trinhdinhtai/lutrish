@@ -9,7 +9,7 @@ import { ReviewCard } from "./review-card";
 import { UndoButton } from "./undo-button";
 import { PageSkeleton } from "@/components/loading";
 
-export const metadata: Metadata = { title: "Ôn tập · Lutrish" };
+export const metadata: Metadata = { title: "Ôn tập · Flumii" };
 
 export default function ReviewPage() {
   return (

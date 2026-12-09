@@ -17,7 +17,7 @@ import { AddWordForm, DeckWordList } from "./deck-words";
 import { PageSkeleton } from "@/components/loading";
 
 export const metadata: Metadata = {
-  title: "Bộ từ · Lutrish",
+  title: "Bộ từ · Flumii",
   robots: { index: false },
 };
 

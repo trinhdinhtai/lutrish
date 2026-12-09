@@ -6,7 +6,7 @@ import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 /**
  * Registers public/sw.js, which only shows a "no connection" page when a page
- * is opened offline. Lutrish has no offline mode.
+ * is opened offline. Flumii has no offline mode.
  */
 export function RegisterServiceWorker() {
   useEffect(() => {
@@ -47,7 +47,7 @@ export function OfflineNotice() {
         <WifiOff />
         <AlertTitle>Mất kết nối mạng</AlertTitle>
         <AlertDescription>
-          Lutrish cần Internet để học. Hãy kết nối lại để tiếp tục.
+          Flumii cần Internet để học. Hãy kết nối lại để tiếp tục.
         </AlertDescription>
       </Alert>
     </div>

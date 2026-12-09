@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 
-export const metadata: Metadata = { title: "Hồ sơ · Lutrish" };
+export const metadata: Metadata = { title: "Hồ sơ · Flumii" };
 
 type Props = PageProps<"/nguoi-hoc/[id]">;
 

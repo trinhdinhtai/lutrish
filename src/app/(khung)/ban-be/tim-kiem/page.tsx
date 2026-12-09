@@ -18,7 +18,7 @@ import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { SearchBox } from "./search-box";
 
-export const metadata: Metadata = { title: "Tìm bạn · Lutrish" };
+export const metadata: Metadata = { title: "Tìm bạn · Flumii" };
 
 type Props = PageProps<"/ban-be/tim-kiem">;
 
