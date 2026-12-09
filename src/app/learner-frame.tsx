@@ -139,15 +139,20 @@ async function RequestBadge() {
 /**
  * Who is signed in, as the menu of their account. On phones, which have no
  * sidebar, it also leads to Bạn bè, with how many Friend Requests wait.
+ * Operators also get the way to their pages.
  */
 async function Account({ compact = false }: { compact?: boolean }) {
   const { user, learner } = await requireLearner();
-  const requestCount = compact ? await core.incomingFriendRequestCount(learner.id) : 0;
+  const [requestCount, operator] = await Promise.all([
+    compact ? core.incomingFriendRequestCount(learner.id) : 0,
+    core.isOperator(user.id),
+  ]);
   return (
     <UserMenu
       user={{ name: user.name, email: user.email, image: user.image }}
       profileHref={profilePath(learner.id)}
       friends={compact ? { requestCount } : undefined}
+      operator={operator}
       compact={compact}
     />
   );
