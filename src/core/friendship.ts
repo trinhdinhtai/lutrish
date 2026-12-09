@@ -4,7 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
 import { foldedSql, foldName } from "./folded-name";
 import { learnerDisplayName } from "./learner-name";
-import { notifyFriendRequest, notifyFriendRequestAccepted } from "./notification";
+import { notify } from "./notification";
 import { UUID } from "./word-list";
 
 /**
@@ -120,7 +120,12 @@ export function friendships({ db, clock }: CoreDeps) {
         .insert(schema.friendship)
         .values({ ...pair(learnerId, senderId), createdAt: acceptedAt })
         .onConflictDoNothing();
-      await notifyFriendRequestAccepted(tx, learnerId, senderId, acceptedAt);
+      await notify(tx, {
+        recipientId: senderId,
+        type: "friend_request_accepted",
+        learnerId,
+        at: acceptedAt,
+      });
     });
   }
 
@@ -217,7 +222,12 @@ export function friendships({ db, clock }: CoreDeps) {
           await tx
             .insert(schema.friendRequest)
             .values({ senderId: learnerId, recipientId: other.id, createdAt: sentAt });
-          await notifyFriendRequest(tx, learnerId, other.id, sentAt);
+          await notify(tx, {
+            recipientId: other.id,
+            type: "friend_request",
+            learnerId,
+            at: sentAt,
+          });
         });
       } catch (error) {
         if (!isUniqueViolation(error)) throw error;

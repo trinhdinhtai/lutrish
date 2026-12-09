@@ -33,35 +33,26 @@ async function deleteExpired(db: Db, learnerId: string, now: Date): Promise<void
     );
 }
 
-/** Tells `recipientId` that `senderId` sent them a Friend Request. */
-export async function notifyFriendRequest(
-  db: Db,
-  senderId: string,
-  recipientId: string,
-  at: Date,
-): Promise<void> {
+/** A Notification to store: who it is for, of what type, and when. */
+type NewNotification = {
+  recipientId: string;
+  type: NotificationType;
+  /** The other Learner it is about. */
+  learnerId: string;
+  at: Date;
+};
+
+/**
+ * Stores a Notification for its recipient. A `friend_request` one points at
+ * the Friend Request its `learnerId` sent, so it goes when that does.
+ */
+export async function notify(db: Db, { recipientId, learnerId, type, at }: NewNotification) {
   await deleteExpired(db, recipientId, at);
   await db.insert(schema.notification).values({
     recipientId,
-    type: "friend_request",
-    learnerId: senderId,
-    friendRequestSenderId: senderId,
-    createdAt: at,
-  });
-}
-
-/** Tells `senderId` that `accepterId` accepted their Friend Request. */
-export async function notifyFriendRequestAccepted(
-  db: Db,
-  accepterId: string,
-  senderId: string,
-  at: Date,
-): Promise<void> {
-  await deleteExpired(db, senderId, at);
-  await db.insert(schema.notification).values({
-    recipientId: senderId,
-    type: "friend_request_accepted",
-    learnerId: accepterId,
+    type,
+    learnerId,
+    friendRequestSenderId: type === "friend_request" ? learnerId : null,
     createdAt: at,
   });
 }
@@ -109,24 +100,20 @@ export function notifications({ db, clock }: CoreDeps) {
     /** How many of `learnerId`'s Notifications are not read yet. */
     async unreadNotificationCount(learnerId: string): Promise<number> {
       await deleteExpired(db, learnerId, clock.now());
-      const [row] = await db
-        .select({ n: count() })
-        .from(schema.notification)
-        .where(
-          and(eq(schema.notification.recipientId, learnerId), isNull(schema.notification.readAt)),
-        );
+      const [row] = await db.select({ n: count() }).from(schema.notification).where(unread(learnerId));
       return row.n;
     },
 
     /** Marks every Notification `learnerId` has as read. */
     async markNotificationsRead(learnerId: string): Promise<void> {
-      await deleteExpired(db, learnerId, clock.now());
-      await db
-        .update(schema.notification)
-        .set({ readAt: clock.now() })
-        .where(
-          and(eq(schema.notification.recipientId, learnerId), isNull(schema.notification.readAt)),
-        );
+      const now = clock.now();
+      await deleteExpired(db, learnerId, now);
+      await db.update(schema.notification).set({ readAt: now }).where(unread(learnerId));
     },
   };
+}
+
+/** Matches `learnerId`'s Notifications not read yet. */
+function unread(learnerId: string) {
+  return and(eq(schema.notification.recipientId, learnerId), isNull(schema.notification.readAt));
 }

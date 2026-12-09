@@ -253,5 +253,4 @@ export type {
   LearnerSearch,
   RelationshipStatus,
 } from "./friendship";
-export { NOTIFICATION_LIMIT } from "./notification";
-export type { Notification, NotificationType } from "./notification";
+export type { Notification } from "./notification";
