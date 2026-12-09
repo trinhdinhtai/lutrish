@@ -4,6 +4,7 @@ import { useState, useTransition } from "react";
 import { Check, UserCheck, UserPlus, UserX, X } from "lucide-react";
 import type { RelationshipStatus } from "@/core/friendship";
 import { Button } from "@/components/ui/button";
+import { UnfriendButton } from "@/components/unfriend-button";
 import {
   acceptFriendRequestAction,
   declineFriendRequestAction,
@@ -16,8 +17,8 @@ type Action = (learnerId: string) => Promise<FriendActionResult>;
 
 /**
  * What the Learner looking can do about another Learner, by their
- * Relationship Status: Kết bạn, Chấp nhận or Từ chối, Huỷ lời mời, or a
- * button that only says where things stand (Bạn bè).
+ * Relationship Status: Kết bạn, Chấp nhận or Từ chối, Huỷ lời mời, or
+ * Bạn bè, which only says where things stand, with Huỷ kết bạn.
  */
 export function RelationshipButton({
   learnerId,
@@ -97,12 +98,14 @@ export function RelationshipButton({
             {label(withdrawFriendRequestAction, "Huỷ lời mời", "Đang huỷ…")}
           </Button>
         )}
-        {/* Unfriending comes with its own ticket. */}
         {status === "friends" && (
-          <Button size={size} variant="secondary" aria-disabled className="pointer-events-none">
-            <UserCheck aria-hidden />
-            Bạn bè
-          </Button>
+          <>
+            <Button size={size} variant="secondary" aria-disabled className="pointer-events-none">
+              <UserCheck aria-hidden />
+              Bạn bè
+            </Button>
+            <UnfriendButton learnerId={learnerId} name={name} size={size} />
+          </>
         )}
       </div>
       {error && (

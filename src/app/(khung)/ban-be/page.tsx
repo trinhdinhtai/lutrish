@@ -14,6 +14,7 @@ import {
   EmptyTitle,
 } from "@/components/ui/empty";
 import { Pagination, PaginationContent, PaginationItem } from "@/components/ui/pagination";
+import { UnfriendButton } from "@/components/unfriend-button";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 
@@ -61,10 +62,10 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
       <p className="text-sm text-muted-foreground">{total} người bạn</p>
       <ul className="flex flex-col divide-y rounded-xl bg-card ring-1 ring-foreground/10">
         {friends.map((friend) => (
-          <li key={friend.learnerId}>
+          <li key={friend.learnerId} className="flex items-center gap-2 pr-4">
             <Link
               href={profilePath(friend.learnerId)}
-              className="flex items-center gap-3 px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:bg-muted"
+              className="flex min-w-0 flex-1 items-center gap-3 px-4 py-3 outline-none transition-colors hover:bg-muted/60 focus-visible:bg-muted"
             >
               <LearnerAvatar name={friend.name} image={friend.image} />
               <span className="flex min-w-0 flex-1 flex-col">
@@ -75,6 +76,7 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
               </span>
               <ChevronRightIcon aria-hidden className="size-4 text-muted-foreground" />
             </Link>
+            <UnfriendButton learnerId={friend.learnerId} name={friend.name} size="sm" />
           </li>
         ))}
       </ul>

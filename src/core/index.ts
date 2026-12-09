@@ -236,6 +236,7 @@ export {
   FRIENDS_PER_PAGE,
   FriendRequestCooldownError,
   FriendRequestNotFoundError,
+  FriendshipNotFoundError,
   LearnerNotFoundError,
   SelfFriendRequestError,
 } from "./friendship";

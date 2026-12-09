@@ -4,6 +4,7 @@ import { refresh } from "next/cache";
 import {
   FriendRequestCooldownError,
   FriendRequestNotFoundError,
+  FriendshipNotFoundError,
   LearnerNotFoundError,
   SelfFriendRequestError,
 } from "@/core";
@@ -36,6 +37,12 @@ export async function withdrawFriendRequestAction(learnerId: string): Promise<Fr
   return friendAction(() => core.withdrawFriendRequest(learner.id, learnerId), learner.timezone);
 }
 
+/** Ends the signed-in Learner's Friendship with `learnerId`. */
+export async function removeFriendAction(learnerId: string): Promise<FriendActionResult> {
+  const { learner } = await requireLearner();
+  return friendAction(() => core.removeFriend(learner.id, learnerId), learner.timezone);
+}
+
 /**
  * Runs a change to the Learner's friends, then refreshes the page so its
  * lists and counts show it. A change that cannot be made gives the reason
@@ -50,6 +57,7 @@ async function friendAction(
     await change();
   } catch (e) {
     if (e instanceof FriendRequestNotFoundError) error = "Lời mời này không còn nữa.";
+    else if (e instanceof FriendshipNotFoundError) error = "Hai bạn không còn là bạn bè.";
     else if (e instanceof LearnerNotFoundError) error = "Không tìm thấy người học này.";
     else if (e instanceof SelfFriendRequestError) error = "Bạn không thể tự kết bạn với mình.";
     else if (e instanceof FriendRequestCooldownError) {
