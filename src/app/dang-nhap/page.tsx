@@ -31,7 +31,6 @@ export default function SignInPage({ searchParams }: Props) {
           <CardTitle>Đăng nhập</CardTitle>
           <CardDescription>
             Dùng tài khoản Google hoặc nhận liên kết đăng nhập qua email.
-            Không cần mật khẩu.
           </CardDescription>
         </CardHeader>
         <CardContent>

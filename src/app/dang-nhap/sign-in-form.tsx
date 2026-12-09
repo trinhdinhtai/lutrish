@@ -156,7 +156,13 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
           bấm vào liên kết. Nếu bạn mở email trên thiết bị khác, nhập mã 6 số
           mà liên kết cho bạn vào đây.
         </p>
-        <div className="flex flex-col gap-1.5">
+        <form
+          className="flex flex-col gap-3"
+          onSubmit={(event) => {
+            event.preventDefault();
+            void signInWithCode(sentTo, code);
+          }}
+        >
           <Label htmlFor="code">Mã đăng nhập</Label>
           <InputOTP
             id="code"
@@ -166,20 +172,34 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
             inputMode="numeric"
             pattern="^[0-9]*$"
             autoComplete="one-time-code"
+            autoFocus
             disabled={pending}
             aria-invalid={status.kind === "error"}
             onComplete={(otp: string) => signInWithCode(sentTo, otp)}
+            containerClassName="w-full gap-4"
           >
-            <InputOTPGroup>
-              {Array.from({ length: CODE_LENGTH }, (_, index) => (
-                <InputOTPSlot key={index} index={index} className="size-10 text-base" />
+            <InputOTPGroup className="flex-1 gap-2">
+              {[0, 1, 2].map((index) => (
+                <InputOTPSlot key={index} index={index} className="h-12 flex-1 rounded-lg border text-lg first:rounded-lg last:rounded-lg" />
+              ))}
+            </InputOTPGroup>
+            <InputOTPGroup className="flex-1 gap-2">
+              {[3, 4, 5].map((index) => (
+                <InputOTPSlot key={index} index={index} className="h-12 flex-1 rounded-lg border text-lg first:rounded-lg last:rounded-lg" />
               ))}
             </InputOTPGroup>
           </InputOTP>
+          <Button
+            type="submit"
+            size="lg"
+            disabled={pending || code.length < CODE_LENGTH}
+          >
+            Xác nhận mã
+          </Button>
           <p className="text-xs text-muted-foreground">
             Liên kết và mã hết hạn sau {SIGN_IN_EMAIL_MINUTES} phút.
           </p>
-        </div>
+        </form>
         {errorMessage}
         <Button
           variant="secondary"
