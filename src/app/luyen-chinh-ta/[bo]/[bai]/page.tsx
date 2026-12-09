@@ -3,7 +3,7 @@ import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
 import { FreshOnVisit } from "@/components/fresh-on-visit";
-import { PageSkeleton } from "@/components/loading";
+import { DictationSkeleton } from "@/components/loading";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationView } from "./dictation-view";
@@ -15,8 +15,8 @@ export const metadata: Metadata = { title: "Luyện chính tả · Flumii" };
 /** A Dictation Lesson being done, full screen like the other study sessions. */
 export default function DictationLessonPage({ params }: Props) {
   return (
-    <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 pt-4 pb-6 sm:px-6">
-      <Suspense fallback={<PageSkeleton />}>
+    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6 lg:max-w-3xl">
+      <Suspense fallback={<DictationSkeleton />}>
         <Lesson params={params} />
       </Suspense>
     </main>

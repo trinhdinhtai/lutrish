@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from "react";
 import {
   Check,
   ChevronDown,
@@ -12,10 +12,10 @@ import {
   Play,
   RotateCcw,
   TriangleAlert,
-  X,
+  Volume2,
 } from "lucide-react";
-import { LanguageLines } from "@/components/language-lines";
-import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { playFeedback } from "@/components/feedback-sound";
+import { KeyHint, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/components/ui/popover";
@@ -31,6 +31,11 @@ const PROBLEMS: Record<Problem, string> = {
   blank: "Bạn chưa gõ gì. Hãy nghe rồi gõ lại câu.",
   wrong: "Chưa đúng. Hãy nghe lại rồi sửa tiếp.",
 };
+
+/** Leaves the focus, and so a phone's keyboard, in the box when a button beside it is pressed. */
+function keepFocus(event: MouseEvent) {
+  event.preventDefault();
+}
 
 /**
  * A Dictation Lesson: the Learner hears a line, types it whole and presses
@@ -108,7 +113,11 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
     else if (isDictationRight(line, text)) {
       setProblem(null);
       setDone((before) => new Set(before).add(position));
-    } else setProblem("wrong");
+      playFeedback("right");
+    } else {
+      setProblem("wrong");
+      playFeedback("wrong");
+    }
   }
 
   function onKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
@@ -124,131 +133,263 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
 
   return (
     <>
-      <header className="flex items-center gap-2">
-        <Link
-          href={listHref}
-          aria-label="Thoát bài chính tả"
-          className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2 shrink-0" })}
-        >
-          <X />
-        </Link>
-        <div className="flex min-w-0 flex-1 flex-col">
-          <h1 className="truncate font-medium">{lesson.title}</h1>
-          <p className="truncate text-sm text-muted-foreground">{collection.name}</p>
-        </div>
-      </header>
+      <h1 className="sr-only">Luyện chính tả: {lesson.title}</h1>
+      <SessionHeader
+        backHref={listHref}
+        exitLabel="Thoát bài chính tả"
+        deckName={lesson.title}
+        modeName={collection.name}
+        aside={<LinePicker count={lines.length} position={position} done={done} onPick={goTo} />}
+      >
+        <LinesDone count={lines.length} position={position} done={done} />
+      </SessionHeader>
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
       <audio ref={player} src={line.audio} preload="auto" onError={() => setFailed(true)} />
       {next && <audio key={next.audio} src={next.audio} preload="auto" />}
 
+      {/* Two halves, as the card of a Learn Session: what is heard, then what is written. */}
       <section
+        data-typing-card
         aria-label={`Câu ${position + 1} trên ${lines.length}`}
-        className="flex flex-col gap-4 rounded-2xl bg-card p-4 ring-1 ring-foreground/10 sm:p-5"
-      >
-        <div className="flex items-center justify-between gap-2">
-          <Button variant="ghost" size="icon-lg" aria-label="Câu trước" disabled={position === 0} onClick={() => goTo(position - 1)}>
-            <ChevronLeft />
-          </Button>
-          <LinePicker count={lines.length} position={position} done={done} onPick={goTo} />
-          <Button variant="ghost" size="icon-lg" aria-label="Câu sau" disabled={!next} onClick={() => goTo(position + 1)}>
-            <ChevronRight />
-          </Button>
-        </div>
-
-        {failed ? (
-          <Alert variant="destructive">
-            <TriangleAlert aria-hidden />
-            <AlertTitle>Không tải được âm thanh của câu này</AlertTitle>
-            <AlertDescription>Hãy kiểm tra kết nối mạng rồi thử lại.</AlertDescription>
-            <Button variant="outline" className="col-start-2 mt-2 justify-self-start text-foreground" onClick={pressPlay}>
-              <RotateCcw aria-hidden />
-              Thử lại
-            </Button>
-          </Alert>
-        ) : (
-          <Button
-            variant={started ? "outline" : "default"}
-            size="lg"
-            className="h-12 text-base"
-            onClick={pressPlay}
-          >
-            {started ? <RotateCcw aria-hidden /> : <Play aria-hidden />}
-            {started ? "Nghe lại từ đầu" : "Nghe câu này"}
-          </Button>
+        className={cn(
+          "flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10",
+          right && "motion-safe:animate-answer-pop",
+          problem === "wrong" && "motion-safe:animate-answer-shake",
         )}
-
-        <div className="flex flex-col gap-2">
-          <Label htmlFor="cau-vua-nghe">Gõ lại câu vừa nghe</Label>
-          <Textarea
-            ref={input}
-            id="cau-vua-nghe"
-            lang="en"
-            rows={2}
-            value={text}
-            // One line of speech: a pasted or composed line break is a space.
-            onChange={(event) => {
-              setTyped({ ...typed, [position]: event.target.value.replace(/\n/g, " ") });
-              setProblem(null);
-            }}
-            onKeyDown={onKeyDown}
-            readOnly={right}
-            aria-invalid={problem === "wrong" || undefined}
-            aria-describedby="ket-qua"
-            autoCapitalize="off"
-            autoCorrect="off"
-            autoComplete="off"
-            spellCheck={false}
-            enterKeyHint="done"
-            className="md:text-base"
-          />
+      >
+        <div className="flex flex-1 basis-0 flex-col items-center justify-center px-5 py-6 sm:px-8">
+          {failed ? (
+            <div role="alert" className="flex flex-col items-center gap-4 text-center">
+              <TriangleAlert aria-hidden className="size-8 text-destructive" />
+              <div className="flex flex-col gap-1">
+                <p className="font-medium">Không tải được âm thanh của câu này</p>
+                <p className="text-sm text-muted-foreground">Hãy kiểm tra kết nối mạng rồi thử lại.</p>
+              </div>
+              <Button variant="outline" size="lg" className="h-11 px-5" onClick={pressPlay}>
+                <RotateCcw aria-hidden />
+                Thử lại
+              </Button>
+            </div>
+          ) : (
+            <ListenButton player={player} started={started} onListen={pressPlay} />
+          )}
         </div>
 
-        <div id="ket-qua" aria-live="polite" className="flex flex-col gap-3 empty:hidden">
-          {problem && (
-            <p className={cn("flex items-center gap-2", problem === "wrong" && "text-destructive")}>
-              {problem === "wrong" && <CircleX aria-hidden className="size-5 shrink-0" />}
-              {PROBLEMS[problem]}
-            </p>
-          )}
-          {right && (
-            <>
-              <p className="flex items-center gap-2 font-medium">
-                <CircleCheck aria-hidden className="size-5 shrink-0 text-primary" />
-                Đúng rồi!
+        <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8">
+          <div className={cn("flex w-full flex-col items-center", right && "gap-1")}>
+            {/* Right, the box steps back to what was typed, to hold against the line as written. */}
+            <Label htmlFor="cau-vua-nghe" className={right ? "text-xs text-muted-foreground" : "sr-only"}>
+              {right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
+            </Label>
+            <Textarea
+              ref={input}
+              id="cau-vua-nghe"
+              lang="en"
+              rows={1}
+              placeholder="Gõ lại câu bạn nghe được"
+              value={text}
+              // One line of speech: a pasted or composed line break is a space.
+              onChange={(event) => {
+                setTyped({ ...typed, [position]: event.target.value.replace(/\n/g, " ") });
+                setProblem(null);
+              }}
+              onKeyDown={onKeyDown}
+              readOnly={right}
+              aria-invalid={problem === "wrong" || undefined}
+              aria-describedby="ket-qua"
+              autoCapitalize="off"
+              autoCorrect="off"
+              autoComplete="off"
+              spellCheck={false}
+              enterKeyHint="done"
+              // Written on the card, as in Viết lại: an underline rather than a box.
+              className={cn(
+                "min-h-0 max-w-xl resize-none rounded-none border-0 bg-transparent px-0 text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
+                right
+                  ? "py-0 text-base text-muted-foreground md:text-base"
+                  : "border-b-2 border-input pt-0 pb-2 text-xl font-medium placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive sm:text-2xl md:text-2xl",
+              )}
+            />
+          </div>
+
+          <div id="ket-qua" aria-live="polite" className="flex min-h-6 max-w-xl flex-col items-center gap-2">
+            {problem && (
+              <p
+                className={cn(
+                  "flex items-center gap-2",
+                  problem === "wrong" ? "font-medium text-destructive" : "text-muted-foreground",
+                )}
+              >
+                {problem === "wrong" && <CircleX aria-hidden className="size-5 shrink-0" />}
+                {PROBLEMS[problem]}
               </p>
-              <LanguageLines
-                className="rounded-xl bg-muted/50 p-3"
-                lines={[
-                  { lang: "en", text: line.english, className: "font-medium" },
-                  { lang: "vi", text: line.vietnamese },
-                ]}
-              />
-            </>
-          )}
+            )}
+            {right && (
+              <>
+                <p className="flex items-center gap-1.5 text-sm font-medium text-primary">
+                  <CircleCheck aria-hidden className="size-4 shrink-0" />
+                  Đúng rồi!
+                </p>
+                <p lang="en" className="text-xl font-semibold tracking-tight text-balance sm:text-2xl">
+                  {line.english}
+                </p>
+                <p className="text-muted-foreground text-balance">{line.vietnamese}</p>
+              </>
+            )}
+          </div>
         </div>
+      </section>
 
+      {/* Within reach of a thumb, and in sight over a phone's keyboard. */}
+      <div className="sticky bottom-0 -mx-4 -mb-6 flex gap-2 bg-background/95 px-4 pt-2 pb-4 backdrop-blur-sm sm:-mx-6 sm:px-6">
+        <Button
+          variant="outline"
+          className="size-12 bg-card hover:bg-muted dark:bg-card"
+          aria-label="Câu trước"
+          disabled={position === 0}
+          onMouseDown={keepFocus}
+          onClick={() => goTo(position - 1)}
+        >
+          <ChevronLeft />
+        </Button>
         {!right ? (
           // Until the first listen, that is the one amber button.
           <Button
             variant={started ? "default" : "outline"}
-            size="lg"
-            className="h-12 text-base"
+            className={cn("h-12 flex-1 text-base", !started && "bg-card hover:bg-muted dark:bg-card")}
+            onMouseDown={keepFocus}
             onClick={check}
           >
             Kiểm tra
+            <KeyHint>Enter</KeyHint>
           </Button>
         ) : next ? (
-          <Button size="lg" className="h-12 text-base" onClick={() => goTo(position + 1)}>
+          <Button
+            className="h-12 flex-1 text-base"
+            onMouseDown={keepFocus}
+            onClick={() => goTo(position + 1)}
+          >
             Câu tiếp theo
+            <KeyHint>Enter</KeyHint>
           </Button>
         ) : (
-          <Link href={listHref} className={buttonVariants({ size: "lg", className: "h-12 text-base" })}>
+          <Link href={listHref} className={buttonVariants({ className: "h-12 flex-1 text-base" })}>
             Chọn bài khác
           </Link>
         )}
-      </section>
+        <Button
+          variant="outline"
+          className="size-12 bg-card hover:bg-muted dark:bg-card"
+          aria-label="Câu sau"
+          disabled={!next}
+          onMouseDown={keepFocus}
+          onClick={() => goTo(position + 1)}
+        >
+          <ChevronRight />
+        </Button>
+      </div>
     </>
+  );
+}
+
+/**
+ * Plays the line from its start. While it plays, a ring around the button
+ * fills as far as it has got.
+ */
+function ListenButton({
+  player,
+  started,
+  onListen,
+}: {
+  player: RefObject<HTMLAudioElement | null>;
+  started: boolean;
+  onListen: () => void;
+}) {
+  const [playing, setPlaying] = useState(false);
+  /** How much of the line has been heard, from 0 to 1. */
+  const [heard, setHeard] = useState(0);
+
+  useEffect(() => {
+    const audio = player.current;
+    if (!audio) return;
+    const follow = () => {
+      setPlaying(!audio.paused && !audio.ended);
+      setHeard(audio.duration ? audio.currentTime / audio.duration : 0);
+    };
+    const events = ["play", "timeupdate", "pause", "ended", "emptied"];
+    events.forEach((event) => audio.addEventListener(event, follow));
+    return () => events.forEach((event) => audio.removeEventListener(event, follow));
+  }, [player]);
+
+  const Icon = playing ? Volume2 : started ? RotateCcw : Play;
+  return (
+    <Button
+      variant="ghost"
+      className="group h-auto flex-col gap-3 rounded-2xl p-3 text-base hover:bg-transparent dark:hover:bg-transparent"
+      onMouseDown={keepFocus}
+      onClick={onListen}
+    >
+      <span
+        className={cn(
+          "relative grid size-24 place-items-center rounded-full transition-colors duration-200",
+          started
+            ? "bg-primary/10 text-primary group-hover:bg-primary/15"
+            : "bg-primary text-primary-foreground group-hover:bg-primary/80",
+        )}
+      >
+        <svg
+          aria-hidden
+          viewBox="0 0 100 100"
+          className={cn(
+            "absolute inset-0 size-full -rotate-90 transition-opacity duration-300",
+            !playing && "opacity-0",
+          )}
+        >
+          <circle
+            cx="50"
+            cy="50"
+            r="48"
+            fill="none"
+            strokeWidth="4"
+            strokeLinecap="round"
+            pathLength={1}
+            strokeDasharray={1}
+            strokeDashoffset={1 - heard}
+            // The browser tells how far it has got about four times a second.
+            className="stroke-primary transition-[stroke-dashoffset] duration-300 ease-linear"
+          />
+        </svg>
+        <Icon aria-hidden className="size-9" />
+      </span>
+      {started ? "Nghe lại" : "Nghe câu này"}
+    </Button>
+  );
+}
+
+/** A mark for each line: filled once typed right, and thicker for the one shown. */
+function LinesDone({ count, position, done }: { count: number; position: number; done: ReadonlySet<number> }) {
+  return (
+    <div
+      role="progressbar"
+      aria-label="Số câu đã gõ đúng"
+      aria-valuemin={0}
+      aria-valuemax={count}
+      aria-valuenow={done.size}
+      aria-valuetext={`${done.size}/${count} câu`}
+      className="flex h-2 items-center gap-1"
+    >
+      {Array.from({ length: count }, (_, i) => (
+        <span
+          key={i}
+          className={cn(
+            "flex-1 rounded-full transition-[height,background-color] duration-200",
+            i === position ? "h-2" : "h-1",
+            done.has(i) ? "bg-primary" : i === position ? "bg-foreground/40" : "bg-foreground/10",
+          )}
+        />
+      ))}
+    </div>
   );
 }
 
@@ -268,13 +409,13 @@ function LinePicker({
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
-        render={<Button variant="ghost" size="lg" className="tabular-nums" />}
+        render={<Button variant="ghost" size="lg" className="-mr-2 text-base tabular-nums" />}
         aria-label={`Câu ${position + 1} / ${count}, chọn câu khác`}
       >
         {position + 1} / {count}
         <ChevronDown aria-hidden />
       </PopoverTrigger>
-      <PopoverContent>
+      <PopoverContent align="end">
         <PopoverTitle>Chuyển tới câu</PopoverTitle>
         <ol className="grid max-h-64 grid-cols-5 gap-1.5 overflow-y-auto p-1">
           {Array.from({ length: count }, (_, i) => (
