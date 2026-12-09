@@ -59,6 +59,13 @@ export class FriendRequestNotFoundError extends Error {
   }
 }
 
+export class FriendshipNotFoundError extends Error {
+  constructor() {
+    super("These Learners are not friends");
+    this.name = "FriendshipNotFoundError";
+  }
+}
+
 /** How long after a decline the sender must wait to invite the same Learner again. */
 const DECLINE_COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -112,6 +119,31 @@ export function friendships({ db, clock }: CoreDeps) {
     /** Withdraws the Friend Request `learnerId` sent `recipientId`, still waiting. */
     async withdrawFriendRequest(learnerId: string, recipientId: string): Promise<void> {
       await deleteRequest(db, learnerId, recipientId);
+    },
+
+    /**
+     * Ends the Friendship between `learnerId` and `friendId`: both are
+     * back to not yet friends and may invite each other again at once,
+     * whatever either declined before; `friendId` is not told.
+     */
+    async removeFriend(learnerId: string, friendId: string): Promise<void> {
+      if (!UUID.test(learnerId) || !UUID.test(friendId)) throw new FriendshipNotFoundError();
+      await db.transaction(async (tx) => {
+        const deleted = await tx
+          .delete(schema.friendship)
+          .where(pairIs(learnerId, friendId))
+          .returning({ learnerAId: schema.friendship.learnerAId });
+        if (deleted.length === 0) throw new FriendshipNotFoundError();
+        const { friendRequestDecline: decline } = schema;
+        await tx
+          .delete(decline)
+          .where(
+            or(
+              and(eq(decline.senderId, learnerId), eq(decline.recipientId, friendId)),
+              and(eq(decline.senderId, friendId), eq(decline.recipientId, learnerId)),
+            ),
+          );
+      });
     },
 
     /**
@@ -271,6 +303,15 @@ function pair(one: string, other: string) {
   [one, other] = [one.toLowerCase(), other.toLowerCase()];
   const [learnerAId, learnerBId] = one < other ? [one, other] : [other, one];
   return { learnerAId, learnerBId };
+}
+
+/** Matches the Friendship row of the two Learners. */
+function pairIs(one: string, other: string) {
+  const { learnerAId, learnerBId } = pair(one, other);
+  return and(
+    eq(schema.friendship.learnerAId, learnerAId),
+    eq(schema.friendship.learnerBId, learnerBId),
+  );
 }
 
 async function statusOf(db: Db, viewerId: string, otherId: string): Promise<RelationshipStatus> {

@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   FriendRequestCooldownError,
   FriendRequestNotFoundError,
+  FriendshipNotFoundError,
   LearnerNotFoundError,
   SelfFriendRequestError,
 } from "./friendship";
@@ -227,6 +228,52 @@ describe("Withdrawing a Friend Request", () => {
     );
     await expect(core.withdrawFriendRequest(lan, "khong-phai-id")).rejects.toThrow(
       FriendRequestNotFoundError,
+    );
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+  });
+});
+
+describe("Unfriending", () => {
+  it("leaves both Learners as not yet friends, free to invite each other again at once", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.acceptFriendRequest(minh, lan);
+
+    await core.removeFriend(minh, lan);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("none");
+    expect(await core.relationshipStatus(minh, lan)).toBe("none");
+    expect((await core.friends(lan)).total).toBe(0);
+    expect(await core.sendFriendRequest(minh, lan)).toBe("sent");
+    await core.withdrawFriendRequest(minh, lan);
+    expect(await core.sendFriendRequest(lan, minh)).toBe("sent");
+  });
+
+  it("lets either Learner invite again at once, even after an earlier decline", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+    await core.declineFriendRequest(minh, lan);
+    await core.sendFriendRequest(minh, lan);
+    await core.acceptFriendRequest(lan, minh);
+
+    await core.removeFriend(minh, lan);
+
+    expect(await core.sendFriendRequest(lan, minh)).toBe("sent");
+  });
+
+  it("can only end a Friendship there is", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await expect(core.removeFriend(lan, minh)).rejects.toThrow(FriendshipNotFoundError);
+    await expect(core.removeFriend(lan, "khong-phai-id")).rejects.toThrow(
+      FriendshipNotFoundError,
     );
     expect(await core.relationshipStatus(lan, minh)).toBe("sent");
   });
