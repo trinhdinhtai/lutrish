@@ -80,8 +80,6 @@ describe("Operator editing Library Words", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
-      definition: "",
-      definitionTranslation: "",
       term: "Agenda",
       meaning: "chương trình họp",
     };
@@ -105,9 +103,9 @@ describe("Operator editing Library Words", () => {
     expect(await definitions()).toEqual(["a list of things to discuss", "danh sách việc cần bàn"]);
 
     await operator.editLibraryWord(agenda, { ...wordInput("agenda"), definition: "a plan" });
-    expect(await definitions()).toEqual(["a plan", ""]);
+    expect(await definitions()).toEqual(["a plan", "một từ chỉ agenda"]);
 
-    await operator.editLibraryWord(agenda, wordInput("agenda"));
+    await operator.editLibraryWord(agenda, { ...wordInput("agenda"), definition: "", definitionTranslation: "" });
     expect(await definitions()).toEqual(["", ""]);
   });
 
@@ -126,7 +124,7 @@ describe("Operator editing Library Words", () => {
 
     expect(error).toBeInstanceOf(LibraryWordInputError);
     expect((error as LibraryWordInputError).fields).toEqual(["meaning", "definitionTranslation"]);
-    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("");
+    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("a word for agenda");
   });
 
   it("refuses an edit that makes a Word the library has, or leaves a field blank", async () => {
@@ -144,8 +142,6 @@ describe("Operator editing Library Words", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
-      definition: "",
-      definitionTranslation: "",
     });
   });
 

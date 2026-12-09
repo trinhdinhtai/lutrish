@@ -151,8 +151,8 @@ describe("Curated Deck import", () => {
         ipaUs: "/ˈskedʒuːl/",
         audioUk: null,
         audioUs: null,
-        definition: "",
-        definitionTranslation: "",
+        definition: "a word for schedule",
+        definitionTranslation: "một từ chỉ schedule",
         example: "Let's schedule a call.",
         exampleTranslation: "Hãy lên lịch một cuộc gọi.",
       },
@@ -160,7 +160,7 @@ describe("Curated Deck import", () => {
     ]);
   });
 
-  it("keeps a Word's Definition, tidied, in English and Vietnamese, or none when left out", async () => {
+  it("keeps a Word's Definition, tidied, in English and Vietnamese", async () => {
     const { core } = await createTestCore({ now });
     const agenda = word("agenda", {
       definition: " a list of things  to discuss ",
@@ -169,7 +169,7 @@ describe("Curated Deck import", () => {
 
     await core.importContent({
       courses: [toeic],
-      decks: [edited(meetings, { words: [agenda, word("minutes", { definition: "" })] })],
+      decks: [edited(meetings, { words: [agenda] })],
     });
 
     expect((await core.getCuratedDeck("hop-hanh"))?.words).toMatchObject([
@@ -178,7 +178,6 @@ describe("Curated Deck import", () => {
         definition: "a list of things to discuss",
         definitionTranslation: "danh sách việc cần bàn",
       },
-      { term: "minutes", definition: "", definitionTranslation: "" },
     ]);
   });
 
@@ -539,6 +538,31 @@ describe("Curated Deck import", () => {
       ]);
     });
 
+    it("rejects a Word missing either half of its Definition", async () => {
+      const { core } = await createTestCore({ now });
+
+      expect(
+        await problemsOf(
+          core.importContent({
+            courses: [toeic],
+            decks: [
+              edited(meetings, {
+                words: [
+                  { ...word("agenda"), definitionTranslation: undefined },
+                  word("minutes", { definition: "  " }),
+                  word("memo"),
+                ],
+              }),
+            ],
+          }),
+        ),
+      ).toEqual([
+        "decks/hop-hanh.json: words[0].definitionVi: must be a non-empty string",
+        "decks/hop-hanh.json: words[1].definition: must be a non-empty string",
+      ]);
+      expect(await core.listCuratedDecks()).toEqual([]);
+    });
+
     it("rejects a Definition that is not text or is longer than 200 characters", async () => {
       const { core } = await createTestCore({ now });
 
@@ -560,7 +584,7 @@ describe("Curated Deck import", () => {
           }),
         ),
       ).toEqual([
-        "decks/hop-hanh.json: words[0].definition: must be a string",
+        "decks/hop-hanh.json: words[0].definition: must be a non-empty string",
         "decks/hop-hanh.json: words[1].definitionVi: must be at most 200 characters",
       ]);
       expect(await core.listCuratedDecks()).toEqual([]);
