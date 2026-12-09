@@ -99,7 +99,7 @@ function SidebarMenuItems({
   requestBadge,
 }: Badges & { pathname: string | null }) {
   return (
-    <SidebarMenu>
+    <SidebarMenu className="gap-1">
       {ITEMS.map((item) => {
         if (item.soon) {
           return (
