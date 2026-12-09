@@ -204,7 +204,7 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
                   key={index}
                   index={index}
                   aria-invalid={status.kind === "error"}
-                  className="h-12 flex-1 rounded-lg border text-lg first:rounded-lg last:rounded-lg"
+                  className="h-12 flex-1 rounded-lg border font-mono text-xl font-medium first:rounded-lg last:rounded-lg"
                 />
               ))}
             </InputOTPGroup>
@@ -214,7 +214,7 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
                   key={index}
                   index={index}
                   aria-invalid={status.kind === "error"}
-                  className="h-12 flex-1 rounded-lg border text-lg first:rounded-lg last:rounded-lg"
+                  className="h-12 flex-1 rounded-lg border font-mono text-xl font-medium first:rounded-lg last:rounded-lg"
                 />
               ))}
             </InputOTPGroup>

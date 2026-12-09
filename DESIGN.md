@@ -182,7 +182,7 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 **Display Font:** Be Vietnam Pro (via `next/font`, subsets latin + vietnamese)
 **Body Font:** Be Vietnam Pro
 **Term Font:** Bricolage Grotesque (via `next/font`, subset latin, `opsz` axis)
-**Label/Mono Font:** none distinct
+**Mono Font:** Google Sans Code (via `next/font`, subset latin)
 
 **Character:** One humanist sans that handles Vietnamese diacritics cleanly; hierarchy comes from size and weight. The one exception is the English Word being learned: set large on a card, it takes a display face so the content to learn stands apart from the Vietnamese interface around it.
 
@@ -193,6 +193,7 @@ Chart tokens (`--chart-1..5`) are also untouched greyscale defaults; treat them 
 - **Body** (400, 0.875rem): the workhorse; most UI text and descriptions. Inputs are 1rem on mobile to prevent zoom, 0.875rem from `md`.
 - **Label** (500, 0.75rem): badges, meta and counts.
 - **Term** (Bricolage Grotesque 700, 3rem / 2.25rem on mobile): the English Word on lesson and review cards (`font-term`), nothing else. Its IPA, example sentence and every smaller English word stay in Be Vietnam Pro, which has the IPA glyphs and reads better small.
+- **Code** (Google Sans Code 500 to 600, 1.25rem in the boxes / 2.25rem when shown to copy): the six-digit sign-in code (`font-mono`), nothing else.
 
 ### Named Rules
 **The Three Weights Rule.** Be Vietnam Pro loads only 400, 500 and 600. Never use 700 or above in it; emphasis comes from 600 at most. The Term face at 700 is the single exception.
@@ -261,7 +262,7 @@ The Flumii wordmark, 46px tall: the mascot, a sloth hatching from an egg and lif
 ### Don't:
 - **Don't** add drop shadows.
 - **Don't** use amber for decoration, headings or large background fills.
-- **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned.
+- **Don't** use font weights above 600 or a second typeface, except Bricolage Grotesque for the Word being learned and Google Sans Code for the sign-in code.
 - **Don't** use native `<select>` or other unstyled form controls.
 - **Don't** design against the chart tokens; they are unbranded defaults.
 - **Don't** hard-code white, black or named Tailwind colors; they break in the dark theme.

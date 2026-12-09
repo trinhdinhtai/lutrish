@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Be_Vietnam_Pro, Bricolage_Grotesque } from "next/font/google";
+import { Be_Vietnam_Pro, Bricolage_Grotesque, Google_Sans_Code } from "next/font/google";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
@@ -23,6 +23,15 @@ const bricolage = Bricolage_Grotesque({
   axes: ["opsz"],
 });
 
+// Sign-in codes: every digit as wide as the next, and 0 told from O. Only the
+// sign-in pages show one, so the others don't preload it.
+const googleSansCode = Google_Sans_Code({
+  variable: "--font-mono",
+  subsets: ["latin"],
+  weight: "variable",
+  preload: false,
+});
+
 export const metadata: Metadata = {
   title: "Flumii",
   description: "Học từ vựng tiếng Anh công việc bằng lặp lại ngắt quãng",
@@ -40,7 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     // hydrates; suppressHydrationWarning lets those attributes stand.
     <html
       lang="vi"
-      className={`${beVietnamPro.variable} ${bricolage.variable} h-full antialiased`}
+      className={`${beVietnamPro.variable} ${bricolage.variable} ${googleSansCode.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">

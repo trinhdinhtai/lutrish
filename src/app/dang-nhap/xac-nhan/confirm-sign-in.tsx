@@ -75,7 +75,7 @@ export function ConfirmSignIn({ email, otp, sameBrowser, next }: Props) {
         </p>
       </div>
       <p
-        className="text-center font-mono text-4xl font-semibold tracking-[0.3em] tabular-nums"
+        className="pl-[0.3em] text-center font-mono text-4xl font-semibold tracking-[0.3em]"
         aria-label={`Mã đăng nhập: ${otp.split("").join(" ")}`}
       >
         {otp}
