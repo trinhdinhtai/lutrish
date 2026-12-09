@@ -4,6 +4,8 @@ import type { CoreDeps, Db } from ".";
 import { courseEditing, courses } from "./course";
 import { curatedDeckEditing } from "./curated-deck";
 import { deckWordEditing } from "./deck-words";
+import { dictationCollectionEditing } from "./dictation-collection";
+import { dictationLessonEditing } from "./dictation-lesson";
 import { libraryWordEditing } from "./library-word";
 import { passageEditing } from "./passage";
 import { passageGeneration } from "./passage-generation";
@@ -49,6 +51,8 @@ export function operators(deps: CoreDeps) {
         ...topicEditing(deps),
         ...passageEditing(deps),
         ...passageGeneration(deps),
+        ...dictationCollectionEditing(deps),
+        ...dictationLessonEditing(deps),
       };
     },
   };

@@ -49,6 +49,22 @@ export default function OperatorPage() {
         </Link>
       </section>
       <section className="flex flex-col gap-2">
+        <h2 className="text-xl font-semibold tracking-tight">Luyện chính tả</h2>
+        <p className="text-muted-foreground">
+          Quản lý bộ bài nghe và soạn bài chính tả để người học nghe rồi gõ lại.
+        </p>
+        <Link
+          href="/quan-ly/luyen-chinh-ta"
+          className={buttonVariants({
+            variant: "outline",
+            className: "mt-2 self-start",
+          })}
+        >
+          Quản lý luyện chính tả
+          <ArrowRight />
+        </Link>
+      </section>
+      <section className="flex flex-col gap-2">
         <h2 className="text-xl font-semibold tracking-tight">Chủ đề bài đọc</h2>
         <p className="text-muted-foreground">
           Chủ đề của bài đọc trong Luyện dịch. Bộ từ dùng danh sách chủ đề từ

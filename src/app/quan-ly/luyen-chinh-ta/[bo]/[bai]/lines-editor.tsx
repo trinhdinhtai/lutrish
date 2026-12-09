@@ -1,0 +1,255 @@
+"use client";
+
+import { useRef, useState, useTransition, type ReactNode } from "react";
+import { ArrowDown, ArrowUp, Plus, Trash2 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { Textarea } from "@/components/ui/textarea";
+import type { DictationLine, DictationVoice } from "@/core";
+import { moveLineAction, removeLineAction, saveLineAction } from "../../actions";
+import {
+  formatAcceptedSpellings,
+  formatNameHints,
+  parseAcceptedSpellings,
+  parseNameHints,
+  VOICE_ITEMS,
+} from "../../labels";
+import { IconButton } from "../../icon-button";
+
+/** Every line of a draft Dictation Lesson, each editable, and a form for one more. */
+export function LinesEditor({ lessonId, lines }: { lessonId: string; lines: DictationLine[] }) {
+  return (
+    <section className="flex flex-col gap-4">
+      <h2 className="text-lg font-semibold tracking-tight">Các câu ({lines.length})</h2>
+      {lines.length === 0 && (
+        <p className="text-muted-foreground">Bài chưa có câu nào. Thêm câu đầu tiên ở dưới.</p>
+      )}
+      <ol className="flex flex-col gap-4">
+        {lines.map((line) => (
+          <li key={`${line.position}:${JSON.stringify(line)}`}>
+            <LineForm lessonId={lessonId} line={line} count={lines.length} />
+          </li>
+        ))}
+      </ol>
+      <LineForm key={lines.length} lessonId={lessonId} count={lines.length} />
+    </section>
+  );
+}
+
+function LineForm({
+  lessonId,
+  line,
+  count,
+}: {
+  lessonId: string;
+  /** The line to edit; none for a new line. */
+  line?: DictationLine;
+  count: number;
+}) {
+  const formRef = useRef<HTMLFormElement>(null);
+  const [errors, setErrors] = useState<string[]>([]);
+  const [dirty, setDirty] = useState(false);
+  const [pending, startTransition] = useTransition();
+  const position = line?.position ?? null;
+  const id = `line-${position ?? "new"}`;
+
+  function save(formData: FormData) {
+    const text = (name: string) => String(formData.get(name) ?? "");
+    const spellings = parseAcceptedSpellings(text("acceptedSpellings"));
+    if (spellings.errors.length > 0) {
+      setErrors(spellings.errors);
+      return;
+    }
+    startTransition(async () => {
+      const result = await saveLineAction(lessonId, position, {
+        speaker: text("speaker"),
+        voice: text("voice") as DictationVoice,
+        english: text("english"),
+        vietnamese: text("vietnamese"),
+        nameHints: parseNameHints(text("nameHints")),
+        acceptedSpellings: spellings.spellings,
+      });
+      setErrors(result.errors);
+      if (result.errors.length === 0) {
+        setDirty(false);
+        if (position === null) formRef.current?.reset();
+      }
+    });
+  }
+
+  const busy = (action: () => Promise<void>) => () => startTransition(action);
+
+  return (
+    <form
+      ref={formRef}
+      // Not `action`: React would clear the fields after a save that failed.
+      onSubmit={(event) => {
+        event.preventDefault();
+        save(new FormData(event.currentTarget));
+      }}
+      onChange={() => setDirty(true)}
+      aria-label={position === null ? "Câu mới" : `Câu ${position + 1}`}
+      className="flex flex-col gap-4 rounded-xl p-4 ring-1 ring-foreground/10"
+    >
+      <div className="flex items-center justify-between gap-2">
+        <h3 className="font-medium">
+          {position === null ? "Thêm câu" : `Câu ${position + 1}`}
+        </h3>
+        {position !== null && (
+          <div className="flex items-center gap-1">
+            <IconButton
+              hint="Lên trên"
+              label={`Đưa câu ${position + 1} lên trên`}
+              disabled={position === 0 || pending}
+              onClick={busy(() => moveLineAction(lessonId, position, position - 1))}
+            >
+              <ArrowUp aria-hidden />
+            </IconButton>
+            <IconButton
+              hint="Xuống dưới"
+              label={`Đưa câu ${position + 1} xuống dưới`}
+              disabled={position === count - 1 || pending}
+              onClick={busy(() => moveLineAction(lessonId, position, position + 1))}
+            >
+              <ArrowDown aria-hidden />
+            </IconButton>
+            <IconButton
+              hint="Xoá câu"
+              label={`Xoá câu ${position + 1}`}
+              disabled={pending}
+              onClick={busy(() => removeLineAction(lessonId, position))}
+            >
+              <Trash2 aria-hidden />
+            </IconButton>
+          </div>
+        )}
+      </div>
+      <div className="grid gap-4 sm:grid-cols-[1fr_10rem]">
+        <Field id={`${id}-speaker`} label="Người nói">
+          <Input
+            id={`${id}-speaker`}
+            name="speaker"
+            maxLength={40}
+            defaultValue={line?.speaker}
+            placeholder="Ví dụ: Anna"
+          />
+        </Field>
+        <Field id={`${id}-voice`} label="Giọng">
+          <Select
+            name="voice"
+            items={VOICE_ITEMS}
+            defaultValue={line?.voice ?? "female"}
+            required
+            onValueChange={() => setDirty(true)}
+          >
+            <SelectTrigger id={`${id}-voice`} className="w-full">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              {VOICE_ITEMS.map((item) => (
+                <SelectItem key={item.value} value={item.value}>
+                  {item.label}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </Field>
+      </div>
+      <div className="grid gap-4 md:grid-cols-2">
+        <Field id={`${id}-english`} label="Câu tiếng Anh">
+          <Textarea
+            id={`${id}-english`}
+            name="english"
+            lang="en"
+            rows={2}
+            defaultValue={line?.english}
+            spellCheck={false}
+          />
+        </Field>
+        <Field id={`${id}-vietnamese`} label="Bản dịch tiếng Việt">
+          <Textarea id={`${id}-vietnamese`} name="vietnamese" rows={2} defaultValue={line?.vietnamese} />
+        </Field>
+      </div>
+      <div className="grid gap-4 md:grid-cols-2">
+        <Field
+          id={`${id}-names`}
+          label="Gợi ý tên riêng"
+          hint="Tên riêng khó nghe, viết đúng như trong câu, cách nhau bởi dấu phẩy."
+        >
+          <Input
+            id={`${id}-names`}
+            name="nameHints"
+            lang="en"
+            defaultValue={line && formatNameHints(line.nameHints)}
+            placeholder="Ví dụ: Siobhan, Leicester"
+          />
+        </Field>
+        <Field
+          id={`${id}-spellings`}
+          label="Cách viết khác"
+          hint="Mỗi dòng một cụm từ liền nhau trong câu, dấu “=”, rồi cách viết khác."
+        >
+          <Textarea
+            id={`${id}-spellings`}
+            name="acceptedSpellings"
+            lang="en"
+            rows={2}
+            spellCheck={false}
+            defaultValue={line && formatAcceptedSpellings(line.acceptedSpellings)}
+            placeholder={"colour = color\nten = 10"}
+          />
+        </Field>
+      </div>
+      {errors.length > 0 && (
+        <ul role="alert" className="list-disc pl-5 text-sm text-destructive">
+          {errors.map((error) => (
+            <li key={error}>{error}</li>
+          ))}
+        </ul>
+      )}
+      <Button
+        type="submit"
+        variant={position === null ? "default" : "outline"}
+        disabled={pending || (position !== null && !dirty)}
+        className="self-start"
+      >
+        {position === null ? (
+          <>
+            <Plus />
+            Thêm câu
+          </>
+        ) : (
+          "Lưu câu"
+        )}
+      </Button>
+    </form>
+  );
+}
+
+function Field({
+  id,
+  label,
+  hint,
+  children,
+}: {
+  id: string;
+  label: string;
+  hint?: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className="flex flex-col gap-2">
+      <Label htmlFor={id}>{label}</Label>
+      {children}
+      {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
+    </div>
+  );
+}

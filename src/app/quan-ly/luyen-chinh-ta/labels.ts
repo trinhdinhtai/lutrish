@@ -1,0 +1,72 @@
+import {
+  DICTATION_VOICES,
+  type AcceptedSpelling,
+  type DictationLessonState,
+  type DictationLineProblem,
+  type DictationVoice,
+} from "@/core";
+
+export const LESSON_STATE_LABELS: Record<DictationLessonState, string> = {
+  draft: "Nháp",
+  published: "Đã đăng",
+  hidden: "Đã ẩn",
+};
+
+export const VOICE_LABELS: Record<DictationVoice, string> = {
+  female: "Giọng nữ",
+  male: "Giọng nam",
+};
+
+export const VOICE_ITEMS = DICTATION_VOICES.map((voice) => ({
+  value: voice,
+  label: VOICE_LABELS[voice],
+}));
+
+/** Why a Dictation Line cannot be saved, in words the Operator reads. */
+export function lineProblemMessage(problem: DictationLineProblem): string {
+  switch (problem.kind) {
+    case "name-hint-not-in-line":
+      return `Gợi ý tên riêng “${problem.nameHint}” không có trong câu tiếng Anh.`;
+    case "phrase-not-in-line":
+      return `“${problem.phrase}” không phải một cụm từ liền nhau trong câu tiếng Anh.`;
+    case "blank-spelling":
+      return `Cụm “${problem.phrase}” chưa có cách viết khác.`;
+    case "blank-phrase":
+      return `Cách viết “${problem.spelling}” chưa ghi cụm từ trong câu mà nó thay.`;
+  }
+}
+
+/** Name Hints as the Operator types them: separated by commas. */
+export function parseNameHints(text: string): string[] {
+  return text.split(",").map((hint) => hint.trim()).filter(Boolean);
+}
+
+export function formatNameHints(hints: string[]): string {
+  return hints.join(", ");
+}
+
+/**
+ * Accepted Spellings as the Operator types them, one a line as
+ * "cụm từ trong câu = cách viết khác". Returns the lines without "=" as
+ * errors instead.
+ */
+export function parseAcceptedSpellings(
+  text: string,
+): { spellings: AcceptedSpelling[]; errors: string[] } {
+  const spellings: AcceptedSpelling[] = [];
+  const errors: string[] = [];
+  text.split("\n").forEach((line, index) => {
+    if (!line.trim()) return;
+    const at = line.indexOf("=");
+    if (at < 0) {
+      errors.push(`Dòng ${index + 1} của cách viết khác cần dấu “=” giữa cụm từ trong câu và cách viết khác.`);
+      return;
+    }
+    spellings.push({ phrase: line.slice(0, at).trim(), spelling: line.slice(at + 1).trim() });
+  });
+  return { spellings, errors };
+}
+
+export function formatAcceptedSpellings(spellings: AcceptedSpelling[]): string {
+  return spellings.map(({ phrase, spelling }) => `${phrase} = ${spelling}`).join("\n");
+}

@@ -254,3 +254,25 @@ export type {
   RelationshipStatus,
 } from "./friendship";
 export type { Notification } from "./notification";
+export {
+  DictationCollectionHasLessonsError,
+  DuplicateDictationCollectionError,
+} from "./dictation-collection";
+export type { DictationCollection } from "./dictation-collection";
+export {
+  DICTATION_VOICES,
+  DictationLessonNotDraftError,
+  DictationLineError,
+} from "./dictation-lesson";
+export type {
+  AcceptedSpelling,
+  DictationLesson,
+  DictationLessonDetails,
+  DictationLessonSource,
+  DictationLessonState,
+  DictationLessonSummary,
+  DictationLine,
+  DictationLineInput,
+  DictationLineProblem,
+  DictationVoice,
+} from "./dictation-lesson";

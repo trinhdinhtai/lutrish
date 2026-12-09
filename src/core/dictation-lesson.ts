@@ -1,0 +1,306 @@
+import { asc, count, eq } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { CoreDeps, Db } from ".";
+import { tidyLine, tidyTitle } from "./content-text";
+import { findPhrase, spelledIn } from "./dictation-text";
+import { LEVELS, type Level } from "./passage";
+
+export type DictationLessonState = "draft" | "published" | "hidden";
+/** Who wrote a Dictation Lesson: AI, or an Operator by hand. */
+export type DictationLessonSource = "ai" | "operator";
+/** Whether a Dictation Line is said by a male or a female voice. */
+export type DictationVoice = "male" | "female";
+
+export const DICTATION_VOICES = ["female", "male"] as const satisfies readonly DictationVoice[];
+
+/**
+ * Another way to write the run of words `phrase` of a Dictation Line that
+ * is still right, such as "color" for "colour".
+ */
+export type AcceptedSpelling = schema.AcceptedSpellingRow;
+
+/** What an Operator writes for a Dictation Line. */
+export type DictationLineInput = {
+  speaker: string;
+  voice: DictationVoice;
+  english: string;
+  vietnamese: string;
+  /** Proper names offered as they are spelled in `english`. */
+  nameHints: string[];
+  acceptedSpellings: AcceptedSpelling[];
+};
+
+export type DictationLine = DictationLineInput & { position: number };
+
+/** How a Dictation Lesson is filed. */
+export type DictationLessonDetails = {
+  collectionId: string;
+  title: string;
+  level: Level;
+};
+
+export type DictationLessonSummary = {
+  id: string;
+  title: string;
+  level: Level;
+  state: DictationLessonState;
+  source: DictationLessonSource;
+  lineCount: number;
+};
+
+export type DictationLesson = {
+  id: string;
+  title: string;
+  level: Level;
+  state: DictationLessonState;
+  source: DictationLessonSource;
+  collection: { id: string; slug: string; name: string };
+  lines: DictationLine[];
+};
+
+/** Why a Dictation Line cannot be saved. */
+export type DictationLineProblem =
+  | { kind: "name-hint-not-in-line"; nameHint: string }
+  | { kind: "blank-phrase"; spelling: string }
+  | { kind: "phrase-not-in-line"; phrase: string }
+  | { kind: "blank-spelling"; phrase: string };
+
+/** Thrown when a Dictation Line's Name Hints or Accepted Spellings do not fit it. */
+export class DictationLineError extends Error {
+  constructor(public readonly problems: DictationLineProblem[]) {
+    super(`The Dictation Line cannot be saved: ${problems.map((p) => p.kind).join(", ")}`);
+    this.name = "DictationLineError";
+  }
+}
+
+/** Thrown when a change only a draft allows is asked of a published or hidden Dictation Lesson. */
+export class DictationLessonNotDraftError extends Error {
+  constructor() {
+    super("Only a draft Dictation Lesson can be changed this way");
+    this.name = "DictationLessonNotDraftError";
+  }
+}
+
+/** Dictation Lesson actions only an Operator may take. Reached through asOperator. */
+export function dictationLessonEditing({ db, clock }: CoreDeps) {
+  return {
+    /** Creates an empty draft Dictation Lesson written by hand. Returns its id. */
+    async createDictationLesson(input: DictationLessonDetails): Promise<string> {
+      const details = await checkDetails(db, input);
+      const [created] = await db
+        .insert(schema.dictationLesson)
+        .values({ ...details, state: "draft", source: "operator", createdAt: clock.now() })
+        .returning({ id: schema.dictationLesson.id });
+      return created.id;
+    },
+
+    /** Changes the title, level and Collection of the Dictation Lesson `id`. */
+    async editDictationLessonDetails(id: string, input: DictationLessonDetails): Promise<void> {
+      const details = await checkDetails(db, input);
+      const updated = await db
+        .update(schema.dictationLesson)
+        .set(details)
+        .where(eq(schema.dictationLesson.id, id))
+        .returning({ id: schema.dictationLesson.id });
+      if (updated.length === 0) throw new Error(`No Dictation Lesson "${id}"`);
+    },
+
+    /** Deletes the draft `id` with its lines. */
+    async deleteDictationLesson(id: string): Promise<void> {
+      await db.transaction(async (tx) => {
+        await requireDraft(tx, id);
+        await tx.delete(schema.dictationLesson).where(eq(schema.dictationLesson.id, id));
+      });
+    },
+
+    /** The Dictation Lessons of a Collection, easiest level first, then oldest first. */
+    async listDictationLessons(collectionId: string): Promise<DictationLessonSummary[]> {
+      return db
+        .select({
+          id: schema.dictationLesson.id,
+          title: schema.dictationLesson.title,
+          level: schema.dictationLesson.level,
+          state: schema.dictationLesson.state,
+          source: schema.dictationLesson.source,
+          lineCount: count(schema.dictationLine.id),
+        })
+        .from(schema.dictationLesson)
+        .leftJoin(schema.dictationLine, eq(schema.dictationLine.lessonId, schema.dictationLesson.id))
+        .where(eq(schema.dictationLesson.collectionId, collectionId))
+        .groupBy(schema.dictationLesson.id)
+        .orderBy(asc(schema.dictationLesson.level), asc(schema.dictationLesson.createdAt));
+    },
+
+    /** The Dictation Lesson `id` with its lines in order, or null when there is none. */
+    async getDictationLesson(id: string): Promise<DictationLesson | null> {
+      const [row] = await db
+        .select({
+          id: schema.dictationLesson.id,
+          title: schema.dictationLesson.title,
+          level: schema.dictationLesson.level,
+          state: schema.dictationLesson.state,
+          source: schema.dictationLesson.source,
+          collection: {
+            id: schema.dictationCollection.id,
+            slug: schema.dictationCollection.slug,
+            name: schema.dictationCollection.name,
+          },
+        })
+        .from(schema.dictationLesson)
+        .innerJoin(
+          schema.dictationCollection,
+          eq(schema.dictationCollection.id, schema.dictationLesson.collectionId),
+        )
+        .where(eq(schema.dictationLesson.id, id));
+      if (!row) return null;
+      const lines = (await readLines(db, id)).map(toLine);
+      return { ...row, lines };
+    },
+
+    /**
+     * Adds a line at the end of the draft `lessonId`. Throws
+     * DictationLineError when a Name Hint or Accepted Spelling does not fit
+     * its English. Blank fields are kept: they only stop the draft being
+     * published.
+     */
+    async addDictationLine(lessonId: string, input: DictationLineInput): Promise<void> {
+      const line = checkLine(input);
+      await changeDraftLines(db, lessonId, (lines) => {
+        lines.push(line);
+      });
+    },
+
+    /** Replaces the line at `position` of the draft `lessonId`, checked as addDictationLine checks it. */
+    async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
+      const line = checkLine(input);
+      await changeDraftLines(db, lessonId, (lines) => {
+        requirePosition(lines, position);
+        lines[position] = { ...lines[position], ...line };
+      });
+    },
+
+    /** Removes the line at `position` of the draft `lessonId`; later lines move up. */
+    async removeDictationLine(lessonId: string, position: number): Promise<void> {
+      await changeDraftLines(db, lessonId, (lines) => {
+        requirePosition(lines, position);
+        lines.splice(position, 1);
+      });
+    },
+
+    /** Moves the line at `from` of the draft `lessonId` to `to`, shifting the lines between. */
+    async moveDictationLine(lessonId: string, from: number, to: number): Promise<void> {
+      await changeDraftLines(db, lessonId, (lines) => {
+        requirePosition(lines, from);
+        requirePosition(lines, to);
+        const [moving] = lines.splice(from, 1);
+        lines.splice(to, 0, moving);
+      });
+    },
+  };
+}
+
+async function checkDetails(db: Db, input: DictationLessonDetails) {
+  const title = tidyTitle(input.title);
+  if (!LEVELS.includes(input.level)) throw new Error(`No level "${input.level}"`);
+  const [collection] = await db
+    .select({ id: schema.dictationCollection.id })
+    .from(schema.dictationCollection)
+    .where(eq(schema.dictationCollection.id, input.collectionId));
+  if (!collection) throw new Error(`No Dictation Collection "${input.collectionId}"`);
+  return { collectionId: input.collectionId, title, level: input.level };
+}
+
+/**
+ * `input` tidied, without blank or repeated Name Hints. Throws
+ * DictationLineError listing every Name Hint and Accepted Spelling that
+ * does not fit the English line.
+ */
+function checkLine(input: DictationLineInput): DictationLineInput {
+  if (!DICTATION_VOICES.includes(input.voice)) throw new Error(`No voice "${input.voice}"`);
+  const english = tidyLine(input.english);
+  const nameHints = [...new Set(input.nameHints.map(tidyLine).filter(Boolean))];
+  const acceptedSpellings = input.acceptedSpellings.map(({ phrase, spelling }) => ({
+    phrase: tidyLine(phrase),
+    spelling: tidyLine(spelling),
+  }));
+
+  const problems: DictationLineProblem[] = [];
+  for (const nameHint of nameHints) {
+    if (!spelledIn(english, nameHint)) problems.push({ kind: "name-hint-not-in-line", nameHint });
+  }
+  for (const { phrase, spelling } of acceptedSpellings) {
+    if (!phrase) problems.push({ kind: "blank-phrase", spelling });
+    else if (findPhrase(english, phrase) < 0) problems.push({ kind: "phrase-not-in-line", phrase });
+    else if (!spelling) problems.push({ kind: "blank-spelling", phrase });
+  }
+  if (problems.length > 0) throw new DictationLineError(problems);
+
+  return {
+    speaker: tidyLine(input.speaker),
+    voice: input.voice,
+    english,
+    vietnamese: tidyLine(input.vietnamese),
+    nameHints,
+    acceptedSpellings,
+  };
+}
+
+type LineRow = typeof schema.dictationLine.$inferSelect;
+/** A line being changed; a new one has no id yet. */
+type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string };
+
+/** A stored line as an Operator reads it. */
+function toLine(row: LineRow): DictationLine {
+  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings } = row;
+  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings };
+}
+
+function requirePosition(lines: unknown[], position: number) {
+  if (!Number.isInteger(position) || !(position in lines)) {
+    throw new Error(`No Dictation Line at position ${position}`);
+  }
+}
+
+/**
+ * Throws unless `id` is a draft. Call it in a transaction: it locks the
+ * Dictation Lesson so it cannot be published while the draft changes.
+ */
+async function requireDraft(db: Db, id: string): Promise<void> {
+  const [row] = await db
+    .select({ state: schema.dictationLesson.state })
+    .from(schema.dictationLesson)
+    .where(eq(schema.dictationLesson.id, id))
+    .for("update");
+  if (!row) throw new Error(`No Dictation Lesson "${id}"`);
+  if (row.state !== "draft") throw new DictationLessonNotDraftError();
+}
+
+async function readLines(db: Db, lessonId: string): Promise<LineRow[]> {
+  return db
+    .select()
+    .from(schema.dictationLine)
+    .where(eq(schema.dictationLine.lessonId, lessonId))
+    .orderBy(asc(schema.dictationLine.position));
+}
+
+/**
+ * Applies `change` to the lines of the draft `lessonId`, in order, and
+ * saves them numbered afresh from 0. Lines keep their ids.
+ */
+async function changeDraftLines(db: Db, lessonId: string, change: (lines: DraftLine[]) => void) {
+  await db.transaction(async (tx) => {
+    await requireDraft(tx, lessonId);
+    const lines: DraftLine[] = (await readLines(tx, lessonId)).map((row) => {
+      const line: Partial<LineRow> = { ...row };
+      delete line.lessonId;
+      delete line.position;
+      return line as DraftLine;
+    });
+    change(lines);
+    await tx.delete(schema.dictationLine).where(eq(schema.dictationLine.lessonId, lessonId));
+    if (lines.length === 0) return;
+    await tx
+      .insert(schema.dictationLine)
+      .values(lines.map((line, position) => ({ ...line, lessonId, position })));
+  });
+}
