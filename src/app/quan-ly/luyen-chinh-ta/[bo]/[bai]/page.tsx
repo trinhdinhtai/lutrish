@@ -9,12 +9,21 @@ import { isUuid } from "../../../bai-doc/labels";
 import { OperatorShell } from "../../../operator-shell";
 import { LESSON_STATE_LABELS } from "../../labels";
 import { DeleteLessonButton, LessonDetailsForm } from "../../lesson-forms";
+import {
+  GenerateAudioButton,
+  HideLessonButton,
+  LineAudio,
+  PublishLessonButton,
+} from "./lesson-publishing";
 import { LinesEditor } from "./lines-editor";
 
 export const metadata: Metadata = {
   title: "Soạn bài chính tả · Quản lý nội dung · Flumii",
   robots: { index: false },
 };
+
+// Making a Lesson's audio calls TTS a few dozen times.
+export const maxDuration = 60;
 
 type Params = PageProps<"/quan-ly/luyen-chinh-ta/[bo]/[bai]">["params"];
 
@@ -43,6 +52,9 @@ async function LessonEditor({ params }: { params: Params }) {
     redirect(`/quan-ly/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`);
   }
   const draft = lesson.state === "draft";
+  const missingAudio = lesson.lines
+    .filter((line) => line.english)
+    .reduce((sum, line) => sum + Number(!line.audioUk) + Number(!line.audioUs), 0);
 
   return (
     <>
@@ -58,33 +70,45 @@ async function LessonEditor({ params }: { params: Params }) {
           </Link>
         </p>
       </section>
-      <LessonDetailsForm
-        lessonId={lesson.id}
-        collectionSlug={lesson.collection.slug}
-        collections={collections}
-        title={lesson.title}
-        level={lesson.level}
-        collectionId={lesson.collection.id}
-      />
       {draft ? (
         <>
+          <LessonDetailsForm
+            lessonId={lesson.id}
+            collectionSlug={lesson.collection.slug}
+            collections={collections}
+            title={lesson.title}
+            level={lesson.level}
+            collectionId={lesson.collection.id}
+          />
+          <GenerateAudioButton lessonId={lesson.id} missing={missingAudio} />
           <LinesEditor lessonId={lesson.id} lines={lesson.lines} />
+          <PublishLessonButton lessonId={lesson.id} again={false} />
           <DeleteLessonButton lessonId={lesson.id} collectionSlug={lesson.collection.slug} />
         </>
       ) : (
-        <ol className="flex flex-col gap-3">
-          {lesson.lines.map((line) => (
-            <li
-              key={line.position}
-              className="grid gap-2 rounded-xl p-3 text-sm ring-1 ring-foreground/10 md:grid-cols-[2rem_8rem_1fr_1fr] md:gap-4"
-            >
-              <span className="text-muted-foreground tabular-nums">{line.position + 1}</span>
-              <span className="font-medium">{line.speaker}</span>
-              <p lang="en">{line.english}</p>
-              <p>{line.vietnamese}</p>
-            </li>
-          ))}
-        </ol>
+        <>
+          {lesson.state === "published" ? (
+            <HideLessonButton lessonId={lesson.id} />
+          ) : (
+            <PublishLessonButton lessonId={lesson.id} again />
+          )}
+          <ol className="flex flex-col gap-3">
+            {lesson.lines.map((line) => (
+              <li
+                key={line.position}
+                className="grid gap-2 rounded-xl p-3 text-sm ring-1 ring-foreground/10 md:grid-cols-[2rem_8rem_1fr_1fr] md:gap-4"
+              >
+                <span className="text-muted-foreground tabular-nums">{line.position + 1}</span>
+                <span className="font-medium">{line.speaker}</span>
+                <p lang="en">{line.english}</p>
+                <p>{line.vietnamese}</p>
+                <div className="md:col-start-3">
+                  <LineAudio line={line} />
+                </div>
+              </li>
+            ))}
+          </ol>
+        </>
       )}
     </>
   );

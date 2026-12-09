@@ -7,12 +7,13 @@ import {
   DictationCollectionHasLessonsError,
   DictationLineError,
   DuplicateDictationCollectionError,
+  TtsNotConfiguredError,
   type DictationLessonDetails,
   type DictationLineInput,
 } from "@/core";
 import { requireOperator } from "@/server/session";
 import { isLevel, isUuid } from "../bai-doc/labels";
-import { lineProblemMessage } from "./labels";
+import { audioFailureMessage, lineProblemMessage, publishBlockerMessage } from "./labels";
 
 export type FormState = { error: string | null };
 
@@ -170,5 +171,47 @@ export async function removeLineAction(lessonId: string, position: number): Prom
 export async function moveLineAction(lessonId: string, from: number, to: number): Promise<void> {
   const operator = await requireOperator();
   await operator.moveDictationLine(lessonId, from, to);
+  refresh();
+}
+
+export type AudioState = {
+  /** Why no audio was made at all, or null. */
+  error: string | null;
+  made: number;
+  /** The audio that could not be made, as the Operator reads it. */
+  failed: string[];
+};
+
+/** Makes every audio file the Dictation Lesson `lessonId` is missing. */
+export async function generateAudioAction(lessonId: string): Promise<AudioState> {
+  const operator = await requireOperator();
+  try {
+    const run = await operator.generateDictationAudio(lessonId);
+    refresh();
+    return { error: null, made: run.made, failed: run.failed.map(audioFailureMessage) };
+  } catch (error) {
+    if (error instanceof TtsNotConfiguredError) {
+      return {
+        error: "Chưa cấu hình dịch vụ đọc giọng và nơi lưu audio nên chưa tạo được audio.",
+        made: 0,
+        failed: [],
+      };
+    }
+    throw error;
+  }
+}
+
+/** Publishes the Dictation Lesson `id`, or says everything that still stops it. */
+export async function publishLessonAction(id: string): Promise<{ reasons: string[] }> {
+  const operator = await requireOperator();
+  const result = await operator.publishDictationLesson(id);
+  if (!result.published) return { reasons: result.reasons.map(publishBlockerMessage) };
+  refresh();
+  return { reasons: [] };
+}
+
+export async function hideLessonAction(id: string): Promise<void> {
+  const operator = await requireOperator();
+  await operator.hideDictationLesson(id);
   refresh();
 }

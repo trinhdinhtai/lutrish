@@ -23,6 +23,7 @@ import {
   VOICE_ITEMS,
 } from "../../labels";
 import { IconButton } from "../../icon-button";
+import { LineAudio } from "./lesson-publishing";
 
 /** Every line of a draft Dictation Lesson, each editable, and a form for one more. */
 export function LinesEditor({ lessonId, lines }: { lessonId: string; lines: DictationLine[] }) {
@@ -100,9 +101,12 @@ function LineForm({
       className="flex flex-col gap-4 rounded-xl p-4 ring-1 ring-foreground/10"
     >
       <div className="flex items-center justify-between gap-2">
-        <h3 className="font-medium">
-          {position === null ? "Thêm câu" : `Câu ${position + 1}`}
-        </h3>
+        <div className="flex flex-wrap items-center gap-3">
+          <h3 className="font-medium">
+            {position === null ? "Thêm câu" : `Câu ${position + 1}`}
+          </h3>
+          {line && <LineAudio line={line} />}
+        </div>
         {position !== null && (
           <div className="flex items-center gap-1">
             <IconButton

@@ -1,6 +1,10 @@
 import {
   DICTATION_VOICES,
+  type Accent,
   type AcceptedSpelling,
+  type DictationAudioFailure,
+  type DictationLinePart,
+  type DictationPublishBlocker,
   type DictationLessonState,
   type DictationLineProblem,
   type DictationVoice,
@@ -21,6 +25,37 @@ export const VOICE_ITEMS = DICTATION_VOICES.map((voice) => ({
   value: voice,
   label: VOICE_LABELS[voice],
 }));
+
+export const ACCENT_LABELS: Record<Accent, string> = {
+  uk: "giọng Anh",
+  us: "giọng Mỹ",
+};
+
+/** An accent as a button beside a line names it. */
+export const ACCENT_SHORT_LABELS: Record<Accent, string> = { uk: "Anh", us: "Mỹ" };
+
+const LINE_PART_LABELS: Record<DictationLinePart, string> = {
+  speaker: "người nói",
+  english: "câu tiếng Anh",
+  vietnamese: "bản dịch",
+  audioUk: `audio ${ACCENT_LABELS.uk}`,
+  audioUs: `audio ${ACCENT_LABELS.us}`,
+};
+
+/** Why a Dictation Lesson cannot be published yet, in words the Operator reads. */
+export function publishBlockerMessage(blocker: DictationPublishBlocker): string {
+  switch (blocker.kind) {
+    case "no-lines":
+      return "Bài chưa có câu nào.";
+    case "incomplete-line":
+      return `Câu ${blocker.position + 1} còn thiếu ${blocker.missing.map((part) => LINE_PART_LABELS[part]).join(", ")}.`;
+  }
+}
+
+/** Which audio could not be made, in words the Operator reads. */
+export function audioFailureMessage({ position, accent }: DictationAudioFailure): string {
+  return `Câu ${position + 1}, ${ACCENT_LABELS[accent]}`;
+}
 
 /** Why a Dictation Line cannot be saved, in words the Operator reads. */
 export function lineProblemMessage(problem: DictationLineProblem): string {
