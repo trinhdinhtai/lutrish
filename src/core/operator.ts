@@ -21,7 +21,21 @@ export class NotOperatorError extends Error {
 
 export function operators(deps: CoreDeps) {
   const { db } = deps;
+
+  /**
+   * Whether the account `userId` is an Operator, for showing the way to the
+   * Operator pages. It grants nothing: actions still go through asOperator.
+   */
+  async function isOperator(userId: string) {
+    const [account] = await db
+      .select({ isOperator: schema.user.isOperator })
+      .from(schema.user)
+      .where(eq(schema.user.id, userId));
+    return account?.isOperator ?? false;
+  }
+
   return {
+    isOperator,
     /**
      * The actions only an Operator may take, for the account `userId`.
      * Throws NotOperatorError for anyone else. Operator-only actions are
@@ -29,11 +43,7 @@ export function operators(deps: CoreDeps) {
      * check. (Listing Courses, Curated Decks and Topics is open to Learners too.)
      */
     async asOperator(userId: string) {
-      const [account] = await db
-        .select({ isOperator: schema.user.isOperator })
-        .from(schema.user)
-        .where(eq(schema.user.id, userId));
-      if (!account?.isOperator) throw new NotOperatorError();
+      if (!(await isOperator(userId))) throw new NotOperatorError();
 
       const { listTopics } = topics(deps);
       const { listCourses, getCourse } = courses(deps);

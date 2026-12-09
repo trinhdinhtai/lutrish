@@ -124,7 +124,7 @@ components:
 
 Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
 
-The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.
+The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The mascot, a golden-brown sloth, lives in the brand mark and the app icon (`src/app/icon.svg`: the same drawing, cropped to the face and saying "Hi!" in a Desk Amber bubble, on a pale yellow tile), not in the working interface.
 
 **Key Characteristics:**
 - Cool frost ground, white paper surfaces, slate ink.
@@ -166,7 +166,7 @@ The same Quiet Desk with the lamp low. The `.dark` tokens in `globals.css` map r
 - **Night Amber Wash** (night-amber-wash) and **Night Amber Deep** (night-amber-deep): the current page in the sidebar.
 - **Night Destructive** (night-destructive): a lighter red that reads on the dark ground.
 
-The logo tile, the otter and the confetti of a finished lesson keep their light-theme colors.
+The app icon, the mascot and the confetti of a finished lesson keep their light-theme colors.
 
 ### Named Rules
 **The One Amber Rule.** Amber marks action, selection and focus, nothing else. Never use it for decoration, headings or large fills beyond a primary button.
@@ -247,7 +247,7 @@ Compact and restrained: controls are small, quiet and consistent; the amber carr
 - **Tab bar (phones):** fixed to the bottom, clear of the safe-area inset.
 
 ### Brand Mark
-The Flumii wordmark, 46px tall: the mascot, a sloth hatching from an egg and lifting the top of its shell, with a speech bubble saying "Aa", beside the name in heavy, fully rounded strokes. The name and the bubble are in the accent, so there is one file per theme: `public/logo-flumii.svg` in Desk Amber for light grounds and `public/logo-flumii-dark.svg` in Night Amber for dark ones. The full mascot, with a little bun beside the egg, is in `public/mascot.svg`. A second pose, `public/mascot-chao.svg`, leaves out the egg: the sloth sits awake, waves, wears teal headphones and holds an "Aa" flashcard, says "Flumii chào bạn!" in a yellow cloud lettered by hand, and moves a little (the wave, a blink, the bun breathing, its greeting bubble popping up) except under `prefers-reduced-motion`; it greets the Learner on the sign-in page, on a mist panel beside the form from `md` up; phones show the form alone.
+The Flumii wordmark, 46px tall (36px on phones): the mascot's sleeping face with a speech bubble saying "Hi!", as in the app icon, beside the name in heavy, fully rounded strokes. The face and the Desk Amber bubble, with its pale yellow rim, are the same in both themes; the name is in the accent, so there is one file per theme: `public/logo-flumii.svg` in Desk Amber for light grounds and `public/logo-flumii-dark.svg` in Night Amber for dark ones. The full mascot, a sloth hatching from an egg and lifting the top of its shell, with a little bun beside it, is in `public/mascot.svg`. A second pose, `public/mascot-chao.svg`, leaves out the egg: the sloth sits awake, waves, wears teal headphones and holds an "Aa" flashcard, says "Flumii chào bạn!" in a yellow cloud lettered by hand, and moves a little (the wave, a blink, the bun breathing, its greeting bubble popping up) except under `prefers-reduced-motion`; it greets the Learner on the sign-in page, on a mist panel beside the form from `md` up; phones show the form alone.
 
 ## Do's and Don'ts
 
