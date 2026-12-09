@@ -34,7 +34,7 @@ Tin trong app báo cho một **Learner** về việc liên quan tới họ, ví 
 
 ## Operator (Người vận hành)
 
-Người soạn, duyệt và đăng nội dung dùng chung (**Library Word**, **Course**, **Curated Deck**, **Passage**) cho mọi **Learner**.
+Người soạn, duyệt và đăng nội dung dùng chung (**Library Word**, **Course**, **Curated Deck**, **Passage**, **Dictation Lesson**) cho mọi **Learner**.
 
 _Tránh_: admin.
 
@@ -143,7 +143,7 @@ Mức nhớ của một Card theo khoảng cách ôn hiện tại: bậc 1 dư�
 
 ## Studied Day (Ngày đã học)
 
-Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch không tính.
+Một ngày (theo múi giờ của Learner) mà Learner đạt ít nhất một điều kiện: đã ôn ít nhất 10 lượt Card; đã ôn ít nhất 1 lượt và hết Card đến hạn hôm đó; hoặc đã học xong ít nhất một bài **Learn Session**. Luyện dịch và **Dictation** không tính.
 
 ## Streak (Chuỗi ngày học)
 
@@ -179,3 +179,44 @@ Một bản dịch được chấp nhận của một **Sentence** theo một ch
 
 _Tránh_: đáp án mẫu, bản dịch chuẩn.
 
+## Dictation (Luyện chính tả)
+
+Cách luyện nghe: Learner nghe từng **Dictation Line** rồi gõ lại đúng câu tiếng Anh vừa nghe. Dictation không tạo Card, không đổi lịch ôn và không tính vào **Studied Day**.
+
+## Dictation Collection (Bộ bài nghe)
+
+Nhóm các **Dictation Lesson** cùng loại, ví dụ Hội thoại, Truyện ngắn, Luyện nghe kiểu TOEIC. Do **Operator** quản lý. Dictation Collection nói về loại bài, không nói về nội dung như **Topic** hay **Vocabulary Topic**.
+
+_Tránh_: chủ đề.
+
+## Dictation Lesson (Bài chính tả)
+
+Một bài nghe tiếng Anh gồm các **Dictation Line** theo thứ tự, có trình độ (A1, A2…) và thuộc một **Dictation Collection**. Do **Operator** soạn và đăng; bài chỉ đăng được khi mọi Dictation Line có đủ audio giọng Anh và giọng Mỹ. Dictation Lesson không phải **Passage**: Passage viết để đọc và dịch, Dictation Lesson viết để nghe.
+
+_Tránh_: gọi tắt là Lesson (dễ lẫn với bài trong **Learn Session**).
+
+## Dictation Line (Câu chính tả)
+
+Một câu trong **Dictation Lesson**, đủ ngắn để nghe một lượt rồi gõ lại, kèm người nói, audio và bản dịch tiếng Việt. Trên giao diện gọi là "câu". Trong một **Dictation Run**, mỗi Dictation Line ở một trong ba trạng thái:
+
+- **Tự gõ đúng** — Learner gõ đúng cả câu mà chưa xem từ nào của đáp án, dù trước đó có gõ sai.
+- **Đã xem đáp án** — Learner bỏ qua câu, hoặc đã xem ít nhất một từ của đáp án.
+- **Chưa làm** — chưa thuộc hai trạng thái trên.
+
+_Tránh_: Sentence (chỉ dùng cho Passage).
+
+## Dictation Run (Lần làm bài)
+
+Một lần một **Learner** làm một **Dictation Lesson** từ đầu. Dictation Run **hoàn thành** khi không còn **Dictation Line** nào chưa làm; số lần hoàn thành của bài là số Dictation Run đã hoàn thành. Làm lại cả bài là bắt đầu Dictation Run mới. Làm lại riêng các câu đã xem đáp án thì không tạo Dictation Run và không đổi kết quả cũ.
+
+_Tránh_: Luyện lại (tên của **Practice**).
+
+## Name Hint (Gợi ý tên riêng)
+
+Tên riêng khó nghe mà viết đúng, được cho sẵn khi làm một **Dictation Line**. Dùng Name Hint không tính là đã xem đáp án.
+
+## Accepted Spelling (Cách viết khác)
+
+Một cách viết khác của cùng lời nói trong một **Dictation Line** mà vẫn được tính đúng, ví dụ *color* cho *colour* hay *10* cho *ten*. Cách nói khác, như *it is* cho *it's*, không phải Accepted Spelling vì nghe khác nhau.
+
+_Tránh_: Accepted Translation (chỉ dùng cho Luyện dịch).
