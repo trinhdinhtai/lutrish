@@ -21,10 +21,13 @@ type Props = PageProps<"/dang-nhap/xac-nhan">;
 export default function SignInLinkPage({ searchParams }: Props) {
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-12">
-      <Link href="/">
+      <Link
+        href="/"
+        className="rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+      >
         <Brand />
       </Link>
-      <Card className="w-full max-w-sm">
+      <Card className="w-full max-w-sm [--card-spacing:--spacing(5)] sm:[--card-spacing:--spacing(6)]">
         <CardContent>
           <Suspense fallback={<Skeleton className="h-40 w-full" />}>
             <SignInLink searchParams={searchParams} />
