@@ -3,7 +3,7 @@ import type { LessonResult } from "@/core";
 /**
  * The rounds of a lesson:
  * - Quiz (`choice`): pick the meaning of the Word.
- * - Quiz ngược (`reverse`): pick the Word for the meaning shown.
+ * - Quiz ngược (`reverse`): pick the Word for the meaning and the gap in its example.
  * - Viết lại (`write`): type the Word from its meaning, with hints.
  * - Lật thẻ (`flip`): show the answer, then say Chưa nhớ or Đã nhớ.
  */

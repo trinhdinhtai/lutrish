@@ -61,6 +61,8 @@ import { Ipa } from "@/app/ipa";
 import { sayWord, WordAudioButton } from "@/components/word-audio-button";
 import { WordDefinition } from "@/components/word-definition";
 import { ExampleBox } from "@/components/word-example";
+import { LanguageLines } from "@/components/language-lines";
+import { markTerm } from "@/lib/example-term";
 import { partOfSpeechLabel } from "@/app/tu-vung-labels";
 
 // Lessons on Words, shared by Học từ mới and Luyện lại.
@@ -87,7 +89,7 @@ const ROUND_ICONS: Record<Round, LucideIcon> = {
  */
 const ROUND_PROMPTS: Record<Round, string | null> = {
   choice: "Chọn nghĩa đúng của từ",
-  reverse: "Chọn từ đúng với nghĩa",
+  reverse: "Chọn từ đúng để điền vào chỗ trống",
   write: null,
   flip: "Bạn có nhớ nghĩa của từ này?",
 };
@@ -487,6 +489,47 @@ function MeaningFace({ word }: { word: LibraryWord }) {
   );
 }
 
+/**
+ * The Word's example sentence with a gap wherever the Word stands, all of
+ * one width so the gap gives no hint of its length, over the sentence in
+ * Vietnamese. Shown only when `hasGap`.
+ */
+function GapExample({ word }: { word: LibraryWord }) {
+  const parts = markTerm(word.example, word.term);
+  return (
+    <LanguageLines
+      className="w-full rounded-2xl bg-muted/60 px-4 py-3 text-left"
+      lines={[
+        {
+          lang: "en",
+          className: "font-medium",
+          text: parts.map((part, i) =>
+            part.term ? (
+              <span
+                key={i}
+                className="mx-0.5 inline-block w-16 translate-y-0.5 border-b-2 border-primary align-baseline"
+              >
+                <span className="sr-only">chỗ trống</span>
+              </span>
+            ) : (
+              part.text
+            ),
+          ),
+        },
+        { lang: "vi", text: word.exampleTranslation, className: "text-sm text-muted-foreground" },
+      ]}
+    />
+  );
+}
+
+/**
+ * Whether the Word is found in its example, to leave a gap there. Not in an
+ * irregular form such as "went": that sentence would give the answer away.
+ */
+function hasGap(word: LibraryWord) {
+  return markTerm(word.example, word.term).some((part) => part.term);
+}
+
 /** Whether an answer was right, and what to know about it. */
 function Feedback({ correct, children }: { correct: boolean; children: ReactNode }) {
   return (
@@ -538,7 +581,7 @@ function useMoveOnWhenRight(
 
 /**
  * Quiz: pick the meaning of the Word. Quiz ngược (`reverse`): pick the Word
- * for its meaning. After a wrong pick nothing is shown twice: the right
+ * for its meaning and the gap in its example, heard only once answered. After a wrong pick nothing is shown twice: the right
  * option carries the answer, the wrong one says what it really is, and the
  * question's card adds the one thing still unseen, the Word in its example.
  */
@@ -590,7 +633,13 @@ function QuizStep({
       <section className={cn(card, "flex-1 sm:py-8")}>
         {/* Quiz says the Word as its card shows; Quiz ngược, whose card is the meaning, only once answered. */}
         {reverse ? <MeaningFace word={word} /> : <WordFace word={word} autoPlay />}
-        {missed && (
+        {/* Quiz ngược asks the Word into its example: the gap, filled once answered. */}
+        {reverse && (chosen !== null || hasGap(word)) && (
+          <div className="flex w-full flex-col gap-3 border-t pt-6">
+            {chosen !== null ? <ExampleBox word={word} /> : hasGap(word) && <GapExample word={word} />}
+          </div>
+        )}
+        {missed && !reverse && (
           <div className="w-full border-t pt-6 motion-safe:animate-in motion-safe:fade-in">
             <ExampleBox word={word} />
           </div>
