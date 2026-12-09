@@ -80,8 +80,6 @@ describe("Operator editing Library Words", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
-      definition: "",
-      definitionTranslation: "",
       term: "Agenda",
       meaning: "chương trình họp",
     };
@@ -89,7 +87,7 @@ describe("Operator editing Library Words", () => {
     expect((await core.getCuratedDeck("email"))?.words[1]).toEqual(edited);
   });
 
-  it("adds, changes and clears a Definition, tidied, for every Deck that has it", async () => {
+  it("changes a Definition, tidied, for every Deck that has it", async () => {
     const { core, operator, idOf } = await setup();
     const agenda = await idOf("agenda");
     const definitions = async () => {
@@ -105,10 +103,20 @@ describe("Operator editing Library Words", () => {
     expect(await definitions()).toEqual(["a list of things to discuss", "danh sách việc cần bàn"]);
 
     await operator.editLibraryWord(agenda, { ...wordInput("agenda"), definition: "a plan" });
-    expect(await definitions()).toEqual(["a plan", ""]);
+    expect(await definitions()).toEqual(["a plan", "một từ chỉ agenda"]);
+  });
 
-    await operator.editLibraryWord(agenda, wordInput("agenda"));
-    expect(await definitions()).toEqual(["", ""]);
+  it("refuses an edit that clears either half of a Definition, naming it", async () => {
+    const { operator, idOf } = await setup();
+    const agenda = await idOf("agenda");
+
+    const error = await operator
+      .editLibraryWord(agenda, { ...wordInput("agenda"), definition: "  ", definitionTranslation: undefined })
+      .catch((e: unknown) => e);
+
+    expect(error).toBeInstanceOf(LibraryWordInputError);
+    expect(error).toMatchObject({ fields: ["definition", "definitionTranslation"], tooLong: [] });
+    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("a word for agenda");
   });
 
   it("refuses a Definition longer than 200 characters, naming each", async () => {
@@ -125,8 +133,8 @@ describe("Operator editing Library Words", () => {
       .catch((e: unknown) => e);
 
     expect(error).toBeInstanceOf(LibraryWordInputError);
-    expect((error as LibraryWordInputError).fields).toEqual(["meaning", "definitionTranslation"]);
-    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("");
+    expect(error).toMatchObject({ fields: ["meaning"], tooLong: ["definitionTranslation"] });
+    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("a word for agenda");
   });
 
   it("refuses an edit that makes a Word the library has, or leaves a field blank", async () => {
@@ -144,8 +152,6 @@ describe("Operator editing Library Words", () => {
       ...wordInput("agenda"),
       audioUk: null,
       audioUs: null,
-      definition: "",
-      definitionTranslation: "",
     });
   });
 

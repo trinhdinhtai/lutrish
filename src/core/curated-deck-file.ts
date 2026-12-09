@@ -24,11 +24,16 @@ export type CuratedDeckFile = {
 /**
  * A Word as a deck file writes it: as LibraryWordInput, but with the
  * Vietnamese of its example and Definition named `exampleVi` and
- * `definitionVi`.
+ * `definitionVi`, and with both halves of its Definition, as every Library
+ * Word has.
  */
-export type DeckFileWord = Omit<LibraryWordInput, "exampleTranslation" | "definitionTranslation"> & {
+export type DeckFileWord = Omit<
+  LibraryWordInput,
+  "exampleTranslation" | "definition" | "definitionTranslation"
+> & {
   exampleVi: string;
-  definitionVi?: string;
+  definition: string;
+  definitionVi: string;
 };
 
 /** The name of each field of a Word in a deck file, where it differs. */
@@ -58,9 +63,12 @@ export type LibraryWordInput = {
   ipaUs: string;
   example: string;
   exampleTranslation: string;
-  /** The Definition in English; none when left out or empty. */
+  /**
+   * The Definition in English. A Library Word must have it; a Personal Word
+   * has none when it is left out or empty.
+   */
   definition?: string;
-  /** The Definition in Vietnamese; none when left out or empty. */
+  /** The Definition in Vietnamese, required as `definition` is. */
   definitionTranslation?: string;
 };
 
@@ -124,7 +132,7 @@ function isObject(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
-function isText(value: unknown) {
+function isText(value: unknown): value is string {
   return typeof value === "string" && value.trim() !== "";
 }
 
@@ -247,17 +255,14 @@ export function parseContentFiles(
           `must be one of ${PARTS_OF_SPEECH.join(", ")} (got ${JSON.stringify(word.partOfSpeech)})`,
         );
       }
-      for (const field of WORD_TEXT_FIELDS) {
+      for (const field of [...WORD_TEXT_FIELDS, ...FILE_DEFINITION_FIELDS]) {
         if (!isText(word[field])) {
           problem(`${at}.${field}`, "must be a non-empty string");
         }
       }
       for (const field of FILE_DEFINITION_FIELDS) {
         const definition = word[field];
-        if (definition === undefined) continue;
-        if (typeof definition !== "string") {
-          problem(`${at}.${field}`, "must be a string");
-        } else if (tidyLine(definition).length > DEFINITION_MAX_LENGTH) {
+        if (isText(definition) && tidyLine(definition).length > DEFINITION_MAX_LENGTH) {
           problem(`${at}.${field}`, `must be at most ${DEFINITION_MAX_LENGTH} characters`);
         }
       }
@@ -267,7 +272,7 @@ export function parseContentFiles(
         }
       }
       if (isText(word.term) && typeof word.partOfSpeech === "string") {
-        const key = sameWordKey(word.term as string, word.partOfSpeech);
+        const key = sameWordKey(word.term, word.partOfSpeech);
         if (seen.has(key)) problem(at, `"${key}" is already in this Deck`);
         seen.add(key);
       }

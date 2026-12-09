@@ -1,11 +1,12 @@
 import { randomUUID } from "node:crypto";
 import { PGlite } from "@electric-sql/pglite";
-import { eq } from "drizzle-orm";
+import { and, eq, isNull } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/pglite";
 import { migrate } from "drizzle-orm/pglite/migrator";
 import * as schema from "@/db/schema";
 import { createCore, type Accent, type Clock } from ".";
 import {
+  DEFINITION_FIELDS,
   deckFileWord,
   type ContentFile,
   type LibraryWordInput,
@@ -85,11 +86,26 @@ export async function createTestCore({
   const importDecks = (...decks: ContentFile[]) =>
     core.importContent({ courses: [courseFile()], decks });
 
+  /**
+   * Stands in for Library Words imported before every one needed a
+   * Definition (#153): clears `fields` of the Library Word `term`.
+   */
+  async function clearDefinition(
+    term: string,
+    fields: readonly (typeof DEFINITION_FIELDS)[number][] = DEFINITION_FIELDS,
+  ) {
+    await db
+      .update(schema.word)
+      .set(Object.fromEntries(fields.map((field) => [field, ""])))
+      .where(and(eq(schema.word.term, term), isNull(schema.word.learnerId)));
+  }
+
   return {
     core,
     clock,
     signUp,
     setTimezone,
+    clearDefinition,
     signInOperator,
     setOperator: setOperatorFlag,
     importDecks,
@@ -106,6 +122,8 @@ export function wordInput(term: string, overrides: Record<string, string> = {}) 
     ipaUs: `/${term}-us/`,
     example: `This is the ${term}.`,
     exampleTranslation: `Đây là ${term}.`,
+    definition: `a word for ${term}`,
+    definitionTranslation: `một từ chỉ ${term}`,
     ...overrides,
   };
 }

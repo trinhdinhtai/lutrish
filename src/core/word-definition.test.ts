@@ -39,6 +39,8 @@ async function setup(writer: DefinitionWriter) {
       ],
     }),
   );
+  await test.clearDefinition("agenda");
+  await test.clearDefinition("minutes");
   /** The Definition of each Word of the Deck, by term. */
   async function definitions() {
     const { words } = (await test.core.getCuratedDeck("hop-hanh"))!;
@@ -86,10 +88,11 @@ describe("Filling the Definitions of Library Words with AI", () => {
 
   it("fills only the missing half of a Definition", async () => {
     const { writer, batches } = fakeWriter();
-    const { core, importDecks, definitions } = await setup(writer);
+    const { core, importDecks, clearDefinition, definitions } = await setup(writer);
     await importDecks(
       deckFile("email", [], { topic: "truyen-thong", words: [wordInput("memo"), wordInput("inbox", { definition: "where emails arrive" })] }),
     );
+    await clearDefinition("inbox", ["definitionTranslation"]);
 
     await core.fillLibraryWordDefinitions();
 
