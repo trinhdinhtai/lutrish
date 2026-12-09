@@ -1,5 +1,6 @@
 "use client";
 
+import { CircleCheck } from "lucide-react";
 import Link from "next/link";
 import { useParams, useSearchParams } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore, type CSSProperties } from "react";
@@ -11,6 +12,7 @@ import {
   DrawerHeader,
   DrawerTitle,
 } from "@/components/ui/drawer";
+import { Progress } from "@/components/ui/progress";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 import { DECK_SIDEBAR_COOKIE } from "@/app/tu-vung/deck-sidebar-cookie";
@@ -20,6 +22,9 @@ export type SidebarDeck = {
   /** Its Topic's key, the [chu-de] of its path. */
   topic: string;
   name: string;
+  /** How many of its Words are the Learner's Cards, of `total`. */
+  learned: number;
+  total: number;
   /** Whether every Word of it is learned. */
   done: boolean;
   /** Where picking it goes: its Learn Session, or Luyện lại once learned. Keeps ?mode. */
@@ -75,6 +80,25 @@ function ToggleIcon({ open, side }: { open: boolean; side: "left" | "bottom" }) 
   );
 }
 
+/**
+ * The level's Decks as the page last loaded them. The sidebar lives in the
+ * level's layout, which Next does not load again as the Learner switches
+ * Decks; the page does, so its sheet hands on the fresh counts to the
+ * sidebar here. Keyed by level, so a sidebar never shows another level's.
+ */
+let fresh: { level: string; decks: SidebarDeck[] } | null = null;
+const freshListeners = new Set<() => void>();
+
+function subscribeFresh(onChange: () => void) {
+  freshListeners.add(onChange);
+  return () => freshListeners.delete(onChange);
+}
+
+function useFreshDecks(level: string, decks: SidebarDeck[]) {
+  const latest = useSyncExternalStore(subscribeFresh, () => fresh, () => null);
+  return latest?.level === level ? latest.decks : decks;
+}
+
 /** The Topic key of the Deck being learned, from the path's [chu-de]. */
 function useCurrentTopic() {
   return useParams<{ "chu-de": string }>()["chu-de"];
@@ -85,14 +109,21 @@ function useCurrentTopic() {
  * sidebar: the header's button, and a sheet that rises from the bottom.
  */
 export function DeckSheet({
+  level,
   levelName,
   decks,
 }: {
+  /** The level's path, which tells one level's Decks from another's. */
+  level: string;
   /** The level the Decks are of, such as "B1" or "550–784". */
   levelName: string;
   decks: SidebarDeck[];
 }) {
   const wide = useWide();
+  useEffect(() => {
+    fresh = { level, decks };
+    freshListeners.forEach((onChange) => onChange());
+  }, [level, decks]);
   const current = useCurrentTopic();
   const [open, setOpen] = useState(false);
   // The sheet opens on the Deck being learned, which may be far down the level.
@@ -119,6 +150,7 @@ export function DeckSheet({
           <DrawerHeader className="mx-auto w-full max-w-lg px-6 group-data-[swipe-axis=y]/drawer-popup:text-left">
             <DrawerTitle>Bộ từ</DrawerTitle>
             <DrawerDescription>Trình độ {levelName}</DrawerDescription>
+            <LevelSummary decks={decks} className="mt-3" />
           </DrawerHeader>
           <div
             ref={list}
@@ -146,16 +178,20 @@ export function DeckSheet({
  * layout, so it stays put while the Learner switches between its Decks.
  */
 export function DeckSidebar({
+  level,
   levelName,
-  decks,
+  decks: loaded,
   defaultOpen,
 }: {
+  /** The level's path, which tells one level's Decks from another's. */
+  level: string;
   /** The level the Decks are of, such as "B1" or "550–784". */
   levelName: string;
   decks: SidebarDeck[];
   /** Whether it is shown, as the Learner last left it. */
   defaultOpen: boolean;
 }) {
+  const decks = useFreshDecks(level, loaded);
   const current = useCurrentTopic();
   const [open, setOpen] = useState(defaultOpen);
   const [list, fade] = useEdgeFade();
@@ -183,18 +219,26 @@ export function DeckSidebar({
         )}
       >
         <div
-          ref={list}
           inert={!open}
           className={cn(
-            "grow overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden",
-            // Put away, the panel still shows a strip at the screen's edge: the list fades out
-            // so no name peeks through it, and back in as the panel returns.
+            "flex min-h-0 grow flex-col",
+            // Put away, the panel still shows a strip at the screen's edge: its content fades out
+            // so nothing peeks through it, and back in as the panel returns.
             "transition-opacity duration-200 ease-out motion-reduce:transition-none",
             open ? "opacity-100 delay-100" : "opacity-0",
           )}
-          style={fade}
         >
-          <DeckRuler decks={decks} current={current} className="py-5.25 pr-0.5 pl-3" />
+          <div className="flex shrink-0 flex-col gap-3 border-b px-4 pt-4 pb-3">
+            <p className="text-sm font-medium">Trình độ {levelName}</p>
+            <LevelSummary decks={decks} />
+          </div>
+          <div
+            ref={list}
+            className="grow overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            style={fade}
+          >
+            <DeckRuler decks={decks} current={current} className="py-5.25 pr-3 pl-3" />
+          </div>
         </div>
         <Tooltip>
           <TooltipTrigger
@@ -313,12 +357,22 @@ function DeckRuler({
               >
                 {deck.name}
               </span>
-              {deck.done && (
-                <>
-                  <span aria-hidden className="size-1.5 shrink-0 rounded-full bg-primary" />
-                  <span className="sr-only">, đã học hết</span>
-                </>
-              )}
+              {/* The Words learned, as a count and a ring; a tick once all are. */}
+              <span aria-hidden className="ml-auto flex shrink-0 items-center gap-1.5 pl-2">
+                {deck.done ? (
+                  <CircleCheck className="size-3.5 text-primary" />
+                ) : (
+                  <>
+                    <span className="text-xs text-muted-foreground tabular-nums">
+                      {deck.learned}/{deck.total}
+                    </span>
+                    <DeckRing learned={deck.learned} total={deck.total} />
+                  </>
+                )}
+              </span>
+              <span className="sr-only">
+                {deck.done ? ", đã học hết" : `, đã học ${deck.learned} trên ${deck.total} từ`}
+              </span>
             </Link>
             {i < decks.length - 1 && (
               <>
@@ -330,5 +384,70 @@ function DeckRuler({
         );
       })}
     </div>
+  );
+}
+
+/**
+ * The whole level at a glance: Topics done and Words learned, over a bar of
+ * the Words. Heads the sidebar and the sheet.
+ */
+function LevelSummary({ decks, className }: { decks: SidebarDeck[]; className?: string }) {
+  const learned = decks.reduce((sum, d) => sum + d.learned, 0);
+  const total = decks.reduce((sum, d) => sum + d.total, 0);
+  const done = decks.filter((d) => d.done).length;
+  return (
+    <div className={cn("flex flex-col gap-2", className)}>
+      <p className="flex h-4 items-center justify-between text-xs text-muted-foreground">
+        <span>
+          <span className="font-medium text-foreground tabular-nums">
+            {done}/{decks.length}
+          </span>{" "}
+          chủ đề đã xong
+        </span>
+        <span className="tabular-nums">
+          {learned}/{total} từ
+        </span>
+      </p>
+      <Progress
+        value={learned}
+        max={Math.max(total, 1)}
+        aria-label="Từ đã học của trình độ"
+        getAriaValueText={() => `${learned}/${total} từ đã học`}
+      />
+    </div>
+  );
+}
+
+const RING = 16;
+const RING_STROKE = 2.5;
+const RING_RADIUS = (RING - RING_STROKE) / 2;
+const RING_CIRCUMFERENCE = 2 * Math.PI * RING_RADIUS;
+
+/** A Deck's Words learned as a small ring, for a row of the ruler. */
+function DeckRing({ learned, total }: { learned: number; total: number }) {
+  const share = total > 0 ? Math.min(learned / total, 1) : 0;
+  return (
+    <svg aria-hidden viewBox={`0 0 ${RING} ${RING}`} className="size-3.5 -rotate-90">
+      <circle
+        cx={RING / 2}
+        cy={RING / 2}
+        r={RING_RADIUS}
+        fill="none"
+        strokeWidth={RING_STROKE}
+        className="stroke-foreground/15"
+      />
+      {share > 0 && (
+        <circle
+          cx={RING / 2}
+          cy={RING / 2}
+          r={RING_RADIUS}
+          fill="none"
+          strokeWidth={RING_STROKE}
+          strokeDasharray={RING_CIRCUMFERENCE}
+          strokeDashoffset={RING_CIRCUMFERENCE * (1 - share)}
+          className="stroke-primary"
+        />
+      )}
+    </svg>
   );
 }

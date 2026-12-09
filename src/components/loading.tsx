@@ -229,12 +229,28 @@ const DECK_NAME_WIDTHS = ["w-32", "w-28", "w-24", "w-16", "w-30", "w-26", "w-14"
 export function DeckSidebarSkeleton() {
   return (
     <div className="fixed top-3 left-4 z-40 h-[calc(100svh-(--spacing(6)))] w-60 rounded-xl border bg-background max-xl:hidden in-data-[bo-tu-thanh=dong]:-translate-x-[calc(--spacing(60)-1px)]">
-      <div className="flex flex-col gap-2 py-5.25 pr-0.5 pl-3 in-data-[bo-tu-thanh=dong]:opacity-0">
+      <div className="flex flex-col gap-3 border-b px-4 pt-4 pb-3 in-data-[bo-tu-thanh=dong]:opacity-0">
+        {/* The level's name, then Topics done and Words learned over a bar. */}
+        <span className="flex h-5 items-center">
+          <Skeleton className="h-3.5 w-36" />
+        </span>
+        <div className="flex flex-col gap-2">
+          <span className="flex h-4 items-center justify-between">
+            <Skeleton className="h-3 w-28" />
+            <Skeleton className="h-3 w-14" />
+          </span>
+          <Skeleton className="h-1 rounded-full" />
+        </div>
+      </div>
+      <div className="flex flex-col gap-2 py-5.25 pr-3 pl-3 in-data-[bo-tu-thanh=dong]:opacity-0">
         {DECK_NAME_WIDTHS.map((width, i) => (
           <div key={i} className="contents">
             <div className="flex h-px items-center gap-3">
               <span className="block h-px w-6 shrink-0 bg-foreground/20" />
               <Skeleton className={cn("h-3.5", width)} />
+              {/* The Deck's count and ring. */}
+              <Skeleton className="ml-auto h-3 w-8 shrink-0" />
+              <Skeleton className="-ml-1.5 size-3.5 shrink-0 rounded-full" />
             </div>
             {i < DECK_NAME_WIDTHS.length - 1 && (
               <>

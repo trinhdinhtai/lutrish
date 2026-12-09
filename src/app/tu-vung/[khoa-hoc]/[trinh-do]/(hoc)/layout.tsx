@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 import { Suspense } from "react";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
+import { bandPath, levelLabel, levelOfSlug } from "@/app/tu-vung-labels";
 import { DeckSidebar } from "@/app/tu-vung/deck-sidebar";
 import { DECK_SIDEBAR_COOKIE } from "@/app/tu-vung/deck-sidebar-cookie";
 import { levelDecks } from "@/app/tu-vung/level-decks";
@@ -39,6 +39,7 @@ async function Sidebar({ params }: Pick<LayoutProps<"/tu-vung/[khoa-hoc]/[trinh-
   ]);
   return (
     <DeckSidebar
+      level={bandPath(course.slug, level)}
       levelName={levelLabel(course.levelScale, level)}
       decks={decks}
       // Shown unless the Learner put it away.

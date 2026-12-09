@@ -15,7 +15,15 @@ export async function levelDecks(
     core.learnedWordCounts(learnerId, level),
   ]);
   return decks.map((d) => {
-    const done = d.wordCount > 0 && (learned[d.slug] ?? 0) >= d.wordCount;
-    return { topic: d.topic.key, name: d.topic.name, done, href: done ? practicePath(d) : learnPath(d) };
+    const count = Math.min(learned[d.slug] ?? 0, d.wordCount);
+    const done = d.wordCount > 0 && count >= d.wordCount;
+    return {
+      topic: d.topic.key,
+      name: d.topic.name,
+      learned: count,
+      total: d.wordCount,
+      done,
+      href: done ? practicePath(d) : learnPath(d),
+    };
   });
 }

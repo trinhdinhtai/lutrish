@@ -76,6 +76,7 @@ async function Learn({
           <DeckSheet
             // Keyed by Deck: switching to another starts it afresh, its sheet closed.
             key={deck.slug}
+            level={bandPath(deck.course.slug, deck.level)}
             levelName={levelLabel(deck.course.levelScale, deck.level)}
             decks={decks}
           />
