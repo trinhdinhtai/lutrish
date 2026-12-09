@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { Brand } from "@/components/brand";
 import {
   Card,
@@ -8,11 +9,15 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/skeleton";
+import { RETURN_PARAM, returnPath } from "@/lib/return-path";
 import { SignInForm } from "./sign-in-form";
 
 export const metadata: Metadata = { title: "Đăng nhập · Flumii" };
 
-export default function SignInPage() {
+type Props = PageProps<"/dang-nhap">;
+
+export default function SignInPage({ searchParams }: Props) {
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-12">
       <Link href="/">
@@ -27,7 +32,9 @@ export default function SignInPage() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <SignInForm />
+          <Suspense fallback={<Skeleton className="h-52 w-full" />}>
+            <SignInFormFor searchParams={searchParams} />
+          </Suspense>
         </CardContent>
       </Card>
       <p className="max-w-sm text-center text-sm text-muted-foreground">
@@ -39,4 +46,10 @@ export default function SignInPage() {
       </p>
     </main>
   );
+}
+
+/** The form, set to return to the page the visitor came from. */
+async function SignInFormFor({ searchParams }: { searchParams: Props["searchParams"] }) {
+  const params = await searchParams;
+  return <SignInForm next={returnPath(params[RETURN_PARAM])} />;
 }

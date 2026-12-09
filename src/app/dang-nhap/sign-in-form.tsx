@@ -6,15 +6,14 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { authClient } from "@/lib/auth-client";
 
-const CALLBACK_URL = "/";
-
 type Status =
   | { kind: "idle" }
   | { kind: "pending" }
   | { kind: "sent"; email: string }
   | { kind: "error"; message: string };
 
-export function SignInForm() {
+/** Signs in with Google or by email, then goes on to `next`. */
+export function SignInForm({ next }: { next: string }) {
   const [status, setStatus] = useState<Status>({ kind: "idle" });
   const pending = status.kind === "pending";
 
@@ -22,7 +21,7 @@ export function SignInForm() {
     setStatus({ kind: "pending" });
     const { error } = await authClient.signIn.social({
       provider: "google",
-      callbackURL: CALLBACK_URL,
+      callbackURL: next,
     });
     if (error) {
       setStatus({
@@ -40,7 +39,7 @@ export function SignInForm() {
     setStatus({ kind: "pending" });
     const { error } = await authClient.signIn.magicLink({
       email,
-      callbackURL: CALLBACK_URL,
+      callbackURL: next,
     });
     setStatus(
       error
