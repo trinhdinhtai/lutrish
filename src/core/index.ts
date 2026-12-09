@@ -275,6 +275,9 @@ export type {
   DictationLessonSummary,
   DictationLine,
   DictationLineInput,
+  DictationLinePart,
   DictationLineProblem,
+  DictationPublishBlocker,
+  DictationPublishResult,
   DictationVoice,
 } from "./dictation-lesson";
