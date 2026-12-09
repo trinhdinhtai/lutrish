@@ -6,6 +6,7 @@ import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { friendships } from "./friendship";
 import { learnSessions } from "./learn-session";
+import { notifications } from "./notification";
 import { operators } from "./operator";
 import { profiles } from "./profile";
 import { progresses } from "./progress";
@@ -46,6 +47,7 @@ export function createCore(deps: CoreDeps) {
     ...dailyReviews({ db, clock }),
     ...friendships({ db, clock }),
     ...learnSessions({ db, clock }),
+    ...notifications({ db, clock }),
     ...profiles({ db, clock }),
     ...progresses({ db, clock }),
     ...operators(deps),

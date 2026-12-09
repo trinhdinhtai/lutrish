@@ -4,6 +4,7 @@ import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
 import { foldedSql, foldName } from "./folded-name";
 import { learnerDisplayName } from "./learner-name";
+import { notifyFriendRequest, notifyFriendRequestAccepted } from "./notification";
 import { UUID } from "./word-list";
 
 /**
@@ -109,15 +110,17 @@ export class FriendRequestCooldownError extends Error {
 export function friendships({ db, clock }: CoreDeps) {
   /**
    * Accepts the Friend Request `senderId` sent `learnerId`: the two
-   * become friends.
+   * become friends, and the sender is told.
    */
   async function acceptFriendRequest(learnerId: string, senderId: string): Promise<void> {
     await db.transaction(async (tx) => {
+      const acceptedAt = clock.now();
       await deleteRequest(tx, senderId, learnerId);
       await tx
         .insert(schema.friendship)
-        .values({ ...pair(learnerId, senderId), createdAt: clock.now() })
+        .values({ ...pair(learnerId, senderId), createdAt: acceptedAt })
         .onConflictDoNothing();
+      await notifyFriendRequestAccepted(tx, learnerId, senderId, acceptedAt);
     });
   }
 
@@ -209,9 +212,13 @@ export function friendships({ db, clock }: CoreDeps) {
         if (clock.now() < retryAt) throw new FriendRequestCooldownError(retryAt);
       }
       try {
-        await db
-          .insert(schema.friendRequest)
-          .values({ senderId: learnerId, recipientId: other.id, createdAt: clock.now() });
+        await db.transaction(async (tx) => {
+          const sentAt = clock.now();
+          await tx
+            .insert(schema.friendRequest)
+            .values({ senderId: learnerId, recipientId: other.id, createdAt: sentAt });
+          await notifyFriendRequest(tx, learnerId, other.id, sentAt);
+        });
       } catch (error) {
         if (!isUniqueViolation(error)) throw error;
         // The other invited this Learner at the same moment: inviting back
