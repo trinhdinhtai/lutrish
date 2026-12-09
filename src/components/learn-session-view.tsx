@@ -73,6 +73,7 @@ export function LearnSessionView({
   accent,
   lists,
   holding,
+  aside,
 }: {
   mode: LessonMode;
   /** Whether the Words are a Curated Deck's or a Word List's. */
@@ -93,6 +94,8 @@ export function LearnSessionView({
   lists: { id: string; name: string }[];
   /** For each Word, the ids of the lists that hold it now. */
   holding: Record<string, string[]>;
+  /** Shown at the end of the header row, such as the level's other Decks. */
+  aside?: ReactNode;
 }) {
   /** The Words still to sort this visit; the first is shown. */
   const [queue, setQueue] = useState(words);
@@ -193,6 +196,7 @@ export function LearnSessionView({
           lessonUnderWay={lesson !== null}
           modeName={MODES[mode].learnName}
           deckName={deckName}
+          aside={aside}
         >
           {progress}
         </SessionHeader>

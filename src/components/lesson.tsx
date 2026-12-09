@@ -205,6 +205,7 @@ export function SessionHeader({
   lessonUnderWay = false,
   modeName,
   deckName,
+  aside,
   children,
 }: {
   backHref: string;
@@ -217,6 +218,8 @@ export function SessionHeader({
   lessonUnderWay?: boolean;
   modeName: string;
   deckName: string;
+  /** Something at the row's end, before Phím tắt, such as the Deck switcher. */
+  aside?: ReactNode;
   children?: ReactNode;
 }) {
   const exitClass = buttonVariants({ variant: "ghost", size: "icon-lg", className: "-ml-2 shrink-0" });
@@ -256,10 +259,11 @@ export function SessionHeader({
             <X />
           </Link>
         )}
-        <div className="flex min-w-0 flex-col">
+        <div className="flex min-w-0 flex-1 flex-col">
           <span className="truncate font-semibold tracking-tight">{deckName}</span>
           <span className="truncate text-sm text-muted-foreground">{modeName}</span>
         </div>
+        {aside}
         {lessonUnderWay && <ShortcutsDialog open={shortcutsOpen} onOpenChange={setShortcutsOpen} />}
       </div>
       {children}
