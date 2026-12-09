@@ -38,7 +38,7 @@ export function SearchBox() {
             limitUrlUpdates: term ? debounce(DEBOUNCE_MS) : undefined,
           });
         }}
-        placeholder="Tìm theo tên, ví dụ: Minh Anh"
+        placeholder="Tìm theo tên, ví dụ: Ngọc Hân"
         aria-label="Tìm bạn học theo tên"
         autoComplete="off"
         className="h-9 pl-9"
