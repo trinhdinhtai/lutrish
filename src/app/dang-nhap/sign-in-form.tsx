@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
@@ -14,6 +14,9 @@ import {
 import { codeErrorMessage } from "./sign-in-errors";
 
 const CODE_LENGTH = 6;
+
+/** How long to wait before sending the sign-in email again. */
+const RESEND_SECONDS = 60;
 
 type Props = {
   /** Where to go once signed in. */
@@ -38,7 +41,39 @@ export function SignInForm({ next, initialError }: Props) {
   );
   const [sentTo, setSentTo] = useState<string | null>(null);
   const [code, setCode] = useState("");
+  const [resendAt, setResendAt] = useState(0);
+  const [now, setNow] = useState(0);
   const pending = status.kind === "pending";
+  const resendIn = Math.max(0, Math.ceil((resendAt - now) / 1000));
+
+  // Counts down to when the email can be sent again.
+  useEffect(() => {
+    if (!resendAt) return;
+    const id = setInterval(() => {
+      setNow(Date.now());
+      if (Date.now() >= resendAt) clearInterval(id);
+    }, 1000);
+    return () => clearInterval(id);
+  }, [resendAt]);
+
+  // Signing in from the link in another tab of this browser leaves this one
+  // waiting: when the Learner comes back to it, go on.
+  useEffect(() => {
+    if (!sentTo) return;
+    async function goOnIfSignedIn() {
+      if (document.visibilityState !== "visible") return;
+      const { data } = await authClient.getSession();
+      if (!data) return;
+      forgetSignInRequest();
+      window.location.assign(next);
+    }
+    document.addEventListener("visibilitychange", goOnIfSignedIn);
+    window.addEventListener("focus", goOnIfSignedIn);
+    return () => {
+      document.removeEventListener("visibilitychange", goOnIfSignedIn);
+      window.removeEventListener("focus", goOnIfSignedIn);
+    };
+  }, [sentTo, next]);
 
   async function signInWithGoogle() {
     setStatus({ kind: "pending" });
@@ -54,11 +89,16 @@ export function SignInForm({ next, initialError }: Props) {
     }
   }
 
-  async function sendEmail(event: FormEvent<HTMLFormElement>) {
+  async function submitEmail(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const email = String(
       new FormData(event.currentTarget).get("email") ?? "",
     ).trim();
+    await sendEmail(email);
+  }
+
+  /** Sends the email with the link. A new email makes the last one's link stop working. */
+  async function sendEmail(email: string) {
     setStatus({ kind: "pending" });
     const { error } = await authClient.emailOtp.sendVerificationOtp({
       email,
@@ -75,7 +115,11 @@ export function SignInForm({ next, initialError }: Props) {
       return;
     }
     rememberSignInRequest({ email, next });
+    const sentAt = Date.now();
+    setNow(sentAt);
+    setResendAt(sentAt + RESEND_SECONDS * 1000);
     setSentTo(email);
+    setCode("");
     setStatus({ kind: "idle" });
   }
 
@@ -131,7 +175,14 @@ export function SignInForm({ next, initialError }: Props) {
         </div>
         {errorMessage}
         <Button
-          variant="outline"
+          variant="secondary"
+          disabled={pending || resendIn > 0}
+          onClick={() => sendEmail(sentTo)}
+        >
+          {resendIn > 0 ? `Gửi lại sau ${resendIn} giây` : "Gửi lại email"}
+        </Button>
+        <Button
+          variant="ghost"
           onClick={() => {
             setSentTo(null);
             setCode("");
@@ -161,7 +212,7 @@ export function SignInForm({ next, initialError }: Props) {
         <span className="h-px flex-1 bg-border" />
       </div>
 
-      <form className="flex flex-col gap-3" onSubmit={sendEmail}>
+      <form className="flex flex-col gap-3" onSubmit={submitEmail}>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="email">Email</Label>
           <Input
