@@ -1,15 +1,30 @@
 /**
- * The real Word audio adapters (ADR 0006): Google Cloud Text-to-Speech says
- * the term and Cloudflare R2 keeps the MP3. Used by the app and by scripts,
+ * The real audio adapters (ADR 0006, ADR 0008): Google Cloud Text-to-Speech
+ * says a Word's term or a Dictation Line and Cloudflare R2 keeps the MP3. Used by the app and by scripts,
  * so it does not import "server-only"; only server code may import it.
  */
 import { AwsClient } from "aws4fetch";
-import type { Accent, AudioStore, SpeechSynthesizer, WordAudio } from "@/core";
+import type {
+  Accent,
+  AudioStore,
+  DictationVoice,
+  SpeechSynthesizer,
+  WordAudio,
+} from "@/core";
 
-/** The Google voice for each accent. */
-const VOICES: Record<Accent, { languageCode: string; name: string }> = {
-  uk: { languageCode: "en-GB", name: "en-GB-Neural2-C" },
-  us: { languageCode: "en-US", name: "en-US-Neural2-F" },
+/**
+ * The Google voice for each accent and voice. Words use the female ones,
+ * as they always have.
+ */
+const VOICES: Record<Accent, Record<DictationVoice, { languageCode: string; name: string }>> = {
+  uk: {
+    female: { languageCode: "en-GB", name: "en-GB-Neural2-C" },
+    male: { languageCode: "en-GB", name: "en-GB-Neural2-B" },
+  },
+  us: {
+    female: { languageCode: "en-US", name: "en-US-Neural2-F" },
+    male: { languageCode: "en-US", name: "en-US-Neural2-D" },
+  },
 };
 
 /** One call should never take longer than this. */
@@ -18,7 +33,7 @@ const TIMEOUT_MS = 20_000;
 /** A SpeechSynthesizer backed by the Google Cloud Text-to-Speech REST API. */
 export function createGoogleSpeechSynthesizer(apiKey: string): SpeechSynthesizer {
   return {
-    async speak(term, accent) {
+    async speak(text, accent, voice = "female") {
       const response = await fetch(
         "https://texttospeech.googleapis.com/v1/text:synthesize",
         {
@@ -28,8 +43,8 @@ export function createGoogleSpeechSynthesizer(apiKey: string): SpeechSynthesizer
             "x-goog-api-key": apiKey,
           },
           body: JSON.stringify({
-            input: { text: term },
-            voice: VOICES[accent],
+            input: { text },
+            voice: VOICES[accent][voice],
             audioConfig: { audioEncoding: "MP3" },
           }),
           signal: AbortSignal.timeout(TIMEOUT_MS),
@@ -69,7 +84,7 @@ export function createR2AudioStore(config: R2Config): AudioStore {
         method: "PUT",
         headers: {
           "content-type": "audio/mpeg",
-          // A key is made from the term, so its audio never changes.
+          // A key is made from what is said, so its audio never changes.
           "cache-control": "public, max-age=31536000, immutable",
         },
         body: audio,
@@ -84,8 +99,9 @@ export function createR2AudioStore(config: R2Config): AudioStore {
 }
 
 /**
- * The Word audio adapters set up from the environment, or undefined when
- * any variable is missing: then Words just have no audio.
+ * The audio adapters set up from the environment, or undefined when any
+ * variable is missing: then Words just have no audio, and Dictation audio
+ * cannot be made.
  */
 export function wordAudioFromEnv(env = process.env): WordAudio | undefined {
   const apiKey = env.GOOGLE_TTS_API_KEY;
