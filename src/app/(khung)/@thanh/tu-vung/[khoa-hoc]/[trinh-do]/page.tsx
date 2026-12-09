@@ -5,20 +5,20 @@ import {
   BreadcrumbSkeleton,
   courseCrumb,
   VOCABULARY,
-  VocabularyBar,
-  VocabularyBreadcrumb,
-} from "../../vocabulary-breadcrumb";
+  PageBar,
+  PageTrail,
+} from "../../../page-trail";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]">;
 
 /** Từ vựng › the Course › the level. */
 export default function LevelBar({ params }: Props) {
   return (
-    <VocabularyBar>
+    <PageBar>
       <Suspense fallback={<BreadcrumbSkeleton />}>
         <LevelTrail params={params} />
       </Suspense>
-    </VocabularyBar>
+    </PageBar>
   );
 }
 
@@ -29,7 +29,7 @@ async function LevelTrail({ params }: { params: Props["params"] }) {
   // The page itself answers an unknown Course or level with its not-found page.
   if (!course || !level) return null;
   return (
-    <VocabularyBreadcrumb
+    <PageTrail
       trail={[
         VOCABULARY,
         courseCrumb(course),

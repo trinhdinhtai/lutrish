@@ -26,11 +26,11 @@ export function courseCrumb(course: { slug: string; title: string }): Crumb {
 }
 
 /**
- * What a page under Từ vựng puts in the frame's bar beside the sidebar
+ * What a page with a trail puts in the frame's bar beside the sidebar
  * button. `data-thanh` tells the frame there is a bar to show on phones,
  * which have no button.
  */
-export function VocabularyBar({ children }: { children: ReactNode }) {
+export function PageBar({ children }: { children: ReactNode }) {
   return (
     <div data-thanh className="flex min-w-0 items-center gap-3">
       {/* Sets the path off from the button, which phones do not have. */}
@@ -40,8 +40,8 @@ export function VocabularyBar({ children }: { children: ReactNode }) {
   );
 }
 
-/** Where a page sits under Từ vựng: Trang chủ and the other steps above as links, then the page itself. */
-export function VocabularyBreadcrumb({ trail }: { trail: Crumb[] }) {
+/** Where a page sits: Trang chủ and the other steps above as links, then the page itself. */
+export function PageTrail({ trail }: { trail: Crumb[] }) {
   return (
     <Breadcrumb aria-label="Đường dẫn" className="min-w-0">
       <BreadcrumbList className="flex-nowrap">

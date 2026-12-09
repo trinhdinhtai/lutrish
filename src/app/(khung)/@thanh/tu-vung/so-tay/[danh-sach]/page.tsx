@@ -6,20 +6,20 @@ import {
   BreadcrumbSkeleton,
   MY_LISTS,
   VOCABULARY,
-  VocabularyBar,
-  VocabularyBreadcrumb,
-} from "../../vocabulary-breadcrumb";
+  PageBar,
+  PageTrail,
+} from "../../../page-trail";
 
 type Props = PageProps<"/tu-vung/so-tay/[danh-sach]">;
 
 /** Từ vựng › Sổ tay từ vựng › the list. */
 export default function WordListBar({ params }: Props) {
   return (
-    <VocabularyBar>
+    <PageBar>
       <Suspense fallback={<BreadcrumbSkeleton />}>
         <WordListTrail params={params} />
       </Suspense>
-    </VocabularyBar>
+    </PageBar>
   );
 }
 
@@ -29,7 +29,7 @@ async function WordListTrail({ params }: { params: Props["params"] }) {
   // The page itself answers a list that is not the Learner's with its not-found page.
   if (!list) return null;
   return (
-    <VocabularyBreadcrumb
+    <PageTrail
       trail={[VOCABULARY, MY_LISTS, { label: list.name, href: wordListPath(list) }]}
     />
   );

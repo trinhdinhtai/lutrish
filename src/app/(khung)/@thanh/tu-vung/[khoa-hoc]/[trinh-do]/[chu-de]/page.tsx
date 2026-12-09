@@ -5,20 +5,20 @@ import {
   BreadcrumbSkeleton,
   courseCrumb,
   VOCABULARY,
-  VocabularyBar,
-  VocabularyBreadcrumb,
-} from "../../../vocabulary-breadcrumb";
+  PageBar,
+  PageTrail,
+} from "../../../../page-trail";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]/[trinh-do]/[chu-de]">;
 
 /** Từ vựng › the Course › the level › the Topic. */
 export default function DeckBar({ params }: Props) {
   return (
-    <VocabularyBar>
+    <PageBar>
       <Suspense fallback={<BreadcrumbSkeleton />}>
         <DeckTrail params={params} />
       </Suspense>
-    </VocabularyBar>
+    </PageBar>
   );
 }
 
@@ -30,7 +30,7 @@ async function DeckTrail({ params }: { params: Props["params"] }) {
   if (!found) return null;
   const { deck } = found;
   return (
-    <VocabularyBreadcrumb
+    <PageTrail
       trail={[
         VOCABULARY,
         courseCrumb(found.course),
