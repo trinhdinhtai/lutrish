@@ -36,7 +36,7 @@ async function FindFriends({ searchParams }: { searchParams: Props["searchParams
   const query = (Array.isArray(q) ? q[0] : q)?.trim() ?? "";
   return (
     <div className="flex flex-col gap-4">
-      <SearchBox query={query} />
+      <SearchBox />
       <Suspense key={query} fallback={<PageSkeleton />}>
         <Results query={query} />
       </Suspense>
