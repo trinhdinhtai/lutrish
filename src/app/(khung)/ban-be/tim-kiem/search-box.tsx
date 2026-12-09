@@ -1,47 +1,26 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { debounce, parseAsString, useQueryState } from "nuqs";
 import { Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
 
 /** How long after the last keystroke the search runs. */
 const DEBOUNCE_MS = 300;
 
-/** The address of the Tìm bạn tab searching `query`. */
-function searchPath(query: string) {
-  const q = query.trim();
-  return q ? `/ban-be/tim-kiem?q=${encodeURIComponent(q)}` : "/ban-be/tim-kiem";
-}
-
 /**
- * The name box of the Tìm bạn tab: it puts what the Learner types in the
- * address once they stop typing, so the page searches it and a reload or
- * Back keeps it. `query` is the term in the address now.
+ * The name box of the Tìm bạn tab. What the Learner types is the `q` of the
+ * address: the box shows it at once, and the address follows once they stop
+ * typing, so the page searches it and a reload or Back keeps it.
  */
-export function SearchBox({ query }: { query: string }) {
-  const router = useRouter();
-  const [value, setValue] = useState(query);
-  // The term this box last put in the address.
-  const [sent, setSent] = useState(query);
-
-  // The address changed to a term this box did not send, by Back or
-  // Forward: show it. The box's own term arriving late leaves alone what
-  // the Learner has typed since.
-  if (query !== sent) {
-    setSent(query);
-    setValue(query);
-  }
-
-  useEffect(() => {
-    const term = value.trim();
-    if (term === query) return;
-    const timer = setTimeout(() => {
-      setSent(term);
-      router.replace(searchPath(term), { scroll: false });
-    }, DEBOUNCE_MS);
-    return () => clearTimeout(timer);
-  }, [value, query, router]);
+export function SearchBox() {
+  const [query, setQuery] = useQueryState(
+    "q",
+    parseAsString.withDefault("").withOptions({
+      // The page searches on the server: each new term asks it again.
+      shallow: false,
+      scroll: false,
+    }),
+  );
 
   return (
     <div className="relative">
@@ -51,8 +30,14 @@ export function SearchBox({ query }: { query: string }) {
       />
       <Input
         type="search"
-        value={value}
-        onChange={(event) => setValue(event.target.value)}
+        value={query}
+        onChange={(event) => {
+          const term = event.target.value;
+          // Cleared, the box empties the address at once.
+          void setQuery(term, {
+            limitUrlUpdates: term ? debounce(DEBOUNCE_MS) : undefined,
+          });
+        }}
         placeholder="Tìm theo tên, ví dụ: Minh Anh"
         aria-label="Tìm bạn học theo tên"
         autoComplete="off"

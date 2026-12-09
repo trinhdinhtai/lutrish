@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro, Bricolage_Grotesque } from "next/font/google";
+import { NuqsAdapter } from "nuqs/adapters/next/app";
 import "./globals.css";
 import { OfflineNotice, RegisterServiceWorker } from "@/components/connection";
 import { ThemeProvider } from "@/components/theme";
@@ -46,7 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* Like the theme's: marks <html> before the first paint, for the Learn Session skeleton. */}
         <DeckSidebarScript />
         <ThemeProvider>
-          {children}
+          <NuqsAdapter>{children}</NuqsAdapter>
           <OfflineNotice />
           <RegisterServiceWorker />
         </ThemeProvider>
