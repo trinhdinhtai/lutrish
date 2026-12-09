@@ -3,8 +3,13 @@ import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
 import { emailOTP } from "better-auth/plugins/email-otp";
+import { lastLoginMethod } from "better-auth/plugins";
 import * as schema from "@/db/schema";
-import { SIGN_IN_EMAIL_MINUTES, SIGN_IN_LINK_PATH } from "@/lib/sign-in-request";
+import {
+  LAST_SIGN_IN_COOKIE,
+  SIGN_IN_EMAIL_MINUTES,
+  SIGN_IN_LINK_PATH,
+} from "@/lib/sign-in-request";
 import { db } from "./db";
 import { sendEmail } from "./email";
 import { sealSignInLink } from "./sign-in-link";
@@ -59,6 +64,8 @@ ${footer}`,
         });
       },
     }),
+    // /dang-nhap puts the way the Learner last signed in first.
+    lastLoginMethod({ cookieName: LAST_SIGN_IN_COOKIE }),
     nextCookies(), // must stay last
   ],
 });

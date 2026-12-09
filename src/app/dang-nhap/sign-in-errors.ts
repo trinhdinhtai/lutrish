@@ -1,10 +1,14 @@
 /** The `loi` value on /dang-nhap when a sign-in email's link no longer works. */
 export const LINK_ERROR = "lien-ket";
 
+/** The `loi` value on /dang-nhap when signing in with Google failed. */
+export const GOOGLE_ERROR = "google";
+
 /** What /dang-nhap says for each `loi` value it is sent back with. */
 export const SIGN_IN_ERRORS: Record<string, string> = {
   [LINK_ERROR]:
     "Liên kết đăng nhập đã hết hạn hoặc đã được dùng. Hãy nhận liên kết mới.",
+  [GOOGLE_ERROR]: "Không đăng nhập được bằng Google. Hãy thử lại.",
 };
 
 /** What to tell the Learner when a code is refused. */

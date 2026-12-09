@@ -48,3 +48,14 @@ export function parseSignInRequest(value: string | undefined): SignInRequest | n
   }
   return null;
 }
+
+/** Remembers in this browser how the Learner last signed in. */
+export const LAST_SIGN_IN_COOKIE = "flumii-dang-nhap-lan-truoc";
+
+/** The ways to sign in, as the last-sign-in cookie names them. */
+export type SignInMethod = "google" | "email-otp";
+
+/** The method the cookie names, or null for none we offer. */
+export function parseSignInMethod(value: string | undefined): SignInMethod | null {
+  return value === "google" || value === "email-otp" ? value : null;
+}

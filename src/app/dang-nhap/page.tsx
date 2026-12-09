@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { cookies } from "next/headers";
 import Link from "next/link";
 import { Suspense } from "react";
 import { Brand } from "@/components/brand";
@@ -11,6 +12,7 @@ import {
 } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { RETURN_PARAM, returnPath } from "@/lib/return-path";
+import { LAST_SIGN_IN_COOKIE, parseSignInMethod } from "@/lib/sign-in-request";
 import { SIGN_IN_ERRORS } from "./sign-in-errors";
 import { SignInForm } from "./sign-in-form";
 
@@ -50,15 +52,18 @@ export default function SignInPage({ searchParams }: Props) {
 }
 
 /**
- * The form, set to return to the page the visitor came from, and saying why
- * they were sent back here if they were.
+ * The form, set to return to the page the visitor came from, saying why
+ * they were sent back here if they were, with the way they last signed in
+ * first.
  */
 async function SignInFormFor({ searchParams }: { searchParams: Props["searchParams"] }) {
   const params = await searchParams;
   const error = Array.isArray(params.loi) ? params.loi[0] : params.loi;
+  const lastMethod = (await cookies()).get(LAST_SIGN_IN_COOKIE)?.value;
   return (
     <SignInForm
       next={returnPath(params[RETURN_PARAM])}
+      lastMethod={parseSignInMethod(lastMethod)}
       initialError={error ? SIGN_IN_ERRORS[error] : undefined}
     />
   );

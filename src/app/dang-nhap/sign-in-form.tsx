@@ -1,17 +1,21 @@
 "use client";
 
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import { Label } from "@/components/ui/label";
 import { authClient } from "@/lib/auth-client";
+import { RETURN_PARAM } from "@/lib/return-path";
 import {
   forgetSignInRequest,
   rememberSignInRequest,
   SIGN_IN_EMAIL_MINUTES,
+  type SignInMethod,
 } from "@/lib/sign-in-request";
-import { codeErrorMessage } from "./sign-in-errors";
+import { GoogleLogo } from "./google-logo";
+import { codeErrorMessage, GOOGLE_ERROR } from "./sign-in-errors";
 
 const CODE_LENGTH = 6;
 
@@ -23,6 +27,8 @@ type Props = {
   next: string;
   /** Why the Learner was sent back here, if they were. */
   initialError?: string;
+  /** How this browser last signed in, which goes first. */
+  lastMethod: SignInMethod | null;
 };
 
 type Status =
@@ -35,7 +41,7 @@ type Status =
  * Learner either opens it in this browser, or types here the code the link
  * shows in another.
  */
-export function SignInForm({ next, initialError }: Props) {
+export function SignInForm({ next, initialError, lastMethod }: Props) {
   const [status, setStatus] = useState<Status>(
     initialError ? { kind: "error", message: initialError } : { kind: "idle" },
   );
@@ -80,6 +86,7 @@ export function SignInForm({ next, initialError }: Props) {
     const { error } = await authClient.signIn.social({
       provider: "google",
       callbackURL: next,
+      errorCallbackURL: `/dang-nhap?${new URLSearchParams({ loi: GOOGLE_ERROR, [RETURN_PARAM]: next })}`,
     });
     if (error) {
       setStatus({
@@ -195,41 +202,73 @@ export function SignInForm({ next, initialError }: Props) {
     );
   }
 
-  return (
-    <div className="flex flex-col gap-4">
+  const google = (
+    <LastUsed key="google" shown={lastMethod === "google"}>
       <Button
         variant="outline"
         size="lg"
+        className="w-full"
         disabled={pending}
         onClick={signInWithGoogle}
       >
+        <GoogleLogo />
         Tiếp tục với Google
       </Button>
+    </LastUsed>
+  );
 
-      <div className="flex items-center gap-3 text-xs text-muted-foreground">
-        <span className="h-px flex-1 bg-border" />
-        hoặc
-        <span className="h-px flex-1 bg-border" />
-      </div>
-
-      <form className="flex flex-col gap-3" onSubmit={submitEmail}>
-        <div className="flex flex-col gap-1.5">
+  const byEmail = (
+    <form key="email" className="flex flex-col gap-3" onSubmit={submitEmail}>
+      <div className="flex flex-col gap-1.5">
+        <div className="flex items-center justify-between gap-2">
           <Label htmlFor="email">Email</Label>
-          <Input
-            id="email"
-            name="email"
-            type="email"
-            autoComplete="email"
-            placeholder="ban@congty.vn"
-            required
-          />
+          {lastMethod === "email-otp" && <LastUsedBadge />}
         </div>
-        <Button type="submit" size="lg" disabled={pending}>
-          Gửi liên kết đăng nhập
-        </Button>
-      </form>
+        <Input
+          id="email"
+          name="email"
+          type="email"
+          autoComplete="email"
+          placeholder="ban@congty.vn"
+          required
+        />
+      </div>
+      <Button type="submit" size="lg" disabled={pending}>
+        Gửi liên kết đăng nhập
+      </Button>
+    </form>
+  );
+
+  const or = (
+    <div key="or" className="flex items-center gap-3 text-xs text-muted-foreground">
+      <span className="h-px flex-1 bg-border" />
+      hoặc
+      <span className="h-px flex-1 bg-border" />
+    </div>
+  );
+
+  return (
+    <div className="flex flex-col gap-4">
+      {lastMethod === "email-otp" ? [byEmail, or, google] : [google, or, byEmail]}
 
       {errorMessage}
+    </div>
+  );
+}
+
+function LastUsedBadge() {
+  return <Badge variant="secondary">Lần trước bạn dùng</Badge>;
+}
+
+/** Marks the way this browser last signed in. */
+function LastUsed({ shown, children }: { shown: boolean; children: ReactNode }) {
+  if (!shown) return children;
+  return (
+    <div className="relative">
+      {children}
+      <span className="absolute -top-2.5 right-3">
+        <LastUsedBadge />
+      </span>
     </div>
   );
 }
