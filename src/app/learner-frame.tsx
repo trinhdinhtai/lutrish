@@ -1,5 +1,6 @@
 import { Suspense, type ReactNode } from "react";
 import { Brand } from "@/components/brand";
+import { NotificationBell } from "@/components/notification-bell";
 import { Skeleton } from "@/components/ui/skeleton";
 import { UserMenu } from "@/components/user-menu";
 import {
@@ -12,6 +13,7 @@ import {
   SidebarMenuBadge,
 } from "@/components/ui/sidebar";
 import { core } from "@/server/core";
+import { loadBell } from "@/server/notification-bell";
 import { requireLearner } from "@/server/session";
 import { SidebarNav, TabBar } from "./learner-nav";
 import { profilePath } from "./nguoi-hoc/profile-path";
@@ -68,9 +70,14 @@ export function LearnerFrame({
         {/* Stays at the top as the page scrolls, like the tab bar at the bottom. */}
         <header className="sticky top-0 z-20 flex items-center justify-between border-b bg-card/95 px-4 pt-[max(0.625rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-sm md:hidden">
           <Brand />
-          <Suspense fallback={<Skeleton className="size-9 rounded-full" />}>
-            <Account compact />
-          </Suspense>
+          <div className="flex items-center gap-1.5">
+            <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
+              <Notifications />
+            </Suspense>
+            <Suspense fallback={<Skeleton className="size-9 rounded-full" />}>
+              <Account compact />
+            </Suspense>
+          </div>
         </header>
         {/*
          * The panel's own bar: the button that brings a closed sidebar back,
@@ -81,6 +88,12 @@ export function LearnerFrame({
           <SidebarToggle className="hidden md:inline-flex" />
           {/* A page's bar may wait on data; it streams in beside the button. */}
           <Suspense>{bar}</Suspense>
+          {/* Phones have the bell in the header instead. */}
+          <div className="ml-auto hidden md:block">
+            <Suspense fallback={<Skeleton className="size-9 rounded-lg" />}>
+              <Notifications />
+            </Suspense>
+          </div>
         </div>
         <div className="flex w-full flex-1 flex-col px-4 py-6 sm:px-6 md:px-10 md:pt-4 md:pb-10">
           {children}
@@ -102,6 +115,12 @@ async function DueBadge() {
       <span className="sr-only"> thẻ đến hạn ôn tập</span>
     </SidebarMenuBadge>
   );
+}
+
+/** The bell: the Learner's newest Notifications and how many are unread. */
+async function Notifications() {
+  const { learner } = await requireLearner();
+  return <NotificationBell bell={await loadBell(learner.id)} />;
 }
 
 /** How many Friend Requests wait for an answer, or nothing when none do. */

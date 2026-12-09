@@ -6,6 +6,7 @@ import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
 import { RelationshipButton } from "@/components/relationship-button";
+import { timeAgo } from "@/lib/time-ago";
 import {
   Empty,
   EmptyDescription,
@@ -61,7 +62,7 @@ async function RequestList() {
                 dateTime={request.sentAt.toISOString()}
                 className="text-sm text-muted-foreground"
               >
-                {ago(request.sentAt, now)}
+                {timeAgo(request.sentAt, now)}
               </time>
             </span>
           </Link>
@@ -75,18 +76,4 @@ async function RequestList() {
       ))}
     </ul>
   );
-}
-
-const relative = new Intl.RelativeTimeFormat("vi", { numeric: "auto" });
-
-/** How long ago `then` was, such as "2 giờ trước" or "hôm qua". */
-function ago(then: Date, now: Date) {
-  const minutes = Math.round((then.getTime() - now.getTime()) / 60_000);
-  if (minutes > -1) return "Vừa xong";
-  if (minutes > -60) return relative.format(minutes, "minute");
-  const hours = Math.round(minutes / 60);
-  if (hours > -24) return relative.format(hours, "hour");
-  const days = Math.round(hours / 24);
-  if (days > -30) return relative.format(days, "day");
-  return relative.format(Math.round(days / 30), "month");
 }

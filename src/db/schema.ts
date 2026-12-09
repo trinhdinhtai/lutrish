@@ -5,6 +5,7 @@ import {
   check,
   date,
   doublePrecision,
+  foreignKey,
   index,
   integer,
   jsonb,
@@ -570,5 +571,35 @@ export const friendRequestDecline = pgTable(
   (t) => [
     primaryKey({ columns: [t.senderId, t.recipientId] }),
     index("friend_request_decline_recipient_id_idx").on(t.recipientId),
+  ],
+);
+
+/**
+ * A Notification: something that happened which concerns `recipientId`,
+ * of a `type` later features add to. `learnerId` is the other Learner it
+ * is about, if any. A `friend_request` one points at its Friend Request
+ * and goes with it, whether accepted, declined or withdrawn.
+ */
+export const notification = pgTable(
+  "notification",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    recipientId: uuid("recipient_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    type: text("type", { enum: ["friend_request", "friend_request_accepted"] }).notNull(),
+    learnerId: uuid("learner_id").references(() => learner.id, { onDelete: "cascade" }),
+    /** With `recipientId`, the Friend Request a `friend_request` one is about. */
+    friendRequestSenderId: uuid("friend_request_sender_id"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+    readAt: timestamp("read_at", { withTimezone: true }),
+  },
+  (t) => [
+    foreignKey({
+      name: "notification_friend_request_fk",
+      columns: [t.friendRequestSenderId, t.recipientId],
+      foreignColumns: [friendRequest.senderId, friendRequest.recipientId],
+    }).onDelete("cascade"),
+    index("notification_recipient_id_idx").on(t.recipientId, t.createdAt),
   ],
 );
