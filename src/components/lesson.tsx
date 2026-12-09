@@ -633,9 +633,11 @@ function QuizStep({
       <section className={cn(card, "flex-1 sm:py-8")}>
         {/* Quiz says the Word as its card shows; Quiz ngược, whose card is the meaning, only once answered. */}
         {reverse ? <MeaningFace word={word} /> : <WordFace word={word} autoPlay />}
-        {/* Quiz ngược asks the Word into its example: the gap, filled once answered. */}
-        {reverse && (chosen !== null || hasGap(word)) && (
+        {/* Quiz ngược asks the Word from its Definition and into its example: the gap, filled once answered. */}
+        {/* Only the Definition in Vietnamese: the English one can hold the Word itself. */}
+        {reverse && (chosen !== null || hasGap(word) || word.definitionTranslation) && (
           <div className="flex w-full flex-col gap-3 border-t pt-6">
+            <WordDefinition word={{ definition: "", definitionTranslation: word.definitionTranslation }} />
             {chosen !== null ? <ExampleBox word={word} /> : hasGap(word) && <GapExample word={word} />}
           </div>
         )}
