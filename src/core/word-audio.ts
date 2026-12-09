@@ -1,13 +1,17 @@
 import { createHash } from "node:crypto";
 import { and, eq, inArray, isNotNull, isNull, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
+import type { DictationVoice } from "./dictation-lesson";
 import { isLibraryWord } from "./library-word";
 import type { Accent, CoreDeps } from ".";
 
-/** Says an English term aloud with TTS. */
+/** Says English aloud with TTS. */
 export type SpeechSynthesizer = {
-  /** MP3 audio of `term` spoken in `accent`. */
-  speak(term: string, accent: Accent): Promise<Uint8Array<ArrayBuffer>>;
+  /**
+   * MP3 audio of `text` spoken in `accent`, by a female voice unless
+   * `voice` says otherwise. Words are always said by the female voice.
+   */
+  speak(text: string, accent: Accent, voice?: DictationVoice): Promise<Uint8Array<ArrayBuffer>>;
 };
 
 /** Keeps audio files where Learners' browsers can fetch them. */
@@ -16,7 +20,7 @@ export type AudioStore = {
   put(key: string, audio: Uint8Array<ArrayBuffer>): Promise<string>;
 };
 
-/** What making Word audio needs (ADR 0006). */
+/** What making Word and Dictation Line audio needs (ADR 0006, ADR 0008). */
 export type WordAudio = {
   synthesizer: SpeechSynthesizer;
   store: AudioStore;
@@ -25,7 +29,7 @@ export type WordAudio = {
 /** How a run of generateWordAudio went: audio files made and failed. */
 export type AudioRun = { made: number; failed: number };
 
-const ACCENTS = ["uk", "us"] as const satisfies Accent[];
+export const ACCENTS = ["uk", "us"] as const satisfies Accent[];
 
 const COLUMN = { uk: "audioUk", us: "audioUs" } as const;
 

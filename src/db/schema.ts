@@ -652,7 +652,8 @@ export type AcceptedSpellingRow = { phrase: string; spelling: string };
 
 /**
  * A Dictation Line: one line of a Dictation Lesson, said by `speaker` in a
- * male or female voice. Once the Lesson is published, (Lesson, position)
+ * male or female voice, with audio in a British and an American accent
+ * (ADR 0008). Once the Lesson is published, (Lesson, position)
  * is the line's fixed identity.
  */
 export const dictationLine = pgTable(
@@ -671,6 +672,10 @@ export const dictationLine = pgTable(
     acceptedSpellings: jsonb("accepted_spellings")
       .$type<AcceptedSpellingRow[]>()
       .notNull(),
+    /** The line said in a British accent in its voice; null until made. */
+    audioUk: text("audio_uk"),
+    /** The line said in an American accent in its voice; null until made. */
+    audioUs: text("audio_us"),
   },
   (t) => [
     unique("dictation_line_lesson_id_position_unique").on(

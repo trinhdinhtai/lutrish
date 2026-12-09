@@ -259,6 +259,8 @@ export {
   DuplicateDictationCollectionError,
 } from "./dictation-collection";
 export type { DictationCollection } from "./dictation-collection";
+export { TtsNotConfiguredError } from "./dictation-audio";
+export type { DictationAudioFailure, DictationAudioRun } from "./dictation-audio";
 export {
   DICTATION_VOICES,
   DictationLessonNotDraftError,
@@ -273,6 +275,9 @@ export type {
   DictationLessonSummary,
   DictationLine,
   DictationLineInput,
+  DictationLinePart,
   DictationLineProblem,
+  DictationPublishBlocker,
+  DictationPublishResult,
   DictationVoice,
 } from "./dictation-lesson";

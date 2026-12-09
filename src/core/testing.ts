@@ -13,6 +13,7 @@ import {
 } from "./curated-deck-file";
 import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
+import type { DictationVoice } from "./dictation-lesson";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 import type { WordAudio } from "./word-audio";
 import type { DefinitionWriter } from "./word-definition";
@@ -228,23 +229,27 @@ export function createFakePassageWriter({
 }
 
 /**
- * Word audio without TTS or storage. Speaking `term` in `accent` gives the
- * bytes of "accent:term"; storing keeps them at a made-up URL. `fail` makes
- * speaking fail for the term and accent it is true for. `heard(url)` says
- * what the stored audio at `url` says, or null when nothing is there, and
- * `spoken` lists every "accent:term" asked for.
+ * Audio without TTS or storage. Speaking a Word's `term` in `accent` gives
+ * the bytes of "accent:term", and a Dictation Line's `text` in `voice` the
+ * bytes of "accent:voice:text"; storing keeps them at a made-up URL. `fail`
+ * makes speaking fail for the text, accent and voice it is true for.
+ * `heard(url)` says what the stored audio at `url` says, or null when
+ * nothing is there, and `spoken` lists everything asked for, as said.
  */
 export function createFakeWordAudio({
   fail = () => false,
-}: { fail?: (term: string, accent: Accent) => boolean } = {}) {
+}: {
+  fail?: (text: string, accent: Accent, voice?: DictationVoice) => boolean;
+} = {}) {
   const files = new Map<string, Uint8Array>();
   const spoken: string[] = [];
   const wordAudio: WordAudio = {
     synthesizer: {
-      async speak(term, accent) {
-        spoken.push(`${accent}:${term}`);
-        if (fail(term, accent)) throw new Error(`Cannot say "${term}"`);
-        return new TextEncoder().encode(`${accent}:${term}`);
+      async speak(text, accent, voice) {
+        const said = voice ? `${accent}:${voice}:${text}` : `${accent}:${text}`;
+        spoken.push(said);
+        if (fail(text, accent, voice)) throw new Error(`Cannot say "${text}"`);
+        return new TextEncoder().encode(said);
       },
     },
     store: {

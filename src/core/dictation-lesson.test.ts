@@ -114,6 +114,8 @@ describe("Dictation Line", () => {
           { phrase: "colours", spelling: "colors" },
           { phrase: "ten", spelling: "10" },
         ],
+        audioUk: null,
+        audioUs: null,
       },
     ]);
   });

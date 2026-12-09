@@ -10,11 +10,11 @@ import { soundOn } from "@/components/sound-setting";
 let player: HTMLAudioElement | undefined;
 
 /**
- * Plays `url`, cutting off any other Word that was playing. While `url`
- * is still playing, clicking again does nothing, so quick clicks do not
- * make the Word stutter. A file that will not play is left silent.
+ * Plays `url`, cutting off any other audio this player was playing. While
+ * `url` is still playing, clicking again does nothing, so quick clicks do
+ * not make it stutter. A file that will not play is left silent.
  */
-function play(url: string) {
+export function playAudio(url: string) {
   player ??= new Audio();
   if (player.src === url && !player.paused && !player.ended) return;
   if (player.src !== url) player.src = url;
@@ -25,7 +25,7 @@ function play(url: string) {
 /** Says a Word's term in `accent`, unless the Learner turned sounds off or it has no audio there. */
 export function sayWord(word: { audioUk: string | null; audioUs: string | null }, accent: Accent) {
   const url = accent === "uk" ? word.audioUk : word.audioUs;
-  if (url && soundOn()) play(url);
+  if (url && soundOn()) playAudio(url);
 }
 
 /**
@@ -59,7 +59,7 @@ export function WordAudioButton({
       size="icon-lg"
       className={className}
       aria-label={accent === "uk" ? "Nghe giọng Anh-Anh" : "Nghe giọng Anh-Mỹ"}
-      onClick={() => play(url)}
+      onClick={() => playAudio(url)}
     >
       <Volume2Icon />
     </Button>

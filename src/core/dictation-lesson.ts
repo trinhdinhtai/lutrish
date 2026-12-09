@@ -1,4 +1,4 @@
-import { asc, count, eq } from "drizzle-orm";
+import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { tidyLine, tidyTitle } from "./content-text";
@@ -30,7 +30,12 @@ export type DictationLineInput = {
   acceptedSpellings: AcceptedSpelling[];
 };
 
-export type DictationLine = DictationLineInput & { position: number };
+/** A Dictation Line as an Operator reads it, with its audio URLs, null until made. */
+export type DictationLine = DictationLineInput & {
+  position: number;
+  audioUk: string | null;
+  audioUs: string | null;
+};
 
 /** How a Dictation Lesson is filed. */
 export type DictationLessonDetails = {
@@ -73,6 +78,20 @@ export class DictationLineError extends Error {
   }
 }
 
+const LINE_PARTS = ["speaker", "english", "vietnamese", "audioUk", "audioUs"] as const;
+
+/** A part of a Dictation Line a published Dictation Lesson needs. */
+export type DictationLinePart = (typeof LINE_PARTS)[number];
+
+/** Why a Dictation Lesson cannot be published yet. */
+export type DictationPublishBlocker =
+  | { kind: "no-lines" }
+  | { kind: "incomplete-line"; position: number; missing: DictationLinePart[] };
+
+export type DictationPublishResult =
+  | { published: true }
+  | { published: false; reasons: DictationPublishBlocker[] };
+
 /** Thrown when a change only a draft allows is asked of a published or hidden Dictation Lesson. */
 export class DictationLessonNotDraftError extends Error {
   constructor() {
@@ -94,15 +113,52 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
       return created.id;
     },
 
-    /** Changes the title, level and Collection of the Dictation Lesson `id`. */
+    /** Changes the title, level and Collection of the draft `id`. */
     async editDictationLessonDetails(id: string, input: DictationLessonDetails): Promise<void> {
       const details = await checkDetails(db, input);
-      const updated = await db
+      await db.transaction(async (tx) => {
+        await requireDraft(tx, id);
+        await tx.update(schema.dictationLesson).set(details).where(eq(schema.dictationLesson.id, id));
+      });
+    },
+
+    /**
+     * Publishes the draft or hidden Dictation Lesson `id` when it has at
+     * least one line and every line has its speaker, English, translation
+     * and audio in both accents. Otherwise returns every reason it cannot
+     * be published yet. A published Lesson stays as it is.
+     */
+    async publishDictationLesson(id: string): Promise<DictationPublishResult> {
+      return db.transaction(async (tx) => {
+        // Locked so the draft cannot change while it is checked.
+        const [row] = await tx
+          .select({ state: schema.dictationLesson.state, publishedAt: schema.dictationLesson.publishedAt })
+          .from(schema.dictationLesson)
+          .where(eq(schema.dictationLesson.id, id))
+          .for("update");
+        if (!row) throw new Error(`No Dictation Lesson "${id}"`);
+        if (row.state === "published") return { published: true };
+
+        const reasons = publishBlockers(await readLines(tx, id));
+        if (reasons.length > 0) return { published: false, reasons };
+
+        await tx
+          .update(schema.dictationLesson)
+          // Published again after hiding, it keeps the date it was first published.
+          .set({ state: "published", publishedAt: row.publishedAt ?? clock.now() })
+          .where(eq(schema.dictationLesson.id, id));
+        return { published: true };
+      });
+    },
+
+    /** Hides the published Dictation Lesson `id` from Learners until it is published again. */
+    async hideDictationLesson(id: string): Promise<void> {
+      const hidden = await db
         .update(schema.dictationLesson)
-        .set(details)
-        .where(eq(schema.dictationLesson.id, id))
+        .set({ state: "hidden" })
+        .where(and(eq(schema.dictationLesson.id, id), eq(schema.dictationLesson.state, "published")))
         .returning({ id: schema.dictationLesson.id });
-      if (updated.length === 0) throw new Error(`No Dictation Lesson "${id}"`);
+      if (hidden.length === 0) throw new Error("Only a published Dictation Lesson can be hidden");
     },
 
     /** Deletes the draft `id` with its lines. */
@@ -166,16 +222,23 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
     async addDictationLine(lessonId: string, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
       await changeDraftLines(db, lessonId, (lines) => {
-        lines.push(line);
+        lines.push({ ...line, audioUk: null, audioUs: null });
       });
     },
 
-    /** Replaces the line at `position` of the draft `lessonId`, checked as addDictationLine checks it. */
+    /**
+     * Replaces the line at `position` of the draft `lessonId`, checked as
+     * addDictationLine checks it. Changing its English or voice drops its
+     * audio.
+     */
     async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
       await changeDraftLines(db, lessonId, (lines) => {
         requirePosition(lines, position);
-        lines[position] = { ...lines[position], ...line };
+        const old = lines[position];
+        // Audio says the English in the voice: change either and it is wrong.
+        const heard = old.english === line.english && old.voice === line.voice;
+        lines[position] = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
       });
     },
 
@@ -246,13 +309,21 @@ function checkLine(input: DictationLineInput): DictationLineInput {
 }
 
 type LineRow = typeof schema.dictationLine.$inferSelect;
+
+function publishBlockers(lines: LineRow[]): DictationPublishBlocker[] {
+  if (lines.length === 0) return [{ kind: "no-lines" }];
+  return lines.flatMap((line) => {
+    const missing = LINE_PARTS.filter((part) => !line[part]);
+    return missing.length > 0 ? [{ kind: "incomplete-line" as const, position: line.position, missing }] : [];
+  });
+}
 /** A line being changed; a new one has no id yet. */
 type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string };
 
 /** A stored line as an Operator reads it. */
 function toLine(row: LineRow): DictationLine {
-  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings } = row;
-  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings };
+  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs } = row;
+  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs };
 }
 
 function requirePosition(lines: unknown[], position: number) {
