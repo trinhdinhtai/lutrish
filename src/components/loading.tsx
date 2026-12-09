@@ -179,15 +179,31 @@ export function LearnSessionSkeleton({ deckSheet = false }: { deckSheet?: boolea
           </div>
         </div>
       </div>
+      {/* Part for part as the session's card, so nothing in it moves once the Word arrives. */}
       <div className="flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
-        <div className="flex flex-1 flex-col items-center justify-center gap-3 px-5 py-5">
-          <Skeleton className="h-7 w-20 rounded-full" />
-          <Skeleton className="h-11 w-48" />
-          <Skeleton className="h-6 w-40" />
-          <Skeleton className="h-6 w-40" />
+        <div className="relative flex flex-1 basis-0 flex-col items-center justify-center px-5 py-5 sm:px-8 sm:py-6">
+          {/* The button to save the Word to a list. */}
+          <Skeleton className="absolute top-2 right-2 size-8 rounded-lg" />
+          <div className="flex flex-col items-center gap-3">
+            {/* Part of speech, the Word (text-4xl, sm:text-5xl), then its two pronunciations. */}
+            <Skeleton className="h-7 w-18 rounded-full" />
+            <span className="flex h-10 items-center sm:h-12">
+              <Skeleton className="h-8 w-40 sm:h-10 sm:w-44" />
+            </span>
+            <div className="grid grid-cols-[auto_auto_auto] items-center gap-x-3 gap-y-1">
+              {Array.from({ length: 2 }, (_, i) => (
+                <div key={i} className="contents">
+                  <Skeleton className="h-6 w-17 rounded-full" />
+                  <Skeleton className="h-5 w-24" />
+                  <Skeleton className="size-9 rounded-lg" />
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
-        <div className="flex flex-1 items-center justify-center border-t px-5 py-5">
-          <Skeleton className="h-10 w-44 rounded-full" />
+        <div className="flex flex-1 basis-0 items-center justify-center border-t px-5 py-5 sm:px-8 sm:py-6">
+          {/* The cover over the meaning, "Chạm để xem nghĩa", at its size. */}
+          <Skeleton className="h-10 w-52.5 rounded-full" />
         </div>
       </div>
       {/* The same box as the session's sticky bar of choices, so the buttons do not move. */}
