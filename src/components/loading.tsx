@@ -148,9 +148,10 @@ export function WordsSkeleton() {
  * LESSON_SIZE slots for Words picked, the card of the Word over its covered
  * meaning, and Để sau, Biết rồi and Học.
  */
-export function LearnSessionSkeleton() {
+export function LearnSessionSkeleton({ deckSidebar = false }: { deckSidebar?: boolean }) {
   return (
     <Loading className="flex-1 gap-4">
+      {deckSidebar && <DeckSidebarSkeleton />}
       <div className="flex flex-col gap-3">
         <div className="flex items-center gap-2">
           <Skeleton className="-ml-2 size-9 shrink-0 rounded-lg" />
@@ -163,6 +164,8 @@ export function LearnSessionSkeleton() {
               <Skeleton className="h-3.5 w-24" />
             </span>
           </div>
+          {/* The Deck list's button, on a screen too narrow for the sidebar. */}
+          {deckSidebar && <Skeleton className="ml-auto size-9 shrink-0 rounded-lg xl:hidden" />}
         </div>
         <div className="flex flex-col gap-2">
           <div className="grid grid-cols-5 gap-1.5">
@@ -197,5 +200,37 @@ export function LearnSessionSkeleton() {
         </div>
       </div>
     </Loading>
+  );
+}
+
+/** Widths for the skeleton's Deck names, varied like real Topics. */
+const DECK_NAME_WIDTHS = ["w-32", "w-28", "w-24", "w-16", "w-30", "w-26", "w-14", "w-18", "w-28", "w-24", "w-30", "w-26"];
+
+/**
+ * The Deck sidebar of a Learn Session, as it will stand once loaded: the same
+ * box, ruler and edge button, slid away if <html> says the Learner put it
+ * away (data-bo-tu-thanh, set from the cookie before the first paint).
+ */
+function DeckSidebarSkeleton() {
+  return (
+    <div className="fixed top-3 left-4 z-40 h-[calc(100svh-(--spacing(6)))] w-60 rounded-xl border bg-background max-xl:hidden in-data-[bo-tu-thanh=dong]:-translate-x-[calc(--spacing(60)-1px)]">
+      <div className="flex flex-col gap-2 py-5.25 pr-0.5 pl-3 in-data-[bo-tu-thanh=dong]:opacity-0">
+        {DECK_NAME_WIDTHS.map((width, i) => (
+          <div key={i} className="contents">
+            <div className="flex h-px items-center gap-3">
+              <span className="block h-px w-6 shrink-0 bg-foreground/20" />
+              <Skeleton className={cn("h-3.5", width)} />
+            </div>
+            {i < DECK_NAME_WIDTHS.length - 1 && (
+              <>
+                <span className="block h-px w-6 bg-foreground/20" />
+                <span className="block h-px w-6 bg-foreground/20" />
+              </>
+            )}
+          </div>
+        ))}
+      </div>
+      <div className="absolute top-1/2 left-full size-7 -translate-1/2 rounded-lg bg-background inset-ring-1 inset-ring-border" />
+    </div>
   );
 }

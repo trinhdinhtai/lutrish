@@ -106,7 +106,10 @@ export function DeckSidebar({
   function toggle() {
     const next = !wideOpen;
     setWideOpen(next);
-    document.cookie = `${DECK_SIDEBAR_COOKIE}=${next ? "mo" : "dong"}; path=/; max-age=31536000; samesite=lax`;
+    const value = next ? "mo" : "dong";
+    document.cookie = `${DECK_SIDEBAR_COOKIE}=${value}; path=/; max-age=31536000; samesite=lax`;
+    // For the skeleton of the next Learn Session this visit.
+    document.documentElement.setAttribute(`data-${DECK_SIDEBAR_COOKIE}`, value);
   }
 
   return (
