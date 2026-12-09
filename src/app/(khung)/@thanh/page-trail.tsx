@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
-import { Bookmark, GraduationCap, House, Library, type LucideIcon } from "lucide-react";
+import { Bookmark, GraduationCap, Headphones, House, Library, type LucideIcon } from "lucide-react";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -16,8 +16,9 @@ import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
 
 type Crumb = { label: string; href: string; icon?: LucideIcon };
 
-/** The first steps of every trail: Trang chủ, Từ vựng, then a Course. */
+/** The first step of every trail. */
 const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
+export const DICTATION: Crumb = { label: "Luyện chính tả", href: "/luyen-chinh-ta", icon: Headphones };
 export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };
 /** The Learner's own Word Lists, under Từ vựng. */
 export const MY_LISTS: Crumb = { label: "Sổ tay từ vựng", href: MY_LISTS_PATH, icon: Bookmark };
