@@ -1,0 +1,174 @@
+"use server";
+
+import { refresh } from "next/cache";
+import { redirect } from "next/navigation";
+import {
+  BlankTitleError,
+  DictationCollectionHasLessonsError,
+  DictationLineError,
+  DuplicateDictationCollectionError,
+  type DictationLessonDetails,
+  type DictationLineInput,
+} from "@/core";
+import { requireOperator } from "@/server/session";
+import { isLevel, isUuid } from "../bai-doc/labels";
+import { lineProblemMessage } from "./labels";
+
+export type FormState = { error: string | null };
+
+function collectionError(error: unknown): string {
+  if (error instanceof DuplicateDictationCollectionError) {
+    return "Đã có bộ bài nghe với tên này.";
+  }
+  if (error instanceof BlankTitleError) return "Hãy nhập tên bộ bài nghe.";
+  throw error;
+}
+
+export async function createCollectionAction(
+  _previous: FormState,
+  formData: FormData,
+): Promise<FormState> {
+  const operator = await requireOperator();
+  try {
+    await operator.createDictationCollection(String(formData.get("name") ?? ""));
+  } catch (error) {
+    return { error: collectionError(error) };
+  }
+  refresh();
+  return { error: null };
+}
+
+export async function renameCollectionAction(id: string, name: string): Promise<FormState> {
+  const operator = await requireOperator();
+  try {
+    await operator.renameDictationCollection(id, name);
+  } catch (error) {
+    return { error: collectionError(error) };
+  }
+  refresh();
+  return { error: null };
+}
+
+export async function moveCollectionAction(id: string, direction: "up" | "down"): Promise<void> {
+  const operator = await requireOperator();
+  await operator.moveDictationCollection(id, direction);
+  refresh();
+}
+
+export async function deleteCollectionAction(id: string): Promise<FormState> {
+  const operator = await requireOperator();
+  try {
+    await operator.deleteDictationCollection(id);
+  } catch (error) {
+    if (error instanceof DictationCollectionHasLessonsError) {
+      return {
+        error: `Bộ này còn ${error.lessonCount} bài nên chưa xoá được. Hãy chuyển hoặc xoá các bài trước.`,
+      };
+    }
+    throw error;
+  }
+  refresh();
+  return { error: null };
+}
+
+/** The title, level and Collection a form gives, or null when one is missing. */
+function detailsFrom(formData: FormData): DictationLessonDetails | null {
+  const title = String(formData.get("title") ?? "");
+  const level = formData.get("level");
+  const collectionId = String(formData.get("collectionId") ?? "");
+  if (!isLevel(level) || !isUuid(collectionId)) return null;
+  return { title, level, collectionId };
+}
+
+function detailsError(error: unknown): string {
+  if (error instanceof BlankTitleError) return "Hãy nhập tiêu đề bài.";
+  throw error;
+}
+
+export async function createLessonAction(
+  _previous: FormState,
+  formData: FormData,
+): Promise<FormState> {
+  const operator = await requireOperator();
+  const details = detailsFrom(formData);
+  if (!details) return { error: "Hãy chọn trình độ của bài." };
+  let path: string;
+  try {
+    const id = await operator.createDictationLesson(details);
+    path = (await lessonPath(id))!;
+  } catch (error) {
+    return { error: detailsError(error) };
+  }
+  redirect(path);
+}
+
+/** Where the Operator edits the Dictation Lesson `id`, under its Collection. */
+async function lessonPath(id: string): Promise<string | null> {
+  const operator = await requireOperator();
+  const lesson = await operator.getDictationLesson(id);
+  return lesson && `/quan-ly/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`;
+}
+
+export async function saveLessonDetailsAction(
+  id: string,
+  currentSlug: string,
+  _previous: FormState & { saved?: boolean },
+  formData: FormData,
+): Promise<FormState & { saved?: boolean }> {
+  const operator = await requireOperator();
+  const details = detailsFrom(formData);
+  if (!details) return { error: "Hãy chọn bộ bài nghe và trình độ." };
+  try {
+    await operator.editDictationLessonDetails(id, details);
+  } catch (error) {
+    return { error: detailsError(error) };
+  }
+  // A Lesson moved to another Collection now lives under that one's path.
+  const path = await lessonPath(id);
+  if (path && !path.startsWith(`/quan-ly/luyen-chinh-ta/${currentSlug}/`)) redirect(path);
+  refresh();
+  return { error: null, saved: true };
+}
+
+export async function deleteLessonAction(id: string, collectionSlug: string): Promise<void> {
+  const operator = await requireOperator();
+  await operator.deleteDictationLesson(id);
+  redirect(`/quan-ly/luyen-chinh-ta/${collectionSlug}`);
+}
+
+export type LineState = { errors: string[] };
+
+/**
+ * Saves `input` as the line at `position` of the draft `lessonId`, or as a
+ * new last line when `position` is null. Returns why it cannot be saved.
+ */
+export async function saveLineAction(
+  lessonId: string,
+  position: number | null,
+  input: DictationLineInput,
+): Promise<LineState> {
+  const operator = await requireOperator();
+  try {
+    if (position === null) await operator.addDictationLine(lessonId, input);
+    else await operator.editDictationLine(lessonId, position, input);
+  } catch (error) {
+    if (error instanceof DictationLineError) {
+      return { errors: error.problems.map(lineProblemMessage) };
+    }
+    throw error;
+  }
+  refresh();
+  return { errors: [] };
+}
+
+export async function removeLineAction(lessonId: string, position: number): Promise<void> {
+  const operator = await requireOperator();
+  await operator.removeDictationLine(lessonId, position);
+  refresh();
+}
+
+export async function moveLineAction(lessonId: string, from: number, to: number): Promise<void> {
+  const operator = await requireOperator();
+  await operator.moveDictationLine(lessonId, from, to);
+  refresh();
+}
