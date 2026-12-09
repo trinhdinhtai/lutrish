@@ -51,7 +51,7 @@ export function ConfirmSignIn({ email, otp, sameBrowser, next }: Props) {
         <p role="alert" className="text-destructive">
           {status.message}
         </p>
-        <Link href="/dang-nhap" className={buttonVariants({ variant: "outline" })}>
+        <Link href="/dang-nhap" className={buttonVariants({ variant: "outline", className: "h-11" })}>
           Về trang đăng nhập
         </Link>
       </div>
@@ -69,13 +69,13 @@ export function ConfirmSignIn({ email, otp, sameBrowser, next }: Props) {
   return (
     <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-1.5">
-        <h1 className="font-heading text-base font-medium">Mã đăng nhập của bạn</h1>
+        <h1 className="text-2xl font-semibold tracking-tight text-balance">Mã đăng nhập của bạn</h1>
         <p className="text-sm text-muted-foreground">
           Nhập mã này vào trang đăng nhập Flumii trên thiết bị bạn vừa dùng.
         </p>
       </div>
       <p
-        className="text-center font-mono text-4xl font-semibold tracking-[0.3em] tabular-nums"
+        className="pl-[0.3em] text-center font-mono text-4xl font-semibold tracking-[0.3em]"
         aria-label={`Mã đăng nhập: ${otp.split("").join(" ")}`}
       >
         {otp}
@@ -85,6 +85,7 @@ export function ConfirmSignIn({ email, otp, sameBrowser, next }: Props) {
       </p>
       <Button
         variant="outline"
+        className="h-11"
         disabled={status.kind === "pending"}
         onClick={signInHere}
       >

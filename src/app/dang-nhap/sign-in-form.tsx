@@ -1,6 +1,8 @@
 "use client";
 
+import { TriangleAlert } from "lucide-react";
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -33,7 +35,7 @@ type Props = {
 
 type Status =
   | { kind: "idle" }
-  | { kind: "pending" }
+  | { kind: "pending"; action: "google" | "email" | "code" }
   | { kind: "error"; message: string };
 
 /**
@@ -45,11 +47,14 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
   const [status, setStatus] = useState<Status>(
     initialError ? { kind: "error", message: initialError } : { kind: "idle" },
   );
+  // Kept so going back to use another address starts from the one typed.
+  const [email, setEmail] = useState("");
   const [sentTo, setSentTo] = useState<string | null>(null);
   const [code, setCode] = useState("");
   const [resendAt, setResendAt] = useState(0);
   const [now, setNow] = useState(0);
   const pending = status.kind === "pending";
+  const pendingAction = status.kind === "pending" ? status.action : null;
   const resendIn = Math.max(0, Math.ceil((resendAt - now) / 1000));
 
   // Counts down to when the email can be sent again.
@@ -82,7 +87,7 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
   }, [sentTo, next]);
 
   async function signInWithGoogle() {
-    setStatus({ kind: "pending" });
+    setStatus({ kind: "pending", action: "google" });
     const { error } = await authClient.signIn.social({
       provider: "google",
       callbackURL: next,
@@ -106,7 +111,8 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
 
   /** Sends the email with the link. A new email makes the last one's link stop working. */
   async function sendEmail(email: string) {
-    setStatus({ kind: "pending" });
+    setEmail(email);
+    setStatus({ kind: "pending", action: "email" });
     const { error } = await authClient.emailOtp.sendVerificationOtp({
       email,
       type: "sign-in",
@@ -131,7 +137,7 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
   }
 
   async function signInWithCode(email: string, otp: string) {
-    setStatus({ kind: "pending" });
+    setStatus({ kind: "pending", action: "code" });
     const { error } = await authClient.signIn.emailOtp({ email, otp });
     if (error) {
       setCode("");
@@ -143,32 +149,46 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
   }
 
   const errorMessage = status.kind === "error" && (
-    <p className="text-sm text-destructive" role="alert">
-      {status.message}
-    </p>
+    <Alert variant="destructive">
+      <TriangleAlert aria-hidden />
+      <AlertDescription>{status.message}</AlertDescription>
+    </Alert>
   );
 
   if (sentTo) {
     return (
-      <div className="flex flex-col gap-4 text-sm">
-        <p role="status">
-          Đã gửi liên kết đăng nhập tới <strong>{sentTo}</strong>. Mở email và
-          bấm vào liên kết. Nếu bạn mở email trên thiết bị khác, nhập mã 6 số
-          mà liên kết cho bạn vào đây.
-        </p>
+      <div className="flex flex-col gap-5">
+        <Intro title="Kiểm tra email của bạn">
+          <span role="status">
+            Đã gửi liên kết đăng nhập tới{" "}
+            <strong className="font-medium wrap-anywhere text-foreground">{sentTo}</strong>.
+            Mở email và bấm vào liên kết.
+          </span>
+        </Intro>
+        {errorMessage}
         <form
-          className="flex flex-col gap-3"
+          className="flex flex-col gap-4"
           onSubmit={(event) => {
             event.preventDefault();
             void signInWithCode(sentTo, code);
           }}
         >
-          <Label htmlFor="code">Mã đăng nhập</Label>
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="code">Mã đăng nhập</Label>
+            <p id="code-hint" className="text-sm text-muted-foreground">
+              Nếu bạn mở email trên thiết bị khác, nhập mã 6 số mà liên kết cho
+              bạn vào đây.
+            </p>
+          </div>
           <InputOTP
             id="code"
             maxLength={CODE_LENGTH}
             value={code}
-            onChange={setCode}
+            onChange={(value) => {
+              setCode(value);
+              if (status.kind === "error") setStatus({ kind: "idle" });
+            }}
+            aria-describedby="code-hint"
             inputMode="numeric"
             pattern="^[0-9]*$"
             autoComplete="one-time-code"
@@ -176,48 +196,69 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
             disabled={pending}
             aria-invalid={status.kind === "error"}
             onComplete={(otp: string) => signInWithCode(sentTo, otp)}
-            containerClassName="w-full gap-4"
+            containerClassName="w-full gap-3"
           >
-            <InputOTPGroup className="flex-1 gap-2">
+            <InputOTPGroup className="flex-1 gap-2 has-aria-invalid:ring-0">
               {[0, 1, 2].map((index) => (
-                <InputOTPSlot key={index} index={index} className="h-12 flex-1 rounded-lg border text-lg first:rounded-lg last:rounded-lg" />
+                <InputOTPSlot
+                  key={index}
+                  index={index}
+                  aria-invalid={status.kind === "error"}
+                  className="h-12 flex-1 rounded-lg border font-mono text-xl font-medium first:rounded-lg last:rounded-lg"
+                />
               ))}
             </InputOTPGroup>
-            <InputOTPGroup className="flex-1 gap-2">
+            <InputOTPGroup className="flex-1 gap-2 has-aria-invalid:ring-0">
               {[3, 4, 5].map((index) => (
-                <InputOTPSlot key={index} index={index} className="h-12 flex-1 rounded-lg border text-lg first:rounded-lg last:rounded-lg" />
+                <InputOTPSlot
+                  key={index}
+                  index={index}
+                  aria-invalid={status.kind === "error"}
+                  className="h-12 flex-1 rounded-lg border font-mono text-xl font-medium first:rounded-lg last:rounded-lg"
+                />
               ))}
             </InputOTPGroup>
           </InputOTP>
           <Button
             type="submit"
             size="lg"
+            className="h-11"
             disabled={pending || code.length < CODE_LENGTH}
           >
-            Xác nhận mã
+            {pendingAction === "code" ? "Đang đăng nhập…" : "Xác nhận mã"}
           </Button>
           <p className="text-xs text-muted-foreground">
             Liên kết và mã hết hạn sau {SIGN_IN_EMAIL_MINUTES} phút.
           </p>
         </form>
-        {errorMessage}
-        <Button
-          variant="secondary"
-          disabled={pending || resendIn > 0}
-          onClick={() => sendEmail(sentTo)}
-        >
-          {resendIn > 0 ? `Gửi lại sau ${resendIn} giây` : "Gửi lại email"}
-        </Button>
-        <Button
-          variant="ghost"
-          onClick={() => {
-            setSentTo(null);
-            setCode("");
-            setStatus({ kind: "idle" });
-          }}
-        >
-          Dùng email khác
-        </Button>
+        <div className="grid grid-cols-2 gap-2 border-t pt-4">
+          <Button
+            variant="ghost"
+            size="lg"
+            className="h-11"
+            disabled={pending}
+            onClick={() => {
+              setSentTo(null);
+              setCode("");
+              setStatus({ kind: "idle" });
+            }}
+          >
+            Dùng email khác
+          </Button>
+          <Button
+            variant="ghost"
+            size="lg"
+            className="h-11 tabular-nums"
+            disabled={pending || resendIn > 0}
+            onClick={() => sendEmail(sentTo)}
+          >
+            {pendingAction === "email"
+              ? "Đang gửi…"
+              : resendIn > 0
+                ? `Gửi lại sau ${resendIn} giây`
+                : "Gửi lại email"}
+          </Button>
+        </div>
       </div>
     );
   }
@@ -227,12 +268,12 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
       <Button
         variant="outline"
         size="lg"
-        className="w-full"
+        className="h-11 w-full"
         disabled={pending}
         onClick={signInWithGoogle}
       >
         <GoogleLogo />
-        Tiếp tục với Google
+        {pendingAction === "google" ? "Đang mở Google…" : "Tiếp tục với Google"}
       </Button>
     </LastUsed>
   );
@@ -250,11 +291,13 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
           type="email"
           autoComplete="email"
           placeholder="ban@congty.vn"
+          defaultValue={email}
+          className="h-11 px-3"
           required
         />
       </div>
-      <Button type="submit" size="lg" disabled={pending}>
-        Gửi liên kết đăng nhập
+      <Button type="submit" size="lg" className="h-11" disabled={pending}>
+        {pendingAction === "email" ? "Đang gửi…" : "Gửi liên kết đăng nhập"}
       </Button>
     </form>
   );
@@ -268,10 +311,28 @@ export function SignInForm({ next, initialError, lastMethod }: Props) {
   );
 
   return (
-    <div className="flex flex-col gap-4">
-      {lastMethod === "email-otp" ? [byEmail, or, google] : [google, or, byEmail]}
-
+    <div className="flex flex-col gap-5">
+      <SignInIntro />
       {errorMessage}
+      {lastMethod === "email-otp" ? [byEmail, or, google] : [google, or, byEmail]}
+    </div>
+  );
+}
+
+/** Heads the form, and stands in for it while it loads. */
+export function SignInIntro() {
+  return (
+    <Intro title="Đăng nhập">
+      Dùng tài khoản Google hoặc nhận liên kết đăng nhập qua email.
+    </Intro>
+  );
+}
+
+function Intro({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div className="flex flex-col gap-1.5">
+      <h1 className="text-2xl font-semibold tracking-tight text-balance">{title}</h1>
+      <p className="text-sm text-muted-foreground">{children}</p>
     </div>
   );
 }
