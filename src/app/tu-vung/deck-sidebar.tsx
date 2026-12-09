@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useParams, useSearchParams } from "next/navigation";
 import { useEffect, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { buttonVariants } from "@/components/ui/button";
 import {
@@ -16,11 +17,12 @@ import { DECK_SIDEBAR_COOKIE } from "@/app/tu-vung/deck-sidebar-cookie";
 
 /** A Curated Deck of the level, as the sidebar lists it. */
 export type SidebarDeck = {
-  slug: string;
+  /** Its Topic's key, the [chu-de] of its path. */
+  topic: string;
   name: string;
   /** Whether every Word of it is learned. */
   done: boolean;
-  /** Where picking it goes: its Learn Session, or Luyện lại once learned. */
+  /** Where picking it goes: its Learn Session, or Luyện lại once learned. Keeps ?mode. */
   href: string;
 };
 
@@ -73,44 +75,31 @@ function ToggleIcon({ open, side }: { open: boolean; side: "left" | "bottom" }) 
   );
 }
 
+/** The Topic key of the Deck being learned, from the path's [chu-de]. */
+function useCurrentTopic() {
+  return useParams<{ "chu-de": string }>()["chu-de"];
+}
+
 /**
- * The other Curated Decks of the level, beside a Learn Session. On a wide
- * screen, a sidebar in the margin that slides away to a thin edge and back,
- * after chanhdai.com's, and remembers whether it is shown. On a narrower one,
- * a sheet that rises from the bottom when the header's button is pressed.
+ * The other Curated Decks of the level, on a screen too narrow for the
+ * sidebar: the header's button, and a sheet that rises from the bottom.
  */
-export function DeckSidebar({
+export function DeckSheet({
   levelName,
   decks,
-  currentSlug,
-  defaultWideOpen,
 }: {
   /** The level the Decks are of, such as "B1" or "550–784". */
   levelName: string;
   decks: SidebarDeck[];
-  currentSlug: string;
-  /** Whether it is shown on a wide screen, as the Learner last left it. */
-  defaultWideOpen: boolean;
 }) {
   const wide = useWide();
-  const [wideOpen, setWideOpen] = useState(defaultWideOpen);
-  const [sheetOpen, setSheetOpen] = useState(false);
-  const [sidebarList, sidebarFade] = useEdgeFade();
+  const current = useCurrentTopic();
+  const [open, setOpen] = useState(false);
   // The sheet opens on the Deck being learned, which may be far down the level.
-  const [sheetList, sheetFade] = useEdgeFade((scroller) => {
-    const current = scroller.querySelector<HTMLElement>("[aria-current=page]");
-    if (current) scroller.scrollTop = current.offsetTop - scroller.clientHeight / 2;
+  const [list, fade] = useEdgeFade((scroller) => {
+    const here = scroller.querySelector<HTMLElement>("[aria-current=page]");
+    if (here) scroller.scrollTop = here.offsetTop - scroller.clientHeight / 2;
   });
-  const label = wideOpen ? "Ẩn danh sách bộ từ" : "Hiện danh sách bộ từ";
-
-  function toggle() {
-    const next = !wideOpen;
-    setWideOpen(next);
-    const value = next ? "mo" : "dong";
-    document.cookie = `${DECK_SIDEBAR_COOKIE}=${value}; path=/; max-age=31536000; samesite=lax`;
-    // For the skeleton of the next Learn Session this visit.
-    document.documentElement.setAttribute(`data-${DECK_SIDEBAR_COOKIE}`, value);
-  }
 
   return (
     <>
@@ -118,13 +107,13 @@ export function DeckSidebar({
         type="button"
         aria-label="Danh sách bộ từ"
         aria-haspopup="dialog"
-        onClick={() => setSheetOpen(true)}
+        onClick={() => setOpen(true)}
         className={buttonVariants({ variant: "ghost", size: "icon-lg", className: "shrink-0 xl:hidden" })}
       >
-        <ToggleIcon open={sheetOpen} side="bottom" />
+        <ToggleIcon open={open} side="bottom" />
       </button>
       {/* Left open as the screen widens, the sheet gives way to the sidebar. */}
-      <Drawer open={sheetOpen && !wide} onOpenChange={setSheetOpen} showSwipeHandle>
+      <Drawer open={open && !wide} onOpenChange={setOpen} showSwipeHandle>
         <DrawerContent>
           {/* Flush left with the ruler below, not centred. */}
           <DrawerHeader className="mx-auto w-full max-w-lg px-6 group-data-[swipe-axis=y]/drawer-popup:text-left">
@@ -132,70 +121,104 @@ export function DeckSidebar({
             <DrawerDescription>Trình độ {levelName}</DrawerDescription>
           </DrawerHeader>
           <div
-            ref={sheetList}
+            ref={list}
             className="relative min-h-0 grow overflow-y-auto overscroll-contain pb-[max(1rem,env(safe-area-inset-bottom))] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-            style={sheetFade}
+            style={fade}
           >
             <DeckRuler
               decks={decks}
-              currentSlug={currentSlug}
+              current={current}
               touch
-              onPick={() => setSheetOpen(false)}
+              onPick={() => setOpen(false)}
               className="mx-auto max-w-lg px-6 py-6"
             />
           </div>
         </DrawerContent>
       </Drawer>
-
-      <div className="fixed top-3 left-4 isolate z-40 flex flex-col [--sidebar-radius:var(--radius-xl)] [--sidebar-width:--spacing(60)] max-xl:hidden">
-        <nav
-          id="deck-sidebar"
-          aria-label={`Bộ từ trình độ ${levelName}`}
-          className={cn(
-            "relative flex h-[calc(100svh-(--spacing(6)))] w-(--sidebar-width) flex-col rounded-(--sidebar-radius) border bg-background",
-            "transition-[translate] duration-350 ease-[cubic-bezier(0.24,0.88,0.28,0.92)] motion-reduce:transition-none",
-            // A 1px edge stays to show where it went.
-            !wideOpen && "-translate-x-[calc(var(--sidebar-width)-1px)]",
-          )}
-        >
-          <div
-            ref={sidebarList}
-            inert={!wideOpen}
-            className={cn(
-              "grow overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden",
-              // Put away, the panel still shows a strip at the screen's edge: the list fades out
-              // so no name peeks through it, and back in as the panel returns.
-              "transition-opacity duration-200 ease-out motion-reduce:transition-none",
-              wideOpen ? "opacity-100 delay-100" : "opacity-0",
-            )}
-            style={sidebarFade}
-          >
-            <DeckRuler decks={decks} currentSlug={currentSlug} className="py-5.25 pr-0.5 pl-3" />
-          </div>
-          <Tooltip>
-            <TooltipTrigger
-              render={
-                <button
-                  type="button"
-                  aria-label={label}
-                  aria-expanded={wideOpen}
-                  aria-controls="deck-sidebar"
-                  onClick={toggle}
-                  className={cn(
-                    // Straddles the right edge halfway down, so it rides along as the sidebar slides
-                    // and is left by itself at the screen's edge once it is put away.
-                    "absolute top-1/2 left-full z-10 grid size-7 -translate-1/2 place-items-center rounded-lg bg-background text-foreground inset-ring-1 inset-ring-border outline-none transition-all duration-150 hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50 active:scale-[0.98]",
-                  )}
-                />
-              }
-            >
-              <ToggleIcon open={wideOpen} side="left" />
-            </TooltipTrigger>
-            <TooltipContent side="right">{label}</TooltipContent>
-          </Tooltip>
-        </nav>
-      </div>
     </>
+  );
+}
+
+/**
+ * The other Curated Decks of the level, in the margin of a wide screen beside
+ * a Learn Session: a sidebar that slides away to a thin edge and back, after
+ * chanhdai.com's, and remembers whether it is shown. It lives in the level's
+ * layout, so it stays put while the Learner switches between its Decks.
+ */
+export function DeckSidebar({
+  levelName,
+  decks,
+  defaultOpen,
+}: {
+  /** The level the Decks are of, such as "B1" or "550–784". */
+  levelName: string;
+  decks: SidebarDeck[];
+  /** Whether it is shown, as the Learner last left it. */
+  defaultOpen: boolean;
+}) {
+  const current = useCurrentTopic();
+  const [open, setOpen] = useState(defaultOpen);
+  const [list, fade] = useEdgeFade();
+  const label = open ? "Ẩn danh sách bộ từ" : "Hiện danh sách bộ từ";
+
+  function toggle() {
+    const next = !open;
+    setOpen(next);
+    const value = next ? "mo" : "dong";
+    document.cookie = `${DECK_SIDEBAR_COOKIE}=${value}; path=/; max-age=31536000; samesite=lax`;
+    // For the skeleton, should the level's layout load afresh this visit.
+    document.documentElement.setAttribute(`data-${DECK_SIDEBAR_COOKIE}`, value);
+  }
+
+  return (
+    <div className="fixed top-3 left-4 isolate z-40 flex flex-col [--sidebar-radius:var(--radius-xl)] [--sidebar-width:--spacing(60)] max-xl:hidden">
+      <nav
+        id="deck-sidebar"
+        aria-label={`Bộ từ trình độ ${levelName}`}
+        className={cn(
+          "relative flex h-[calc(100svh-(--spacing(6)))] w-(--sidebar-width) flex-col rounded-(--sidebar-radius) border bg-background",
+          "transition-[translate] duration-350 ease-[cubic-bezier(0.24,0.88,0.28,0.92)] motion-reduce:transition-none",
+          // A 1px edge stays to show where it went.
+          !open && "-translate-x-[calc(var(--sidebar-width)-1px)]",
+        )}
+      >
+        <div
+          ref={list}
+          inert={!open}
+          className={cn(
+            "grow overflow-x-clip overflow-y-auto overscroll-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden",
+            // Put away, the panel still shows a strip at the screen's edge: the list fades out
+            // so no name peeks through it, and back in as the panel returns.
+            "transition-opacity duration-200 ease-out motion-reduce:transition-none",
+            open ? "opacity-100 delay-100" : "opacity-0",
+          )}
+          style={fade}
+        >
+          <DeckRuler decks={decks} current={current} className="py-5.25 pr-0.5 pl-3" />
+        </div>
+        <Tooltip>
+          <TooltipTrigger
+            render={
+              <button
+                type="button"
+                aria-label={label}
+                aria-expanded={open}
+                aria-controls="deck-sidebar"
+                onClick={toggle}
+                className={cn(
+                  // Straddles the right edge halfway down, so it rides along as the sidebar slides
+                  // and is left by itself at the screen's edge once it is put away.
+                  "absolute top-1/2 left-full z-10 grid size-7 -translate-1/2 place-items-center rounded-lg bg-background text-foreground inset-ring-1 inset-ring-border outline-none transition-all duration-150 hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50 active:scale-[0.98]",
+                )}
+              />
+            }
+          >
+            <ToggleIcon open={open} side="left" />
+          </TooltipTrigger>
+          <TooltipContent side="right">{label}</TooltipContent>
+        </Tooltip>
+      </nav>
+    </div>
   );
 }
 
@@ -246,26 +269,29 @@ function useEdgeFade(onMount?: (scroller: HTMLElement) => void) {
  */
 function DeckRuler({
   decks,
-  currentSlug,
+  current,
   touch = false,
   onPick,
   className,
 }: {
   decks: SidebarDeck[];
-  currentSlug: string;
+  /** The Topic key of the Deck being learned. */
+  current: string;
   touch?: boolean;
   onPick?: () => void;
   className?: string;
 }) {
+  // Switching keeps the mode the Learner chose.
+  const query = useSearchParams().get("mode") === "nhanh" ? "?mode=nhanh" : "";
   return (
     <div className={cn("flex flex-col", touch ? "gap-4" : "gap-2", className)}>
       {decks.map((deck, i) => {
-        const current = deck.slug === currentSlug;
+        const here = deck.topic === current;
         return (
-          <div key={deck.slug} className="contents">
+          <div key={deck.topic} className="contents">
             <Link
-              href={deck.href}
-              aria-current={current ? "page" : undefined}
+              href={deck.href + query}
+              aria-current={here ? "page" : undefined}
               onClick={onPick}
               className={cn(
                 "group relative flex h-px items-center gap-3 outline-none after:absolute after:top-1/2 after:left-0 after:size-full after:-translate-y-1/2 after:rounded-md focus-visible:after:ring-2 focus-visible:after:ring-ring/50",
@@ -276,7 +302,7 @@ function DeckRuler({
                 aria-hidden
                 className={cn(
                   "block h-px shrink-0 bg-foreground/20 transition-[background-color,width] duration-200 ease-out group-hover:bg-foreground group-aria-[current=page]:bg-foreground",
-                  current ? "w-10" : "w-6",
+                  here ? "w-10" : "w-6",
                 )}
               />
               <span
