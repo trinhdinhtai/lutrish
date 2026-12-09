@@ -30,7 +30,12 @@ export type DictationLineInput = {
   acceptedSpellings: AcceptedSpelling[];
 };
 
-export type DictationLine = DictationLineInput & { position: number };
+/** A Dictation Line as an Operator reads it, with its audio URLs, null until made. */
+export type DictationLine = DictationLineInput & {
+  position: number;
+  audioUk: string | null;
+  audioUs: string | null;
+};
 
 /** How a Dictation Lesson is filed. */
 export type DictationLessonDetails = {
@@ -166,16 +171,23 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
     async addDictationLine(lessonId: string, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
       await changeDraftLines(db, lessonId, (lines) => {
-        lines.push(line);
+        lines.push({ ...line, audioUk: null, audioUs: null });
       });
     },
 
-    /** Replaces the line at `position` of the draft `lessonId`, checked as addDictationLine checks it. */
+    /**
+     * Replaces the line at `position` of the draft `lessonId`, checked as
+     * addDictationLine checks it. Changing its English or voice drops its
+     * audio.
+     */
     async editDictationLine(lessonId: string, position: number, input: DictationLineInput): Promise<void> {
       const line = checkLine(input);
       await changeDraftLines(db, lessonId, (lines) => {
         requirePosition(lines, position);
-        lines[position] = { ...lines[position], ...line };
+        const old = lines[position];
+        // Audio says the English in the voice: change either and it is wrong.
+        const heard = old.english === line.english && old.voice === line.voice;
+        lines[position] = { ...old, ...line, ...(heard ? {} : { audioUk: null, audioUs: null }) };
       });
     },
 
@@ -251,8 +263,8 @@ type DraftLine = Omit<LineRow, "id" | "lessonId" | "position"> & { id?: string }
 
 /** A stored line as an Operator reads it. */
 function toLine(row: LineRow): DictationLine {
-  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings } = row;
-  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings };
+  const { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs } = row;
+  return { position, speaker, voice, english, vietnamese, nameHints, acceptedSpellings, audioUk, audioUs };
 }
 
 function requirePosition(lines: unknown[], position: number) {
