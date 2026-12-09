@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ChevronLeft, ChevronRight, ChevronRightIcon, Users } from "lucide-react";
+import { ChevronLeft, ChevronRight, ChevronRightIcon, UserSearch, Users } from "lucide-react";
 import { profilePath } from "@/app/nguoi-hoc/profile-path";
 import { LearnerAvatar } from "@/components/learner-avatar";
 import { PageSkeleton } from "@/components/loading";
 import { buttonVariants } from "@/components/ui/button";
 import {
   Empty,
+  EmptyContent,
   EmptyDescription,
   EmptyHeader,
   EmptyMedia,
@@ -44,8 +45,14 @@ async function FriendList({ searchParams }: { searchParams: Props["searchParams"
             <Users aria-hidden />
           </EmptyMedia>
           <EmptyTitle>Chưa có bạn nào</EmptyTitle>
-          <EmptyDescription>Mở hồ sơ của một người học và bấm Kết bạn.</EmptyDescription>
+          <EmptyDescription>Tìm người quen theo tên rồi bấm Kết bạn.</EmptyDescription>
         </EmptyHeader>
+        <EmptyContent>
+          <Link href="/ban-be/tim-kiem" className={buttonVariants()}>
+            <UserSearch aria-hidden data-icon="inline-start" />
+            Tìm bạn
+          </Link>
+        </EmptyContent>
       </Empty>
     );
   }

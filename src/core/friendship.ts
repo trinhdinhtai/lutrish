@@ -1,7 +1,8 @@
-import { and, count, desc, eq, inArray, or, sql } from "drizzle-orm";
+import { and, count, desc, eq, inArray, ne, or, sql } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isUniqueViolation } from "./db-errors";
+import { foldedSql, foldName } from "./folded-name";
 import { learnerDisplayName } from "./learner-name";
 import { UUID } from "./word-list";
 
@@ -11,6 +12,22 @@ import { UUID } from "./word-list";
  * `friends` (đã là bạn).
  */
 export type RelationshipStatus = "none" | "sent" | "received" | "friends";
+
+/** How many characters a name search needs, spaces around them aside. */
+export const SEARCH_MIN_LENGTH = 2;
+
+/** `query` as a name search looks for it: trimmed and folded. */
+function searchTerm(query: string) {
+  return foldName(query.trim());
+}
+
+/** Whether `query` is long enough for a name search to look for. */
+export function isSearchable(query: string): boolean {
+  return [...searchTerm(query)].length >= SEARCH_MIN_LENGTH;
+}
+
+/** The most Learners a name search gives. */
+export const SEARCH_LIMIT = 20;
 
 /** How many friends a page of the friend list holds. */
 export const FRIENDS_PER_PAGE = 20;
@@ -37,6 +54,15 @@ export type FriendPage = {
 };
 
 export type IncomingFriendRequest = LearnerSummary & { sentAt: Date };
+
+/** A Learner a name search found, with how the searcher sees them. */
+export type FoundLearner = LearnerSummary & { status: RelationshipStatus };
+
+export type LearnerSearch = {
+  learners: FoundLearner[];
+  /** More Learners match than the search gives. */
+  hasMore: boolean;
+};
 
 export class SelfFriendRequestError extends Error {
   constructor() {
@@ -249,6 +275,63 @@ export function friendships({ db, clock }: CoreDeps) {
         total,
         page: current,
         pageCount,
+      };
+    },
+
+    /**
+     * The Learners whose name holds `query`, as `viewerId` searches them:
+     * accents and letter case aside, each with how `viewerId` sees them.
+     * Names that start with it come first, then friends, then by name;
+     * never `viewerId`, a nameless Learner, or anyone by email. A query of
+     * fewer than SEARCH_MIN_LENGTH characters finds nobody.
+     */
+    async searchLearners(viewerId: string, query: string): Promise<LearnerSearch> {
+      if (!isSearchable(query)) return { learners: [], hasMore: false };
+      const term = searchTerm(query);
+      const name = foldedSql(schema.user.name);
+      const rows = await db
+        .select({
+          learnerId: schema.learner.id,
+          name: schema.user.name,
+          image: schema.user.image,
+        })
+        .from(schema.learner)
+        .innerJoin(schema.user, eq(schema.user.id, schema.learner.userId))
+        // A blank name holds no term: a term has a character besides spaces.
+        .where(and(sql`strpos(${name}, ${term}) > 0`, ne(schema.learner.id, viewerId)))
+        .orderBy(
+          sql`strpos(${name}, ${term}) = 1 desc`,
+          sql`exists (
+            select 1 from ${schema.friendship}
+            where ${or(
+              and(
+                eq(schema.friendship.learnerAId, viewerId),
+                eq(schema.friendship.learnerBId, schema.learner.id),
+              ),
+              and(
+                eq(schema.friendship.learnerBId, viewerId),
+                eq(schema.friendship.learnerAId, schema.learner.id),
+              ),
+            )}
+          ) desc`,
+          sql`${name} collate "C"`,
+          schema.learner.id,
+        )
+        // One past the limit, to tell whether more match.
+        .limit(SEARCH_LIMIT + 1);
+      const found = rows.slice(0, SEARCH_LIMIT);
+      const statuses = await statusesOf(
+        db,
+        viewerId,
+        found.map((row) => row.learnerId),
+      );
+      return {
+        learners: found.map((row) => ({
+          ...row,
+          name: learnerDisplayName(row.name),
+          status: statuses.get(row.learnerId)!,
+        })),
+        hasMore: rows.length > SEARCH_LIMIT,
       };
     },
 
