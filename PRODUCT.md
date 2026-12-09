@@ -38,7 +38,7 @@ Chưa xác nhận. Các ứng viên có trong code nhưng người dùng chưa c
 
 ## Brand Commitments
 
-- Tên: Lutrish. Có `public/logo.svg` và `public/mascot.svg`; chưa xác nhận đây là tài sản cố định phải giữ.
+- Tên: Flumii. Có `public/logo.svg` và `public/mascot.svg`; chưa xác nhận đây là tài sản cố định phải giữ.
 - Trang chủ hứa "Bắt đầu học miễn phí"; chưa xác nhận là cam kết lâu dài.
 
 ## Evidence on Hand

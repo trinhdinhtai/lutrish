@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-02T00:00:00Z",
-  "title": "Design System: Lutrish",
+  "title": "Design System: Flumii",
   "extensions": {
     "colorMeta": {
       "teal": { "role": "primary", "displayName": "Desk Teal", "tonalRamp": ["#032a2f", "#064249", "#0a5c66", "#0d7480", "#3a909a", "#7bb7be", "#bcdcdf", "#e4f1f2"] },
@@ -103,7 +103,7 @@
   ],
   "narrative": {
     "northStar": "The Quiet Desk",
-    "overview": "Lutrish is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one teal does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.\n\nThe system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.",
+    "overview": "Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one teal does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.\n\nThe system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.",
     "keyCharacteristics": [
       "Cool frost ground, white paper surfaces, slate ink.",
       "One teal accent for action, selection and focus.",

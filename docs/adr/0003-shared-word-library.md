@@ -5,7 +5,7 @@
 
 ## Bối cảnh
 
-Ban đầu mỗi Word thuộc đúng một Deck: Curated Word nằm trong Curated Deck, Personal Word nằm trong Personal Deck. Lutrish nay mở rộng sang Oxford 3000/5000, IELTS, TOEIC và từ học thuật, nên cùng một từ (ví dụ "meeting (n)") xuất hiện ở nhiều bộ. Learner còn lưu từ từ Luyện dịch và Từ điển vào nhiều danh sách riêng. Nếu Word vẫn thuộc Deck thì một từ sẽ có nhiều bản, Learner có nhiều Card cho cùng một từ và tiến độ bị chia nhỏ.
+Ban đầu mỗi Word thuộc đúng một Deck: Curated Word nằm trong Curated Deck, Personal Word nằm trong Personal Deck. Flumii nay mở rộng sang Oxford 3000/5000, IELTS, TOEIC và từ học thuật, nên cùng một từ (ví dụ "meeting (n)") xuất hiện ở nhiều bộ. Learner còn lưu từ từ Luyện dịch và Từ điển vào nhiều danh sách riêng. Nếu Word vẫn thuộc Deck thì một từ sẽ có nhiều bản, Learner có nhiều Card cho cùng một từ và tiến độ bị chia nhỏ.
 
 ## Quyết định
 

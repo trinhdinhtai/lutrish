@@ -1,5 +1,5 @@
 ---
-name: Lutrish
+name: Flumii
 description: Học từ vựng tiếng Anh bằng lặp lại ngắt quãng, cho người Việt
 colors:
   amber: "#906309"
@@ -116,13 +116,13 @@ components:
     textColor: "{colors.amber-deep}"
 ---
 
-# Design System: Lutrish
+# Design System: Flumii
 
 ## Overview
 
 **Creative North Star: "The Quiet Desk"**
 
-Lutrish is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
+Flumii is a clear, bright desk where the Learner sits down, does today's part and leaves. The ground is a cool frost white, the ink is a deep slate, and one amber does every bit of pointing: the next action, the current page, the focus ring. Nothing else competes for attention. Density is moderate and calm: small type, compact controls, generous page margins.
 
 The system is shadcn/ui (base-nova style, base-ui primitives) tuned rather than replaced. Its personality comes from restraint and from the language: every word on screen is Vietnamese, set in Be Vietnam Pro so diacritics sit cleanly at every weight. Depth is flat; surfaces separate by tone and hairlines, never by shadow. The brown otter of the logo is the only warm note, and it lives in the brand mark, not in the interface.
 
@@ -156,7 +156,7 @@ A cool, low-chroma slate palette with a single amber voice.
 
 ### Dark theme: the desk at night
 The same Quiet Desk with the lamp low. The `.dark` tokens in `globals.css` map role for role onto the light ones:
-- **Night Slate** (night-slate): page background, a deep slate from the family of Slate Ink. Also the status bar color when Lutrish runs as an app.
+- **Night Slate** (night-slate): page background, a deep slate from the family of Slate Ink. Also the status bar color when Flumii runs as an app.
 - **Night Paper** (night-paper): cards, popovers, the sidebar rail; one step lighter than the ground.
 - **Night Ink** (night-ink): all body and heading text, a very pale slate.
 - **Night Muted** (night-muted): secondary text, descriptions, placeholders.
