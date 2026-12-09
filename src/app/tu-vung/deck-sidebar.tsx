@@ -207,7 +207,9 @@ export function DeckSidebar({
   }
 
   return (
-    <div className="fixed top-3 left-4 isolate z-40 flex flex-col [--sidebar-radius:var(--radius-xl)] [--sidebar-width:--spacing(60)] max-xl:hidden">
+    // 20rem, for the names beside their counts. Fixed, so the session stays centred: on the
+    // narrower screens it shows on, it laps over the session's edge, as a panel above it may.
+    <div className="fixed top-3 left-4 isolate z-40 flex flex-col [--sidebar-radius:var(--radius-xl)] [--sidebar-width:--spacing(80)] max-xl:hidden">
       <nav
         id="deck-sidebar"
         aria-label={`Bộ từ trình độ ${levelName}`}

@@ -228,7 +228,7 @@ const DECK_NAME_WIDTHS = ["w-32", "w-28", "w-24", "w-16", "w-30", "w-26", "w-14"
  */
 export function DeckSidebarSkeleton() {
   return (
-    <div className="fixed top-3 left-4 z-40 h-[calc(100svh-(--spacing(6)))] w-60 rounded-xl border bg-background max-xl:hidden in-data-[bo-tu-thanh=dong]:-translate-x-[calc(--spacing(60)-1px)]">
+    <div className="fixed top-3 left-4 z-40 h-[calc(100svh-(--spacing(6)))] w-(--sidebar-width) rounded-xl border bg-background [--sidebar-width:--spacing(80)] max-xl:hidden in-data-[bo-tu-thanh=dong]:-translate-x-[calc(var(--sidebar-width)-1px)]">
       <div className="flex flex-col gap-3 border-b px-4 pt-4 pb-3 in-data-[bo-tu-thanh=dong]:opacity-0">
         {/* The level's name, then Topics done and Words learned over a bar. */}
         <span className="flex h-5 items-center">
