@@ -154,9 +154,14 @@ export function LearnSessionSkeleton() {
       <div className="flex flex-col gap-3">
         <div className="flex items-center gap-2">
           <Skeleton className="-ml-2 size-9 shrink-0 rounded-lg" />
-          <div className="flex flex-col gap-1.5">
-            <Skeleton className="h-5 w-44" />
-            <Skeleton className="h-4 w-24" />
+          {/* Line for line as SessionHeader's name and mode (24px and 20px), so the row keeps its height. */}
+          <div className="flex flex-col">
+            <span className="flex h-6 items-center">
+              <Skeleton className="h-4.5 w-44" />
+            </span>
+            <span className="flex h-5 items-center">
+              <Skeleton className="h-3.5 w-24" />
+            </span>
           </div>
         </div>
         <div className="flex flex-col gap-2">
@@ -165,9 +170,10 @@ export function LearnSessionSkeleton() {
               <div key={i} className="h-8 rounded-lg border border-dashed border-foreground/15" />
             ))}
           </div>
-          <div className="flex justify-between">
-            <Skeleton className="h-4 w-32" />
-            <Skeleton className="h-4 w-16" />
+          {/* A line of small text, 20px like the real count. */}
+          <div className="flex h-5 items-center justify-between">
+            <Skeleton className="h-3.5 w-32" />
+            <Skeleton className="h-3.5 w-16" />
           </div>
         </div>
       </div>
@@ -182,10 +188,13 @@ export function LearnSessionSkeleton() {
           <Skeleton className="h-10 w-44 rounded-full" />
         </div>
       </div>
-      <div className="grid grid-cols-[1fr_1fr_1.4fr] gap-2 pb-4">
-        <Skeleton className="h-14 rounded-lg" />
-        <Skeleton className="h-14 rounded-lg" />
-        <Skeleton className="h-14 rounded-lg" />
+      {/* The same box as the session's sticky bar of choices, so the buttons do not move. */}
+      <div className="-mx-4 -mb-6 px-4 pt-2 pb-4 sm:-mx-6 sm:px-6">
+        <div className="grid grid-cols-[1fr_1fr_1.4fr] gap-2">
+          <Skeleton className="h-14 rounded-lg" />
+          <Skeleton className="h-14 rounded-lg" />
+          <Skeleton className="h-14 rounded-lg" />
+        </div>
       </div>
     </Loading>
   );
