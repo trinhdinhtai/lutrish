@@ -70,13 +70,16 @@ export class LibraryWordExistsError extends Error {
 }
 
 /**
- * Thrown when a Library Word has blank `fields`, a part of speech that is
- * not one of PARTS_OF_SPEECH, or a Definition longer than
- * DEFINITION_MAX_LENGTH.
+ * Thrown when a Library Word has `fields` left blank, or a part of speech
+ * (named in `fields` too) that is not one of PARTS_OF_SPEECH, or Definition
+ * fields `tooLong`, over DEFINITION_MAX_LENGTH.
  */
 export class LibraryWordInputError extends Error {
-  constructor(readonly fields: (keyof LibraryWordInput)[]) {
-    super(`A Library Word needs a valid ${fields.join(", ")}`);
+  constructor(
+    readonly fields: (keyof LibraryWordInput)[],
+    readonly tooLong: (typeof DEFINITION_FIELDS)[number][] = [],
+  ) {
+    super(`A Library Word needs a valid ${[...fields, ...tooLong].join(", ")}`);
     this.name = "LibraryWordInputError";
   }
 }
@@ -100,25 +103,24 @@ const WORD_FIELDS = [
 ] as const satisfies (keyof LibraryWordInput)[];
 
 /**
- * `input` with each field tidied as by tidyLine, and an empty Definition
- * for one left out. Throws LibraryWordInputError naming every field left
- * blank, the part of speech when it is not one of PARTS_OF_SPEECH, and a
- * Definition longer than DEFINITION_MAX_LENGTH.
+ * `input` with each field tidied as by tidyLine. Throws
+ * LibraryWordInputError naming every field left blank, a Definition field
+ * left out among them, as every Library Word has both (#153); the part of
+ * speech when it is not one of PARTS_OF_SPEECH; and a Definition longer
+ * than DEFINITION_MAX_LENGTH.
  */
 export function tidyWord(input: LibraryWordInput): Required<LibraryWordInput> {
-  const word = Object.fromEntries([
-    ...WORD_FIELDS.map((field) => [field, tidyLine(input[field])]),
-    ...DEFINITION_FIELDS.map((field) => [field, tidyLine(input[field] ?? "")]),
-  ]) as Required<LibraryWordInput>;
-  const bad: (keyof LibraryWordInput)[] = WORD_FIELDS.filter((field) =>
+  const fields = [...WORD_FIELDS, ...DEFINITION_FIELDS];
+  const word = Object.fromEntries(
+    fields.map((field) => [field, tidyLine(input[field] ?? "")]),
+  ) as Required<LibraryWordInput>;
+  const bad = fields.filter((field) =>
     field === "partOfSpeech"
       ? !PARTS_OF_SPEECH.includes(word.partOfSpeech)
       : word[field] === "",
   );
-  for (const field of DEFINITION_FIELDS) {
-    if (word[field].length > DEFINITION_MAX_LENGTH) bad.push(field);
-  }
-  if (bad.length > 0) throw new LibraryWordInputError(bad);
+  const tooLong = DEFINITION_FIELDS.filter((field) => word[field].length > DEFINITION_MAX_LENGTH);
+  if (bad.length > 0 || tooLong.length > 0) throw new LibraryWordInputError(bad, tooLong);
   return word;
 }
 

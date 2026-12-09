@@ -87,7 +87,7 @@ describe("Operator editing Library Words", () => {
     expect((await core.getCuratedDeck("email"))?.words[1]).toEqual(edited);
   });
 
-  it("adds, changes and clears a Definition, tidied, for every Deck that has it", async () => {
+  it("changes a Definition, tidied, for every Deck that has it", async () => {
     const { core, operator, idOf } = await setup();
     const agenda = await idOf("agenda");
     const definitions = async () => {
@@ -104,9 +104,19 @@ describe("Operator editing Library Words", () => {
 
     await operator.editLibraryWord(agenda, { ...wordInput("agenda"), definition: "a plan" });
     expect(await definitions()).toEqual(["a plan", "một từ chỉ agenda"]);
+  });
 
-    await operator.editLibraryWord(agenda, { ...wordInput("agenda"), definition: "", definitionTranslation: "" });
-    expect(await definitions()).toEqual(["", ""]);
+  it("refuses an edit that clears either half of a Definition, naming it", async () => {
+    const { operator, idOf } = await setup();
+    const agenda = await idOf("agenda");
+
+    const error = await operator
+      .editLibraryWord(agenda, { ...wordInput("agenda"), definition: "  ", definitionTranslation: undefined })
+      .catch((e: unknown) => e);
+
+    expect(error).toBeInstanceOf(LibraryWordInputError);
+    expect(error).toMatchObject({ fields: ["definition", "definitionTranslation"], tooLong: [] });
+    expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("a word for agenda");
   });
 
   it("refuses a Definition longer than 200 characters, naming each", async () => {
@@ -123,7 +133,7 @@ describe("Operator editing Library Words", () => {
       .catch((e: unknown) => e);
 
     expect(error).toBeInstanceOf(LibraryWordInputError);
-    expect((error as LibraryWordInputError).fields).toEqual(["meaning", "definitionTranslation"]);
+    expect(error).toMatchObject({ fields: ["meaning"], tooLong: ["definitionTranslation"] });
     expect((await operator.getLibraryWord(agenda))?.word.definition).toBe("a word for agenda");
   });
 

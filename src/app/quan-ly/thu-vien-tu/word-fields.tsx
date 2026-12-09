@@ -91,13 +91,8 @@ export function ContentFields({
       </div>
       <TextField field="example" {...props} />
       <TextField field="exampleTranslation" {...props} />
-      <TextField field="definition" {...props} optional maxLength={DEFINITION_MAX_LENGTH} />
-      <TextField
-        field="definitionTranslation"
-        {...props}
-        optional
-        maxLength={DEFINITION_MAX_LENGTH}
-      />
+      <TextField field="definition" {...props} maxLength={DEFINITION_MAX_LENGTH} />
+      <TextField field="definitionTranslation" {...props} maxLength={DEFINITION_MAX_LENGTH} />
     </div>
   );
 }
@@ -108,7 +103,6 @@ function TextField({
   disabled,
   onChange,
   placeholder,
-  optional = false,
   maxLength = 300,
 }: {
   field: Field;
@@ -116,8 +110,6 @@ function TextField({
   disabled?: boolean;
   onChange?: () => void;
   placeholder?: string;
-  /** Whether the field may be left empty. */
-  optional?: boolean;
   maxLength?: number;
 }) {
   const id = `word-${field}`;
@@ -125,12 +117,11 @@ function TextField({
     <div className="flex flex-col gap-2">
       <Label htmlFor={id}>
         {WORD_FIELD_LABELS[field]}
-        {optional && " (không bắt buộc)"}
       </Label>
       <Input
         id={id}
         name={field}
-        required={!optional}
+        required
         maxLength={maxLength}
         defaultValue={word?.[field]}
         disabled={disabled}

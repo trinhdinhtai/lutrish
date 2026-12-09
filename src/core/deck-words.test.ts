@@ -140,11 +140,12 @@ describe("Operator managing the Words of a Curated Deck", () => {
       ...wordInput("schedule"),
       partOfSpeech: "noun",
       example: "  ",
+      definitionTranslation: "",
     });
 
     await expect(adding).rejects.toThrow(LibraryWordInputError);
     await expect(adding).rejects.toMatchObject({
-      fields: ["partOfSpeech", "example"],
+      fields: ["partOfSpeech", "example", "definitionTranslation"],
     });
     expect(await terms(draft)).toEqual([]);
   });
