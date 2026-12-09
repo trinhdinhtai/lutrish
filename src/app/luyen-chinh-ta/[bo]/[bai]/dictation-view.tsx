@@ -158,9 +158,9 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
           problem === "wrong" && "motion-safe:animate-answer-shake",
         )}
       >
-        <div className="flex flex-1 basis-0 flex-col items-center justify-center px-5 py-6 sm:px-8">
+        <div className="flex flex-1 basis-0 flex-col items-center justify-center px-5 py-6 sm:px-8 typing:flex-none typing:basis-auto typing:py-1">
           {failed ? (
-            <div role="alert" className="flex flex-col items-center gap-4 text-center">
+            <div role="alert" className="flex flex-col items-center gap-4 text-center typing:py-4">
               <TriangleAlert aria-hidden className="size-8 text-destructive" />
               <div className="flex flex-col gap-1">
                 <p className="font-medium">Không tải được âm thanh của câu này</p>
@@ -176,7 +176,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
           )}
         </div>
 
-        <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8">
+        <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8 typing:justify-start typing:py-4">
           <div className={cn("flex w-full flex-col items-center", right && "gap-1")}>
             {/* Right, the box steps back to what was typed, to hold against the line as written. */}
             <Label htmlFor="cau-vua-nghe" className={right ? "text-xs text-muted-foreground" : "sr-only"}>
@@ -326,13 +326,13 @@ function ListenButton({
   return (
     <Button
       variant="ghost"
-      className="group h-auto flex-col gap-3 rounded-2xl p-3 text-base hover:bg-transparent dark:hover:bg-transparent"
+      className="group h-auto flex-col gap-3 rounded-2xl p-3 text-base typing:flex-row typing:py-2 hover:bg-transparent dark:hover:bg-transparent"
       onMouseDown={keepFocus}
       onClick={onListen}
     >
       <span
         className={cn(
-          "relative grid size-24 place-items-center rounded-full transition-colors duration-200",
+          "relative grid size-24 typing:size-12 place-items-center rounded-full transition-colors duration-200",
           started
             ? "bg-primary/10 text-primary group-hover:bg-primary/15"
             : "bg-primary text-primary-foreground group-hover:bg-primary/80",
@@ -360,7 +360,7 @@ function ListenButton({
             className="stroke-primary transition-[stroke-dashoffset] duration-300 ease-linear"
           />
         </svg>
-        <Icon aria-hidden className="size-9" />
+        <Icon aria-hidden className="size-9 typing:size-5" />
       </span>
       {started ? "Nghe lại" : "Nghe câu này"}
     </Button>

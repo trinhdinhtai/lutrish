@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { notFound, redirect } from "next/navigation";
 import { Suspense } from "react";
 import { isUuid } from "@/app/quan-ly/bai-doc/labels";
@@ -11,6 +11,9 @@ import { DictationView } from "./dictation-view";
 type Props = PageProps<"/luyen-chinh-ta/[bo]/[bai]">;
 
 export const metadata: Metadata = { title: "Luyện chính tả · Flumii" };
+
+// Android lays the page out above its keyboard, so Kiểm tra stays in sight.
+export const viewport: Viewport = { interactiveWidget: "resizes-content" };
 
 /** A Dictation Lesson being done, full screen like the other study sessions. */
 export default function DictationLessonPage({ params }: Props) {
