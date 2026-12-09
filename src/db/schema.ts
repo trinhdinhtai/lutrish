@@ -551,3 +551,24 @@ export const friendship = pgTable(
     check("friendship_ordered_pair", sql`${t.learnerAId} < ${t.learnerBId}`),
   ],
 );
+
+/**
+ * When `recipientId` last declined a Friend Request from `senderId`: the
+ * sender cannot invite them again until 7 days after.
+ */
+export const friendRequestDecline = pgTable(
+  "friend_request_decline",
+  {
+    senderId: uuid("sender_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    recipientId: uuid("recipient_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    declinedAt: timestamp("declined_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.senderId, t.recipientId] }),
+    index("friend_request_decline_recipient_id_idx").on(t.recipientId),
+  ],
+);

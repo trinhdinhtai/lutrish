@@ -59,24 +59,28 @@ export class FriendRequestNotFoundError extends Error {
   }
 }
 
+/** How long after a decline the sender must wait to invite the same Learner again. */
+const DECLINE_COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000;
+
+/**
+ * The recipient declined this Learner's last Friend Request less than 7
+ * days ago; `retryAt` is when they can invite again.
+ */
+export class FriendRequestCooldownError extends Error {
+  constructor(readonly retryAt: Date) {
+    super(`This Learner can send that Friend Request again from ${retryAt.toISOString()}`);
+    this.name = "FriendRequestCooldownError";
+  }
+}
+
 export function friendships({ db, clock }: CoreDeps) {
   /**
    * Accepts the Friend Request `senderId` sent `learnerId`: the two
    * become friends.
    */
   async function acceptFriendRequest(learnerId: string, senderId: string): Promise<void> {
-    if (!UUID.test(senderId)) throw new FriendRequestNotFoundError();
     await db.transaction(async (tx) => {
-      const deleted = await tx
-        .delete(schema.friendRequest)
-        .where(
-          and(
-            eq(schema.friendRequest.senderId, senderId),
-            eq(schema.friendRequest.recipientId, learnerId),
-          ),
-        )
-        .returning({ senderId: schema.friendRequest.senderId });
-      if (deleted.length === 0) throw new FriendRequestNotFoundError();
+      await deleteRequest(tx, senderId, learnerId);
       await tx
         .insert(schema.friendship)
         .values({ ...pair(learnerId, senderId), createdAt: clock.now() })
@@ -86,6 +90,24 @@ export function friendships({ db, clock }: CoreDeps) {
 
   return {
     acceptFriendRequest,
+
+    /**
+     * Declines the Friend Request `senderId` sent `learnerId`: it is gone,
+     * and the sender is not told.
+     */
+    async declineFriendRequest(learnerId: string, senderId: string): Promise<void> {
+      const declinedAt = clock.now();
+      await db.transaction(async (tx) => {
+        await deleteRequest(tx, senderId, learnerId);
+        await tx
+          .insert(schema.friendRequestDecline)
+          .values({ senderId, recipientId: learnerId, declinedAt })
+          .onConflictDoUpdate({
+            target: [schema.friendRequestDecline.senderId, schema.friendRequestDecline.recipientId],
+            set: { declinedAt },
+          });
+      });
+    },
 
     /**
      * Sends a Friend Request from `learnerId` to `otherId`, and gives the
@@ -110,6 +132,19 @@ export function friendships({ db, clock }: CoreDeps) {
         return "friends";
       }
       if (status !== "none") return status;
+      const [decline] = await db
+        .select({ declinedAt: schema.friendRequestDecline.declinedAt })
+        .from(schema.friendRequestDecline)
+        .where(
+          and(
+            eq(schema.friendRequestDecline.senderId, learnerId),
+            eq(schema.friendRequestDecline.recipientId, other.id),
+          ),
+        );
+      if (decline) {
+        const retryAt = new Date(decline.declinedAt.getTime() + DECLINE_COOLDOWN_MS);
+        if (clock.now() < retryAt) throw new FriendRequestCooldownError(retryAt);
+      }
       try {
         await db
           .insert(schema.friendRequest)
@@ -206,6 +241,24 @@ export function friendships({ db, clock }: CoreDeps) {
       return row.n;
     },
   };
+}
+
+/**
+ * Deletes the Friend Request from `senderId` to `recipientId`, or throws
+ * FriendRequestNotFoundError when none is waiting.
+ */
+async function deleteRequest(db: Db, senderId: string, recipientId: string): Promise<void> {
+  if (!UUID.test(senderId) || !UUID.test(recipientId)) throw new FriendRequestNotFoundError();
+  const deleted = await db
+    .delete(schema.friendRequest)
+    .where(
+      and(
+        eq(schema.friendRequest.senderId, senderId),
+        eq(schema.friendRequest.recipientId, recipientId),
+      ),
+    )
+    .returning({ senderId: schema.friendRequest.senderId });
+  if (deleted.length === 0) throw new FriendRequestNotFoundError();
 }
 
 /** The two Learners as a Friendship row stores them, the smaller id first. */
