@@ -603,3 +603,79 @@ export const notification = pgTable(
     index("notification_recipient_id_idx").on(t.recipientId, t.createdAt),
   ],
 );
+
+/**
+ * A Dictation Collection: Dictation Lessons of one kind, such as Hội thoại.
+ * Operators manage the list; `position` orders it. Its slug, made from the
+ * first name, stays when the name changes so links keep working.
+ */
+export const dictationCollection = pgTable(
+  "dictation_collection",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    slug: text("slug").notNull().unique(),
+    name: text("name").notNull(),
+    position: integer("position").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    uniqueIndex("dictation_collection_name_unique").on(sql`lower(${t.name})`),
+  ],
+);
+
+/**
+ * A Dictation Lesson: Dictation Lines to hear and type, at one level, in
+ * one Dictation Collection, which cannot be deleted while it has any.
+ * Learners only ever see published ones.
+ */
+export const dictationLesson = pgTable(
+  "dictation_lesson",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    collectionId: uuid("collection_id")
+      .notNull()
+      .references(() => dictationCollection.id),
+    title: text("title").notNull(),
+    level: text("level", {
+      enum: ["A1", "A2", "B1", "B2", "C1", "C2"],
+    }).notNull(),
+    state: text("state", { enum: ["draft", "published", "hidden"] }).notNull(),
+    source: text("source", { enum: ["ai", "operator"] }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+    publishedAt: timestamp("published_at", { withTimezone: true }),
+  },
+  (t) => [index("dictation_lesson_collection_id_idx").on(t.collectionId)],
+);
+
+/** A different way to write the run of words `phrase` of a Dictation Line. */
+export type AcceptedSpellingRow = { phrase: string; spelling: string };
+
+/**
+ * A Dictation Line: one line of a Dictation Lesson, said by `speaker` in a
+ * male or female voice. Once the Lesson is published, (Lesson, position)
+ * is the line's fixed identity.
+ */
+export const dictationLine = pgTable(
+  "dictation_line",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => dictationLesson.id, { onDelete: "cascade" }),
+    position: integer("position").notNull(),
+    speaker: text("speaker").notNull(),
+    voice: text("voice", { enum: ["male", "female"] }).notNull(),
+    english: text("english").notNull(),
+    vietnamese: text("vietnamese").notNull(),
+    nameHints: jsonb("name_hints").$type<string[]>().notNull(),
+    acceptedSpellings: jsonb("accepted_spellings")
+      .$type<AcceptedSpellingRow[]>()
+      .notNull(),
+  },
+  (t) => [
+    unique("dictation_line_lesson_id_position_unique").on(
+      t.lessonId,
+      t.position,
+    ),
+  ],
+);
