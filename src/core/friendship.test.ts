@@ -189,6 +189,37 @@ describe("Declining a Friend Request", () => {
   });
 });
 
+describe("Withdrawing a Friend Request", () => {
+  it("leaves both Learners as not yet friends, and the sender free to invite again", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await core.withdrawFriendRequest(lan, minh);
+
+    expect(await core.relationshipStatus(lan, minh)).toBe("none");
+    expect(await core.relationshipStatus(minh, lan)).toBe("none");
+    expect(await core.incomingFriendRequestCount(minh)).toBe(0);
+    expect(await core.sendFriendRequest(lan, minh)).toBe("sent");
+  });
+
+  it("can only be done by the sender, to a request that is waiting", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const minh = await learner("minh@example.com", "Minh");
+    await core.sendFriendRequest(lan, minh);
+
+    await expect(core.withdrawFriendRequest(minh, lan)).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    await expect(core.withdrawFriendRequest(lan, "khong-phai-id")).rejects.toThrow(
+      FriendRequestNotFoundError,
+    );
+    expect(await core.relationshipStatus(lan, minh)).toBe("sent");
+  });
+});
+
 describe("Friend Requests waiting", () => {
   it("lists the requests sent to a Learner, newest first, with who sent them", async () => {
     const { core, clock, learner } = await setUp();

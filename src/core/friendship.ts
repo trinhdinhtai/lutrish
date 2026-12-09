@@ -109,6 +109,11 @@ export function friendships({ db, clock }: CoreDeps) {
       });
     },
 
+    /** Withdraws the Friend Request `learnerId` sent `recipientId`, still waiting. */
+    async withdrawFriendRequest(learnerId: string, recipientId: string): Promise<void> {
+      await deleteRequest(db, learnerId, recipientId);
+    },
+
     /**
      * Sends a Friend Request from `learnerId` to `otherId`, and gives the
      * Relationship Status it leaves. Sending again, or to a friend, changes
