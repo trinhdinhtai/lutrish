@@ -237,12 +237,17 @@ export {
   FriendRequestCooldownError,
   FriendRequestNotFoundError,
   FriendshipNotFoundError,
+  isSearchable,
   LearnerNotFoundError,
+  SEARCH_LIMIT,
+  SEARCH_MIN_LENGTH,
   SelfFriendRequestError,
 } from "./friendship";
 export type {
+  FoundLearner,
   Friend,
   FriendPage,
   IncomingFriendRequest,
+  LearnerSearch,
   RelationshipStatus,
 } from "./friendship";

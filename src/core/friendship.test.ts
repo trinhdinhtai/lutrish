@@ -4,6 +4,7 @@ import {
   FriendRequestCooldownError,
   FriendRequestNotFoundError,
   FriendshipNotFoundError,
+  isSearchable,
   LearnerNotFoundError,
   SelfFriendRequestError,
 } from "./friendship";
@@ -399,6 +400,94 @@ describe("Friend list", () => {
 
     expect(await core.friends(lan, { page: 9 })).toMatchObject({ page: 1, total: 1 });
     expect(await core.friends(lan, { page: 0 })).toMatchObject({ page: 1, total: 1 });
+  });
+});
+
+describe("Searching Learners by name", () => {
+  it("matches part of a name, ignoring Vietnamese accents and letter case", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const tai = await learner("tai@example.com", "Trịnh Đình Tài");
+    await learner("minh@example.com", "Minh");
+
+    expect(await core.searchLearners(lan, "TAI")).toEqual({
+      learners: [{ learnerId: tai, name: "Trịnh Đình Tài", image: null, status: "none" }],
+      hasMore: false,
+    });
+    for (const query of ["dinh", "ĐÌNH", "Đình".normalize("NFD")]) {
+      expect((await core.searchLearners(lan, query)).learners.map((l) => l.learnerId)).toEqual([
+        tai,
+      ]);
+    }
+  });
+
+  it("ranks names that start with the query first, then friends, then by name", async () => {
+    const { core, learner } = await setUp();
+    const me = await learner("me@example.com", "Tôi");
+    const lan = await learner("lan@example.com", "Lan");
+    const vanAn = await learner("van@example.com", "Văn An");
+    const baoAn = await learner("bao@example.com", "Bảo An");
+    const anhThu = await learner("thu@example.com", "Anh Thư");
+    const anHoa = await learner("hoa@example.com", "Ân Hoà");
+    for (const friend of [baoAn, anHoa]) {
+      await core.sendFriendRequest(friend, me);
+      await core.acceptFriendRequest(me, friend);
+    }
+
+    const { learners } = await core.searchLearners(me, "an");
+
+    expect(learners.map((l) => l.name)).toEqual([
+      "Ân Hoà",
+      "Anh Thư",
+      "Bảo An",
+      "Lan",
+      "Văn An",
+    ]);
+    expect(learners.map((l) => l.learnerId)).toEqual([anHoa, anhThu, baoAn, lan, vanAn]);
+    expect(learners.map((l) => l.status)).toEqual(["friends", "none", "friends", "none", "none"]);
+  });
+
+  it("gives at most 20 Learners, and says when more match", async () => {
+    const { core, learner } = await setUp();
+    const me = await learner("me@example.com", "Tôi");
+    for (let i = 0; i < 20; i++) await learner(`h${i}@example.com`, `Hoa ${String(i).padStart(2, "0")}`);
+
+    expect(await core.searchLearners(me, "hoa")).toMatchObject({ hasMore: false });
+    expect((await core.searchLearners(me, "hoa")).learners).toHaveLength(20);
+
+    await learner("h20@example.com", "Hoa 20");
+    const more = await core.searchLearners(me, "hoa");
+    expect(more.hasMore).toBe(true);
+    expect(more.learners.map((l) => l.name)).toEqual(
+      Array.from({ length: 20 }, (_, i) => `Hoa ${String(i).padStart(2, "0")}`),
+    );
+  });
+
+  it("leaves out the searcher, Learners without a name, and email", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan Anh");
+    await learner("lan.blank@example.com", "   ");
+    const other = await learner("other@example.com", "Ngọc Lan");
+
+    expect((await core.searchLearners(lan, "lan")).learners.map((l) => l.learnerId)).toEqual([
+      other,
+    ]);
+    expect((await core.searchLearners(lan, "example")).learners).toEqual([]);
+  });
+
+  it("finds nobody until the query has 2 characters, spaces aside", async () => {
+    const { core, learner } = await setUp();
+    const lan = await learner("lan@example.com", "Lan");
+    const tai = await learner("tai@example.com", "Tài");
+
+    expect(await core.searchLearners(lan, " t ")).toEqual({ learners: [], hasMore: false });
+    expect(await core.searchLearners(lan, "")).toEqual({ learners: [], hasMore: false });
+    expect(isSearchable(" t ")).toBe(false);
+    expect(isSearchable("à".normalize("NFD"))).toBe(false);
+    expect(isSearchable(" ta ")).toBe(true);
+    expect((await core.searchLearners(lan, " ta ")).learners.map((l) => l.learnerId)).toEqual([
+      tai,
+    ]);
   });
 });
 
