@@ -5,6 +5,7 @@ import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
 import { dictations } from "./dictation";
+import { dictationRuns } from "./dictation-run";
 import { friendships } from "./friendship";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
@@ -50,6 +51,7 @@ export function createCore(deps: CoreDeps) {
     ...curatedDecks({ db, clock }),
     ...dailyReviews({ db, clock }),
     ...dictations({ db }),
+    ...dictationRuns({ db, clock }),
     ...friendships({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
@@ -270,6 +272,8 @@ export type {
   DictationLineToStudy,
   OpenedDictationLesson,
 } from "./dictation";
+export { DictationLineNotRightError } from "./dictation-run";
+export type { DictationAnswer, DictationOutcome, DictationProgress, DictationRunLine } from "./dictation-run";
 export { TtsNotConfiguredError } from "./dictation-audio";
 export {
   DICTATION_LINES,

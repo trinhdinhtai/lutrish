@@ -1,0 +1,163 @@
+import { and, asc, count, desc, eq, isNotNull } from "drizzle-orm";
+import * as schema from "@/db/schema";
+import type { CoreDeps, Db } from ".";
+import { isDictationRight } from "./dictation-text";
+
+/**
+ * How a Dictation Line went in a Dictation Run: typed right with no word of
+ * the answer seen, or with the answer seen. A line without one is not done.
+ */
+export type DictationOutcome = (typeof schema.dictationLineOutcome.$inferSelect)["outcome"];
+
+/** Where a Learner is in a Dictation Lesson. */
+export type DictationProgress = {
+  /**
+   * Which of their Dictation Runs of the Lesson it is, from 1: their latest
+   * one, or the first, not begun until a line is saved in it.
+   */
+  run: number;
+  /** How many Dictation Runs of the Lesson they have completed. */
+  completions: number;
+  /** How each line went in the run, in order; null for a line not done. */
+  outcomes: (DictationOutcome | null)[];
+};
+
+/** A Dictation Line in a Learner's Dictation Run. */
+export type DictationRunLine = {
+  lessonId: string;
+  /** The run being done, numbered as in DictationProgress. */
+  run: number;
+  position: number;
+};
+
+/** What the Learner did with a Dictation Line: typed it, or saw any word of its answer. */
+export type DictationAnswer = { outcome: "typed-right"; typed: string } | { outcome: "answer-seen" };
+
+/** Thrown when a Dictation Line saved as typed right is not. */
+export class DictationLineNotRightError extends Error {
+  constructor() {
+    super("This is not the Dictation Line typed right");
+    this.name = "DictationLineNotRightError";
+  }
+}
+
+/** The Dictation Runs of Learners. */
+export function dictationRuns({ db, clock }: Pick<CoreDeps, "db" | "clock">) {
+  return {
+    /**
+     * Saves how the Learner's Dictation Line went, graded again here when
+     * they typed it, and returns where they are now. The first line saved
+     * begins the run, and the last one left completes it. A line that has an
+     * outcome in the run keeps it, so saving it again is safe. Throws
+     * DictationLineNotRightError when the typed line is wrong; null, with
+     * nothing saved, when the Lesson is not published.
+     */
+    async saveDictationLine(
+      learnerId: string,
+      { lessonId, run: number, position }: DictationRunLine,
+      answer: DictationAnswer,
+    ): Promise<DictationProgress | null> {
+      return db.transaction(async (tx) => {
+        // Locked so lines saved at once, from two devices too, go in one run.
+        await tx
+          .select({ id: schema.learner.id })
+          .from(schema.learner)
+          .where(eq(schema.learner.id, learnerId))
+          .for("update");
+        const [lesson] = await tx
+          .select({ state: schema.dictationLesson.state })
+          .from(schema.dictationLesson)
+          .where(eq(schema.dictationLesson.id, lessonId));
+        if (lesson?.state !== "published") return null;
+        const [line] = await tx
+          .select({
+            id: schema.dictationLine.id,
+            english: schema.dictationLine.english,
+            acceptedSpellings: schema.dictationLine.acceptedSpellings,
+          })
+          .from(schema.dictationLine)
+          .where(and(eq(schema.dictationLine.lessonId, lessonId), eq(schema.dictationLine.position, position)));
+        if (!line) throw new Error(`No Dictation Line at position ${position}`);
+        if (answer.outcome === "typed-right" && !isDictationRight(line, answer.typed)) {
+          throw new DictationLineNotRightError();
+        }
+
+        const before = await readProgress(tx, learnerId, lessonId);
+        // Runs are completed in order, so the one to save in follows the last
+        // completed. A completed one has every line's outcome already.
+        if (number >= 1 && number <= before.completions) return before;
+        if (number !== before.completions + 1) throw new Error(`Cannot begin run ${number} of "${lessonId}"`);
+
+        const now = clock.now();
+        const runId = await findOrBeginRun(tx, learnerId, lessonId, number, now);
+        await tx
+          .insert(schema.dictationLineOutcome)
+          .values({ runId, lineId: line.id, outcome: answer.outcome, createdAt: now })
+          .onConflictDoNothing();
+        const after = await readProgress(tx, learnerId, lessonId);
+        if (after.outcomes.includes(null)) return after;
+        await tx.update(schema.dictationRun).set({ completedAt: now }).where(eq(schema.dictationRun.id, runId));
+        return { ...after, completions: number };
+      });
+    },
+  };
+}
+
+async function findOrBeginRun(
+  db: Db,
+  learnerId: string,
+  lessonId: string,
+  number: number,
+  now: Date,
+): Promise<string> {
+  const [run] = await db
+    .select({ id: schema.dictationRun.id })
+    .from(schema.dictationRun)
+    .where(
+      and(
+        eq(schema.dictationRun.learnerId, learnerId),
+        eq(schema.dictationRun.lessonId, lessonId),
+        eq(schema.dictationRun.number, number),
+      ),
+    );
+  if (run) return run.id;
+  const [begun] = await db
+    .insert(schema.dictationRun)
+    .values({ learnerId, lessonId, number, startedAt: now })
+    .returning({ id: schema.dictationRun.id });
+  return begun.id;
+}
+
+/** Where the Learner is in the Dictation Lesson `lessonId`, by their latest run of it. */
+export async function readProgress(db: Db, learnerId: string, lessonId: string): Promise<DictationProgress> {
+  const [latest] = await db
+    .select({ id: schema.dictationRun.id, number: schema.dictationRun.number })
+    .from(schema.dictationRun)
+    .where(and(eq(schema.dictationRun.learnerId, learnerId), eq(schema.dictationRun.lessonId, lessonId)))
+    .orderBy(desc(schema.dictationRun.number))
+    .limit(1);
+  const [{ completions }] = await db
+    .select({ completions: count() })
+    .from(schema.dictationRun)
+    .where(
+      and(
+        eq(schema.dictationRun.learnerId, learnerId),
+        eq(schema.dictationRun.lessonId, lessonId),
+        isNotNull(schema.dictationRun.completedAt),
+      ),
+    );
+  const lines = await db
+    .select({ id: schema.dictationLine.id })
+    .from(schema.dictationLine)
+    .where(eq(schema.dictationLine.lessonId, lessonId))
+    .orderBy(asc(schema.dictationLine.position));
+  const outcomes = latest
+    ? await db.select().from(schema.dictationLineOutcome).where(eq(schema.dictationLineOutcome.runId, latest.id))
+    : [];
+  const byLine = new Map(outcomes.map(({ lineId, outcome }) => [lineId, outcome]));
+  return {
+    run: latest?.number ?? 1,
+    completions,
+    outcomes: lines.map(({ id }) => byLine.get(id) ?? null),
+  };
+}

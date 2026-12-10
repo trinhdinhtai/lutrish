@@ -6,7 +6,7 @@ import { FreshOnVisit } from "@/components/fresh-on-visit";
 import { DictationSkeleton } from "@/components/loading";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { DictationView } from "./dictation-view";
+import { DictationLessonView } from "./dictation-lesson-view";
 
 type Props = PageProps<"/luyen-chinh-ta/[bo]/[bai]">;
 
@@ -35,7 +35,7 @@ async function Lesson({ params }: { params: Props["params"] }) {
   if (lesson.collection.slug !== bo) redirect(`/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`);
   return (
     <FreshOnVisit>
-      <DictationView lesson={lesson} />
+      <DictationLessonView lesson={lesson} />
     </FreshOnVisit>
   );
 }

@@ -684,3 +684,55 @@ export const dictationLine = pgTable(
     ),
   ],
 );
+
+/**
+ * A Dictation Run: one go of a Learner at a Dictation Lesson from its
+ * start. It begins with the first line they finish and is completed once
+ * every line has an outcome; redoing the Lesson begins the next one.
+ */
+export const dictationRun = pgTable(
+  "dictation_run",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    learnerId: uuid("learner_id")
+      .notNull()
+      .references(() => learner.id, { onDelete: "cascade" }),
+    lessonId: uuid("lesson_id")
+      .notNull()
+      .references(() => dictationLesson.id, { onDelete: "cascade" }),
+    /** Which of the Learner's runs of the Lesson it is, from 1. */
+    number: integer("number").notNull(),
+    startedAt: timestamp("started_at", { withTimezone: true }).notNull(),
+    completedAt: timestamp("completed_at", { withTimezone: true }),
+  },
+  (t) => [
+    unique("dictation_run_learner_id_lesson_id_number_unique").on(
+      t.learnerId,
+      t.lessonId,
+      t.number,
+    ),
+    uniqueIndex("dictation_run_unfinished_unique")
+      .on(t.learnerId, t.lessonId)
+      .where(sql`${t.completedAt} is null`),
+  ],
+);
+
+/**
+ * How a Dictation Line went in a Dictation Run: typed right without any
+ * word of the answer, or with the answer seen. A line without one is not
+ * done. The first outcome stays.
+ */
+export const dictationLineOutcome = pgTable(
+  "dictation_line_outcome",
+  {
+    runId: uuid("run_id")
+      .notNull()
+      .references(() => dictationRun.id, { onDelete: "cascade" }),
+    lineId: uuid("line_id")
+      .notNull()
+      .references(() => dictationLine.id, { onDelete: "cascade" }),
+    outcome: text("outcome", { enum: ["typed-right", "answer-seen"] }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.runId, t.lineId] })],
+);
