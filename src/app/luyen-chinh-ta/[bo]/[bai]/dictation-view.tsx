@@ -31,7 +31,7 @@ import type { DictationAnswer, DictationLineToStudy, DictationOutcome, OpenedDic
 import { gradeDictation, type DictationMistake } from "@/core/dictation-text";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback } from "./mistake-feedback";
-import { setRevealNow, useRevealNow } from "./reveal-setting";
+import { setDictationSetting, useDictationSetting } from "./dictation-settings";
 
 /** Why the Learner's line did not pass, until they change it. */
 type Problem =
@@ -97,7 +97,7 @@ export function DictationView({
   const [problem, setProblem] = useState<Problem | null>(null);
   /** Whether the whole line shows, for the Learner to type from. */
   const [wholeShown, setWholeShown] = useState(false);
-  const revealNow = useRevealNow();
+  const revealNow = useDictationSetting("reveal-now");
   /** Whether the Learner has pressed play: from then on a new line plays by itself. */
   const [started, setStarted] = useState(false);
   /** Whether the line's audio would not load. */
@@ -396,7 +396,7 @@ export function DictationView({
               revealNow={revealNow}
               onReveal={reveal}
               onRevealNow={(on) => {
-                setRevealNow(on);
+                setDictationSetting("reveal-now", on);
                 if (on) reveal();
               }}
               onShowWhole={showWhole}
