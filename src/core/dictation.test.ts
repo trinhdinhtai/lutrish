@@ -201,7 +201,7 @@ describe("Opening a Dictation Lesson", () => {
     const colour = { phrase: "colour", spelling: "color" };
     const id = await addLesson({ title: "At the café", level: "A2" }, "published", [
       line({ english: "Nice colour.", vietnamese: "Màu đẹp.", acceptedSpellings: [colour] }),
-      line({ english: "Bye, Siobhan.", vietnamese: "Tạm biệt, Siobhan.", nameHints: ["Siobhan"] }),
+      line({ speaker: "Ben", english: "Bye, Siobhan.", vietnamese: "Tạm biệt, Siobhan.", nameHints: ["Siobhan"] }),
     ]);
 
     expect(await core.openDictationLesson(learnerId, id)).toEqual({
@@ -212,6 +212,7 @@ describe("Opening a Dictation Lesson", () => {
       lines: [
         {
           position: 0,
+          speaker: "Anna",
           english: "Nice colour.",
           vietnamese: "Màu đẹp.",
           nameHints: [],
@@ -220,6 +221,7 @@ describe("Opening a Dictation Lesson", () => {
         },
         {
           position: 1,
+          speaker: "Ben",
           english: "Bye, Siobhan.",
           vietnamese: "Tạm biệt, Siobhan.",
           nameHints: ["Siobhan"],

@@ -55,6 +55,8 @@ export type UnfinishedDictationLesson = {
 /** A Dictation Line to hear and type. */
 export type DictationLineToStudy = {
   position: number;
+  /** Who says the line. */
+  speaker: string;
   english: string;
   vietnamese: string;
   /** Proper names hard to spell, offered as they are written in the line. */
@@ -217,6 +219,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
       const lines = await db
         .select({
           position: schema.dictationLine.position,
+          speaker: schema.dictationLine.speaker,
           english: schema.dictationLine.english,
           vietnamese: schema.dictationLine.vietnamese,
           nameHints: schema.dictationLine.nameHints,
