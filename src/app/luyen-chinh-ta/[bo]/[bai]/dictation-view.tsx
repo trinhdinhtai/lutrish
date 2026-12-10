@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import {
   useEffect,
   useLayoutEffect,
@@ -8,6 +7,7 @@ import {
   useState,
   type KeyboardEvent,
   type MouseEvent,
+  type ReactNode,
   type RefObject,
 } from "react";
 import {
@@ -22,12 +22,12 @@ import {
 } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
 import { KeyHint, SessionHeader } from "@/components/lesson";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import type { OpenedDictationLesson } from "@/core";
+import type { DictationAnswer, DictationLineToStudy, DictationOutcome, OpenedDictationLesson } from "@/core";
 import { gradeDictation, type DictationMistake } from "@/core/dictation-text";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback } from "./mistake-feedback";
@@ -51,23 +51,49 @@ function keepFocus(event: MouseEvent) {
 }
 
 /**
- * A Dictation Lesson: the Learner hears a line, types it whole and presses
- * Enter to check it. Right shows the line as written with its translation,
- * and Enter goes on. Wrong keeps what they typed, marks the first mistake
- * and puts the cursor there, without the right words unless they ask for
- * them; skipping the line shows it all. What they type in each line, and
- * which lines they saw the answer of, stays while they move between lines,
+ * Lines of a Dictation Lesson, from the first one not done: the Learner
+ * hears a line, types it whole and presses Enter to check it. Right shows
+ * the line as written with its translation, and Enter goes on. Wrong keeps
+ * what they typed, marks the first mistake and puts the cursor there,
+ * without the right words unless they ask for them; skipping the line shows
+ * it all. What they type in each line stays while they move between lines,
  * but not after they leave.
  */
-export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
-  const { lines, collection } = lesson;
-  const [position, setPosition] = useState(0);
+export function DictationView({
+  lesson,
+  lines,
+  modeName,
+  outcomes,
+  notice,
+  finishLabel,
+  onAnswer,
+  onFinish,
+}: {
+  lesson: OpenedDictationLesson;
+  /** The lines of the lesson to do. */
+  lines: DictationLineToStudy[];
+  modeName: string;
+  /** How each of the lines went; null for one not done. */
+  outcomes: (DictationOutcome | null)[];
+  /** Something to tell the Learner, above the line. */
+  notice?: ReactNode;
+  /** The button that calls `onFinish`. */
+  finishLabel: string;
+  /** Called with the index in `lines` of one typed right, or whose answer was just seen. */
+  onAnswer: (index: number, answer: DictationAnswer) => void;
+  /** Called when the Learner goes on with no line left to do. */
+  onFinish: () => void;
+}) {
+  const [position, setPosition] = useState(() => Math.max(0, outcomes.indexOf(null)));
   /** What the Learner typed, by line. */
   const [typed, setTyped] = useState<Record<number, string>>({});
-  /** The lines finished: typed right, or skipped. */
-  const [done, setDone] = useState<ReadonlySet<number>>(new Set());
-  /** The lines the Learner saw any word of the answer of. */
-  const [seen, setSeen] = useState<ReadonlySet<number>>(new Set());
+  /**
+   * The lines that show in full: typed right, skipped, or done before. One
+   * with only its answer seen has an outcome, but is still there to type.
+   */
+  const [done, setDone] = useState<ReadonlySet<number>>(
+    () => new Set(outcomes.flatMap((outcome, i) => (outcome ? [i] : []))),
+  );
   const [problem, setProblem] = useState<Problem | null>(null);
   /** Whether the whole line shows, for the Learner to type from. */
   const [wholeShown, setWholeShown] = useState(false);
@@ -85,8 +111,8 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
   const next = lines.at(position + 1);
   const text = typed[position] ?? "";
   const right = done.has(position);
-  const sawAnswer = seen.has(position);
-  const listHref = `/luyen-chinh-ta/${collection.slug}`;
+  const sawAnswer = outcomes[position] === "answer-seen";
+  const firstLeft = outcomes.indexOf(null);
 
   /** Plays the line from its start, loading it again if that failed before. */
   function play() {
@@ -109,6 +135,8 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
 
   function goTo(to: number) {
     if (to === position || !(to in lines)) return;
+    // Done before, or on another device since, it shows in full.
+    if (outcomes[to] && !typed[to]) setDone((before) => new Set(before).add(to));
     setPosition(to);
     setProblem(null);
     setWholeShown(false);
@@ -127,9 +155,15 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
     setProblem(null);
   }
 
+  /** Goes on from a finished line: to the next one, back to one jumped over, or out. */
+  function goOn() {
+    if (firstLeft < 0) onFinish();
+    else goTo(next ? position + 1 : firstLeft);
+  }
+
   /** Counts the line as one the Learner saw the answer of. */
   function markAnswerSeen() {
-    setSeen((before) => new Set(before).add(position));
+    onAnswer(position, { outcome: "answer-seen" });
   }
 
   function reveal() {
@@ -189,6 +223,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
     if (grade.right) {
       setProblem(null);
       setDone((before) => new Set(before).add(position));
+      onAnswer(position, { outcome: "typed-right", typed: text });
       playFeedback("right");
     } else if (!text.trim()) setProblem({ kind: "blank" });
     else {
@@ -206,7 +241,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
     if (event.nativeEvent.isComposing || event.keyCode === 229) return;
     event.preventDefault();
     if (event.repeat) return;
-    if (right) goTo(position + 1);
+    if (right) goOn();
     else check();
   }
 
@@ -214,14 +249,15 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
     <>
       <h1 className="sr-only">Luyện chính tả: {lesson.title}</h1>
       <SessionHeader
-        backHref={listHref}
+        backHref={`/luyen-chinh-ta/${lesson.collection.slug}`}
         exitLabel="Thoát bài chính tả"
         deckName={lesson.title}
-        modeName={collection.name}
+        modeName={modeName}
         aside={<LineCount count={lines.length} position={position} />}
       >
-        <LinesDone count={lines.length} position={position} done={done} seen={seen} onPick={goTo} />
+        <LinesDone outcomes={outcomes} position={position} onPick={goTo} />
       </SessionHeader>
+      {notice}
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
       <audio ref={player} src={line.audio} preload="auto" onError={() => setFailed(true)} />
@@ -258,7 +294,10 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
         <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8 typing:justify-start typing:py-4">
           <div className={cn("flex w-full flex-col items-center", right && "gap-1")}>
             {/* Right, the box steps back to what was typed, to hold against the line as written. */}
-            <Label htmlFor="cau-vua-nghe" className={right ? "text-xs text-muted-foreground" : "sr-only"}>
+            <Label
+              htmlFor="cau-vua-nghe"
+              className={right && text ? "text-xs text-muted-foreground" : "sr-only"}
+            >
               {right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
             </Label>
             {!right && line.nameHints.length > 0 && (
@@ -300,7 +339,10 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
               className={cn(
                 "min-h-0 max-w-xl resize-none rounded-none border-0 bg-transparent px-0 text-center focus-visible:ring-0 aria-invalid:ring-0 dark:bg-transparent",
                 right
-                  ? "py-0 text-base text-muted-foreground md:text-base"
+                  ? // Done before, or skipped with nothing typed, it only takes Enter.
+                    text
+                    ? "py-0 text-base text-muted-foreground md:text-base"
+                    : "sr-only"
                   : "border-b-2 border-input pt-0 pb-2 text-xl font-medium placeholder:font-normal focus-visible:border-primary aria-invalid:border-destructive sm:text-2xl md:text-2xl",
               )}
             />
@@ -387,19 +429,11 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
             Kiểm tra
             <KeyHint>Enter</KeyHint>
           </Button>
-        ) : next ? (
-          <Button
-            className="h-12 flex-1 text-base"
-            onMouseDown={keepFocus}
-            onClick={() => goTo(position + 1)}
-          >
-            Câu tiếp theo
+        ) : (
+          <Button className="h-12 flex-1 text-base" onMouseDown={keepFocus} onClick={goOn}>
+            {firstLeft < 0 ? finishLabel : next ? "Câu tiếp theo" : "Đến câu chưa làm"}
             <KeyHint>Enter</KeyHint>
           </Button>
-        ) : (
-          <Link href={listHref} className={buttonVariants({ className: "h-12 flex-1 text-base" })}>
-            Chọn bài khác
-          </Link>
         )}
         <Button
           variant="outline"
@@ -490,27 +524,33 @@ function ListenButton({
   );
 }
 
+/** What a mark says of its line to screen readers. */
+const OUTCOME_LABELS: Record<DictationOutcome, string> = {
+  "typed-right": ", tự gõ đúng",
+  "answer-seen": ", đã xem đáp án",
+};
+
 /**
- * A mark for each line: filled once typed right, paler once finished with
- * the answer seen, and darker for the one shown. Pressing a mark goes to its line.
+ * A mark for each line: filled once typed right, paler with the answer
+ * seen, and darker for the one shown. Pressing a mark goes to its line.
  */
 function LinesDone({
-  count,
+  outcomes,
   position,
-  done,
-  seen,
   onPick,
 }: {
-  count: number;
+  outcomes: (DictationOutcome | null)[];
   position: number;
-  done: ReadonlySet<number>;
-  seen: ReadonlySet<number>;
   onPick: (position: number) => void;
 }) {
-  const typedRight = [...done].filter((i) => !seen.has(i)).length;
+  const typedRight = outcomes.filter((outcome) => outcome === "typed-right").length;
   return (
-    <div role="group" aria-label={`Các câu, tự gõ đúng ${typedRight}/${count} câu`} className="flex gap-1">
-      {Array.from({ length: count }, (_, i) => (
+    <div
+      role="group"
+      aria-label={`Các câu, tự gõ đúng ${typedRight}/${outcomes.length} câu`}
+      className="flex gap-1"
+    >
+      {outcomes.map((outcome, i) => (
         <Tooltip key={i}>
           <TooltipTrigger
             render={
@@ -518,7 +558,7 @@ function LinesDone({
               <Button
                 variant="ghost"
                 className="group h-4 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
-                aria-label={`Câu ${i + 1}${done.has(i) ? (seen.has(i) ? ", đã xem đáp án" : ", tự gõ đúng") : ""}`}
+                aria-label={`Câu ${i + 1}${outcome ? OUTCOME_LABELS[outcome] : ""}`}
                 aria-current={i === position ? "true" : undefined}
                 onMouseDown={keepFocus}
                 onClick={() => onPick(i)}
@@ -528,13 +568,13 @@ function LinesDone({
             <span
               className={cn(
                 "h-1.5 w-full rounded-full transition-colors duration-200",
-                done.has(i)
-                  ? seen.has(i)
+                outcome === "typed-right"
+                  ? "bg-primary group-hover:bg-primary/80"
+                  : outcome === "answer-seen"
                     ? "bg-primary/40 group-hover:bg-primary/30"
-                    : "bg-primary group-hover:bg-primary/80"
-                  : i === position
-                    ? "bg-foreground/40"
-                    : "bg-foreground/10 group-hover:bg-foreground/25",
+                    : i === position
+                      ? "bg-foreground/40"
+                      : "bg-foreground/10 group-hover:bg-foreground/25",
               )}
             />
           </TooltipTrigger>
