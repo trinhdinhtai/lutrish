@@ -16,6 +16,7 @@ export function DictationResult({
   settled,
   notice,
   onRedo,
+  onRedoSeen,
 }: {
   lesson: OpenedDictationLesson;
   outcomes: (DictationOutcome | null)[];
@@ -26,6 +27,7 @@ export function DictationResult({
   settled: boolean;
   notice: ReactNode;
   onRedo: () => void;
+  onRedoSeen: () => void;
 }) {
   const { collection, nextLessonId } = lesson;
   const listHref = `/luyen-chinh-ta/${collection.slug}`;
@@ -67,6 +69,11 @@ export function DictationResult({
             ) : (
               <Button size="lg" className="h-11 px-6" disabled>
                 {nextLabel}
+              </Button>
+            )}
+            {typedRight < outcomes.length && (
+              <Button variant="outline" size="lg" className="h-11 px-6" onClick={onRedoSeen}>
+                Làm lại câu đã xem đáp án
               </Button>
             )}
             <Button variant="outline" size="lg" className="h-11 px-6" disabled={!settled} onClick={onRedo}>

@@ -1,22 +1,23 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { TriangleAlert } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
 import { Alert, AlertAction, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
-import type { OpenedDictationLesson } from "@/core";
+import type { DictationOutcome, OpenedDictationLesson } from "@/core";
 import { DictationResult } from "./dictation-result";
 import { DictationView } from "./dictation-view";
-import { useDictationRun } from "./use-dictation-run";
+import { useDictationRun, withOutcome } from "./use-dictation-run";
 
-/** What the Learner is at: the run's lines, or its result. */
-type Stage = "lines" | "just-done" | "result";
+/** What the Learner is at: the run's lines, its result, or again the lines they saw the answer of. */
+type Stage = "lines" | "just-done" | "result" | "seen-lines";
 
 /**
  * A Dictation Lesson as the Learner left it: at the first line not done, or
  * at the result once there is none. From the result they go on to the next
- * lesson, or redo this one as a new Dictation Run.
+ * lesson, redo this one as a new Dictation Run, or redo only the lines whose
+ * answer they saw, which saves nothing.
  */
 export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson }) {
   const run = useDictationRun(lesson.id, lesson.progress);
@@ -57,6 +58,16 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
       />
     );
   }
+  if (stage === "seen-lines") {
+    return (
+      <SeenLines
+        lesson={lesson}
+        lines={lesson.lines.filter((_, i) => run.outcomes[i] === "answer-seen")}
+        notice={notice}
+        onFinish={() => setStage("result")}
+      />
+    );
+  }
   return (
     <DictationResult
       lesson={lesson}
@@ -69,6 +80,34 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
         run.redo();
         setStage("lines");
       }}
+      onRedoSeen={() => setStage("seen-lines")}
+    />
+  );
+}
+
+/** Lines done again for practice: how they go this time is not saved. */
+function SeenLines({
+  lesson,
+  lines,
+  notice,
+  onFinish,
+}: {
+  lesson: OpenedDictationLesson;
+  lines: OpenedDictationLesson["lines"];
+  notice: ReactNode;
+  onFinish: () => void;
+}) {
+  const [outcomes, setOutcomes] = useState<(DictationOutcome | null)[]>(() => lines.map(() => null));
+  return (
+    <DictationView
+      lesson={lesson}
+      lines={lines}
+      modeName="Làm lại câu đã xem đáp án"
+      outcomes={outcomes}
+      notice={notice}
+      finishLabel="Về kết quả"
+      onAnswer={(index, { outcome }) => setOutcomes((before) => withOutcome(before, index, outcome))}
+      onFinish={onFinish}
     />
   );
 }
