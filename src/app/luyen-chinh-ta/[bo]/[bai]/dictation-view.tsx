@@ -35,6 +35,7 @@ import { cn } from "@/lib/utils";
 import { MistakeFeedback } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
 import { ListeningSettings } from "./listening-settings";
+import { useDictationKeys } from "./use-dictation-keys";
 import { useLinePlayer } from "./use-line-player";
 import { WholeLesson } from "./whole-lesson";
 
@@ -46,6 +47,9 @@ const SHORTCUTS: ShortcutGroup[] = [
   {
     keys: [
       { key: "Enter", does: "Kiểm tra, rồi sang câu tiếp" },
+      { key: "Ctrl", does: "Nghe lại (nhấn rồi thả)" },
+      { key: "Ctrl + [", does: "Câu trước" },
+      { key: "Ctrl + ]", does: "Câu sau" },
       { key: "Esc", does: "Thoát bài" },
     ],
   },
@@ -154,6 +158,14 @@ export function DictationView({
     setWholeShown(false);
   }
 
+  useDictationKeys({
+    enabled: tab === "tung-cau",
+    onEnter: checkOrGoOn,
+    onListen: pressPlay,
+    onPrevious: () => goTo(position - 1),
+    onNext: () => goTo(position + 1),
+  });
+
   // The cursor, once the box holds the text it was placed in.
   useLayoutEffect(() => {
     if (caret.current === null) return;
@@ -249,13 +261,18 @@ export function DictationView({
     }
   }
 
+  /** What Enter does. */
+  function checkOrGoOn() {
+    if (right) goOn();
+    else check();
+  }
+
   function onKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
     if (event.key !== "Enter") return;
     if (isComposing(event.nativeEvent)) return;
     event.preventDefault();
     if (event.repeat) return;
-    if (right) goOn();
-    else check();
+    checkOrGoOn();
   }
 
   return (
@@ -447,6 +464,7 @@ export function DictationView({
               variant="outline"
               className="size-12 bg-card hover:bg-muted dark:bg-card"
               aria-label="Câu trước"
+              aria-keyshortcuts="Control+["
               disabled={position === 0}
               onMouseDown={keepFocus}
               onClick={() => goTo(position - 1)}
@@ -474,6 +492,7 @@ export function DictationView({
               variant="outline"
               className="size-12 bg-card hover:bg-muted dark:bg-card"
               aria-label="Câu sau"
+              aria-keyshortcuts="Control+]"
               disabled={!next}
               onMouseDown={keepFocus}
               onClick={() => goTo(position + 1)}
@@ -556,7 +575,10 @@ function ListenButton({
         </svg>
         <Icon aria-hidden className="size-9 typing:size-5" />
       </span>
-      {started ? "Nghe lại" : "Nghe câu này"}
+      <span className="flex items-center gap-1">
+        {started ? "Nghe lại" : "Nghe câu này"}
+        <KeyHint>Ctrl</KeyHint>
+      </span>
     </Button>
   );
 }
