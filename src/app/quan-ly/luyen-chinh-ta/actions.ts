@@ -3,8 +3,14 @@
 import { refresh } from "next/cache";
 import { redirect } from "next/navigation";
 import {
+  AiNotConfiguredError,
   BlankTitleError,
   DictationCollectionHasLessonsError,
+  DictationLessonCountError,
+  MAX_DICTATION_LESSONS_PER_RUN,
+  type DictationBatch,
+  type DictationBatchEstimate,
+  type DictationDraftResult,
   DictationLineError,
   DuplicateDictationCollectionError,
   TtsNotConfiguredError,
@@ -214,4 +220,55 @@ export async function hideLessonAction(id: string): Promise<void> {
   const operator = await requireOperator();
   await operator.hideDictationLesson(id);
   refresh();
+}
+
+/** The batch of Dictation Lessons a form asks AI for, or null when it is incomplete. */
+function batchFrom(formData: FormData): DictationBatch | null {
+  const collectionId = String(formData.get("collectionId") ?? "");
+  const level = formData.get("level");
+  const count = Number(formData.get("count"));
+  if (!isUuid(collectionId) || !isLevel(level) || !Number.isInteger(count)) return null;
+  return { collectionId, level, count };
+}
+
+const BATCH_ERROR = `Hãy chọn trình độ và số bài (1 đến ${MAX_DICTATION_LESSONS_PER_RUN}).`;
+
+function generationError(error: unknown): string {
+  if (error instanceof AiNotConfiguredError) return "Chưa cấu hình AI nên chưa soạn bài được.";
+  if (error instanceof DictationLessonCountError) return BATCH_ERROR;
+  throw error;
+}
+
+export type EstimateLessonsResult =
+  | { estimate: DictationBatchEstimate; error?: undefined }
+  | { error: string; estimate?: undefined };
+
+/** What asking AI for the Dictation Lessons the form describes is expected to cost. */
+export async function estimateLessonsAction(formData: FormData): Promise<EstimateLessonsResult> {
+  const operator = await requireOperator();
+  const batch = batchFrom(formData);
+  if (!batch) return { error: BATCH_ERROR };
+  try {
+    return { estimate: await operator.estimateDictationBatch(batch) };
+  } catch (error) {
+    return { error: generationError(error) };
+  }
+}
+
+export type GenerateLessonsResult =
+  | { run: DictationDraftResult; error?: undefined }
+  | { error: string; run?: undefined };
+
+/** Asks AI to draft the Dictation Lessons the form describes. */
+export async function generateLessonsAction(formData: FormData): Promise<GenerateLessonsResult> {
+  const operator = await requireOperator();
+  const batch = batchFrom(formData);
+  if (!batch) return { error: BATCH_ERROR };
+  try {
+    const run = await operator.generateDictationLessons(batch);
+    refresh();
+    return { run };
+  } catch (error) {
+    return { error: generationError(error) };
+  }
 }
