@@ -266,11 +266,15 @@ export {
   DuplicateDictationCollectionError,
 } from "./dictation-collection";
 export type { DictationCollection } from "./dictation-collection";
+export { DICTATION_LESSON_STATUSES } from "./dictation";
 export type {
   DictationCollectionToStudy,
+  DictationLessonFilter,
+  DictationLessonStatus,
   DictationLessonToStudy,
   DictationLineToStudy,
   OpenedDictationLesson,
+  UnfinishedDictationLesson,
 } from "./dictation";
 export { DictationLineNotRightError } from "./dictation-run";
 export type { DictationAnswer, DictationOutcome, DictationProgress, DictationRunLine } from "./dictation-run";

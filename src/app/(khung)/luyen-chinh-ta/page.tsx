@@ -25,8 +25,8 @@ export default function DictationPage() {
 
 /** Every Dictation Collection with how many published lessons it has. */
 async function CollectionList() {
-  await requireLearner();
-  const collections = await core.dictationCollections();
+  const { learner } = await requireLearner();
+  const collections = await core.dictationCollections(learner.id);
   if (collections.length === 0) {
     return <p className="text-muted-foreground">Chưa có bộ bài nghe nào.</p>;
   }

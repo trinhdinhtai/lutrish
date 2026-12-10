@@ -1,4 +1,4 @@
-import { and, asc, count, desc, eq, isNotNull } from "drizzle-orm";
+import { and, asc, count, desc, eq, isNotNull, max } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import { isDictationRight } from "./dictation-text";
@@ -160,4 +160,36 @@ export async function readProgress(db: Db, learnerId: string, lessonId: string):
     completions,
     outcomes: lines.map(({ id }) => byLine.get(id) ?? null),
   };
+}
+
+/** How a Learner stands with a Dictation Lesson they have saved a line of. */
+export type DictationStanding = {
+  /** How many Dictation Runs of it they have completed. */
+  completions: number;
+  /** Their run not completed yet: how many lines are done and when the last was. */
+  underWay: { done: number; lastAt: Date } | null;
+};
+
+/** How the Learner stands with each Dictation Lesson they have begun, by its id. */
+export async function readStandings(db: Db, learnerId: string): Promise<Map<string, DictationStanding>> {
+  const runs = await db
+    .select({
+      lessonId: schema.dictationRun.lessonId,
+      completedAt: schema.dictationRun.completedAt,
+      done: count(schema.dictationLineOutcome.lineId),
+      lastAt: max(schema.dictationLineOutcome.createdAt),
+    })
+    .from(schema.dictationRun)
+    .leftJoin(schema.dictationLineOutcome, eq(schema.dictationLineOutcome.runId, schema.dictationRun.id))
+    .where(eq(schema.dictationRun.learnerId, learnerId))
+    .groupBy(schema.dictationRun.id);
+  const standings = new Map<string, DictationStanding>();
+  for (const { lessonId, completedAt, done, lastAt } of runs) {
+    const standing = standings.get(lessonId) ?? { completions: 0, underWay: null };
+    if (completedAt) standing.completions += 1;
+    // A run begins with its first line saved, so one under way has a last line.
+    else standing.underWay = { done, lastAt: lastAt ?? new Date(0) };
+    standings.set(lessonId, standing);
+  }
+  return standings;
 }

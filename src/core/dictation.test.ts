@@ -6,46 +6,192 @@ import { createFakeWordAudio, createTestCore } from "./testing";
 const now = new Date("2026-12-10T08:00:00Z");
 
 describe("Choosing a Dictation Lesson", () => {
-  it("lists every Dictation Collection in order with how many lessons are published", async () => {
-    const { core, addLesson } = await setUp();
-    await addLesson({ title: "At the café" });
+  it("lists every Dictation Collection in order with how many lessons are published and completed", async () => {
+    const { core, learnerId, addLesson, saveRight } = await setUp();
+    const done = await addLesson({ title: "At the café" }, "published", [line({ english: "One." })]);
     await addLesson({ title: "On the bus" });
     await addLesson({ title: "Draft" }, "draft");
     await addLesson({ title: "Hidden" }, "hidden");
+    await saveRight(done, 0, "one");
 
-    const collections = await core.dictationCollections();
+    const collections = await core.dictationCollections(learnerId);
 
-    expect(collections.map(({ name, lessonCount }) => [name, lessonCount])).toEqual([
-      ["Hội thoại", 2],
-      ["Truyện ngắn", 0],
-      ["Luyện nghe kiểu TOEIC", 0],
-      ["Luyện nghe kiểu IELTS", 0],
+    expect(collections.map(({ name, lessonCount, completedCount }) => [name, lessonCount, completedCount])).toEqual([
+      ["Hội thoại", 2, 1],
+      ["Truyện ngắn", 0, 0],
+      ["Luyện nghe kiểu TOEIC", 0, 0],
+      ["Luyện nghe kiểu IELTS", 0, 0],
     ]);
   });
 
+  it("does not count a completed lesson once it is hidden", async () => {
+    const { core, learnerId, operator, addLesson, saveRight } = await setUp();
+    const done = await addLesson({}, "published", [line({ english: "One." })]);
+    await saveRight(done, 0, "one");
+
+    await operator.hideDictationLesson(done);
+
+    expect((await core.dictationCollections(learnerId))[0]).toMatchObject({ lessonCount: 0, completedCount: 0 });
+  });
+
+  it("names a Dictation Collection by its slug, and knows none by another", async () => {
+    const { core } = await setUp();
+
+    expect(await core.dictationCollection("hoi-thoai")).toEqual({ slug: "hoi-thoai", name: "Hội thoại" });
+    expect(await core.dictationCollection("khong-co")).toBeNull();
+  });
+
   it("lists the published lessons of a Collection, easiest first, with how many lines each has", async () => {
-    const { core, addLesson } = await setUp();
+    const { core, learnerId, addLesson } = await setUp();
     await addLesson({ title: "The interview", level: "B2" });
     await addLesson({ title: "At the café", level: "A2" }, "published", [line(), line({ english: "Bye." })]);
     await addLesson({ title: "Draft", level: "A1" }, "draft");
     await addLesson({ title: "Hidden", level: "A1" }, "hidden");
 
-    const collection = await core.dictationCollection("hoi-thoai");
+    const lessons = await core.dictationLessons(learnerId, "hoi-thoai");
 
-    expect(collection).toEqual({
-      slug: "hoi-thoai",
-      name: "Hội thoại",
-      lessons: [
-        { id: expect.any(String), title: "At the café", level: "A2", lineCount: 2 },
-        { id: expect.any(String), title: "The interview", level: "B2", lineCount: 1 },
-      ],
-    });
+    expect(lessons).toEqual([
+      { id: expect.any(String), title: "At the café", level: "A2", lineCount: 2, status: "not-started", percent: 0, completions: 0 },
+      { id: expect.any(String), title: "The interview", level: "B2", lineCount: 1, status: "not-started", percent: 0, completions: 0 },
+    ]);
   });
 
-  it("knows no Dictation Collection by another slug", async () => {
-    const { core } = await setUp();
+  it("knows no lessons of an unknown Collection", async () => {
+    const { core, learnerId } = await setUp();
 
-    expect(await core.dictationCollection("khong-co")).toBeNull();
+    expect(await core.dictationLessons(learnerId, "khong-co")).toBeNull();
+  });
+
+  it("tells how far the Learner is in each lesson and how many times they completed it", async () => {
+    const { core, learnerId, addLesson, saveRight, saveSeen } = await setUp();
+    const three = ["One.", "Two.", "Three."].map((english) => line({ english }));
+    const begun = await addLesson({ title: "Begun" }, "published", three);
+    const completed = await addLesson({ title: "Completed" }, "published", [line({ english: "One." })]);
+    const redoing = await addLesson({ title: "Redoing" }, "published", three);
+    await saveRight(begun, 0, "one");
+    await saveSeen(completed, 0);
+    for (const position of [0, 1, 2]) await saveSeen(redoing, position);
+    await saveRight(redoing, 0, "one", 2);
+    await saveSeen(redoing, 1, 2);
+
+    const lessons = await core.dictationLessons(learnerId, "hoi-thoai");
+
+    expect(lessons!.map(({ title, status, percent, completions }) => ({ title, status, percent, completions }))).toEqual([
+      { title: "Begun", status: "in-progress", percent: 33, completions: 0 },
+      { title: "Completed", status: "completed", percent: 100, completions: 1 },
+      { title: "Redoing", status: "in-progress", percent: 66, completions: 1 },
+    ]);
+  });
+
+  it("finds lessons by words of their title in any order, typed with or without accents", async () => {
+    const { core, learnerId, addLesson } = await setUp();
+    await addLesson({ title: "Hỏi đường đến văn phòng" });
+    await addLesson({ title: "Đặt bàn ở nhà hàng" });
+
+    const titles = async (search: string) =>
+      (await core.dictationLessons(learnerId, "hoi-thoai", { search }))!.map(({ title }) => title);
+
+    for (const search of ["duong", "ĐƯỜNG", "hỏi   đường".normalize("NFD"), "van phong hoi"]) {
+      expect(await titles(search)).toEqual(["Hỏi đường đến văn phòng"]);
+    }
+  });
+
+  it("finds lessons by a word of their title, whatever its case", async () => {
+    const { core, learnerId, addLesson } = await setUp();
+    await addLesson({ title: "At the Café" });
+    await addLesson({ title: "A café in Paris" });
+    await addLesson({ title: "On the bus" });
+
+    const titles = async (search: string) =>
+      (await core.dictationLessons(learnerId, "hoi-thoai", { search }))!.map(({ title }) => title);
+
+    expect(await titles("  CAFÉ ")).toEqual(["At the Café", "A café in Paris"]);
+    expect(await titles("train")).toEqual([]);
+    expect(await titles("")).toHaveLength(3);
+  });
+
+  it("filters lessons by level and by status, together with the search", async () => {
+    const { core, learnerId, addLesson, saveRight, saveSeen } = await setUp();
+    const two = [line({ english: "One." }), line({ english: "Two." })];
+    await addLesson({ title: "New café", level: "A1" }, "published", two);
+    const begun = await addLesson({ title: "Begun café", level: "A1" }, "published", two);
+    const done = await addLesson({ title: "Done café", level: "A1" }, "published", two);
+    const doneBus = await addLesson({ title: "Done bus", level: "A1" }, "published", two);
+    await addLesson({ title: "Hard café", level: "B2" }, "published", two);
+    await saveRight(begun, 0, "one");
+    for (const id of [done, doneBus]) {
+      await saveSeen(id, 0);
+      await saveSeen(id, 1);
+    }
+
+    const titles = async (filter: Parameters<typeof core.dictationLessons>[2]) =>
+      (await core.dictationLessons(learnerId, "hoi-thoai", filter))!.map(({ title }) => title);
+
+    expect(await titles({ level: "A1" })).toEqual(["New café", "Begun café", "Done café", "Done bus"]);
+    expect(await titles({ status: "not-started" })).toEqual(["New café", "Hard café"]);
+    expect(await titles({ status: "in-progress" })).toEqual(["Begun café"]);
+    expect(await titles({ status: "completed" })).toEqual(["Done café", "Done bus"]);
+    expect(await titles({ status: "completed", search: "café" })).toEqual(["Done café"]);
+    expect(await titles({ status: "not-started", level: "B2", search: "café" })).toEqual(["Hard café"]);
+    expect(await titles({ status: "in-progress", level: "B2" })).toEqual([]);
+  });
+
+  it("counts a completed lesson being redone as in progress", async () => {
+    const { core, learnerId, addLesson, saveRight } = await setUp();
+    const id = await addLesson({}, "published", [line({ english: "One." }), line({ english: "Two." })]);
+    await saveRight(id, 0, "one");
+    await saveRight(id, 1, "two");
+    await saveRight(id, 0, "one", 2);
+
+    const status = async (filter: "in-progress" | "completed") =>
+      (await core.dictationLessons(learnerId, "hoi-thoai", { status: filter }))!.length;
+
+    expect(await status("in-progress")).toBe(1);
+    expect(await status("completed")).toBe(0);
+  });
+});
+
+describe("Carrying on with unfinished Dictation Lessons", () => {
+  it("lists the lessons under way, latest first, with how far the Learner is", async () => {
+    const { core, clock, learnerId, addLesson, saveRight, saveSeen } = await setUp();
+    const two = [line({ english: "One." }), line({ english: "Two." })];
+    const older = await addLesson({ title: "Older", level: "A1" }, "published", two);
+    const newer = await addLesson({ title: "Newer", level: "B1" }, "published", [...two, line({ english: "Three." }), line({ english: "Four." })]);
+    const completed = await addLesson({ title: "Completed" }, "published", [line({ english: "One." })]);
+    await addLesson({ title: "Not begun" });
+
+    await saveRight(newer, 0, "one");
+    clock.set(new Date("2026-12-10T09:00:00Z"));
+    await saveRight(older, 0, "one");
+    await saveSeen(completed, 0);
+    clock.set(new Date("2026-12-10T10:00:00Z"));
+    await saveSeen(newer, 3);
+
+    expect(await core.unfinishedDictationLessons(learnerId)).toEqual([
+      { id: newer, title: "Newer", level: "B1", collection: { slug: "hoi-thoai", name: "Hội thoại" }, percent: 50 },
+      { id: older, title: "Older", level: "A1", collection: { slug: "hoi-thoai", name: "Hội thoại" }, percent: 50 },
+    ]);
+  });
+
+  it("lists a completed lesson being redone, but not a hidden one", async () => {
+    const { core, operator, learnerId, addLesson, saveRight } = await setUp();
+    const two = [line({ english: "One." }), line({ english: "Two." })];
+    const redoing = await addLesson({ title: "Redoing" }, "published", two);
+    const hidden = await addLesson({ title: "Hidden" }, "published", two);
+    await saveRight(redoing, 0, "one");
+    await saveRight(redoing, 1, "two");
+    await saveRight(redoing, 0, "one", 2);
+    await saveRight(hidden, 0, "one");
+
+    await operator.hideDictationLesson(hidden);
+
+    expect((await core.unfinishedDictationLessons(learnerId)).map(({ title }) => title)).toEqual(["Redoing"]);
+  });
+
+  it("lists none for a Learner with nothing under way", async () => {
+    const { core, learnerId } = await setUp();
+
+    expect(await core.unfinishedDictationLessons(learnerId)).toEqual([]);
   });
 });
 
@@ -279,12 +425,15 @@ async function setUp() {
   const operator = await test.signInOperator();
   const talk = (await operator.getDictationCollection("hoi-thoai"))!;
   const learner = await test.core.ensureLearner(await test.signUp("learner@example.com"));
+  let added = 0;
 
+  /** Adds a lesson a second after the one before, so lessons of a level keep the order they are added in. */
   async function addLesson(
     details: Partial<DictationLessonDetails> = {},
     state: "draft" | "published" | "hidden" = "published",
     lines = [line()],
   ) {
+    test.clock.set(new Date(now.getTime() + ++added * 1000));
     const id = await operator.createDictationLesson({
       collectionId: talk.id,
       title: "At the café",
@@ -298,7 +447,12 @@ async function setUp() {
     return id;
   }
 
-  return { ...test, ...fake, operator, learnerId: learner.id, addLesson };
+  const saveRight = (lessonId: string, position: number, typed: string, run = 1) =>
+    test.core.saveDictationLine(learner.id, { lessonId, run, position }, { outcome: "typed-right", typed });
+  const saveSeen = (lessonId: string, position: number, run = 1) =>
+    test.core.saveDictationLine(learner.id, { lessonId, run, position }, { outcome: "answer-seen" });
+
+  return { ...test, ...fake, operator, learnerId: learner.id, addLesson, saveRight, saveSeen };
 }
 
 function line(overrides: Partial<DictationLineInput> = {}): DictationLineInput {

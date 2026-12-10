@@ -27,17 +27,21 @@ export default function DictationCollectionPage({ params }: Props) {
 
 /** The Collection's published lessons, easiest level first. */
 async function Collection({ params }: { params: Props["params"] }) {
-  await requireLearner();
-  const collection = await core.dictationCollection((await params).bo);
-  if (!collection) notFound();
+  const { learner } = await requireLearner();
+  const { bo } = await params;
+  const [collection, lessons] = await Promise.all([
+    core.dictationCollection(bo),
+    core.dictationLessons(learner.id, bo),
+  ]);
+  if (!collection || !lessons) notFound();
   return (
     <>
       <h1 className="text-2xl font-semibold tracking-tight text-balance">{collection.name}</h1>
-      {collection.lessons.length === 0 ? (
+      {lessons.length === 0 ? (
         <p className="text-muted-foreground">Bộ này chưa có bài nào. Hãy thử một bộ khác nhé.</p>
       ) : (
         <ul className={TOPIC_GRID}>
-          {collection.lessons.map(({ id, title, level, lineCount }) => (
+          {lessons.map(({ id, title, level, lineCount }) => (
             <li key={id}>
               <DictationCard
                 href={`/luyen-chinh-ta/${collection.slug}/${id}`}
