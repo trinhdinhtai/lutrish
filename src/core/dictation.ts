@@ -1,8 +1,9 @@
-import { and, asc, count, eq } from "drizzle-orm";
+import { and, asc, count, eq, inArray, type SQL } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
-import { readProgress, type DictationProgress } from "./dictation-run";
+import { foldName } from "./folded-name";
+import { readProgress, readStandings, type DictationProgress, type DictationStanding } from "./dictation-run";
 import type { Level } from "./passage";
 
 /** A Dictation Collection as a Learner picks one. */
@@ -11,6 +12,23 @@ export type DictationCollectionToStudy = {
   name: string;
   /** Its published Dictation Lessons. */
   lessonCount: number;
+  /** How many of them the Learner has completed at least once. */
+  completedCount: number;
+};
+
+/**
+ * Where a Learner is with a Dictation Lesson: no line saved yet, a Dictation
+ * Run under way (even after completing it before), or every run completed.
+ */
+export const DICTATION_LESSON_STATUSES = ["not-started", "in-progress", "completed"] as const;
+export type DictationLessonStatus = (typeof DICTATION_LESSON_STATUSES)[number];
+
+/** Which lessons of a Collection to list; every one when empty. */
+export type DictationLessonFilter = {
+  /** Words in the title, in any order, whatever their case and accents. */
+  search?: string;
+  level?: Level;
+  status?: DictationLessonStatus;
 };
 
 export type DictationLessonToStudy = {
@@ -18,6 +36,20 @@ export type DictationLessonToStudy = {
   title: string;
   level: Level;
   lineCount: number;
+  status: DictationLessonStatus;
+  /** How much of the run under way is done, rounded down; 100 once completed. */
+  percent: number;
+  /** How many Dictation Runs of it the Learner has completed. */
+  completions: number;
+};
+
+/** A Dictation Lesson the Learner has a run under way in. */
+export type UnfinishedDictationLesson = {
+  id: string;
+  title: string;
+  level: Level;
+  collection: { slug: string; name: string };
+  percent: number;
 };
 
 /** A Dictation Line to hear and type. */
@@ -53,61 +85,105 @@ const LESSON_ORDER = [
 /** Dictation as a Learner meets it: only published Dictation Lessons exist here. */
 export function dictations({ db }: Pick<CoreDeps, "db">) {
   return {
-    /** Every Dictation Collection in the Operators' order, empty ones too. */
-    async dictationCollections(): Promise<DictationCollectionToStudy[]> {
-      return db
-        .select({
-          slug: schema.dictationCollection.slug,
-          name: schema.dictationCollection.name,
-          lessonCount: count(schema.dictationLesson.id),
-        })
+    /**
+     * Every Dictation Collection in the Operators' order, empty ones too,
+     * with how many of its lessons the Learner has completed.
+     */
+    async dictationCollections(learnerId: string): Promise<DictationCollectionToStudy[]> {
+      const [collections, lessons, standings] = await Promise.all([
+        db
+          .select({
+            id: schema.dictationCollection.id,
+            slug: schema.dictationCollection.slug,
+            name: schema.dictationCollection.name,
+          })
+          .from(schema.dictationCollection)
+          .orderBy(asc(schema.dictationCollection.position), asc(schema.dictationCollection.createdAt)),
+        db
+          .select({ id: schema.dictationLesson.id, collectionId: schema.dictationLesson.collectionId })
+          .from(schema.dictationLesson)
+          .where(eq(schema.dictationLesson.state, "published")),
+        readStandings(db, learnerId),
+      ]);
+      return collections.map(({ id, slug, name }) => {
+        const own = lessons.filter(({ collectionId }) => collectionId === id);
+        return {
+          slug,
+          name,
+          lessonCount: own.length,
+          completedCount: own.filter((lesson) => (standings.get(lesson.id)?.completions ?? 0) > 0).length,
+        };
+      });
+    },
+
+    /** The Dictation Collection `slug`, or null when there is none. */
+    async dictationCollection(slug: string): Promise<{ slug: string; name: string } | null> {
+      const [collection] = await db
+        .select({ slug: schema.dictationCollection.slug, name: schema.dictationCollection.name })
         .from(schema.dictationCollection)
-        .leftJoin(
-          schema.dictationLesson,
-          and(
-            eq(schema.dictationLesson.collectionId, schema.dictationCollection.id),
-            eq(schema.dictationLesson.state, "published"),
-          ),
-        )
-        .groupBy(schema.dictationCollection.id)
-        .orderBy(asc(schema.dictationCollection.position), asc(schema.dictationCollection.createdAt));
+        .where(eq(schema.dictationCollection.slug, slug));
+      return collection ?? null;
     },
 
     /**
-     * The Dictation Collection `slug` with its lessons, easiest level first,
-     * then oldest first, or null when there is none.
+     * The published lessons of the Dictation Collection `slug` that match
+     * `filter`, easiest level first, then oldest first, with where the
+     * Learner is in each; null when there is no such Collection.
      */
-    async dictationCollection(
+    async dictationLessons(
+      learnerId: string,
       slug: string,
-    ): Promise<{ slug: string; name: string; lessons: DictationLessonToStudy[] } | null> {
+      { search = "", level, status }: DictationLessonFilter = {},
+    ): Promise<DictationLessonToStudy[] | null> {
       const [collection] = await db
-        .select({
-          id: schema.dictationCollection.id,
-          slug: schema.dictationCollection.slug,
-          name: schema.dictationCollection.name,
-        })
+        .select({ id: schema.dictationCollection.id })
         .from(schema.dictationCollection)
         .where(eq(schema.dictationCollection.slug, slug));
       if (!collection) return null;
 
-      const lessons = await db
-        .select({
-          id: schema.dictationLesson.id,
-          title: schema.dictationLesson.title,
-          level: schema.dictationLesson.level,
-          lineCount: count(schema.dictationLine.id),
-        })
-        .from(schema.dictationLesson)
-        .innerJoin(schema.dictationLine, eq(schema.dictationLine.lessonId, schema.dictationLesson.id))
-        .where(
-          and(
-            eq(schema.dictationLesson.collectionId, collection.id),
-            eq(schema.dictationLesson.state, "published"),
-          ),
-        )
-        .groupBy(schema.dictationLesson.id)
-        .orderBy(...LESSON_ORDER);
-      return { slug: collection.slug, name: collection.name, lessons };
+      const [lessons, standings] = await Promise.all([
+        publishedLessons(db, eq(schema.dictationLesson.collectionId, collection.id)),
+        readStandings(db, learnerId),
+      ]);
+      const words = foldName(search).split(/\s+/).filter(Boolean);
+      return lessons
+        .map(({ id, title, level, lineCount }) => ({
+          id,
+          title,
+          level,
+          lineCount,
+          ...standingOf(lineCount, standings.get(id)),
+        }))
+        .filter(
+          (lesson) =>
+            words.every((word) => foldName(lesson.title).includes(word)) &&
+            (!level || lesson.level === level) &&
+            (!status || lesson.status === status),
+        );
+    },
+
+    /** The published lessons the Learner has a run under way in, the one last worked on first. */
+    async unfinishedDictationLessons(learnerId: string): Promise<UnfinishedDictationLesson[]> {
+      const standings = await readStandings(db, learnerId);
+      const underWay = [...standings].filter(([, { underWay }]) => underWay);
+      if (underWay.length === 0) return [];
+      const lessons = await publishedLessons(
+        db,
+        inArray(
+          schema.dictationLesson.id,
+          underWay.map(([id]) => id),
+        ),
+      );
+      const lastAt = (id: string) => standings.get(id)!.underWay!.lastAt.getTime();
+      return lessons
+        .toSorted((a, b) => lastAt(b.id) - lastAt(a.id))
+        .map(({ id, title, level, collection, lineCount }) => ({
+          id,
+          title,
+          level,
+          collection,
+          percent: standingOf(lineCount, standings.get(id)).percent,
+        }));
     },
 
     /**
@@ -172,4 +248,34 @@ async function nextLessonId(db: Db, collectionId: string, lessonId: string): Pro
     .where(and(eq(schema.dictationLesson.collectionId, collectionId), eq(schema.dictationLesson.state, "published")))
     .orderBy(...LESSON_ORDER);
   return lessons.at(lessons.findIndex(({ id }) => id === lessonId) + 1)?.id ?? null;
+}
+
+/** The published lessons `where` picks, in the order Learners go through them. */
+async function publishedLessons(db: Db, where: SQL) {
+  return db
+    .select({
+      id: schema.dictationLesson.id,
+      title: schema.dictationLesson.title,
+      level: schema.dictationLesson.level,
+      collection: { slug: schema.dictationCollection.slug, name: schema.dictationCollection.name },
+      lineCount: count(schema.dictationLine.id),
+    })
+    .from(schema.dictationLesson)
+    .innerJoin(schema.dictationCollection, eq(schema.dictationCollection.id, schema.dictationLesson.collectionId))
+    .innerJoin(schema.dictationLine, eq(schema.dictationLine.lessonId, schema.dictationLesson.id))
+    .where(and(where, eq(schema.dictationLesson.state, "published")))
+    .groupBy(schema.dictationLesson.id, schema.dictationCollection.id)
+    .orderBy(...LESSON_ORDER);
+}
+
+/** Where the Learner is with a lesson of `lineCount` lines, from how they stand with it. */
+function standingOf(
+  lineCount: number,
+  standing: DictationStanding | undefined,
+): Pick<DictationLessonToStudy, "status" | "percent" | "completions"> {
+  const completions = standing?.completions ?? 0;
+  if (standing?.underWay) {
+    return { status: "in-progress", percent: Math.floor((standing.underWay.done * 100) / lineCount), completions };
+  }
+  return completions > 0 ? { status: "completed", percent: 100, completions } : { status: "not-started", percent: 0, completions };
 }

@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import type { Level } from "@/core";
 
 /** A Dictation Collection or a Dictation Lesson as a card that opens it. */
 export function DictationCard({
@@ -30,5 +32,15 @@ export function DictationCard({
         className="size-4 shrink-0 text-muted-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5"
       />
     </Link>
+  );
+}
+
+/** A Dictation Lesson's level, as the badge of its card. */
+export function LevelBadge({ level }: { level: Level }) {
+  return (
+    <Badge variant="secondary">
+      <span className="sr-only">Trình độ </span>
+      {level}
+    </Badge>
   );
 }

@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { DictationCard } from "./dictation-card";
+import { DictationCard, LevelBadge } from "./dictation-card";
 
 export const metadata: Metadata = { title: "Luyện chính tả · Flumii" };
 
@@ -17,30 +17,64 @@ export default function DictationPage() {
         </p>
       </header>
       <Suspense fallback={<PageSkeleton />}>
+        <UnfinishedLessons />
         <CollectionList />
       </Suspense>
     </div>
   );
 }
 
-/** Every Dictation Collection with how many published lessons it has. */
+/** The lessons the Learner left under way, the one last worked on first; nothing when there is none. */
+async function UnfinishedLessons() {
+  const { learner } = await requireLearner();
+  const lessons = await core.unfinishedDictationLessons(learner.id);
+  if (lessons.length === 0) return null;
+  return (
+    <section aria-labelledby="dang-do" className="flex flex-col gap-3">
+      <h2 id="dang-do" className="text-lg font-semibold tracking-tight">
+        Bài đang dở
+      </h2>
+      <ul className={TOPIC_GRID}>
+        {lessons.map(({ id, title, level, collection, percent }) => (
+          <li key={id}>
+            <DictationCard
+              href={`/luyen-chinh-ta/${collection.slug}/${id}`}
+              title={title}
+              detail={`${collection.name} · Đang làm ${percent}%`}
+              badge={<LevelBadge level={level} />}
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** Every Dictation Collection with how many published lessons it has, and how many the Learner completed. */
 async function CollectionList() {
-  await requireLearner();
-  const collections = await core.dictationCollections();
+  const { learner } = await requireLearner();
+  const collections = await core.dictationCollections(learner.id);
   if (collections.length === 0) {
     return <p className="text-muted-foreground">Chưa có bộ bài nghe nào.</p>;
   }
   return (
-    <ul className={TOPIC_GRID}>
-      {collections.map(({ slug, name, lessonCount }) => (
-        <li key={slug}>
-          <DictationCard
-            href={`/luyen-chinh-ta/${slug}`}
-            title={name}
-            detail={lessonCount > 0 ? `${lessonCount} bài` : "Chưa có bài"}
-          />
-        </li>
-      ))}
-    </ul>
+    <section aria-labelledby="bo-bai" className="flex flex-col gap-3">
+      <h2 id="bo-bai" className="text-lg font-semibold tracking-tight">
+        Bộ bài nghe
+      </h2>
+      <ul className={TOPIC_GRID}>
+        {collections.map(({ slug, name, lessonCount, completedCount }) => (
+          <li key={slug}>
+            <DictationCard
+              href={`/luyen-chinh-ta/${slug}`}
+              title={name}
+              detail={
+                lessonCount > 0 ? `${lessonCount} bài · ${completedCount} đã hoàn thành` : "Chưa có bài"
+              }
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
