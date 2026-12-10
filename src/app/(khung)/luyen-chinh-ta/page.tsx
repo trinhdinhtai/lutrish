@@ -23,7 +23,7 @@ export default function DictationPage() {
   );
 }
 
-/** Every Dictation Collection with how many published lessons it has. */
+/** Every Dictation Collection with how many published lessons it has, and how many the Learner completed. */
 async function CollectionList() {
   const { learner } = await requireLearner();
   const collections = await core.dictationCollections(learner.id);
@@ -32,12 +32,14 @@ async function CollectionList() {
   }
   return (
     <ul className={TOPIC_GRID}>
-      {collections.map(({ slug, name, lessonCount }) => (
+      {collections.map(({ slug, name, lessonCount, completedCount }) => (
         <li key={slug}>
           <DictationCard
             href={`/luyen-chinh-ta/${slug}`}
             title={name}
-            detail={lessonCount > 0 ? `${lessonCount} bài` : "Chưa có bài"}
+            detail={
+              lessonCount > 0 ? `${lessonCount} bài · ${completedCount} đã hoàn thành` : "Chưa có bài"
+            }
           />
         </li>
       ))}

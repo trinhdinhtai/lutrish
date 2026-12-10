@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
 import { DictationCard } from "../dictation-card";
+import { lessonDetail } from "../labels";
 
 type Props = PageProps<"/luyen-chinh-ta/[bo]">;
 
@@ -41,12 +42,12 @@ async function Collection({ params }: { params: Props["params"] }) {
         <p className="text-muted-foreground">Bộ này chưa có bài nào. Hãy thử một bộ khác nhé.</p>
       ) : (
         <ul className={TOPIC_GRID}>
-          {lessons.map(({ id, title, level, lineCount }) => (
+          {lessons.map(({ id, title, level, ...progress }) => (
             <li key={id}>
               <DictationCard
                 href={`/luyen-chinh-ta/${collection.slug}/${id}`}
                 title={title}
-                detail={`${lineCount} câu`}
+                detail={lessonDetail(progress)}
                 badge={
                   <Badge variant="secondary">
                     <span className="sr-only">Trình độ </span>
