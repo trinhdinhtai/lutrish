@@ -1,5 +1,5 @@
 import "server-only";
-import { GoogleGenAI, ThinkingLevel } from "@google/genai";
+import { GoogleGenAI } from "@google/genai";
 import {
   SENTENCES_BY_LENGTH,
   type PassageBrief,
@@ -7,7 +7,8 @@ import {
   type SentencePair,
   type Written,
 } from "@/core";
-import { GEMINI_MODEL, GEMINI_PRICE, geminiCost } from "./gemini";
+import { GEMINI_PRICE } from "./gemini";
+import { askGeminiJson } from "./gemini-json";
 
 /**
  * Rough token counts behind the estimate. They are guesses: compare them
@@ -22,9 +23,6 @@ const ESTIMATE = {
   /** What the model spends thinking before it answers. */
   thinking: 800,
 };
-
-/** One call should never take longer than this. */
-const TIMEOUT_MS = 60_000;
 
 /** About how many English words a Passage of each length has (GLOSSARY.md). */
 const WORDS_BY_LENGTH = { short: 80, medium: 180, long: 350 };
@@ -42,38 +40,13 @@ function describe(brief: PassageBrief): string {
 export function createGeminiPassageWriter(apiKey: string): PassageWriter {
   const ai = new GoogleGenAI({ apiKey });
 
-  /**
-   * Asks Gemini for JSON matching `schema` and reads the list out of it.
-   * An answer that is not that shape still cost money, so it comes back as
-   * an empty list with its cost: the core turns it down and tries again.
-   */
-  async function ask<T>(
+  /** Asks Gemini for a list; an answer of the wrong shape is an empty one. */
+  const ask = <T>(
     prompt: string,
     schema: object,
     read: (json: unknown) => T[] | null,
-  ): Promise<Written<T[]>> {
-    const response = await ai.models.generateContent({
-      model: GEMINI_MODEL,
-      contents: prompt,
-      config: {
-        systemInstruction: SYSTEM,
-        responseMimeType: "application/json",
-        responseJsonSchema: schema,
-        thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
-        httpOptions: { timeout: TIMEOUT_MS },
-      },
-    });
-    let json: unknown = null;
-    try {
-      json = JSON.parse(response.text ?? "");
-    } catch {
-      // Read as no list below.
-    }
-    return {
-      result: read(json) ?? [],
-      costUsd: geminiCost(response.usageMetadata ?? {}),
-    };
-  }
+  ): Promise<Written<T[]>> =>
+    askGeminiJson(ai, { system: SYSTEM, prompt, schema, read, fallback: [] });
 
   return {
     estimateCost(brief, count) {
