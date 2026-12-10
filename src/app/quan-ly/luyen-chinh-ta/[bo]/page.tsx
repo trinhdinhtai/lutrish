@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, Sparkles } from "lucide-react";
 import { PageSkeleton } from "@/components/loading";
 import { Badge } from "@/components/ui/badge";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { requireOperator } from "@/server/session";
 import { OperatorShell } from "../../operator-shell";
 import { LESSON_STATE_LABELS } from "../labels";
@@ -43,6 +44,25 @@ async function Collection({ params }: { params: Params }) {
         <p className="text-muted-foreground">
           Bài chính tả của bộ này, xếp theo trình độ. Bài mới bắt đầu là bản nháp; người học chưa thấy.
         </p>
+        {operator.canGenerateDictationLessons ? (
+          <Link
+            href={`/quan-ly/luyen-chinh-ta/${collection.slug}/soan-bang-ai`}
+            className={buttonVariants({ variant: "outline", className: "self-start" })}
+          >
+            <Sparkles />
+            Soạn bài bằng AI
+          </Link>
+        ) : (
+          <div className="flex flex-wrap items-center gap-3">
+            <Button variant="outline" disabled aria-describedby="ai-not-configured">
+              <Sparkles />
+              Soạn bài bằng AI
+            </Button>
+            <p id="ai-not-configured" className="text-sm text-muted-foreground">
+              Chưa cấu hình AI nên chưa soạn bài bằng AI được. Bạn vẫn soạn tay được ở dưới.
+            </p>
+          </div>
+        )}
       </section>
       {lessons.length === 0 ? (
         <p className="text-muted-foreground">Bộ này chưa có bài nào.</p>

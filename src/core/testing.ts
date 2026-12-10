@@ -14,6 +14,7 @@ import {
 import { setOperator } from "./operator";
 import { VOCABULARY_TOPICS } from "./vocabulary-topic";
 import type { DictationVoice } from "./dictation-lesson";
+import { NARRATOR, type DictationWriter, type WrittenDictationLesson } from "./dictation-writer";
 import type { PassageWriter, SentencePair } from "./passage-writer";
 import type { WordAudio } from "./word-audio";
 import type { DefinitionWriter } from "./word-definition";
@@ -38,11 +39,13 @@ function createTestClock(start: Date): TestClock {
 export async function createTestCore({
   now,
   passageWriter,
+  dictationWriter,
   wordAudio,
   definitionWriter,
 }: {
   now: Date;
   passageWriter?: PassageWriter;
+  dictationWriter?: DictationWriter;
   wordAudio?: WordAudio;
   definitionWriter?: DefinitionWriter;
 }) {
@@ -73,7 +76,7 @@ export async function createTestCore({
   const setOperatorFlag = (email: string, isOperator: boolean) =>
     setOperator(db, email, isOperator);
 
-  const core = createCore({ db, clock, passageWriter, wordAudio, definitionWriter });
+  const core = createCore({ db, clock, passageWriter, dictationWriter, wordAudio, definitionWriter });
 
   /** The actions of a new Operator account, for tests that need content set up. */
   async function signInOperator() {
@@ -226,6 +229,71 @@ export function createFakePassageWriter({
     },
   };
   return writer;
+}
+
+type LessonBrief = Parameters<DictationWriter["writeLesson"]>[0];
+type DictationPlanBrief = Parameters<DictationWriter["planScenarios"]>[0];
+
+/**
+ * A DictationWriter that answers without AI. By default it plans "Tình
+ * huống 1", "Tình huống 2"… and writes the fewest lines asked for, titled
+ * after the situation: "Line 1 of Tình huống 1." and so on, said in turn by
+ * Anna and Ben in a conversation and by the NARRATOR otherwise. `scenarios`
+ * and `write` change that, returning an Error to make the call fail. Every
+ * call is kept in `calls`. Each Dictation Lesson is expected to cost 0.02
+ * USD to write; planning costs 0.001 and writing 0.02.
+ */
+export function createFakeDictationWriter({
+  scenarios = (count) =>
+    Array.from({ length: count }, (_, i) => `Tình huống ${i + 1}`),
+  write = (brief) => fakeDictationLesson(brief),
+}: {
+  scenarios?: (count: number) => string[] | Error;
+  write?: (brief: LessonBrief, attempt: number) => WrittenDictationLesson | Error;
+} = {}) {
+  const calls: (
+    | ({ kind: "plan" } & DictationPlanBrief)
+    | ({ kind: "write" } & LessonBrief)
+  )[] = [];
+  const attempts = new Map<string, number>();
+  const writer: DictationWriter & { calls: typeof calls } = {
+    calls,
+    estimateCost: (_brief, count) => 0.02 * count,
+    async planScenarios(brief) {
+      calls.push({ kind: "plan", ...brief });
+      const result = scenarios(brief.count);
+      if (result instanceof Error) throw result;
+      return { result, costUsd: 0.001 };
+    },
+    async writeLesson(brief) {
+      calls.push({ kind: "write", ...brief });
+      const attempt = (attempts.get(brief.scenario) ?? 0) + 1;
+      attempts.set(brief.scenario, attempt);
+      const result = write(brief, attempt);
+      if (result instanceof Error) throw result;
+      return { result, costUsd: 0.02 };
+    },
+  };
+  return writer;
+}
+
+/** The Dictation Lesson createFakeDictationWriter writes by default for `brief`. */
+export function fakeDictationLesson(
+  brief: Pick<LessonBrief, "scenario" | "style" | "lines">,
+  count = brief.lines.min,
+): WrittenDictationLesson {
+  const conversation = brief.style === "conversation";
+  return {
+    title: brief.scenario,
+    lines: Array.from({ length: count }, (_, i) => ({
+      speaker: conversation ? (i % 2 === 0 ? "Anna" : "Ben") : NARRATOR,
+      voice: conversation && i % 2 === 1 ? "male" : "female",
+      english: `Line ${i + 1} of ${brief.scenario}.`,
+      vietnamese: `Câu ${i + 1} của ${brief.scenario}.`,
+      nameHints: [],
+      acceptedSpellings: [],
+    })),
+  };
 }
 
 /**

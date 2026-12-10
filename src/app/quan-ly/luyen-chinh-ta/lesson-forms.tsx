@@ -199,7 +199,7 @@ function TitleField({
   );
 }
 
-function LevelField({
+export function LevelField({
   id,
   defaultValue,
   disabled,

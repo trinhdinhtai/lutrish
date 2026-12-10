@@ -105,12 +105,7 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
   return {
     /** Creates an empty draft Dictation Lesson written by hand. Returns its id. */
     async createDictationLesson(input: DictationLessonDetails): Promise<string> {
-      const details = await checkDetails(db, input);
-      const [created] = await db
-        .insert(schema.dictationLesson)
-        .values({ ...details, state: "draft", source: "operator", createdAt: clock.now() })
-        .returning({ id: schema.dictationLesson.id });
-      return created.id;
+      return insertDraftDictationLesson(db, clock.now(), input, "operator", []);
     },
 
     /** Changes the title, level and Collection of the draft `id`. */
@@ -260,6 +255,33 @@ export function dictationLessonEditing({ db, clock }: CoreDeps) {
       });
     },
   };
+}
+
+/**
+ * Saves a draft Dictation Lesson with `lines`, checked as addDictationLine
+ * checks them, all or nothing. Returns its id.
+ */
+export async function insertDraftDictationLesson(
+  db: Db,
+  now: Date,
+  input: DictationLessonDetails,
+  source: DictationLessonSource,
+  lines: DictationLineInput[],
+): Promise<string> {
+  const details = await checkDetails(db, input);
+  const checked = lines.map(checkLine);
+  return db.transaction(async (tx) => {
+    const [created] = await tx
+      .insert(schema.dictationLesson)
+      .values({ ...details, state: "draft", source, createdAt: now })
+      .returning({ id: schema.dictationLesson.id });
+    if (checked.length > 0) {
+      await tx
+        .insert(schema.dictationLine)
+        .values(checked.map((line, position) => ({ ...line, lessonId: created.id, position })));
+    }
+    return created.id;
+  });
 }
 
 async function checkDetails(db: Db, input: DictationLessonDetails) {
