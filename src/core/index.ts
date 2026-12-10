@@ -12,6 +12,7 @@ import { operators } from "./operator";
 import { profiles } from "./profile";
 import { progresses } from "./progress";
 import type { PassageWriter } from "./passage-writer";
+import type { DictationWriter } from "./dictation-writer";
 import { topics } from "./topic";
 import { translations } from "./translation";
 import { wordAudios, type WordAudio } from "./word-audio";
@@ -28,6 +29,8 @@ export type CoreDeps = {
   clock: Clock;
   /** Writes Passages with AI; missing when no AI is set up. */
   passageWriter?: PassageWriter;
+  /** Writes Dictation Lessons with AI; missing when no AI is set up. */
+  dictationWriter?: DictationWriter;
   /** Speaks and stores Word audio; missing when no TTS is set up. */
   wordAudio?: WordAudio;
   /** Writes Word Definitions with AI; missing when no AI is set up. */
@@ -268,6 +271,20 @@ export type {
   OpenedDictationLesson,
 } from "./dictation";
 export { TtsNotConfiguredError } from "./dictation-audio";
+export {
+  DICTATION_LINES,
+  DictationLessonCountError,
+  MAX_DICTATION_LESSONS_PER_RUN,
+} from "./dictation-generation";
+export type { DictationBatch, DictationBatchEstimate, DictationDraftResult } from "./dictation-generation";
+export { NARRATOR } from "./dictation-writer";
+export type {
+  DictationBrief,
+  DictationStyle,
+  DictationWriter,
+  WrittenDictationLesson,
+  WrittenDictationLine,
+} from "./dictation-writer";
 export type { DictationAudioFailure, DictationAudioRun } from "./dictation-audio";
 export {
   DICTATION_VOICES,

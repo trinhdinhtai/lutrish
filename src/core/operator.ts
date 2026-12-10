@@ -6,6 +6,7 @@ import { curatedDeckEditing } from "./curated-deck";
 import { deckWordEditing } from "./deck-words";
 import { dictationAudio } from "./dictation-audio";
 import { dictationCollectionEditing } from "./dictation-collection";
+import { dictationGeneration } from "./dictation-generation";
 import { dictationLessonEditing } from "./dictation-lesson";
 import { libraryWordEditing } from "./library-word";
 import { passageEditing } from "./passage";
@@ -65,6 +66,7 @@ export function operators(deps: CoreDeps) {
         ...dictationCollectionEditing(deps),
         ...dictationLessonEditing(deps),
         ...dictationAudio(deps),
+        ...dictationGeneration(deps),
       };
     },
   };
