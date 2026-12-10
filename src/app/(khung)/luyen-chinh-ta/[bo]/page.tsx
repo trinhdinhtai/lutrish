@@ -3,13 +3,12 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PageSkeleton, TOPIC_GRID } from "@/components/loading";
 import { SearchX } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { isLevel } from "@/app/quan-ly/bai-doc/labels";
 import type { DictationLessonFilter } from "@/core";
 import { core } from "@/server/core";
 import { requireLearner } from "@/server/session";
-import { DictationCard } from "../dictation-card";
+import { DictationCard, LevelBadge } from "../dictation-card";
 import { lessonDetail, statusFromSlug } from "../labels";
 import { DictationLessonFilters } from "./dictation-lesson-filters";
 
@@ -77,12 +76,7 @@ async function Collection({ params, searchParams }: Pick<Props, "params" | "sear
                     href={`/luyen-chinh-ta/${collection.slug}/${id}`}
                     title={title}
                     detail={lessonDetail(progress)}
-                    badge={
-                      <Badge variant="secondary">
-                        <span className="sr-only">Trình độ </span>
-                        {level}
-                      </Badge>
-                    }
+                    badge={<LevelBadge level={level} />}
                   />
                 </li>
               ))}
