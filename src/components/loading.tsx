@@ -238,7 +238,9 @@ export function DictationSkeleton() {
               <Skeleton className="h-3.5 w-20" />
             </span>
           </div>
-          <Skeleton className="ml-auto h-6 w-16 rounded-lg" />
+          <Skeleton className="ml-auto h-6 w-12 rounded-lg" />
+          {/* Phím tắt, which a touch screen leaves out. */}
+          <Skeleton className="-mr-2 size-9 shrink-0 rounded-lg pointer-coarse:hidden" />
         </div>
         <Skeleton className="h-1.5 rounded-full" />
       </div>

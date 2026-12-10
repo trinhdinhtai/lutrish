@@ -47,6 +47,7 @@ export function DictationLessonView({ lesson }: { lesson: OpenedDictationLesson 
         lesson={lesson}
         lines={lesson.lines}
         modeName={lesson.collection.name}
+        exitNote="Các câu đã xong được lưu lại, lần sau bạn làm tiếp từ câu chưa làm."
         outcomes={run.outcomes}
         notice={notice}
         finishLabel="Xem kết quả"
@@ -103,6 +104,7 @@ function SeenLines({
       lesson={lesson}
       lines={lines}
       modeName="Làm lại câu đã xem đáp án"
+      exitNote="Lần làm lại này không được lưu, kết quả của bài vẫn giữ nguyên."
       outcomes={outcomes}
       notice={notice}
       finishLabel="Về kết quả"

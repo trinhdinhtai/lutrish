@@ -22,7 +22,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
-import { KeyHint, SessionHeader } from "@/components/lesson";
+import { isComposing, KeyHint, SessionHeader, type ShortcutGroup } from "@/components/lesson";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
@@ -40,6 +40,16 @@ import { WholeLesson } from "./whole-lesson";
 
 /** Từng câu, to do the lines one at a time, or Cả bài, to hear them all. */
 type Tab = "tung-cau" | "ca-bai";
+
+/** The keys, as in lessons on Words where they have the same; `?` is left to be typed. */
+const SHORTCUTS: ShortcutGroup[] = [
+  {
+    keys: [
+      { key: "Enter", does: "Kiểm tra, rồi sang câu tiếp" },
+      { key: "Esc", does: "Thoát bài" },
+    ],
+  },
+];
 
 /** Why the Learner's line did not pass, until they change it. */
 type Problem =
@@ -71,6 +81,7 @@ export function DictationView({
   lesson,
   lines,
   modeName,
+  exitNote,
   outcomes,
   notice,
   finishLabel,
@@ -81,6 +92,8 @@ export function DictationView({
   /** The lines of the lesson to do. */
   lines: DictationLineToStudy[];
   modeName: string;
+  /** What becomes of what the Learner did if they leave. */
+  exitNote: string;
   /** How each of the lines went; null for one not done. */
   outcomes: (DictationOutcome | null)[];
   /** Something to tell the Learner, above the line. */
@@ -238,9 +251,7 @@ export function DictationView({
 
   function onKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
     if (event.key !== "Enter") return;
-    // This Enter ends a letter a Vietnamese keyboard is still composing.
-    // Safari says so only by the old key code 229.
-    if (event.nativeEvent.isComposing || event.keyCode === 229) return;
+    if (isComposing(event.nativeEvent)) return;
     event.preventDefault();
     if (event.repeat) return;
     if (right) goOn();
@@ -255,6 +266,9 @@ export function DictationView({
         exitLabel="Thoát bài chính tả"
         deckName={lesson.title}
         modeName={modeName}
+        lessonUnderWay
+        exitNote={exitNote}
+        shortcuts={SHORTCUTS}
         aside={<LineCount count={lines.length} position={position} />}
       >
         <LinesDone
