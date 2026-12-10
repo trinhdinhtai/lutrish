@@ -220,7 +220,8 @@ export function LearnSessionSkeleton({ deckSheet = false }: { deckSheet?: boolea
 
 /**
  * A Dictation Lesson as it opens: its title and marks for its lines, the
- * play button over the line to write, then Câu trước, Kiểm tra and Câu sau.
+ * play button and its settings over the line to write, then Câu trước, Kiểm
+ * tra and Câu sau.
  */
 export function DictationSkeleton() {
   return (
@@ -245,6 +246,8 @@ export function DictationSkeleton() {
         <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-3 py-6">
           <Skeleton className="size-24 rounded-full" />
           <Skeleton className="h-4 w-24" />
+          {/* Tốc độ and Tự phát lại. */}
+          <Skeleton className="h-8 w-64 rounded-lg pointer-coarse:h-11" />
         </div>
         <div className="flex flex-1 basis-0 items-center justify-center border-t px-5 py-6 sm:px-8">
           <Skeleton className="h-8 w-full max-w-xl" />

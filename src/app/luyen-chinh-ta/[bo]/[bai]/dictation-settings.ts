@@ -14,10 +14,12 @@ const SETTINGS = {
   "follow-line": { choices: OFF_ON, initial: true },
   /** How fast a line plays, 1 being as it was recorded. */
   speed: { choices: [0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.25, 1.5], initial: 1 },
+  /** How many more times a line plays by itself once it has been heard. */
+  "auto-repeats": { choices: [0, 1, 2, 3], initial: 0 },
 } as const;
 
 export type DictationSetting = keyof typeof SETTINGS;
-type Value<S extends DictationSetting> = (typeof SETTINGS)[S]["choices"][number];
+export type DictationValue<S extends DictationSetting> = (typeof SETTINGS)[S]["choices"][number];
 
 const STORAGE_PREFIX = "flumii:dictation-";
 const storageKey = (setting: DictationSetting) => STORAGE_PREFIX + setting;
@@ -26,7 +28,7 @@ const listeners = new Set<() => void>();
 const unkept = new Map<DictationSetting, string>();
 
 /** What can be chosen for `setting`. */
-export function dictationChoices<S extends DictationSetting>(setting: S): readonly Value<S>[] {
+export function dictationChoices<S extends DictationSetting>(setting: S): readonly DictationValue<S>[] {
   return SETTINGS[setting].choices;
 }
 
@@ -43,7 +45,7 @@ function stored(setting: DictationSetting): string | null {
   }
 }
 
-function read<S extends DictationSetting>(setting: S): Value<S> {
+function read<S extends DictationSetting>(setting: S): DictationValue<S> {
   const chosen = unkept.get(setting) ?? stored(setting);
   return dictationChoices(setting).find((choice) => written(choice) === chosen) ?? SETTINGS[setting].initial;
 }
@@ -62,15 +64,15 @@ function subscribe(listener: () => void) {
 }
 
 /** What `setting` is, kept up to date as the Learner changes it. */
-export function useDictationSetting<S extends DictationSetting>(setting: S): Value<S> {
-  return useSyncExternalStore<Value<S>>(
+export function useDictationSetting<S extends DictationSetting>(setting: S): DictationValue<S> {
+  return useSyncExternalStore<DictationValue<S>>(
     subscribe,
     () => read(setting),
     () => SETTINGS[setting].initial,
   );
 }
 
-export function setDictationSetting<S extends DictationSetting>(setting: S, value: Value<S>) {
+export function setDictationSetting<S extends DictationSetting>(setting: S, value: DictationValue<S>) {
   try {
     localStorage.setItem(storageKey(setting), written(value));
     unkept.delete(setting);

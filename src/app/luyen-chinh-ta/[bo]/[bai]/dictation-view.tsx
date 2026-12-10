@@ -107,7 +107,8 @@ export function DictationView({
   /** Whether the whole line shows, for the Learner to type from. */
   const [wholeShown, setWholeShown] = useState(false);
   const revealNow = useDictationSetting("reveal-now");
-  const { player, started, failed, listen, playNewLine, leaveLine, onError } = useLinePlayer();
+  const { player, started, failed, listen, playNewLine, leaveLine, chooseAutoRepeats, onEnded, onError } =
+    useLinePlayer();
   const input = useRef<HTMLTextAreaElement>(null);
   /** Where the cursor goes in the box once it shows what it should. */
   const caret = useRef<number | null>(null);
@@ -268,7 +269,7 @@ export function DictationView({
       {notice}
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
-      <audio ref={player} src={line.audio} preload="auto" onError={onError} />
+      <audio ref={player} src={line.audio} preload="auto" onEnded={onEnded} onError={onError} />
       {next && <audio key={next.audio} src={next.audio} preload="auto" />}
 
       <Tabs value={tab} onValueChange={(to: Tab) => showTab(to)} className="flex-1 gap-4">
@@ -308,7 +309,7 @@ export function DictationView({
               ) : (
                 <ListenButton player={player} started={started} onListen={pressPlay} />
               )}
-              <ListeningSettings />
+              <ListeningSettings onAutoRepeats={chooseAutoRepeats} />
             </div>
 
             <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8 typing:justify-start typing:py-4">
