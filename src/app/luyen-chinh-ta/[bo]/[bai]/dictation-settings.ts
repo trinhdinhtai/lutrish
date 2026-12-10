@@ -12,6 +12,8 @@ const SETTINGS = {
   "repeat-lesson": { choices: OFF_ON, initial: false },
   /** Whether Cả bài scrolls to keep the line being played in sight. */
   "follow-line": { choices: OFF_ON, initial: true },
+  /** How fast a line plays, 1 being as it was recorded. */
+  speed: { choices: [0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.25, 1.5], initial: 1 },
 } as const;
 
 export type DictationSetting = keyof typeof SETTINGS;
