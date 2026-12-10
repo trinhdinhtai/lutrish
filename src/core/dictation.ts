@@ -1,7 +1,8 @@
 import { and, asc, count, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
-import type { CoreDeps } from ".";
+import type { CoreDeps, Db } from ".";
 import type { AcceptedSpelling } from "./dictation-lesson";
+import { readProgress, type DictationProgress } from "./dictation-run";
 import type { Level } from "./passage";
 
 /** A Dictation Collection as a Learner picks one. */
@@ -37,7 +38,17 @@ export type OpenedDictationLesson = {
   level: Level;
   collection: { slug: string; name: string };
   lines: DictationLineToStudy[];
+  progress: DictationProgress;
+  /** The published lesson after it in its Collection, or null for the last. */
+  nextLessonId: string | null;
 };
+
+/** A Collection's lessons as Learners go through them: easiest level first, then oldest first. */
+const LESSON_ORDER = [
+  asc(schema.dictationLesson.level),
+  asc(schema.dictationLesson.createdAt),
+  asc(schema.dictationLesson.id),
+];
 
 /** Dictation as a Learner meets it: only published Dictation Lessons exist here. */
 export function dictations({ db }: Pick<CoreDeps, "db">) {
@@ -95,13 +106,14 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           ),
         )
         .groupBy(schema.dictationLesson.id)
-        .orderBy(asc(schema.dictationLesson.level), asc(schema.dictationLesson.createdAt));
+        .orderBy(...LESSON_ORDER);
       return { slug: collection.slug, name: collection.name, lessons };
     },
 
     /**
      * The Dictation Lesson `lessonId` with its lines in order, said in the
-     * Learner's accent, or null unless it is published.
+     * Learner's accent, and where the Learner is in it, or null unless it is
+     * published.
      */
     async openDictationLesson(learnerId: string, lessonId: string): Promise<OpenedDictationLesson | null> {
       const [lesson] = await db
@@ -113,6 +125,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
             slug: schema.dictationCollection.slug,
             name: schema.dictationCollection.name,
           },
+          collectionId: schema.dictationLesson.collectionId,
           accent: schema.learner.accent,
         })
         .from(schema.dictationLesson)
@@ -124,7 +137,7 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
         .where(and(eq(schema.dictationLesson.id, lessonId), eq(schema.dictationLesson.state, "published")));
       if (!lesson) return null;
 
-      const { accent, ...opened } = lesson;
+      const { accent, collectionId, ...opened } = lesson;
       const lines = await db
         .select({
           position: schema.dictationLine.position,
@@ -144,7 +157,19 @@ export function dictations({ db }: Pick<CoreDeps, "db">) {
           if (line.audio === null) throw new Error(`No ${accent} audio for line ${line.position} of "${lessonId}"`);
           return { ...line, audio: line.audio };
         }),
+        progress: await readProgress(db, learnerId, lessonId),
+        nextLessonId: await nextLessonId(db, collectionId, lessonId),
       };
     },
   };
+}
+
+/** The published lesson after `lessonId` in the Dictation Collection, or null for its last. */
+async function nextLessonId(db: Db, collectionId: string, lessonId: string): Promise<string | null> {
+  const lessons = await db
+    .select({ id: schema.dictationLesson.id })
+    .from(schema.dictationLesson)
+    .where(and(eq(schema.dictationLesson.collectionId, collectionId), eq(schema.dictationLesson.state, "published")))
+    .orderBy(...LESSON_ORDER);
+  return lessons.at(lessons.findIndex(({ id }) => id === lessonId) + 1)?.id ?? null;
 }
