@@ -1,12 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from "react";
+import {
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type RefObject,
+} from "react";
 import {
   ChevronLeft,
   ChevronRight,
   CircleCheck,
-  CircleX,
+  Eye,
   Play,
   RotateCcw,
   TriangleAlert,
@@ -16,19 +24,26 @@ import { playFeedback } from "@/components/feedback-sound";
 import { KeyHint, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import { Switch } from "@/components/ui/switch";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { OpenedDictationLesson } from "@/core";
-import { isDictationRight } from "@/core/dictation-text";
+import { gradeDictation, type DictationMistake } from "@/core/dictation-text";
 import { cn } from "@/lib/utils";
+import { MistakeFeedback } from "./mistake-feedback";
+import { setRevealNow, useRevealNow } from "./reveal-setting";
 
 /** Why the Learner's line did not pass, until they change it. */
-type Problem = "blank" | "wrong";
-
-const PROBLEMS: Record<Problem, string> = {
-  blank: "Bạn chưa gõ gì. Hãy nghe rồi gõ lại câu.",
-  wrong: "Chưa đúng. Hãy nghe lại rồi sửa tiếp.",
-};
+type Problem =
+  | { kind: "blank" }
+  | {
+      kind: "mistake";
+      mistake: DictationMistake;
+      /** What the mistake was found in. */
+      typed: string;
+      /** Whether the right words at the mistake show. */
+      revealed: boolean;
+    };
 
 /** Leaves the focus, and so a phone's keyboard, in the box when a button beside it is pressed. */
 function keepFocus(event: MouseEvent) {
@@ -38,28 +53,39 @@ function keepFocus(event: MouseEvent) {
 /**
  * A Dictation Lesson: the Learner hears a line, types it whole and presses
  * Enter to check it. Right shows the line as written with its translation,
- * and Enter goes on; wrong keeps what they typed. What they type in each
- * line stays while they move between lines, but not after they leave.
+ * and Enter goes on. Wrong keeps what they typed, marks the first mistake
+ * and puts the cursor there, without the right words unless they ask for
+ * them; skipping the line shows it all. What they type in each line, and
+ * which lines they saw the answer of, stays while they move between lines,
+ * but not after they leave.
  */
 export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
   const { lines, collection } = lesson;
   const [position, setPosition] = useState(0);
   /** What the Learner typed, by line. */
   const [typed, setTyped] = useState<Record<number, string>>({});
-  /** The lines typed right. */
+  /** The lines finished: typed right, or skipped. */
   const [done, setDone] = useState<ReadonlySet<number>>(new Set());
+  /** The lines the Learner saw any word of the answer of. */
+  const [seen, setSeen] = useState<ReadonlySet<number>>(new Set());
   const [problem, setProblem] = useState<Problem | null>(null);
+  /** Whether the whole line shows, for the Learner to type from. */
+  const [wholeShown, setWholeShown] = useState(false);
+  const revealNow = useRevealNow();
   /** Whether the Learner has pressed play: from then on a new line plays by itself. */
   const [started, setStarted] = useState(false);
   /** Whether the line's audio would not load. */
   const [failed, setFailed] = useState(false);
   const player = useRef<HTMLAudioElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
+  /** Where the cursor goes in the box once it shows what it should. */
+  const caret = useRef<number | null>(null);
 
   const line = lines[position];
   const next = lines.at(position + 1);
   const text = typed[position] ?? "";
   const right = done.has(position);
+  const sawAnswer = seen.has(position);
   const listHref = `/luyen-chinh-ta/${collection.slug}`;
 
   /** Plays the line from its start, loading it again if that failed before. */
@@ -85,7 +111,59 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
     if (to === position || !(to in lines)) return;
     setPosition(to);
     setProblem(null);
+    setWholeShown(false);
     setFailed(false);
+  }
+
+  // The cursor, once the box holds the text it was placed in.
+  useLayoutEffect(() => {
+    if (caret.current === null) return;
+    input.current?.setSelectionRange(caret.current, caret.current);
+    caret.current = null;
+  });
+
+  function setText(value: string) {
+    setTyped({ ...typed, [position]: value });
+    setProblem(null);
+  }
+
+  /** Counts the line as one the Learner saw the answer of. */
+  function markAnswerSeen() {
+    setSeen((before) => new Set(before).add(position));
+  }
+
+  function reveal() {
+    if (problem?.kind !== "mistake" || problem.revealed) return;
+    markAnswerSeen();
+    setProblem({ ...problem, revealed: true });
+    input.current?.focus();
+  }
+
+  function showWhole() {
+    markAnswerSeen();
+    setWholeShown(true);
+    input.current?.focus();
+  }
+
+  function skip() {
+    markAnswerSeen();
+    setProblem(null);
+    setDone((before) => new Set(before).add(position));
+    input.current?.focus();
+  }
+
+  /** Puts a Name Hint where the cursor is, as a word of its own. */
+  function insertName(name: string) {
+    const box = input.current;
+    const start = box?.selectionStart ?? text.length;
+    const end = box?.selectionEnd ?? text.length;
+    const before = text.slice(0, start);
+    const after = text.slice(end);
+    const lead = /[\p{L}\p{N}]$/u.test(before) ? " " : "";
+    const trail = /^[\p{L}\p{N}]/u.test(after) ? " " : "";
+    caret.current = before.length + lead.length + name.length + trail.length;
+    setText(before + lead + name + trail + after);
+    box?.focus();
   }
 
   // A new line, once the player has its audio.
@@ -107,13 +185,16 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
   function check() {
     // Back from the Kiểm tra button, to fix the line or go on with Enter.
     input.current?.focus();
-    if (!text.trim()) setProblem("blank");
-    else if (isDictationRight(line, text)) {
+    const grade = gradeDictation(line, text);
+    if (grade.right) {
       setProblem(null);
       setDone((before) => new Set(before).add(position));
       playFeedback("right");
-    } else {
-      setProblem("wrong");
+    } else if (!text.trim()) setProblem({ kind: "blank" });
+    else {
+      if (revealNow) markAnswerSeen();
+      setProblem({ kind: "mistake", mistake: grade.mistake, typed: text, revealed: revealNow });
+      caret.current = grade.mistake.cursor;
       playFeedback("wrong");
     }
   }
@@ -139,7 +220,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
         modeName={collection.name}
         aside={<LineCount count={lines.length} position={position} />}
       >
-        <LinesDone count={lines.length} position={position} done={done} onPick={goTo} />
+        <LinesDone count={lines.length} position={position} done={done} seen={seen} onPick={goTo} />
       </SessionHeader>
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
@@ -153,7 +234,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
         className={cn(
           "flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10",
           right && "motion-safe:animate-answer-pop",
-          problem === "wrong" && "motion-safe:animate-answer-shake",
+          problem?.kind === "mistake" && "motion-safe:animate-answer-shake",
         )}
       >
         <div className="flex flex-1 basis-0 flex-col items-center justify-center px-5 py-6 sm:px-8 typing:flex-none typing:basis-auto typing:py-1">
@@ -180,6 +261,23 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
             <Label htmlFor="cau-vua-nghe" className={right ? "text-xs text-muted-foreground" : "sr-only"}>
               {right ? "Bạn đã gõ" : "Gõ lại câu vừa nghe"}
             </Label>
+            {!right && line.nameHints.length > 0 && (
+              <div role="group" aria-label="Gợi ý tên riêng" className="mb-3 flex flex-wrap justify-center gap-2">
+                {line.nameHints.map((name) => (
+                  <Button
+                    key={name}
+                    variant="outline"
+                    size="sm"
+                    lang="en"
+                    aria-label={`Chèn tên ${name}`}
+                    onMouseDown={keepFocus}
+                    onClick={() => insertName(name)}
+                  >
+                    {name}
+                  </Button>
+                ))}
+              </div>
+            )}
             <Textarea
               ref={input}
               id="cau-vua-nghe"
@@ -188,13 +286,10 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
               placeholder="Gõ lại câu bạn nghe được"
               value={text}
               // One line of speech: a pasted or composed line break is a space.
-              onChange={(event) => {
-                setTyped({ ...typed, [position]: event.target.value.replace(/\n/g, " ") });
-                setProblem(null);
-              }}
+              onChange={(event) => setText(event.target.value.replace(/\n/g, " "))}
               onKeyDown={onKeyDown}
               readOnly={right}
-              aria-invalid={problem === "wrong" || undefined}
+              aria-invalid={problem?.kind === "mistake" || undefined}
               aria-describedby="ket-qua"
               autoCapitalize="off"
               autoCorrect="off"
@@ -212,23 +307,38 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
           </div>
 
           <div id="ket-qua" aria-live="polite" className="flex min-h-6 max-w-xl flex-col items-center gap-2">
-            {problem && (
-              <p
-                className={cn(
-                  "flex items-center gap-2",
-                  problem === "wrong" ? "font-medium text-destructive" : "text-muted-foreground",
-                )}
-              >
-                {problem === "wrong" && <CircleX aria-hidden className="size-5 shrink-0" />}
-                {PROBLEMS[problem]}
+            {problem?.kind === "blank" && (
+              <p className="text-muted-foreground">Bạn chưa gõ gì. Hãy nghe rồi gõ lại câu.</p>
+            )}
+            {problem?.kind === "mistake" && (
+              <MistakeFeedback
+                mistake={problem.mistake}
+                typed={problem.typed}
+                english={line.english}
+                revealed={problem.revealed}
+              />
+            )}
+            {!right && wholeShown && (
+              <p className="text-balance">
+                <span className="text-sm text-muted-foreground">Cả câu: </span>
+                <span lang="en" className="font-medium">
+                  {line.english}
+                </span>
               </p>
             )}
             {right && (
               <>
-                <p className="flex items-center gap-1.5 text-sm font-medium text-primary">
-                  <CircleCheck aria-hidden className="size-4 shrink-0" />
-                  Đúng rồi!
-                </p>
+                {sawAnswer ? (
+                  <p className="flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
+                    <Eye aria-hidden className="size-4 shrink-0" />
+                    Đã xem đáp án
+                  </p>
+                ) : (
+                  <p className="flex items-center gap-1.5 text-sm font-medium text-primary">
+                    <CircleCheck aria-hidden className="size-4 shrink-0" />
+                    Đúng rồi!
+                  </p>
+                )}
                 <p lang="en" className="text-xl font-semibold tracking-tight text-balance sm:text-2xl">
                   {line.english}
                 </p>
@@ -236,6 +346,21 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
               </>
             )}
           </div>
+
+          {!right && (
+            <AnswerControls
+              canReveal={problem?.kind === "mistake" && !problem.revealed}
+              wholeShown={wholeShown}
+              revealNow={revealNow}
+              onReveal={reveal}
+              onRevealNow={(on) => {
+                setRevealNow(on);
+                if (on) reveal();
+              }}
+              onShowWhole={showWhole}
+              onSkip={skip}
+            />
+          )}
         </div>
       </section>
 
@@ -366,22 +491,25 @@ function ListenButton({
 }
 
 /**
- * A mark for each line: filled once typed right, and darker for the one
- * shown. Pressing a mark goes to its line.
+ * A mark for each line: filled once typed right, paler once finished with
+ * the answer seen, and darker for the one shown. Pressing a mark goes to its line.
  */
 function LinesDone({
   count,
   position,
   done,
+  seen,
   onPick,
 }: {
   count: number;
   position: number;
   done: ReadonlySet<number>;
+  seen: ReadonlySet<number>;
   onPick: (position: number) => void;
 }) {
+  const typedRight = [...done].filter((i) => !seen.has(i)).length;
   return (
-    <div role="group" aria-label={`Các câu, đã gõ đúng ${done.size}/${count} câu`} className="flex gap-1">
+    <div role="group" aria-label={`Các câu, tự gõ đúng ${typedRight}/${count} câu`} className="flex gap-1">
       {Array.from({ length: count }, (_, i) => (
         <Tooltip key={i}>
           <TooltipTrigger
@@ -390,7 +518,7 @@ function LinesDone({
               <Button
                 variant="ghost"
                 className="group h-4 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
-                aria-label={`Câu ${i + 1}${done.has(i) ? ", đã gõ đúng" : ""}`}
+                aria-label={`Câu ${i + 1}${done.has(i) ? (seen.has(i) ? ", đã xem đáp án" : ", tự gõ đúng") : ""}`}
                 aria-current={i === position ? "true" : undefined}
                 onMouseDown={keepFocus}
                 onClick={() => onPick(i)}
@@ -401,7 +529,9 @@ function LinesDone({
               className={cn(
                 "h-1.5 w-full rounded-full transition-colors duration-200",
                 done.has(i)
-                  ? "bg-primary group-hover:bg-primary/80"
+                  ? seen.has(i)
+                    ? "bg-primary/40 group-hover:bg-primary/30"
+                    : "bg-primary group-hover:bg-primary/80"
                   : i === position
                     ? "bg-foreground/40"
                     : "bg-foreground/10 group-hover:bg-foreground/25",
@@ -424,5 +554,50 @@ function LineCount({ count, position }: { count: number; position: number }) {
     <p aria-hidden className="text-base font-medium tabular-nums">
       {position + 1} / {count}
     </p>
+  );
+}
+
+/**
+ * Help with a line not yet finished: the right words at the mistake, the
+ * whole line, or skipping it, each counting it as a line whose answer was
+ * seen; and whether a mistake shows its right words at once.
+ */
+function AnswerControls({
+  canReveal,
+  wholeShown,
+  revealNow,
+  onReveal,
+  onRevealNow,
+  onShowWhole,
+  onSkip,
+}: {
+  canReveal: boolean;
+  wholeShown: boolean;
+  revealNow: boolean;
+  onReveal: () => void;
+  onRevealNow: (on: boolean) => void;
+  onShowWhole: () => void;
+  onSkip: () => void;
+}) {
+  return (
+    <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-2 text-sm">
+      {canReveal && (
+        <Button variant="ghost" size="sm" onMouseDown={keepFocus} onClick={onReveal}>
+          Hiện đáp án
+        </Button>
+      )}
+      {!wholeShown && (
+        <Button variant="ghost" size="sm" onMouseDown={keepFocus} onClick={onShowWhole}>
+          Hiện cả câu
+        </Button>
+      )}
+      <Button variant="ghost" size="sm" onMouseDown={keepFocus} onClick={onSkip}>
+        Bỏ qua câu
+      </Button>
+      <Label className="ml-2 gap-2 font-normal text-muted-foreground">
+        <Switch size="sm" checked={revealNow} onCheckedChange={onRevealNow} />
+        Hiện đáp án ngay
+      </Label>
+    </div>
   );
 }
