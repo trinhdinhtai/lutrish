@@ -1,6 +1,7 @@
 import { and, desc, eq } from "drizzle-orm";
 import * as schema from "@/db/schema";
 import type { CoreDeps, Db } from ".";
+import { AiNotConfiguredError, tryTwice } from "./ai-writing";
 import {
   insertDraftPassage,
   tidy,
@@ -41,14 +42,6 @@ export class PassageCountError extends Error {
       `A run generates 1 to ${MAX_PASSAGES_PER_RUN} Passages, not ${count}`,
     );
     this.name = "PassageCountError";
-  }
-}
-
-/** Thrown when Passages are to be generated but no AI is set up. */
-export class AiNotConfiguredError extends Error {
-  constructor() {
-    super("No AI is set up to write Passages");
-    this.name = "AiNotConfiguredError";
   }
 }
 
@@ -203,25 +196,6 @@ async function openingSentences(db: Db, batch: PassageBatch) {
     .orderBy(desc(schema.passage.createdAt))
     .limit(AVOIDED_OPENINGS);
   return rows.flatMap((row) => (row.english ? [row.english] : []));
-}
-
-/**
- * Runs `call` and keeps its result if `check` accepts it. A call that throws
- * or is turned down is run once more. Returns null when both fail.
- */
-async function tryTwice<T, R>(
-  call: () => Promise<T>,
-  check: (result: T) => R | null,
-): Promise<R | null> {
-  for (let attempt = 0; attempt < 2; attempt++) {
-    try {
-      const checked = check(await call());
-      if (checked !== null) return checked;
-    } catch {
-      // Tried again below, or counted as missing.
-    }
-  }
-  return null;
 }
 
 /**

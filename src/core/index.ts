@@ -120,8 +120,8 @@ export type {
   LessonResult,
 } from "./learn-session";
 export { LENGTHS, LEVELS, PassageNotDraftError } from "./passage";
+export { AiNotConfiguredError } from "./ai-writing";
 export {
-  AiNotConfiguredError,
   MAX_PASSAGES_PER_RUN,
   PassageCountError,
   SENTENCES_BY_LENGTH,
