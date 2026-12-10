@@ -3,8 +3,6 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from "react";
 import {
-  Check,
-  ChevronDown,
   ChevronLeft,
   ChevronRight,
   CircleCheck,
@@ -18,7 +16,6 @@ import { playFeedback } from "@/components/feedback-sound";
 import { KeyHint, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/components/ui/popover";
 import { Textarea } from "@/components/ui/textarea";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { OpenedDictationLesson } from "@/core";
@@ -140,7 +137,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
         exitLabel="Thoát bài chính tả"
         deckName={lesson.title}
         modeName={collection.name}
-        aside={<LinePicker count={lines.length} position={position} done={done} onPick={goTo} />}
+        aside={<LineCount count={lines.length} position={position} />}
       >
         <LinesDone count={lines.length} position={position} done={done} onPick={goTo} />
       </SessionHeader>
@@ -418,50 +415,14 @@ function LinesDone({
   );
 }
 
-/** Which line is shown, such as "3 / 21"; opens every line to go to, the ones typed right ticked. */
-function LinePicker({
-  count,
-  position,
-  done,
-  onPick,
-}: {
-  count: number;
-  position: number;
-  done: ReadonlySet<number>;
-  onPick: (position: number) => void;
-}) {
-  const [open, setOpen] = useState(false);
+/**
+ * Which line is shown, such as "3 / 21". The marks below go to the others;
+ * a screen reader hears it from the card's name.
+ */
+function LineCount({ count, position }: { count: number; position: number }) {
   return (
-    <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger
-        render={<Button variant="ghost" size="lg" className="-mr-2 text-base tabular-nums" />}
-        aria-label={`Câu ${position + 1} / ${count}, chọn câu khác`}
-      >
-        {position + 1} / {count}
-        <ChevronDown aria-hidden />
-      </PopoverTrigger>
-      <PopoverContent align="end">
-        <PopoverTitle>Chuyển tới câu</PopoverTitle>
-        <ol className="grid max-h-64 grid-cols-5 gap-1.5 overflow-y-auto p-1">
-          {Array.from({ length: count }, (_, i) => (
-            <li key={i}>
-              <Button
-                variant={i === position ? "default" : "outline"}
-                className="h-10 w-full gap-0.5 px-0 tabular-nums"
-                aria-label={`Câu ${i + 1}${done.has(i) ? ", đã gõ đúng" : ""}`}
-                aria-current={i === position ? "true" : undefined}
-                onClick={() => {
-                  setOpen(false);
-                  onPick(i);
-                }}
-              >
-                {i + 1}
-                {done.has(i) && <Check aria-hidden className="size-3.5" />}
-              </Button>
-            </li>
-          ))}
-        </ol>
-      </PopoverContent>
-    </Popover>
+    <p aria-hidden className="text-base font-medium tabular-nums">
+      {position + 1} / {count}
+    </p>
   );
 }
