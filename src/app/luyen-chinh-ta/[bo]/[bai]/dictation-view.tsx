@@ -20,6 +20,7 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/components/ui/popover";
 import { Textarea } from "@/components/ui/textarea";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { OpenedDictationLesson } from "@/core";
 import { isDictationRight } from "@/core/dictation-text";
 import { cn } from "@/lib/utils";
@@ -141,7 +142,7 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
         modeName={collection.name}
         aside={<LinePicker count={lines.length} position={position} done={done} onPick={goTo} />}
       >
-        <LinesDone count={lines.length} position={position} done={done} />
+        <LinesDone count={lines.length} position={position} done={done} onPick={goTo} />
       </SessionHeader>
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
@@ -367,26 +368,51 @@ function ListenButton({
   );
 }
 
-/** A mark for each line: filled once typed right, and darker for the one shown. */
-function LinesDone({ count, position, done }: { count: number; position: number; done: ReadonlySet<number> }) {
+/**
+ * A mark for each line: filled once typed right, and darker for the one
+ * shown. Pressing a mark goes to its line.
+ */
+function LinesDone({
+  count,
+  position,
+  done,
+  onPick,
+}: {
+  count: number;
+  position: number;
+  done: ReadonlySet<number>;
+  onPick: (position: number) => void;
+}) {
   return (
-    <div
-      role="progressbar"
-      aria-label="Số câu đã gõ đúng"
-      aria-valuemin={0}
-      aria-valuemax={count}
-      aria-valuenow={done.size}
-      aria-valuetext={`${done.size}/${count} câu`}
-      className="flex gap-1"
-    >
+    <div role="group" aria-label={`Các câu, đã gõ đúng ${done.size}/${count} câu`} className="flex gap-1">
       {Array.from({ length: count }, (_, i) => (
-        <span
-          key={i}
-          className={cn(
-            "h-1.5 flex-1 rounded-full transition-colors duration-200",
-            done.has(i) ? "bg-primary" : i === position ? "bg-foreground/40" : "bg-foreground/10",
-          )}
-        />
+        <Tooltip key={i}>
+          <TooltipTrigger
+            render={
+              // Taller than its mark, so a finger can press it.
+              <Button
+                variant="ghost"
+                className="group h-4 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
+                aria-label={`Câu ${i + 1}${done.has(i) ? ", đã gõ đúng" : ""}`}
+                aria-current={i === position ? "true" : undefined}
+                onMouseDown={keepFocus}
+                onClick={() => onPick(i)}
+              />
+            }
+          >
+            <span
+              className={cn(
+                "h-1.5 w-full rounded-full transition-colors duration-200",
+                done.has(i)
+                  ? "bg-primary group-hover:bg-primary/80"
+                  : i === position
+                    ? "bg-foreground/40"
+                    : "bg-foreground/10 group-hover:bg-foreground/25",
+              )}
+            />
+          </TooltipTrigger>
+          <TooltipContent>Câu {i + 1}</TooltipContent>
+        </Tooltip>
       ))}
     </div>
   );
