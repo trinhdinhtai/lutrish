@@ -3,9 +3,9 @@
  * puts nothing there.
  *
  * A slot keeps its last page through a client-side navigation to a route it
- * has no page for, so each page in the frame outside Từ vựng has a page here
- * that re-exports this one; without it the Từ vựng trail would stay on screen
- * after leaving Từ vựng. Add one beside any new page in (khung). On a full
+ * has no page for, so each page in the frame without a trail has a page here
+ * that re-exports this one; without it the trail of the page before would
+ * stay on screen. Add one beside any new page in (khung). On a full
  * load Next.js falls back to this file by itself.
  */
 export default function NoBar() {

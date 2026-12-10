@@ -121,7 +121,7 @@ function useLessonKeys(onKey: (event: KeyboardEvent) => void) {
 }
 
 /** The key a button answers to, on it; left out on a touch screen, which has none. */
-function KeyHint({ children }: { children: ReactNode }) {
+export function KeyHint({ children }: { children: ReactNode }) {
   return (
     <Kbd
       aria-hidden

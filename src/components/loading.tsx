@@ -218,6 +218,47 @@ export function LearnSessionSkeleton({ deckSheet = false }: { deckSheet?: boolea
   );
 }
 
+/**
+ * A Dictation Lesson as it opens: its title and marks for its lines, the
+ * play button over the line to write, then Câu trước, Kiểm tra and Câu sau.
+ */
+export function DictationSkeleton() {
+  return (
+    <Loading className="flex-1 gap-4">
+      <div className="flex flex-col gap-3">
+        <div className="flex items-center gap-2">
+          <Skeleton className="-ml-2 size-9 shrink-0 rounded-lg" />
+          {/* Line for line as SessionHeader's two lines (24px and 20px). */}
+          <div className="flex flex-col">
+            <span className="flex h-6 items-center">
+              <Skeleton className="h-4.5 w-40" />
+            </span>
+            <span className="flex h-5 items-center">
+              <Skeleton className="h-3.5 w-20" />
+            </span>
+          </div>
+          <Skeleton className="ml-auto h-6 w-16 rounded-lg" />
+        </div>
+        <Skeleton className="h-1.5 rounded-full" />
+      </div>
+      <div className="flex flex-1 flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10">
+        <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-3 py-6">
+          <Skeleton className="size-24 rounded-full" />
+          <Skeleton className="h-4 w-24" />
+        </div>
+        <div className="flex flex-1 basis-0 items-center justify-center border-t px-5 py-6 sm:px-8">
+          <Skeleton className="h-8 w-full max-w-xl" />
+        </div>
+      </div>
+      <div className="-mx-4 -mb-6 flex gap-2 px-4 pt-2 pb-4 sm:-mx-6 sm:px-6">
+        <Skeleton className="size-12 rounded-lg" />
+        <Skeleton className="h-12 flex-1 rounded-lg" />
+        <Skeleton className="size-12 rounded-lg" />
+      </div>
+    </Loading>
+  );
+}
+
 /** Widths for the skeleton's Deck names, varied like real Topics. */
 const DECK_NAME_WIDTHS = ["w-32", "w-28", "w-24", "w-16", "w-30", "w-26", "w-14", "w-18", "w-28", "w-24", "w-30", "w-26"];
 

@@ -1,10 +1,10 @@
-import { VOCABULARY, VocabularyBar, VocabularyBreadcrumb } from "./vocabulary-breadcrumb";
+import { VOCABULARY, PageBar, PageTrail } from "../page-trail";
 
 /** Từ vựng itself, the top of every trail below it. */
 export default function VocabularyRootBar() {
   return (
-    <VocabularyBar>
-      <VocabularyBreadcrumb trail={[VOCABULARY]} />
-    </VocabularyBar>
+    <PageBar>
+      <PageTrail trail={[VOCABULARY]} />
+    </PageBar>
   );
 }

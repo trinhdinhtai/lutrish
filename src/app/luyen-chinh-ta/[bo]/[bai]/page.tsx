@@ -1,0 +1,41 @@
+import type { Metadata, Viewport } from "next";
+import { notFound, redirect } from "next/navigation";
+import { Suspense } from "react";
+import { isUuid } from "@/app/quan-ly/bai-doc/labels";
+import { FreshOnVisit } from "@/components/fresh-on-visit";
+import { DictationSkeleton } from "@/components/loading";
+import { core } from "@/server/core";
+import { requireLearner } from "@/server/session";
+import { DictationView } from "./dictation-view";
+
+type Props = PageProps<"/luyen-chinh-ta/[bo]/[bai]">;
+
+export const metadata: Metadata = { title: "Luyện chính tả · Flumii" };
+
+// Android lays the page out above its keyboard, so Kiểm tra stays in sight.
+export const viewport: Viewport = { interactiveWidget: "resizes-content" };
+
+/** A Dictation Lesson being done, full screen like the other study sessions. */
+export default function DictationLessonPage({ params }: Props) {
+  return (
+    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-4 px-4 pt-4 pb-6 sm:px-6 lg:max-w-3xl">
+      <Suspense fallback={<DictationSkeleton />}>
+        <Lesson params={params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function Lesson({ params }: { params: Props["params"] }) {
+  const { learner } = await requireLearner();
+  const { bo, bai } = await params;
+  if (!isUuid(bai)) notFound();
+  const lesson = await core.openDictationLesson(learner.id, bai);
+  if (!lesson) notFound();
+  if (lesson.collection.slug !== bo) redirect(`/luyen-chinh-ta/${lesson.collection.slug}/${lesson.id}`);
+  return (
+    <FreshOnVisit>
+      <DictationView lesson={lesson} />
+    </FreshOnVisit>
+  );
+}

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
 import {
   ChartColumn,
+  Headphones,
   House,
   Languages,
   Library,
@@ -29,7 +30,7 @@ type NavItem = {
   matches: (pathname: string) => boolean;
   /** Not finished yet: shown dimmed, not a link. */
   soon?: boolean;
-  /** Only in the sidebar; phones reach it from the account menu. */
+  /** Only in the sidebar: phones reach Bạn bè from the account menu, and have no room for Luyện dịch yet. */
   sidebarOnly?: boolean;
 };
 
@@ -43,12 +44,20 @@ const ITEMS: NavItem[] = [
     matches: (p) => p.startsWith("/tu-vung"),
   },
   {
+    href: "/luyen-chinh-ta",
+    label: "Luyện chính tả",
+    short: "Chính tả",
+    icon: Headphones,
+    matches: (p) => p.startsWith("/luyen-chinh-ta"),
+  },
+  {
     href: "/hoc/luyen-dich/theo-bai",
     label: "Luyện dịch",
     short: "Dịch",
     icon: Languages,
     matches: (p) => p.startsWith("/hoc/luyen-dich"),
     soon: true,
+    sidebarOnly: true,
   },
   {
     href: "/hoc/tien-do",

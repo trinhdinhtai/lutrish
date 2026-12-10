@@ -4,6 +4,7 @@ import * as schema from "@/db/schema";
 import { courses } from "./course";
 import { curatedDecks } from "./curated-deck";
 import { dailyReviews } from "./daily-review";
+import { dictations } from "./dictation";
 import { friendships } from "./friendship";
 import { learnSessions } from "./learn-session";
 import { notifications } from "./notification";
@@ -45,6 +46,7 @@ export function createCore(deps: CoreDeps) {
     ...courses({ db, clock }),
     ...curatedDecks({ db, clock }),
     ...dailyReviews({ db, clock }),
+    ...dictations({ db }),
     ...friendships({ db, clock }),
     ...learnSessions({ db, clock }),
     ...notifications({ db, clock }),
@@ -259,6 +261,12 @@ export {
   DuplicateDictationCollectionError,
 } from "./dictation-collection";
 export type { DictationCollection } from "./dictation-collection";
+export type {
+  DictationCollectionToStudy,
+  DictationLessonToStudy,
+  DictationLineToStudy,
+  OpenedDictationLesson,
+} from "./dictation";
 export { TtsNotConfiguredError } from "./dictation-audio";
 export type { DictationAudioFailure, DictationAudioRun } from "./dictation-audio";
 export {

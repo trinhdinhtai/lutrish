@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
-import { Bookmark, GraduationCap, House, Library, type LucideIcon } from "lucide-react";
+import { Bookmark, GraduationCap, Headphones, House, Library, type LucideIcon } from "lucide-react";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -16,8 +16,9 @@ import { MY_LISTS_PATH } from "@/app/tu-vung-labels";
 
 type Crumb = { label: string; href: string; icon?: LucideIcon };
 
-/** The first steps of every trail: Trang chủ, Từ vựng, then a Course. */
+/** The first step of every trail. */
 const HOME: Crumb = { label: "Trang chủ", href: "/", icon: House };
+export const DICTATION: Crumb = { label: "Luyện chính tả", href: "/luyen-chinh-ta", icon: Headphones };
 export const VOCABULARY: Crumb = { label: "Từ vựng", href: "/tu-vung", icon: Library };
 /** The Learner's own Word Lists, under Từ vựng. */
 export const MY_LISTS: Crumb = { label: "Sổ tay từ vựng", href: MY_LISTS_PATH, icon: Bookmark };
@@ -26,11 +27,11 @@ export function courseCrumb(course: { slug: string; title: string }): Crumb {
 }
 
 /**
- * What a page under Từ vựng puts in the frame's bar beside the sidebar
+ * What a page with a trail puts in the frame's bar beside the sidebar
  * button. `data-thanh` tells the frame there is a bar to show on phones,
  * which have no button.
  */
-export function VocabularyBar({ children }: { children: ReactNode }) {
+export function PageBar({ children }: { children: ReactNode }) {
   return (
     <div data-thanh className="flex min-w-0 items-center gap-3">
       {/* Sets the path off from the button, which phones do not have. */}
@@ -40,8 +41,8 @@ export function VocabularyBar({ children }: { children: ReactNode }) {
   );
 }
 
-/** Where a page sits under Từ vựng: Trang chủ and the other steps above as links, then the page itself. */
-export function VocabularyBreadcrumb({ trail }: { trail: Crumb[] }) {
+/** Where a page sits: Trang chủ and the other steps above as links, then the page itself. */
+export function PageTrail({ trail }: { trail: Crumb[] }) {
   return (
     <Breadcrumb aria-label="Đường dẫn" className="min-w-0">
       <BreadcrumbList className="flex-nowrap">

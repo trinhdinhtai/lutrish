@@ -1,10 +1,10 @@
-import { MY_LISTS, VOCABULARY, VocabularyBar, VocabularyBreadcrumb } from "../vocabulary-breadcrumb";
+import { MY_LISTS, VOCABULARY, PageBar, PageTrail } from "../../page-trail";
 
 /** Từ vựng › Sổ tay từ vựng. */
 export default function MyListsBar() {
   return (
-    <VocabularyBar>
-      <VocabularyBreadcrumb trail={[VOCABULARY, MY_LISTS]} />
-    </VocabularyBar>
+    <PageBar>
+      <PageTrail trail={[VOCABULARY, MY_LISTS]} />
+    </PageBar>
   );
 }

@@ -4,20 +4,20 @@ import {
   BreadcrumbSkeleton,
   courseCrumb,
   VOCABULARY,
-  VocabularyBar,
-  VocabularyBreadcrumb,
-} from "../vocabulary-breadcrumb";
+  PageBar,
+  PageTrail,
+} from "../../page-trail";
 
 type Props = PageProps<"/tu-vung/[khoa-hoc]">;
 
 /** Từ vựng › the Course. */
 export default function CourseBar({ params }: Props) {
   return (
-    <VocabularyBar>
+    <PageBar>
       <Suspense fallback={<BreadcrumbSkeleton />}>
         <CourseTrail params={params} />
       </Suspense>
-    </VocabularyBar>
+    </PageBar>
   );
 }
 
@@ -25,5 +25,5 @@ async function CourseTrail({ params }: { params: Props["params"] }) {
   const course = await core.getCourse((await params)["khoa-hoc"]);
   // The page itself answers an unknown Course with its not-found page.
   if (!course) return null;
-  return <VocabularyBreadcrumb trail={[VOCABULARY, courseCrumb(course)]} />;
+  return <PageTrail trail={[VOCABULARY, courseCrumb(course)]} />;
 }
