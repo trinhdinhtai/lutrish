@@ -3,8 +3,6 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from "react";
 import {
-  Check,
-  ChevronDown,
   ChevronLeft,
   ChevronRight,
   CircleCheck,
@@ -18,8 +16,8 @@ import { playFeedback } from "@/components/feedback-sound";
 import { KeyHint, SessionHeader } from "@/components/lesson";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from "@/components/ui/popover";
 import { Textarea } from "@/components/ui/textarea";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import type { OpenedDictationLesson } from "@/core";
 import { isDictationRight } from "@/core/dictation-text";
 import { cn } from "@/lib/utils";
@@ -139,9 +137,9 @@ export function DictationView({ lesson }: { lesson: OpenedDictationLesson }) {
         exitLabel="Thoát bài chính tả"
         deckName={lesson.title}
         modeName={collection.name}
-        aside={<LinePicker count={lines.length} position={position} done={done} onPick={goTo} />}
+        aside={<LineCount count={lines.length} position={position} />}
       >
-        <LinesDone count={lines.length} position={position} done={done} />
+        <LinesDone count={lines.length} position={position} done={done} onPick={goTo} />
       </SessionHeader>
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
@@ -367,33 +365,11 @@ function ListenButton({
   );
 }
 
-/** A mark for each line: filled once typed right, and darker for the one shown. */
-function LinesDone({ count, position, done }: { count: number; position: number; done: ReadonlySet<number> }) {
-  return (
-    <div
-      role="progressbar"
-      aria-label="Số câu đã gõ đúng"
-      aria-valuemin={0}
-      aria-valuemax={count}
-      aria-valuenow={done.size}
-      aria-valuetext={`${done.size}/${count} câu`}
-      className="flex gap-1"
-    >
-      {Array.from({ length: count }, (_, i) => (
-        <span
-          key={i}
-          className={cn(
-            "h-1.5 flex-1 rounded-full transition-colors duration-200",
-            done.has(i) ? "bg-primary" : i === position ? "bg-foreground/40" : "bg-foreground/10",
-          )}
-        />
-      ))}
-    </div>
-  );
-}
-
-/** Which line is shown, such as "3 / 21"; opens every line to go to, the ones typed right ticked. */
-function LinePicker({
+/**
+ * A mark for each line: filled once typed right, and darker for the one
+ * shown. Pressing a mark goes to its line.
+ */
+function LinesDone({
   count,
   position,
   done,
@@ -404,38 +380,49 @@ function LinePicker({
   done: ReadonlySet<number>;
   onPick: (position: number) => void;
 }) {
-  const [open, setOpen] = useState(false);
   return (
-    <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger
-        render={<Button variant="ghost" size="lg" className="-mr-2 text-base tabular-nums" />}
-        aria-label={`Câu ${position + 1} / ${count}, chọn câu khác`}
-      >
-        {position + 1} / {count}
-        <ChevronDown aria-hidden />
-      </PopoverTrigger>
-      <PopoverContent align="end">
-        <PopoverTitle>Chuyển tới câu</PopoverTitle>
-        <ol className="grid max-h-64 grid-cols-5 gap-1.5 overflow-y-auto p-1">
-          {Array.from({ length: count }, (_, i) => (
-            <li key={i}>
+    <div role="group" aria-label={`Các câu, đã gõ đúng ${done.size}/${count} câu`} className="flex gap-1">
+      {Array.from({ length: count }, (_, i) => (
+        <Tooltip key={i}>
+          <TooltipTrigger
+            render={
+              // Taller than its mark, so a finger can press it.
               <Button
-                variant={i === position ? "default" : "outline"}
-                className="h-10 w-full gap-0.5 px-0 tabular-nums"
+                variant="ghost"
+                className="group h-4 min-w-0 flex-1 rounded-full p-0 hover:bg-transparent dark:hover:bg-transparent"
                 aria-label={`Câu ${i + 1}${done.has(i) ? ", đã gõ đúng" : ""}`}
                 aria-current={i === position ? "true" : undefined}
-                onClick={() => {
-                  setOpen(false);
-                  onPick(i);
-                }}
-              >
-                {i + 1}
-                {done.has(i) && <Check aria-hidden className="size-3.5" />}
-              </Button>
-            </li>
-          ))}
-        </ol>
-      </PopoverContent>
-    </Popover>
+                onMouseDown={keepFocus}
+                onClick={() => onPick(i)}
+              />
+            }
+          >
+            <span
+              className={cn(
+                "h-1.5 w-full rounded-full transition-colors duration-200",
+                done.has(i)
+                  ? "bg-primary group-hover:bg-primary/80"
+                  : i === position
+                    ? "bg-foreground/40"
+                    : "bg-foreground/10 group-hover:bg-foreground/25",
+              )}
+            />
+          </TooltipTrigger>
+          <TooltipContent>Câu {i + 1}</TooltipContent>
+        </Tooltip>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * Which line is shown, such as "3 / 21". The marks below go to the others;
+ * a screen reader hears it from the card's name.
+ */
+function LineCount({ count, position }: { count: number; position: number }) {
+  return (
+    <p aria-hidden className="text-base font-medium tabular-nums">
+      {position + 1} / {count}
+    </p>
   );
 }
