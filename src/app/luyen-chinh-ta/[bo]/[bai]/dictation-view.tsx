@@ -2,6 +2,7 @@
 
 import {
   useEffect,
+  useEffectEvent,
   useLayoutEffect,
   useRef,
   useState,
@@ -21,7 +22,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { playFeedback } from "@/components/feedback-sound";
-import { KeyHint, SessionHeader } from "@/components/lesson";
+import { isComposing, KeyHint, SessionHeader, type ShortcutGroup } from "@/components/lesson";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
@@ -33,10 +34,26 @@ import { gradeDictation, type DictationMistake } from "@/core/dictation-text";
 import { cn } from "@/lib/utils";
 import { MistakeFeedback } from "./mistake-feedback";
 import { setDictationSetting, useDictationSetting } from "./dictation-settings";
+import { ListeningSettings } from "./listening-settings";
+import { useDictationKeys } from "./use-dictation-keys";
+import { useLinePlayer } from "./use-line-player";
 import { WholeLesson } from "./whole-lesson";
 
 /** Từng câu, to do the lines one at a time, or Cả bài, to hear them all. */
 type Tab = "tung-cau" | "ca-bai";
+
+/** The keys, as in lessons on Words where they have the same; `?` is left to be typed. */
+const SHORTCUTS: ShortcutGroup[] = [
+  {
+    keys: [
+      { key: "Enter", does: "Kiểm tra, rồi sang câu tiếp" },
+      { key: "Ctrl", does: "Nghe lại (nhấn rồi thả)" },
+      { key: "Ctrl + [", does: "Câu trước" },
+      { key: "Ctrl + ]", does: "Câu sau" },
+      { key: "Esc", does: "Thoát bài" },
+    ],
+  },
+];
 
 /** Why the Learner's line did not pass, until they change it. */
 type Problem =
@@ -68,6 +85,7 @@ export function DictationView({
   lesson,
   lines,
   modeName,
+  exitNote,
   outcomes,
   notice,
   finishLabel,
@@ -78,6 +96,8 @@ export function DictationView({
   /** The lines of the lesson to do. */
   lines: DictationLineToStudy[];
   modeName: string;
+  /** What becomes of what the Learner did if they leave. */
+  exitNote: string;
   /** How each of the lines went; null for one not done. */
   outcomes: (DictationOutcome | null)[];
   /** Something to tell the Learner, above the line. */
@@ -104,11 +124,8 @@ export function DictationView({
   /** Whether the whole line shows, for the Learner to type from. */
   const [wholeShown, setWholeShown] = useState(false);
   const revealNow = useDictationSetting("reveal-now");
-  /** Whether the Learner has pressed play: from then on a new line plays by itself. */
-  const [started, setStarted] = useState(false);
-  /** Whether the line's audio would not load. */
-  const [failed, setFailed] = useState(false);
-  const player = useRef<HTMLAudioElement>(null);
+  const { player, started, failed, listen, playNewLine, leaveLine, chooseAutoRepeats, onEnded, onError } =
+    useLinePlayer();
   const input = useRef<HTMLTextAreaElement>(null);
   /** Where the cursor goes in the box once it shows what it should. */
   const caret = useRef<number | null>(null);
@@ -120,28 +137,14 @@ export function DictationView({
   const sawAnswer = outcomes[position] === "answer-seen";
   const firstLeft = outcomes.indexOf(null);
 
-  /** Plays the line from its start, loading it again if that failed before. */
-  function play() {
-    const audio = player.current;
-    if (!audio) return;
-    if (audio.error) audio.load();
-    audio.currentTime = 0;
-    audio.play().catch((error: unknown) => {
-      // Any other reason, such as another line taking over, is no fault of the file.
-      if (error instanceof DOMException && error.name === "NotSupportedError") setFailed(true);
-    });
-  }
-
   function pressPlay() {
-    setStarted(true);
-    setFailed(false);
-    play();
+    listen();
     input.current?.focus();
   }
 
   /** Shows a tab, with the other one's audio stopped: only one ever plays. */
   function showTab(to: Tab) {
-    player.current?.pause();
+    leaveLine();
     setTab(to);
   }
 
@@ -149,11 +152,19 @@ export function DictationView({
     if (to === position || !(to in lines)) return;
     // Done before, or on another device since, it shows in full.
     if (outcomes[to] && !typed[to]) setDone((before) => new Set(before).add(to));
+    leaveLine();
     setPosition(to);
     setProblem(null);
     setWholeShown(false);
-    setFailed(false);
   }
+
+  useDictationKeys({
+    enabled: tab === "tung-cau",
+    onEnter: checkOrGoOn,
+    onListen: pressPlay,
+    onPrevious: () => goTo(position - 1),
+    onNext: () => goTo(position + 1),
+  });
 
   // The cursor, once the box holds the text it was placed in.
   useLayoutEffect(() => {
@@ -213,13 +224,16 @@ export function DictationView({
   }
 
   // A new line, once the player has its audio.
+  const showNewLine = useEffectEvent(() => {
+    playNewLine();
+    input.current?.focus();
+  });
   const shown = useRef(position);
   useEffect(() => {
     if (shown.current === position) return;
     shown.current = position;
-    if (started) play();
-    input.current?.focus();
-  }, [position, started]);
+    showNewLine();
+  }, [position]);
 
   // Back on Từng câu, the box takes the keys again, Enter included.
   const shownTab = useRef(tab);
@@ -228,13 +242,6 @@ export function DictationView({
     shownTab.current = tab;
     if (tab === "tung-cau") input.current?.focus();
   }, [tab]);
-
-  // Next keeps a page left behind in the document, hidden, where its audio
-  // would go on playing.
-  useEffect(() => {
-    const audio = player.current;
-    return () => audio?.pause();
-  }, []);
 
   function check() {
     // Back from the Kiểm tra button, to fix the line or go on with Enter.
@@ -254,15 +261,18 @@ export function DictationView({
     }
   }
 
-  function onKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
-    if (event.key !== "Enter") return;
-    // This Enter ends a letter a Vietnamese keyboard is still composing.
-    // Safari says so only by the old key code 229.
-    if (event.nativeEvent.isComposing || event.keyCode === 229) return;
-    event.preventDefault();
-    if (event.repeat) return;
+  /** What Enter does. */
+  function checkOrGoOn() {
     if (right) goOn();
     else check();
+  }
+
+  function onKeyDown(event: KeyboardEvent<HTMLTextAreaElement>) {
+    if (event.key !== "Enter") return;
+    if (isComposing(event.nativeEvent)) return;
+    event.preventDefault();
+    if (event.repeat) return;
+    checkOrGoOn();
   }
 
   return (
@@ -273,6 +283,9 @@ export function DictationView({
         exitLabel="Thoát bài chính tả"
         deckName={lesson.title}
         modeName={modeName}
+        lessonUnderWay
+        exitNote={exitNote}
+        shortcuts={SHORTCUTS}
         aside={<LineCount count={lines.length} position={position} />}
       >
         <LinesDone
@@ -287,7 +300,7 @@ export function DictationView({
       {notice}
 
       {/* One player for every line: a phone lets it play by itself once a tap has played it. */}
-      <audio ref={player} src={line.audio} preload="auto" onError={() => setFailed(true)} />
+      <audio ref={player} src={line.audio} preload="auto" onEnded={onEnded} onError={onError} />
       {next && <audio key={next.audio} src={next.audio} preload="auto" />}
 
       <Tabs value={tab} onValueChange={(to: Tab) => showTab(to)} className="flex-1 gap-4">
@@ -311,7 +324,7 @@ export function DictationView({
               problem?.kind === "mistake" && "motion-safe:animate-answer-shake",
             )}
           >
-            <div className="flex flex-1 basis-0 flex-col items-center justify-center px-5 py-6 sm:px-8 typing:flex-none typing:basis-auto typing:py-1">
+            <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-3 px-5 py-6 sm:px-8 typing:flex-none typing:basis-auto typing:py-1">
               {failed ? (
                 <div role="alert" className="flex flex-col items-center gap-4 text-center typing:py-4">
                   <TriangleAlert aria-hidden className="size-8 text-destructive" />
@@ -327,6 +340,7 @@ export function DictationView({
               ) : (
                 <ListenButton player={player} started={started} onListen={pressPlay} />
               )}
+              <ListeningSettings onAutoRepeats={chooseAutoRepeats} />
             </div>
 
             <div className="flex flex-1 basis-0 flex-col items-center justify-center gap-4 border-t px-5 py-6 text-center sm:px-8 typing:justify-start typing:py-4">
@@ -450,6 +464,7 @@ export function DictationView({
               variant="outline"
               className="size-12 bg-card hover:bg-muted dark:bg-card"
               aria-label="Câu trước"
+              aria-keyshortcuts="Control+["
               disabled={position === 0}
               onMouseDown={keepFocus}
               onClick={() => goTo(position - 1)}
@@ -477,6 +492,7 @@ export function DictationView({
               variant="outline"
               className="size-12 bg-card hover:bg-muted dark:bg-card"
               aria-label="Câu sau"
+              aria-keyshortcuts="Control+]"
               disabled={!next}
               onMouseDown={keepFocus}
               onClick={() => goTo(position + 1)}
@@ -559,7 +575,10 @@ function ListenButton({
         </svg>
         <Icon aria-hidden className="size-9 typing:size-5" />
       </span>
-      {started ? "Nghe lại" : "Nghe câu này"}
+      <span className="flex items-center gap-1">
+        {started ? "Nghe lại" : "Nghe câu này"}
+        <KeyHint>Ctrl</KeyHint>
+      </span>
     </Button>
   );
 }

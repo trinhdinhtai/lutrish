@@ -102,17 +102,31 @@ export const card =
   "flex flex-col items-center justify-center gap-6 rounded-2xl bg-card px-5 py-8 text-center ring-1 ring-foreground/10 sm:px-8 sm:py-10";
 
 /**
+ * Whether a key belongs to a letter a Vietnamese keyboard is still composing.
+ * Safari says so of the last one only by the old key code 229.
+ */
+export function isComposing(event: { isComposing: boolean; keyCode: number }): boolean {
+  return event.isComposing || event.keyCode === 229;
+}
+
+/** Whether a key was pressed in something that matches `selector`. */
+export function inside(event: KeyboardEvent, selector: string): boolean {
+  return event.target instanceof Element && event.target.closest(selector) !== null;
+}
+
+/**
  * Calls `onKey` for a key pressed in the lesson: not one typed into a box,
- * nor one meant for an open dialog, and never a held key or a shortcut of
- * the browser's.
+ * where only Esc types nothing, nor one meant for an open dialog, and never a
+ * held key, a shortcut of the browser's or a key a Vietnamese keyboard is
+ * composing a letter with.
  */
 function useLessonKeys(onKey: (event: KeyboardEvent) => void) {
   const handle = useEffectEvent(onKey);
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
-      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey) return;
-      const target = event.target instanceof Element ? event.target : null;
-      if (target?.closest("input, textarea, [role=dialog], [role=alertdialog]")) return;
+      if (event.repeat || event.metaKey || event.ctrlKey || event.altKey || isComposing(event)) return;
+      if (inside(event, "[role=dialog], [role=alertdialog]")) return;
+      if (event.key !== "Escape" && inside(event, "input, textarea")) return;
       handle(event);
     }
     window.addEventListener("keydown", onKeyDown);
@@ -132,8 +146,11 @@ export function KeyHint({ children }: { children: ReactNode }) {
   );
 }
 
-/** The lesson's keys, by round, as Phím tắt lists them. */
-const SHORTCUTS: { title: string; keys: { key: string; does: string }[] }[] = [
+/** The keys of a part of a lesson, as Phím tắt lists them. */
+export type ShortcutGroup = { title?: string; keys: { key: string; does: string }[] };
+
+/** The keys of a lesson on Words, by round. */
+const WORD_LESSON_SHORTCUTS: ShortcutGroup[] = [
   { title: "Trắc nghiệm, Trắc nghiệm ngược", keys: [{ key: "A – D", does: "Chọn đáp án" }] },
   {
     title: "Lật thẻ",
@@ -152,8 +169,22 @@ const SHORTCUTS: { title: string; keys: { key: string; does: string }[] }[] = [
   },
 ];
 
-/** Phím tắt: the lesson's keys, opened from the header or with `?`. */
-function ShortcutsDialog({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
+/** Whether `?` opens Phím tắt: where it is something to type, the keys leave it out. */
+function openedByKey(shortcuts: ShortcutGroup[]): boolean {
+  return shortcuts.some(({ keys }) => keys.some(({ key }) => key === "?"));
+}
+
+/** Phím tắt: the lesson's keys, opened from the header, or with `?` if that is one of them. */
+function ShortcutsDialog({
+  shortcuts,
+  open,
+  onOpenChange,
+}: {
+  shortcuts: ShortcutGroup[];
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
+  const byKey = openedByKey(shortcuts);
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <Tooltip>
@@ -161,7 +192,7 @@ function ShortcutsDialog({ open, onOpenChange }: { open: boolean; onOpenChange: 
           render={
             <DialogTrigger
               aria-label="Phím tắt"
-              aria-keyshortcuts="?"
+              aria-keyshortcuts={byKey ? "?" : undefined}
               className={buttonVariants({
                 variant: "ghost",
                 size: "icon-lg",
@@ -172,16 +203,16 @@ function ShortcutsDialog({ open, onOpenChange }: { open: boolean; onOpenChange: 
         >
           <Keyboard />
         </TooltipTrigger>
-        <TooltipContent side="bottom">Phím tắt (?)</TooltipContent>
+        <TooltipContent side="bottom">{byKey ? "Phím tắt (?)" : "Phím tắt"}</TooltipContent>
       </Tooltip>
       <DialogContent className="sm:max-w-sm">
         <DialogHeader>
           <DialogTitle>Phím tắt</DialogTitle>
         </DialogHeader>
         <div className="flex flex-col gap-4">
-          {SHORTCUTS.map(({ title, keys }) => (
-            <section key={title} className="flex flex-col gap-2">
-              <h2 className="text-sm font-medium text-muted-foreground">{title}</h2>
+          {shortcuts.map(({ title, keys }, i) => (
+            <section key={i} className="flex flex-col gap-2">
+              {title && <h2 className="text-sm font-medium text-muted-foreground">{title}</h2>}
               <dl className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-2">
                 {keys.map(({ key, does }) => (
                   <div key={key} className="contents">
@@ -205,6 +236,8 @@ export function SessionHeader({
   backHref,
   exitLabel = "Thoát học từ mới",
   lessonUnderWay = false,
+  exitNote = "Tiến độ bài này sẽ không được lưu.",
+  shortcuts = WORD_LESSON_SHORTCUTS,
   modeName,
   deckName,
   aside,
@@ -214,10 +247,14 @@ export function SessionHeader({
   /** What the way out says to screen readers. */
   exitLabel?: string;
   /**
-   * Whether a lesson is under way: leaving then asks first, as its progress
-   * is lost, and its keys have Phím tắt.
+   * Whether a lesson is under way: leaving then asks first, and its keys have
+   * Phím tắt.
    */
   lessonUnderWay?: boolean;
+  /** What becomes of the Learner's progress if they leave, for them to decide. */
+  exitNote?: string;
+  /** The lesson's keys. */
+  shortcuts?: ShortcutGroup[];
   modeName: string;
   deckName: string;
   /** Something at the row's end, before Phím tắt, such as the Deck switcher. */
@@ -228,11 +265,11 @@ export function SessionHeader({
   const [exitOpen, setExitOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
 
-  // Esc asks to leave; ? opens Phím tắt.
+  // Esc asks to leave; ? opens Phím tắt, unless it is something to type.
   useLessonKeys((event) => {
     if (!lessonUnderWay) return;
     if (event.key === "Escape") setExitOpen(true);
-    else if (event.key === "?") setShortcutsOpen(true);
+    else if (event.key === "?" && openedByKey(shortcuts)) setShortcutsOpen(true);
   });
 
   return (
@@ -246,7 +283,7 @@ export function SessionHeader({
             <AlertDialogContent>
               <AlertDialogHeader>
                 <AlertDialogTitle>Thoát bài học?</AlertDialogTitle>
-                <AlertDialogDescription>Tiến độ bài này sẽ không được lưu.</AlertDialogDescription>
+                <AlertDialogDescription>{exitNote}</AlertDialogDescription>
               </AlertDialogHeader>
               <AlertDialogFooter>
                 <AlertDialogCancel variant="default">Học tiếp</AlertDialogCancel>
@@ -266,7 +303,9 @@ export function SessionHeader({
           <span className="truncate text-sm text-muted-foreground">{modeName}</span>
         </div>
         {aside}
-        {lessonUnderWay && <ShortcutsDialog open={shortcutsOpen} onOpenChange={setShortcutsOpen} />}
+        {lessonUnderWay && (
+          <ShortcutsDialog shortcuts={shortcuts} open={shortcutsOpen} onOpenChange={setShortcutsOpen} />
+        )}
       </div>
       {children}
     </header>
