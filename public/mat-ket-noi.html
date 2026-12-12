@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#0d7480" />
+    <meta name="theme-color" content="#906309" />
     <title>Mất kết nối · Flumii</title>
     <script>
       // The theme picked in Cài đặt (Sáng, Tối, Theo thiết bị), as the app keeps it.
@@ -16,60 +16,84 @@
       } catch (e) {}
     </script>
     <style>
-      /* The app's palette, light and dark: see src/app/globals.css. */
+      /* The app's palette and type scale, light and dark: see DESIGN.md and
+         src/app/globals.css. Be Vietnam Pro cannot be fetched offline, so it
+         is used only where the device has it. */
       :root {
         color-scheme: light;
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         color: #1f3038;
         background: #f7f9fa;
         --muted-foreground: #55666e;
-        --primary: #0d7480;
-        --primary-foreground: #fff;
+        --primary: #906309;
+        --primary-foreground: #ffffff;
       }
       :root.dark {
         color-scheme: dark;
         color: #e3eaed;
         background: #0f1a1f;
         --muted-foreground: #9cadb4;
-        --primary: #3fb6c2;
-        --primary-foreground: #0b1a1f;
+        --primary: #f2b12e;
+        --primary-foreground: #2b1a03;
       }
       body {
         margin: 0;
         min-height: 100dvh;
         display: grid;
         place-items: center;
-        padding: max(1.5rem, env(safe-area-inset-top)) 1.5rem max(1.5rem, env(safe-area-inset-bottom));
+        padding: max(1.5rem, env(safe-area-inset-top)) 1rem max(1.5rem, env(safe-area-inset-bottom));
         box-sizing: border-box;
       }
       main {
-        max-width: 22rem;
+        max-width: 24rem;
         text-align: center;
       }
       svg {
-        width: 4.5rem;
-        height: 4.5rem;
+        width: 4rem;
+        height: 4rem;
       }
+      /* Headline. */
       h1 {
-        margin: 1.25rem 0 0.5rem;
-        font-size: 1.25rem;
+        margin: 1.5rem 0 0.5rem;
+        font-size: 1.5rem;
         font-weight: 600;
+        line-height: 1.33;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
       }
+      /* Body. */
       p {
         margin: 0;
-        line-height: 1.6;
+        font-size: 0.875rem;
+        line-height: 1.43;
         color: var(--muted-foreground);
+        text-wrap: pretty;
       }
+      /* The primary button: 32px tall, 10px radius, an amber ring on focus. */
       button {
         margin-top: 1.5rem;
-        padding: 0.625rem 1.25rem;
-        border: 0;
+        height: 2rem;
+        padding: 0 0.625rem;
+        border: 1px solid transparent;
         border-radius: 0.625rem;
         font: inherit;
+        font-size: 0.875rem;
         font-weight: 500;
         color: var(--primary-foreground);
         background: var(--primary);
         cursor: pointer;
+        outline: none;
+        transition: background-color 150ms, box-shadow 150ms;
+      }
+      button:hover {
+        background: color-mix(in srgb, var(--primary) 80%, transparent);
+      }
+      button:focus-visible {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 50%, transparent);
+      }
+      button:active {
+        transform: translateY(1px);
       }
     </style>
   </head>
