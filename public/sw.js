@@ -9,7 +9,7 @@ const OFFLINE_FONTS = [400, 500, 600].flatMap((weight) =>
 );
 // Bump the version whenever mat-ket-noi.html or its fonts change, or
 // installed apps keep showing the old page.
-const CACHE = "flumii-mat-ket-noi-v5";
+const CACHE = "flumii-mat-ket-noi-v6";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll([OFFLINE_PAGE, ...OFFLINE_FONTS])));
