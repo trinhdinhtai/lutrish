@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#0d7480" />
+    <meta name="theme-color" content="#906309" />
     <title>Mất kết nối · Flumii</title>
     <script>
       // The theme picked in Cài đặt (Sáng, Tối, Theo thiết bị), as the app keeps it.
@@ -16,71 +16,176 @@
       } catch (e) {}
     </script>
     <style>
-      /* The app's palette, light and dark: see src/app/globals.css. */
+      /* Be Vietnam Pro at the three weights the page uses, in the latin and
+         vietnamese subsets the app loads. public/sw.js caches these files
+         with the page, so they show with no connection. */
+      @font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/be-vietnam-pro-400-vietnamese.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+      @font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/be-vietnam-pro-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/be-vietnam-pro-500-vietnamese.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+      @font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/be-vietnam-pro-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/be-vietnam-pro-600-vietnamese.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+      @font-face { font-family: "Be Vietnam Pro"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/be-vietnam-pro-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      /* The app's palette and type scale, light and dark: see DESIGN.md and
+         src/app/globals.css. */
       :root {
         color-scheme: light;
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         color: #1f3038;
         background: #f7f9fa;
         --muted-foreground: #55666e;
-        --primary: #0d7480;
-        --primary-foreground: #fff;
+        --mist: #ecf0f2;
+        --hairline: #dde3e6;
+        --primary: #906309;
+        --primary-foreground: #ffffff;
       }
       :root.dark {
         color-scheme: dark;
         color: #e3eaed;
         background: #0f1a1f;
         --muted-foreground: #9cadb4;
-        --primary: #3fb6c2;
-        --primary-foreground: #0b1a1f;
+        --mist: #223239;
+        --hairline: #2a3a41;
+        --primary: #f2b12e;
+        --primary-foreground: #2b1a03;
       }
       body {
         margin: 0;
         min-height: 100dvh;
         display: grid;
         place-items: center;
-        padding: max(1.5rem, env(safe-area-inset-top)) 1.5rem max(1.5rem, env(safe-area-inset-bottom));
+        padding: max(1.5rem, env(safe-area-inset-top)) 1rem max(1.5rem, env(safe-area-inset-bottom));
         box-sizing: border-box;
       }
       main {
-        max-width: 22rem;
+        max-width: 24rem;
         text-align: center;
       }
-      svg {
-        width: 4.5rem;
-        height: 4.5rem;
+      /* The mascot dozing on the Quiet Desk until the connection is back. */
+      .mascot {
+        display: block;
+        width: 11rem;
+        height: auto;
+        margin: 0 auto;
+        overflow: visible;
       }
-      h1 {
-        margin: 1.25rem 0 0.5rem;
-        font-size: 1.25rem;
+      .desk {
+        fill: var(--mist);
+        stroke: var(--hairline);
+        stroke-width: 1.5;
+      }
+      .z {
+        fill: var(--muted-foreground);
+        font-family: inherit;
         font-weight: 600;
       }
-      p {
-        margin: 0;
-        line-height: 1.6;
+      /* Label type, a hairline pill: where the connection stands. */
+      .status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.375rem;
+        margin-top: 1rem;
+        height: 1.25rem;
+        padding: 0 0.5rem;
+        border: 1px solid var(--hairline);
+        border-radius: 1.625rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        line-height: 1.33;
         color: var(--muted-foreground);
       }
+      .status::before {
+        content: "";
+        width: 0.375rem;
+        height: 0.375rem;
+        border-radius: 50%;
+        background: currentColor;
+      }
+      .status[data-online] {
+        color: inherit;
+      }
+      .status[data-online]::before {
+        background: var(--primary);
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .head {
+          transform-box: fill-box;
+          transform-origin: 50% 100%;
+          animation: breathe 4s ease-in-out infinite;
+        }
+        .z {
+          opacity: 0;
+          transform-box: fill-box;
+          transform-origin: center;
+          animation: drift 4.5s ease-out infinite;
+        }
+        .z:nth-of-type(2) { animation-delay: 1.5s; }
+        .z:nth-of-type(3) { animation-delay: 3s; }
+        .status:not([data-online])::before {
+          animation: wait 1.6s ease-in-out infinite;
+        }
+      }
+      @keyframes breathe {
+        50% { transform: scale(1.015, 1.035); }
+      }
+      @keyframes drift {
+        0% { opacity: 0; transform: translate(0, 0) rotate(-8deg); }
+        20% { opacity: 1; }
+        100% { opacity: 0; transform: translate(14px, -34px) rotate(8deg); }
+      }
+      @keyframes wait {
+        50% { opacity: 0.3; }
+      }
+      /* Headline. */
+      h1 {
+        margin: 0.75rem 0 0.5rem;
+        font-size: 1.5rem;
+        font-weight: 600;
+        line-height: 1.33;
+        letter-spacing: -0.025em;
+        text-wrap: balance;
+      }
+      /* Body. */
+      p {
+        margin: 0;
+        font-size: 0.875rem;
+        line-height: 1.43;
+        color: var(--muted-foreground);
+        text-wrap: pretty;
+      }
+      /* The primary button: 32px tall, 10px radius, an amber ring on focus. */
       button {
         margin-top: 1.5rem;
-        padding: 0.625rem 1.25rem;
-        border: 0;
+        height: 2rem;
+        padding: 0 0.625rem;
+        border: 1px solid transparent;
         border-radius: 0.625rem;
         font: inherit;
+        font-size: 0.875rem;
         font-weight: 500;
         color: var(--primary-foreground);
         background: var(--primary);
         cursor: pointer;
+        outline: none;
+        transition: background-color 150ms, box-shadow 150ms;
+      }
+      button:hover {
+        background: color-mix(in srgb, var(--primary) 80%, transparent);
+      }
+      button:focus-visible {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 50%, transparent);
+      }
+      button:active {
+        transform: translateY(1px);
       }
     </style>
   </head>
   <body>
     <main>
-      <!-- The logo, inline: nothing else can be fetched without a connection. -->
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
-        <clipPath id="tile"><rect width="64" height="64" rx="16"/></clipPath>
-        <g clip-path="url(#tile)">
-          <rect width="64" height="64" fill="#fff3cf"/>
-          <svg width="64" height="64" viewBox="66 14 130 130">
+      <!-- The mascot, inline: nothing else can be fetched without a connection.
+           Asleep at the desk; it breathes and its z's drift up, except under
+           prefers-reduced-motion. -->
+      <svg class="mascot" xmlns="http://www.w3.org/2000/svg" viewBox="30 10 190 172" aria-hidden="true">
           <defs>
             <radialGradient id="body3D" cx="45%" cy="35%" r="65%" fx="42%" fy="30%">
               <stop offset="0%" stop-color="#d49120" />
@@ -105,7 +210,7 @@
               <path d="M 60,172 C 59,144 63,124 67,108 C 71,92 73,78 82,66 C 91,54 104,49 120,49 C 136,49 149,54 158,66 C 167,78 169,92 173,108 C 177,124 181,144 180,172 Z" />
               </clipPath>
           </defs>
-              <g>
+        <g class="head">
             <path d="M 60,172 C 59,144 63,124 67,108 C 71,92 73,78 82,66 C 91,54 104,49 120,49 C 136,49 149,54 158,66 C 167,78 169,92 173,108 C 177,124 181,144 180,172 Z" fill="url(#body3D)" />
             <path d="M114 51.5C114 44.5 119 40.5 125 41.5C122 43.5 121 46.5 123 50.5Z" fill="#d49120" />
             <path d="M77 95C77 72 97 63 120 63C143 63 163 72 163 95C163 113 145 122 120 122C95 122 77 113 77 95Z" fill="url(#face3D)" />
@@ -116,22 +221,25 @@
             <path d="M 82.5,94.5 Q 89.5,97.5 96.0,93.0" stroke="#4d300b" stroke-width="3.1" stroke-linecap="round" fill="none" />
             <path d="M 144.0,93.0 Q 150.5,97.5 157.5,94.5" stroke="#4d300b" stroke-width="3.1" stroke-linecap="round" fill="none" />
             <path d="M112 97.2C110.9 98.2 110.6 100.2 111.2 102C112.1 104.9 115.6 105.8 117.8 104.2C119.2 103.2 120 101.6 120 100.6C120 101.6 120.8 103.2 122.2 104.2C124.4 105.8 127.9 104.9 128.8 102C129.4 100.2 129.1 98.2 128 97.2" stroke="#4d300b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-            </g>
-          </svg>
-          <g>
-            <path d="M38 3.5H55Q60 3.5 60 8.5V19.5Q60 24.5 55 24.5H47L41 30V24.5H38Q33 24.5 33 19.5V8.5Q33 3.5 38 3.5Z" fill="#906309" stroke="#fff3cf" stroke-width="4" stroke-linejoin="round" paint-order="stroke"/>
-            <path d="M38.5 9V19M46 9V19M38.5 14H46M50.5 13.5V19M55.5 9V14.5" fill="none" stroke="#fffaf0" stroke-width="3.4" stroke-linecap="round"/>
-            <path d="M50.5 9h.01M55.5 19h.01" fill="none" stroke="#fffaf0" stroke-width="3.8" stroke-linecap="round"/>
-          </g>
         </g>
+        <rect class="desk" x="34" y="164" width="182" height="14" rx="7" />
+        <text class="z" x="166" y="66" font-size="16">z</text>
+        <text class="z" x="180" y="50" font-size="21">z</text>
+        <text class="z" x="196" y="30" font-size="27">z</text>
       </svg>
+      <p class="status" role="status">Đang chờ kết nối</p>
       <h1>Bạn đang không có mạng</h1>
-      <p>Flumii cần kết nối Internet để học. Hãy bật Wi‑Fi hoặc dữ liệu di động rồi thử lại.</p>
+      <p>Flumii chợp mắt một chút trong lúc chờ. Kiểm tra lại Wi‑Fi hoặc 4G giúp Flumii nhé.</p>
       <button type="button" onclick="location.reload()">Thử lại</button>
     </main>
     <script>
-      // Back online: load the page the Learner was opening.
-      addEventListener("online", () => location.reload());
+      // Back online: say so, then load the page the Learner was opening.
+      addEventListener("online", () => {
+        const status = document.querySelector(".status");
+        status.dataset.online = "";
+        status.textContent = "Đã có mạng, đang mở lại";
+        setTimeout(() => location.reload(), 600);
+      });
     </script>
   </body>
 </html>
